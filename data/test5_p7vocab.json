@@ -1,0 +1,2556 @@
+{
+ "test": 5,
+ "vocab": [
+  {
+   "w": "advertising space",
+   "pos": "n",
+   "vi": "chỗ/diện tích quảng cáo",
+   "ex": "Prime advertising space is available",
+   "src": "P7-147",
+   "set": "147-148",
+   "fam": "advertise, advertisement, advertiser"
+  },
+  {
+   "w": "quarter column",
+   "pos": "n",
+   "vi": "một phần tư cột (báo)",
+   "ex": "sizes ranging from a quarter column to a full page",
+   "src": "P7-147",
+   "set": "147-148"
+  },
+  {
+   "w": "reach",
+   "pos": "v",
+   "vi": "tiếp cận, đến được (độc giả)",
+   "ex": "The Clearpoint Times reaches thousands of your neighbors",
+   "src": "P7-147",
+   "set": "147-148"
+  },
+  {
+   "w": "spread the word",
+   "pos": "phr",
+   "vi": "lan truyền thông tin, quảng bá",
+   "ex": "Use the Clearpoint Times to spread the word about your business",
+   "src": "P7-147",
+   "set": "147-148"
+  },
+  {
+   "w": "promote",
+   "pos": "v",
+   "vi": "quảng bá, thúc đẩy (= publicize)",
+   "ex": "people who want to promote their businesses",
+   "src": "P7-147",
+   "set": "147-148",
+   "fam": "promotion, promotional"
+  },
+  {
+   "w": "publication",
+   "pos": "n",
+   "vi": "ấn phẩm, việc xuất bản",
+   "ex": "It is a local weekly publication",
+   "src": "P7-147",
+   "set": "147-148",
+   "fam": "publish, publisher"
+  },
+  {
+   "w": "additional",
+   "pos": "adj",
+   "vi": "bổ sung, thêm (= extra)",
+   "ex": "additional information",
+   "src": "P7-147",
+   "set": "147-148",
+   "fam": "add, addition"
+  },
+  {
+   "w": "attract",
+   "pos": "v",
+   "vi": "thu hút",
+   "ex": "To attract people who want to promote",
+   "src": "P7-147",
+   "set": "147-148",
+   "fam": "attraction, attractive"
+  },
+  {
+   "w": "encourage",
+   "pos": "v",
+   "vi": "khuyến khích",
+   "ex": "To encourage people to buy newspaper subscriptions",
+   "src": "P7-147",
+   "set": "147-148",
+   "fam": "encouragement"
+  },
+  {
+   "w": "storage space",
+   "pos": "n",
+   "vi": "không gian lưu trữ, kho",
+   "ex": "storage spaces available for rent",
+   "src": "P7-147",
+   "set": "147-148",
+   "fam": "store, storage"
+  },
+  {
+   "w": "finalize",
+   "pos": "v",
+   "vi": "hoàn tất, chốt",
+   "ex": "as I finalize my schedule",
+   "src": "P7-149",
+   "set": "149-150",
+   "fam": "final, finalization"
+  },
+  {
+   "w": "property",
+   "pos": "n",
+   "vi": "bất động sản, khuôn viên",
+   "ex": "revisit your property",
+   "src": "P7-149",
+   "set": "149-150"
+  },
+  {
+   "w": "in more detail",
+   "pos": "phr",
+   "vi": "chi tiết hơn",
+   "ex": "discuss in more detail",
+   "src": "P7-149",
+   "set": "149-150",
+   "fam": "detail, detailed"
+  },
+  {
+   "w": "vision",
+   "pos": "n",
+   "vi": "tầm nhìn, hình dung tổng thể",
+   "ex": "overall vision for the project",
+   "src": "P7-149",
+   "set": "149-150"
+  },
+  {
+   "w": "determine",
+   "pos": "v",
+   "vi": "xác định, quyết định",
+   "ex": "better determine the materials and time needed",
+   "src": "P7-149",
+   "set": "149-150",
+   "fam": "determination"
+  },
+  {
+   "w": "materials",
+   "pos": "n",
+   "vi": "vật liệu, nguyên liệu",
+   "ex": "determine the materials",
+   "src": "P7-149",
+   "set": "149-150"
+  },
+  {
+   "w": "accurate",
+   "pos": "adj",
+   "vi": "chính xác",
+   "ex": "a more accurate price estimate",
+   "src": "P7-149",
+   "set": "149-150",
+   "fam": "accuracy, accurately"
+  },
+  {
+   "w": "check in",
+   "pos": "phr",
+   "vi": "hỏi thăm, liên lạc để cập nhật",
+   "ex": "I am just checking in",
+   "src": "P7-149",
+   "set": "149-150"
+  },
+  {
+   "w": "reschedule",
+   "pos": "v",
+   "vi": "dời lịch",
+   "ex": "Reschedule a work project",
+   "src": "P7-149",
+   "set": "149-150",
+   "fam": "schedule, rescheduling"
+  },
+  {
+   "w": "job site",
+   "pos": "n",
+   "vi": "công trường, nơi làm việc",
+   "ex": "Avoid parking near a job site",
+   "src": "P7-149",
+   "set": "149-150"
+  },
+  {
+   "w": "seek",
+   "pos": "v",
+   "vi": "tìm kiếm, tìm cách có được (= look for)",
+   "ex": "To seek additional staff",
+   "src": "P7-149",
+   "set": "149-150"
+  },
+  {
+   "w": "apologize",
+   "pos": "v",
+   "vi": "xin lỗi",
+   "ex": "To apologize for a scheduling delay",
+   "src": "P7-149",
+   "set": "149-150",
+   "fam": "apology"
+  },
+  {
+   "w": "confirm",
+   "pos": "v",
+   "vi": "xác nhận",
+   "ex": "To confirm a recent price change",
+   "src": "P7-149",
+   "set": "149-150",
+   "fam": "confirmation"
+  },
+  {
+   "w": "escape",
+   "pos": "v",
+   "vi": "thoát khỏi",
+   "ex": "escape the hectic bustle of city life",
+   "src": "P7-151",
+   "set": "151-152"
+  },
+  {
+   "w": "face",
+   "pos": "v",
+   "vi": "hướng ra, đối diện",
+   "ex": "the hotel faces the beautiful Sea Mariner Bay",
+   "src": "P7-151",
+   "set": "151-152"
+  },
+  {
+   "w": "nearby",
+   "pos": "adj",
+   "vi": "gần đó",
+   "ex": "one of the nearby lakes",
+   "src": "P7-151",
+   "set": "151-152"
+  },
+  {
+   "w": "explore",
+   "pos": "v",
+   "vi": "khám phá",
+   "ex": "eager to explore the region",
+   "src": "P7-151",
+   "set": "151-152",
+   "fam": "exploration"
+  },
+  {
+   "w": "eager",
+   "pos": "adj",
+   "vi": "háo hức",
+   "ex": "you'll be eager to explore",
+   "src": "P7-151",
+   "set": "151-152",
+   "fam": "eagerly"
+  },
+  {
+   "w": "region",
+   "pos": "n",
+   "vi": "vùng, khu vực",
+   "ex": "explore the region",
+   "src": "P7-151",
+   "set": "151-152",
+   "fam": "regional"
+  },
+  {
+   "w": "balcony",
+   "pos": "n",
+   "vi": "ban công",
+   "ex": "two-room suite with balcony",
+   "src": "P7-151",
+   "set": "151-152"
+  },
+  {
+   "w": "bicycle rental",
+   "pos": "n",
+   "vi": "dịch vụ cho thuê xe đạp",
+   "ex": "bicycle rental",
+   "src": "P7-151",
+   "set": "151-152",
+   "fam": "rent, rental"
+  },
+  {
+   "w": "outdoor",
+   "pos": "adj",
+   "vi": "ngoài trời",
+   "ex": "People who enjoy outdoor activities",
+   "src": "P7-151",
+   "set": "151-152"
+  },
+  {
+   "w": "antique",
+   "pos": "adj",
+   "vi": "cổ, đồ cổ",
+   "ex": "They contain antique furniture",
+   "src": "P7-151",
+   "set": "151-152"
+  },
+  {
+   "w": "recently updated",
+   "pos": "phr",
+   "vi": "mới được cập nhật/nâng cấp",
+   "ex": "They have recently been updated",
+   "src": "P7-151",
+   "set": "151-152",
+   "fam": "update"
+  },
+  {
+   "w": "tour",
+   "pos": "v",
+   "vi": "tham quan, du lịch",
+   "ex": "People who want to tour Jeel City",
+   "src": "P7-151",
+   "set": "151-152"
+  },
+  {
+   "w": "conference organizer",
+   "pos": "n",
+   "vi": "người tổ chức hội nghị",
+   "ex": "Business conference organizers",
+   "src": "P7-151",
+   "set": "151-152",
+   "fam": "organize, organizer"
+  },
+  {
+   "w": "director",
+   "pos": "n",
+   "vi": "giám đốc",
+   "ex": "the director of Yadav Digital Marketing",
+   "src": "P7-153",
+   "set": "153-154",
+   "fam": "direct, direction"
+  },
+  {
+   "w": "open position",
+   "pos": "n",
+   "vi": "vị trí đang tuyển",
+   "ex": "There's an open position there",
+   "src": "P7-153",
+   "set": "153-154"
+  },
+  {
+   "w": "apply",
+   "pos": "v",
+   "vi": "nộp đơn ứng tuyển",
+   "ex": "She says you should definitely apply",
+   "src": "P7-153",
+   "set": "153-154",
+   "fam": "application, applicant"
+  },
+  {
+   "w": "great fit",
+   "pos": "n",
+   "vi": "người phù hợp",
+   "ex": "I know you'd be a great fit",
+   "src": "P7-153",
+   "set": "153-154"
+  },
+  {
+   "w": "reflect",
+   "pos": "v",
+   "vi": "phản ánh, thể hiện",
+   "ex": "reflects your relevant experience",
+   "src": "P7-153",
+   "set": "153-154",
+   "fam": "reflection"
+  },
+  {
+   "w": "in addition to",
+   "pos": "prep",
+   "vi": "ngoài ra (= besides)",
+   "ex": "a cover letter in addition to my résumé",
+   "src": "P7-153",
+   "set": "153-154"
+  },
+  {
+   "w": "definitely",
+   "pos": "adv",
+   "vi": "chắc chắn",
+   "ex": "you should definitely apply",
+   "src": "P7-153",
+   "set": "153-154",
+   "fam": "definite"
+  },
+  {
+   "w": "delay",
+   "pos": "v",
+   "vi": "trì hoãn, hoãn",
+   "ex": "Covered Bridge Industries has delayed the launch",
+   "src": "P7-155",
+   "set": "155-157",
+   "fam": "delay (n), delayed"
+  },
+  {
+   "w": "release",
+   "pos": "v",
+   "vi": "phát hành, tung ra",
+   "ex": "planned to release the product in June",
+   "src": "P7-155",
+   "set": "155-157"
+  },
+  {
+   "w": "take advantage of",
+   "pos": "phr",
+   "vi": "tận dụng",
+   "ex": "to take advantage of the higher sales demand",
+   "src": "P7-155",
+   "set": "155-157",
+   "fam": "advantage"
+  },
+  {
+   "w": "demand",
+   "pos": "n",
+   "vi": "nhu cầu (thị trường)",
+   "ex": "higher sales demand",
+   "src": "P7-155",
+   "set": "155-157"
+  },
+  {
+   "w": "originally",
+   "pos": "adv",
+   "vi": "ban đầu",
+   "ex": "than originally hoped",
+   "src": "P7-155",
+   "set": "155-157",
+   "fam": "original"
+  },
+  {
+   "w": "manufacturer",
+   "pos": "n",
+   "vi": "nhà sản xuất",
+   "ex": "A beverage manufacturer",
+   "src": "P7-155",
+   "set": "155-157",
+   "fam": "manufacture, manufacturing"
+  },
+  {
+   "w": "essential",
+   "pos": "adj",
+   "vi": "thiết yếu, cần thiết",
+   "ex": "An essential ingredient",
+   "src": "P7-155",
+   "set": "155-157",
+   "fam": "essence"
+  },
+  {
+   "w": "unavailable",
+   "pos": "adj",
+   "vi": "không có sẵn",
+   "ex": "was unavailable",
+   "src": "P7-155",
+   "set": "155-157",
+   "fam": "available, availability"
+  },
+  {
+   "w": "advertising agency",
+   "pos": "n",
+   "vi": "công ty quảng cáo",
+   "ex": "An advertising agency",
+   "src": "P7-155",
+   "set": "155-157"
+  },
+  {
+   "w": "weaker than hoped",
+   "pos": "phr",
+   "vi": "yếu hơn kỳ vọng",
+   "ex": "sales will likely be weaker than originally hoped",
+   "src": "P7-155",
+   "set": "155-157"
+  },
+  {
+   "w": "no longer",
+   "pos": "adv",
+   "vi": "không còn",
+   "ex": "employees will no longer have access",
+   "src": "P7-158",
+   "set": "158-160"
+  },
+  {
+   "w": "animated",
+   "pos": "adj",
+   "vi": "hoạt hình",
+   "ex": "creating animated videos",
+   "src": "P7-158",
+   "set": "158-160",
+   "fam": "animate, animation"
+  },
+  {
+   "w": "convert",
+   "pos": "v",
+   "vi": "chuyển đổi (định dạng)",
+   "ex": "convert their videos from the format",
+   "src": "P7-158",
+   "set": "158-160",
+   "fam": "conversion"
+  },
+  {
+   "w": "utility",
+   "pos": "n",
+   "vi": "tiện ích (phần mềm)",
+   "ex": "install the converter utility",
+   "src": "P7-158",
+   "set": "158-160"
+  },
+  {
+   "w": "software library",
+   "pos": "n",
+   "vi": "kho phần mềm",
+   "ex": "our company's online software library",
+   "src": "P7-158",
+   "set": "158-160"
+  },
+  {
+   "w": "assistance",
+   "pos": "n",
+   "vi": "sự hỗ trợ (= help)",
+   "ex": "For assistance with this process",
+   "src": "P7-158",
+   "set": "158-160",
+   "fam": "assist, assistant"
+  },
+  {
+   "w": "frequently",
+   "pos": "adv",
+   "vi": "thường xuyên",
+   "ex": "too frequently",
+   "src": "P7-158",
+   "set": "158-160",
+   "fam": "frequent, frequency"
+  },
+  {
+   "w": "recover",
+   "pos": "v",
+   "vi": "khôi phục (dữ liệu)",
+   "ex": "Recover lost data",
+   "src": "P7-158",
+   "set": "158-160",
+   "fam": "recovery"
+  },
+  {
+   "w": "install",
+   "pos": "v",
+   "vi": "cài đặt",
+   "ex": "should install the converter utility",
+   "src": "P7-158",
+   "set": "158-160",
+   "fam": "installation"
+  },
+  {
+   "w": "immediately",
+   "pos": "adv",
+   "vi": "ngay lập tức",
+   "ex": "begin using it immediately",
+   "src": "P7-158",
+   "set": "158-160",
+   "fam": "immediate"
+  },
+  {
+   "w": "Technology Support",
+   "pos": "n",
+   "vi": "bộ phận hỗ trợ kỹ thuật",
+   "ex": "contact Manuel Costa in Technology Support",
+   "src": "P7-158",
+   "set": "158-160"
+  },
+  {
+   "w": "thrive",
+   "pos": "v",
+   "vi": "phát triển mạnh",
+   "ex": "Local Businesses Thriving",
+   "src": "P7-161",
+   "set": "161-164"
+  },
+  {
+   "w": "figure out",
+   "pos": "phr v",
+   "vi": "tìm ra, hiểu ra",
+   "ex": "we finally figured it out",
+   "src": "P7-161",
+   "set": "161-164"
+  },
+  {
+   "w": "stock",
+   "pos": "n",
+   "vi": "hàng tồn kho",
+   "ex": "I manage the stock",
+   "src": "P7-161",
+   "set": "161-164"
+  },
+  {
+   "w": "handle",
+   "pos": "v",
+   "vi": "xử lý, phụ trách",
+   "ex": "Sandra handles the public-facing part",
+   "src": "P7-161",
+   "set": "161-164"
+  },
+  {
+   "w": "public-facing",
+   "pos": "adj",
+   "vi": "tiếp xúc với công chúng",
+   "ex": "the public-facing part",
+   "src": "P7-161",
+   "set": "161-164"
+  },
+  {
+   "w": "strongest asset",
+   "pos": "n",
+   "vi": "thế mạnh lớn nhất",
+   "ex": "our strongest asset is our supportive neighborhood",
+   "src": "P7-161",
+   "set": "161-164",
+   "fam": "asset"
+  },
+  {
+   "w": "regularly",
+   "pos": "adv",
+   "vi": "thường xuyên, đều đặn",
+   "ex": "they visit us regularly",
+   "src": "P7-161",
+   "set": "161-164",
+   "fam": "regular"
+  },
+  {
+   "w": "presence",
+   "pos": "n",
+   "vi": "sự hiện diện",
+   "ex": "an active social media presence",
+   "src": "P7-161",
+   "set": "161-164",
+   "fam": "present"
+  },
+  {
+   "w": "up and running",
+   "pos": "adj",
+   "vi": "đi vào hoạt động",
+   "ex": "getting a business up and running",
+   "src": "P7-161",
+   "set": "161-164"
+  },
+  {
+   "w": "patience",
+   "pos": "n",
+   "vi": "sự kiên nhẫn",
+   "ex": "takes effort and patience",
+   "src": "P7-161",
+   "set": "161-164",
+   "fam": "patient"
+  },
+  {
+   "w": "native",
+   "pos": "adj",
+   "vi": "bản địa",
+   "ex": "native plants and flowers",
+   "src": "P7-161",
+   "set": "161-164"
+  },
+  {
+   "w": "admit",
+   "pos": "v",
+   "vi": "thừa nhận",
+   "ex": "admitted that his first year was tough",
+   "src": "P7-161",
+   "set": "161-164"
+  },
+  {
+   "w": "turn a profit",
+   "pos": "phr",
+   "vi": "sinh lời, có lãi (turn = gain)",
+   "ex": "It took a long time to turn a profit",
+   "src": "P7-161",
+   "set": "161-164",
+   "fam": "profit, profitable"
+  },
+  {
+   "w": "former",
+   "pos": "adj",
+   "vi": "trước đây, cũ",
+   "ex": "going back to my former job",
+   "src": "P7-161",
+   "set": "161-164"
+  },
+  {
+   "w": "location",
+   "pos": "n",
+   "vi": "địa điểm",
+   "ex": "the best location for a second store",
+   "src": "P7-161",
+   "set": "161-164",
+   "fam": "locate"
+  },
+  {
+   "w": "bookshop",
+   "pos": "n",
+   "vi": "hiệu sách",
+   "ex": "A bookshop",
+   "src": "P7-161",
+   "set": "161-164"
+  },
+  {
+   "w": "guidelines",
+   "pos": "n",
+   "vi": "hướng dẫn, quy định",
+   "ex": "follow the guidelines in the employee manual",
+   "src": "P7-165",
+   "set": "165-167"
+  },
+  {
+   "w": "posted",
+   "pos": "adj",
+   "vi": "được niêm yết, dán",
+   "ex": "posted safety rules",
+   "src": "P7-165",
+   "set": "165-167",
+   "fam": "post"
+  },
+  {
+   "w": "become aware of",
+   "pos": "phr",
+   "vi": "nhận biết, biết đến",
+   "ex": "becomes aware of a breach",
+   "src": "P7-165",
+   "set": "165-167",
+   "fam": "aware, awareness"
+  },
+  {
+   "w": "safety coordinator",
+   "pos": "n",
+   "vi": "điều phối viên an toàn",
+   "ex": "contact a supervisor or the safety coordinator",
+   "src": "P7-165",
+   "set": "165-167",
+   "fam": "coordinate"
+  },
+  {
+   "w": "concern",
+   "pos": "n",
+   "vi": "mối lo ngại",
+   "ex": "any employee who has concerns",
+   "src": "P7-165",
+   "set": "165-167",
+   "fam": "concerned"
+  },
+  {
+   "w": "propose",
+   "pos": "v",
+   "vi": "đề xuất",
+   "ex": "would like to propose additional measures",
+   "src": "P7-165",
+   "set": "165-167",
+   "fam": "proposal"
+  },
+  {
+   "w": "measures",
+   "pos": "n",
+   "vi": "biện pháp (= procedures)",
+   "ex": "additional measures",
+   "src": "P7-165",
+   "set": "165-167",
+   "fam": "measure"
+  },
+  {
+   "w": "directly",
+   "pos": "adv",
+   "vi": "trực tiếp",
+   "ex": "contact the safety coordinator directly",
+   "src": "P7-165",
+   "set": "165-167",
+   "fam": "direct"
+  },
+  {
+   "w": "trained",
+   "pos": "adj",
+   "vi": "được đào tạo",
+   "ex": "employees who are trained in first aid",
+   "src": "P7-165",
+   "set": "165-167",
+   "fam": "train, training"
+  },
+  {
+   "w": "twice yearly",
+   "pos": "adv",
+   "vi": "hai lần mỗi năm",
+   "ex": "available twice yearly",
+   "src": "P7-165",
+   "set": "165-167"
+  },
+  {
+   "w": "overseeing",
+   "pos": "v",
+   "vi": "giám sát (= supervising)",
+   "ex": "Overseeing the work of the safety coordinator",
+   "src": "P7-165",
+   "set": "165-167",
+   "fam": "oversee"
+  },
+  {
+   "w": "penalty",
+   "pos": "n",
+   "vi": "hình phạt",
+   "ex": "penalties",
+   "src": "P7-165",
+   "set": "165-167"
+  },
+  {
+   "w": "manual",
+   "pos": "n",
+   "vi": "sổ tay hướng dẫn",
+   "ex": "employee manual",
+   "src": "P7-165",
+   "set": "165-167"
+  },
+  {
+   "w": "structure",
+   "pos": "n",
+   "vi": "công trình, cấu trúc",
+   "ex": "road-related structures",
+   "src": "P7-168",
+   "set": "168-171"
+  },
+  {
+   "w": "emergency",
+   "pos": "n",
+   "vi": "khẩn cấp",
+   "ex": "emergency program activities",
+   "src": "P7-168",
+   "set": "168-171"
+  },
+  {
+   "w": "snow removal",
+   "pos": "n",
+   "vi": "dọn tuyết",
+   "ex": "snow-removal operations",
+   "src": "P7-168",
+   "set": "168-171"
+  },
+  {
+   "w": "operation",
+   "pos": "n",
+   "vi": "hoạt động, thao tác",
+   "ex": "snow-removal operations",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "operate"
+  },
+  {
+   "w": "possess",
+   "pos": "v",
+   "vi": "sở hữu, có (kỹ năng)",
+   "ex": "possess an appropriate level of skill",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "possession"
+  },
+  {
+   "w": "appropriate",
+   "pos": "adj",
+   "vi": "phù hợp",
+   "ex": "an appropriate level of skill",
+   "src": "P7-168",
+   "set": "168-171"
+  },
+  {
+   "w": "conduct",
+   "pos": "v",
+   "vi": "tiến hành, thực hiện",
+   "ex": "conduct evaluations",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "conductor"
+  },
+  {
+   "w": "crucially",
+   "pos": "adv",
+   "vi": "một cách then chốt",
+   "ex": "Crucially, the supervisor instructs",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "crucial"
+  },
+  {
+   "w": "instruct",
+   "pos": "v",
+   "vi": "hướng dẫn, chỉ dạy",
+   "ex": "instructs crew members in safety procedures",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "instruction"
+  },
+  {
+   "w": "works in progress",
+   "pos": "n",
+   "vi": "công việc đang thực hiện",
+   "ex": "safety of works in progress",
+   "src": "P7-168",
+   "set": "168-171"
+  },
+  {
+   "w": "course of action",
+   "pos": "n",
+   "vi": "hướng xử lý",
+   "ex": "recommend an appropriate course of action",
+   "src": "P7-168",
+   "set": "168-171"
+  },
+  {
+   "w": "function as",
+   "pos": "phr v",
+   "vi": "đóng vai trò là",
+   "ex": "functions as a liaison",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "function"
+  },
+  {
+   "w": "keep track of",
+   "pos": "phr",
+   "vi": "theo dõi, ghi lại",
+   "ex": "to keep track of the budget",
+   "src": "P7-168",
+   "set": "168-171"
+  },
+  {
+   "w": "statistical",
+   "pos": "adj",
+   "vi": "thuộc thống kê",
+   "ex": "statistical and narrative reports",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "statistics"
+  },
+  {
+   "w": "notify",
+   "pos": "v",
+   "vi": "thông báo (= inform)",
+   "ex": "Notify the division director of the issue",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "notification"
+  },
+  {
+   "w": "restrict",
+   "pos": "v",
+   "vi": "hạn chế",
+   "ex": "Restrict the crew member's activities",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "restriction"
+  },
+  {
+   "w": "replacement",
+   "pos": "n",
+   "vi": "người/vật thay thế",
+   "ex": "Suggest a replacement worker",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "replace"
+  },
+  {
+   "w": "division",
+   "pos": "n",
+   "vi": "phòng ban, bộ phận",
+   "ex": "Division of Administrative Services",
+   "src": "P7-168",
+   "set": "168-171",
+   "fam": "divide"
+  },
+  {
+   "w": "unusually",
+   "pos": "adv",
+   "vi": "bất thường",
+   "ex": "an unusually large job",
+   "src": "P7-172",
+   "set": "172-175",
+   "fam": "unusual"
+  },
+  {
+   "w": "away on vacation",
+   "pos": "phr",
+   "vi": "đi nghỉ vắng nhà",
+   "ex": "The Browns are away on vacation",
+   "src": "P7-172",
+   "set": "172-175"
+  },
+  {
+   "w": "be scheduled to",
+   "pos": "phr",
+   "vi": "được lên lịch để",
+   "ex": "I'm scheduled to work at Mr. Amadi's apartment",
+   "src": "P7-172",
+   "set": "172-175"
+  },
+  {
+   "w": "wait until",
+   "pos": "phr",
+   "vi": "đợi đến",
+   "ex": "can the ductwork wait until Monday",
+   "src": "P7-172",
+   "set": "172-175"
+  },
+  {
+   "w": "coordinate",
+   "pos": "v",
+   "vi": "điều phối",
+   "ex": "To coordinate a work schedule",
+   "src": "P7-172",
+   "set": "172-175",
+   "fam": "coordination"
+  },
+  {
+   "w": "homeowner",
+   "pos": "n",
+   "vi": "chủ nhà",
+   "ex": "To inform a homeowner",
+   "src": "P7-172",
+   "set": "172-175"
+  },
+  {
+   "w": "repair",
+   "pos": "n",
+   "vi": "sự sửa chữa",
+   "ex": "foundation-repair crew",
+   "src": "P7-172",
+   "set": "172-175"
+  },
+  {
+   "w": "private home",
+   "pos": "n",
+   "vi": "nhà riêng",
+   "ex": "It is a private home",
+   "src": "P7-172",
+   "set": "172-175"
+  },
+  {
+   "w": "apartment complex",
+   "pos": "n",
+   "vi": "khu chung cư",
+   "ex": "an apartment complex",
+   "src": "P7-172",
+   "set": "172-175"
+  },
+  {
+   "w": "shortly after",
+   "pos": "phr",
+   "vi": "ngay sau",
+   "ex": "start work shortly after 8:00",
+   "src": "P7-172",
+   "set": "172-175"
+  },
+  {
+   "w": "supplier",
+   "pos": "n",
+   "vi": "nhà cung cấp",
+   "ex": "JJ's Home and Garden Suppliers",
+   "src": "P7-176",
+   "set": "176-180",
+   "fam": "supply"
+  },
+  {
+   "w": "description",
+   "pos": "n",
+   "vi": "mô tả",
+   "ex": "Description",
+   "src": "P7-176",
+   "set": "176-180",
+   "fam": "describe"
+  },
+  {
+   "w": "delivery",
+   "pos": "n",
+   "vi": "giao hàng",
+   "ex": "Delivery only, 1-2 weeks",
+   "src": "P7-176",
+   "set": "176-180",
+   "fam": "deliver"
+  },
+  {
+   "w": "in stock",
+   "pos": "adj",
+   "vi": "còn hàng",
+   "ex": "where it is currently in stock",
+   "src": "P7-176",
+   "set": "176-180"
+  },
+  {
+   "w": "confirmation e-mail",
+   "pos": "n",
+   "vi": "email xác nhận",
+   "ex": "I received a confirmation e-mail",
+   "src": "P7-176",
+   "set": "176-180",
+   "fam": "confirm"
+  },
+  {
+   "w": "dependent on",
+   "pos": "adj",
+   "vi": "phụ thuộc vào",
+   "ex": "am dependent on my equipment",
+   "src": "P7-176",
+   "set": "176-180",
+   "fam": "depend"
+  },
+  {
+   "w": "equipment",
+   "pos": "n",
+   "vi": "thiết bị",
+   "ex": "dependent on my equipment",
+   "src": "P7-176",
+   "set": "176-180"
+  },
+  {
+   "w": "unanswered",
+   "pos": "adj",
+   "vi": "chưa được trả lời",
+   "ex": "several unanswered phone messages",
+   "src": "P7-176",
+   "set": "176-180"
+  },
+  {
+   "w": "pick up",
+   "pos": "phr v",
+   "vi": "đến lấy (hàng)",
+   "ex": "I can still pick it up",
+   "src": "P7-176",
+   "set": "176-180"
+  },
+  {
+   "w": "full refund",
+   "pos": "n",
+   "vi": "hoàn tiền toàn bộ",
+   "ex": "provide me with a full refund",
+   "src": "P7-176",
+   "set": "176-180",
+   "fam": "refund"
+  },
+  {
+   "w": "advise",
+   "pos": "v",
+   "vi": "thông báo, cho biết",
+   "ex": "Please advise me on the status of my order",
+   "src": "P7-176",
+   "set": "176-180",
+   "fam": "advice"
+  },
+  {
+   "w": "status",
+   "pos": "n",
+   "vi": "tình trạng",
+   "ex": "the status of my order",
+   "src": "P7-176",
+   "set": "176-180"
+  },
+  {
+   "w": "further action",
+   "pos": "n",
+   "vi": "hành động tiếp theo",
+   "ex": "no further action will be needed",
+   "src": "P7-176",
+   "set": "176-180"
+  },
+  {
+   "w": "discounted",
+   "pos": "adj",
+   "vi": "được giảm giá",
+   "ex": "All cement mixers have been discounted",
+   "src": "P7-176",
+   "set": "176-180",
+   "fam": "discount"
+  },
+  {
+   "w": "delayed order",
+   "pos": "n",
+   "vi": "đơn hàng bị trễ",
+   "ex": "Delayed order",
+   "src": "P7-176",
+   "set": "176-180"
+  },
+  {
+   "w": "representative",
+   "pos": "n",
+   "vi": "đại diện, nhân viên",
+   "ex": "Dear Customer Service Representative",
+   "src": "P7-176",
+   "set": "176-180",
+   "fam": "represent"
+  },
+  {
+   "w": "trade",
+   "pos": "n",
+   "vi": "thương mại",
+   "ex": "The international trade business",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "vary",
+   "pos": "v",
+   "vi": "khác nhau, thay đổi",
+   "ex": "Guidelines vary from country to country",
+   "src": "P7-181",
+   "set": "181-185",
+   "fam": "various, variety"
+  },
+  {
+   "w": "permit",
+   "pos": "n",
+   "vi": "giấy phép",
+   "ex": "licenses and permits may be needed",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "license",
+   "pos": "n",
+   "vi": "giấy phép, chứng chỉ hành nghề",
+   "ex": "special licenses",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "match with",
+   "pos": "phr v",
+   "vi": "ghép với",
+   "ex": "we will match you with one of our team members",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "subsequent",
+   "pos": "adj",
+   "vi": "tiếp theo, sau đó",
+   "ex": "any subsequent sessions",
+   "src": "P7-181",
+   "set": "181-185",
+   "fam": "subsequently"
+  },
+  {
+   "w": "agricultural",
+   "pos": "adj",
+   "vi": "thuộc nông nghiệp",
+   "ex": "agricultural products",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "household appliances",
+   "pos": "n",
+   "vi": "đồ gia dụng",
+   "ex": "household appliances",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "precious stones",
+   "pos": "n",
+   "vi": "đá quý",
+   "ex": "precious stones",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "automotive",
+   "pos": "adj",
+   "vi": "thuộc ô tô",
+   "ex": "automotive parts",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "go through",
+   "pos": "phr v",
+   "vi": "được gửi đi thành công",
+   "ex": "not sure that my form went through",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "well-informed",
+   "pos": "adj",
+   "vi": "am hiểu",
+   "ex": "are well-informed about",
+   "src": "P7-181",
+   "set": "181-185",
+   "fam": "inform"
+  },
+  {
+   "w": "ongoing",
+   "pos": "adj",
+   "vi": "liên tục, đang diễn ra",
+   "ex": "ongoing support",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "prospective",
+   "pos": "adj",
+   "vi": "tiềm năng",
+   "ex": "a prospective colleague",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "expand",
+   "pos": "v",
+   "vi": "mở rộng",
+   "ex": "It has plans to expand its operations",
+   "src": "P7-181",
+   "set": "181-185",
+   "fam": "expansion"
+  },
+  {
+   "w": "confidential",
+   "pos": "adj",
+   "vi": "bảo mật",
+   "ex": "remain confidential",
+   "src": "P7-181",
+   "set": "181-185"
+  },
+  {
+   "w": "violate",
+   "pos": "v",
+   "vi": "vi phạm",
+   "ex": "It violated an international policy",
+   "src": "P7-181",
+   "set": "181-185",
+   "fam": "violation"
+  },
+  {
+   "w": "installment",
+   "pos": "n",
+   "vi": "số/kỳ (trong loạt bài)",
+   "ex": "This installment of the series",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "recurring",
+   "pos": "adj",
+   "vi": "định kỳ, lặp lại",
+   "ex": "a recurring feature",
+   "src": "P7-186",
+   "set": "186-190",
+   "fam": "recur"
+  },
+  {
+   "w": "annual percentage yield",
+   "pos": "n",
+   "vi": "lãi suất thực hằng năm",
+   "ex": "an annual percentage yield of 2.2 percent",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "competitor",
+   "pos": "n",
+   "vi": "đối thủ cạnh tranh",
+   "ex": "its nearest competitor",
+   "src": "P7-186",
+   "set": "186-190",
+   "fam": "compete, competitive"
+  },
+  {
+   "w": "certified",
+   "pos": "adj",
+   "vi": "được chứng nhận",
+   "ex": "a certified tax accountant",
+   "src": "P7-186",
+   "set": "186-190",
+   "fam": "certify"
+  },
+  {
+   "w": "tax preparation",
+   "pos": "n",
+   "vi": "chuẩn bị khai thuế",
+   "ex": "yearly tax preparation",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "at no expense",
+   "pos": "phr",
+   "vi": "miễn phí (= for free, at no charge)",
+   "ex": "provided at no expense to BASA holders",
+   "src": "P7-186",
+   "set": "186-190",
+   "fam": "expense"
+  },
+  {
+   "w": "holder",
+   "pos": "n",
+   "vi": "người sở hữu (tài khoản)",
+   "ex": "BASA holders",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "minimum deposit",
+   "pos": "n",
+   "vi": "tiền gửi tối thiểu",
+   "ex": "A minimum deposit of FRW 100,000",
+   "src": "P7-186",
+   "set": "186-190",
+   "fam": "deposit"
+  },
+  {
+   "w": "administration fee",
+   "pos": "n",
+   "vi": "phí quản lý",
+   "ex": "a monthly administration fee",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "in-depth",
+   "pos": "adj",
+   "vi": "chuyên sâu",
+   "ex": "An in-depth article",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "subsequently",
+   "pos": "adv",
+   "vi": "sau đó",
+   "ex": "Subsequently, I visited your Web site",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "locate",
+   "pos": "v",
+   "vi": "tìm thấy",
+   "ex": "I could not locate it",
+   "src": "P7-186",
+   "set": "186-190",
+   "fam": "location"
+  },
+  {
+   "w": "obtain",
+   "pos": "v",
+   "vi": "có được, lấy được",
+   "ex": "how I can obtain that back issue",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "valued",
+   "pos": "adj",
+   "vi": "được trân trọng",
+   "ex": "Thank you for being a valued checking account holder",
+   "src": "P7-186",
+   "set": "186-190",
+   "fam": "value"
+  },
+  {
+   "w": "strengthen",
+   "pos": "v",
+   "vi": "củng cố",
+   "ex": "strengthened your relationship with us",
+   "src": "P7-186",
+   "set": "186-190",
+   "fam": "strong"
+  },
+  {
+   "w": "savings account",
+   "pos": "n",
+   "vi": "tài khoản tiết kiệm",
+   "ex": "business advantage savings account",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "launched",
+   "pos": "adj",
+   "vi": "mới ra mắt",
+   "ex": "our recently launched online stock-trading platform",
+   "src": "P7-186",
+   "set": "186-190",
+   "fam": "launch"
+  },
+  {
+   "w": "at no charge",
+   "pos": "phr",
+   "vi": "miễn phí (= free of charge)",
+   "ex": "available to you at no charge",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "at their own pace",
+   "pos": "phr",
+   "vi": "theo tốc độ riêng",
+   "ex": "manage their finances at their own pace",
+   "src": "P7-186",
+   "set": "186-190"
+  },
+  {
+   "w": "investor",
+   "pos": "n",
+   "vi": "nhà đầu tư",
+   "ex": "allowing investors to manage their finances",
+   "src": "P7-186",
+   "set": "186-190",
+   "fam": "invest, investment"
+  },
+  {
+   "w": "bed and breakfast",
+   "pos": "n",
+   "vi": "nhà nghỉ kèm bữa sáng",
+   "ex": "Valley Road Bed and Breakfast",
+   "src": "P7-191",
+   "set": "191-195"
+  },
+  {
+   "w": "recommend",
+   "pos": "v",
+   "vi": "giới thiệu, đề xuất",
+   "ex": "what restaurants would you recommend",
+   "src": "P7-191",
+   "set": "191-195",
+   "fam": "recommendation"
+  },
+  {
+   "w": "on official company business",
+   "pos": "phr",
+   "vi": "đi công tác",
+   "ex": "travel on official company business",
+   "src": "P7-191",
+   "set": "191-195"
+  },
+  {
+   "w": "expense",
+   "pos": "n",
+   "vi": "chi phí",
+   "ex": "Travel Expense Reimbursement Form",
+   "src": "P7-191",
+   "set": "191-195",
+   "fam": "expend"
+  },
+  {
+   "w": "approve",
+   "pos": "v",
+   "vi": "phê duyệt",
+   "ex": "must be approved and signed",
+   "src": "P7-191",
+   "set": "191-195",
+   "fam": "approval"
+  },
+  {
+   "w": "registration",
+   "pos": "n",
+   "vi": "đăng ký",
+   "ex": "Conference Registration",
+   "src": "P7-191",
+   "set": "191-195",
+   "fam": "register"
+  },
+  {
+   "w": "total paid",
+   "pos": "n",
+   "vi": "tổng đã thanh toán",
+   "ex": "Total paid",
+   "src": "P7-191",
+   "set": "191-195"
+  },
+  {
+   "w": "decade",
+   "pos": "n",
+   "vi": "thập kỷ",
+   "ex": "over two decades",
+   "src": "P7-191",
+   "set": "191-195"
+  },
+  {
+   "w": "department manager",
+   "pos": "n",
+   "vi": "trưởng bộ phận",
+   "ex": "the employee's department manager",
+   "src": "P7-191",
+   "set": "191-195"
+  },
+  {
+   "w": "seek permission",
+   "pos": "phr",
+   "vi": "xin phép",
+   "ex": "Seek permission to travel",
+   "src": "P7-191",
+   "set": "191-195",
+   "fam": "permission"
+  },
+  {
+   "w": "electronic",
+   "pos": "adj",
+   "vi": "điện tử",
+   "ex": "electronic travel reimbursement system",
+   "src": "P7-191",
+   "set": "191-195"
+  },
+  {
+   "w": "constant",
+   "pos": "adj",
+   "vi": "liên tục",
+   "ex": "requires constant attention",
+   "src": "P7-196",
+   "set": "196-200",
+   "fam": "constantly"
+  },
+  {
+   "w": "acceptable",
+   "pos": "adj",
+   "vi": "chấp nhận được",
+   "ex": "received an acceptable rating",
+   "src": "P7-196",
+   "set": "196-200",
+   "fam": "accept"
+  },
+  {
+   "w": "slow down",
+   "pos": "phr v",
+   "vi": "làm chậm",
+   "ex": "it is now slowing production",
+   "src": "P7-196",
+   "set": "196-200"
+  },
+  {
+   "w": "fail",
+   "pos": "v",
+   "vi": "hỏng, thất bại",
+   "ex": "it may fail completely",
+   "src": "P7-196",
+   "set": "196-200",
+   "fam": "failure"
+  },
+  {
+   "w": "as soon as possible",
+   "pos": "phr",
+   "vi": "càng sớm càng tốt (= ASAP)",
+   "ex": "as soon as possible",
+   "src": "P7-196",
+   "set": "196-200"
+  },
+  {
+   "w": "service visit",
+   "pos": "n",
+   "vi": "lần bảo trì tại chỗ",
+   "ex": "during the service visit",
+   "src": "P7-196",
+   "set": "196-200"
+  },
+  {
+   "w": "beyond capacity",
+   "pos": "phr",
+   "vi": "quá tải, vượt khả năng",
+   "ex": "our internal equipment repair schedule is beyond capacity",
+   "src": "P7-196",
+   "set": "196-200",
+   "fam": "capacity"
+  },
+  {
+   "w": "bring on",
+   "pos": "phr v",
+   "vi": "tuyển thêm",
+   "ex": "I am bringing on some new technicians",
+   "src": "P7-196",
+   "set": "196-200"
+  },
+  {
+   "w": "take the liberty of",
+   "pos": "phr",
+   "vi": "mạn phép (làm gì)",
+   "ex": "I took the liberty of copying Alex Nadiner",
+   "src": "P7-196",
+   "set": "196-200"
+  },
+  {
+   "w": "make up for",
+   "pos": "phr v",
+   "vi": "bù đắp",
+   "ex": "to make up for the delay",
+   "src": "P7-196",
+   "set": "196-200"
+  },
+  {
+   "w": "labor charges",
+   "pos": "n",
+   "vi": "phí nhân công",
+   "ex": "Labor charges: 2.5 hours",
+   "src": "P7-196",
+   "set": "196-200"
+  },
+  {
+   "w": "replace",
+   "pos": "v",
+   "vi": "thay thế",
+   "ex": "the belts and hoses should be replaced soon",
+   "src": "P7-196",
+   "set": "196-200",
+   "fam": "replacement"
+  },
+  {
+   "w": "machinery",
+   "pos": "n",
+   "vi": "máy móc",
+   "ex": "cleaned the machinery",
+   "src": "P7-196",
+   "set": "196-200",
+   "fam": "machine"
+  },
+  {
+   "w": "lease",
+   "pos": "v",
+   "vi": "thuê dài hạn",
+   "ex": "Lease a new building",
+   "src": "P7-196",
+   "set": "196-200"
+  },
+  {
+   "w": "verify",
+   "pos": "v",
+   "vi": "xác minh",
+   "ex": "To verify an equipment order",
+   "src": "P7-196",
+   "set": "196-200",
+   "fam": "verification"
+  },
+  {
+   "w": "production schedule",
+   "pos": "n",
+   "vi": "lịch sản xuất",
+   "ex": "the production schedule",
+   "src": "P7-196",
+   "set": "196-200"
+  },
+  {
+   "w": "line manager",
+   "pos": "n",
+   "vi": "quản lý dây chuyền",
+   "ex": "The line manager has been advised",
+   "src": "P7-196",
+   "set": "196-200"
+  },
+  {
+   "w": "outside company",
+   "pos": "n",
+   "vi": "công ty bên ngoài (= external vendor)",
+   "ex": "Hire an outside company",
+   "src": "P7-196",
+   "set": "196-200"
+  }
+ ],
+ "phrases": [
+  {
+   "en": "call us at + số",
+   "vi": "gọi cho chúng tôi theo số",
+   "ex": "call us at 515-555-0130",
+   "src": "P7-147"
+  },
+  {
+   "en": "for rates and additional information",
+   "vi": "để biết giá và thông tin thêm",
+   "ex": "For rates and additional information, call us",
+   "src": "P7-147"
+  },
+  {
+   "en": "check in with sb",
+   "vi": "hỏi thăm, liên lạc lại với ai",
+   "ex": "I am just checking in",
+   "src": "P7-149"
+  },
+  {
+   "en": "discuss sth in more detail",
+   "vi": "thảo luận chi tiết hơn",
+   "ex": "discuss your landscaping project in more detail",
+   "src": "P7-149"
+  },
+  {
+   "en": "it would be helpful if",
+   "vi": "sẽ hữu ích nếu (lời đề nghị lịch sự)",
+   "ex": "it would be helpful if the two of you could brainstorm",
+   "src": "P7-149"
+  },
+  {
+   "en": "help sb determine",
+   "vi": "giúp ai xác định",
+   "ex": "Your ideas will help me better determine the materials",
+   "src": "P7-149"
+  },
+  {
+   "en": "give an estimate",
+   "vi": "đưa ra báo giá",
+   "ex": "I can then give a more accurate price estimate",
+   "src": "P7-149"
+  },
+  {
+   "en": "escape from",
+   "vi": "thoát khỏi",
+   "ex": "escape the hectic bustle of city life",
+   "src": "P7-151"
+  },
+  {
+   "en": "a short walk from",
+   "vi": "cách một đoạn đi bộ ngắn",
+   "ex": "a short walk from our front door",
+   "src": "P7-151"
+  },
+  {
+   "en": "be happy to + V",
+   "vi": "sẵn lòng làm gì",
+   "ex": "staff are happy to arrange a kayaking excursion",
+   "src": "P7-151"
+  },
+  {
+   "en": "be eager to + V",
+   "vi": "háo hức làm gì",
+   "ex": "you'll be eager to explore the region",
+   "src": "P7-151"
+  },
+  {
+   "en": "award winner",
+   "vi": "người/đơn vị đoạt giải",
+   "ex": "Best Hotel Award Winner",
+   "src": "P7-151"
+  },
+  {
+   "en": "pass sb's name along",
+   "vi": "giới thiệu tên ai cho người khác",
+   "ex": "Thanks for passing my name along",
+   "src": "P7-153"
+  },
+  {
+   "en": "a great fit for",
+   "vi": "rất phù hợp với",
+   "ex": "I know you'd be a great fit",
+   "src": "P7-153"
+  },
+  {
+   "en": "in addition to",
+   "vi": "ngoài ra",
+   "ex": "a cover letter in addition to my résumé",
+   "src": "P7-153"
+  },
+  {
+   "en": "make sure (that)",
+   "vi": "đảm bảo rằng",
+   "ex": "Just make sure your résumé is up to date",
+   "src": "P7-153"
+  },
+  {
+   "en": "I wouldn't bother",
+   "vi": "tôi không nghĩ cần làm đâu",
+   "ex": "I wouldn't bother",
+   "src": "P7-153"
+  },
+  {
+   "en": "take advantage of",
+   "vi": "tận dụng",
+   "ex": "to take advantage of the higher sales demand",
+   "src": "P7-155"
+  },
+  {
+   "en": "be caused by",
+   "vi": "do/bởi",
+   "ex": "the delay was caused by a shortage",
+   "src": "P7-155"
+  },
+  {
+   "en": "lead to",
+   "vi": "dẫn đến",
+   "ex": "which led to the postponement",
+   "src": "P7-155"
+  },
+  {
+   "en": "a shortage of",
+   "vi": "sự thiếu hụt",
+   "ex": "a shortage of mango extract",
+   "src": "P7-155"
+  },
+  {
+   "en": "than originally hoped",
+   "vi": "hơn so với kỳ vọng ban đầu",
+   "ex": "weaker than originally hoped",
+   "src": "P7-155"
+  },
+  {
+   "en": "an excellent choice for",
+   "vi": "lựa chọn tuyệt vời cho",
+   "ex": "an excellent choice for winter holiday celebrations",
+   "src": "P7-155"
+  },
+  {
+   "en": "hope to + V",
+   "vi": "hy vọng làm gì",
+   "ex": "hopes to complete all quality testing by November",
+   "src": "P7-155"
+  },
+  {
+   "en": "effective + date",
+   "vi": "có hiệu lực từ ngày",
+   "ex": "Effective July 20",
+   "src": "P7-158"
+  },
+  {
+   "en": "be less likely to",
+   "vi": "ít có khả năng",
+   "ex": "less likely to crash",
+   "src": "P7-158"
+  },
+  {
+   "en": "compatible with",
+   "vi": "tương thích với",
+   "ex": "a format compatible with Curtain Call",
+   "src": "P7-158"
+  },
+  {
+   "en": "for assistance with",
+   "vi": "để được hỗ trợ về",
+   "ex": "For assistance with this process, please contact",
+   "src": "P7-158"
+  },
+  {
+   "en": "convert A to B",
+   "vi": "chuyển A sang B",
+   "ex": "convert their videos to a format",
+   "src": "P7-158"
+  },
+  {
+   "en": "prove to be",
+   "vi": "tỏ ra là",
+   "ex": "which we trust will prove to be more reliable",
+   "src": "P7-158"
+  },
+  {
+   "en": "up and running",
+   "vi": "đi vào hoạt động",
+   "ex": "getting a business up and running",
+   "src": "P7-161"
+  },
+  {
+   "en": "specialize in",
+   "vi": "chuyên về",
+   "ex": "specializes in native plants",
+   "src": "P7-161"
+  },
+  {
+   "en": "go back to",
+   "vi": "quay lại với",
+   "ex": "going back to my former job",
+   "src": "P7-161"
+  },
+  {
+   "en": "look at + địa điểm",
+   "vi": "xem xét (địa điểm)",
+   "ex": "I'm currently looking at Morganville",
+   "src": "P7-161"
+  },
+  {
+   "en": "beyond + khu vực",
+   "vi": "vượt ra ngoài",
+   "ex": "reach customers beyond the Greenwood area",
+   "src": "P7-161"
+  },
+  {
+   "en": "figure out",
+   "vi": "tìm ra",
+   "ex": "we finally figured it out",
+   "src": "P7-161"
+  },
+  {
+   "en": "together with",
+   "vi": "cùng với",
+   "ex": "Liz Ohtani, who, together with Sandra Rivera, owns",
+   "src": "P7-161"
+  },
+  {
+   "en": "be expected to",
+   "vi": "được kỳ vọng/phải làm",
+   "ex": "All employees are expected to follow the guidelines",
+   "src": "P7-165"
+  },
+  {
+   "en": "become aware of",
+   "vi": "nhận thấy",
+   "ex": "becomes aware of a breach",
+   "src": "P7-165"
+  },
+  {
+   "en": "a breach of",
+   "vi": "vi phạm",
+   "ex": "a breach of these protocols",
+   "src": "P7-165"
+  },
+  {
+   "en": "urge sb to + V",
+   "vi": "thúc giục ai làm gì",
+   "ex": "we urge any employee to contact a supervisor",
+   "src": "P7-165"
+  },
+  {
+   "en": "take sth seriously",
+   "vi": "coi trọng",
+   "ex": "Because we take safety seriously",
+   "src": "P7-165"
+  },
+  {
+   "en": "contact sb directly",
+   "vi": "liên hệ trực tiếp",
+   "ex": "contact the safety coordinator directly",
+   "src": "P7-165"
+  },
+  {
+   "en": "be trained in",
+   "vi": "được đào tạo về",
+   "ex": "employees who are trained in first aid",
+   "src": "P7-165"
+  },
+  {
+   "en": "be responsible for / oversee",
+   "vi": "chịu trách nhiệm/giám sát",
+   "ex": "oversees all tasks",
+   "src": "P7-168"
+  },
+  {
+   "en": "as needed",
+   "vi": "khi cần thiết",
+   "ex": "perform construction and maintenance work as needed",
+   "src": "P7-168"
+  },
+  {
+   "en": "work with sb to + V",
+   "vi": "phối hợp với ai để làm gì",
+   "ex": "works with division leaders to conduct evaluations",
+   "src": "P7-168"
+  },
+  {
+   "en": "inform sb of sth",
+   "vi": "báo cho ai việc gì",
+   "ex": "informs the division director of major personnel problems",
+   "src": "P7-168"
+  },
+  {
+   "en": "bring sth to sb's attention",
+   "vi": "đưa vấn đề đến sự chú ý của ai",
+   "ex": "brought to the attention of division leaders",
+   "src": "P7-168"
+  },
+  {
+   "en": "function as",
+   "vi": "đóng vai trò",
+   "ex": "who functions as a liaison",
+   "src": "P7-168"
+  },
+  {
+   "en": "related to",
+   "vi": "liên quan đến",
+   "ex": "tasks related to the construction",
+   "src": "P7-168"
+  },
+  {
+   "en": "in all instances",
+   "vi": "trong mọi trường hợp",
+   "ex": "in all instances",
+   "src": "P7-168"
+  },
+  {
+   "en": "have access to",
+   "vi": "có thể tiếp cận",
+   "ex": "crew will need to access that area",
+   "src": "P7-172"
+  },
+  {
+   "en": "be scheduled to",
+   "vi": "được lên lịch",
+   "ex": "I'm scheduled to work at Mr. Amadi's apartment",
+   "src": "P7-172"
+  },
+  {
+   "en": "wait until",
+   "vi": "đợi đến",
+   "ex": "can the ductwork wait until Monday",
+   "src": "P7-172"
+  },
+  {
+   "en": "come back to + V",
+   "vi": "quay lại để làm gì",
+   "ex": "when would you like me to come back to reinstall",
+   "src": "P7-172"
+  },
+  {
+   "en": "it should take about",
+   "vi": "dự kiến mất khoảng",
+   "ex": "it should take me about an hour",
+   "src": "P7-172"
+  },
+  {
+   "en": "You got it",
+   "vi": "Được thôi (đồng ý)",
+   "ex": "You got it, Marcus",
+   "src": "P7-172"
+  },
+  {
+   "en": "in-store pickup only",
+   "vi": "chỉ nhận tại cửa hàng",
+   "ex": "In-store pickup only",
+   "src": "P7-176"
+  },
+  {
+   "en": "out of stock until",
+   "vi": "hết hàng đến",
+   "ex": "Out of stock until July 26",
+   "src": "P7-176"
+  },
+  {
+   "en": "be dependent on",
+   "vi": "phụ thuộc vào",
+   "ex": "I am dependent on my equipment",
+   "src": "P7-176"
+  },
+  {
+   "en": "provide sb with sth",
+   "vi": "cung cấp cho ai",
+   "ex": "provide me with a full refund",
+   "src": "P7-176"
+  },
+  {
+   "en": "if I have to",
+   "vi": "nếu buộc phải",
+   "ex": "I can still pick it up if I have to",
+   "src": "P7-176"
+  },
+  {
+   "en": "ask that + S + V",
+   "vi": "yêu cầu rằng",
+   "ex": "I ask that you cancel my order",
+   "src": "P7-176"
+  },
+  {
+   "en": "advise sb on",
+   "vi": "cho ai biết về",
+   "ex": "Please advise me on the status of my order",
+   "src": "P7-176"
+  },
+  {
+   "en": "instead",
+   "vi": "thay vào đó",
+   "ex": "I will instead buy a Mr. Buddy",
+   "src": "P7-176"
+  },
+  {
+   "en": "vary from A to B",
+   "vi": "khác nhau giữa các",
+   "ex": "Guidelines vary from country to country",
+   "src": "P7-181"
+  },
+  {
+   "en": "match sb with",
+   "vi": "ghép ai với",
+   "ex": "we will match you with one of our team members",
+   "src": "P7-181"
+  },
+  {
+   "en": "based on",
+   "vi": "dựa trên",
+   "ex": "based on your needs",
+   "src": "P7-181"
+  },
+  {
+   "en": "at a cost to be negotiated",
+   "vi": "mức phí sẽ thương lượng",
+   "ex": "at a cost to be negotiated during the introductory session",
+   "src": "P7-181"
+  },
+  {
+   "en": "venture into",
+   "vi": "dấn thân vào",
+   "ex": "we want to venture into international trade",
+   "src": "P7-181"
+  },
+  {
+   "en": "in more detail",
+   "vi": "chi tiết hơn",
+   "ex": "discuss Isvarani Ltd.'s needs in more detail",
+   "src": "P7-181"
+  },
+  {
+   "en": "To Whom It May Concern",
+   "vi": "Kính gửi người có thẩm quyền",
+   "ex": "To Whom It May Concern",
+   "src": "P7-181"
+  },
+  {
+   "en": "at no expense to",
+   "vi": "miễn phí cho",
+   "ex": "provided at no expense to BASA holders",
+   "src": "P7-186"
+  },
+  {
+   "en": "except for",
+   "vi": "ngoại trừ",
+   "ex": "Except for the assistance with tax paperwork",
+   "src": "P7-186"
+  },
+  {
+   "en": "be waived",
+   "vi": "được miễn",
+   "ex": "the monthly cost is waived for the first six months",
+   "src": "P7-186"
+  },
+  {
+   "en": "be headquartered in",
+   "vi": "có trụ sở tại",
+   "ex": "headquartered in Kigali",
+   "src": "P7-186"
+  },
+  {
+   "en": "with offices in",
+   "vi": "có văn phòng tại",
+   "ex": "with offices in the countries of Tanzania",
+   "src": "P7-186"
+  },
+  {
+   "en": "be referenced in",
+   "vi": "được nhắc đến trong",
+   "ex": "the previous AFR issue referenced in the article",
+   "src": "P7-186"
+  },
+  {
+   "en": "at no charge",
+   "vi": "miễn phí",
+   "ex": "available to you at no charge",
+   "src": "P7-186"
+  },
+  {
+   "en": "look for sth",
+   "vi": "tìm kiếm",
+   "ex": "looking for the previous AFR issue",
+   "src": "P7-186"
+  },
+  {
+   "en": "transfer money from A to B",
+   "vi": "chuyển tiền",
+   "ex": "transfer money from one account to the other",
+   "src": "P7-186"
+  },
+  {
+   "en": "leave before + time",
+   "vi": "rời đi trước giờ",
+   "ex": "I need to leave before 7 A.M.",
+   "src": "P7-191"
+  },
+  {
+   "en": "travel on official company business",
+   "vi": "đi công tác",
+   "ex": "who travel on official company business",
+   "src": "P7-191"
+  },
+  {
+   "en": "within 30 days of",
+   "vi": "trong vòng 30 ngày kể từ",
+   "ex": "within 30 days of travel",
+   "src": "P7-191"
+  },
+  {
+   "en": "fill out a form",
+   "vi": "điền biểu mẫu",
+   "ex": "must fill out a Travel Expense Reimbursement Form",
+   "src": "P7-191"
+  },
+  {
+   "en": "be approved and signed by",
+   "vi": "được duyệt và ký bởi",
+   "ex": "approved and signed by the department manager",
+   "src": "P7-191"
+  },
+  {
+   "en": "total amount to be reimbursed",
+   "vi": "tổng số tiền được hoàn",
+   "ex": "Total amount to be reimbursed",
+   "src": "P7-191"
+  },
+  {
+   "en": "for over two decades",
+   "vi": "hơn hai thập kỷ",
+   "ex": "operated for over two decades",
+   "src": "P7-191"
+  },
+  {
+   "en": "run at a steady speed",
+   "vi": "chạy với tốc độ ổn định",
+   "ex": "does not run at a steady speed",
+   "src": "P7-196"
+  },
+  {
+   "en": "it may fail completely unless",
+   "vi": "có thể hỏng hẳn trừ khi",
+   "ex": "may fail completely unless it is looked at",
+   "src": "P7-196"
+  },
+  {
+   "en": "look at / inspect",
+   "vi": "xem xét, kiểm tra",
+   "ex": "it is looked at very soon",
+   "src": "P7-196"
+  },
+  {
+   "en": "because of downtime",
+   "vi": "vì thời gian ngừng máy",
+   "ex": "because of downtime during the service visit",
+   "src": "P7-196"
+  },
+  {
+   "en": "make up for",
+   "vi": "bù đắp cho",
+   "ex": "make up for the delay",
+   "src": "P7-196"
+  },
+  {
+   "en": "take the liberty of + V-ing",
+   "vi": "mạn phép làm gì",
+   "ex": "I took the liberty of copying Alex Nadiner",
+   "src": "P7-196"
+  },
+  {
+   "en": "be due",
+   "vi": "đến hạn",
+   "ex": "a shipment due to Altran Motors next week",
+   "src": "P7-196"
+  },
+  {
+   "en": "so that + S + V",
+   "vi": "để mà",
+   "ex": "so that personnel can be reassigned",
+   "src": "P7-196"
+  },
+  {
+   "en": "be advised of",
+   "vi": "được thông báo về",
+   "ex": "The line manager has been advised of this situation",
+   "src": "P7-196"
+  },
+  {
+   "en": "beyond capacity",
+   "vi": "quá tải",
+   "ex": "beyond capacity",
+   "src": "P7-196"
+  }
+ ],
+ "patterns": [
+  {
+   "en": "Prime advertising space is available.",
+   "vi": "Có chỗ quảng cáo vị trí đẹp.",
+   "use": "quảng cáo"
+  },
+  {
+   "en": "For rates and additional information, call us at [number].",
+   "vi": "Để biết giá và thông tin thêm, hãy gọi số...",
+   "use": "quảng cáo"
+  },
+  {
+   "en": "I would like to schedule a time to revisit your property.",
+   "vi": "Tôi muốn hẹn lịch quay lại xem.",
+   "use": "đề nghị cuộc hẹn"
+  },
+  {
+   "en": "It would be helpful if you could brainstorm some of your expectations.",
+   "vi": "Sẽ hữu ích nếu quý vị nghĩ trước các mong muốn.",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "Your ideas will help me give a more accurate estimate.",
+   "vi": "Ý tưởng của quý vị giúp tôi báo giá chính xác hơn.",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "Our knowledgeable staff are happy to arrange [activity].",
+   "vi": "Nhân viên am hiểu của chúng tôi sẵn lòng sắp xếp...",
+   "use": "quảng cáo"
+  },
+  {
+   "en": "Thanks for passing my name along.",
+   "vi": "Cảm ơn đã giới thiệu tên tôi.",
+   "use": "cảm ơn"
+  },
+  {
+   "en": "You should definitely apply.",
+   "vi": "Bạn chắc chắn nên nộp đơn.",
+   "use": "tuyển dụng"
+  },
+  {
+   "en": "Make sure your résumé is up to date.",
+   "vi": "Hãy chắc rằng CV của bạn được cập nhật.",
+   "use": "tuyển dụng"
+  },
+  {
+   "en": "I really appreciate it!",
+   "vi": "Tôi rất cảm kích!",
+   "use": "cảm ơn"
+  },
+  {
+   "en": "Do you think she would want to see a cover letter?",
+   "vi": "Bạn nghĩ cô ấy có muốn xem thư xin việc không?",
+   "use": "tuyển dụng"
+  },
+  {
+   "en": "[Company] has delayed the launch of its new product.",
+   "vi": "Công ty hoãn việc ra mắt sản phẩm mới.",
+   "use": "thông báo"
+  },
+  {
+   "en": "The delay was caused by a shortage of [component].",
+   "vi": "Sự chậm trễ do thiếu hụt...",
+   "use": "thông báo"
+  },
+  {
+   "en": "Effective [date], employees will no longer have access to [system].",
+   "vi": "Từ ngày..., nhân viên không còn quyền truy cập...",
+   "use": "thông báo nội bộ"
+  },
+  {
+   "en": "For assistance with this process, please contact [name].",
+   "vi": "Để được hỗ trợ, vui lòng liên hệ...",
+   "use": "thông báo nội bộ"
+  },
+  {
+   "en": "Employees who need to ... should install ...",
+   "vi": "Nhân viên nào cần... nên cài đặt...",
+   "use": "thông báo nội bộ"
+  },
+  {
+   "en": "We urge any employee who becomes aware of a breach to contact a supervisor.",
+   "vi": "Chúng tôi kêu gọi nhân viên phát hiện vi phạm báo cho cấp trên.",
+   "use": "thông báo an toàn"
+  },
+  {
+   "en": "Free training and certification are available twice yearly.",
+   "vi": "Đào tạo và cấp chứng nhận miễn phí hai lần mỗi năm.",
+   "use": "thông báo"
+  },
+  {
+   "en": "For more information about when trainings are held, please contact [name].",
+   "vi": "Để biết lịch đào tạo, xin liên hệ...",
+   "use": "thông báo"
+  },
+  {
+   "en": "The supervisor informs the director of major personnel problems.",
+   "vi": "Người giám sát báo cho giám đốc các vấn đề nhân sự lớn.",
+   "use": "mô tả công việc"
+  },
+  {
+   "en": "Key responsibilities include...",
+   "vi": "Trách nhiệm chính gồm...",
+   "use": "tuyển dụng"
+  },
+  {
+   "en": "Can you be at [place] at [time] tomorrow?",
+   "vi": "Bạn có thể có mặt tại... lúc... ngày mai không?",
+   "use": "điều phối lịch"
+  },
+  {
+   "en": "When would you like me to come back to reinstall it?",
+   "vi": "Khi nào anh muốn tôi quay lại lắp lại?",
+   "use": "điều phối lịch"
+  },
+  {
+   "en": "Can it wait until Monday?",
+   "vi": "Có thể đợi đến thứ Hai không?",
+   "use": "đề nghị đổi lịch"
+  },
+  {
+   "en": "I received a confirmation e-mail that my order would be delivered on [date].",
+   "vi": "Tôi nhận email xác nhận đơn sẽ được giao ngày...",
+   "use": "khiếu nại"
+  },
+  {
+   "en": "I have not yet received the product.",
+   "vi": "Tôi vẫn chưa nhận được sản phẩm.",
+   "use": "khiếu nại"
+  },
+  {
+   "en": "If it is not available by tomorrow, I ask that you cancel my order and provide a full refund.",
+   "vi": "Nếu chưa có vào ngày mai, xin hủy đơn và hoàn tiền đủ.",
+   "use": "khiếu nại"
+  },
+  {
+   "en": "Please contact me to discuss our needs in more detail.",
+   "vi": "Vui lòng liên hệ để bàn chi tiết nhu cầu của chúng tôi.",
+   "use": "yêu cầu tư vấn"
+  },
+  {
+   "en": "I am not sure that my form went through. I never got a confirmation e-mail.",
+   "vi": "Tôi không chắc biểu mẫu đã gửi được; chưa nhận email xác nhận.",
+   "use": "hỏi/khiếu nại"
+  },
+  {
+   "en": "We would like ongoing support in this endeavor.",
+   "vi": "Chúng tôi muốn được hỗ trợ liên tục.",
+   "use": "yêu cầu dịch vụ"
+  },
+  {
+   "en": "Once we assess your needs, we will match you with a team member.",
+   "vi": "Sau khi đánh giá nhu cầu, chúng tôi sẽ ghép với chuyên viên.",
+   "use": "quảng cáo dịch vụ"
+  },
+  {
+   "en": "We offer a single introductory session for $[amount] per hour.",
+   "vi": "Buổi giới thiệu đầu tiên giá... mỗi giờ.",
+   "use": "quảng cáo dịch vụ"
+  },
+  {
+   "en": "Thank you for being a valued customer for [N] years.",
+   "vi": "Cảm ơn quý khách đã gắn bó... năm.",
+   "use": "cảm ơn"
+  },
+  {
+   "en": "Contact our [Department] for details.",
+   "vi": "Liên hệ bộ phận... để biết chi tiết.",
+   "use": "thông báo"
+  },
+  {
+   "en": "The monthly fee is waived for the first six months.",
+   "vi": "Phí hàng tháng được miễn sáu tháng đầu.",
+   "use": "quảng cáo"
+  },
+  {
+   "en": "Please advise on how I can obtain that back issue.",
+   "vi": "Xin cho biết làm sao để có số báo cũ đó.",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "I wanted to inquire about breakfast times.",
+   "vi": "Tôi muốn hỏi về giờ ăn sáng.",
+   "use": "hỏi thông tin"
+  },
+  {
+   "en": "Will breakfast be available before then? If not, what do you recommend?",
+   "vi": "Bữa sáng có trước giờ đó không? Nếu không, anh/chị gợi ý gì?",
+   "use": "hỏi thông tin"
+  },
+  {
+   "en": "Employees must upload their receipts within 30 days of travel.",
+   "vi": "Nhân viên phải tải biên lai trong 30 ngày sau chuyến đi.",
+   "use": "quy định hoàn chi"
+  },
+  {
+   "en": "All forms must be approved and signed by the department manager.",
+   "vi": "Mọi biểu mẫu phải được trưởng bộ phận duyệt và ký.",
+   "use": "quy định"
+  },
+  {
+   "en": "The equipment is not working properly. Please send a technician as soon as possible.",
+   "vi": "Máy hoạt động không đúng; xin cử kỹ thuật viên sớm nhất.",
+   "use": "yêu cầu sửa chữa"
+  },
+  {
+   "en": "I have authorized [company] to send a technician.",
+   "vi": "Tôi đã cho phép... cử kỹ thuật viên.",
+   "use": "thông báo/phản hồi"
+  },
+  {
+   "en": "I took the liberty of copying [name].",
+   "vi": "Tôi mạn phép cc cho...",
+   "use": "email nội bộ"
+  },
+  {
+   "en": "The line manager has been advised of this situation.",
+   "vi": "Quản lý dây chuyền đã được thông báo.",
+   "use": "báo cáo"
+  }
+ ]
+}

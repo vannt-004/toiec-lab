@@ -1,0 +1,2457 @@
+{
+ "test": 7,
+ "vocab": [
+  {
+   "w": "dumbbell",
+   "pos": "n",
+   "vi": "tạ tay",
+   "ex": "Dumbbells, also known as free weights, are useful for keeping fit at home.",
+   "src": "Q105"
+  },
+  {
+   "w": "keep fit",
+   "pos": "phr",
+   "vi": "giữ dáng, rèn luyện sức khỏe",
+   "ex": "useful for keeping fit at home",
+   "src": "Q105"
+  },
+  {
+   "w": "useful",
+   "pos": "adj",
+   "vi": "hữu ích",
+   "ex": "Dumbbells are useful for keeping fit at home.",
+   "src": "Q105",
+   "fam": "use (v/n) – user (n) – usage (n) – useful (adj) – useless (adj)"
+  },
+  {
+   "w": "free weights",
+   "pos": "n",
+   "vi": "tạ rời (dụng cụ tập)",
+   "ex": "Dumbbells, also known as free weights",
+   "src": "Q105"
+  },
+  {
+   "w": "scheduled",
+   "pos": "adj",
+   "vi": "theo lịch, đã định",
+   "ex": "The scheduled completion date was September 4.",
+   "src": "Q106",
+   "fam": "schedule (n/v) – scheduled (adj) – unscheduled (adj)"
+  },
+  {
+   "w": "completion",
+   "pos": "n",
+   "vi": "sự hoàn thành",
+   "ex": "The scheduled completion date was September 4.",
+   "src": "Q106",
+   "fam": "complete (v/adj) – completion (n) – completely (adv)"
+  },
+  {
+   "w": "actually",
+   "pos": "adv",
+   "vi": "thực ra, thực tế là",
+   "ex": "the job was actually finished two weeks ahead of schedule",
+   "src": "Q106",
+   "fam": "actual (adj) – actually (adv)"
+  },
+  {
+   "w": "additionally",
+   "pos": "adv",
+   "vi": "ngoài ra",
+   "ex": "Additionally, parking is free for guests.",
+   "src": "Q106 (đáp án sai)",
+   "fam": "add (v) – addition (n) – additional (adj) – additionally (adv)"
+  },
+  {
+   "w": "rarely",
+   "pos": "adv",
+   "vi": "hiếm khi",
+   "ex": "Mr. Ozawa rarely drives to work.",
+   "src": "Q106 (đáp án sai)",
+   "fam": "rare (adj) – rarely (adv)"
+  },
+  {
+   "w": "extremely",
+   "pos": "adv",
+   "vi": "cực kỳ",
+   "ex": "The job was extremely difficult.",
+   "src": "Q106 (đáp án sai)",
+   "fam": "extreme (adj) – extremely (adv)"
+  },
+  {
+   "w": "newsletter",
+   "pos": "n",
+   "vi": "bản tin định kỳ",
+   "ex": "subscribe to our monthly newsletter",
+   "src": "Q107"
+  },
+  {
+   "w": "link",
+   "pos": "n",
+   "vi": "đường liên kết",
+   "ex": "Please click on the link below.",
+   "src": "Q107",
+   "fam": "link (n/v) – linkage (n)"
+  },
+  {
+   "w": "candidate",
+   "pos": "n",
+   "vi": "ứng viên",
+   "ex": "Candidates for the entry-level marketing position need a basic understanding.",
+   "src": "Q108",
+   "fam": "candidacy (n)"
+  },
+  {
+   "w": "basic",
+   "pos": "adj",
+   "vi": "cơ bản",
+   "ex": "a basic understanding of consumer behavior",
+   "src": "Q108",
+   "fam": "base (n/v) – basic (adj) – basically (adv)"
+  },
+  {
+   "w": "considerate",
+   "pos": "adj",
+   "vi": "chu đáo, ân cần",
+   "ex": "a considerate colleague",
+   "src": "Q108 (đáp án sai)",
+   "fam": "consider (v) – consideration (n) – considerate (adj) – considerable (adj)"
+  },
+  {
+   "w": "understanding",
+   "pos": "n",
+   "vi": "sự hiểu biết",
+   "ex": "a basic understanding of consumer behavior",
+   "src": "Q108",
+   "fam": "understand (v) – understanding (n/adj) – understandable (adj)"
+  },
+  {
+   "w": "respond",
+   "pos": "v",
+   "vi": "phản hồi, đáp lại",
+   "ex": "Ms. Persson was able to respond directly to government leaders.",
+   "src": "Q109",
+   "fam": "respond (v) – response (n) – responsive (adj) – responsively (adv)"
+  },
+  {
+   "w": "directly",
+   "pos": "adv",
+   "vi": "một cách trực tiếp",
+   "ex": "respond directly to government leaders",
+   "src": "Q109",
+   "fam": "direct (adj/v) – direction (n) – director (n) – directly (adv)"
+  },
+  {
+   "w": "concern",
+   "pos": "n",
+   "vi": "mối quan tâm, lo ngại",
+   "ex": "their concerns regarding the funding plan",
+   "src": "Q109",
+   "fam": "concern (n/v) – concerned (adj) – concerning (prep)"
+  },
+  {
+   "w": "soloist",
+   "pos": "n",
+   "vi": "nghệ sĩ độc tấu",
+   "ex": "the featured soloist in tonight's performance",
+   "src": "Q110"
+  },
+  {
+   "w": "performance",
+   "pos": "n",
+   "vi": "buổi biểu diễn; hiệu suất",
+   "ex": "tonight's performance",
+   "src": "Q110",
+   "fam": "perform (v) – performance (n) – performer (n)"
+  },
+  {
+   "w": "violin",
+   "pos": "n",
+   "vi": "đàn vĩ cầm",
+   "ex": "began taking violin lessons at the age of five",
+   "src": "Q110"
+  },
+  {
+   "w": "management position",
+   "pos": "n",
+   "vi": "vị trí quản lý",
+   "ex": "candidates for the management position",
+   "src": "Q111"
+  },
+  {
+   "w": "choose",
+   "pos": "v",
+   "vi": "chọn",
+   "ex": "the hiring committee must choose only one",
+   "src": "Q111",
+   "fam": "choose (v) – choice (n) – chosen (adj)"
+  },
+  {
+   "w": "unique",
+   "pos": "adj",
+   "vi": "độc đáo",
+   "ex": "GT International Foods sells unique products.",
+   "src": "Q112",
+   "fam": "unique (adj) – uniquely (adv) – uniqueness (n)"
+  },
+  {
+   "w": "instead",
+   "pos": "adv",
+   "vi": "thay vào đó",
+   "ex": "He took the train instead.",
+   "src": "Q112 (đáp án sai)"
+  },
+  {
+   "w": "likewise",
+   "pos": "adv",
+   "vi": "tương tự như vậy",
+   "ex": "Likewise, the second floor is closed.",
+   "src": "Q112 (đáp án sai)"
+  },
+  {
+   "w": "aside",
+   "pos": "adv",
+   "vi": "sang một bên",
+   "ex": "Set the documents aside.",
+   "src": "Q112 (đáp án sai)"
+  },
+  {
+   "w": "main office",
+   "pos": "n",
+   "vi": "văn phòng chính",
+   "ex": "Contact the hotel's main office.",
+   "src": "Q113"
+  },
+  {
+   "w": "moreover",
+   "pos": "adv",
+   "vi": "hơn nữa",
+   "ex": "Moreover, the fee includes meals.",
+   "src": "Q113 (đáp án sai)"
+  },
+  {
+   "w": "besides",
+   "pos": "prep",
+   "vi": "ngoài ra, bên cạnh",
+   "ex": "Besides the main hall, there are two meeting rooms.",
+   "src": "Q113 (đáp án sai)"
+  },
+  {
+   "w": "daily",
+   "pos": "adj",
+   "vi": "hằng ngày",
+   "ex": "daily linen service",
+   "src": "Q113",
+   "fam": "daily (adj/adv) – day (n)"
+  },
+  {
+   "w": "wish to",
+   "pos": "phr",
+   "vi": "muốn (trang trọng)",
+   "ex": "if you wish to receive daily linen service",
+   "src": "Q113"
+  },
+  {
+   "w": "organize",
+   "pos": "v",
+   "vi": "tổ chức, sắp xếp",
+   "ex": "The team will organize the annual conference.",
+   "src": "Q114 (đáp án sai)",
+   "fam": "organize (v) – organization (n) – organizer (n) – organized (adj)"
+  },
+  {
+   "w": "identify",
+   "pos": "v",
+   "vi": "nhận diện, xác định",
+   "ex": "Please identify the cause of the error.",
+   "src": "Q114 (đáp án sai)",
+   "fam": "identify (v) – identification (n) – identity (n)"
+  },
+  {
+   "w": "policy",
+   "pos": "n",
+   "vi": "chính sách",
+   "ex": "the company's tuition-reimbursement policy",
+   "src": "Q114"
+  },
+  {
+   "w": "class",
+   "pos": "n",
+   "vi": "lớp học",
+   "ex": "before enrolling in any classes",
+   "src": "Q114"
+  },
+  {
+   "w": "officials",
+   "pos": "n",
+   "vi": "quan chức, cán bộ",
+   "ex": "being evaluated by officials at Corlan Tech",
+   "src": "Q115",
+   "fam": "official (n/adj) – officially (adv)"
+  },
+  {
+   "w": "actively",
+   "pos": "adv",
+   "vi": "một cách tích cực, chủ động",
+   "ex": "actively being evaluated",
+   "src": "Q115",
+   "fam": "act (v) – action (n) – active (adj) – activate (v) – activity (n) – actively (adv)"
+  },
+  {
+   "w": "activate",
+   "pos": "v",
+   "vi": "kích hoạt",
+   "ex": "Activate your account online.",
+   "src": "Q115 (đáp án sai)"
+  },
+  {
+   "w": "receptive",
+   "pos": "adj",
+   "vi": "dễ tiếp thu, cởi mở",
+   "ex": "The board was receptive to the proposal.",
+   "src": "Q116 (đáp án sai)",
+   "fam": "receive (v) – reception (n) – receptive (adj)"
+  },
+  {
+   "w": "fortunate",
+   "pos": "adj",
+   "vi": "may mắn",
+   "ex": "We are fortunate to have such a talented team.",
+   "src": "Q116 (đáp án sai)",
+   "fam": "fortune (n) – fortunate (adj) – fortunately (adv)"
+  },
+  {
+   "w": "traditional",
+   "pos": "adj",
+   "vi": "truyền thống",
+   "ex": "a traditional recipe",
+   "src": "Q116 (đáp án sai)",
+   "fam": "tradition (n) – traditional (adj) – traditionally (adv)"
+  },
+  {
+   "w": "option",
+   "pos": "n",
+   "vi": "lựa chọn",
+   "ex": "Another convenient option for getting to the airport",
+   "src": "Q116",
+   "fam": "opt (v) – option (n) – optional (adj)"
+  },
+  {
+   "w": "subway station",
+   "pos": "n",
+   "vi": "ga tàu điện ngầm",
+   "ex": "once the subway station at the international terminal is completed",
+   "src": "Q116"
+  },
+  {
+   "w": "international terminal",
+   "pos": "n",
+   "vi": "nhà ga quốc tế",
+   "ex": "the subway station at the international terminal",
+   "src": "Q116"
+  },
+  {
+   "w": "forecast",
+   "pos": "n",
+   "vi": "dự báo",
+   "ex": "Given the forecast for rain on Saturday",
+   "src": "Q117",
+   "fam": "forecast (n/v)"
+  },
+  {
+   "w": "ceremony",
+   "pos": "n",
+   "vi": "buổi lễ",
+   "ex": "the ceremony will be held indoors",
+   "src": "Q117"
+  },
+  {
+   "w": "indoors",
+   "pos": "adv",
+   "vi": "trong nhà",
+   "ex": "The ceremony will be held indoors.",
+   "src": "Q117",
+   "fam": "indoor (adj) – indoors (adv)"
+  },
+  {
+   "w": "gallery",
+   "pos": "n",
+   "vi": "phòng trưng bày",
+   "ex": "at the Raheen Gallery",
+   "src": "Q117"
+  },
+  {
+   "w": "warehouse",
+   "pos": "n",
+   "vi": "nhà kho",
+   "ex": "stacked behind the old warehouse",
+   "src": "Q118"
+  },
+  {
+   "w": "request",
+   "pos": "v",
+   "vi": "yêu cầu",
+   "ex": "As Mr. Rzayev requested",
+   "src": "Q118",
+   "fam": "request (n/v)"
+  },
+  {
+   "w": "extra",
+   "pos": "adj",
+   "vi": "thêm, dư",
+   "ex": "the extra wood pallets",
+   "src": "Q118"
+  },
+  {
+   "w": "across",
+   "pos": "prep",
+   "vi": "băng qua, bên kia",
+   "ex": "The bank is across the street.",
+   "src": "Q118 (đáp án sai)"
+  },
+  {
+   "w": "professor",
+   "pos": "n",
+   "vi": "giáo sư",
+   "ex": "Professor McNamara has published books",
+   "src": "Q119"
+  },
+  {
+   "w": "publish",
+   "pos": "v",
+   "vi": "xuất bản",
+   "ex": "Professor McNamara has published books on a range of topics.",
+   "src": "Q119",
+   "fam": "publish (v) – publication (n) – publisher (n)"
+  },
+  {
+   "w": "diversion",
+   "pos": "n",
+   "vi": "sự chuyển hướng; trò giải trí",
+   "ex": "Traffic diversions are in place.",
+   "src": "Q119 (đáp án sai)",
+   "fam": "divert (v) – diversion (n)"
+  },
+  {
+   "w": "diversify",
+   "pos": "v",
+   "vi": "đa dạng hóa",
+   "ex": "The firm plans to diversify its product line.",
+   "src": "Q119 (đáp án sai)",
+   "fam": "diverse (adj) – diversity (n) – diversify (v) – diversely (adv)"
+  },
+  {
+   "w": "consent",
+   "pos": "n",
+   "vi": "sự đồng ý",
+   "ex": "with the written consent of the owner",
+   "src": "Q120 (đáp án sai)",
+   "fam": "consent (n/v)"
+  },
+  {
+   "w": "complex",
+   "pos": "n",
+   "vi": "khu liên hợp; (adj) phức tạp",
+   "ex": "a large office complex",
+   "src": "Q120 (đáp án sai)",
+   "fam": "complex (n/adj) – complexity (n)"
+  },
+  {
+   "w": "clearly defined",
+   "pos": "adj",
+   "vi": "được xác định rõ ràng",
+   "ex": "clearly defined milestones",
+   "src": "Q120"
+  },
+  {
+   "w": "fail",
+   "pos": "v",
+   "vi": "thất bại",
+   "ex": "the software development project failed",
+   "src": "Q120",
+   "fam": "fail (v) – failure (n)"
+  },
+  {
+   "w": "software",
+   "pos": "n",
+   "vi": "phần mềm",
+   "ex": "the software development project",
+   "src": "Q120"
+  },
+  {
+   "w": "personify",
+   "pos": "v",
+   "vi": "nhân cách hóa, hiện thân",
+   "ex": "He personifies the spirit of the company.",
+   "src": "Q121 (đáp án sai)",
+   "fam": "person (n) – personal (adj) – personable (adj) – personify (v)"
+  },
+  {
+   "w": "security officer",
+   "pos": "n",
+   "vi": "nhân viên bảo vệ",
+   "ex": "The security officer at the front gate",
+   "src": "Q122"
+  },
+  {
+   "w": "front gate",
+   "pos": "n",
+   "vi": "cổng chính",
+   "ex": "The security officer at the front gate",
+   "src": "Q122"
+  },
+  {
+   "w": "delivery driver",
+   "pos": "n",
+   "vi": "tài xế giao hàng",
+   "ex": "instruct delivery drivers",
+   "src": "Q122"
+  },
+  {
+   "w": "invite",
+   "pos": "v",
+   "vi": "mời",
+   "ex": "We invite all staff to the reception.",
+   "src": "Q122 (đáp án sai)",
+   "fam": "invite (v) – invitation (n)"
+  },
+  {
+   "w": "present",
+   "pos": "v",
+   "vi": "trình bày, trao",
+   "ex": "She will present the award.",
+   "src": "Q122 (đáp án sai)",
+   "fam": "present (v/adj/n) – presentation (n) – presenter (n)"
+  },
+  {
+   "w": "provide",
+   "pos": "v",
+   "vi": "cung cấp",
+   "ex": "provide drivers with a map",
+   "src": "Q122 (đáp án sai)",
+   "fam": "provide (v) – provider (n) – provision (n)"
+  },
+  {
+   "w": "available",
+   "pos": "adj",
+   "vi": "còn, có sẵn",
+   "ex": "some tickets to the concert are still available",
+   "src": "Q123",
+   "fam": "avail (v) – availability (n) – available (adj)"
+  },
+  {
+   "w": "except",
+   "pos": "prep",
+   "vi": "ngoại trừ",
+   "ex": "Open daily except Sunday.",
+   "src": "Q123 (đáp án sai)",
+   "fam": "except (prep) – exception (n) – exceptional (adj)"
+  },
+  {
+   "w": "notice",
+   "pos": "v/n",
+   "vi": "chú ý; thông báo",
+   "ex": "Please notice the new sign.",
+   "src": "Q123 (đáp án sai)"
+  },
+  {
+   "w": "best seats",
+   "pos": "n",
+   "vi": "chỗ ngồi tốt nhất",
+   "ex": "all the best seats have already been taken",
+   "src": "Q123"
+  },
+  {
+   "w": "parking area",
+   "pos": "n",
+   "vi": "khu đỗ xe",
+   "ex": "park in the designated parking area",
+   "src": "Q124"
+  },
+  {
+   "w": "vehicle",
+   "pos": "n",
+   "vi": "phương tiện, xe",
+   "ex": "risk having their vehicle towed",
+   "src": "Q124"
+  },
+  {
+   "w": "visitor",
+   "pos": "n",
+   "vi": "khách tham quan",
+   "ex": "Visitors must park in the designated area.",
+   "src": "Q124",
+   "fam": "visit (v/n) – visitor (n)"
+  },
+  {
+   "w": "chemistry lab",
+   "pos": "n",
+   "vi": "phòng thí nghiệm hóa",
+   "ex": "train her to work in the chemistry lab",
+   "src": "Q125"
+  },
+  {
+   "w": "train",
+   "pos": "v",
+   "vi": "đào tạo",
+   "ex": "the intention was to train her",
+   "src": "Q125",
+   "fam": "train (v) – trainer (n) – trainee (n) – training (n)"
+  },
+  {
+   "w": "intend",
+   "pos": "v",
+   "vi": "dự định",
+   "ex": "We intend to open a second branch.",
+   "src": "Q125 (đáp án sai)",
+   "fam": "intend (v) – intention (n) – intended (adj) – intentional (adj) – intentionally (adv)"
+  },
+  {
+   "w": "intentional",
+   "pos": "adj",
+   "vi": "có chủ ý",
+   "ex": "The delay was not intentional.",
+   "src": "Q125 (đáp án sai)"
+  },
+  {
+   "w": "effect",
+   "pos": "n",
+   "vi": "tác động, ảnh hưởng",
+   "ex": "A favorable effect of increased tourism",
+   "src": "Q126",
+   "fam": "effect (n) – effective (adj) – effectively (adv)"
+  },
+  {
+   "w": "tourism",
+   "pos": "n",
+   "vi": "ngành du lịch",
+   "ex": "increased tourism in our city",
+   "src": "Q126",
+   "fam": "tour (n/v) – tourist (n) – tourism (n)"
+  },
+  {
+   "w": "rapid",
+   "pos": "adj",
+   "vi": "nhanh chóng",
+   "ex": "rapid growth in the number of hospitality-related jobs",
+   "src": "Q126",
+   "fam": "rapid (adj) – rapidly (adv)"
+  },
+  {
+   "w": "growth",
+   "pos": "n",
+   "vi": "sự tăng trưởng",
+   "ex": "rapid growth in the number of jobs",
+   "src": "Q126",
+   "fam": "grow (v) – growth (n)"
+  },
+  {
+   "w": "tentative",
+   "pos": "adj",
+   "vi": "tạm thời, chưa chắc chắn",
+   "ex": "a tentative schedule",
+   "src": "Q126 (đáp án sai)",
+   "fam": "tentatively (adv)"
+  },
+  {
+   "w": "negotiable",
+   "pos": "adj",
+   "vi": "có thể thương lượng",
+   "ex": "The salary is negotiable.",
+   "src": "Q126 (đáp án sai)",
+   "fam": "negotiate (v) – negotiation (n) – negotiable (adj)"
+  },
+  {
+   "w": "perceptive",
+   "pos": "adj",
+   "vi": "sâu sắc, nhạy bén",
+   "ex": "a perceptive analysis",
+   "src": "Q126 (đáp án sai)",
+   "fam": "perceive (v) – perception (n) – perceptive (adj)"
+  },
+  {
+   "w": "edit",
+   "pos": "v",
+   "vi": "chỉnh sửa",
+   "ex": "whenever a manager edits their time sheet",
+   "src": "Q127",
+   "fam": "edit (v) – editor (n) – edition (n)"
+  },
+  {
+   "w": "now that",
+   "pos": "conj",
+   "vi": "vì giờ đây",
+   "ex": "Now that the road is open, deliveries are faster.",
+   "src": "Q127 (đáp án sai)"
+  },
+  {
+   "w": "or else",
+   "pos": "phr",
+   "vi": "nếu không thì",
+   "ex": "Pay on time, or else a late fee applies.",
+   "src": "Q127 (đáp án sai)"
+  },
+  {
+   "w": "despite",
+   "pos": "prep",
+   "vi": "mặc dù",
+   "ex": "Despite the rain, the event went ahead.",
+   "src": "Q127 (đáp án sai)"
+  },
+  {
+   "w": "order",
+   "pos": "n",
+   "vi": "thứ tự; đơn hàng",
+   "ex": "The order of the speakers has been changed.",
+   "src": "Q128"
+  },
+  {
+   "w": "speaker",
+   "pos": "n",
+   "vi": "diễn giả",
+   "ex": "The order of the speakers has been changed.",
+   "src": "Q128"
+  },
+  {
+   "w": "arrive late",
+   "pos": "phr",
+   "vi": "đến muộn",
+   "ex": "in case Mr. Chen arrives late",
+   "src": "Q128"
+  },
+  {
+   "w": "as of",
+   "pos": "prep",
+   "vi": "tính đến, từ (ngày)",
+   "ex": "as of March 1",
+   "src": "Q128 (đáp án sai)"
+  },
+  {
+   "w": "fuel container",
+   "pos": "n",
+   "vi": "bình nhiên liệu",
+   "ex": "the fuel container can hold up to ten liters",
+   "src": "Q129"
+  },
+  {
+   "w": "recommend",
+   "pos": "v",
+   "vi": "khuyến nghị",
+   "ex": "the manufacturer recommends putting in only nine",
+   "src": "Q129",
+   "fam": "recommend (v) – recommendation (n)"
+  },
+  {
+   "w": "potential",
+   "pos": "adj/n",
+   "vi": "tiềm năng",
+   "ex": "potential customers",
+   "src": "Q129 (đáp án sai)",
+   "fam": "potential (adj/n) – potentially (adv)"
+  },
+  {
+   "w": "greatness",
+   "pos": "n",
+   "vi": "sự vĩ đại",
+   "ex": "the greatness of the design",
+   "src": "Q129 (đáp án sai)"
+  },
+  {
+   "w": "collection",
+   "pos": "n",
+   "vi": "bộ sưu tập",
+   "ex": "our collection of board games",
+   "src": "Q129 (đáp án sai)",
+   "fam": "collect (v) – collection (n) – collector (n)"
+  },
+  {
+   "w": "live music",
+   "pos": "n",
+   "vi": "nhạc sống",
+   "ex": "weekly live music events",
+   "src": "Q130"
+  },
+  {
+   "w": "fancy",
+   "pos": "v",
+   "vi": "thích, muốn",
+   "ex": "Do you fancy playing games with your mates?",
+   "src": "P6-131"
+  },
+  {
+   "w": "mate",
+   "pos": "n",
+   "vi": "bạn bè (Anh)",
+   "ex": "playing games with your mates",
+   "src": "P6-131"
+  },
+  {
+   "w": "savour",
+   "pos": "v",
+   "vi": "thưởng thức",
+   "ex": "you can savour our freshly brewed tea",
+   "src": "P6-131",
+   "fam": "savor (Mỹ)"
+  },
+  {
+   "w": "freshly brewed",
+   "pos": "adj",
+   "vi": "mới pha",
+   "ex": "freshly brewed tea, coffee",
+   "src": "P6-133"
+  },
+  {
+   "w": "pastry",
+   "pos": "n",
+   "vi": "bánh ngọt",
+   "ex": "our mouthwatering pastries",
+   "src": "P6-133"
+  },
+  {
+   "w": "socialise",
+   "pos": "v",
+   "vi": "giao lưu",
+   "ex": "a great place to relax and socialise",
+   "src": "P6-134",
+   "fam": "social (adj) – socialise (v) – society (n)"
+  },
+  {
+   "w": "laughter",
+   "pos": "n",
+   "vi": "tiếng cười",
+   "ex": "fun and laughter",
+   "src": "P6-131"
+  },
+  {
+   "w": "trivia",
+   "pos": "n",
+   "vi": "câu đố kiến thức",
+   "ex": "trivia games",
+   "src": "P6-131"
+  },
+  {
+   "w": "board game",
+   "pos": "n",
+   "vi": "trò chơi cờ bàn",
+   "ex": "our collection of board games",
+   "src": "P6-132"
+  },
+  {
+   "w": "ring",
+   "pos": "v",
+   "vi": "gọi điện (Anh)",
+   "ex": "by ringing 01555-672212",
+   "src": "P6-131"
+  },
+  {
+   "w": "openings",
+   "pos": "n",
+   "vi": "vị trí còn trống",
+   "ex": "several openings for servers",
+   "src": "P6-132 (đáp án sai)"
+  },
+  {
+   "w": "vote",
+   "pos": "v",
+   "vi": "bỏ phiếu",
+   "ex": "Vote for your favorite comedian.",
+   "src": "P6-132 (đáp án sai)"
+  },
+  {
+   "w": "contract",
+   "pos": "n",
+   "vi": "hợp đồng",
+   "ex": "If you wish to renew your contract",
+   "src": "P6-135"
+  },
+  {
+   "w": "license",
+   "pos": "n",
+   "vi": "giấy phép",
+   "ex": "a driver's license",
+   "src": "P6-135 (đáp án sai)"
+  },
+  {
+   "w": "subscription",
+   "pos": "n",
+   "vi": "gói đăng ký",
+   "ex": "a monthly subscription",
+   "src": "P6-135 (đáp án sai)",
+   "fam": "subscribe (v) – subscription (n) – subscriber (n)"
+  },
+  {
+   "w": "membership",
+   "pos": "n",
+   "vi": "tư cách thành viên",
+   "ex": "a gym membership",
+   "src": "P6-135 (đáp án sai)",
+   "fam": "member (n) – membership (n)"
+  },
+  {
+   "w": "assume",
+   "pos": "v",
+   "vi": "cho rằng, giả định",
+   "ex": "I will assume that you do not wish to continue living here",
+   "src": "P6-136",
+   "fam": "assume (v) – assumption (n)"
+  },
+  {
+   "w": "continue",
+   "pos": "v",
+   "vi": "tiếp tục",
+   "ex": "do not wish to continue living",
+   "src": "P6-136",
+   "fam": "continue (v) – continuation (n) – continual (adj)"
+  },
+  {
+   "w": "property",
+   "pos": "n",
+   "vi": "bất động sản",
+   "ex": "the 22 Fister Road property",
+   "src": "P6-136"
+  },
+  {
+   "w": "vacate",
+   "pos": "v",
+   "vi": "dọn đi, rời khỏi",
+   "ex": "it will be necessary to vacate by March 31",
+   "src": "P6-137"
+  },
+  {
+   "w": "in any event",
+   "pos": "phr",
+   "vi": "dù thế nào đi nữa",
+   "ex": "In any event, call us.",
+   "src": "P6-137 (đáp án sai)"
+  },
+  {
+   "w": "as expected",
+   "pos": "phr",
+   "vi": "như dự kiến",
+   "ex": "As expected, sales rose.",
+   "src": "P6-137 (đáp án sai)"
+  },
+  {
+   "w": "in that case",
+   "pos": "phr",
+   "vi": "trong trường hợp đó",
+   "ex": "In that case, it will be necessary to vacate by March 31.",
+   "src": "P6-137"
+  },
+  {
+   "w": "for instance",
+   "pos": "phr",
+   "vi": "ví dụ",
+   "ex": "For instance, you can choose a larger unit.",
+   "src": "P6-137 (đáp án sai)"
+  },
+  {
+   "w": "occupy",
+   "pos": "v",
+   "vi": "chiếm giữ, ở",
+   "ex": "You have occupied the current property for nearly two years.",
+   "src": "P6-138 (đáp án sai)",
+   "fam": "occupy (v) – occupant (n) – occupancy (n)"
+  },
+  {
+   "w": "realty",
+   "pos": "n",
+   "vi": "bất động sản (kinh doanh)",
+   "ex": "Kanarak Realty",
+   "src": "P6-138"
+  },
+  {
+   "w": "apartment",
+   "pos": "n",
+   "vi": "căn hộ",
+   "ex": "an apartment larger or smaller than your current one",
+   "src": "P6-138"
+  },
+  {
+   "w": "investment",
+   "pos": "n",
+   "vi": "khoản đầu tư",
+   "ex": "investment options",
+   "src": "P6-139 (đáp án sai)",
+   "fam": "invest (v) – investment (n) – investor (n)"
+  },
+  {
+   "w": "entertainment",
+   "pos": "n",
+   "vi": "giải trí",
+   "ex": "entertainment options",
+   "src": "P6-139 (đáp án sai)"
+  },
+  {
+   "w": "dining",
+   "pos": "n",
+   "vi": "việc ăn uống",
+   "ex": "dining options",
+   "src": "P6-139 (đáp án sai)"
+  },
+  {
+   "w": "peninsula",
+   "pos": "n",
+   "vi": "bán đảo",
+   "ex": "The Devegas Peninsula",
+   "src": "P6-139"
+  },
+  {
+   "w": "wide range of",
+   "pos": "phr",
+   "vi": "nhiều loại",
+   "ex": "a wide range of accommodation options",
+   "src": "P6-139"
+  },
+  {
+   "w": "luxury",
+   "pos": "adj",
+   "vi": "sang trọng",
+   "ex": "More than twenty luxury hotels",
+   "src": "P6-140"
+  },
+  {
+   "w": "campsite",
+   "pos": "n",
+   "vi": "khu cắm trại",
+   "ex": "Several inexpensive campsites",
+   "src": "P6-142"
+  },
+  {
+   "w": "youth hostel",
+   "pos": "n",
+   "vi": "nhà nghỉ thanh niên",
+   "ex": "youth hostels are available",
+   "src": "P6-142"
+  },
+  {
+   "w": "throughout",
+   "pos": "prep",
+   "vi": "khắp, suốt",
+   "ex": "open throughout the year",
+   "src": "P6-141"
+  },
+  {
+   "w": "after all",
+   "pos": "phr",
+   "vi": "rốt cuộc",
+   "ex": "After all, it is free.",
+   "src": "P6-141 (đáp án sai)"
+  },
+  {
+   "w": "nevertheless",
+   "pos": "adv",
+   "vi": "tuy nhiên",
+   "ex": "Nevertheless, most are open all year.",
+   "src": "P6-141 (đáp án sai)"
+  },
+  {
+   "w": "flock",
+   "pos": "v",
+   "vi": "đổ xô, kéo đến",
+   "ex": "Tourists flock to the peninsula.",
+   "src": "P6-142 (đáp án sai)"
+  },
+  {
+   "w": "on a budget",
+   "pos": "phr",
+   "vi": "tiết kiệm, ngân sách hạn chế",
+   "ex": "Travelers on a budget also have options.",
+   "src": "P6-142"
+  },
+  {
+   "w": "brochure",
+   "pos": "n",
+   "vi": "tờ rơi, sách giới thiệu",
+   "ex": "see the back cover of this brochure",
+   "src": "P6-139"
+  },
+  {
+   "w": "listing",
+   "pos": "n",
+   "vi": "danh sách",
+   "ex": "a detailed listing of vacation properties",
+   "src": "P6-142"
+  },
+  {
+   "w": "party",
+   "pos": "n",
+   "vi": "bên (trong hợp đồng)",
+   "ex": "Once all parties have signed",
+   "src": "P6-143"
+  },
+  {
+   "w": "notify",
+   "pos": "v",
+   "vi": "thông báo cho",
+   "ex": "you will be notified by e-mail",
+   "src": "P6-143",
+   "fam": "notify (v) – notification (n)"
+  },
+  {
+   "w": "alert",
+   "pos": "n",
+   "vi": "cảnh báo, thông báo",
+   "ex": "the sender will also receive an alert",
+   "src": "P6-143"
+  },
+  {
+   "w": "sender",
+   "pos": "n",
+   "vi": "người gửi",
+   "ex": "the sender will receive an alert",
+   "src": "P6-143"
+  },
+  {
+   "w": "electronically",
+   "pos": "adv",
+   "vi": "bằng điện tử",
+   "ex": "documents you have signed electronically",
+   "src": "P6-144",
+   "fam": "electronic (adj) – electronically (adv)"
+  },
+  {
+   "w": "profile",
+   "pos": "n",
+   "vi": "hồ sơ cá nhân",
+   "ex": "saved in your profile",
+   "src": "P6-144"
+  },
+  {
+   "w": "upon",
+   "pos": "prep",
+   "vi": "ngay khi",
+   "ex": "Upon completion, the contract will be saved",
+   "src": "P6-144"
+  },
+  {
+   "w": "customer support",
+   "pos": "n",
+   "vi": "hỗ trợ khách hàng",
+   "ex": "contact our customer support center",
+   "src": "P6-146"
+  },
+  {
+   "w": "inquiry",
+   "pos": "n",
+   "vi": "câu hỏi, yêu cầu",
+   "ex": "inquiries@nelsign.com",
+   "src": "P6-146"
+  },
+  {
+   "w": "signing process",
+   "pos": "n",
+   "vi": "quy trình ký",
+   "ex": "any questions regarding the signing process",
+   "src": "P6-146"
+  },
+  {
+   "w": "effective date",
+   "pos": "n",
+   "vi": "ngày có hiệu lực",
+   "ex": "The contract's effective date appears at the top.",
+   "src": "P6-145 (đáp án sai)"
+  },
+  {
+   "w": "privacy",
+   "pos": "n",
+   "vi": "quyền riêng tư",
+   "ex": "The privacy terms are attached.",
+   "src": "P6-145 (đáp án sai)"
+  },
+  {
+   "w": "attached",
+   "pos": "adj",
+   "vi": "đính kèm",
+   "ex": "The privacy terms are attached.",
+   "src": "P6-145 (đáp án sai)"
+  },
+  {
+   "w": "create an account",
+   "pos": "phr",
+   "vi": "tạo tài khoản",
+   "ex": "those who need to create an account",
+   "src": "P6-145"
+  },
+  {
+   "w": "coupon",
+   "pos": "n",
+   "vi": "phiếu giảm giá",
+   "ex": "Questions 147-148 refer to the following coupon.",
+   "src": "P7-148"
+  },
+  {
+   "w": "flavor",
+   "pos": "n",
+   "vi": "hương vị",
+   "ex": "They are available in several flavors.",
+   "src": "P7-147"
+  },
+  {
+   "w": "exclusively",
+   "pos": "adv",
+   "vi": "độc quyền",
+   "ex": "sold exclusively at Truli Cafes",
+   "src": "P7-147",
+   "fam": "exclusive (adj) – exclusively (adv)"
+  },
+  {
+   "w": "hot drink",
+   "pos": "n",
+   "vi": "đồ uống nóng",
+   "ex": "It can be used for buying hot drinks.",
+   "src": "P7-148"
+  },
+  {
+   "w": "rewards program",
+   "pos": "n",
+   "vi": "chương trình tích điểm",
+   "ex": "joining Brice's rewards program",
+   "src": "P7-149"
+  },
+  {
+   "w": "sign up",
+   "pos": "phr",
+   "vi": "đăng ký",
+   "ex": "just by signing up for our program",
+   "src": "P7-149"
+  },
+  {
+   "w": "earn",
+   "pos": "v",
+   "vi": "kiếm được",
+   "ex": "You have earned your first points.",
+   "src": "P7-149"
+  },
+  {
+   "w": "tote bag",
+   "pos": "n",
+   "vi": "túi vải",
+   "ex": "T-shirts and tote bags",
+   "src": "P7-149"
+  },
+  {
+   "w": "birthday",
+   "pos": "n",
+   "vi": "sinh nhật",
+   "ex": "a free scoop on your birthday",
+   "src": "P7-149"
+  },
+  {
+   "w": "refer",
+   "pos": "v",
+   "vi": "giới thiệu",
+   "ex": "It rewards customers for referring friends.",
+   "src": "P7-149",
+   "fam": "refer (v) – referral (n) – reference (n)"
+  },
+  {
+   "w": "appointment",
+   "pos": "n",
+   "vi": "cuộc hẹn",
+   "ex": "you did not appear for your appointment",
+   "src": "P7-151"
+  },
+  {
+   "w": "annual physical exam",
+   "pos": "n",
+   "vi": "khám sức khỏe định kỳ hằng năm",
+   "ex": "annual physical exam",
+   "src": "P7-151"
+  },
+  {
+   "w": "scheduled visit",
+   "pos": "n",
+   "vi": "lượt khám đã hẹn",
+   "ex": "in advance of the scheduled visit",
+   "src": "P7-151"
+  },
+  {
+   "w": "physician",
+   "pos": "n",
+   "vi": "bác sĩ",
+   "ex": "Your physician, Dr. Ramanathan",
+   "src": "P7-152"
+  },
+  {
+   "w": "relocate",
+   "pos": "v",
+   "vi": "chuyển địa điểm",
+   "ex": "He is relocating his practice.",
+   "src": "P7-152",
+   "fam": "relocate (v) – relocation (n)"
+  },
+  {
+   "w": "pack up",
+   "pos": "phr",
+   "vi": "thu dọn đồ",
+   "ex": "I was just packing up.",
+   "src": "P7-153"
+  },
+  {
+   "w": "do someone a favour",
+   "pos": "phr",
+   "vi": "giúp ai một việc",
+   "ex": "Could you do me a favour?",
+   "src": "P7-153"
+  },
+  {
+   "w": "supposed to",
+   "pos": "phr",
+   "vi": "đáng lẽ phải",
+   "ex": "I was supposed to do it.",
+   "src": "P7-153"
+  },
+  {
+   "w": "customer satisfaction",
+   "pos": "n",
+   "vi": "sự hài lòng của khách hàng",
+   "ex": "surveys to measure customer satisfaction",
+   "src": "P7-155"
+  },
+  {
+   "w": "survey",
+   "pos": "n",
+   "vi": "khảo sát",
+   "ex": "analyzing survey results",
+   "src": "P7-155"
+  },
+  {
+   "w": "insight",
+   "pos": "n",
+   "vi": "hiểu biết sâu, nhận định",
+   "ex": "reports containing insights about customers' preferences",
+   "src": "P7-155"
+  },
+  {
+   "w": "reputation",
+   "pos": "n",
+   "vi": "danh tiếng",
+   "ex": "a strong reputation for providing valuable data",
+   "src": "P7-155"
+  },
+  {
+   "w": "facilitate",
+   "pos": "v",
+   "vi": "tạo điều kiện, tổ chức",
+   "ex": "a survey that we facilitate",
+   "src": "P7-156",
+   "fam": "facilitate (v) – facilitator (n)"
+  },
+  {
+   "w": "participant",
+   "pos": "n",
+   "vi": "người tham gia",
+   "ex": "Participants who submit a survey will earn reward points",
+   "src": "P7-156",
+   "fam": "participate (v) – participation (n) – participant (n)"
+  },
+  {
+   "w": "gift card",
+   "pos": "n",
+   "vi": "thẻ quà tặng",
+   "ex": "points can be redeemed for a gift card",
+   "src": "P7-156"
+  },
+  {
+   "w": "at your leisure",
+   "pos": "phr",
+   "vi": "lúc rảnh, tùy ý",
+   "ex": "complete at your leisure",
+   "src": "P7-156"
+  },
+  {
+   "w": "confidential",
+   "pos": "adj",
+   "vi": "bảo mật",
+   "ex": "All responses are confidential",
+   "src": "P7-156",
+   "fam": "confidence (n) – confidential (adj) – confidentially (adv)"
+  },
+  {
+   "w": "questionnaire",
+   "pos": "n",
+   "vi": "bảng câu hỏi",
+   "ex": "complete the member profile questionnaire",
+   "src": "P7-156"
+  },
+  {
+   "w": "upholster",
+   "pos": "v",
+   "vi": "bọc (ghế)",
+   "ex": "newly upholstered seats",
+   "src": "P7-158"
+  },
+  {
+   "w": "renovation",
+   "pos": "n",
+   "vi": "sự cải tạo",
+   "ex": "audiences will appreciate all the renovations",
+   "src": "P7-158",
+   "fam": "renovate (v) – renovation (n)"
+  },
+  {
+   "w": "undoubtedly",
+   "pos": "adv",
+   "vi": "chắc chắn",
+   "ex": "audiences will undoubtedly appreciate",
+   "src": "P7-158"
+  },
+  {
+   "w": "rehearse",
+   "pos": "v",
+   "vi": "diễn tập",
+   "ex": "eager to rehearse in the newly refurbished building",
+   "src": "P7-158",
+   "fam": "rehearse (v) – rehearsal (n)"
+  },
+  {
+   "w": "showcase",
+   "pos": "n",
+   "vi": "buổi trình diễn",
+   "ex": "a one-night musical showcase",
+   "src": "P7-160"
+  },
+  {
+   "w": "appreciate",
+   "pos": "v",
+   "vi": "trân trọng, đánh giá cao",
+   "ex": "I appreciate all your hard work",
+   "src": "P7-160",
+   "fam": "appreciate (v) – appreciation (n) – appreciative (adj)"
+  },
+  {
+   "w": "volunteer",
+   "pos": "n/v",
+   "vi": "tình nguyện viên; tình nguyện",
+   "ex": "employee-led volunteer group",
+   "src": "P7-161"
+  },
+  {
+   "w": "fund-raiser",
+   "pos": "n",
+   "vi": "sự kiện gây quỹ",
+   "ex": "organize charity fund-raisers",
+   "src": "P7-161"
+  },
+  {
+   "w": "grant writing",
+   "pos": "n",
+   "vi": "viết đề xuất xin tài trợ",
+   "ex": "management, public relations, grant writing",
+   "src": "P7-161"
+  },
+  {
+   "w": "mentor",
+   "pos": "v/n",
+   "vi": "kèm cặp; người cố vấn",
+   "ex": "mentor newly hired staff members",
+   "src": "P7-161"
+  },
+  {
+   "w": "participation",
+   "pos": "n",
+   "vi": "sự tham gia",
+   "ex": "Participation in Building Blocks",
+   "src": "P7-163"
+  },
+  {
+   "w": "dedicate",
+   "pos": "v",
+   "vi": "dành (thời gian)",
+   "ex": "expect to dedicate about two hours each week",
+   "src": "P7-163",
+   "fam": "dedicate (v) – dedication (n) – dedicated (adj)"
+  },
+  {
+   "w": "information session",
+   "pos": "n",
+   "vi": "buổi giới thiệu thông tin",
+   "ex": "a 30-minute information session",
+   "src": "P7-163"
+  },
+  {
+   "w": "appoint",
+   "pos": "v",
+   "vi": "bổ nhiệm",
+   "ex": "Mehan Motors Appoints New CEO",
+   "src": "P7-164",
+   "fam": "appoint (v) – appointment (n) – appointee (n)"
+  },
+  {
+   "w": "incoming",
+   "pos": "adj",
+   "vi": "sắp nhậm chức",
+   "ex": "profile a company's incoming leader",
+   "src": "P7-164"
+  },
+  {
+   "w": "promote",
+   "pos": "v",
+   "vi": "thăng chức; quảng bá",
+   "ex": "the company promoted her to chief operating officer",
+   "src": "P7-165",
+   "fam": "promote (v) – promotion (n) – promotional (adj)"
+  },
+  {
+   "w": "subcompact",
+   "pos": "adj",
+   "vi": "cỡ nhỏ (xe)",
+   "ex": "popular subcompact EV",
+   "src": "P7-165"
+  },
+  {
+   "w": "abundant",
+   "pos": "adj",
+   "vi": "dồi dào",
+   "ex": "the company's abundant talent",
+   "src": "P7-167"
+  },
+  {
+   "w": "mass market",
+   "pos": "n",
+   "vi": "thị trường đại chúng",
+   "ex": "affordable to a mass market",
+   "src": "P7-167"
+  },
+  {
+   "w": "affordable",
+   "pos": "adj",
+   "vi": "giá phải chăng",
+   "ex": "EVs that are affordable",
+   "src": "P7-167",
+   "fam": "afford (v) – affordable (adj) – affordability (n)"
+  },
+  {
+   "w": "certificate",
+   "pos": "n",
+   "vi": "chứng chỉ",
+   "ex": "a certificate in corporate management",
+   "src": "P7-167"
+  },
+  {
+   "w": "graduate",
+   "pos": "v",
+   "vi": "tốt nghiệp",
+   "ex": "graduated with top honors",
+   "src": "P7-164",
+   "fam": "graduate (v/n) – graduation (n)"
+  },
+  {
+   "w": "high-end",
+   "pos": "adj",
+   "vi": "cao cấp",
+   "ex": "our stock of high-end racing bicycles",
+   "src": "P7-168"
+  },
+  {
+   "w": "for a limited time",
+   "pos": "phr",
+   "vi": "trong thời gian có hạn",
+   "ex": "for a limited time every year",
+   "src": "P7-168"
+  },
+  {
+   "w": "ensure",
+   "pos": "v",
+   "vi": "đảm bảo",
+   "ex": "to ensure a smooth, safe ride",
+   "src": "P7-168"
+  },
+  {
+   "w": "credentials",
+   "pos": "n",
+   "vi": "trình độ, chứng chỉ",
+   "ex": "The credentials of those who serviced bicycles",
+   "src": "P7-171"
+  },
+  {
+   "w": "booster",
+   "pos": "n",
+   "vi": "thiết bị khuếch đại tín hiệu",
+   "ex": "the Internet device Bam Booster",
+   "src": "P7-172"
+  },
+  {
+   "w": "connection",
+   "pos": "n",
+   "vi": "kết nối",
+   "ex": "I have a poor connection to the Internet",
+   "src": "P7-172"
+  },
+  {
+   "w": "reliable",
+   "pos": "adj",
+   "vi": "đáng tin cậy",
+   "ex": "I am looking for a reliable booster",
+   "src": "P7-172",
+   "fam": "rely (v) – reliance (n) – reliable (adj) – reliably (adv)"
+  },
+  {
+   "w": "unsightly",
+   "pos": "adj",
+   "vi": "khó coi",
+   "ex": "somewhat big and unsightly",
+   "src": "P7-175"
+  },
+  {
+   "w": "comparatively",
+   "pos": "adv",
+   "vi": "tương đối",
+   "ex": "It is comparatively large.",
+   "src": "P7-175"
+  },
+  {
+   "w": "initiate",
+   "pos": "v",
+   "vi": "khởi xướng",
+   "ex": "Why did Mr. Talbert initiate the online chat?",
+   "src": "P7-172"
+  },
+  {
+   "w": "applicant",
+   "pos": "n",
+   "vi": "người nộp đơn",
+   "ex": "we had applicants right away",
+   "src": "P7-176",
+   "fam": "apply (v) – applicant (n) – application (n)"
+  },
+  {
+   "w": "full-time",
+   "pos": "adj",
+   "vi": "toàn thời gian",
+   "ex": "all four should be full-time",
+   "src": "P7-176"
+  },
+  {
+   "w": "operational",
+   "pos": "adj",
+   "vi": "đi vào hoạt động",
+   "ex": "when it is operational next month",
+   "src": "P7-176"
+  },
+  {
+   "w": "put together",
+   "pos": "phr",
+   "vi": "tập hợp, xây dựng",
+   "ex": "put together a terrific staff",
+   "src": "P7-176"
+  },
+  {
+   "w": "stock shelves",
+   "pos": "phr",
+   "vi": "xếp hàng lên kệ",
+   "ex": "stocking shelves",
+   "src": "P7-178"
+  },
+  {
+   "w": "display",
+   "pos": "n",
+   "vi": "khu trưng bày",
+   "ex": "setting up displays",
+   "src": "P7-178"
+  },
+  {
+   "w": "conduct",
+   "pos": "v",
+   "vi": "tiến hành",
+   "ex": "All interviews will be conducted at the Gravel Road store.",
+   "src": "P7-179"
+  },
+  {
+   "w": "narrow-body",
+   "pos": "adj",
+   "vi": "thân hẹp (máy bay)",
+   "ex": "these narrow-body jets",
+   "src": "P7-181"
+  },
+  {
+   "w": "fuel efficient",
+   "pos": "adj",
+   "vi": "tiết kiệm nhiên liệu",
+   "ex": "20 percent more fuel efficient",
+   "src": "P7-181"
+  },
+  {
+   "w": "capacity",
+   "pos": "n",
+   "vi": "sức chứa",
+   "ex": "a smaller passenger capacity of 76 seats",
+   "src": "P7-181"
+  },
+  {
+   "w": "underserved",
+   "pos": "adj",
+   "vi": "thiếu dịch vụ",
+   "ex": "underserved regional markets",
+   "src": "P7-181"
+  },
+  {
+   "w": "hub",
+   "pos": "n",
+   "vi": "trung tâm (trung chuyển)",
+   "ex": "regional urban hubs where our flights connect",
+   "src": "P7-181"
+  },
+  {
+   "w": "drastically",
+   "pos": "adv",
+   "vi": "đáng kể, mạnh mẽ",
+   "ex": "drastically reduce our operating expenses",
+   "src": "P7-181"
+  },
+  {
+   "w": "operating expenses",
+   "pos": "n",
+   "vi": "chi phí vận hành",
+   "ex": "reduce our operating expenses",
+   "src": "P7-181"
+  },
+  {
+   "w": "informed decision",
+   "pos": "n",
+   "vi": "quyết định có cân nhắc",
+   "ex": "reach an informed decision",
+   "src": "P7-181"
+  },
+  {
+   "w": "nonstop",
+   "pos": "adj",
+   "vi": "bay thẳng",
+   "ex": "I recently flew nonstop",
+   "src": "P7-184"
+  },
+  {
+   "w": "legroom",
+   "pos": "n",
+   "vi": "chỗ để chân",
+   "ex": "The legroom was a little tight",
+   "src": "P7-185"
+  },
+  {
+   "w": "aisle",
+   "pos": "n",
+   "vi": "lối đi giữa",
+   "ex": "an aisle or window seat",
+   "src": "P7-185"
+  },
+  {
+   "w": "inconvenience",
+   "pos": "n",
+   "vi": "sự bất tiện",
+   "ex": "We apologize for the inconvenience.",
+   "src": "P7-186"
+  },
+  {
+   "w": "exhibit",
+   "pos": "n",
+   "vi": "triển lãm",
+   "ex": "our next exhibit, The Power of Light",
+   "src": "P7-186"
+  },
+  {
+   "w": "innovation",
+   "pos": "n",
+   "vi": "sự đổi mới",
+   "ex": "explores innovations that will affect the future",
+   "src": "P7-186",
+   "fam": "innovate (v) – innovation (n) – innovative (adj)"
+  },
+  {
+   "w": "laser",
+   "pos": "n",
+   "vi": "tia laser",
+   "ex": "the world of lasers and optics",
+   "src": "P7-186"
+  },
+  {
+   "w": "private group tour",
+   "pos": "n",
+   "vi": "tour riêng cho nhóm",
+   "ex": "members and private group tours",
+   "src": "P7-186"
+  },
+  {
+   "w": "intern",
+   "pos": "n",
+   "vi": "thực tập sinh",
+   "ex": "Interns and their mentors are invited",
+   "src": "P7-187"
+  },
+  {
+   "w": "educational",
+   "pos": "adj",
+   "vi": "mang tính giáo dục",
+   "ex": "always educational and exciting",
+   "src": "P7-187"
+  },
+  {
+   "w": "depart",
+   "pos": "v",
+   "vi": "khởi hành",
+   "ex": "The bus departs at 9:15 A.M.",
+   "src": "P7-188",
+   "fam": "depart (v) – departure (n)"
+  },
+  {
+   "w": "wet",
+   "pos": "adj",
+   "vi": "ướt",
+   "ex": "wet and slippery floors",
+   "src": "P7-191"
+  },
+  {
+   "w": "slippery",
+   "pos": "adj",
+   "vi": "trơn",
+   "ex": "wet and slippery floors",
+   "src": "P7-191"
+  },
+  {
+   "w": "entryway",
+   "pos": "n",
+   "vi": "lối vào",
+   "ex": "best placed in the entryway of your building",
+   "src": "P7-191"
+  },
+  {
+   "w": "wrap",
+   "pos": "v",
+   "vi": "bọc",
+   "ex": "automatically wraps the umbrella in a clear plastic bag",
+   "src": "P7-191"
+  },
+  {
+   "w": "discard",
+   "pos": "v",
+   "vi": "vứt bỏ",
+   "ex": "discard the used bags",
+   "src": "P7-191"
+  },
+  {
+   "w": "stainless steel",
+   "pos": "n",
+   "vi": "thép không gỉ",
+   "ex": "come in stainless steel or black",
+   "src": "P7-191"
+  },
+  {
+   "w": "lightweight",
+   "pos": "adj",
+   "vi": "nhẹ",
+   "ex": "a lightweight umbrella",
+   "src": "P7-191"
+  },
+  {
+   "w": "refill",
+   "pos": "v",
+   "vi": "nạp lại",
+   "ex": "for refilling any of our units",
+   "src": "P7-192"
+  },
+  {
+   "w": "facilities manager",
+   "pos": "n",
+   "vi": "quản lý cơ sở vật chất",
+   "ex": "As the facilities manager of a medium-sized office building",
+   "src": "P7-195"
+  },
+  {
+   "w": "disposable",
+   "pos": "adj",
+   "vi": "dùng một lần",
+   "ex": "disposable plastic bags",
+   "src": "P7-195"
+  },
+  {
+   "w": "ineffective",
+   "pos": "adj",
+   "vi": "không hiệu quả",
+   "ex": "this method was ineffective",
+   "src": "P7-195"
+  },
+  {
+   "w": "leakage",
+   "pos": "n",
+   "vi": "sự rò rỉ",
+   "ex": "failing to prevent water leakage",
+   "src": "P7-195"
+  },
+  {
+   "w": "grateful",
+   "pos": "adj",
+   "vi": "biết ơn",
+   "ex": "everyone is grateful",
+   "src": "P7-195"
+  }
+ ],
+ "phrases": [
+  {
+   "en": "at least + khoảng thời gian + in advance",
+   "vi": "ít nhất ... trước",
+   "ex": "at least 24 hours in advance of the scheduled visit"
+  },
+  {
+   "en": "Upon + N / V-ing",
+   "vi": "ngay khi",
+   "ex": "Upon completion, the contract will be saved in your profile."
+  },
+  {
+   "en": "regarding + N",
+   "vi": "liên quan đến",
+   "ex": "any questions regarding the signing process"
+  },
+  {
+   "en": "instruct sb as to + wh-",
+   "vi": "chỉ dẫn ai về việc",
+   "ex": "instruct delivery drivers as to where to drop off packages"
+  },
+  {
+   "en": "be difficult to find",
+   "vi": "khó tìm",
+   "ex": "products that are difficult to find elsewhere"
+  },
+  {
+   "en": "stack ... behind",
+   "vi": "xếp ... phía sau",
+   "ex": "pallets have been stacked behind the old warehouse"
+  },
+  {
+   "en": "finish + V-ing / N",
+   "vi": "hoàn tất việc gì",
+   "ex": "After Ms. Takido finishes her presentation"
+  },
+  {
+   "en": "a free ... with every meal",
+   "vi": "một ... miễn phí kèm mỗi bữa",
+   "ex": "a free drink with every meal"
+  },
+  {
+   "en": "commute to work by train",
+   "vi": "đi làm bằng tàu",
+   "ex": "commute to work by train instead of by car"
+  },
+  {
+   "en": "entry-level position",
+   "vi": "vị trí nhập môn",
+   "ex": "the entry-level marketing position"
+  },
+  {
+   "en": "tuition-reimbursement policy",
+   "vi": "chính sách hoàn học phí",
+   "ex": "the company's tuition-reimbursement policy"
+  },
+  {
+   "en": "be evaluated by",
+   "vi": "được đánh giá bởi",
+   "ex": "being evaluated by officials at Corlan Tech"
+  },
+  {
+   "en": "once + clause",
+   "vi": "khi, một khi",
+   "ex": "once the subway station is completed"
+  },
+  {
+   "en": "Given + N",
+   "vi": "xét đến",
+   "ex": "Given the forecast for rain"
+  },
+  {
+   "en": "on a range of topics",
+   "vi": "về nhiều chủ đề",
+   "ex": "published books on a diverse range of topics"
+  },
+  {
+   "en": "be said to be + adj",
+   "vi": "được cho là",
+   "ex": "employees are said to be very well-informed"
+  },
+  {
+   "en": "a favorable effect on/of",
+   "vi": "tác động tích cực",
+   "ex": "a favorable effect of increased tourism"
+  },
+  {
+   "en": "send an e-mail to sb",
+   "vi": "gửi email cho ai",
+   "ex": "send an e-mail to employees whenever a manager edits their time sheet"
+  },
+  {
+   "en": "hold up to + number",
+   "vi": "chứa tối đa",
+   "ex": "can hold up to a maximum of ten liters"
+  },
+  {
+   "en": "ever since + mốc thời gian",
+   "vi": "kể từ khi",
+   "ex": "Ever since the cafe opened last May"
+  },
+  {
+   "en": "open for business",
+   "vi": "mở cửa kinh doanh",
+   "ex": "opened for business last May"
+  },
+  {
+   "en": "choose from + N",
+   "vi": "chọn trong số",
+   "ex": "Choose from our collection of board games"
+  },
+  {
+   "en": "as well as",
+   "vi": "cũng như",
+   "ex": "hot chocolate as well as our pastries"
+  },
+  {
+   "en": "a great place to V",
+   "vi": "nơi tuyệt vời để",
+   "ex": "a great place to relax and socialise"
+  },
+  {
+   "en": "let sb know",
+   "vi": "cho ai biết",
+   "ex": "please let me know before January 31"
+  },
+  {
+   "en": "wish to V",
+   "vi": "muốn làm gì (trang trọng)",
+   "ex": "If you wish to renew your contract"
+  },
+  {
+   "en": "it is necessary to V",
+   "vi": "cần phải",
+   "ex": "it will be necessary to vacate by March 31"
+  },
+  {
+   "en": "be available throughout the area",
+   "vi": "có sẵn khắp khu vực",
+   "ex": "Several inexpensive campsites are available throughout the area"
+  },
+  {
+   "en": "a detailed listing of",
+   "vi": "danh sách chi tiết về",
+   "ex": "For a detailed listing of vacation properties, see the back cover"
+  },
+  {
+   "en": "be saved in your profile",
+   "vi": "được lưu trong hồ sơ",
+   "ex": "contracts will be saved in your profile"
+  },
+  {
+   "en": "wait for + N",
+   "vi": "chờ",
+   "ex": "The document is waiting for four more signatures"
+  },
+  {
+   "en": "adjust the temperature setting",
+   "vi": "điều chỉnh nhiệt độ",
+   "ex": "adjust the temperature setting on the office thermostat"
+  },
+  {
+   "en": "be X points away from",
+   "vi": "còn thiếu X điểm nữa để",
+   "ex": "You are 80 points away from earning your next reward"
+  },
+  {
+   "en": "in order to V",
+   "vi": "để làm gì",
+   "ex": "in order to reach an informed decision"
+  },
+  {
+   "en": "show or mention this advertisement",
+   "vi": "xuất trình/nhắc quảng cáo này",
+   "ex": "Show or mention this advertisement to receive ten percent off"
+  },
+  {
+   "en": "ten percent off",
+   "vi": "giảm 10%",
+   "ex": "ten percent off the price of any bicycle"
+  },
+  {
+   "en": "range from ... to ...",
+   "vi": "dao động từ ... đến",
+   "ex": "Prices range from 15 to 50"
+  },
+  {
+   "en": "be known for",
+   "vi": "nổi tiếng về",
+   "ex": "We are known for our stock of high-end racing bicycles"
+  },
+  {
+   "en": "by the way",
+   "vi": "nhân tiện",
+   "ex": "And by the way, thanks for your work"
+  },
+  {
+   "en": "get ... ready to open",
+   "vi": "chuẩn bị ... để khai trương",
+   "ex": "getting the Gravel Road store ready to open"
+  },
+  {
+   "en": "handle sales",
+   "vi": "phụ trách bán hàng",
+   "ex": "Duties include handling sales"
+  },
+  {
+   "en": "a sea of",
+   "vi": "một biển (người)",
+   "ex": "through a sea of fellow passengers"
+  },
+  {
+   "en": "stretch out",
+   "vi": "duỗi người",
+   "ex": "plenty of room to stretch out"
+  },
+  {
+   "en": "be stuck in",
+   "vi": "bị kẹt ở",
+   "ex": "being stuck in the middle seat"
+  },
+  {
+   "en": "a vast improvement over",
+   "vi": "cải thiện vượt bậc so với",
+   "ex": "a vast improvement over the old ones"
+  }
+ ],
+ "patterns": [
+  {
+   "en": "Thank you for joining our rewards program. You have earned ... points.",
+   "vi": "Cảm ơn bạn đã tham gia chương trình tích điểm. Bạn đã nhận ... điểm.",
+   "use": "tin nhắn khách hàng"
+  },
+  {
+   "en": "Every 100 points can be redeemed for ...",
+   "vi": "Mỗi 100 điểm có thể đổi lấy ...",
+   "use": "chương trình khuyến mãi"
+  },
+  {
+   "en": "It is our policy to charge the full fee unless the patient notifies us at least 24 hours in advance.",
+   "vi": "Chính sách của chúng tôi là thu đủ phí trừ khi bệnh nhân báo trước ít nhất 24 giờ.",
+   "use": "email phòng khám"
+  },
+  {
+   "en": "However, we are waiving the fee because this is your first missed appointment.",
+   "vi": "Tuy nhiên, chúng tôi miễn phí vì đây là lần đầu bạn lỡ hẹn.",
+   "use": "email thông báo"
+  },
+  {
+   "en": "Please contact the office as soon as possible to reschedule.",
+   "vi": "Vui lòng liên hệ văn phòng sớm nhất để dời lịch.",
+   "use": "email nhắc hẹn"
+  },
+  {
+   "en": "Could you do me a favour and ... on your way out?",
+   "vi": "Bạn giúp mình ... trên đường ra về được không?",
+   "use": "tin nhắn nhóm"
+  },
+  {
+   "en": "I'll take care of it right now.",
+   "vi": "Tôi sẽ lo việc đó ngay.",
+   "use": "tin nhắn nhóm"
+  },
+  {
+   "en": "Participants who submit a survey will earn reward points.",
+   "vi": "Người tham gia nộp khảo sát sẽ nhận điểm thưởng.",
+   "use": "trang web"
+  },
+  {
+   "en": "If you would like to join, visit our Register page and complete the profile.",
+   "vi": "Nếu muốn tham gia, hãy vào trang Đăng ký và hoàn thành hồ sơ.",
+   "use": "trang web"
+  },
+  {
+   "en": "I am thrilled about the imminent reopening of ...",
+   "vi": "Tôi rất vui mừng về việc sắp mở lại ...",
+   "use": "memo nội bộ"
+  },
+  {
+   "en": "I appreciate all your hard work and patience as we start this new chapter.",
+   "vi": "Tôi trân trọng sự nỗ lực và kiên nhẫn của mọi người khi bắt đầu chương mới.",
+   "use": "memo nội bộ"
+  },
+  {
+   "en": "We will hold an information session on ... In the meantime, please contact ...",
+   "vi": "Chúng tôi tổ chức buổi giới thiệu vào ... Trong lúc chờ, vui lòng liên hệ ...",
+   "use": "thông báo công ty"
+  },
+  {
+   "en": "Show or mention this advertisement to receive ten percent off.",
+   "vi": "Xuất trình hoặc nhắc quảng cáo này để được giảm 10%.",
+   "use": "quảng cáo"
+  },
+  {
+   "en": "I hope you can take care of our summer hiring this year.",
+   "vi": "Tôi hy vọng bạn lo việc tuyển dụng mùa hè năm nay.",
+   "use": "email giao việc"
+  },
+  {
+   "en": "We offer a competitive salary and excellent working conditions.",
+   "vi": "Chúng tôi trả lương cạnh tranh và điều kiện làm việc tuyệt vời.",
+   "use": "tuyển dụng"
+  },
+  {
+   "en": "In anticipation of the upcoming delivery, we must decide ...",
+   "vi": "Để chuẩn bị cho đợt giao hàng sắp tới, chúng ta phải quyết định ...",
+   "use": "email điều hành"
+  },
+  {
+   "en": "I am setting up a meeting one week from today to discuss this issue.",
+   "vi": "Tôi sắp xếp một cuộc họp vào một tuần kể từ hôm nay để bàn vấn đề này.",
+   "use": "email điều hành"
+  },
+  {
+   "en": "We apologize for the inconvenience. Please be patient as we prepare ...",
+   "vi": "Xin lỗi vì bất tiện. Vui lòng kiên nhẫn khi chúng tôi chuẩn bị ...",
+   "use": "thông báo bảo tàng"
+  },
+  {
+   "en": "Interns and their mentors are invited to take a trip to ...",
+   "vi": "Thực tập sinh và người hướng dẫn được mời tham gia chuyến đi đến ...",
+   "use": "email nội bộ"
+  },
+  {
+   "en": "Purchase ... throughout November and receive a free ...",
+   "vi": "Mua ... trong suốt tháng 11 và nhận ... miễn phí",
+   "use": "quảng cáo"
+  },
+  {
+   "en": "Perfect for large, high-foot-traffic areas.",
+   "vi": "Hoàn hảo cho khu vực rộng, đông người qua lại.",
+   "use": "bảng giá/quảng cáo"
+  },
+  {
+   "en": "Dear Mr. Henry, My records indicate that your lease is due to expire on ...",
+   "vi": "Thưa ông Henry, theo hồ sơ của tôi, hợp đồng thuê của ông sẽ hết hạn vào ...",
+   "use": "email nhắc gia hạn"
+  }
+ ],
+ "structures": [
+  {
+   "q": "Q101",
+   "en": "tính từ sở hữu (her/his/their...) + danh từ",
+   "vi": "Trước danh từ 'presentation' cần tính từ sở hữu; she/hers/herself không đứng trước danh từ.",
+   "ex": "After Ms. Takido finishes her presentation"
+  },
+  {
+   "q": "Q102",
+   "en": "a/an + adj + N; free + N + with ...",
+   "vi": "Vị trí danh từ được 'free' bổ nghĩa, chọn theo nghĩa: drink đi với meal.",
+   "ex": "a free drink with every meal"
+  },
+  {
+   "q": "Q103",
+   "en": "prefer + to V / V-ing",
+   "vi": "'prefer' theo sau bởi to V hoặc V-ing; không dùng V nguyên mẫu trần hoặc động từ chia.",
+   "ex": "prefers to commute to work by train"
+  },
+  {
+   "q": "Q104",
+   "en": "Because + S + V (liên từ chỉ nguyên nhân)",
+   "vi": "Because nối mệnh đề lý do với mệnh đề chính; Having/Following không đi trước mệnh đề đầy đủ.",
+   "ex": "Because the new branch office was understaffed, more workers were hired."
+  },
+  {
+   "q": "Q105",
+   "en": "be + adj + for + V-ing/N",
+   "vi": "Sau 'be' dùng tính từ (useful); use/using/to use không đúng cấu trúc.",
+   "ex": "are useful for keeping fit at home"
+  },
+  {
+   "q": "Q106",
+   "en": "trạng từ (actually) đứng giữa be và V3",
+   "vi": "Trạng từ chèn giữa trợ động từ và phân từ để đối chiếu dự kiến/thực tế.",
+   "ex": "the job was actually finished two weeks ahead of schedule"
+  },
+  {
+   "q": "Q107",
+   "en": "the + danh từ (+ below)",
+   "vi": "Sau mạo từ 'the' cần danh từ chỉ vật; chọn danh từ đúng nghĩa (link).",
+   "ex": "Please click on the link below"
+  },
+  {
+   "q": "Q108",
+   "en": "a + adj + N + of + N",
+   "vi": "Tính từ đứng giữa mạo từ và danh từ; chọn theo collocation 'basic understanding'.",
+   "ex": "a basic understanding of consumer behavior"
+  },
+  {
+   "q": "Q109",
+   "en": "V + adverb (bổ nghĩa động từ)",
+   "vi": "Trạng từ bổ nghĩa cho động từ 'respond'; direct (adj) không dùng ở vị trí này.",
+   "ex": "respond directly to government leaders"
+  },
+  {
+   "q": "Q110",
+   "en": "at the age of + number",
+   "vi": "Giới từ cố định: at the age of.",
+   "ex": "began taking violin lessons at the age of five"
+  },
+  {
+   "q": "Q111",
+   "en": "choose only one (chỉ chọn một)",
+   "vi": "Đại từ số lượng 'one' sau only; either dùng cho hai đối tượng.",
+   "ex": "the hiring committee must choose only one"
+  },
+  {
+   "q": "Q112",
+   "en": "difficult to find + trạng từ nơi chốn",
+   "vi": "'elsewhere' = ở nơi khác, đứng cuối cụm động từ.",
+   "ex": "difficult to find elsewhere"
+  },
+  {
+   "q": "Q113",
+   "en": "if + S + V (mệnh đề điều kiện)",
+   "vi": "Liên từ 'if' mở mệnh đề điều kiện; moreover/besides/also không nối mệnh đề.",
+   "ex": "Contact the main office if you wish to receive daily linen service."
+  },
+  {
+   "q": "Q114",
+   "en": "familiarize oneself with + N",
+   "vi": "Cụm động từ phản thân: familiarize yourself with.",
+   "ex": "familiarize yourself with the policy"
+  },
+  {
+   "q": "Q115",
+   "en": "be + adverb + being V3 (bị động tiếp diễn)",
+   "vi": "Trạng từ đặt giữa trợ động từ và phân từ.",
+   "ex": "is actively being evaluated"
+  },
+  {
+   "q": "Q116",
+   "en": "a/an + adj + N (collocation)",
+   "vi": "Tính từ trước danh từ, chọn theo nghĩa: convenient option.",
+   "ex": "Another convenient option"
+  },
+  {
+   "q": "Q117",
+   "en": "will be + V3 (bị động tương lai)",
+   "vi": "Dự báo mưa thứ Bảy gợi tương lai; chủ ngữ 'the ceremony' là vật nên bị động.",
+   "ex": "the ceremony will be held indoors"
+  },
+  {
+   "q": "Q118",
+   "en": "giới từ vị trí: behind",
+   "vi": "Chọn giới từ theo nghĩa; between cần hai đối tượng.",
+   "ex": "stacked behind the old warehouse"
+  },
+  {
+   "q": "Q119",
+   "en": "a + adj + range of + N",
+   "vi": "Sau mạo từ và trước danh từ 'range' dùng tính từ (diverse).",
+   "ex": "a diverse range of topics"
+  },
+  {
+   "q": "Q120",
+   "en": "a lack of + N",
+   "vi": "Cụm cố định 'a lack of' = sự thiếu.",
+   "ex": "A lack of clearly defined milestones"
+  },
+  {
+   "q": "Q121",
+   "en": "song song: adj, adj and adj",
+   "vi": "Các thành phần song song cùng từ loại tính từ.",
+   "ex": "well-informed, personable and responsive"
+  },
+  {
+   "q": "Q122",
+   "en": "instruct + O + as to + wh-",
+   "vi": "instruct someone as to ... = hướng dẫn ai về việc gì.",
+   "ex": "instruct delivery drivers as to where to drop off packages"
+  },
+  {
+   "q": "Q123",
+   "en": "Although + S + V, S + V (nhượng bộ)",
+   "vi": "Although nối hai mệnh đề đối lập; Except/After không phù hợp nghĩa.",
+   "ex": "Although some tickets are available, all the best seats are taken."
+  },
+  {
+   "q": "Q124",
+   "en": "mệnh lệnh + or + (hậu quả)",
+   "vi": "'or' = nếu không thì; dùng sau mệnh lệnh để nêu hậu quả.",
+   "ex": "park in the designated area or risk having your vehicle towed"
+  },
+  {
+   "q": "Q125",
+   "en": "the + danh từ làm chủ ngữ",
+   "vi": "Sau 'the' cần danh từ làm chủ ngữ, theo sau là was to V.",
+   "ex": "the intention was to train her"
+  },
+  {
+   "q": "Q126",
+   "en": "a + adj + N (collocation)",
+   "vi": "favorable effect; các tính từ khác không hợp với effect.",
+   "ex": "A favorable effect"
+  },
+  {
+   "q": "Q127",
+   "en": "whenever + S + V",
+   "vi": "Liên từ thời gian 'whenever'; despite là giới từ, không đi với mệnh đề.",
+   "ex": "whenever a manager edits their time sheet"
+  },
+  {
+   "q": "Q128",
+   "en": "in case + S + V (phòng khi)",
+   "vi": "'in case' đứng trước mệnh đề nêu khả năng xảy ra.",
+   "ex": "changed in case Mr. Chen arrives late"
+  },
+  {
+   "q": "Q129",
+   "en": "up to a maximum of + number",
+   "vi": "Cụm 'a maximum of' + số lượng.",
+   "ex": "up to a maximum of ten liters"
+  },
+  {
+   "q": "Q130",
+   "en": "Ever since + mốc quá khứ, S + has been V-ing",
+   "vi": "Hiện tại hoàn thành (tiếp diễn) với since/ever since.",
+   "ex": "it has been hosting weekly live music events"
+  },
+  {
+   "q": "P6-131",
+   "en": "fun and + danh từ (cặp song song)",
+   "vi": "Cụm song song danh từ chỉ cảm xúc.",
+   "ex": "fun and laughter"
+  },
+  {
+   "q": "P6-133",
+   "en": "as well as + N",
+   "vi": "'as well as' = cũng như, nối hai danh từ.",
+   "ex": "hot chocolate as well as our pastries"
+  },
+  {
+   "q": "P6-134",
+   "en": "a great place + to V",
+   "vi": "to V bổ nghĩa cho danh từ.",
+   "ex": "a great place to relax and socialise"
+  },
+  {
+   "q": "P6-136",
+   "en": "chủ ngữ phù hợp người viết (I)",
+   "vi": "Đại từ chủ ngữ phải khớp người viết thư.",
+   "ex": "I will assume that you do not wish..."
+  },
+  {
+   "q": "P6-140",
+   "en": "can be + V3 (bị động khả năng)",
+   "vi": "modal + be + V3.",
+   "ex": "can be found along Devegas Beach"
+  },
+  {
+   "q": "P6-143",
+   "en": "will + be + V3",
+   "vi": "will theo sau là động từ nguyên mẫu; bạn là người được thông báo nên bị động.",
+   "ex": "you will be notified by e-mail"
+  },
+  {
+   "q": "P6-144",
+   "en": "Upon + N",
+   "vi": "Giới từ Upon + danh từ (completion).",
+   "ex": "Upon completion, the contract will be saved"
+  },
+  {
+   "q": "P6-146",
+   "en": "questions + regarding + N",
+   "vi": "regarding = about, theo sau là danh từ.",
+   "ex": "any questions regarding the signing process"
+  }
+ ]
+}

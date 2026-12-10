@@ -1,0 +1,1481 @@
+{
+ "test": 9,
+ "part5": [
+  {
+   "n": 101,
+   "q": "Our ______ indicate that your company car is due for regular service next month.",
+   "opts": [
+    "A records",
+    "B recording",
+    "C recorded",
+    "D recordable"
+   ],
+   "ans": "A",
+   "topic": "word-form",
+   "exp": "Cần danh từ số nhiều làm chủ ngữ của động từ 'indicate' (không có s). 'records' = hồ sơ, bản ghi: 'Hồ sơ của chúng tôi cho thấy xe công ty của bạn đến hạn bảo dưỡng định kỳ vào tháng sau.'"
+  },
+  {
+   "n": 102,
+   "q": "The ______ entrance to our office building will be closed on Tuesday because of construction.",
+   "opts": [
+    "A next",
+    "B main",
+    "C sure",
+    "D early"
+   ],
+   "ans": "B",
+   "topic": "vocab",
+   "exp": "'main entrance' = lối vào chính, collocation tự nhiên. 'next/sure/early' không hợp nghĩa trước 'entrance'."
+  },
+  {
+   "n": 103,
+   "q": "Any document marked 'Confidential' must be handled and stored ______.",
+   "opts": [
+    "A careful",
+    "B carefully",
+    "C carefulness",
+    "D more careful"
+   ],
+   "ans": "B",
+   "topic": "adverb",
+   "exp": "Cần trạng từ bổ nghĩa cho động từ 'handled and stored' -> 'carefully' (cẩn thận)."
+  },
+  {
+   "n": 104,
+   "q": "The new technology ______ trains to switch quickly between electric and diesel modes.",
+   "opts": [
+    "A rides",
+    "B forms",
+    "C allows",
+    "D conducts"
+   ],
+   "ans": "C",
+   "topic": "vocab",
+   "exp": "'allow + O + to V' = cho phép ai/cái gì làm gì. Công nghệ mới cho phép tàu chuyển nhanh giữa chế độ điện và diesel."
+  },
+  {
+   "n": 105,
+   "q": "The Chocobonne Corporation says it plans to open 28 new ______ in the next three years.",
+   "opts": [
+    "A stores",
+    "B storing",
+    "C store",
+    "D storage"
+   ],
+   "ans": "A",
+   "topic": "word-form",
+   "exp": "Sau số '28 new' cần danh từ đếm được số nhiều -> 'stores' (cửa hàng)."
+  },
+  {
+   "n": 106,
+   "q": "The Lofstrom Shopping Center is ______ new tenants to rent vacant retail space.",
+   "opts": [
+    "A seeking",
+    "B growing",
+    "C facing",
+    "D relating"
+   ],
+   "ans": "A",
+   "topic": "vocab",
+   "exp": "'be seeking new tenants' = đang tìm kiếm người thuê mới. Các đáp án khác không đi với tân ngữ + to-V theo nghĩa này."
+  },
+  {
+   "n": 107,
+   "q": "The painter Marion Settimi developed ______ distinctive style during the years she lived in Indonesia.",
+   "opts": [
+    "A herself",
+    "B hers",
+    "C her",
+    "D she"
+   ],
+   "ans": "C",
+   "topic": "pronoun",
+   "exp": "Trước cụm danh từ 'distinctive style' cần tính từ sở hữu 'her' (phong cách riêng của bà)."
+  },
+  {
+   "n": 108,
+   "q": "The company picnic at Floral Park will begin at noon on Saturday and end ______ 4:00 P.M.",
+   "opts": [
+    "A around",
+    "B until",
+    "C outside",
+    "D within"
+   ],
+   "ans": "A",
+   "topic": "preposition",
+   "exp": "'end around 4:00 P.M.' = kết thúc khoảng 4 giờ chiều (around + mốc giờ = xấp xỉ). 'until' đi với động từ kéo dài (continue until), không đi với 'end' theo nghĩa thông thường; theo đáp án chuẩn chọn 'around'."
+  },
+  {
+   "n": 109,
+   "q": "Last Monday, the department ______ Mr. Okada's recent promotion to manager.",
+   "opts": [
+    "A will be celebrating",
+    "B celebrated",
+    "C is celebrating",
+    "D celebrates"
+   ],
+   "ans": "B",
+   "topic": "verb-form",
+   "exp": "'Last Monday' chỉ quá khứ -> thì quá khứ đơn 'celebrated'."
+  },
+  {
+   "n": 110,
+   "q": "Ms. Xuan's ______ for reducing the company's energy consumption is worth considering.",
+   "opts": [
+    "A revision",
+    "B attention",
+    "C meaning",
+    "D proposal"
+   ],
+   "ans": "D",
+   "topic": "vocab",
+   "exp": "'proposal for + V-ing' = đề xuất về việc giảm tiêu thụ năng lượng, đáng để xem xét."
+  },
+  {
+   "n": 111,
+   "q": "Dr. Grayston ______ accepted the position of school superintendent.",
+   "opts": [
+    "A enthusiast",
+    "B enthusiastic",
+    "C enthusiastically",
+    "D enthusiasm"
+   ],
+   "ans": "C",
+   "topic": "adverb",
+   "exp": "Giữa chủ ngữ và động từ 'accepted' cần trạng từ -> 'enthusiastically' (nhiệt tình)."
+  },
+  {
+   "n": 112,
+   "q": "Austina Gallery is located at the northern end of Arch Street, ______ the Verdigris Bistro.",
+   "opts": [
+    "A opposite",
+    "B except",
+    "C across",
+    "D plus"
+   ],
+   "ans": "A",
+   "topic": "preposition",
+   "exp": "'opposite + N' = đối diện với. 'across' cần 'across from' mới đúng nghĩa này; 'except/plus' sai nghĩa."
+  },
+  {
+   "n": 113,
+   "q": "Mr. Garcia promised ______ a mentor to Ms. Winston after he retired.",
+   "opts": [
+    "A became",
+    "B becoming",
+    "C to become",
+    "D had become"
+   ],
+   "ans": "C",
+   "topic": "verb-form",
+   "exp": "'promise + to V' = hứa làm gì. 'promised to become a mentor' = hứa sẽ làm người cố vấn."
+  },
+  {
+   "n": 114,
+   "q": "Once considered a specialty product, shoes made from recycled materials are now ______ available.",
+   "opts": [
+    "A upward",
+    "B widely",
+    "C enough",
+    "D closely"
+   ],
+   "ans": "B",
+   "topic": "adverb",
+   "exp": "'widely available' = có sẵn rộng rãi, collocation phổ biến. 'enough' phải đứng sau tính từ."
+  },
+  {
+   "n": 115,
+   "q": "Yuping University has formed ______ with local businesses to create internship opportunities for its students.",
+   "opts": [
+    "A partner",
+    "B partners",
+    "C partnering",
+    "D partnerships"
+   ],
+   "ans": "D",
+   "topic": "word-form",
+   "exp": "'form partnerships with' = thiết lập quan hệ đối tác với. Cần danh từ số nhiều; 'partners' chỉ người nên không phù hợp bằng 'partnerships'."
+  },
+  {
+   "n": 116,
+   "q": "Our market research shows that buyers with limited ______ of a product often look for information from expert sources.",
+   "opts": [
+    "A knowledge",
+    "B approval",
+    "C perception",
+    "D consideration"
+   ],
+   "ans": "A",
+   "topic": "vocab",
+   "exp": "'limited knowledge of a product' = hiểu biết hạn chế về sản phẩm nên họ tìm thông tin từ chuyên gia."
+  },
+  {
+   "n": 117,
+   "q": "______ is preventing the graphic artists from accessing the image files in the main database.",
+   "opts": [
+    "A Many",
+    "B Other",
+    "C Something",
+    "D Whoever"
+   ],
+   "ans": "C",
+   "topic": "pronoun",
+   "exp": "Cần đại từ số ít làm chủ ngữ cho 'is preventing': 'Something' (có thứ gì đó đang ngăn...). 'Many' cần động từ số nhiều."
+  },
+  {
+   "n": 118,
+   "q": "______ a delay, Thaintech completed the renovation of its warehouse before the target date of April 7.",
+   "opts": [
+    "A Although",
+    "B Despite",
+    "C According to",
+    "D However"
+   ],
+   "ans": "B",
+   "topic": "preposition",
+   "exp": "Sau chỗ trống là danh từ 'a delay' nên cần giới từ 'Despite' (mặc dù). 'Although' cần mệnh đề."
+  },
+  {
+   "n": 119,
+   "q": "While its credit card system is offline, the Lexler Department Store is ______ closed for business.",
+   "opts": [
+    "A effect",
+    "B effecting",
+    "C effective",
+    "D effectively"
+   ],
+   "ans": "D",
+   "topic": "adverb",
+   "exp": "Trạng từ bổ nghĩa tính từ 'closed': 'effectively closed' = trên thực tế là đóng cửa."
+  },
+  {
+   "n": 120,
+   "q": "Nearly half of the toy manufacturers surveyed reported increased sales ______ the last two years.",
+   "opts": [
+    "A onto",
+    "B under",
+    "C against",
+    "D over"
+   ],
+   "ans": "D",
+   "topic": "preposition",
+   "exp": "'over the last two years' = trong hai năm qua (over + khoảng thời gian)."
+  },
+  {
+   "n": 121,
+   "q": "Nonprofit groups ______ up to three applications for funding consideration during any given calendar year.",
+   "opts": [
+    "A be submitted",
+    "B submitting",
+    "C submits",
+    "D may submit"
+   ],
+   "ans": "D",
+   "topic": "verb-form",
+   "exp": "Chủ ngữ số nhiều 'Nonprofit groups' cần động từ chính: 'may submit' (có thể nộp). 'submits' sai chia số."
+  },
+  {
+   "n": 122,
+   "q": "Critics reacted ______ to the new musical, praising the exciting design and impressive choreography.",
+   "opts": [
+    "A intentionally",
+    "B favorably",
+    "C uncertainly",
+    "D continuously"
+   ],
+   "ans": "B",
+   "topic": "adverb",
+   "exp": "Vế sau 'praising...' cho thấy phản ứng tích cực -> 'favorably'."
+  },
+  {
+   "n": 123,
+   "q": "Clausen's Notes is well-known ______ writers and publishers for its in-depth reviews of books.",
+   "opts": [
+    "A owed to",
+    "B because",
+    "C among",
+    "D in between"
+   ],
+   "ans": "C",
+   "topic": "preposition",
+   "exp": "'well-known among + nhóm người' = nổi tiếng trong giới... 'in between' chỉ giữa hai đối tượng."
+  },
+  {
+   "n": 124,
+   "q": "The ongoing shortage of hardwood has caused the price of certain furniture items to ______.",
+   "opts": [
+    "A drain",
+    "B loop",
+    "C soar",
+    "D fling"
+   ],
+   "ans": "C",
+   "topic": "vocab",
+   "exp": "'cause the price to soar' = khiến giá tăng vọt (do thiếu hụt gỗ cứng)."
+  },
+  {
+   "n": 125,
+   "q": "Attach the ______ tray to any flat steel surface for easy storage of and access to household or automotive tools.",
+   "opts": [
+    "A magnetic",
+    "B magnetize",
+    "C magnets",
+    "D magnetically"
+   ],
+   "ans": "A",
+   "topic": "word-form",
+   "exp": "Trước danh từ 'tray' cần tính từ: 'magnetic tray' = khay có từ tính."
+  },
+  {
+   "n": 126,
+   "q": "The customer ______ to buy an extended warranty on the dishwasher, so it is not eligible for a free repair.",
+   "opts": [
+    "A rejected",
+    "B neglected",
+    "C omitted",
+    "D dismissed"
+   ],
+   "ans": "B",
+   "topic": "vocab",
+   "exp": "'neglect to V' = sơ suất/không làm (mua bảo hành mở rộng) nên không được sửa miễn phí. Key là B; 'rejected/dismissed' không đi với to-V theo nghĩa này."
+  },
+  {
+   "n": 127,
+   "q": "Although much of the material was technical in nature, the audience appeared to remain ______ throughout Ms. Sharma's presentation.",
+   "opts": [
+    "A engage",
+    "B engaged",
+    "C engagingly",
+    "D engagement"
+   ],
+   "ans": "B",
+   "topic": "participle",
+   "exp": "'remain + adj': 'engaged' (bị thu hút, chăm chú) mô tả khán giả."
+  },
+  {
+   "n": 128,
+   "q": "______ fresh fruit and vegetables, vendors at the Wattville Farm Market also sell various handmade goods.",
+   "opts": [
+    "A Compared with",
+    "B In addition to",
+    "C Rather than",
+    "D As a result of"
+   ],
+   "ans": "B",
+   "topic": "preposition",
+   "exp": "'In addition to' = ngoài ra, hợp với 'also sell'. Ngoài trái cây rau củ, người bán còn bán đồ thủ công."
+  },
+  {
+   "n": 129,
+   "q": "______ route they choose, it should take the management team approximately four hours to drive to the hotel in Antibes.",
+   "opts": [
+    "A What",
+    "B Some",
+    "C Somewhere",
+    "D Whichever"
+   ],
+   "ans": "D",
+   "topic": "pronoun",
+   "exp": "'Whichever + N' = dù chọn tuyến đường nào. Mệnh đề nhượng bộ."
+  },
+  {
+   "n": 130,
+   "q": "All Baraantec Ltd. hand tools undergo ______ inspections to ensure they are free of defects.",
+   "opts": [
+    "A rigorous",
+    "B negotiated",
+    "C returnable",
+    "D portable"
+   ],
+   "ans": "A",
+   "topic": "vocab",
+   "exp": "'rigorous inspections' = kiểm tra nghiêm ngặt để đảm bảo không lỗi."
+  }
+ ],
+ "part6": [
+  {
+   "range": "131-134",
+   "title": "Advertisement (Retro Crafters)",
+   "text": "Retro Crafters focuses on furniture designs from the 1950s through the 1970s. Our products are crafted to highlight the beauty of natural [131]. To us, small knots, tiny nicks, and color variations are not imperfections. [132]. Our latest collection features a wall-mounted oak shelving system with narrow rails. The rails can support shelves, cabinets, drawers, and even a desktop to create a custom unit. [133], our products are carried by furniture [134] in many urban centers around the country. Furniture stores interested in offering our products should contact Nya Fernaut, sales director.",
+   "qs": [
+    {
+     "n": 131,
+     "opts": [
+      "textiles",
+      "wood",
+      "environment",
+      "light"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "Nói về nút gỗ, vết xước nhỏ, biến thể màu -> vẻ đẹp của gỗ tự nhiên (natural wood)."
+    },
+    {
+     "n": 132,
+     "opts": [
+      "They can easily be covered by paint.",
+      "They are the result of poor maintenance.",
+      "They can reduce the value of an item.",
+      "They are what makes each piece unique."
+     ],
+     "ans": "D",
+     "type": "sentence-insert",
+     "exp": "Câu trước nói các khuyết điểm nhỏ 'không phải imperfections' -> chúng chính là điều làm mỗi món đồ độc đáo."
+    },
+    {
+     "n": 133,
+     "opts": [
+      "Moreover",
+      "Nevertheless",
+      "On the contrary",
+      "Regardless"
+     ],
+     "ans": "A",
+     "type": "vocab",
+     "exp": "Thêm thông tin bổ sung (ngoài ra sản phẩm còn được bán ở...) -> 'Moreover'."
+    },
+    {
+     "n": 134,
+     "opts": [
+      "retail",
+      "retailing",
+      "retailers",
+      "retailed"
+     ],
+     "ans": "C",
+     "type": "grammar",
+     "exp": "'furniture retailers' = nhà bán lẻ đồ nội thất (danh từ chỉ người, số nhiều) làm tác nhân sau 'carried by'."
+    }
+   ]
+  },
+  {
+   "range": "135-138",
+   "title": "Instructions (Caring for Your Rice Cooker)",
+   "text": "Caring for Your Rice Cooker\nBefore cleaning your rice cooker, detach the power cord from the electrical outlet. Make sure all removable [135] are washed in soapy water, along with the lid and rice paddle. Note that the pot is not dishwasher safe. Note also that its nonstick surface [136] damaged by abrasive cleaners. Rather than scrape off any tough residue, soak the pot in warm, soapy water for ten minutes. [137]. The exterior of the rice cooker should never be submerged in water. [138]",
+   "qs": [
+    {
+     "n": 135,
+     "opts": [
+      "vehicles",
+      "appliances",
+      "ingredients",
+      "components"
+     ],
+     "ans": "D",
+     "type": "vocab",
+     "exp": "Các bộ phận tháo rời (components) như nắp, thìa múc cơm cần rửa với nước xà phòng."
+    },
+    {
+     "n": 136,
+     "opts": [
+      "was",
+      "can be",
+      "is being",
+      "has been"
+     ],
+     "ans": "B",
+     "type": "grammar",
+     "exp": "Lời khuyên chung: bề mặt chống dính có thể bị hỏng bởi chất tẩy mài mòn -> 'can be damaged'."
+    },
+    {
+     "n": 137,
+     "opts": [
+      "Then, use a soft brush or sponge to finish cleaning.",
+      "Cleaning utensils must be purchased separately.",
+      "Finally, place the cooker back in its box.",
+      "A light will go on when the rice is cooked."
+     ],
+     "ans": "A",
+     "type": "sentence-insert",
+     "exp": "Sau khi ngâm nồi 10 phút -> bước tiếp theo là dùng bàn chải/bọt biển mềm để làm sạch nốt."
+    },
+    {
+     "n": 138,
+     "opts": [
+      "If not",
+      "Instead",
+      "Meanwhile",
+      "In that case"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "Đáp án sách: B (Instead) — từ nối chỉ sự thay thế: không ngâm nước, mà thay vào đó dùng cách khác. Hãy đọc mạch ý của hai câu quanh chỗ trống 138."
+    }
+   ]
+  },
+  {
+   "range": "139-142",
+   "title": "E-mail (Logo sketches)",
+   "text": "To: Britta Gehring\nFrom: Mikel Zubiondo\nDate: December 12\nSubject: Logo sketches\nAttachment: Gehring_sketches\n\nDear Ms. Gehring,\nThank you for entrusting me with the design of the logo for your business. I took [139] notes during our meeting last week, and I feel that I understand the business values you want the logo to convey. I have attached five sketches for you. [140] represents your business in a slightly different way. Two have a classic, timeless look, while the others are minimalist and modern. [141]\nOnce you review the sketches, let me know which you like and what changes I should make, if any. I look forward to [142] the design with you.\n\nBest regards,\nMikel Zubiondo\nZubiondo Design",
+   "qs": [
+    {
+     "n": 139,
+     "opts": [
+      "extents",
+      "extending",
+      "extensive",
+      "extensively"
+     ],
+     "ans": "C",
+     "type": "grammar",
+     "exp": "Cần tính từ trước danh từ 'notes': 'extensive notes' = ghi chép chi tiết."
+    },
+    {
+     "n": 140,
+     "opts": [
+      "Someone",
+      "Mine",
+      "Theirs",
+      "Each"
+     ],
+     "ans": "D",
+     "type": "grammar",
+     "exp": "'Each represents...' = mỗi bản phác thảo thể hiện công ty theo cách hơi khác; động từ số ít 'represents'."
+    },
+    {
+     "n": 141,
+     "opts": [
+      "Nonetheless, they all give an impression of trustworthiness and precision.",
+      "Those companies have logos that are very memorable.",
+      "Even so, designing a logo can be a costly process.",
+      "I recommend using fewer colors than were initially requested."
+     ],
+     "ans": "A",
+     "type": "sentence-insert",
+     "exp": "Câu trước nói các mẫu khác nhau (cổ điển vs tối giản) -> 'Nonetheless, they all...' đối lập và cùng truyền tải sự đáng tin cậy."
+    },
+    {
+     "n": 142,
+     "opts": [
+      "researching",
+      "publicizing",
+      "demonstrating",
+      "finalizing"
+     ],
+     "ans": "D",
+     "type": "vocab",
+     "exp": "Sau khi khách chọn mẫu và yêu cầu chỉnh sửa -> mong được 'finalizing the design' (hoàn thiện thiết kế) cùng khách."
+    }
+   ]
+  },
+  {
+   "range": "143-146",
+   "title": "Article (Locke and Jeeves acquisition)",
+   "text": "LONDON (2 June)-Locke and Jeeves, the owner of Fernsby Shoes and Athletic Footwear, announced today the acquisition of Shipley Designs for an [143] amount. The [144] comes as no surprise to shoe industry insiders, who have speculated for some time about Shipley's financial challenges. Five of the six Shipley stores will be part of the Locke and Jeeves deal, including the flagship store here in London. [145]\nLocke and Jeeves CEO Zachary Thayne has expressed enthusiasm about the deal. 'Shipley is an iconic design house that [146] much to the Locke and Jeeves portfolio in the area of reliably traditional footwear,' said Mr. Thayne.",
+   "qs": [
+    {
+     "n": 143,
+     "opts": [
+      "external",
+      "arbitrary",
+      "indivisible",
+      "undisclosed"
+     ],
+     "ans": "D",
+     "type": "vocab",
+     "exp": "'an undisclosed amount' = số tiền không được tiết lộ, cụm quen thuộc trong tin mua bán công ty."
+    },
+    {
+     "n": 144,
+     "opts": [
+      "trade",
+      "closure",
+      "purchase",
+      "appointment"
+     ],
+     "ans": "C",
+     "type": "vocab",
+     "exp": "Câu trước nói 'acquisition' -> 'The purchase comes as no surprise' (việc mua lại)."
+    },
+    {
+     "n": 145,
+     "opts": [
+      "The fate of the shop in Leeds is still unknown.",
+      "Shipley Designs was founded almost 90 years ago.",
+      "Customers can now take advantage of a great deal.",
+      "All London locations are open seven days a week."
+     ],
+     "ans": "A",
+     "type": "sentence-insert",
+     "exp": "Câu trước nói 5 trong 6 cửa hàng thuộc thỏa thuận -> cửa hàng còn lại (ở Leeds) chưa rõ số phận."
+    },
+    {
+     "n": 146,
+     "opts": [
+      "will be adding",
+      "had been adding",
+      "must have added",
+      "would have added"
+     ],
+     "ans": "A",
+     "type": "grammar",
+     "exp": "Nói về giá trị tương lai Shipley sẽ đem lại cho danh mục của Locke and Jeeves -> tương lai tiếp diễn 'will be adding'."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "due for",
+   "pos": "phr",
+   "vi": "đến hạn, sắp đến lúc",
+   "ex": "Your company car is due for regular service next month.",
+   "src": "Q101"
+  },
+  {
+   "w": "construction",
+   "pos": "n",
+   "vi": "việc xây dựng, công trình",
+   "ex": "The entrance will be closed because of construction.",
+   "src": "Q102"
+  },
+  {
+   "w": "confidential",
+   "pos": "adj",
+   "vi": "mật, bảo mật",
+   "ex": "Any document marked 'Confidential' must be handled carefully.",
+   "src": "Q103"
+  },
+  {
+   "w": "tenant",
+   "pos": "n",
+   "vi": "người thuê (nhà/mặt bằng)",
+   "ex": "The center is seeking new tenants to rent vacant retail space.",
+   "src": "Q106"
+  },
+  {
+   "w": "vacant",
+   "pos": "adj",
+   "vi": "trống, bỏ không",
+   "ex": "vacant retail space",
+   "src": "Q106"
+  },
+  {
+   "w": "distinctive",
+   "pos": "adj",
+   "vi": "đặc trưng, riêng biệt",
+   "ex": "She developed a distinctive style.",
+   "src": "Q107"
+  },
+  {
+   "w": "promotion",
+   "pos": "n",
+   "vi": "sự thăng chức; khuyến mãi",
+   "ex": "The department celebrated Mr. Okada's recent promotion.",
+   "src": "Q109"
+  },
+  {
+   "w": "consumption",
+   "pos": "n",
+   "vi": "sự tiêu thụ",
+   "ex": "reducing the company's energy consumption",
+   "src": "Q110"
+  },
+  {
+   "w": "proposal",
+   "pos": "n",
+   "vi": "đề xuất",
+   "ex": "Ms. Xuan's proposal is worth considering.",
+   "src": "Q110"
+  },
+  {
+   "w": "superintendent",
+   "pos": "n",
+   "vi": "giám đốc sở (giáo dục), người giám sát",
+   "ex": "Dr. Grayston accepted the position of school superintendent.",
+   "src": "Q111"
+  },
+  {
+   "w": "opposite",
+   "pos": "prep",
+   "vi": "đối diện",
+   "ex": "located opposite the Verdigris Bistro",
+   "src": "Q112"
+  },
+  {
+   "w": "mentor",
+   "pos": "n",
+   "vi": "người cố vấn, người hướng dẫn",
+   "ex": "He promised to become a mentor to Ms. Winston.",
+   "src": "Q113"
+  },
+  {
+   "w": "recycled",
+   "pos": "adj",
+   "vi": "được tái chế",
+   "ex": "shoes made from recycled materials",
+   "src": "Q114"
+  },
+  {
+   "w": "widely",
+   "pos": "adv",
+   "vi": "rộng rãi",
+   "ex": "now widely available",
+   "src": "Q114"
+  },
+  {
+   "w": "internship",
+   "pos": "n",
+   "vi": "kỳ thực tập",
+   "ex": "to create internship opportunities for students",
+   "src": "Q115"
+  },
+  {
+   "w": "partnership",
+   "pos": "n",
+   "vi": "quan hệ đối tác",
+   "ex": "formed partnerships with local businesses",
+   "src": "Q115"
+  },
+  {
+   "w": "perception",
+   "pos": "n",
+   "vi": "nhận thức, cảm nhận",
+   "ex": "A: knowledge / C: perception",
+   "src": "Q116"
+  },
+  {
+   "w": "approval",
+   "pos": "n",
+   "vi": "sự chấp thuận",
+   "ex": "A: knowledge / B: approval",
+   "src": "Q116"
+  },
+  {
+   "w": "expert",
+   "pos": "n",
+   "vi": "chuyên gia",
+   "ex": "look for information from expert sources",
+   "src": "Q116"
+  },
+  {
+   "w": "renovation",
+   "pos": "n",
+   "vi": "việc cải tạo, tu sửa",
+   "ex": "completed the renovation of its warehouse",
+   "src": "Q118"
+  },
+  {
+   "w": "warehouse",
+   "pos": "n",
+   "vi": "nhà kho",
+   "ex": "the renovation of its warehouse",
+   "src": "Q118"
+  },
+  {
+   "w": "effectively",
+   "pos": "adv",
+   "vi": "trên thực tế; một cách hiệu quả",
+   "ex": "The store is effectively closed for business.",
+   "src": "Q119"
+  },
+  {
+   "w": "offline",
+   "pos": "adj",
+   "vi": "ngoại tuyến, không hoạt động",
+   "ex": "While its credit card system is offline",
+   "src": "Q119"
+  },
+  {
+   "w": "manufacturer",
+   "pos": "n",
+   "vi": "nhà sản xuất",
+   "ex": "half of the toy manufacturers surveyed",
+   "src": "Q120"
+  },
+  {
+   "w": "nonprofit",
+   "pos": "adj",
+   "vi": "phi lợi nhuận",
+   "ex": "Nonprofit groups may submit up to three applications.",
+   "src": "Q121"
+  },
+  {
+   "w": "application",
+   "pos": "n",
+   "vi": "đơn xin; ứng dụng",
+   "ex": "up to three applications for funding",
+   "src": "Q121"
+  },
+  {
+   "w": "favorably",
+   "pos": "adv",
+   "vi": "một cách tích cực, thuận lợi",
+   "ex": "Critics reacted favorably to the new musical.",
+   "src": "Q122"
+  },
+  {
+   "w": "choreography",
+   "pos": "n",
+   "vi": "vũ đạo",
+   "ex": "impressive choreography",
+   "src": "Q122"
+  },
+  {
+   "w": "in-depth",
+   "pos": "adj",
+   "vi": "chuyên sâu, chi tiết",
+   "ex": "in-depth reviews of books",
+   "src": "Q123"
+  },
+  {
+   "w": "shortage",
+   "pos": "n",
+   "vi": "sự thiếu hụt",
+   "ex": "The ongoing shortage of hardwood",
+   "src": "Q124"
+  },
+  {
+   "w": "soar",
+   "pos": "v",
+   "vi": "tăng vọt",
+   "ex": "caused the price to soar",
+   "src": "Q124"
+  },
+  {
+   "w": "magnetic",
+   "pos": "adj",
+   "vi": "có từ tính",
+   "ex": "Attach the magnetic tray to any flat steel surface.",
+   "src": "Q125"
+  },
+  {
+   "w": "automotive",
+   "pos": "adj",
+   "vi": "thuộc ô tô",
+   "ex": "household or automotive tools",
+   "src": "Q125"
+  },
+  {
+   "w": "extended warranty",
+   "pos": "n",
+   "vi": "bảo hành mở rộng",
+   "ex": "failed to buy an extended warranty",
+   "src": "Q126"
+  },
+  {
+   "w": "neglect",
+   "pos": "v",
+   "vi": "sơ suất, bỏ bê",
+   "ex": "The customer neglected to buy an extended warranty.",
+   "src": "Q126"
+  },
+  {
+   "w": "eligible",
+   "pos": "adj",
+   "vi": "đủ điều kiện",
+   "ex": "it is not eligible for a free repair",
+   "src": "Q126"
+  },
+  {
+   "w": "engaged",
+   "pos": "adj",
+   "vi": "chăm chú, bị cuốn hút",
+   "ex": "the audience appeared to remain engaged",
+   "src": "Q127"
+  },
+  {
+   "w": "vendor",
+   "pos": "n",
+   "vi": "người bán hàng, nhà cung cấp",
+   "ex": "vendors at the Wattville Farm Market",
+   "src": "Q128"
+  },
+  {
+   "w": "handmade",
+   "pos": "adj",
+   "vi": "làm thủ công",
+   "ex": "various handmade goods",
+   "src": "Q128"
+  },
+  {
+   "w": "approximately",
+   "pos": "adv",
+   "vi": "xấp xỉ",
+   "ex": "approximately four hours to drive",
+   "src": "Q129"
+  },
+  {
+   "w": "rigorous",
+   "pos": "adj",
+   "vi": "nghiêm ngặt, kỹ lưỡng",
+   "ex": "undergo rigorous inspections",
+   "src": "Q130"
+  },
+  {
+   "w": "defect",
+   "pos": "n",
+   "vi": "lỗi, khuyết điểm",
+   "ex": "free of defects",
+   "src": "Q130"
+  },
+  {
+   "w": "inspection",
+   "pos": "n",
+   "vi": "cuộc kiểm tra",
+   "ex": "undergo rigorous inspections",
+   "src": "Q130"
+  },
+  {
+   "w": "imperfection",
+   "pos": "n",
+   "vi": "điểm không hoàn hảo",
+   "ex": "small knots are not imperfections",
+   "src": "P6-131"
+  },
+  {
+   "w": "wall-mounted",
+   "pos": "adj",
+   "vi": "gắn tường",
+   "ex": "a wall-mounted oak shelving system",
+   "src": "P6-131"
+  },
+  {
+   "w": "retailer",
+   "pos": "n",
+   "vi": "nhà bán lẻ",
+   "ex": "carried by furniture retailers",
+   "src": "P6-134"
+  },
+  {
+   "w": "detach",
+   "pos": "v",
+   "vi": "tháo ra, rút ra",
+   "ex": "detach the power cord from the outlet",
+   "src": "P6-135"
+  },
+  {
+   "w": "abrasive",
+   "pos": "adj",
+   "vi": "có tính mài mòn",
+   "ex": "damaged by abrasive cleaners",
+   "src": "P6-136"
+  },
+  {
+   "w": "residue",
+   "pos": "n",
+   "vi": "cặn bẩn",
+   "ex": "scrape off any tough residue",
+   "src": "P6-136"
+  },
+  {
+   "w": "submerge",
+   "pos": "v",
+   "vi": "nhúng chìm",
+   "ex": "should never be submerged in water",
+   "src": "P6-137"
+  },
+  {
+   "w": "entrust",
+   "pos": "v",
+   "vi": "giao phó",
+   "ex": "Thank you for entrusting me with the design",
+   "src": "P6-139"
+  },
+  {
+   "w": "convey",
+   "pos": "v",
+   "vi": "truyền đạt",
+   "ex": "the values you want the logo to convey",
+   "src": "P6-139"
+  },
+  {
+   "w": "minimalist",
+   "pos": "adj",
+   "vi": "tối giản",
+   "ex": "the others are minimalist and modern",
+   "src": "P6-140"
+  },
+  {
+   "w": "finalize",
+   "pos": "v",
+   "vi": "hoàn tất",
+   "ex": "I look forward to finalizing the design with you",
+   "src": "P6-142"
+  },
+  {
+   "w": "acquisition",
+   "pos": "n",
+   "vi": "vụ mua lại (công ty)",
+   "ex": "announced the acquisition of Shipley Designs",
+   "src": "P6-143"
+  },
+  {
+   "w": "undisclosed",
+   "pos": "adj",
+   "vi": "không được tiết lộ",
+   "ex": "an undisclosed amount",
+   "src": "P6-143"
+  },
+  {
+   "w": "speculate",
+   "pos": "v",
+   "vi": "suy đoán",
+   "ex": "insiders have speculated about financial challenges",
+   "src": "P6-144"
+  },
+  {
+   "w": "flagship store",
+   "pos": "n",
+   "vi": "cửa hàng đầu tàu",
+   "ex": "including the flagship store here in London",
+   "src": "P6-144"
+  },
+  {
+   "w": "iconic",
+   "pos": "adj",
+   "vi": "mang tính biểu tượng",
+   "ex": "Shipley is an iconic design house",
+   "src": "P6-146"
+  },
+  {
+   "w": "portfolio",
+   "pos": "n",
+   "vi": "danh mục (sản phẩm/đầu tư)",
+   "ex": "to the Locke and Jeeves portfolio",
+   "src": "P6-146"
+  },
+  {
+   "w": "inactivity",
+   "pos": "n",
+   "vi": "sự không hoạt động",
+   "ex": "After six months of inactivity, accounts are closed",
+   "src": "P7-149"
+  },
+  {
+   "w": "deactivation",
+   "pos": "n",
+   "vi": "việc vô hiệu hóa",
+   "ex": "To avoid account deactivation on 20 July",
+   "src": "P7-149"
+  },
+  {
+   "w": "furnace",
+   "pos": "n",
+   "vi": "lò sưởi",
+   "ex": "I have a furnace service appointment",
+   "src": "P7-151"
+  },
+  {
+   "w": "technician",
+   "pos": "n",
+   "vi": "kỹ thuật viên",
+   "ex": "Is a technician on the way?",
+   "src": "P7-151"
+  },
+  {
+   "w": "miscommunication",
+   "pos": "n",
+   "vi": "sự hiểu lầm do thông tin sai",
+   "ex": "I am sorry for any miscommunication.",
+   "src": "P7-151"
+  },
+  {
+   "w": "sufficient",
+   "pos": "adj",
+   "vi": "đủ",
+   "ex": "we must have sufficient staff on hand",
+   "src": "P7-153"
+  },
+  {
+   "w": "preorder",
+   "pos": "n",
+   "vi": "đơn đặt trước",
+   "ex": "Preorders are now being accepted",
+   "src": "P7-156"
+  },
+  {
+   "w": "upgrade",
+   "pos": "v",
+   "vi": "nâng cấp",
+   "ex": "an upgraded camera",
+   "src": "P7-156"
+  },
+  {
+   "w": "sustainable",
+   "pos": "adj",
+   "vi": "bền vững",
+   "ex": "sustainable architectural design",
+   "src": "P7-159"
+  },
+  {
+   "w": "conveys",
+   "pos": "v",
+   "vi": "truyền tải",
+   "ex": "the way the writer conveys this information",
+   "src": "P7-161"
+  },
+  {
+   "w": "prospective",
+   "pos": "adj",
+   "vi": "tiềm năng, sắp tới",
+   "ex": "demonstrating to a prospective employer",
+   "src": "P7-161"
+  },
+  {
+   "w": "proofread",
+   "pos": "v",
+   "vi": "đọc soát lỗi",
+   "ex": "ensure that you have carefully proofread your statement",
+   "src": "P7-161"
+  },
+  {
+   "w": "on-site",
+   "pos": "adj",
+   "vi": "tại hiện trường",
+   "ex": "I am on-site at the Crosley Bridge now.",
+   "src": "P7-165"
+  },
+  {
+   "w": "contract out",
+   "pos": "phr",
+   "vi": "thuê ngoài",
+   "ex": "or do we need to contract it out?",
+   "src": "P7-165"
+  },
+  {
+   "w": "preventive",
+   "pos": "adj",
+   "vi": "mang tính phòng ngừa",
+   "ex": "preventive work may be required",
+   "src": "P7-165"
+  },
+  {
+   "w": "compensate",
+   "pos": "v",
+   "vi": "trả thù lao, bồi thường",
+   "ex": "we will compensate you at the standard rate",
+   "src": "P7-171"
+  },
+  {
+   "w": "vacated",
+   "pos": "adj",
+   "vi": "bị bỏ trống (chức vụ)",
+   "ex": "the newly vacated Senior Director position",
+   "src": "P7-169"
+  },
+  {
+   "w": "immersive",
+   "pos": "adj",
+   "vi": "đắm chìm, tương tác sâu",
+   "ex": "learn the region's history in an immersive way",
+   "src": "P7-172"
+  },
+  {
+   "w": "salvaged",
+   "pos": "adj",
+   "vi": "được thu hồi, tái sử dụng",
+   "ex": "carved from salvaged wood",
+   "src": "P7-176"
+  },
+  {
+   "w": "residential",
+   "pos": "adj",
+   "vi": "thuộc khu dân cư/nhà ở",
+   "ex": "residential cleaning services",
+   "src": "P7-181"
+  },
+  {
+   "w": "secondhand",
+   "pos": "adj",
+   "vi": "đã qua sử dụng",
+   "ex": "We welcome secondhand hardback books",
+   "src": "P7-186"
+  },
+  {
+   "w": "onboarding",
+   "pos": "n",
+   "vi": "quy trình hội nhập nhân viên mới",
+   "ex": "prepare his initial onboarding paperwork",
+   "src": "P7-191"
+  },
+  {
+   "w": "shadow",
+   "pos": "v",
+   "vi": "đi theo học việc",
+   "ex": "have him shadow our team leaders",
+   "src": "P7-191"
+  },
+  {
+   "w": "prototype",
+   "pos": "n",
+   "vi": "mẫu thử nghiệm",
+   "ex": "how prototypes are developed in the product labs",
+   "src": "P7-191"
+  },
+  {
+   "w": "certification",
+   "pos": "n",
+   "vi": "chứng nhận",
+   "ex": "requires certification as a precondition of employment",
+   "src": "P7-197"
+  },
+  {
+   "w": "aerial",
+   "pos": "adj",
+   "vi": "từ trên không",
+   "ex": "aerial videography",
+   "src": "P7-196"
+  },
+  {
+   "w": "investor",
+   "pos": "n",
+   "vi": "nhà đầu tư",
+   "ex": "a video to show investors",
+   "src": "P7-198"
+  }
+ ],
+ "phrases": [
+  {
+   "en": "be due for + N",
+   "vi": "đến hạn/đến lúc làm gì",
+   "ex": "Your company car is due for regular service."
+  },
+  {
+   "en": "be seeking + N",
+   "vi": "đang tìm kiếm",
+   "ex": "The center is seeking new tenants."
+  },
+  {
+   "en": "allow + O + to V",
+   "vi": "cho phép ai làm gì",
+   "ex": "The technology allows trains to switch quickly."
+  },
+  {
+   "en": "promise to V",
+   "vi": "hứa làm gì",
+   "ex": "Mr. Garcia promised to become a mentor."
+  },
+  {
+   "en": "widely available",
+   "vi": "có sẵn rộng rãi",
+   "ex": "Shoes from recycled materials are now widely available."
+  },
+  {
+   "en": "form a partnership with",
+   "vi": "lập quan hệ đối tác với",
+   "ex": "The university has formed partnerships with local businesses."
+  },
+  {
+   "en": "limited knowledge of",
+   "vi": "hiểu biết hạn chế về",
+   "ex": "buyers with limited knowledge of a product"
+  },
+  {
+   "en": "despite + N",
+   "vi": "mặc dù",
+   "ex": "Despite a delay, Thaintech completed the renovation."
+  },
+  {
+   "en": "over the last two years",
+   "vi": "trong hai năm qua",
+   "ex": "increased sales over the last two years"
+  },
+  {
+   "en": "up to + number",
+   "vi": "tối đa là",
+   "ex": "may submit up to three applications"
+  },
+  {
+   "en": "be well-known among + N",
+   "vi": "nổi tiếng trong giới",
+   "ex": "well-known among writers and publishers"
+  },
+  {
+   "en": "cause the price to soar",
+   "vi": "khiến giá tăng vọt",
+   "ex": "The shortage has caused prices to soar."
+  },
+  {
+   "en": "be eligible for + N",
+   "vi": "đủ điều kiện hưởng",
+   "ex": "not eligible for a free repair"
+  },
+  {
+   "en": "neglect to V",
+   "vi": "quên/sơ suất không làm",
+   "ex": "The customer neglected to buy an extended warranty."
+  },
+  {
+   "en": "in addition to + N",
+   "vi": "ngoài ra",
+   "ex": "In addition to fresh fruit, vendors sell handmade goods."
+  },
+  {
+   "en": "whichever + N",
+   "vi": "dù ... nào",
+   "ex": "Whichever route they choose, it takes four hours."
+  },
+  {
+   "en": "be free of defects",
+   "vi": "không có lỗi",
+   "ex": "to ensure they are free of defects"
+  },
+  {
+   "en": "undergo inspections",
+   "vi": "trải qua kiểm tra",
+   "ex": "All hand tools undergo rigorous inspections."
+  },
+  {
+   "en": "rather than + V/N",
+   "vi": "thay vì",
+   "ex": "Rather than scrape off residue, soak the pot."
+  },
+  {
+   "en": "let me know + wh-clause",
+   "vi": "hãy cho tôi biết",
+   "ex": "let me know which you like"
+  },
+  {
+   "en": "look forward to + V-ing",
+   "vi": "mong chờ",
+   "ex": "I look forward to finalizing the design with you."
+  },
+  {
+   "en": "come as no surprise to",
+   "vi": "không gây bất ngờ với",
+   "ex": "The purchase comes as no surprise to insiders."
+  },
+  {
+   "en": "on the way",
+   "vi": "đang trên đường đến",
+   "ex": "Is a technician on the way to my house?"
+  },
+  {
+   "en": "as soon as possible",
+   "vi": "càng sớm càng tốt",
+   "ex": "You will receive a response as soon as possible."
+  },
+  {
+   "en": "no later than + date",
+   "vi": "muộn nhất là",
+   "ex": "no later than Monday, May 8"
+  },
+  {
+   "en": "move up the date",
+   "vi": "dời sớm ngày",
+   "ex": "consider moving up the date of the next inspection"
+  },
+  {
+   "en": "short notice",
+   "vi": "thông báo gấp",
+   "ex": "I know it's short notice."
+  },
+  {
+   "en": "in exchange for",
+   "vi": "đổi lấy",
+   "ex": "secondhand books in exchange for shop credit"
+  },
+  {
+   "en": "be regarded for",
+   "vi": "được đánh giá cao vì",
+   "ex": "a policy for which the company is highly regarded"
+  },
+  {
+   "en": "a hub for",
+   "vi": "trung tâm của",
+   "ex": "a hub for environmentally responsible building"
+  }
+ ],
+ "patterns": [
+  {
+   "en": "Thank you for entrusting me with ...",
+   "vi": "Cảm ơn bạn đã tin tưởng giao cho tôi ...",
+   "use": "cảm ơn"
+  },
+  {
+   "en": "I have attached ... for you.",
+   "vi": "Tôi đã đính kèm ... cho bạn.",
+   "use": "gửi tài liệu qua email"
+  },
+  {
+   "en": "Once you review ..., let me know ...",
+   "vi": "Sau khi xem xét ..., hãy cho tôi biết ...",
+   "use": "yêu cầu phản hồi"
+  },
+  {
+   "en": "I look forward to + V-ing.",
+   "vi": "Tôi mong được ...",
+   "use": "kết thư"
+  },
+  {
+   "en": "Please see the attached ...",
+   "vi": "Vui lòng xem tài liệu đính kèm ...",
+   "use": "hướng dẫn"
+  },
+  {
+   "en": "To avoid ..., simply sign in before that date.",
+   "vi": "Để tránh ..., chỉ cần đăng nhập trước ngày đó.",
+   "use": "nhắc nhở"
+  },
+  {
+   "en": "Feel free to contact ... if there is any way we can serve you.",
+   "vi": "Cứ liên hệ nếu chúng tôi có thể giúp gì.",
+   "use": "hỗ trợ khách hàng"
+  },
+  {
+   "en": "I am sorry for any miscommunication.",
+   "vi": "Tôi xin lỗi vì sự nhầm lẫn.",
+   "use": "xin lỗi"
+  },
+  {
+   "en": "Our apologies, Mr. ... I will see if we can ...",
+   "vi": "Xin lỗi ông ... Tôi sẽ xem liệu chúng tôi có thể ...",
+   "use": "xin lỗi"
+  },
+  {
+   "en": "Kindly submit your request by ...",
+   "vi": "Vui lòng nộp yêu cầu trước ...",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "Thank you for your assistance.",
+   "vi": "Cảm ơn sự hỗ trợ của bạn.",
+   "use": "cảm ơn"
+  },
+  {
+   "en": "announced today the acquisition of ...",
+   "vi": "hôm nay thông báo việc mua lại ...",
+   "use": "thông báo"
+  },
+  {
+   "en": "If you are interested in participating, please call me at ...",
+   "vi": "Nếu bạn muốn tham gia, vui lòng gọi ...",
+   "use": "tuyển người tham gia"
+  },
+  {
+   "en": "I am writing to gauge your interest in ...",
+   "vi": "Tôi viết thư để tìm hiểu mức độ quan tâm của bạn đến ...",
+   "use": "đề nghị"
+  },
+  {
+   "en": "Please let me know your answer as soon as possible.",
+   "vi": "Xin cho tôi biết câu trả lời sớm.",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "Join your colleagues for ... to welcome ...",
+   "vi": "Hãy cùng đồng nghiệp ... để chào đón ...",
+   "use": "mời sự kiện"
+  },
+  {
+   "en": "Contact us at ... to request a price quote.",
+   "vi": "Liên hệ ... để yêu cầu báo giá.",
+   "use": "quảng cáo"
+  }
+ ],
+ "p7vocab": [
+  {
+   "n": 153,
+   "w": "ordinarily",
+   "syn": "typically (thường thường)",
+   "note": "'ordinarily our busiest time' = thông thường là thời điểm bận nhất; typically cùng nghĩa 'thường lệ'."
+  },
+  {
+   "n": 185,
+   "w": "just",
+   "syn": "exactly (đúng lúc)",
+   "note": "'just the right time' = đúng thời điểm thích hợp; just = exactly, không phải 'simply' hay 'directly'."
+  }
+ ]
+}

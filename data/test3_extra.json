@@ -1,0 +1,2552 @@
+{
+ "test": 3,
+ "vocab": [
+  {
+   "w": "youth",
+   "pos": "n",
+   "vi": "tuổi trẻ, sự trẻ trung",
+   "ex": "Despite her youth, Ms. Cho is already quite popular on social media.",
+   "src": "Q101",
+   "fam": "young (adj) – youth (n) – youthful (adj)"
+  },
+  {
+   "w": "popular",
+   "pos": "adj",
+   "vi": "nổi tiếng, được ưa chuộng",
+   "ex": "Ms. Cho is already quite popular on social media.",
+   "src": "Q101",
+   "fam": "popular (adj) – popularity (n) – popularize (v)"
+  },
+  {
+   "w": "distribute",
+   "pos": "v",
+   "vi": "phân phát, phân phối",
+   "ex": "Most of the materials distributed at last month's conference are now online.",
+   "src": "Q102",
+   "fam": "distribute (v) – distributor (n) – distribution (n)"
+  },
+  {
+   "w": "accounting",
+   "pos": "n",
+   "vi": "kế toán",
+   "ex": "The accounting department will conduct a full-scale review.",
+   "src": "Q102",
+   "fam": "account (n/v) – accountant (n) – accounting (n)"
+  },
+  {
+   "w": "material",
+   "pos": "n",
+   "vi": "tài liệu, vật liệu",
+   "ex": "Most of the materials are now available online.",
+   "src": "Q102"
+  },
+  {
+   "w": "conference",
+   "pos": "n",
+   "vi": "hội nghị",
+   "ex": "Materials distributed at last month's accounting conference.",
+   "src": "Q102"
+  },
+  {
+   "w": "full-scale",
+   "pos": "adj",
+   "vi": "toàn diện, quy mô đầy đủ",
+   "ex": "A full-scale review will be conducted by the accounting department.",
+   "src": "Q103"
+  },
+  {
+   "w": "reviewer",
+   "pos": "n",
+   "vi": "người rà soát, người đánh giá",
+   "ex": "A reviewer must hold a bachelor's degree.",
+   "src": "Q103 (đáp án sai)",
+   "fam": "review (v/n) – reviewer (n)"
+  },
+  {
+   "w": "vice president",
+   "pos": "n",
+   "vi": "phó chủ tịch",
+   "ex": "Vice president Lucille Jeris has been promoted to president.",
+   "src": "Q104"
+  },
+  {
+   "w": "decorated",
+   "pos": "adj",
+   "vi": "được trao huân chương; được trang trí",
+   "ex": "The decorated veteran gave a speech.",
+   "src": "Q104 (đáp án sai)",
+   "fam": "decorate (v) – decoration (n) – decorative (adj)"
+  },
+  {
+   "w": "respond",
+   "pos": "v",
+   "vi": "phản hồi, trả lời",
+   "ex": "Please respond no later than October 20.",
+   "src": "Q104 / P7-151",
+   "fam": "respond (v) – response (n) – responsive (adj)"
+  },
+  {
+   "w": "provide",
+   "pos": "v",
+   "vi": "cung cấp",
+   "ex": "Thank you for providing feedback on your recent transaction.",
+   "src": "Q104 / P6-134",
+   "fam": "provide (v) – provider (n) – provision (n)"
+  },
+  {
+   "w": "regular",
+   "pos": "adj",
+   "vi": "đều đặn, thường xuyên",
+   "ex": "Employees who take regular breaks are more productive.",
+   "src": "Q105",
+   "fam": "regular (adj) – regularly (adv) – regularity (n)"
+  },
+  {
+   "w": "break",
+   "pos": "n",
+   "vi": "giờ nghỉ giải lao",
+   "ex": "Employees who take regular breaks are more productive.",
+   "src": "Q105"
+  },
+  {
+   "w": "productivity",
+   "pos": "n",
+   "vi": "năng suất",
+   "ex": "Productivity reductions will likely occur next month.",
+   "src": "Q105 / P6-145",
+   "fam": "produce (v) – producer (n) – product (n) – production (n) – productive (adj) – productively (adv) – productivity (n)"
+  },
+  {
+   "w": "photocopier",
+   "pos": "n",
+   "vi": "máy photocopy",
+   "ex": "Customers of Twins Photocopiers are encouraged to contact a technician.",
+   "src": "Q106"
+  },
+  {
+   "w": "encourage",
+   "pos": "v",
+   "vi": "khuyến khích",
+   "ex": "Customers are encouraged to contact a technician.",
+   "src": "Q106 / P7-177",
+   "fam": "encourage (v) – encouragement (n) – encouraging (adj)"
+  },
+  {
+   "w": "structure",
+   "pos": "n",
+   "vi": "cấu trúc",
+   "ex": "The company will approve a new organizational structure.",
+   "src": "Q106 (đáp án sai) / P7-172",
+   "fam": "structure (n/v) – structural (adj) – structured (adj)"
+  },
+  {
+   "w": "traffic",
+   "pos": "n",
+   "vi": "giao thông, xe cộ",
+   "ex": "The heavy traffic caused Ms. Ikeda to miss her flight.",
+   "src": "Q107"
+  },
+  {
+   "w": "nearly",
+   "pos": "adv",
+   "vi": "gần như, suýt",
+   "ex": "The heavy traffic nearly caused Ms. Ikeda to miss her flight.",
+   "src": "Q107",
+   "fam": "near (adj/prep/v) – nearly (adv) – nearness (n)"
+  },
+  {
+   "w": "originally",
+   "pos": "adv",
+   "vi": "ban đầu, vốn dĩ",
+   "ex": "The event was originally scheduled for May.",
+   "src": "Q108 (đáp án sai) / P6-135",
+   "fam": "origin (n) – original (adj) – originally (adv) – originate (v)"
+  },
+  {
+   "w": "probably",
+   "pos": "adv",
+   "vi": "có lẽ, nhiều khả năng",
+   "ex": "The merger will probably take place next year.",
+   "src": "Q108",
+   "fam": "probable (adj) – probably (adv) – probability (n)"
+  },
+  {
+   "w": "regularly",
+   "pos": "adv",
+   "vi": "thường xuyên, định kỳ",
+   "ex": "Machines should be inspected regularly.",
+   "src": "Q108 (đáp án sai)"
+  },
+  {
+   "w": "thoughtfully",
+   "pos": "adv",
+   "vi": "chu đáo, ân cần",
+   "ex": "She thoughtfully replied to every message.",
+   "src": "Q108 (đáp án sai)",
+   "fam": "thought (n) – thoughtful (adj) – thoughtfully (adv)"
+  },
+  {
+   "w": "various",
+   "pos": "adj",
+   "vi": "đa dạng, nhiều loại",
+   "ex": "The inn has various beautiful guest rooms.",
+   "src": "Q109",
+   "fam": "vary (v) – variety (n) – various (adj) – variously (adv)"
+  },
+  {
+   "w": "throughout",
+   "pos": "prep",
+   "vi": "khắp, suốt",
+   "ex": "The station will remain open throughout.",
+   "src": "Q109 / P7-149"
+  },
+  {
+   "w": "guest room",
+   "pos": "n",
+   "vi": "phòng khách (khách sạn)",
+   "ex": "The inn has beautiful guest rooms.",
+   "src": "Q109"
+  },
+  {
+   "w": "avenue",
+   "pos": "n",
+   "vi": "đại lộ",
+   "ex": "The shop is located at Gordon Avenue and Hutch Street.",
+   "src": "Q110"
+  },
+  {
+   "w": "aside from",
+   "pos": "prep",
+   "vi": "ngoài ra, ngoại trừ",
+   "ex": "Aside from a few errors, the report was accurate.",
+   "src": "Q110 (đáp án sai)"
+  },
+  {
+   "w": "acceptability",
+   "pos": "n",
+   "vi": "tính chấp nhận được",
+   "ex": "The acceptability of the proposal is under review.",
+   "src": "Q111 (đáp án sai)",
+   "fam": "accept (v) – acceptance (n) – acceptable (adj) – acceptably (adv) – acceptability (n)"
+  },
+  {
+   "w": "transportation",
+   "pos": "n",
+   "vi": "giao thông, vận tải",
+   "ex": "Most residents rated the city's transportation app as acceptable.",
+   "src": "Q111"
+  },
+  {
+   "w": "medical fair",
+   "pos": "n",
+   "vi": "hội chợ y tế",
+   "ex": "Dr. Cheung is representing the hospital at next weekend's medical fair.",
+   "src": "Q112"
+  },
+  {
+   "w": "financially",
+   "pos": "adv",
+   "vi": "về mặt tài chính",
+   "ex": "Frankie's Boutique had a financially profitable quarter.",
+   "src": "Q113",
+   "fam": "finance (n/v) – financial (adj) – financially (adv)"
+  },
+  {
+   "w": "quarter",
+   "pos": "n",
+   "vi": "quý (3 tháng)",
+   "ex": "The boutique had a profitable quarter.",
+   "src": "Q113"
+  },
+  {
+   "w": "reduce",
+   "pos": "v",
+   "vi": "giảm",
+   "ex": "Frankie's took measures to reduce costs.",
+   "src": "Q113",
+   "fam": "reduce (v) – reduction (n) – reduced (adj)"
+  },
+  {
+   "w": "plain",
+   "pos": "adj",
+   "vi": "đơn giản, giản dị",
+   "ex": "The packaging was plain but elegant.",
+   "src": "Q113 (đáp án sai)"
+  },
+  {
+   "w": "additional",
+   "pos": "adj",
+   "vi": "bổ sung, thêm",
+   "ex": "An additional fee applies for expedited delivery.",
+   "src": "Q113 (đáp án sai)",
+   "fam": "add (v) – addition (n) – additional (adj) – additionally (adv)"
+  },
+  {
+   "w": "submit",
+   "pos": "v",
+   "vi": "nộp, đệ trình",
+   "ex": "Deb's Gifting submitted the lowest bid.",
+   "src": "Q114 / P7-149",
+   "fam": "submit (v) – submission (n)"
+  },
+  {
+   "w": "supply",
+   "pos": "v/n",
+   "vi": "cung cấp; nguồn cung",
+   "ex": "Milne Associates designs and supplies seats to theatres.",
+   "src": "Q114 / P7-181",
+   "fam": "supply (v/n) – supplier (n) – supplies (n)"
+  },
+  {
+   "w": "holiday card",
+   "pos": "n",
+   "vi": "thiệp ngày lễ",
+   "ex": "Deb's Gifting will supply this year's holiday cards.",
+   "src": "Q114"
+  },
+  {
+   "w": "institute",
+   "pos": "n",
+   "vi": "viện, học viện",
+   "ex": "The Whitetail Institute is the only organization that tracks deer populations.",
+   "src": "Q115",
+   "fam": "institute (n/v) – institution (n) – institutional (adj)"
+  },
+  {
+   "w": "population",
+   "pos": "n",
+   "vi": "dân số, quần thể",
+   "ex": "It tracks deer populations in suburban areas.",
+   "src": "Q115"
+  },
+  {
+   "w": "suburban",
+   "pos": "adj",
+   "vi": "thuộc ngoại ô",
+   "ex": "Rapidly expanding suburban areas.",
+   "src": "Q115",
+   "fam": "suburb (n) – suburban (adj)"
+  },
+  {
+   "w": "neighborhood",
+   "pos": "n",
+   "vi": "khu phố, vùng lân cận",
+   "ex": "The shop is in a quiet neighborhood.",
+   "src": "Q115 (đáp án sai)"
+  },
+  {
+   "w": "official",
+   "pos": "adj/n",
+   "vi": "chính thức; quan chức",
+   "ex": "The official opening of the Prosner Wing.",
+   "src": "Q115 (đáp án sai) / P7-151",
+   "fam": "office (n) – official (n/adj) – officially (adv)"
+  },
+  {
+   "w": "organization",
+   "pos": "n",
+   "vi": "tổ chức",
+   "ex": "The Whitetail Institute is the only organization that tracks deer.",
+   "src": "Q115",
+   "fam": "organize (v) – organizer (n) – organization (n) – organizational (adj)"
+  },
+  {
+   "w": "committee",
+   "pos": "n",
+   "vi": "ủy ban",
+   "ex": "The committee members who attended are listed in the appendix.",
+   "src": "Q116"
+  },
+  {
+   "w": "attend",
+   "pos": "v",
+   "vi": "tham dự",
+   "ex": "The committee members who attended the meeting are listed.",
+   "src": "Q116 / P7-182",
+   "fam": "attend (v) – attendee (n) – attendance (n)"
+  },
+  {
+   "w": "investment",
+   "pos": "n",
+   "vi": "khoản đầu tư",
+   "ex": "The app provides insights to investment professionals.",
+   "src": "Q117",
+   "fam": "invest (v) – investor (n) – investment (n)"
+  },
+  {
+   "w": "specifically",
+   "pos": "adv",
+   "vi": "một cách đặc biệt, cụ thể",
+   "ex": "The app is specifically designed for investment professionals.",
+   "src": "Q117",
+   "fam": "specify (v) – specific (adj) – specifically (adv) – specification (n)"
+  },
+  {
+   "w": "professional",
+   "pos": "n/adj",
+   "vi": "chuyên gia; chuyên nghiệp",
+   "ex": "Insights to investment professionals.",
+   "src": "Q117 / P7-161",
+   "fam": "profession (n) – professional (n/adj) – professionally (adv)"
+  },
+  {
+   "w": "night driving",
+   "pos": "n",
+   "vi": "lái xe ban đêm",
+   "ex": "More people struggle with night driving than believed.",
+   "src": "Q118"
+  },
+  {
+   "w": "action plan",
+   "pos": "n",
+   "vi": "kế hoạch hành động",
+   "ex": "Each department must develop an action plan.",
+   "src": "Q119"
+  },
+  {
+   "w": "effect",
+   "pos": "n",
+   "vi": "tác động, hiệu quả",
+   "ex": "The new policy took effect on Monday.",
+   "src": "Q119 (đáp án sai)",
+   "fam": "effect (n) – effective (adj) – effectively (adv)"
+  },
+  {
+   "w": "apology",
+   "pos": "n",
+   "vi": "lời xin lỗi",
+   "ex": "The company issued an apology to customers.",
+   "src": "Q119 (đáp án sai)",
+   "fam": "apologize (v) – apology (n)"
+  },
+  {
+   "w": "confirmation",
+   "pos": "n",
+   "vi": "sự xác nhận",
+   "ex": "Please wait for confirmation of your reservation.",
+   "src": "Q119 (đáp án sai)",
+   "fam": "confirm (v) – confirmation (n)"
+  },
+  {
+   "w": "training material",
+   "pos": "n",
+   "vi": "tài liệu đào tạo",
+   "ex": "Our online training materials improve job seekers' skills.",
+   "src": "Q120"
+  },
+  {
+   "w": "emotionally",
+   "pos": "adv",
+   "vi": "về mặt cảm xúc",
+   "ex": "The film was emotionally powerful.",
+   "src": "Q120 (đáp án sai)"
+  },
+  {
+   "w": "spaciously",
+   "pos": "adv",
+   "vi": "một cách rộng rãi",
+   "ex": "The rooms are spaciously arranged.",
+   "src": "Q120 (đáp án sai)",
+   "fam": "space (n) – spacious (adj) – spaciously (adv)"
+  },
+  {
+   "w": "randomly",
+   "pos": "adv",
+   "vi": "ngẫu nhiên",
+   "ex": "Winners are selected randomly.",
+   "src": "Q120 (đáp án sai)",
+   "fam": "random (adj) – randomly (adv)"
+  },
+  {
+   "w": "director",
+   "pos": "n",
+   "vi": "giám đốc",
+   "ex": "Ms. Yamada, former director of the Midlands Chamber of Commerce.",
+   "src": "Q121 / P7-159"
+  },
+  {
+   "w": "chamber of commerce",
+   "pos": "n",
+   "vi": "phòng thương mại",
+   "ex": "Ms. Yamada was director of the Midlands Chamber of Commerce.",
+   "src": "Q121"
+  },
+  {
+   "w": "trade commission",
+   "pos": "n",
+   "vi": "ủy ban thương mại",
+   "ex": "Appointed to the state trade commission.",
+   "src": "Q121"
+  },
+  {
+   "w": "formalize",
+   "pos": "v",
+   "vi": "chính thức hóa",
+   "ex": "The two firms will formalize their agreement.",
+   "src": "Q121 (đáp án sai)",
+   "fam": "form (n/v) – formal (adj) – formally (adv) – formality (n) – formalize (v)"
+  },
+  {
+   "w": "formality",
+   "pos": "n",
+   "vi": "thủ tục, nghi thức",
+   "ex": "Signing the form is a mere formality.",
+   "src": "Q121 (đáp án sai)"
+  },
+  {
+   "w": "memory",
+   "pos": "n",
+   "vi": "bộ nhớ, trí nhớ",
+   "ex": "The software uses computer memory efficiently.",
+   "src": "Q122"
+  },
+  {
+   "w": "far from",
+   "pos": "phr",
+   "vi": "còn lâu mới, hoàn toàn không",
+   "ex": "The project is far from finished.",
+   "src": "Q122 (đáp án sai)"
+  },
+  {
+   "w": "as for",
+   "pos": "prep",
+   "vi": "còn về, đối với",
+   "ex": "As for the budget, we will discuss it later.",
+   "src": "Q122 (đáp án sai)"
+  },
+  {
+   "w": "out of",
+   "pos": "prep",
+   "vi": "ra khỏi, hết",
+   "ex": "We are out of stock.",
+   "src": "Q122 (đáp án sai)"
+  },
+  {
+   "w": "newsletter",
+   "pos": "n",
+   "vi": "bản tin định kỳ",
+   "ex": "A monthly newsletter is an excellent way to promote your group's activities.",
+   "src": "Q123"
+  },
+  {
+   "w": "activity",
+   "pos": "n",
+   "vi": "hoạt động",
+   "ex": "Promote your group's activities and events.",
+   "src": "Q123",
+   "fam": "act (v) – action (n) – active (adj) – activity (n)"
+  },
+  {
+   "w": "realize",
+   "pos": "v",
+   "vi": "nhận ra; thực hiện hóa",
+   "ex": "We realized the error too late.",
+   "src": "Q123 (đáp án sai)",
+   "fam": "realize (v) – realization (n) – real (adj)"
+  },
+  {
+   "w": "propose",
+   "pos": "v",
+   "vi": "đề xuất",
+   "ex": "She proposed a new marketing budget.",
+   "src": "Q123 (đáp án sai) / P7-172",
+   "fam": "propose (v) – proposal (n)"
+  },
+  {
+   "w": "observe",
+   "pos": "v",
+   "vi": "quan sát; tuân thủ",
+   "ex": "Employees must observe safety rules.",
+   "src": "Q123 (đáp án sai)",
+   "fam": "observe (v) – observer (n) – observation (n) – observance (n)"
+  },
+  {
+   "w": "on site",
+   "pos": "adv/adj",
+   "vi": "tại chỗ, tại địa điểm",
+   "ex": "The hotel does not have a restaurant on site.",
+   "src": "Q124 / P6-138"
+  },
+  {
+   "w": "dining option",
+   "pos": "n",
+   "vi": "lựa chọn ăn uống",
+   "ex": "There are many dining options nearby.",
+   "src": "Q124"
+  },
+  {
+   "w": "nearby",
+   "pos": "adv/adj",
+   "vi": "gần đó",
+   "ex": "There are many dining options nearby.",
+   "src": "Q124"
+  },
+  {
+   "w": "such as",
+   "pos": "phr",
+   "vi": "chẳng hạn như",
+   "ex": "Fruits such as apples and pears.",
+   "src": "Q124 (đáp án sai)"
+  },
+  {
+   "w": "slight",
+   "pos": "adj",
+   "vi": "nhẹ, nhỏ",
+   "ex": "A slight decline in revenue from the previous quarter.",
+   "src": "Q125",
+   "fam": "slight (adj) – slightly (adv)"
+  },
+  {
+   "w": "previous",
+   "pos": "adj",
+   "vi": "trước đó",
+   "ex": "Revenue declined from the previous quarter.",
+   "src": "Q125",
+   "fam": "previous (adj) – previously (adv)"
+  },
+  {
+   "w": "component",
+   "pos": "n",
+   "vi": "linh kiện, thành phần",
+   "ex": "Blakely Components is moving forward with its plan.",
+   "src": "Q125"
+  },
+  {
+   "w": "dairy",
+   "pos": "n",
+   "vi": "sữa, ngành sữa",
+   "ex": "Abelia Dairy Company has undergone several changes.",
+   "src": "Q126"
+  },
+  {
+   "w": "beside",
+   "pos": "prep",
+   "vi": "bên cạnh",
+   "ex": "The parking lot is beside the main entrance.",
+   "src": "Q126 (đáp án sai)",
+   "fam": "beside (prep) ≠ besides (adv/prep: ngoài ra)"
+  },
+  {
+   "w": "community theater",
+   "pos": "n",
+   "vi": "nhà hát cộng đồng",
+   "ex": "Opal City's Community Theater is holding auditions.",
+   "src": "Q127"
+  },
+  {
+   "w": "spring production",
+   "pos": "n",
+   "vi": "vở diễn mùa xuân",
+   "ex": "Auditions for its spring production.",
+   "src": "Q127"
+  },
+  {
+   "w": "pack",
+   "pos": "v",
+   "vi": "đóng gói, xếp đồ",
+   "ex": "Mr. Kane packed so hastily that he forgot his suit.",
+   "src": "Q128",
+   "fam": "pack (v) – package (n) – packaging (n)"
+  },
+  {
+   "w": "enormously",
+   "pos": "adv",
+   "vi": "cực kỳ, rất",
+   "ex": "The firm has grown enormously.",
+   "src": "Q128 (đáp án sai)",
+   "fam": "enormous (adj) – enormously (adv)"
+  },
+  {
+   "w": "briefly",
+   "pos": "adv",
+   "vi": "ngắn gọn, thoáng qua",
+   "ex": "She briefly described the plan.",
+   "src": "Q128 (đáp án sai)",
+   "fam": "brief (adj/v) – briefing (n) – briefly (adv)"
+  },
+  {
+   "w": "mysteriously",
+   "pos": "adv",
+   "vi": "một cách bí ẩn",
+   "ex": "The file mysteriously disappeared.",
+   "src": "Q128 (đáp án sai)",
+   "fam": "mystery (n) – mysterious (adj)"
+  },
+  {
+   "w": "suit and tie",
+   "pos": "n",
+   "vi": "com-lê và cà vạt",
+   "ex": "He forgot to bring a suit and tie for tomorrow's dinner.",
+   "src": "Q128"
+  },
+  {
+   "w": "schedule",
+   "pos": "n/v",
+   "vi": "lịch trình; lên lịch",
+   "ex": "Ms. Morris revised the schedule to allow her team to attend.",
+   "src": "Q129 / P7-191",
+   "fam": "schedule (n/v) – scheduling (n)"
+  },
+  {
+   "w": "training program",
+   "pos": "n",
+   "vi": "chương trình đào tạo",
+   "ex": "Long before the training program began.",
+   "src": "Q129"
+  },
+  {
+   "w": "whereas",
+   "pos": "conj",
+   "vi": "trong khi (đối lập)",
+   "ex": "Sales rose in May whereas costs fell.",
+   "src": "Q130 (đáp án sai)"
+  },
+  {
+   "w": "regarding",
+   "pos": "prep",
+   "vi": "về việc, liên quan đến",
+   "ex": "I am writing regarding your order.",
+   "src": "Q130 (đáp án sai)"
+  },
+  {
+   "w": "unlike",
+   "pos": "prep",
+   "vi": "không giống như",
+   "ex": "Unlike last year, sales are strong.",
+   "src": "Q130 (đáp án sai)"
+  },
+  {
+   "w": "take advantage of",
+   "pos": "phr",
+   "vi": "tận dụng",
+   "ex": "Take advantage of double rewards for a limited time!",
+   "src": "P6-131"
+  },
+  {
+   "w": "shopping spree",
+   "pos": "n",
+   "vi": "đợt mua sắm thả ga",
+   "ex": "Stretch your holiday season's shopping spree into January.",
+   "src": "P6-131"
+  },
+  {
+   "w": "reward",
+   "pos": "v/n",
+   "vi": "thưởng; phần thưởng",
+   "ex": "We will reward you with $4 cash back.",
+   "src": "P6-131",
+   "fam": "reward (v/n) – rewarding (adj)"
+  },
+  {
+   "w": "purchase",
+   "pos": "n/v",
+   "vi": "việc mua; mua",
+   "ex": "$4 cash back on every purchase of $50 or more.",
+   "src": "P6-131",
+   "fam": "purchase (n/v) – purchaser (n)"
+  },
+  {
+   "w": "additionally",
+   "pos": "adv",
+   "vi": "ngoài ra",
+   "ex": "Additionally, cashback rewards will be deposited into a savings account.",
+   "src": "P6-132"
+  },
+  {
+   "w": "automatically",
+   "pos": "adv",
+   "vi": "một cách tự động",
+   "ex": "Rewards will be automatically deposited.",
+   "src": "P6-132",
+   "fam": "automate (v) – automation (n) – automatic (adj) – automatically (adv)"
+  },
+  {
+   "w": "savings account",
+   "pos": "n",
+   "vi": "tài khoản tiết kiệm",
+   "ex": "Deposited into a separate Avanti savings account.",
+   "src": "P6-132"
+  },
+  {
+   "w": "separate",
+   "pos": "adj",
+   "vi": "riêng biệt",
+   "ex": "A separate savings account.",
+   "src": "P6-132",
+   "fam": "separate (adj/v) – separation (n) – separately (adv)"
+  },
+  {
+   "w": "alternatively",
+   "pos": "adv",
+   "vi": "hoặc là, thay vào đó",
+   "ex": "Alternatively, enroll through our app.",
+   "src": "P6-133",
+   "fam": "alternate (v/adj) – alternative (n/adj) – alternatively (adv)"
+  },
+  {
+   "w": "likewise",
+   "pos": "adv",
+   "vi": "tương tự như vậy",
+   "ex": "He signed the form; likewise, she signed hers.",
+   "src": "P6-133 (đáp án sai)"
+  },
+  {
+   "w": "nevertheless",
+   "pos": "adv",
+   "vi": "tuy nhiên",
+   "ex": "The offer is small; nevertheless, it is useful.",
+   "src": "P6-133 (đáp án sai)"
+  },
+  {
+   "w": "frequently",
+   "pos": "adv",
+   "vi": "thường xuyên",
+   "ex": "Frequently asked questions.",
+   "src": "P6-133 (đáp án sai)",
+   "fam": "frequent (adj) – frequently (adv) – frequency (n)"
+  },
+  {
+   "w": "mobile app",
+   "pos": "n",
+   "vi": "ứng dụng di động",
+   "ex": "Enroll on Avanti's mobile or desktop app.",
+   "src": "P6-133 / P7-153"
+  },
+  {
+   "w": "banking industry",
+   "pos": "n",
+   "vi": "ngành ngân hàng",
+   "ex": "A common practice in the banking industry.",
+   "src": "P6-134"
+  },
+  {
+   "w": "promotion",
+   "pos": "n",
+   "vi": "khuyến mãi; sự thăng chức",
+   "ex": "The double-rewards promotion ends on January 31.",
+   "src": "P6-134 / P6-136"
+  },
+  {
+   "w": "feedback",
+   "pos": "n",
+   "vi": "phản hồi, góp ý",
+   "ex": "Thank you for providing feedback.",
+   "src": "P6-134 / P7-164"
+  },
+  {
+   "w": "instead",
+   "pos": "adv",
+   "vi": "thay vào đó",
+   "ex": "Instead, Winnie will serve as regional distribution manager.",
+   "src": "P6-135"
+  },
+  {
+   "w": "regardless",
+   "pos": "adv",
+   "vi": "bất chấp",
+   "ex": "Regardless, the schedule stays the same.",
+   "src": "P6-135 (đáp án sai)"
+  },
+  {
+   "w": "moreover",
+   "pos": "adv",
+   "vi": "hơn nữa",
+   "ex": "Moreover, the fee is waived.",
+   "src": "P6-135 (đáp án sai)"
+  },
+  {
+   "w": "regional",
+   "pos": "adj",
+   "vi": "thuộc khu vực",
+   "ex": "Regional distribution manager.",
+   "src": "P6-135 / P7-164",
+   "fam": "region (n) – regional (adj) – regionally (adv)"
+  },
+  {
+   "w": "captain",
+   "pos": "n",
+   "vi": "đội trưởng",
+   "ex": "Winnie Liu, our longtime team captain.",
+   "src": "P6-135"
+  },
+  {
+   "w": "thrilled",
+   "pos": "adj",
+   "vi": "rất phấn khởi",
+   "ex": "We are thrilled about her promotion.",
+   "src": "P6-136",
+   "fam": "thrill (v/n) – thrilling (adj) – thrilled (adj)"
+  },
+  {
+   "w": "availability",
+   "pos": "n",
+   "vi": "sự sẵn có, thời gian rảnh",
+   "ex": "Please check availability.",
+   "src": "P6-136 (đáp án sai)",
+   "fam": "available (adj) – unavailable (adj) – availability (n)"
+  },
+  {
+   "w": "cooperation",
+   "pos": "n",
+   "vi": "sự hợp tác",
+   "ex": "Thank you for your cooperation.",
+   "src": "P6-136 (đáp án sai)",
+   "fam": "cooperate (v) – cooperation (n) – cooperative (adj)"
+  },
+  {
+   "w": "generosity",
+   "pos": "n",
+   "vi": "sự hào phóng",
+   "ex": "We thank donors for their generosity.",
+   "src": "P6-136 (đáp án sai)",
+   "fam": "generous (adj) – generosity (n)"
+  },
+  {
+   "w": "break room",
+   "pos": "n",
+   "vi": "phòng nghỉ nhân viên",
+   "ex": "A party in the break room at 3:00 p.m.",
+   "src": "P6-137"
+  },
+  {
+   "w": "host",
+   "pos": "v",
+   "vi": "tổ chức, đăng cai",
+   "ex": "We will be hosting a party for Winnie.",
+   "src": "P6-137",
+   "fam": "host (v/n)"
+  },
+  {
+   "w": "maintenance",
+   "pos": "n",
+   "vi": "bảo trì",
+   "ex": "The break room is currently closed for maintenance.",
+   "src": "P6-138",
+   "fam": "maintain (v) – maintenance (n)"
+  },
+  {
+   "w": "potential",
+   "pos": "adj",
+   "vi": "tiềm năng",
+   "ex": "How to pitch your start-up to a potential investor.",
+   "src": "P6-139",
+   "fam": "potential (adj/n) – potentially (adv)"
+  },
+  {
+   "w": "suspense",
+   "pos": "n",
+   "vi": "sự hồi hộp, chờ đợi",
+   "ex": "Do not keep them in suspense.",
+   "src": "P6-139"
+  },
+  {
+   "w": "asset",
+   "pos": "n",
+   "vi": "tài sản, lợi thế",
+   "ex": "Your team may be its greatest asset.",
+   "src": "P6-139"
+  },
+  {
+   "w": "dynamic",
+   "pos": "adj",
+   "vi": "năng động",
+   "ex": "Your company's young, dynamic team.",
+   "src": "P6-139"
+  },
+  {
+   "w": "valuable",
+   "pos": "adj",
+   "vi": "quý giá",
+   "ex": "Years of valuable experience.",
+   "src": "P6-140",
+   "fam": "value (n/v) – valuable (adj)"
+  },
+  {
+   "w": "relevant",
+   "pos": "adj",
+   "vi": "liên quan, thích hợp",
+   "ex": "If this is relevant to the product you offer.",
+   "src": "P6-140",
+   "fam": "relevant (adj) – relevance (n)"
+  },
+  {
+   "w": "capable",
+   "pos": "adj",
+   "vi": "có khả năng",
+   "ex": "A capable team of engineers.",
+   "src": "P6-140 (đáp án sai)",
+   "fam": "capable (adj) – capability (n) – capably (adv)"
+  },
+  {
+   "w": "progressive",
+   "pos": "adj",
+   "vi": "tiến bộ, tiệm tiến",
+   "ex": "A progressive tax system.",
+   "src": "P6-140 (đáp án sai)",
+   "fam": "progress (n/v) – progressive (adj) – progressively (adv)"
+  },
+  {
+   "w": "unique",
+   "pos": "adj",
+   "vi": "độc đáo",
+   "ex": "Its unique vision.",
+   "src": "P6-141",
+   "fam": "unique (adj) – uniquely (adv)"
+  },
+  {
+   "w": "vision",
+   "pos": "n",
+   "vi": "tầm nhìn",
+   "ex": "Make its unique vision your leading statement.",
+   "src": "P6-141"
+  },
+  {
+   "w": "acquire",
+   "pos": "v",
+   "vi": "đạt được, thu được",
+   "ex": "You will likely acquire the funding you need.",
+   "src": "P6-142",
+   "fam": "acquire (v) – acquisition (n)"
+  },
+  {
+   "w": "property",
+   "pos": "n",
+   "vi": "tài sản, bất động sản",
+   "ex": "The company sold its property.",
+   "src": "P6-142 (đáp án sai)"
+  },
+  {
+   "w": "award",
+   "pos": "n",
+   "vi": "giải thưởng",
+   "ex": "The firm won several awards.",
+   "src": "P6-142 (đáp án sai) / P7-176"
+  },
+  {
+   "w": "infusion",
+   "pos": "n",
+   "vi": "sự rót vốn, truyền vào",
+   "ex": "An infusion of cash is often necessary for growth.",
+   "src": "P6-139 (đáp án sai)"
+  },
+  {
+   "w": "ownership",
+   "pos": "n",
+   "vi": "quyền sở hữu",
+   "ex": "Investors often expect a share of ownership.",
+   "src": "P6-139 (đáp án sai)"
+  },
+  {
+   "w": "cite",
+   "pos": "v",
+   "vi": "trích dẫn",
+   "ex": "Cite any sources you quote.",
+   "src": "P6-139 (đáp án sai)",
+   "fam": "cite (v) – citation (n)"
+  },
+  {
+   "w": "portal",
+   "pos": "n",
+   "vi": "cổng thông tin",
+   "ex": "The online payroll portal will be unavailable.",
+   "src": "P6-143"
+  },
+  {
+   "w": "unavailable",
+   "pos": "adj",
+   "vi": "không có sẵn",
+   "ex": "The portal will be unavailable between 8 and 12 April.",
+   "src": "P6-143"
+  },
+  {
+   "w": "upgrade",
+   "pos": "n/v",
+   "vi": "nâng cấp",
+   "ex": "Unavailable for a software upgrade.",
+   "src": "P6-143"
+  },
+  {
+   "w": "access",
+   "pos": "v/n",
+   "vi": "truy cập; quyền truy cập",
+   "ex": "Please refrain from accessing the system.",
+   "src": "P6-143",
+   "fam": "access (v/n) – accessible (adj) – accessibility (n)"
+  },
+  {
+   "w": "perform",
+   "pos": "v",
+   "vi": "thực hiện; biểu diễn",
+   "ex": "Users can perform advanced operations.",
+   "src": "P6-144 / P7-200",
+   "fam": "perform (v) – performance (n) – performer (n)"
+  },
+  {
+   "w": "advanced",
+   "pos": "adj",
+   "vi": "nâng cao",
+   "ex": "Advanced operations.",
+   "src": "P6-144"
+  },
+  {
+   "w": "live-chat",
+   "pos": "n",
+   "vi": "trò chuyện trực tuyến",
+   "ex": "It will also feature a live-chat function.",
+   "src": "P6-144"
+  },
+  {
+   "w": "feature",
+   "pos": "v/n",
+   "vi": "có tính năng; đặc điểm",
+   "ex": "It will also feature a live-chat function.",
+   "src": "P6-144",
+   "fam": "feature (v/n) – featured (adj)"
+  },
+  {
+   "w": "optimize",
+   "pos": "v",
+   "vi": "tối ưu hóa",
+   "ex": "This function will optimize the services offered.",
+   "src": "P6-145",
+   "fam": "optimize (v) – optimization (n) – optimal (adj)"
+  },
+  {
+   "w": "innovation",
+   "pos": "n",
+   "vi": "sự đổi mới",
+   "ex": "This gathering will promote innovation.",
+   "src": "P6-145 (đáp án sai)",
+   "fam": "innovate (v) – innovation (n) – innovative (adj)"
+  },
+  {
+   "w": "shareholder",
+   "pos": "n",
+   "vi": "cổ đông",
+   "ex": "Our shareholders will be pleased.",
+   "src": "P6-145 (đáp án sai)"
+  },
+  {
+   "w": "apart from",
+   "pos": "phr",
+   "vi": "ngoài ra, ngoại trừ",
+   "ex": "Apart from Friday, the office is open.",
+   "src": "P6-146 (đáp án sai)"
+  },
+  {
+   "w": "along with",
+   "pos": "phr",
+   "vi": "cùng với",
+   "ex": "Please bring ID along with your ticket.",
+   "src": "P6-146 (đáp án sai)"
+  },
+  {
+   "w": "benefit",
+   "pos": "n",
+   "vi": "phúc lợi, lợi ích",
+   "ex": "Access your payroll and benefits details.",
+   "src": "P6-146 / P7-167",
+   "fam": "benefit (n/v) – beneficial (adj) – beneficiary (n)"
+  },
+  {
+   "w": "human resources",
+   "pos": "n",
+   "vi": "phòng nhân sự",
+   "ex": "Contact a human resources team member.",
+   "src": "P6-144 / P7-193"
+  },
+  {
+   "w": "conventional",
+   "pos": "adj",
+   "vi": "thông thường",
+   "ex": "Service includes a conventional oil change.",
+   "src": "P7-147"
+  },
+  {
+   "w": "oil change",
+   "pos": "n",
+   "vi": "thay dầu",
+   "ex": "The special includes an oil change.",
+   "src": "P7-147"
+  },
+  {
+   "w": "inspection",
+   "pos": "n",
+   "vi": "kiểm tra",
+   "ex": "Complimentary car inspection.",
+   "src": "P7-147",
+   "fam": "inspect (v) – inspector (n) – inspection (n)"
+  },
+  {
+   "w": "coupon",
+   "pos": "n",
+   "vi": "phiếu giảm giá",
+   "ex": "Customers must present this coupon at the time of service.",
+   "src": "P7-147"
+  },
+  {
+   "w": "location",
+   "pos": "n",
+   "vi": "địa điểm, chi nhánh",
+   "ex": "This offer is valid only at our Smithville location.",
+   "src": "P7-147"
+  },
+  {
+   "w": "commuter",
+   "pos": "n",
+   "vi": "người đi làm hằng ngày",
+   "ex": "Commuters are relieved that the station will be renovated.",
+   "src": "P7-149"
+  },
+  {
+   "w": "relieved",
+   "pos": "adj",
+   "vi": "nhẹ nhõm",
+   "ex": "Commuters are relieved.",
+   "src": "P7-149"
+  },
+  {
+   "w": "city council",
+   "pos": "n",
+   "vi": "hội đồng thành phố",
+   "ex": "The city council gave final approval.",
+   "src": "P7-149"
+  },
+  {
+   "w": "approval",
+   "pos": "n",
+   "vi": "sự phê duyệt",
+   "ex": "The council gave final approval to renovation plans.",
+   "src": "P7-149",
+   "fam": "approve (v) – approval (n)"
+  },
+  {
+   "w": "municipal",
+   "pos": "adj",
+   "vi": "thuộc thành phố",
+   "ex": "The municipal engineering department.",
+   "src": "P7-149"
+  },
+  {
+   "w": "mural",
+   "pos": "n",
+   "vi": "tranh tường",
+   "ex": "Murals for the station's interior walls.",
+   "src": "P7-149"
+  },
+  {
+   "w": "interior",
+   "pos": "adj/n",
+   "vi": "bên trong",
+   "ex": "The station's interior walls.",
+   "src": "P7-149"
+  },
+  {
+   "w": "proposal",
+   "pos": "n",
+   "vi": "đề xuất",
+   "ex": "Local artists will submit proposals in March.",
+   "src": "P7-149",
+   "fam": "propose (v) – proposal (n)"
+  },
+  {
+   "w": "ceremony",
+   "pos": "n",
+   "vi": "buổi lễ",
+   "ex": "The ceremony will be held on November 3.",
+   "src": "P7-151"
+  },
+  {
+   "w": "appetizer",
+   "pos": "n",
+   "vi": "món khai vị",
+   "ex": "Appetizers and drinks will be served.",
+   "src": "P7-151"
+  },
+  {
+   "w": "mingle",
+   "pos": "v",
+   "vi": "giao lưu, hòa nhập",
+   "ex": "The artist will mingle with the crowd.",
+   "src": "P7-151"
+  },
+  {
+   "w": "exhibit",
+   "pos": "n/v",
+   "vi": "triển lãm",
+   "ex": "He will discuss his exhibit.",
+   "src": "P7-151",
+   "fam": "exhibit (n/v) – exhibition (n)"
+  },
+  {
+   "w": "invaluable",
+   "pos": "adj",
+   "vi": "vô giá",
+   "ex": "Invaluable museum members like you.",
+   "src": "P7-151"
+  },
+  {
+   "w": "attendee",
+   "pos": "n",
+   "vi": "người tham dự",
+   "ex": "An accurate count of attendees.",
+   "src": "P7-151"
+  },
+  {
+   "w": "membership",
+   "pos": "n",
+   "vi": "tư cách hội viên",
+   "ex": "He has a membership at an art museum.",
+   "src": "P7-152",
+   "fam": "member (n) – membership (n)"
+  },
+  {
+   "w": "storage",
+   "pos": "n",
+   "vi": "kho chứa, lưu trữ",
+   "ex": "Finding available storage locations.",
+   "src": "P7-153",
+   "fam": "store (v/n) – storage (n)"
+  },
+  {
+   "w": "temporary",
+   "pos": "adj",
+   "vi": "tạm thời",
+   "ex": "It offers temporary rental terms.",
+   "src": "P7-153",
+   "fam": "temporary (adj) – temporarily (adv)"
+  },
+  {
+   "w": "rental",
+   "pos": "n",
+   "vi": "việc thuê",
+   "ex": "Temporary rental terms.",
+   "src": "P7-153",
+   "fam": "rent (v/n) – rental (n)"
+  },
+  {
+   "w": "particulars",
+   "pos": "n",
+   "vi": "chi tiết cụ thể",
+   "ex": "Let's check out the particulars together.",
+   "src": "P7-153"
+  },
+  {
+   "w": "inventory",
+   "pos": "n",
+   "vi": "hàng tồn kho, kiểm kê",
+   "ex": "After we complete our inventory work.",
+   "src": "P7-153"
+  },
+  {
+   "w": "unload",
+   "pos": "v",
+   "vi": "dỡ hàng",
+   "ex": "We can unload the van right there.",
+   "src": "P7-153"
+  },
+  {
+   "w": "good fit",
+   "pos": "n",
+   "vi": "sự phù hợp",
+   "ex": "If the location turns out to be a good fit.",
+   "src": "P7-153"
+  },
+  {
+   "w": "laptop stand",
+   "pos": "n",
+   "vi": "giá đỡ laptop",
+   "ex": "We manufacture ergonomic laptop stands.",
+   "src": "P7-155"
+  },
+  {
+   "w": "standing desk",
+   "pos": "n",
+   "vi": "bàn đứng",
+   "ex": "Adjustable standing desks.",
+   "src": "P7-155"
+  },
+  {
+   "w": "maximize",
+   "pos": "v",
+   "vi": "tối đa hóa",
+   "ex": "Products to maximize your productivity.",
+   "src": "P7-155",
+   "fam": "maximum (n/adj) – maximize (v)"
+  },
+  {
+   "w": "strive",
+   "pos": "v",
+   "vi": "nỗ lực",
+   "ex": "We constantly strive to improve their design.",
+   "src": "P7-155"
+  },
+  {
+   "w": "construction",
+   "pos": "n",
+   "vi": "cấu trúc, xây dựng",
+   "ex": "A ten-year guarantee on construction and finish.",
+   "src": "P7-155"
+  },
+  {
+   "w": "guarantee",
+   "pos": "n/v",
+   "vi": "bảo hành; đảm bảo",
+   "ex": "Every item is backed by a ten-year guarantee.",
+   "src": "P7-155"
+  },
+  {
+   "w": "testimonial",
+   "pos": "n",
+   "vi": "lời chứng thực",
+   "ex": "Visit our Testimonials page.",
+   "src": "P7-156"
+  },
+  {
+   "w": "assessment",
+   "pos": "n",
+   "vi": "sự đánh giá",
+   "ex": "Independent assessments of our products.",
+   "src": "P7-156",
+   "fam": "assess (v) – assessment (n)"
+  },
+  {
+   "w": "volume discount",
+   "pos": "n",
+   "vi": "chiết khấu số lượng lớn",
+   "ex": "We can offer a substantial volume discount.",
+   "src": "P7-157"
+  },
+  {
+   "w": "price quote",
+   "pos": "n",
+   "vi": "bảng báo giá",
+   "ex": "To receive a free price quote.",
+   "src": "P7-157"
+  },
+  {
+   "w": "inquiry",
+   "pos": "n",
+   "vi": "yêu cầu, câu hỏi",
+   "ex": "We will respond to your inquiry within 24 hours.",
+   "src": "P7-157",
+   "fam": "inquire (v) – inquiry (n)"
+  },
+  {
+   "w": "substantial",
+   "pos": "adj",
+   "vi": "đáng kể",
+   "ex": "A substantial volume discount.",
+   "src": "P7-157"
+  },
+  {
+   "w": "launch",
+   "pos": "n/v",
+   "vi": "ra mắt",
+   "ex": "The launch of our newest products.",
+   "src": "P7-158"
+  },
+  {
+   "w": "executive",
+   "pos": "n/adj",
+   "vi": "giám đốc điều hành; điều hành",
+   "ex": "Several executive positions have been filled.",
+   "src": "P7-158 / P7-192"
+  },
+  {
+   "w": "position",
+   "pos": "n",
+   "vi": "vị trí, chức vụ",
+   "ex": "One position remains open.",
+   "src": "P7-158"
+  },
+  {
+   "w": "oversee",
+   "pos": "v",
+   "vi": "giám sát",
+   "ex": "Lewis Sung will oversee his department.",
+   "src": "P7-158"
+  },
+  {
+   "w": "analytical",
+   "pos": "adj",
+   "vi": "có tư duy phân tích",
+   "ex": "We shall miss his analytical skills.",
+   "src": "P7-158"
+  },
+  {
+   "w": "settle",
+   "pos": "v",
+   "vi": "định cư",
+   "ex": "Mr. Bromley plans to settle in Pretoria.",
+   "src": "P7-160"
+  },
+  {
+   "w": "native",
+   "pos": "adj",
+   "vi": "bản địa, quê hương",
+   "ex": "His native Pretoria.",
+   "src": "P7-160"
+  },
+  {
+   "w": "well-deserved",
+   "pos": "adj",
+   "vi": "xứng đáng",
+   "ex": "A well-deserved happy future.",
+   "src": "P7-160"
+  },
+  {
+   "w": "academia",
+   "pos": "n",
+   "vi": "giới học thuật",
+   "ex": "Individuals who work in academia.",
+   "src": "P7-161"
+  },
+  {
+   "w": "perspective",
+   "pos": "n",
+   "vi": "góc nhìn",
+   "ex": "We appreciate new perspectives.",
+   "src": "P7-161"
+  },
+  {
+   "w": "cross-cultural",
+   "pos": "adj",
+   "vi": "đa văn hóa",
+   "ex": "Effective cross-cultural communication.",
+   "src": "P7-161"
+  },
+  {
+   "w": "intrigued",
+   "pos": "adj",
+   "vi": "tò mò, bị hấp dẫn",
+   "ex": "We were particularly intrigued by your study.",
+   "src": "P7-161"
+  },
+  {
+   "w": "word choice",
+   "pos": "n",
+   "vi": "cách chọn từ",
+   "ex": "The importance of word choice.",
+   "src": "P7-161"
+  },
+  {
+   "w": "full-time",
+   "pos": "adj",
+   "vi": "toàn thời gian",
+   "ex": "The regular work hours for this full-time position.",
+   "src": "P7-164"
+  },
+  {
+   "w": "work-from-home",
+   "pos": "adj",
+   "vi": "làm việc tại nhà",
+   "ex": "This is a work-from-home position.",
+   "src": "P7-164"
+  },
+  {
+   "w": "quality specification",
+   "pos": "n",
+   "vi": "thông số chất lượng",
+   "ex": "Reports must meet quality specifications.",
+   "src": "P7-164"
+  },
+  {
+   "w": "interpersonal skills",
+   "pos": "n",
+   "vi": "kỹ năng giao tiếp giữa người với người",
+   "ex": "Strong interpersonal skills are essential.",
+   "src": "P7-164"
+  },
+  {
+   "w": "bachelor's degree",
+   "pos": "n",
+   "vi": "bằng cử nhân",
+   "ex": "Applicants must have a bachelor's degree.",
+   "src": "P7-165"
+  },
+  {
+   "w": "technical writing",
+   "pos": "n",
+   "vi": "viết kỹ thuật",
+   "ex": "Formal training in technical writing would be a plus.",
+   "src": "P7-164"
+  },
+  {
+   "w": "cover letter",
+   "pos": "n",
+   "vi": "thư xin việc",
+   "ex": "Send a cover letter and résumé.",
+   "src": "P7-164"
+  },
+  {
+   "w": "retirement",
+   "pos": "n",
+   "vi": "hưu trí",
+   "ex": "Health insurance and retirement benefits are included.",
+   "src": "P7-167",
+   "fam": "retire (v) – retiree (n) – retirement (n)"
+  },
+  {
+   "w": "donation",
+   "pos": "n",
+   "vi": "khoản quyên góp",
+   "ex": "The group relies entirely on donations.",
+   "src": "P7-168",
+   "fam": "donate (v) – donor (n) – donation (n)"
+  },
+  {
+   "w": "restoration",
+   "pos": "n",
+   "vi": "sự phục hồi",
+   "ex": "Collaborates on restoration and enhancement.",
+   "src": "P7-168",
+   "fam": "restore (v) – restoration (n)"
+  },
+  {
+   "w": "enhancement",
+   "pos": "n",
+   "vi": "sự nâng cao",
+   "ex": "Restoration and enhancement.",
+   "src": "P7-168"
+  },
+  {
+   "w": "abundant",
+   "pos": "adj",
+   "vi": "phong phú, dồi dào",
+   "ex": "The region's abundant birdlife.",
+   "src": "P7-169"
+  },
+  {
+   "w": "lifelong",
+   "pos": "adj",
+   "vi": "suốt đời",
+   "ex": "A lifelong resident.",
+   "src": "P7-168"
+  },
+  {
+   "w": "topsoil",
+   "pos": "n",
+   "vi": "lớp đất mặt",
+   "ex": "Crews have laid fresh topsoil.",
+   "src": "P7-171"
+  },
+  {
+   "w": "faculty",
+   "pos": "n",
+   "vi": "giảng viên, khoa",
+   "ex": "Selection of plants by university faculty.",
+   "src": "P7-170"
+  },
+  {
+   "w": "board of directors",
+   "pos": "n",
+   "vi": "hội đồng quản trị",
+   "ex": "Our presentation to the board of directors.",
+   "src": "P7-172"
+  },
+  {
+   "w": "downturn",
+   "pos": "n",
+   "vi": "sự suy giảm",
+   "ex": "Concerned about our recent sales downturn.",
+   "src": "P7-173"
+  },
+  {
+   "w": "aggressive",
+   "pos": "adj",
+   "vi": "mạnh tay, quyết liệt",
+   "ex": "They believed in aggressive marketing.",
+   "src": "P7-172"
+  },
+  {
+   "w": "strategy",
+   "pos": "n",
+   "vi": "chiến lược",
+   "ex": "Possible strategies we could use here.",
+   "src": "P7-175",
+   "fam": "strategy (n) – strategic (adj) – strategically (adv)"
+  },
+  {
+   "w": "cargo bicycle",
+   "pos": "n",
+   "vi": "xe đạp chở hàng",
+   "ex": "We make three-wheeled cargo bicycles.",
+   "src": "P7-176"
+  },
+  {
+   "w": "eco-friendly",
+   "pos": "adj",
+   "vi": "thân thiện môi trường",
+   "ex": "Building high-quality, eco-friendly bicycles.",
+   "src": "P7-176"
+  },
+  {
+   "w": "craftsperson",
+   "pos": "n",
+   "vi": "thợ thủ công",
+   "ex": "Parts made by local craftspeople.",
+   "src": "P7-176"
+  },
+  {
+   "w": "enthusiast",
+   "pos": "n",
+   "vi": "người đam mê",
+   "ex": "I have been a cycling enthusiast most of my life.",
+   "src": "P7-179"
+  },
+  {
+   "w": "bulky",
+   "pos": "adj",
+   "vi": "cồng kềnh",
+   "ex": "A bicycle to bring bulky items home.",
+   "src": "P7-179"
+  },
+  {
+   "w": "promptly",
+   "pos": "adv",
+   "vi": "kịp thời, nhanh chóng",
+   "ex": "All my questions were answered promptly.",
+   "src": "P7-178",
+   "fam": "prompt (adj/v) – promptly (adv)"
+  },
+  {
+   "w": "thoroughly",
+   "pos": "adv",
+   "vi": "kỹ lưỡng",
+   "ex": "Answered promptly and thoroughly.",
+   "src": "P7-178"
+  },
+  {
+   "w": "profile",
+   "pos": "v/n",
+   "vi": "giới thiệu hồ sơ; hồ sơ",
+   "ex": "To profile a successful local business.",
+   "src": "P7-181"
+  },
+  {
+   "w": "prime",
+   "pos": "adj",
+   "vi": "hàng đầu, tốt nhất",
+   "ex": "A prime seat in his organisation.",
+   "src": "P7-181"
+  },
+  {
+   "w": "aesthetics",
+   "pos": "n",
+   "vi": "tính thẩm mỹ",
+   "ex": "We try to balance aesthetics, practicality, and convenience.",
+   "src": "P7-181"
+  },
+  {
+   "w": "practicality",
+   "pos": "n",
+   "vi": "tính thực tế",
+   "ex": "Balance aesthetics, practicality, and convenience.",
+   "src": "P7-181"
+  },
+  {
+   "w": "historical",
+   "pos": "adj",
+   "vi": "mang tính lịch sử",
+   "ex": "The Wolff Theatre is a lovely historical venue.",
+   "src": "P7-181"
+  },
+  {
+   "w": "highlight",
+   "pos": "n",
+   "vi": "điểm nổi bật",
+   "ex": "The day's highlight was attending a performance.",
+   "src": "P7-183"
+  },
+  {
+   "w": "unearthing",
+   "pos": "n",
+   "vi": "việc khai quật",
+   "ex": "Last month's unearthing of several pottery pieces.",
+   "src": "P7-186"
+  },
+  {
+   "w": "artifact",
+   "pos": "n",
+   "vi": "hiện vật",
+   "ex": "Identify and analyze historical artifacts.",
+   "src": "P7-186"
+  },
+  {
+   "w": "delicate",
+   "pos": "adj",
+   "vi": "dễ vỡ, mong manh",
+   "ex": "Too delicate to be moved around.",
+   "src": "P7-187"
+  },
+  {
+   "w": "fragile",
+   "pos": "adj",
+   "vi": "dễ vỡ",
+   "ex": "Fragile objects are kept under glass.",
+   "src": "P7-187"
+  },
+  {
+   "w": "pottery",
+   "pos": "n",
+   "vi": "đồ gốm",
+   "ex": "Several pottery pieces.",
+   "src": "P7-186"
+  },
+  {
+   "w": "alert",
+   "pos": "v",
+   "vi": "cảnh báo, báo tin",
+   "ex": "He alerted our museum's research team.",
+   "src": "P7-186"
+  },
+  {
+   "w": "glimpse",
+   "pos": "n",
+   "vi": "cái nhìn thoáng qua",
+   "ex": "The findings give us a glimpse into the past.",
+   "src": "P7-186"
+  },
+  {
+   "w": "inclined",
+   "pos": "adj",
+   "vi": "có xu hướng",
+   "ex": "I am inclined to indicate my support.",
+   "src": "P7-188"
+  },
+  {
+   "w": "alternative",
+   "pos": "adj/n",
+   "vi": "thay thế",
+   "ex": "There are a couple of alternative spaces.",
+   "src": "P7-188"
+  },
+  {
+   "w": "contemplate",
+   "pos": "v",
+   "vi": "suy ngẫm",
+   "ex": "Amazing for my students to contemplate.",
+   "src": "P7-190"
+  },
+  {
+   "w": "amenable",
+   "pos": "adj",
+   "vi": "sẵn lòng, dễ chấp thuận",
+   "ex": "If the candidates are amenable.",
+   "src": "P7-193"
+  },
+  {
+   "w": "postpone",
+   "pos": "v",
+   "vi": "hoãn lại",
+   "ex": "I can postpone that.",
+   "src": "P7-194"
+  },
+  {
+   "w": "reschedule",
+   "pos": "v",
+   "vi": "dời lịch",
+   "ex": "Please reschedule that meeting.",
+   "src": "P7-193"
+  },
+  {
+   "w": "eyewear",
+   "pos": "n",
+   "vi": "kính mắt",
+   "ex": "New eyewear promoted at the seminar.",
+   "src": "P7-191"
+  },
+  {
+   "w": "rehearsal",
+   "pos": "n",
+   "vi": "buổi tập",
+   "ex": "Two singers need to be replaced before rehearsals begin.",
+   "src": "P7-199"
+  },
+  {
+   "w": "oratorio",
+   "pos": "n",
+   "vi": "thánh ca (nhạc)",
+   "ex": "The oratorio By the Meadow.",
+   "src": "P7-196"
+  },
+  {
+   "w": "lineup",
+   "pos": "n",
+   "vi": "danh sách (chương trình)",
+   "ex": "This completes our autumn lineup.",
+   "src": "P7-196"
+  },
+  {
+   "w": "time constraint",
+   "pos": "n",
+   "vi": "hạn chế về thời gian",
+   "ex": "Given our time constraints.",
+   "src": "P7-197"
+  },
+  {
+   "w": "debut",
+   "pos": "v",
+   "vi": "ra mắt lần đầu",
+   "ex": "The choir will debut a special piece.",
+   "src": "P7-196"
+  },
+  {
+   "w": "entitle",
+   "pos": "v",
+   "vi": "cho quyền",
+   "ex": "Your account entitles you to list unlimited job postings.",
+   "src": "P7-196"
+  },
+  {
+   "w": "recruiter",
+   "pos": "n",
+   "vi": "nhà tuyển dụng",
+   "ex": "For Recruiters: Begin by opening an account.",
+   "src": "P7-196",
+   "fam": "recruit (v) – recruiter (n) – recruitment (n)"
+  },
+  {
+   "w": "notification",
+   "pos": "n",
+   "vi": "thông báo",
+   "ex": "Hiring decision notifications will be sent.",
+   "src": "P7-200",
+   "fam": "notify (v) – notification (n)"
+  },
+  {
+   "w": "successful candidate",
+   "pos": "n",
+   "vi": "ứng viên trúng tuyển",
+   "ex": "Successful candidates will join our choir.",
+   "src": "P7-200"
+  }
+ ],
+ "phrases": [
+  {
+   "en": "take advantage of + N",
+   "vi": "tận dụng",
+   "ex": "Take advantage of double rewards for a limited time!"
+  },
+  {
+   "en": "for a limited time",
+   "vi": "trong thời gian có hạn",
+   "ex": "Double rewards for a limited time."
+  },
+  {
+   "en": "reward A with B",
+   "vi": "thưởng A bằng B",
+   "ex": "We will reward you with $4 cash back."
+  },
+  {
+   "en": "be deposited into",
+   "vi": "được gửi vào (tài khoản)",
+   "ex": "Rewards will be deposited into a separate account."
+  },
+  {
+   "en": "earn interest",
+   "vi": "sinh lãi",
+   "ex": "The account earns a 3% annual interest rate."
+  },
+  {
+   "en": "move on",
+   "vi": "chuyển sang việc khác, rời vị trí",
+   "ex": "Winnie Liu will be moving on."
+  },
+  {
+   "en": "serve as + chức vụ",
+   "vi": "đảm nhiệm vai trò",
+   "ex": "Winnie will serve as our new regional distribution manager."
+  },
+  {
+   "en": "show appreciation for",
+   "vi": "bày tỏ lòng cảm kích về",
+   "ex": "We would like to show our appreciation for everything Winnie has done."
+  },
+  {
+   "en": "look forward to + V-ing/N",
+   "vi": "mong đợi",
+   "ex": "We look forward to seeing you there."
+  },
+  {
+   "en": "keep sb in suspense",
+   "vi": "để ai hồi hộp chờ đợi",
+   "ex": "Do not keep them in suspense."
+  },
+  {
+   "en": "added benefit",
+   "vi": "lợi ích kèm theo",
+   "ex": "This has the added benefit of grabbing attention."
+  },
+  {
+   "en": "on the other hand",
+   "vi": "mặt khác",
+   "ex": "On the other hand, if your team has years of experience, mention it."
+  },
+  {
+   "en": "be relevant to",
+   "vi": "liên quan đến",
+   "ex": "This is relevant to the product you offer."
+  },
+  {
+   "en": "be destined for",
+   "vi": "định sẵn sẽ đạt",
+   "ex": "The product is destined for success."
+  },
+  {
+   "en": "acquire funding",
+   "vi": "huy động vốn",
+   "ex": "You will likely acquire the funding you need."
+  },
+  {
+   "en": "be unavailable between A and B",
+   "vi": "không có sẵn từ A đến B",
+   "ex": "The portal will be unavailable between 8 and 12 April."
+  },
+  {
+   "en": "enable sb to V",
+   "vi": "cho phép ai làm gì",
+   "ex": "The updated site will enable users to perform advanced operations."
+  },
+  {
+   "en": "set up and manage",
+   "vi": "thiết lập và quản lý",
+   "ex": "Setting up and managing direct deposit preferences."
+  },
+  {
+   "en": "so that + clause",
+   "vi": "để mà",
+   "ex": "A live-chat function so that users can contact HR."
+  },
+  {
+   "en": "when needed",
+   "vi": "khi cần",
+   "ex": "Contact a team member when needed."
+  },
+  {
+   "en": "the period mentioned above",
+   "vi": "khoảng thời gian nêu trên",
+   "ex": "If you need access during the period mentioned above."
+  },
+  {
+   "en": "be valid only at",
+   "vi": "chỉ có giá trị tại",
+   "ex": "This offer is valid only at our Smithville location."
+  },
+  {
+   "en": "present a coupon at the time of service",
+   "vi": "xuất trình phiếu khi sử dụng dịch vụ",
+   "ex": "Customers must present this coupon at the time of service."
+  },
+  {
+   "en": "give final approval to",
+   "vi": "phê duyệt cuối cùng",
+   "ex": "The council gave final approval to renovation plans."
+  },
+  {
+   "en": "be commissioned to + V",
+   "vi": "được giao/đặt hàng làm",
+   "ex": "Local artists have been commissioned to submit proposals."
+  },
+  {
+   "en": "remain open throughout",
+   "vi": "vẫn mở cửa suốt",
+   "ex": "The station will remain open throughout."
+  },
+  {
+   "en": "be on hand",
+   "vi": "có mặt, sẵn sàng",
+   "ex": "The artist will be on hand to mingle with the crowd."
+  },
+  {
+   "en": "respond no later than",
+   "vi": "trả lời chậm nhất là",
+   "ex": "Please respond no later than October 20."
+  },
+  {
+   "en": "turn out to be",
+   "vi": "hóa ra là",
+   "ex": "If the location turns out to be a good fit."
+  },
+  {
+   "en": "right there and then",
+   "vi": "ngay tại chỗ, ngay lúc đó",
+   "ex": "Unload the van right there and then."
+  },
+  {
+   "en": "check out the particulars",
+   "vi": "xem xét chi tiết",
+   "ex": "Let's check out the particulars together."
+  },
+  {
+   "en": "be built to last",
+   "vi": "được chế tạo bền bỉ",
+   "ex": "Built to last, every item has a ten-year guarantee."
+  },
+  {
+   "en": "strive to + V",
+   "vi": "nỗ lực để",
+   "ex": "We constantly strive to improve their design."
+  },
+  {
+   "en": "a substantial volume discount",
+   "vi": "chiết khấu lớn theo số lượng",
+   "ex": "We can offer a substantial volume discount."
+  },
+  {
+   "en": "regain market share",
+   "vi": "giành lại thị phần",
+   "ex": "Products regaining significant market share."
+  },
+  {
+   "en": "remain open (position)",
+   "vi": "vị trí còn trống",
+   "ex": "One position remains open."
+  },
+  {
+   "en": "settle permanently in",
+   "vi": "định cư lâu dài tại",
+   "ex": "He plans to settle permanently in Pretoria."
+  },
+  {
+   "en": "work in academia",
+   "vi": "làm việc trong giới học thuật",
+   "ex": "Individuals who work in academia."
+  },
+  {
+   "en": "explore ways to + V",
+   "vi": "tìm cách",
+   "ex": "DGA would like to explore additional ways to partner."
+  },
+  {
+   "en": "meet quality specifications",
+   "vi": "đáp ứng thông số chất lượng",
+   "ex": "Reports must meet quality specifications."
+  },
+  {
+   "en": "be a plus",
+   "vi": "là một lợi thế",
+   "ex": "Formal training would be a plus."
+  },
+  {
+   "en": "rely on donations",
+   "vi": "dựa vào quyên góp",
+   "ex": "The group relies entirely on donations."
+  },
+  {
+   "en": "draw in",
+   "vi": "thu hút",
+   "ex": "Create a space to draw in birdlife."
+  },
+  {
+   "en": "lay topsoil",
+   "vi": "trải lớp đất mặt",
+   "ex": "Crews have laid fresh topsoil."
+  },
+  {
+   "en": "make one's case",
+   "vi": "trình bày lập luận",
+   "ex": "We have a few minutes to make our case."
+  },
+  {
+   "en": "slow down",
+   "vi": "chậm lại",
+   "ex": "Sales usually slow down this time of year."
+  },
+  {
+   "en": "catch up",
+   "vi": "bắt kịp, xử lý tồn đọng",
+   "ex": "Staff working overtime to catch up."
+  },
+  {
+   "en": "a surge in orders",
+   "vi": "lượng đơn tăng vọt",
+   "ex": "We have experienced a dramatic surge in orders."
+  },
+  {
+   "en": "on or after + ngày",
+   "vi": "vào hoặc sau ngày",
+   "ex": "Bicycles ordered on or after August 15."
+  },
+  {
+   "en": "meet the demand",
+   "vi": "đáp ứng nhu cầu",
+   "ex": "It is hard to believe the company can meet the demand."
+  },
+  {
+   "en": "play to packed houses",
+   "vi": "diễn kín khán giả",
+   "ex": "The musical is playing to packed houses."
+  },
+  {
+   "en": "be in harmony with",
+   "vi": "hài hòa với",
+   "ex": "Pieces in harmony with their surroundings."
+  },
+  {
+   "en": "balance A, B, and C",
+   "vi": "cân bằng A, B và C",
+   "ex": "We balance aesthetics, practicality, and convenience."
+  },
+  {
+   "en": "stumble upon",
+   "vi": "tình cờ phát hiện",
+   "ex": "The site was stumbled upon by a farmer."
+  },
+  {
+   "en": "be open to the public",
+   "vi": "mở cửa cho công chúng",
+   "ex": "The lecture is free and open to the public."
+  },
+  {
+   "en": "in addition to",
+   "vi": "ngoài ra, cùng với",
+   "ex": "In addition to members of the public."
+  },
+  {
+   "en": "as soon as possible",
+   "vi": "càng sớm càng tốt",
+   "ex": "I would like to reply as soon as possible."
+  },
+  {
+   "en": "be a good steward of",
+   "vi": "là người quản lý tốt",
+   "ex": "The museum is a good steward of such treasures."
+  },
+  {
+   "en": "just in time for",
+   "vi": "vừa kịp cho",
+   "ex": "I expect to return just in time for the training."
+  },
+  {
+   "en": "per your request",
+   "vi": "theo yêu cầu của bạn",
+   "ex": "I have been working on your calendar per your request."
+  },
+  {
+   "en": "get through to",
+   "vi": "liên lạc được với",
+   "ex": "I have been unable to get through to every member."
+  },
+  {
+   "en": "expedite the search",
+   "vi": "đẩy nhanh việc tìm kiếm",
+   "ex": "I opened an account to expedite our search."
+  },
+  {
+   "en": "given + N",
+   "vi": "xét đến",
+   "ex": "Given our time constraints, we should consider video auditions."
+  },
+  {
+   "en": "application deadline",
+   "vi": "hạn nộp hồ sơ",
+   "ex": "Application deadline: 21 July."
+  }
+ ],
+ "patterns": [
+  {
+   "en": "Your presence is requested at ...",
+   "vi": "Trân trọng kính mời bạn tham dự ...",
+   "use": "thư mời trang trọng"
+  },
+  {
+   "en": "This offer is valid only at/through ...",
+   "vi": "Ưu đãi chỉ có giá trị tại/đến ...",
+   "use": "quảng cáo, phiếu giảm giá"
+  },
+  {
+   "en": "Limit one per customer.",
+   "vi": "Mỗi khách hàng chỉ được một phiếu/sản phẩm.",
+   "use": "quảng cáo"
+  },
+  {
+   "en": "... will be unavailable between A and B to allow for ...",
+   "vi": "... sẽ ngừng hoạt động từ A đến B để phục vụ ...",
+   "use": "thông báo bảo trì"
+  },
+  {
+   "en": "Let me congratulate you again on ...",
+   "vi": "Cho phép tôi chúc mừng lại về ...",
+   "use": "thông báo nội bộ"
+  },
+  {
+   "en": "We shall miss his/her ...",
+   "vi": "Chúng tôi sẽ nhớ ... của anh/chị ấy",
+   "use": "thông báo nghỉ hưu"
+  },
+  {
+   "en": "We wish him/her a well-deserved ...",
+   "vi": "Chúc anh/chị ấy một ... xứng đáng",
+   "use": "thông báo nghỉ hưu"
+  },
+  {
+   "en": "Salary is commensurate with experience.",
+   "vi": "Lương tương xứng với kinh nghiệm.",
+   "use": "tin tuyển dụng"
+  },
+  {
+   "en": "Strong ... skills are essential.",
+   "vi": "Kỹ năng ... tốt là bắt buộc.",
+   "use": "tin tuyển dụng"
+  },
+  {
+   "en": "Formal training in ... would be a plus.",
+   "vi": "Được đào tạo bài bản về ... là một lợi thế.",
+   "use": "tin tuyển dụng"
+  },
+  {
+   "en": "We will respond to your inquiry within 24 hours.",
+   "vi": "Chúng tôi sẽ trả lời yêu cầu trong vòng 24 giờ.",
+   "use": "trang web doanh nghiệp"
+  },
+  {
+   "en": "To receive a free price quote, please e-mail us at ...",
+   "vi": "Để nhận báo giá miễn phí, vui lòng gửi email đến ...",
+   "use": "quảng cáo"
+  },
+  {
+   "en": "Let me know if you are interested, and I will forward the details.",
+   "vi": "Nếu quan tâm hãy báo tôi, tôi sẽ gửi chi tiết.",
+   "use": "email mời hợp tác"
+  },
+  {
+   "en": "I hope you will consider my invitation to ...",
+   "vi": "Tôi hy vọng bạn sẽ cân nhắc lời mời ...",
+   "use": "email"
+  },
+  {
+   "en": "Thanks so much for your informative ...",
+   "vi": "Cảm ơn rất nhiều vì ... bổ ích của bạn",
+   "use": "thư cảm ơn"
+  },
+  {
+   "en": "I need to update you on ...",
+   "vi": "Tôi cần cập nhật cho bạn về ...",
+   "use": "email nội bộ"
+  },
+  {
+   "en": "Please let me know by ... if you feel that ... is necessary.",
+   "vi": "Hãy báo tôi trước ... nếu bạn thấy cần ...",
+   "use": "email nội bộ"
+  },
+  {
+   "en": "Hiring decision notifications will be sent to ... on ...",
+   "vi": "Thông báo kết quả tuyển dụng sẽ được gửi đến ... vào ...",
+   "use": "tin tuyển dụng"
+  }
+ ],
+ "structures": [
+  {
+   "q": "Q101",
+   "en": "Tính từ sở hữu + N: Despite + her + youth",
+   "vi": "Trước danh từ 'youth' dùng tính từ sở hữu her; she (chủ ngữ), hers/herself không đứng trước danh từ. Despite + N.",
+   "ex": "Despite her youth, Ms. Cho is already popular."
+  },
+  {
+   "q": "Q102",
+   "en": "be + adj (bổ ngữ): be available online",
+   "vi": "Sau 'are now' cần tính từ hợp nghĩa; be available = có sẵn. intended/comparable/decisive sai nghĩa.",
+   "ex": "Most materials are now available online."
+  },
+  {
+   "q": "Q103",
+   "en": "Mạo từ + tính từ ghép + N số ít (chủ ngữ)",
+   "vi": "Sau 'A full-scale' cần danh từ số ít đếm được; 'reviewer' chỉ người nên không hợp nghĩa; 'a ... review will be conducted' (bị động).",
+   "ex": "A full-scale review will be conducted."
+  },
+  {
+   "q": "Q104",
+   "en": "be promoted to + chức vụ (bị động có giới từ)",
+   "vi": "'has been + V3 + to + chức vụ'; promote = thăng chức, không dùng provided/decorated/responded.",
+   "ex": "Ms. Jeris has been promoted to president."
+  },
+  {
+   "q": "Q105",
+   "en": "be + more + adj + than (so sánh hơn)",
+   "vi": "Sau 'are more' cần tính từ làm bổ ngữ; so sánh hơn tính từ dài: more + adj + than.",
+   "ex": "Employees are more productive than those who take no breaks."
+  },
+  {
+   "q": "Q106",
+   "en": "a + N chỉ người (technician)",
+   "vi": "'contact a ___' cần danh từ đếm được số ít chỉ người xử lý sửa chữa; be encouraged to V = được khuyến khích làm gì.",
+   "ex": "Customers are encouraged to contact a technician."
+  },
+  {
+   "q": "Q107",
+   "en": "Trạng từ đứng giữa chủ ngữ và động từ",
+   "vi": "'nearly' (suýt, gần như) đứng trước động từ chính: nearly caused ... to miss.",
+   "ex": "The traffic nearly caused Ms. Ikeda to miss her flight."
+  },
+  {
+   "q": "Q108",
+   "en": "will + adv + V (trạng từ bổ nghĩa động từ)",
+   "vi": "Trạng từ chỉ khả năng probably đặt giữa will và động từ; các trạng từ khác không hợp nghĩa với 'take place'.",
+   "ex": "The merger will probably take place next year."
+  },
+  {
+   "q": "Q109",
+   "en": "Từ chỉ lượng/tính từ + adj + N số nhiều",
+   "vi": "'various + N số nhiều' = đa dạng; among/throughout là giới từ, itself là đại từ phản thân nên không đứng trước tính từ + N.",
+   "ex": "The inn has various beautiful guest rooms."
+  },
+  {
+   "q": "Q110",
+   "en": "Giới từ chỉ vị trí: at + giao lộ",
+   "vi": "'located at Gordon Avenue and Hutch Street' = tại giao lộ hai đường; until là giới từ thời gian, against = dựa vào/chống lại, aside from = ngoài ra.",
+   "ex": "The shop is located at Gordon Avenue and Hutch Street."
+  },
+  {
+   "q": "Q111",
+   "en": "rate + O + as + adj (bổ ngữ)",
+   "vi": "Sau 'as' cần tính từ làm bổ ngữ cho O: rated its app as acceptable.",
+   "ex": "Residents rated its transportation app as acceptable."
+  },
+  {
+   "q": "Q112",
+   "en": "Hiện tại tiếp diễn cho kế hoạch tương lai",
+   "vi": "'next weekend' là mốc tương lai gần đã sắp xếp: is + V-ing. Không dùng had represented (quá khứ hoàn thành) hay did represent.",
+   "ex": "Dr. Cheung is representing Silk Valley Hospital next weekend."
+  },
+  {
+   "q": "Q113",
+   "en": "Trạng từ + adj (financially profitable)",
+   "vi": "'a financially ___ quarter': tính từ đứng sau trạng từ và trước danh từ; profitable hợp nghĩa sau khi giảm chi phí.",
+   "ex": "Frankie's had a financially profitable quarter."
+  },
+  {
+   "q": "Q114",
+   "en": "the + N chỉ người/tổ chức (supplier)",
+   "vi": "Sau 'the' và trước 'of' cần danh từ; 'supplier' = nhà cung cấp, chỉ chủ thể được chọn.",
+   "ex": "Deb's Gifting has been chosen as the supplier of holiday cards."
+  },
+  {
+   "q": "Q115",
+   "en": "the only + N + that + V",
+   "vi": "Sau 'the only' cần danh từ làm tiên ngữ cho mệnh đề that tracks; organization hợp nghĩa.",
+   "ex": "The Institute is the only organization that tracks deer populations."
+  },
+  {
+   "q": "Q116",
+   "en": "Mệnh đề quan hệ who + V (chủ ngữ chỉ người)",
+   "vi": "'The committee members who attended' – who thay cho chủ ngữ người; they/some không nối mệnh đề.",
+   "ex": "The committee members who attended the meeting are listed."
+  },
+  {
+   "q": "Q117",
+   "en": "be + adv + V3 (trạng từ giữa be và quá khứ phân từ)",
+   "vi": "'is specifically designed to V' – trạng từ đứng giữa is và designed.",
+   "ex": "Our app is specifically designed to provide insights."
+  },
+  {
+   "q": "Q118",
+   "en": "Hòa hợp chủ ngữ số nhiều: people + V nguyên mẫu",
+   "vi": "'more people struggle' – people là số nhiều nên động từ không có s; mệnh đề that ... than.",
+   "ex": "More people struggle with night driving than believed."
+  },
+  {
+   "q": "Q119",
+   "en": "in response to + N",
+   "vi": "Cụm giới từ cố định: in response to = để đáp lại; effect/apology/confirmation không đi với 'in ... to'.",
+   "ex": "An action plan in response to the budget cuts."
+  },
+  {
+   "q": "Q120",
+   "en": "have + adv + been V3",
+   "vi": "Trạng từ nằm giữa have và been: have consistently been shown; chọn trạng từ hợp nghĩa.",
+   "ex": "Materials have consistently been shown to improve skills."
+  },
+  {
+   "q": "Q121",
+   "en": "Đồng vị ngữ + tính từ (former director)",
+   "vi": "'former' = cựu, đứng trước chức danh; formed/formalize/formality không dùng làm tính từ ở đây.",
+   "ex": "Ms. Yamada, former director of the Chamber of Commerce."
+  },
+  {
+   "q": "Q122",
+   "en": "up to + số (tối đa)",
+   "vi": "'open up to five files' = tối đa 5 tệp; far from/as for/out of không hợp trước số.",
+   "ex": "Users can open up to five files simultaneously."
+  },
+  {
+   "q": "Q123",
+   "en": "to + V: way to promote",
+   "vi": "'an excellent way to ___ your group's activities' – promote (quảng bá).",
+   "ex": "A monthly newsletter is a way to promote your group's activities."
+  },
+  {
+   "q": "Q124",
+   "en": "While + clause (liên từ nhượng bộ)",
+   "vi": "While = mặc dù, nối hai mệnh đề; Unless = trừ phi; such as/without không nối mệnh đề.",
+   "ex": "While the hotel has no restaurant, there are options nearby."
+  },
+  {
+   "q": "Q125",
+   "en": "Despite + N (giới từ nhượng bộ)",
+   "vi": "Despite + cụm danh từ 'a slight decline'; Aside cần đi với 'from'; Becoming/Often không hợp.",
+   "ex": "Despite a slight decline in revenue, Blakely is moving forward."
+  },
+  {
+   "q": "Q126",
+   "en": "over + khoảng thời gian",
+   "vi": "Over the past ten years = trong suốt 10 năm qua (kèm thì hoàn thành); since + mốc thời gian, không + khoảng; into/beside sai nghĩa.",
+   "ex": "Abelia has undergone several changes over the past ten years."
+  },
+  {
+   "q": "Q127",
+   "en": "hold + N số nhiều (auditions)",
+   "vi": "'is holding auditions' – danh từ số nhiều làm tân ngữ; to V/V3 không là tân ngữ.",
+   "ex": "Opal City's Community Theater is holding auditions."
+  },
+  {
+   "q": "Q128",
+   "en": "so + adv + that (kết quả)",
+   "vi": "'packed so hastily that he forgot ...' – so + adv/adj + that + clause; chọn trạng từ chỉ cách thức hợp nghĩa.",
+   "ex": "Mr. Kane packed so hastily that he forgot his suit."
+  },
+  {
+   "q": "Q129",
+   "en": "Quá khứ hoàn thành: long before + mốc quá khứ",
+   "vi": "'Long before the program began' (mốc quá khứ) nên hành động trước đó dùng had + V3: had revised.",
+   "ex": "Ms. Morris had revised the schedule."
+  },
+  {
+   "q": "Q130",
+   "en": "once + clause (liên từ thời gian)",
+   "vi": "Once = một khi; nối hai mệnh đề; unlike/regarding là giới từ; whereas nghĩa đối lập.",
+   "ex": "Mr. Swan will return once the interns have arrived."
+  },
+  {
+   "q": "P6-131",
+   "en": "every + N số ít",
+   "vi": "Sau 'every' cần danh từ số ít đếm được: every purchase of $50.",
+   "ex": "$4 cash back on every purchase of $50 or more."
+  },
+  {
+   "q": "P6-132",
+   "en": "will be + adv + V3",
+   "vi": "Trạng từ đứng giữa will be và quá khứ phân từ: will be automatically deposited.",
+   "ex": "Rewards will be automatically deposited."
+  },
+  {
+   "q": "P6-137",
+   "en": "her + adj + N (sở hữu + tính từ + danh từ)",
+   "vi": "'her final day' – tính từ final đứng trước danh từ day; finally là trạng từ, finalize là động từ.",
+   "ex": "February 28, her final day with us."
+  },
+  {
+   "q": "P6-141",
+   "en": "what làm chủ ngữ của mệnh đề danh từ",
+   "vi": "'if what sets your company apart is its vision' – what = the thing that, làm chủ ngữ của sets; không dùng it/that/anything.",
+   "ex": "If what sets your company apart is its unique vision, lead with it."
+  },
+  {
+   "q": "P6-144",
+   "en": "will + V (thì tương lai đơn)",
+   "vi": "'The updated site will enable users to' – chủ ngữ + will + V mô tả tính năng sắp có; enable + O + to V.",
+   "ex": "The updated site will enable users to perform advanced operations."
+  }
+ ]
+}

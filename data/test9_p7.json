@@ -1,0 +1,919 @@
+{
+ "test": 9,
+ "part7": [
+  {
+   "range": "147-148",
+   "kind": "Invitation",
+   "docs": [
+    {
+     "title": "Invitation",
+     "text": "Russet Capital\nJoin your colleagues for pastries and coffee\nto welcome\nMs. Misun Lee\nas Chief Financial Officer\nTuesday, September 5\n3:00 P.M.–4:00 P.M.\nConference Room 2100\nHosted by the President's Office"
+    }
+   ],
+   "qs": [
+    {
+     "n": 147,
+     "q": "What is the purpose of the event?",
+     "opts": [
+      "To interview candidates for a management position",
+      "To celebrate the retirement of an employee",
+      "To allow conference participants to network with one another",
+      "To introduce a new company executive to employees"
+     ],
+     "ans": "D",
+     "type": "purpose",
+     "exp": "Lời mời nói \"to welcome Ms. Misun Lee as Chief Financial Officer\" cho đồng nghiệp, tức giới thiệu một lãnh đạo mới với nhân viên."
+    },
+    {
+     "n": 148,
+     "q": "According to the invitation, what will happen at the event?",
+     "opts": [
+      "Refreshments will be served.",
+      "The president will give a speech.",
+      "Financial reports will be distributed.",
+      "The chief financial officer will receive an award."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"Join your colleagues for pastries and coffee\" nghĩa là sẽ có đồ ăn nhẹ/đồ uống (refreshments)."
+    }
+   ]
+  },
+  {
+   "range": "149-150",
+   "kind": "E-mail",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Michael Hong <mhong73@mailcrate.co.uk>\nFrom: Customer Support <support@toppmanagement.co.uk>\nDate: 20 June\nSubject: Your account access\nAttachment: Topp Management User Guidelines\n\nDear Mr. Hong:\nIt appears you have not logged in to your Topp Management online app recently. After six months of inactivity, user accounts are automatically closed. To avoid account deactivation on 20 July, simply sign in to the app before that date. If you have forgotten your password or are having difficulty accessing your account, please see the attached Topp Management User Guidelines.\nThousands use our award-winning Topp Management app for managing their project workflows. We trust you will continue as a valued user. Feel free to contact our customer support team if there is any way we can serve you.\nSincerely,\nThe Topp Management Support Team"
+    }
+   ],
+   "qs": [
+    {
+     "n": 149,
+     "q": "What is most likely true about Mr. Hong's account?",
+     "opts": [
+      "It requires a new password.",
+      "It was created on June 20.",
+      "It was updated by a colleague of his.",
+      "It has not been used in a few months."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Email nói \"you have not logged in ... recently\" và tài khoản bị đóng sau sáu tháng không hoạt động, nên tài khoản đã không được dùng một thời gian."
+    },
+    {
+     "n": 150,
+     "q": "What must Mr. Hong do to maintain access to his account?",
+     "opts": [
+      "Reply to the e-mail",
+      "Sign in before July 20",
+      "Renew his annual membership",
+      "Speak with a customer service agent"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"To avoid account deactivation on 20 July, simply sign in to the app before that date.\""
+    }
+   ]
+  },
+  {
+   "range": "151-152",
+   "kind": "Online chat",
+   "docs": [
+    {
+     "title": "Online chat discussion",
+     "text": "John Dakers (9:30 A.M.): Hello. I have a furnace service appointment scheduled this morning. Is a technician on the way to my house yet?\nHVAC Customer Service (9:31 A.M.): Let me check.\nHVAC Customer Service (9:32 A.M.): Our system shows that someone will be there today between 3:00 P.M. and 5:00 P.M.\nJohn Dakers (9:33 A.M.): My notes say 9:00 to 11:00 A.M. today. I took time off from work.\nHVAC Customer Service (9:34 A.M.): I am sorry for any miscommunication. A technician will be there later today.\nJohn Dakers (9:36 A.M.): But I need to get to the office soon.\nHVAC Customer Service (9:37 A.M.): Our apologies, Mr. Dakers. I will see if we can make some schedule changes.\nHVAC Customer Service (9:42 A.M.): Good news. I reached your technician. She is finishing a job now and can be there within the hour.\nJohn Dakers (9:43 A.M.): Thank you very much. I appreciate it."
+    }
+   ],
+   "qs": [
+    {
+     "n": 151,
+     "q": "Why does Mr. Dakers contact HVAC Customer Service?",
+     "opts": [
+      "To express displeasure over the quality of work",
+      "To confirm that he will be available to work",
+      "To ensure that a service will be provided as planned",
+      "To cancel a service he no longer needs"
+     ],
+     "ans": "C",
+     "type": "purpose",
+     "exp": "Ông hỏi \"Is a technician on the way to my house yet?\" về lịch hẹn sáng nay, tức muốn chắc dịch vụ diễn ra đúng kế hoạch."
+    },
+    {
+     "n": 152,
+     "q": "At 9:36 A.M., what does Mr. Dakers most likely mean when he writes, \"But I need to get to the office soon\"?",
+     "opts": [
+      "He has a question for his supervisor.",
+      "He lives far away from his office.",
+      "A technician should go to Mr. Dakers' workplace.",
+      "An afternoon appointment is unacceptable."
+     ],
+     "ans": "D",
+     "type": "intent",
+     "exp": "Ngay trước đó hãng nói kỹ thuật viên đến \"between 3:00 P.M. and 5:00 P.M.\"; ông phản đối vì cần đến văn phòng sớm, nên lịch buổi chiều không chấp nhận được."
+    }
+   ]
+  },
+  {
+   "range": "153-155",
+   "kind": "Memo",
+   "docs": [
+    {
+     "title": "Memo",
+     "text": "MEMO\nTo: All employees\nFrom: Loretta Hirano, Human Resources Director\nDate: Friday, April 7, 9:03 A.M.\nSubject: Summer work arrangements\n\nDear colleagues,\nAs you know, the period from June 1 through August 31 is ordinarily our busiest time. This summer promises to be even busier than usual, as business has increased by 15% since this time last year.\nManagement is also well aware that summer is the time when many of our employees like to take time off from work. Still, we must have sufficient staff on hand to deliver service of the highest quality, a policy for which Bellerson Financial is highly regarded by its customers.\nTherefore, if you are planning to take a vacation between June 1 and August 31, kindly submit your request by Friday, April 28. You will receive a response as soon as possible but no later than Monday, May 8.\nThank you for your assistance."
+    }
+   ],
+   "qs": [
+    {
+     "n": 153,
+     "q": "The word \"ordinarily\" in paragraph 1, line 1, is closest in meaning to",
+     "opts": [
+      "dully",
+      "typically",
+      "acceptably",
+      "minimally"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "\"ordinarily our busiest time\" nghĩa là thường là thời gian bận nhất, tương đương \"typically\"."
+    },
+    {
+     "n": 154,
+     "q": "What is indicated about Bellerson Financial?",
+     "opts": [
+      "It recently promoted Ms. Hirano to Human Resources Director.",
+      "It experienced some financial difficulties in recent months.",
+      "It offers extended service hours between June and August.",
+      "It has built a reputation among customers for its excellent service."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"service of the highest quality, a policy for which Bellerson Financial is highly regarded by its customers\" nghĩa là công ty nổi tiếng về dịch vụ xuất sắc."
+    },
+    {
+     "n": 155,
+     "q": "What is the deadline for requesting vacation time?",
+     "opts": [
+      "April 28",
+      "May 8",
+      "June 1",
+      "August 31"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"kindly submit your request by Friday, April 28.\" (May 8 là hạn công ty trả lời.)"
+    }
+   ]
+  },
+  {
+   "range": "156-158",
+   "kind": "Article",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "Teleteknic Unveils New Phone Models\nSYDNEY (21 March)—Electronics giant Teleteknic announced that it is launching three new models of its popular smartphone: the Strato, the Alto, and the Cirro. In terms of physical dimensions and data storage, the Strato is the smallest model, the Alto is in the middle, and the Cirro is the largest. The Cirro model also includes an electronic stylus for writing or drawing on the screen.\nMost of the changes from Teleteknic's previous phone models are minor. However, users will be impressed by a significant improvement to the camera. All new models include an upgraded camera with advanced zoom features and automatic focus. It also allows users to take better photos in lower light conditions. Another advancement is in the batteries: the latest phones have a longer battery life and charge faster.\nConsumers can get a glimpse of the phones in a promotional video posted on the company's Web site at www.teleteknic.com.au, or they can see the models in person at next month's technical trade show. Preorders are now being accepted at Teleteknic's online shop. The new phones are expected to be on store shelves in November."
+    }
+   ],
+   "qs": [
+    {
+     "n": 156,
+     "q": "How does the Cirro model differ from the other new phone models?",
+     "opts": [
+      "It took the longest time to develop.",
+      "It comes with an additional tool.",
+      "It includes expandable memory.",
+      "It has a screen on the front and the back."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"The Cirro model also includes an electronic stylus\" - chỉ Cirro có bút điện tử, tức một công cụ đi kèm thêm."
+    },
+    {
+     "n": 157,
+     "q": "What feature of the phones has had the greatest improvement?",
+     "opts": [
+      "The operating system",
+      "The camera",
+      "The screen",
+      "The speaker"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"users will be impressed by a significant improvement to the camera.\""
+    },
+    {
+     "n": 158,
+     "q": "Where can customers currently order the new phones?",
+     "opts": [
+      "In electronics shops",
+      "In department stores",
+      "At technical trade shows",
+      "At the company's online shop"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"Preorders are now being accepted at Teleteknic's online shop.\""
+    }
+   ]
+  },
+  {
+   "range": "159-160",
+   "kind": "Online post",
+   "docs": [
+    {
+     "title": "Online post",
+     "text": "Tottenton Community Online Message Board > General\nPosted by Thalia Finley on Thursday, 14 September, at 11:41 A.M.:\nI am a documentary filmmaker working to tell the story of how Tottenton evolved from a decaying industrial town into a hub for environmentally responsible building initiatives and sustainable architectural design. I am seeking Tottenton residents at least 50 years of age who lived here during the period of transition and can tell me what it was like. If you are interested in participating, please call me at 020 7946 0532. I'll then send you a personal release form to fill out, and we can arrange to meet for a 30- to 45-minute interview."
+    }
+   ],
+   "qs": [
+    {
+     "n": 159,
+     "q": "What is Ms. Finley's film project about?",
+     "opts": [
+      "The life of a public figure",
+      "The restoration of a historic landmark",
+      "A town's transformation over a period of time",
+      "A manufacturing company's innovative policies"
+     ],
+     "ans": "C",
+     "type": "main-idea",
+     "exp": "Cô làm phim về việc Tottenton \"evolved from a decaying industrial town into a hub for environmentally responsible building\", tức sự chuyển đổi của một thị trấn theo thời gian."
+    },
+    {
+     "n": 160,
+     "q": "What does Ms. Finley want people to do?",
+     "opts": [
+      "Attend a film screening",
+      "Share their memories",
+      "Provide constructive criticism",
+      "Avoid entering an area during filming"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "Cô tìm người dân \"can tell me what it was like\" và hẹn phỏng vấn, tức chia sẻ ký ức."
+    }
+   ]
+  },
+  {
+   "range": "161-164",
+   "kind": "Instructions",
+   "docs": [
+    {
+     "title": "Instructions",
+     "text": "Personal Statements\nPersonal statements are brief pieces of writing that showcase a job applicant's most notable talents, accomplishments, and qualities. Personal statements are evaluated both for the facts and details they offer and for the way the writer conveys this information. [1] Therefore, when you are composing a personal statement, it is important to be thoughtful about issues such as word choice and tone.\nThough there is no set length for personal statements, employers sometimes offer guidelines. [2] If the employer does not provide a word count, aim for between 300 and 500 words. One page is generally considered the maximum length.\nWhen crafting a personal statement, provide concrete examples of times when you had to rely on your unique qualities. This can be an effective way of demonstrating to a prospective employer your ability to overcome challenges. It is also a good idea to give examples of how you work with or learn from others. [3]\nDo not forget to mention the specific job you are applying for and explain why you would be a good fit. Your final paragraph is an ideal place for this information, as you can create a separate version of this paragraph for each position you apply for. Finally, ensure that you have carefully proofread your statement before submitting it. [4]"
+    }
+   ],
+   "qs": [
+    {
+     "n": 161,
+     "q": "For whom are the instructions most likely intended?",
+     "opts": [
+      "Job applicants",
+      "Management team members",
+      "Professional writers",
+      "Human resources staff"
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Hướng dẫn dạy cách viết bài giới thiệu bản thân khi \"you are applying for\" một công việc, nên dành cho người xin việc."
+    },
+    {
+     "n": 162,
+     "q": "What is NOT mentioned as something to be considered when writing a personal statement?",
+     "opts": [
+      "The total number of words",
+      "The quality of the writing",
+      "Details about the writer's education",
+      "Examples of past challenges"
+     ],
+     "ans": "C",
+     "type": "NOT",
+     "exp": "Bài nhắc độ dài (300-500 words), cách viết (word choice and tone) và ví dụ vượt thử thách; không nhắc đến chi tiết học vấn."
+    },
+    {
+     "n": 163,
+     "q": "What can be concluded about the final paragraph of a personal statement?",
+     "opts": [
+      "It is the ideal place for a summary of facts and details.",
+      "It is the only paragraph that does not need careful proofreading.",
+      "It should appear on the second page.",
+      "It should be easily customizable."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Đoạn cuối nêu vị trí cụ thể và lý do phù hợp; \"you can create a separate version of this paragraph for each position\", tức dễ tùy chỉnh."
+    },
+    {
+     "n": 164,
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"You might explain, for instance, how a person you respect had a positive impact on your life.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "C",
+     "type": "insert",
+     "exp": "Câu ví dụ về \"a person you respect\" nối tiếp ý \"give examples of how you work with or learn from others\" ở vị trí [3]."
+    }
+   ]
+  },
+  {
+   "range": "165-168",
+   "kind": "Text-message chain",
+   "docs": [
+    {
+     "title": "Text-message chain",
+     "text": "Ji-Min Jeon (8:04 A.M.): Karl, I am on-site at the Crosley Bridge now.\nKarl Scholz (8:06 A.M.): What do you think?\nJi-Min Jeon (8:08 A.M.): It definitely needs routine maintenance, and we may have to plan some additional work.\nKarl Scholz (8:09 A.M.): Is it something our crews can do, or do we need to contract it out?\nJi-Min Jeon (8:13 A.M.): Not sure yet. I still need to take pictures and finish the routine inspection. Nothing appears to be critical, but given its age, I expect some preventive work may be required. In any case, I suggest you consider moving up the date of the next in-depth inspection.\nAna Vega (8:14 A.M.): Hi, Ji-Min. Would it be possible for you to be back here for a 12:30 lunch meeting? I know it's short notice, but I have some questions about the Ninth Street Bridge inspection I'm conducting this afternoon. Your previous in-depth report that led to the repair work on that bridge was excellent.\nKarl Scholz (8:15 A.M.): Ji-Min, I know I asked you to go to Lentox County to check out another bridge, but you can do that later this afternoon.\nJi-Min Jeon (8:18 A.M.): Thank you, Ana. I'll be there by 12:30, after I finish up here.\nAna Vega (8:19 A.M.): Perfect."
+    }
+   ],
+   "qs": [
+    {
+     "n": 165,
+     "q": "What is the main purpose of the text-message chain?",
+     "opts": [
+      "To determine an employee's current availability",
+      "To provide an update about a bridge",
+      "To discuss whether an outside contractor is needed",
+      "To thank a coworker for an in-depth report"
+     ],
+     "ans": "B",
+     "type": "main-idea",
+     "exp": "Phần lớn cuộc trò chuyện là Ji-Min báo cáo tình trạng cầu Crosley (\"It definitely needs routine maintenance...\")."
+    },
+    {
+     "n": 166,
+     "q": "Where is Ms. Jeon at the time of the text-message chain?",
+     "opts": [
+      "At a cafeteria",
+      "At her office",
+      "At the Crosley Bridge",
+      "At a site in Lentox County"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"I am on-site at the Crosley Bridge now.\""
+    },
+    {
+     "n": 167,
+     "q": "What can be concluded about Mr. Scholz?",
+     "opts": [
+      "He is Ms. Vega's assistant.",
+      "He plans to have lunch with Ms. Vega.",
+      "He recently hired Ms. Jeon.",
+      "He directs Ms. Jeon's work."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Ông Scholz nói \"I know I asked you to go to Lentox County...\" và cho phép đổi lịch, cho thấy ông giao việc cho cô Jeon."
+    },
+    {
+     "n": 168,
+     "q": "At 8:18 A.M., what does Ms. Jeon most likely mean when she writes, \"I'll be there by 12:30\"?",
+     "opts": [
+      "She is leaving a site now.",
+      "She has to inspect another bridge.",
+      "She intends to be at a meeting.",
+      "She will arrive after her lunch break."
+     ],
+     "ans": "C",
+     "type": "intent",
+     "exp": "Đáp lại lời mời \"a 12:30 lunch meeting\" của Ana Vega, cô đồng ý sẽ có mặt tại cuộc họp."
+    }
+   ]
+  },
+  {
+   "range": "169-171",
+   "kind": "E-mail",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: John Fukiyama <john.fukiyama6775@xmail.ca>\nFrom: Stephanie Acro <sacro@salvadorfashionassociates.ca>\nDate: 18 November\nSubject: Search committee\nAttachment: Confidentiality Agreement\n\nDear Mr. Fukiyama:\nI am writing to gauge your interest in becoming a part of a search committee for the newly vacated Senior Director of Graphic Design position here at Salvador Fashion Associates. As you may have heard, Jake Harris left our company last month to start his own business, leaving us without anyone to head our Graphic Design department. As someone who held this role prior to your retirement four years ago, you know exactly what knowledge and skills are needed for this position, making you an ideal candidate for our search committee. Sheila Mendez, our Executive Director of Marketing, and I will also be part of the committee conducting this search.\nIf you agree to be a part of the committee, please sign and return the attached confidentiality agreement. At that point, I will send you the applications with their respective résumés and a timeline for the hiring process. For your time and effort, we will compensate you at the standard rate for external consultants. Please let me know your answer as soon as possible. It would be great to work with you again.\nBest regards,\nStephanie Acro\nDirector of Human Resources\nSalvador Fashion Associates, Toronto"
+    }
+   ],
+   "qs": [
+    {
+     "n": 169,
+     "q": "What is the purpose of the e-mail?",
+     "opts": [
+      "To present a consulting opportunity",
+      "To schedule a departmental meeting",
+      "To announce an upcoming job opening",
+      "To welcome a recently hired employee"
+     ],
+     "ans": "A",
+     "type": "purpose",
+     "exp": "Cô Acro mời ông tham gia ủy ban tuyển chọn và trả công \"at the standard rate for external consultants\", tức một cơ hội làm tư vấn."
+    },
+    {
+     "n": 170,
+     "q": "What is indicated about Mr. Fukiyama?",
+     "opts": [
+      "He meets regularly with Ms. Acro.",
+      "He used to be a senior executive.",
+      "He operates his own fashion business.",
+      "He often serves on search committees."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "\"As someone who held this role prior to your retirement four years ago\" - ông từng giữ vị trí Senior Director."
+    },
+    {
+     "n": 171,
+     "q": "What does Ms. Acro offer to send to Mr. Fukiyama?",
+     "opts": [
+      "A payment schedule",
+      "A list of required skills",
+      "A collection of résumés",
+      "A revised meeting agenda"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"I will send you the applications with their respective résumés and a timeline for the hiring process.\""
+    }
+   ]
+  },
+  {
+   "range": "172-175",
+   "kind": "Article",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "Local Museum Goes Interactive\nDERRY (April 7)—The Regional History Museum (RHM) has upgraded many of its exhibits to include interactive technologies. The enhanced exhibitions opened on Monday, one week before the scheduled completion date. The museum remained open during the installation, although some offerings were unavailable during the process of upgrading. [1] The enhancements were funded by Arnsby Metal Manufacturing, a major industrial firm in the area.\n[2] According to RHM director Ann Wert, interactive technology allows exhibits to present information and engage users through various audio and visual media. \"Visitors can now learn the region's history in an immersive way,\" said Ms. Wert.\nThe director's persistent efforts helped to determine the priorities for the project. [3] \"Every week in the museum lobby, I interview patrons and record their opinions,\" said Ms. Wert. \"The changes reflect their wishes and ideas.\"\nThe improved RHM exhibits also give the user control over the experience. [4] A touchscreen allows visitors to communicate electronically with an exhibit's unique database and target their interests. The museum now features 26 interactive exhibits that play audio narratives and informative videos.\nMs. Wert suggests that guests stroll around the city's adjoining heritage district and admire its vintage architecture after they visit the museum. Guide maps of the district are available in the museum's lobby."
+    }
+   ],
+   "qs": [
+    {
+     "n": 172,
+     "q": "What is indicated in the article about the upgrades to exhibits?",
+     "opts": [
+      "They were completed ahead of schedule.",
+      "They were designed by Arnsby Metal Manufacturing.",
+      "They were demonstrated at a press conference.",
+      "They led to an increase in ticket prices."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"opened on Monday, one week before the scheduled completion date\" - hoàn thành sớm hơn kế hoạch."
+    },
+    {
+     "n": 173,
+     "q": "What is suggested about Ms. Wert?",
+     "opts": [
+      "She was recently named museum director.",
+      "She meets with museum visitors in person.",
+      "She designed some of the museum's original displays.",
+      "She previously worked for a technology company."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "\"Every week in the museum lobby, I interview patrons and record their opinions\" - bà trực tiếp gặp khách tham quan."
+    },
+    {
+     "n": 174,
+     "q": "What does Ms. Wert encourage museum visitors to do?",
+     "opts": [
+      "Purchase items in the gift shop",
+      "Sign up for a museum membership",
+      "Visit a nearby historic neighborhood",
+      "Post photos of their visit on social media"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"Ms. Wert suggests that guests stroll around the city's adjoining heritage district and admire its vintage architecture.\""
+    },
+    {
+     "n": 175,
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Visitors will now be able to choose topics they want to learn more about.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "D",
+     "type": "insert",
+     "exp": "Câu chèn nối với \"give the user control over the experience\" và đứng trước câu giải thích touchscreen cho phép \"target their interests\", nên đặt ở [4]."
+    }
+   ]
+  },
+  {
+   "range": "176-180",
+   "kind": "Chart and e-mail",
+   "docs": [
+    {
+     "title": "Chart",
+     "text": "Sixth Annual Arts and Crafts Festival\nSomerville Park, Broad Avenue, Springdale\nVendor | Booth | Description\nGreat Woods Crafts | 101 | Elegant salad bowls, serving utensils, cutting boards, and related items lovingly carved from salvaged, purified wood\nFolding Designs | 102 | Stunning paper art items, such as jewelry, greeting cards, bookmarks, and wall hangings\nFairy Dust Pottery | 103 | Whimsical but functional ceramic mugs, bowls, plates, and water pitchers\nFranny's Sensational Scents | 104 | Natural, organic soaps in different colors, scents, and textures, all infused with herbs and flowers harvested from our own garden\nCharmed Glass | 105 | Unique handmade earrings, necklaces, pins, and other wearable art created from glass"
+    },
+    {
+     "title": "E-mail",
+     "text": "To: cho@mailcurrent.com\nFrom: k.mcfarlan@magentamail.com\nDate: July 14\nSubject: Question for you\nAttachment: Photo\n\nHello, Mr. Cho,\nIt was a pleasure to speak with you at last month's crafts festival in Somerville Park. Anytime I wear the beautiful pendant you sold me, admirers are stunned when I tell them it is an artistically folded page from a book.\nUnfortunately, a piece of the item has broken, and I do not have the tools to repair it. When you gave me your business card, you told me to contact you if I had any problems. I have attached a photo of the item to this e-mail. I work in Springdale, just 3 kilometers north of Somerville Park, on the same street where the festival took place, in fact. I could bring the item to you if you live in the area, or I could mail it to you. Please let me know how to proceed in having the item repaired.\nWarm regards,\nKelly McFarlan"
+    }
+   ],
+   "qs": [
+    {
+     "n": 176,
+     "q": "What do the vendors in booths 101 and 103 have in common?",
+     "opts": [
+      "They use recycled materials exclusively.",
+      "They have retail stores in Springdale.",
+      "They make wall hangings.",
+      "They sell items for the kitchen."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Booth 101 bán salad bowls, serving utensils, cutting boards; booth 103 bán mugs, bowls, plates, pitchers - đều là đồ dùng nhà bếp."
+    },
+    {
+     "n": 177,
+     "q": "What is mentioned about Franny's Sensational Scents?",
+     "opts": [
+      "It sells scented candles.",
+      "It has a booth at the craft festival every year.",
+      "Its items are also sold online.",
+      "Its items contain parts of plants."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Xà phòng \"infused with herbs and flowers harvested from our own garden\" - sản phẩm chứa các phần của cây."
+    },
+    {
+     "n": 178,
+     "q": "Why did Ms. McFarlan e-mail Mr. Cho?",
+     "opts": [
+      "To follow up on an offered service",
+      "To place an order",
+      "To outline a marketing strategy",
+      "To propose a partnership"
+     ],
+     "ans": "A",
+     "type": "purpose",
+     "exp": "Bà viết: \"you told me to contact you if I had any problems\" và nhờ sửa món đồ bị hỏng, tức dùng dịch vụ ông đã đề nghị."
+    },
+    {
+     "n": 179,
+     "q": "Where did Ms. McFarlan most likely purchase an item at the festival?",
+     "opts": [
+      "At booth 101",
+      "At booth 102",
+      "At booth 104",
+      "At booth 105"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Món bà mua là mặt dây \"an artistically folded page from a book\" - đồ trang sức bằng giấy gấp của Folding Designs, booth 102."
+    },
+    {
+     "n": 180,
+     "q": "What is suggested about Ms. McFarlan's workplace?",
+     "opts": [
+      "It is an arts and crafts studio.",
+      "It is near Mr. Cho's home.",
+      "It is on Broad Avenue.",
+      "It is a publishing company."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Bà làm việc ở Springdale \"on the same street where the festival took place\"; biểu đồ cho biết lễ hội ở Broad Avenue."
+    }
+   ]
+  },
+  {
+   "range": "181-185",
+   "kind": "Web page and online review",
+   "docs": [
+    {
+     "title": "Web page",
+     "text": "https://www.superracleaning.com/specialservices\nSuperra Cleaning—Special Services\nSuperra Cleaning is the leading provider of residential cleaning services in the Elmwood Valley region. We have built our reputation on our thorough weekly, biweekly, and monthly house cleaning packages. However, customers may not be familiar with our intensive special cleaning services. These services require no long-term contract and are priced affordably. Here is a list of our offerings and a new feature all customers may enjoy.\n• Post-event cleaning: A two-person cleaning crew, plus a supervisor, will clean up after a special event so the space looks the way it did before you arrived.\n• One-time house cleaning: The ideal service for anyone who hosts guests but does not have time to tidy up beforehand. A supervisor will oversee a three-person cleaning team to ensure your home is sparkling clean.\n• Move-out cleaning: Perfect for tenants vacating apartments or homes, this service allows you to focus on moving while we do the cleaning. Under the guidance of a supervisor, a two-person team will handle all the necessary dusting and scrubbing.\n• Free cleaning tips: Over the past two months, we have posted video tutorials featuring clever cleaning tips. We hope you will find them useful.\nPrices for each special service vary based on the size of the space. Contact us at (616) 555-0189 to request a price quote."
+    },
+    {
+     "title": "Online review",
+     "text": "Posted on May 24 by Kenneth Singh\nI found myself in a situation recently that required one of Superra Cleaning's special services. At the last minute, a friend informed me that he would be visiting the next day, and I had fallen behind on my house cleaning. It was the first time that I had to use a professional cleaning service, and I am glad I chose Superra. The crew arrived on time and worked hard throughout the afternoon. They did not mind the late notice. The crew even swept off my front porch after cleaning my home's interior.\nNote that Superra can be quite busy during the summer season. As it turned out, I managed to contact them at just the right time. Luckily, another customer had canceled a cleaning an hour or so before my call, but otherwise, Superra was booked up for the entire week."
+    }
+   ],
+   "qs": [
+    {
+     "n": 181,
+     "q": "What is suggested about Superra Cleaning?",
+     "opts": [
+      "It uses environmentally friendly cleaning materials.",
+      "It merged with a competing business.",
+      "It is best known for its regular service packages.",
+      "It has lowered the prices of its services."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "\"We have built our reputation on our thorough weekly, biweekly, and monthly house cleaning packages.\""
+    },
+    {
+     "n": 182,
+     "q": "According to the Web page, what do the special services have in common?",
+     "opts": [
+      "Supervised work teams",
+      "Affordable long-term contracts",
+      "Options for weekend service",
+      "Discounts for first-time clients"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Cả ba dịch vụ đều có \"a supervisor\" (plus a supervisor / A supervisor will oversee / Under the guidance of a supervisor)."
+    },
+    {
+     "n": 183,
+     "q": "What did Superra Cleaning recently do?",
+     "opts": [
+      "It released the results of a customer survey.",
+      "It celebrated a business anniversary.",
+      "It hired additional staff members.",
+      "It published instructional content."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"Over the past two months, we have posted video tutorials featuring clever cleaning tips.\""
+    },
+    {
+     "n": 184,
+     "q": "What is most likely true about Mr. Singh?",
+     "opts": [
+      "He provided a team with his own cleaning materials.",
+      "He had to cancel a cleaning service appointment.",
+      "He was visited by a three-person cleaning team.",
+      "He is a regular client of Superra Cleaning."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Ông dọn nhà vì bạn đến chơi, tức dịch vụ \"One-time house cleaning\", do nhóm ba người cùng một giám sát viên thực hiện."
+    },
+    {
+     "n": 185,
+     "q": "In the online review, the word \"just\" in paragraph 2, line 2, is closest in meaning to",
+     "opts": [
+      "directly",
+      "exactly",
+      "simply",
+      "possibly"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "\"at just the right time\" nghĩa là đúng thời điểm, tương đương \"exactly\"."
+    }
+   ]
+  },
+  {
+   "range": "186-190",
+   "kind": "Web page, e-mail, and sign",
+   "docs": [
+    {
+     "title": "Web page",
+     "text": "https://www.beachsideusedbooks.co.uk\nHome | About Us | Our Selection | Book Exchange\nBeachside Used Books will give you store credit for your old books!\nWe welcome secondhand hardback books in exchange for shop credit. Books published twenty or more years ago and first editions are favoured. Our standards for accepting a book for resale are as follows.\n• No stains or water damage on any pages\n• No creased, torn, or missing pages\n• No textbooks, encyclopaedias, or other reference books\n• No cookbooks except those by a celebrity chef such as Ian Wu\n• No children's picture books"
+    },
+    {
+     "title": "E-mail",
+     "text": "To: info@beachsideusedbooks.co.uk\nFrom: rhys.townsend@walemail.com\nDate: Thursday, 3 January, 11:03 A.M.\nSubject: Enquiry\n\nHello,\nI am new to the area, and a neighbour mentioned your shop. I would like to bring in some of my old books and use the shop credit to buy books for my six-year-old son. In addition to the picture books he has outgrown, I also have some newer science fiction paperbacks in good condition, two first-edition classic novels inherited from my great-grandmother, and three cookbooks filled with recipes submitted by members of a charity I run. May I stop in next Tuesday or Wednesday? If that's not possible, I could come on Saturday or Sunday before 9:00 A.M.\nSincerely,\nRhys Townsend"
+    },
+    {
+     "title": "Sign",
+     "text": "Beachside Used Books\nHours of Operation\nMonday: CLOSED\nTuesday: CLOSED\nWednesday: 9:00 A.M. to 8:00 P.M.\nThursday: 9:00 A.M. to 8:00 P.M.\nFriday: 9:00 A.M. to 8:00 P.M.\nSaturday: 10:00 A.M. to 5:00 P.M.\nSunday: Noon to 5:00 P.M."
+    }
+   ],
+   "qs": [
+    {
+     "n": 186,
+     "q": "What is the purpose of the Web page?",
+     "opts": [
+      "To announce a store's sales event",
+      "To explain a store's policy",
+      "To invite people to join a book club",
+      "To collect used books for donation"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "Trang web nêu cách đổi sách cũ lấy tín dụng cửa hàng và \"Our standards for accepting a book\", tức giải thích chính sách của cửa hàng."
+    },
+    {
+     "n": 187,
+     "q": "What does the Web page suggest about Mr. Wu?",
+     "opts": [
+      "He is a famous person.",
+      "He owns a restaurant.",
+      "He repairs damaged books.",
+      "He is a regular customer of Beachside Used Books."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Trang web gọi ông là \"a celebrity chef such as Ian Wu\" nên ông là người nổi tiếng."
+    },
+    {
+     "n": 188,
+     "q": "What items offered by Mr. Townsend will Beachside Used Books most likely accept?",
+     "opts": [
+      "The picture books",
+      "The science fiction books",
+      "The classic novels",
+      "The cookbooks"
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Sách tranh và sách nấu ăn của tổ chức từ thiện bị loại; sách khoa học viễn tưởng là bìa mềm (store chỉ nhận hardback); còn hai cuốn tiểu thuyết kinh điển \"first-edition\" được ưu tiên."
+    },
+    {
+     "n": 189,
+     "q": "What does Mr. Townsend indicate in the e-mail?",
+     "opts": [
+      "He learned how to cook from his grandmother.",
+      "He recommended Beachside Used Books to a friend.",
+      "He often takes his son to the library.",
+      "He oversees a charity organization."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"recipes submitted by members of a charity I run\" - ông điều hành một tổ chức từ thiện."
+    },
+    {
+     "n": 190,
+     "q": "When most likely will Mr. Townsend visit Beachside Used Books?",
+     "opts": [
+      "On Tuesday",
+      "On Wednesday",
+      "On Saturday",
+      "On Sunday"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Thứ Ba cửa hàng đóng cửa; thứ Bảy và Chủ nhật cửa hàng mở sau 9:00 A.M. (không đến được trước 9 giờ), nên ông sẽ đến thứ Tư."
+    }
+   ]
+  },
+  {
+   "range": "191-195",
+   "kind": "E-mail, contact list, and schedule",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Max Aurinen <maurinen@edwildurables.com>\nFrom: Jessica Seung <jseung@edwildurables.com>\nDate: April 21\nSubject: Shadowing appointments\n\nHello, Max,\nOn May 6, we will welcome Mr. David Rein for his first day as a new employee. Mr. Rein is a graduate of Northburg University and has worked at Zelehost, Inc., and Dorfax Industries. Mr. Rein will fulfill the role of an assistant manufacturing supervisor in our Large Appliance Division. Please prepare his initial onboarding paperwork and arrange a schedule for his first two weeks with Edwil Durables, Inc.\nAs part of his training for his new position, let's have him shadow our team leaders in several areas for a couple of days. This will allow him to learn more about the various departments he will eventually be interacting with. Also, assuming Amos Hillman returns on the expected date from his vacation in Thailand, please schedule a day for Mr. Rein to learn how prototypes are developed in the product labs.\nThank you,\nJessica Seung, Human Resources Director\nEdwil Durables, Inc."
+    },
+    {
+     "title": "Contact list",
+     "text": "Edwil Durables, Inc.\nContact List of Department Leaders\nName | Title and Division | Building and Office | Phone Extension\nShane Faraci | Director, Information Systems | Ardmore, Room 210 | 022\nMargery Gazda | Sr. Director, Retail Department | Ardmore, Room 323 | 023\nPatricia Nesbit | Director, Small Appliance Division | Winston West, Room 07 | 333\nLatisha Lake | Director, Large Appliance Division | Winston East, Room 102 | 145\nOrville Martin | Sr. Director, Electronics Division | Meisner, Room 410 | 254"
+    },
+    {
+     "title": "Schedule",
+     "text": "Onboarding Schedule for David Rein\nPaper Work and Orientation\nMay 6 | 9 A.M. to noon | Complete documentation, benefits presentation, and enrollment\nMay 6 | Noon to 1 P.M. | Lunch\nMay 6 | 1 P.M. to 3 P.M. | Meet with assigned department head\nMay 6 | 3 P.M. to 5 P.M. | Meet with Information Systems staff for laptop and profile setup\nShadowing\nMay 7 | 9 A.M. to 5 P.M. | Latisha Lake\nMay 8 | 9 A.M. to 5 P.M. | Orville Martin\nMay 9 | 9 A.M. to 5 P.M. | Amos Hillman\nMay 10 | 9 A.M. to 5 P.M. | Margery Gazda"
+    }
+   ],
+   "qs": [
+    {
+     "n": 191,
+     "q": "Why did Ms. Seung write the e-mail?",
+     "opts": [
+      "To recommend a job applicant",
+      "To respond to a customer inquiry",
+      "To outline a plan for a new staff member",
+      "To approve an employee's vacation time"
+     ],
+     "ans": "C",
+     "type": "purpose",
+     "exp": "Bà nhờ Max chuẩn bị giấy tờ và \"arrange a schedule for his first two weeks\" cho nhân viên mới Rein, tức vạch kế hoạch cho nhân viên mới."
+    },
+    {
+     "n": 192,
+     "q": "Who most likely is Mr. Aurinen?",
+     "opts": [
+      "A student at Northburg University",
+      "A sales agent from Zelehost, Inc.",
+      "A client of Dorfax Industries",
+      "An administrative assistant at Edwil Durables, Inc."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Max dùng email công ty Edwil và được giao chuẩn bị giấy tờ, xếp lịch, đúng công việc của trợ lý hành chính của công ty."
+    },
+    {
+     "n": 193,
+     "q": "Who will be Mr. Rein's director?",
+     "opts": [
+      "Mr. Faraci",
+      "Ms. Gazda",
+      "Ms. Lake",
+      "Mr. Martin"
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Rein làm trợ lý giám sát sản xuất tại \"Large Appliance Division\"; danh sách liên lạc cho thấy Latisha Lake là \"Director, Large Appliance Division\"."
+    },
+    {
+     "n": 194,
+     "q": "What is suggested by the contact list?",
+     "opts": [
+      "The company has several buildings.",
+      "An operator directs each incoming call.",
+      "One director leads two divisions.",
+      "Some directors share an office."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Văn phòng nằm ở nhiều tòa nhà khác nhau: Ardmore, Winston West, Winston East, Meisner."
+    },
+    {
+     "n": 195,
+     "q": "What is suggested about Mr. Hillman?",
+     "opts": [
+      "He is a new team member.",
+      "He returned from a trip in time to meet Mr. Rein.",
+      "He was recently promoted.",
+      "He works in the human resources department."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Email nói \"assuming Amos Hillman returns on the expected date from his vacation\"; lịch có Hillman ngày May 9, nên ông đã về kịp để gặp Rein."
+    }
+   ]
+  },
+  {
+   "range": "196-200",
+   "kind": "Article, Web page, and work order",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "Video Firm Reaches New Heights\nPRETORIA (22 March)—Blue Lapis, a producer of industrial videos, announced today that it is now contracting with two drone pilots to provide the company's clients with aerial videography.\n\"We have always excelled at capturing breathtaking video imagery for a wide range of industries, but we can now do so from new perspectives,\" said Yunus Maseko, the CEO of Blue Lapis. \"Whether for marketing, progress reporting, training, or something else, we offer our clients high-resolution videos from the sky. In fact, we just completed the first aerial videos for Kwanduma Realty Ltd., and everyone is very pleased with the results.\"\nPrices for aerial videography range from R15,000 to R45,000 per session. The prices include basic editing in the Blue Lapis studio. An additional hourly fee is charged if extensive editing or special effects are required. Visit www.bluelapis.co.za for more information."
+    },
+    {
+     "title": "Web page",
+     "text": "https://www.rfa.web.za/certification\nAbout | News | Certification | Resources\nThe Remote Flight Association (RFA) provides training leading to certification for the operation of unmanned aircraft.\nPiloting a drone for commercial use requires certification as a precondition of employment. Obtaining a certification card involves:\n• completing a course in unmanned aircraft flight regulations\n• filing an online application\n• completing an interview with a flight examiner to demonstrate knowledge of airspace regulations\nAfter you have successfully completed all required steps, your flight examiner will submit your results for processing. You should receive your certification card within ten business days.\nDownload our manual for a complete outline of the certification process."
+    },
+    {
+     "title": "Work order",
+     "text": "Blue Lapis\nWork Order for Drone Video\nClient: Lunsklip Construction\nOffice address: 220 Sand River Street, Pretoria, 0048\nContact person: Tokozile Shabangu, Phone 012555 0175\nRequested date for work: Friday, 12 April\nDrone contractor: Olivia Rowley, Card No. 01562\nVideography: The client wants a video to show investors. The client requests a drone flight over the entire length of the highway demonstrating the scale of the project, hovering over the section currently under construction, and zooming in to capture action shots of the work. The objective is to present how the highway project is proceeding and highlight what has been completed thus far. Contact Ms. Shabangu to review the flight plan and discuss other areas of focus along the highway.\nNotes: No special effects or extra editing is wanted. Include in the title credits the client company's name, project name, and the date the flyover video was taken. Lunsklip Construction is a long-time customer with high expectations. Please consult with Ms. Shabangu throughout the filming and editing process."
+    }
+   ],
+   "qs": [
+    {
+     "n": 196,
+     "q": "What is mentioned in the article about Blue Lapis?",
+     "opts": [
+      "Its work can serve many business purposes.",
+      "Its pricing is lower than that of its competitors.",
+      "It has a new chief executive officer.",
+      "It is hiring several video editors."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "CEO nói video dùng cho \"marketing, progress reporting, training, or something else\" - phục vụ nhiều mục đích kinh doanh."
+    },
+    {
+     "n": 197,
+     "q": "According to the Web page, what is one thing people wishing to become drone pilots must do?",
+     "opts": [
+      "Call the association's office",
+      "Take a test online",
+      "Participate in an interview",
+      "Submit professional references"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Các bước gồm \"completing an interview with a flight examiner\"."
+    },
+    {
+     "n": 198,
+     "q": "According to the work order, why did Lunsklip Construction request a video?",
+     "opts": [
+      "To show progress on a project",
+      "To conduct a safety inspection",
+      "To find an ideal route for a highway",
+      "To map the land features in an area"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"The objective is to present how the highway project is proceeding\" - để cho nhà đầu tư thấy tiến độ dự án."
+    },
+    {
+     "n": 199,
+     "q": "What can be concluded about Ms. Rowley?",
+     "opts": [
+      "She has worked with Ms. Shabangu for many years.",
+      "She is a construction supervisor with Lunsklip Construction.",
+      "She registered some equipment with an aviation authority.",
+      "She is a flight examiner."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Theo đáp án chuẩn là C. Cô Rowley là phi công drone hợp đồng có \"Card No. 01562\", tức đã được cấp chứng nhận; đáp án chuẩn được giữ nguyên dù bài không nói rõ việc đăng ký thiết bị."
+    },
+    {
+     "n": 200,
+     "q": "What is most likely true about Lunsklip Construction?",
+     "opts": [
+      "It did not suggest plans for the video.",
+      "It will not need to pay an additional hourly fee.",
+      "It is in a partnership with Kwanduma Realty Ltd.",
+      "It is a new client of Blue Lapis."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Phiếu ghi \"No special effects or extra editing is wanted\", mà phí theo giờ chỉ tính khi cần \"extensive editing or special effects\", nên không phải trả thêm."
+    }
+   ]
+  }
+ ]
+}

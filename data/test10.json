@@ -1,0 +1,1434 @@
+{
+ "test": 10,
+ "part5": [
+  {
+   "n": 101,
+   "q": "Sophia Hollinger was commended for ______ work on the Kala account.",
+   "opts": [
+    "A her",
+    "B she",
+    "C hers",
+    "D herself"
+   ],
+   "ans": "A",
+   "topic": "pronoun",
+   "exp": "Cần tính từ sở hữu đứng trước danh từ 'work': her work."
+  },
+  {
+   "n": 102,
+   "q": "Last summer, jazz musician Jay Deswani ______ on the main concert stage at Waterfront Park.",
+   "opts": [
+    "A located",
+    "B requested",
+    "C supplied",
+    "D performed"
+   ],
+   "ans": "D",
+   "topic": "vocab",
+   "exp": "'perform on the stage' = biểu diễn trên sân khấu; các từ còn lại không hợp nghĩa."
+  },
+  {
+   "n": 103,
+   "q": "The purchasing department ordered six ______ cases of ink toner.",
+   "opts": [
+    "A add",
+    "B additional",
+    "C additionally",
+    "D adding"
+   ],
+   "ans": "B",
+   "topic": "word-form",
+   "exp": "Cần tính từ bổ nghĩa cho 'cases': additional (thêm)."
+  },
+  {
+   "n": 104,
+   "q": "Please complete the questionnaire to help our team ______ understand the financial services you are interested in.",
+   "opts": [
+    "A better",
+    "B more",
+    "C very",
+    "D surely"
+   ],
+   "ans": "A",
+   "topic": "adverb",
+   "exp": "'help + O + better understand' : better là trạng từ bổ nghĩa động từ understand."
+  },
+  {
+   "n": 105,
+   "q": "______ of the garments will begin two weeks after the contract is signed.",
+   "opts": [
+    "A Product",
+    "B Produce",
+    "C Produced",
+    "D Production"
+   ],
+   "ans": "D",
+   "topic": "word-form",
+   "exp": "Chỗ trống là chủ ngữ, cần danh từ trừu tượng: Production (việc sản xuất) of the garments."
+  },
+  {
+   "n": 106,
+   "q": "The minutes of last week's board meeting had only three ______ errors.",
+   "opts": [
+    "A junior",
+    "B minor",
+    "C soft",
+    "D light"
+   ],
+   "ans": "B",
+   "topic": "vocab",
+   "exp": "'minor errors' = lỗi nhỏ, là collocation đúng."
+  },
+  {
+   "n": 107,
+   "q": "Patrons are asked to silence their phones ______ the show begins.",
+   "opts": [
+    "A when",
+    "B which",
+    "C what",
+    "D why"
+   ],
+   "ans": "A",
+   "topic": "conjunction",
+   "exp": "Liên từ chỉ thời gian 'when' + mệnh đề: khi buổi diễn bắt đầu."
+  },
+  {
+   "n": 108,
+   "q": "The majority of the company's employees commute to work ______ train.",
+   "opts": [
+    "A on",
+    "B by",
+    "C in",
+    "D from"
+   ],
+   "ans": "B",
+   "topic": "preposition",
+   "exp": "'by + phương tiện' (by train): đi bằng tàu."
+  },
+  {
+   "n": 109,
+   "q": "Line 73 is the oldest ______ operating bus line in Raymo City's history.",
+   "opts": [
+    "A continues",
+    "B continued",
+    "C continuous",
+    "D continuously"
+   ],
+   "ans": "D",
+   "topic": "word-form",
+   "exp": "Trạng từ bổ nghĩa cho phân từ 'operating': continuously operating (hoạt động liên tục)."
+  },
+  {
+   "n": 110,
+   "q": "This message is a ______ to pick up your package at your local post office as soon as possible.",
+   "opts": [
+    "A promotion",
+    "B reminder",
+    "C process",
+    "D report"
+   ],
+   "ans": "B",
+   "topic": "vocab",
+   "exp": "'a reminder to + V' = lời nhắc làm việc gì."
+  },
+  {
+   "n": 111,
+   "q": "Pet Orbit customers ______ want receipts delivered by e-mail can opt for this service.",
+   "opts": [
+    "A whose",
+    "B who",
+    "C those",
+    "D whoever"
+   ],
+   "ans": "B",
+   "topic": "pronoun",
+   "exp": "Đại từ quan hệ chỉ người làm chủ ngữ cho 'want': who."
+  },
+  {
+   "n": 112,
+   "q": "Mr. Takajian may be an entry-level employee, ______ he does not hesitate to take initiative.",
+   "opts": [
+    "A but",
+    "B or",
+    "C equally",
+    "D accordingly"
+   ],
+   "ans": "A",
+   "topic": "conjunction",
+   "exp": "'may be ..., but ...' diễn đạt đối lập: là nhân viên mới nhưng vẫn chủ động."
+  },
+  {
+   "n": 113,
+   "q": "Carter Department Store allows customers ______ items on hold for up to 24 hours.",
+   "opts": [
+    "A place",
+    "B to place",
+    "C placing",
+    "D to be placed"
+   ],
+   "ans": "B",
+   "topic": "verb-form",
+   "exp": "allow + O + to V: cho phép khách đặt giữ hàng."
+  },
+  {
+   "n": 114,
+   "q": "Using unique colors and styles, the decor experts at Mamie's Interiors bring a ______ look to homes.",
+   "opts": [
+    "A brief",
+    "B dependent",
+    "C motivational",
+    "D fashionable"
+   ],
+   "ans": "D",
+   "topic": "vocab",
+   "exp": "'a fashionable look' = diện mạo thời trang, hợp ngữ cảnh trang trí nội thất."
+  },
+  {
+   "n": 115,
+   "q": "______ efficient project management, Sparksware's latest software program was released on time.",
+   "opts": [
+    "A Along with",
+    "B Regarding",
+    "C Because of",
+    "D Subsequent"
+   ],
+   "ans": "C",
+   "topic": "preposition",
+   "exp": "'Because of + N' chỉ nguyên nhân: nhờ quản lý dự án hiệu quả nên phát hành đúng hạn."
+  },
+  {
+   "n": 116,
+   "q": "The summer line of outdoor furniture will be available ______ select stores as early as February.",
+   "opts": [
+    "A until",
+    "B at",
+    "C over",
+    "D before"
+   ],
+   "ans": "B",
+   "topic": "preposition",
+   "exp": "'available at select stores' = có bán tại một số cửa hàng chọn lọc."
+  },
+  {
+   "n": 117,
+   "q": "There has been a ______ decrease in requests for customer support this quarter.",
+   "opts": [
+    "A notice",
+    "B noticing",
+    "C noticeable",
+    "D noticeably"
+   ],
+   "ans": "C",
+   "topic": "word-form",
+   "exp": "Tính từ đứng giữa 'a' và danh từ 'decrease': noticeable (đáng kể)."
+  },
+  {
+   "n": 118,
+   "q": "Bina Dalal always wanted to become a diplomat, ______ she studied international relations at university.",
+   "opts": [
+    "A so",
+    "B once",
+    "C overall",
+    "D whereas"
+   ],
+   "ans": "A",
+   "topic": "conjunction",
+   "exp": "'so' chỉ kết quả: muốn làm nhà ngoại giao nên học quan hệ quốc tế."
+  },
+  {
+   "n": 119,
+   "q": "Thank you for responding ______ with information about the T-Max 400 printer and scanner.",
+   "opts": [
+    "A prompt",
+    "B promptly",
+    "C prompted",
+    "D prompts"
+   ],
+   "ans": "B",
+   "topic": "adverb",
+   "exp": "Trạng từ bổ nghĩa cho 'responding': promptly (nhanh chóng)."
+  },
+  {
+   "n": 120,
+   "q": "Owing to the weather, we need to ______ your appointment for tree removal service.",
+   "opts": [
+    "A reschedule",
+    "B borrow",
+    "C contain",
+    "D reconstruct"
+   ],
+   "ans": "A",
+   "topic": "vocab",
+   "exp": "'reschedule an appointment' = dời lịch hẹn do thời tiết."
+  },
+  {
+   "n": 121,
+   "q": "It will require a ______ effort between the two countries to complete the railway line.",
+   "opts": [
+    "A coordinate",
+    "B coordinates",
+    "C coordinated",
+    "D coordination"
+   ],
+   "ans": "C",
+   "topic": "participle",
+   "exp": "Phân từ làm tính từ: 'a coordinated effort' = nỗ lực phối hợp."
+  },
+  {
+   "n": 122,
+   "q": "According to the restaurant's ______, guests must wait to be seated by the front-of-house staff.",
+   "opts": [
+    "A offerings",
+    "B funds",
+    "C bill",
+    "D policy"
+   ],
+   "ans": "D",
+   "topic": "vocab",
+   "exp": "'According to the restaurant's policy' = theo quy định của nhà hàng."
+  },
+  {
+   "n": 123,
+   "q": "Tickets for Saturday's football game sold out on Thursday, much sooner than organizers ______.",
+   "opts": [
+    "A will anticipate",
+    "B had anticipated",
+    "C anticipating",
+    "D to anticipate"
+   ],
+   "ans": "B",
+   "topic": "verb-form",
+   "exp": "So sánh hành động xảy ra trước một mốc quá khứ: quá khứ hoàn thành had anticipated."
+  },
+  {
+   "n": 124,
+   "q": "Renewing your auto registration online ______ at the motor vehicle office will save you time.",
+   "opts": [
+    "A just",
+    "B neither",
+    "C at any rate",
+    "D rather than"
+   ],
+   "ans": "D",
+   "topic": "conjunction",
+   "exp": "'online rather than at the office': gia hạn trực tuyến thay vì tại văn phòng."
+  },
+  {
+   "n": 125,
+   "q": "______ Latoya Model Management's sound reputation, aspiring models can expect a flourishing career.",
+   "opts": [
+    "A Given",
+    "B Ahead of",
+    "C Preferably",
+    "D Provided that"
+   ],
+   "ans": "A",
+   "topic": "preposition",
+   "exp": "'Given + N' = xét đến/ vì: xét uy tín tốt của công ty."
+  },
+  {
+   "n": 126,
+   "q": "Employees are asked to update their contact information ______ the staff directory can be finalized.",
+   "opts": [
+    "A so that",
+    "B as though",
+    "C namely",
+    "D likewise"
+   ],
+   "ans": "A",
+   "topic": "conjunction",
+   "exp": "'so that' chỉ mục đích: để danh bạ nhân viên có thể hoàn tất."
+  },
+  {
+   "n": 127,
+   "q": "Glistonford Manufacturing cautions consumers not to buy inferior ______ of its adjustable desks.",
+   "opts": [
+    "A imitates",
+    "B imitative",
+    "C imitated",
+    "D imitations"
+   ],
+   "ans": "D",
+   "topic": "word-form",
+   "exp": "Sau tính từ 'inferior' cần danh từ số nhiều: imitations (hàng nhái)."
+  },
+  {
+   "n": 128,
+   "q": "______ the fact that the use of social media is widespread, many people still rely on newspapers for fact-checked information.",
+   "opts": [
+    "A Opposite",
+    "B Without",
+    "C Unlike",
+    "D Despite"
+   ],
+   "ans": "D",
+   "topic": "preposition",
+   "exp": "'Despite the fact that' = mặc dù."
+  },
+  {
+   "n": 129,
+   "q": "Citing energy efficiency and cost reductions, the presenter made several ______ arguments for installing solar panels.",
+   "opts": [
+    "A absent",
+    "B affordable",
+    "C convincing",
+    "D intrigued"
+   ],
+   "ans": "C",
+   "topic": "vocab",
+   "exp": "'convincing arguments' = lập luận thuyết phục."
+  },
+  {
+   "n": 130,
+   "q": "After leaving his official government role, Dr. Beasly was ______ Director of the Nanboro Youth Farming Program.",
+   "opts": [
+    "A hired",
+    "B named",
+    "C admitted",
+    "D established"
+   ],
+   "ans": "B",
+   "topic": "verb-form",
+   "exp": "'be named + chức danh' = được bổ nhiệm làm; 'hired' cần 'as'."
+  }
+ ],
+ "part6": [
+  {
+   "range": "131-134",
+   "title": "Memo",
+   "text": "To: All Warehouse Employees\nFrom: Paul Wandayi, Warehouse Manager\nDate: 15 March\nRe: New crates coming\n\nBeginning 1 April, Windquest Farms will use Flexmerge crates to transport our fruits and vegetables. These [131] will simplify work and shrink operational costs.\n\nFlexmerge crates are collapsible, which means they are easy to stack and they save space. [132] They are also highly durable. This feature minimizes the need for [133] frequent replacement of crates. Finally, they are designed with ergonomic features, thereby [134] the risk of injuries. Safety is our top priority here at Windquest Farms.",
+   "qs": [
+    {
+     "n": 131,
+     "opts": [
+      "A desks",
+      "B programs",
+      "C agencies",
+      "D containers"
+     ],
+     "ans": "D",
+     "type": "vocab",
+     "exp": "Crates được nhắc ở câu trước, 'These containers' thay thế cho crates."
+    },
+    {
+     "n": 132,
+     "opts": [
+      "A We will need more of them in the months ahead.",
+      "B More of them were bought by farmers and wholesalers.",
+      "C Accordingly, more of them can be loaded onto trucks when empty.",
+      "D Soon more of them will be available on our Web site."
+     ],
+     "ans": "C",
+     "type": "sentence-insert",
+     "exp": "Câu trước nói crates gập được, tiết kiệm không gian; vì vậy khi rỗng có thể xếp nhiều hơn lên xe tải."
+    },
+    {
+     "n": 133,
+     "opts": [
+      "A to",
+      "B for",
+      "C among",
+      "D besides"
+     ],
+     "ans": "B",
+     "type": "grammar",
+     "exp": "'the need for' = nhu cầu về; cụm cố định."
+    },
+    {
+     "n": 134,
+     "opts": [
+      "A reducing",
+      "B reduces",
+      "C reduced",
+      "D reducer"
+     ],
+     "ans": "A",
+     "type": "grammar",
+     "exp": "'thereby + V-ing' diễn tả kết quả đi kèm: reducing the risk."
+    }
+   ]
+  },
+  {
+   "range": "135-138",
+   "title": "Article",
+   "text": "Popular TV Show Returns for Third Season\n\nSunday marks the start of the third season of the award-winning TV series King of the Meer. This political thriller [135] on the book Whispered Illusions by Noriaki Arishima.\n\nSome reviewers of the television series believe that the third season might be even better than the previous ones. [136], other reviewers argue that the series might lose its appeal with the introduction of so many new characters, resulting in a complicated and confusing plotline.\n\nDirector Amber Randolph has responded to that [137]. \"The abundance of new characters can make the story challenging to follow,\" she said. \"[138]. We'll see what the fans of the show think.\"",
+   "qs": [
+    {
+     "n": 135,
+     "opts": [
+      "A basing",
+      "B will be based",
+      "C was based",
+      "D is based"
+     ],
+     "ans": "D",
+     "type": "grammar",
+     "exp": "Thì hiện tại bị động, phù hợp mô tả phim hiện đang chiếu: is based on."
+    },
+    {
+     "n": 136,
+     "opts": [
+      "A From here on",
+      "B In contrast",
+      "C To be specific",
+      "D To sum up"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "Hai ý kiến trái ngược (tốt hơn / mất sức hút) nên dùng In contrast."
+    },
+    {
+     "n": 137,
+     "opts": [
+      "A advertisement",
+      "B treatment",
+      "C criticism",
+      "D need"
+     ],
+     "ans": "C",
+     "type": "vocab",
+     "exp": "Ý kiến phản đối của các nhà phê bình là criticism, đạo diễn đáp lại."
+    },
+    {
+     "n": 138,
+     "opts": [
+      "A But they succeeded despite many difficulties.",
+      "B But they bring greater depth to the narrative.",
+      "C But it will be a useful learning experience.",
+      "D But it brought them closer together."
+     ],
+     "ans": "B",
+     "type": "sentence-insert",
+     "exp": "Sau 'can make the story challenging', 'But they (new characters) bring greater depth' mở rộng ý đối lập."
+    }
+   ]
+  },
+  {
+   "range": "139-142",
+   "title": "E-mail",
+   "text": "To: Jee-Wah Cho\nFrom: Ken Belfant\nDate: 6 April\nSubject: Recipe contest\n\nDear Ms. Cho,\n\nThank you for [139] your interesting recipe that uses our low-fat, sugar-free Fluffy Time Whipped Topping. [140] has been entered into our upcoming contest. The winning recipes will appear on our product's packaging. [141] In the meantime, I will be sending you a coupon for 25 percent off your next purchase of any Fluffy Time product via a separate e-mail that you should receive [142].\n\nWe are so glad you enjoy our products. Best of luck in the contest!\n\nWith gratitude,\nKen Belfant, Promotions Coordinator\nFluffy Time Industries",
+   "qs": [
+    {
+     "n": 139,
+     "opts": [
+      "A share",
+      "B shared",
+      "C sharing",
+      "D shares"
+     ],
+     "ans": "C",
+     "type": "grammar",
+     "exp": "Sau giới từ 'for' cần V-ing: Thank you for sharing."
+    },
+    {
+     "n": 140,
+     "opts": [
+      "A It",
+      "B One",
+      "C Each",
+      "D Theirs"
+     ],
+     "ans": "A",
+     "type": "grammar",
+     "exp": "Đại từ số ít thay 'your recipe' làm chủ ngữ: It."
+    },
+    {
+     "n": 141,
+     "opts": [
+      "A Fluffy Time is a favorite of children everywhere.",
+      "B Contest winners will be notified in June.",
+      "C We are sorry that you were disappointed.",
+      "D You may want to try our chocolate cream recipe."
+     ],
+     "ans": "B",
+     "type": "sentence-insert",
+     "exp": "'In the meantime' (trong lúc chờ) hợp với việc nhắc mốc thông báo kết quả cuộc thi."
+    },
+    {
+     "n": 142,
+     "opts": [
+      "A briefly",
+      "B concisely",
+      "C temporarily",
+      "D shortly"
+     ],
+     "ans": "D",
+     "type": "vocab",
+     "exp": "'receive shortly' = nhận được sớm, trong thời gian ngắn."
+    }
+   ]
+  },
+  {
+   "range": "143-146",
+   "title": "Brochure",
+   "text": "Bingo Imprint creates designs for promotional products such as notebooks, refrigerator magnets, and apparel. We allow our clients to determine their level of involvement in the design process. [143] some clients are [144] content to leave the development and creation of the design up to our graphic artists. Once the design has been finalized, it will be shared with the client for approval. [145] We guarantee that all work will be completed within five business days from when the order is placed.\n\nYou can count [146] Bingo Imprint for unique designs, competitive pricing, and timely delivery.",
+   "qs": [
+    {
+     "n": 143,
+     "opts": [
+      "A Similarly",
+      "B However",
+      "C As a result",
+      "D In the meantime"
+     ],
+     "ans": "C",
+     "type": "vocab",
+     "exp": "Khách được tự quyết mức độ tham gia, do đó (As a result) một số khách giao hết cho họa sĩ."
+    },
+    {
+     "n": 144,
+     "opts": [
+      "A perfect",
+      "B perfected",
+      "C perfection",
+      "D perfectly"
+     ],
+     "ans": "D",
+     "type": "grammar",
+     "exp": "Trạng từ bổ nghĩa tính từ 'content': perfectly content (hoàn toàn hài lòng)."
+    },
+    {
+     "n": 145,
+     "opts": [
+      "A This step facilitates communication among employees.",
+      "B This step ensures that the product satisfies expectations.",
+      "C Customers appreciate the company's suggested alternative.",
+      "D Customers have greeted this measure with great concern."
+     ],
+     "ans": "B",
+     "type": "sentence-insert",
+     "exp": "'This step' chỉ bước khách duyệt thiết kế, đảm bảo sản phẩm đáp ứng mong đợi."
+    },
+    {
+     "n": 146,
+     "opts": [
+      "A along",
+      "B down",
+      "C off",
+      "D on"
+     ],
+     "ans": "D",
+     "type": "grammar",
+     "exp": "'count on' = tin cậy vào."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "commend",
+   "pos": "v",
+   "vi": "khen ngợi",
+   "ex": "Sophia Hollinger was commended for her work.",
+   "src": "Q101"
+  },
+  {
+   "w": "account",
+   "pos": "n",
+   "vi": "khách hàng / tài khoản",
+   "ex": "her work on the Kala account",
+   "src": "Q101"
+  },
+  {
+   "w": "supply",
+   "pos": "v",
+   "vi": "cung cấp",
+   "ex": "We must supply Rosemoor Park with a lifeguard.",
+   "src": "P7-164"
+  },
+  {
+   "w": "purchasing department",
+   "pos": "n",
+   "vi": "phòng thu mua",
+   "ex": "The purchasing department ordered six additional cases.",
+   "src": "Q103"
+  },
+  {
+   "w": "additional",
+   "pos": "adj",
+   "vi": "thêm",
+   "ex": "six additional cases of ink toner",
+   "src": "Q103"
+  },
+  {
+   "w": "questionnaire",
+   "pos": "n",
+   "vi": "bảng câu hỏi",
+   "ex": "Please complete the questionnaire.",
+   "src": "Q104"
+  },
+  {
+   "w": "garment",
+   "pos": "n",
+   "vi": "quần áo, trang phục",
+   "ex": "Production of the garments will begin.",
+   "src": "Q105"
+  },
+  {
+   "w": "minutes",
+   "pos": "n",
+   "vi": "biên bản họp",
+   "ex": "The minutes of last week's board meeting",
+   "src": "Q106"
+  },
+  {
+   "w": "minor",
+   "pos": "adj",
+   "vi": "nhỏ, không đáng kể",
+   "ex": "only three minor errors",
+   "src": "Q106"
+  },
+  {
+   "w": "patron",
+   "pos": "n",
+   "vi": "khách quen",
+   "ex": "Patrons are asked to silence their phones.",
+   "src": "Q107"
+  },
+  {
+   "w": "commute",
+   "pos": "v",
+   "vi": "đi làm hằng ngày",
+   "ex": "employees commute to work by train",
+   "src": "Q108"
+  },
+  {
+   "w": "continuously",
+   "pos": "adv",
+   "vi": "liên tục",
+   "ex": "continuously operating bus line",
+   "src": "Q109"
+  },
+  {
+   "w": "reminder",
+   "pos": "n",
+   "vi": "lời nhắc",
+   "ex": "This message is a reminder to pick up your package.",
+   "src": "Q110"
+  },
+  {
+   "w": "opt for",
+   "pos": "phr",
+   "vi": "chọn",
+   "ex": "customers can opt for this service",
+   "src": "Q111"
+  },
+  {
+   "w": "entry-level",
+   "pos": "adj",
+   "vi": "cấp mới vào nghề",
+   "ex": "an entry-level employee",
+   "src": "Q112"
+  },
+  {
+   "w": "take initiative",
+   "pos": "phr",
+   "vi": "chủ động",
+   "ex": "he does not hesitate to take initiative",
+   "src": "Q112"
+  },
+  {
+   "w": "on hold",
+   "pos": "phr",
+   "vi": "giữ lại, tạm giữ",
+   "ex": "place items on hold for up to 24 hours",
+   "src": "Q113"
+  },
+  {
+   "w": "decor",
+   "pos": "n",
+   "vi": "trang trí nội thất",
+   "ex": "the decor experts at Mamie's Interiors",
+   "src": "Q114"
+  },
+  {
+   "w": "fashionable",
+   "pos": "adj",
+   "vi": "hợp thời trang",
+   "ex": "bring a fashionable look to homes",
+   "src": "Q114"
+  },
+  {
+   "w": "release",
+   "pos": "v",
+   "vi": "phát hành",
+   "ex": "The software program was released on time.",
+   "src": "Q115"
+  },
+  {
+   "w": "select",
+   "pos": "adj",
+   "vi": "chọn lọc",
+   "ex": "available at select stores",
+   "src": "Q116"
+  },
+  {
+   "w": "decrease",
+   "pos": "n",
+   "vi": "sự giảm",
+   "ex": "There has been a noticeable decrease in requests.",
+   "src": "Q117"
+  },
+  {
+   "w": "noticeable",
+   "pos": "adj",
+   "vi": "đáng chú ý",
+   "ex": "a noticeable decrease",
+   "src": "Q117"
+  },
+  {
+   "w": "diplomat",
+   "pos": "n",
+   "vi": "nhà ngoại giao",
+   "ex": "always wanted to become a diplomat",
+   "src": "Q118"
+  },
+  {
+   "w": "promptly",
+   "pos": "adv",
+   "vi": "nhanh chóng",
+   "ex": "Thank you for responding promptly.",
+   "src": "Q119"
+  },
+  {
+   "w": "reschedule",
+   "pos": "v",
+   "vi": "dời lịch",
+   "ex": "we need to reschedule your appointment",
+   "src": "Q120"
+  },
+  {
+   "w": "owing to",
+   "pos": "phr",
+   "vi": "do, bởi vì",
+   "ex": "Owing to the weather",
+   "src": "Q120"
+  },
+  {
+   "w": "coordinated",
+   "pos": "adj",
+   "vi": "phối hợp",
+   "ex": "a coordinated effort",
+   "src": "Q121"
+  },
+  {
+   "w": "policy",
+   "pos": "n",
+   "vi": "chính sách, quy định",
+   "ex": "According to the restaurant's policy",
+   "src": "Q122"
+  },
+  {
+   "w": "front-of-house",
+   "pos": "adj",
+   "vi": "khu vực phục vụ khách",
+   "ex": "front-of-house staff",
+   "src": "Q122"
+  },
+  {
+   "w": "anticipate",
+   "pos": "v",
+   "vi": "dự đoán, lường trước",
+   "ex": "much sooner than organizers had anticipated",
+   "src": "Q123"
+  },
+  {
+   "w": "sell out",
+   "pos": "phr",
+   "vi": "bán hết sạch",
+   "ex": "Tickets sold out on Thursday.",
+   "src": "Q123"
+  },
+  {
+   "w": "registration",
+   "pos": "n",
+   "vi": "đăng ký",
+   "ex": "Renewing your auto registration online",
+   "src": "Q124"
+  },
+  {
+   "w": "sound reputation",
+   "pos": "phr",
+   "vi": "danh tiếng tốt",
+   "ex": "Latoya Model Management's sound reputation",
+   "src": "Q125"
+  },
+  {
+   "w": "aspiring",
+   "pos": "adj",
+   "vi": "đầy khát vọng",
+   "ex": "aspiring models",
+   "src": "Q125"
+  },
+  {
+   "w": "flourishing",
+   "pos": "adj",
+   "vi": "phát triển thịnh vượng",
+   "ex": "a flourishing career",
+   "src": "Q125"
+  },
+  {
+   "w": "finalize",
+   "pos": "v",
+   "vi": "hoàn tất",
+   "ex": "before the directory can be finalized",
+   "src": "Q126"
+  },
+  {
+   "w": "caution",
+   "pos": "v",
+   "vi": "cảnh báo",
+   "ex": "Glistonford cautions consumers not to buy inferior imitations.",
+   "src": "Q127"
+  },
+  {
+   "w": "inferior",
+   "pos": "adj",
+   "vi": "kém chất lượng",
+   "ex": "inferior imitations of its desks",
+   "src": "Q127"
+  },
+  {
+   "w": "imitation",
+   "pos": "n",
+   "vi": "hàng nhái",
+   "ex": "inferior imitations",
+   "src": "Q127"
+  },
+  {
+   "w": "widespread",
+   "pos": "adj",
+   "vi": "phổ biến rộng",
+   "ex": "the use of social media is widespread",
+   "src": "Q128"
+  },
+  {
+   "w": "convincing",
+   "pos": "adj",
+   "vi": "thuyết phục",
+   "ex": "several convincing arguments",
+   "src": "Q129"
+  },
+  {
+   "w": "cite",
+   "pos": "v",
+   "vi": "viện dẫn",
+   "ex": "Citing energy efficiency and cost reductions",
+   "src": "Q129"
+  },
+  {
+   "w": "name",
+   "pos": "v",
+   "vi": "bổ nhiệm",
+   "ex": "Dr. Beasly was named Director.",
+   "src": "Q130"
+  },
+  {
+   "w": "collapsible",
+   "pos": "adj",
+   "vi": "gập lại được",
+   "ex": "Flexmerge crates are collapsible.",
+   "src": "Q131-134"
+  },
+  {
+   "w": "durable",
+   "pos": "adj",
+   "vi": "bền",
+   "ex": "They are also highly durable.",
+   "src": "P6-132"
+  },
+  {
+   "w": "ergonomic",
+   "pos": "adj",
+   "vi": "công thái học",
+   "ex": "designed with ergonomic features",
+   "src": "P6-134"
+  },
+  {
+   "w": "operational costs",
+   "pos": "n",
+   "vi": "chi phí vận hành",
+   "ex": "shrink operational costs",
+   "src": "P6-131"
+  },
+  {
+   "w": "crate",
+   "pos": "n",
+   "vi": "thùng thưa",
+   "ex": "Flexmerge crates",
+   "src": "P6-131"
+  },
+  {
+   "w": "thriller",
+   "pos": "n",
+   "vi": "phim/truyện ly kỳ",
+   "ex": "This political thriller is based on the book.",
+   "src": "P6-135"
+  },
+  {
+   "w": "abundance",
+   "pos": "n",
+   "vi": "sự dồi dào",
+   "ex": "The abundance of new characters",
+   "src": "P6-137"
+  },
+  {
+   "w": "plotline",
+   "pos": "n",
+   "vi": "cốt truyện",
+   "ex": "a complicated and confusing plotline",
+   "src": "P6-135"
+  },
+  {
+   "w": "appeal",
+   "pos": "n",
+   "vi": "sức hấp dẫn",
+   "ex": "might lose its appeal",
+   "src": "P6-136"
+  },
+  {
+   "w": "whipped topping",
+   "pos": "n",
+   "vi": "kem phủ",
+   "ex": "low-fat, sugar-free Whipped Topping",
+   "src": "P6-139"
+  },
+  {
+   "w": "coupon",
+   "pos": "n",
+   "vi": "phiếu giảm giá",
+   "ex": "a coupon for 25 percent off",
+   "src": "P6-141"
+  },
+  {
+   "w": "promotional product",
+   "pos": "n",
+   "vi": "sản phẩm khuyến mãi",
+   "ex": "designs for promotional products",
+   "src": "P6-143"
+  },
+  {
+   "w": "apparel",
+   "pos": "n",
+   "vi": "quần áo",
+   "ex": "notebooks, magnets and apparel",
+   "src": "P6-143"
+  },
+  {
+   "w": "timely",
+   "pos": "adj",
+   "vi": "đúng lúc, đúng hạn",
+   "ex": "timely delivery",
+   "src": "P6-146"
+  },
+  {
+   "w": "guarantee",
+   "pos": "v",
+   "vi": "đảm bảo",
+   "ex": "We guarantee that all work will be completed.",
+   "src": "P6-145"
+  },
+  {
+   "w": "restocking fee",
+   "pos": "n",
+   "vi": "phí nhập lại hàng",
+   "ex": "a $50 restocking fee",
+   "src": "P7-149"
+  },
+  {
+   "w": "accessible",
+   "pos": "adj",
+   "vi": "có thể tiếp cận",
+   "ex": "the delivery area must be accessible for trucks",
+   "src": "P7-149"
+  },
+  {
+   "w": "estimate",
+   "pos": "n",
+   "vi": "ước tính",
+   "ex": "make sure that my estimates are sound",
+   "src": "P7-151"
+  },
+  {
+   "w": "airfare",
+   "pos": "n",
+   "vi": "giá vé máy bay",
+   "ex": "signed up for airfare notifications",
+   "src": "P7-153"
+  },
+  {
+   "w": "take advantage of",
+   "pos": "phr",
+   "vi": "tận dụng",
+   "ex": "take advantage of these prices",
+   "src": "P7-153"
+  },
+  {
+   "w": "manuscript",
+   "pos": "n",
+   "vi": "bản thảo",
+   "ex": "Draft manuscript",
+   "src": "P7-155"
+  },
+  {
+   "w": "partnership",
+   "pos": "n",
+   "vi": "quan hệ đối tác",
+   "ex": "form a partnership with you",
+   "src": "P7-158"
+  },
+  {
+   "w": "negotiate",
+   "pos": "v",
+   "vi": "đàm phán",
+   "ex": "help negotiate exceptionally low rates",
+   "src": "P7-160"
+  },
+  {
+   "w": "criteria",
+   "pos": "n",
+   "vi": "tiêu chí",
+   "ex": "hospitals must meet a set of criteria",
+   "src": "P7-161"
+  },
+  {
+   "w": "lifeguard",
+   "pos": "n",
+   "vi": "nhân viên cứu hộ",
+   "ex": "I'm on lifeguard duty today.",
+   "src": "P7-164"
+  },
+  {
+   "w": "deadline",
+   "pos": "n",
+   "vi": "hạn chót",
+   "ex": "completed projects before deadlines",
+   "src": "P7-169"
+  },
+  {
+   "w": "disruption",
+   "pos": "n",
+   "vi": "sự gián đoạn",
+   "ex": "eliminated the possibility of business disruption",
+   "src": "P7-171"
+  },
+  {
+   "w": "dismantle",
+   "pos": "v",
+   "vi": "tháo dỡ",
+   "ex": "the works will be dismantled",
+   "src": "P7-172"
+  },
+  {
+   "w": "venue",
+   "pos": "n",
+   "vi": "địa điểm tổ chức",
+   "ex": "the only venue for Ms. Alonso's show",
+   "src": "P7-172"
+  },
+  {
+   "w": "satisfaction level",
+   "pos": "n",
+   "vi": "mức độ hài lòng",
+   "ex": "Satisfaction Level",
+   "src": "P7-176"
+  },
+  {
+   "w": "headquarters",
+   "pos": "n",
+   "vi": "trụ sở chính",
+   "ex": "construction of its new headquarters",
+   "src": "P7-177"
+  },
+  {
+   "w": "effective immediately",
+   "pos": "phr",
+   "vi": "có hiệu lực ngay",
+   "ex": "accepted the position, effective immediately",
+   "src": "P7-186"
+  },
+  {
+   "w": "residency",
+   "pos": "n",
+   "vi": "thời gian nội trú",
+   "ex": "completed a postdoctoral residency",
+   "src": "P7-187"
+  },
+  {
+   "w": "consignment",
+   "pos": "n",
+   "vi": "ký gửi bán hàng",
+   "ex": "place it on consignment",
+   "src": "P7-191"
+  },
+  {
+   "w": "withhold",
+   "pos": "v",
+   "vi": "giữ lại, khấu trừ",
+   "ex": "we will withhold a service fee",
+   "src": "P7-191"
+  },
+  {
+   "w": "stipulate",
+   "pos": "v",
+   "vi": "quy định rõ",
+   "ex": "Our consignment policy stipulates that",
+   "src": "P7-194"
+  },
+  {
+   "w": "personnel file",
+   "pos": "n",
+   "vi": "hồ sơ nhân sự",
+   "ex": "a few things for your personnel file",
+   "src": "P7-196"
+  },
+  {
+   "w": "rapport",
+   "pos": "n",
+   "vi": "mối quan hệ thân thiện",
+   "ex": "build rapport with the people",
+   "src": "P7-196"
+  },
+  {
+   "w": "release of liability",
+   "pos": "n",
+   "vi": "miễn trừ trách nhiệm",
+   "ex": "Release of liability form",
+   "src": "P7-198"
+  }
+ ],
+ "phrases": [
+  {
+   "en": "be commended for + N",
+   "vi": "được khen ngợi vì",
+   "ex": "Sophia Hollinger was commended for her work."
+  },
+  {
+   "en": "help + O + (to) V",
+   "vi": "giúp ai làm gì",
+   "ex": "help our team better understand the services"
+  },
+  {
+   "en": "allow + O + to V",
+   "vi": "cho phép ai làm gì",
+   "ex": "allows customers to place items on hold"
+  },
+  {
+   "en": "on hold",
+   "vi": "tạm giữ",
+   "ex": "place items on hold for up to 24 hours"
+  },
+  {
+   "en": "opt for + N",
+   "vi": "chọn cái gì",
+   "ex": "can opt for this service"
+  },
+  {
+   "en": "commute to work by + phương tiện",
+   "vi": "đi làm bằng...",
+   "ex": "commute to work by train"
+  },
+  {
+   "en": "owing to + N",
+   "vi": "do, bởi vì",
+   "ex": "Owing to the weather, we need to reschedule"
+  },
+  {
+   "en": "because of + N",
+   "vi": "vì (nguyên nhân)",
+   "ex": "Because of efficient project management"
+  },
+  {
+   "en": "according to + N",
+   "vi": "theo như",
+   "ex": "According to the restaurant's policy"
+  },
+  {
+   "en": "despite the fact that + S V",
+   "vi": "mặc dù",
+   "ex": "Despite the fact that social media is widespread"
+  },
+  {
+   "en": "given + N",
+   "vi": "xét đến",
+   "ex": "Given Latoya's sound reputation"
+  },
+  {
+   "en": "so that + S V",
+   "vi": "để mà",
+   "ex": "update information so that the directory can be finalized"
+  },
+  {
+   "en": "rather than + N/V-ing",
+   "vi": "thay vì",
+   "ex": "online rather than at the motor vehicle office"
+  },
+  {
+   "en": "sell out",
+   "vi": "bán hết",
+   "ex": "Tickets sold out on Thursday."
+  },
+  {
+   "en": "take initiative",
+   "vi": "chủ động",
+   "ex": "he does not hesitate to take initiative"
+  },
+  {
+   "en": "be named + chức danh",
+   "vi": "được bổ nhiệm",
+   "ex": "was named Director"
+  },
+  {
+   "en": "count on + N",
+   "vi": "tin cậy vào",
+   "ex": "You can count on Bingo Imprint"
+  },
+  {
+   "en": "leave A up to B",
+   "vi": "giao A cho B quyết",
+   "ex": "leave the design up to our graphic artists"
+  },
+  {
+   "en": "be content to V",
+   "vi": "vui lòng/ bằng lòng làm",
+   "ex": "some clients are perfectly content to leave it"
+  },
+  {
+   "en": "take advantage of",
+   "vi": "tận dụng",
+   "ex": "take advantage of these prices"
+  },
+  {
+   "en": "in the meantime",
+   "vi": "trong lúc đó",
+   "ex": "In the meantime, I will send you a coupon"
+  },
+  {
+   "en": "be based on + N",
+   "vi": "dựa trên",
+   "ex": "This thriller is based on the book"
+  },
+  {
+   "en": "be eligible/ qualify for + N",
+   "vi": "đủ điều kiện",
+   "ex": "To qualify for the award, hospitals must meet criteria"
+  },
+  {
+   "en": "place + N + on consignment",
+   "vi": "gửi bán ký gửi",
+   "ex": "place it on consignment with you"
+  },
+  {
+   "en": "a limit of + number",
+   "vi": "giới hạn số lượng",
+   "ex": "There is a limit of 15 students per class."
+  },
+  {
+   "en": "fill in for + someone",
+   "vi": "làm thay ai",
+   "ex": "Jamie Kerr asked me to fill in for him."
+  }
+ ],
+ "patterns": [
+  {
+   "en": "We are pleased to announce that ...",
+   "vi": "Chúng tôi vui mừng thông báo rằng ...",
+   "use": "thông báo"
+  },
+  {
+   "en": "Beginning + date, we will ...",
+   "vi": "Bắt đầu từ ngày..., chúng tôi sẽ ...",
+   "use": "thông báo"
+  },
+  {
+   "en": "This message is a reminder to ...",
+   "vi": "Tin nhắn này nhắc bạn ...",
+   "use": "nhắc nhở"
+  },
+  {
+   "en": "Thank you for + V-ing ...",
+   "vi": "Cảm ơn bạn vì đã ...",
+   "use": "cảm ơn"
+  },
+  {
+   "en": "Please complete the questionnaire to help us ...",
+   "vi": "Vui lòng điền bảng khảo sát để giúp chúng tôi ...",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "Patrons are asked to + V",
+   "vi": "Quý khách được đề nghị ...",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "Employees are asked to ... so that ...",
+   "vi": "Nhân viên được yêu cầu ... để ...",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "Please note that ...",
+   "vi": "Xin lưu ý rằng ...",
+   "use": "thông báo"
+  },
+  {
+   "en": "I was wondering if you could ...",
+   "vi": "Tôi tự hỏi liệu bạn có thể ...",
+   "use": "đề nghị"
+  },
+  {
+   "en": "Can you give me 45 minutes or so?",
+   "vi": "Cho tôi khoảng 45 phút được không?",
+   "use": "đề nghị"
+  },
+  {
+   "en": "We would welcome the opportunity to ...",
+   "vi": "Chúng tôi rất mong có cơ hội ...",
+   "use": "đề nghị hợp tác"
+  },
+  {
+   "en": "If you are interested in ..., you can reach me at ...",
+   "vi": "Nếu bạn quan tâm, hãy liên hệ ...",
+   "use": "đề nghị"
+  },
+  {
+   "en": "We guarantee that all work will be completed within ...",
+   "vi": "Chúng tôi đảm bảo hoàn thành trong vòng ...",
+   "use": "quảng cáo"
+  },
+  {
+   "en": "I just wanted to thank you again for ...",
+   "vi": "Tôi chỉ muốn cảm ơn bạn lần nữa vì ...",
+   "use": "cảm ơn"
+  },
+  {
+   "en": "Please let me know if this arrangement works for you.",
+   "vi": "Hãy cho tôi biết nếu sắp xếp này phù hợp.",
+   "use": "xác nhận"
+  },
+  {
+   "en": "We still need a few things for your personnel file.",
+   "vi": "Chúng tôi còn cần một vài giấy tờ cho hồ sơ của bạn.",
+   "use": "yêu cầu"
+  }
+ ],
+ "p7vocab": [
+  {
+   "n": 159,
+   "w": "solid",
+   "syn": "reliable (vững chắc, đáng tin)",
+   "note": "'a solid reputation' = danh tiếng vững chắc, không phải nghĩa 'rắn'."
+  },
+  {
+   "n": 163,
+   "w": "reflects",
+   "syn": "shows (thể hiện)",
+   "note": "'This award reflects our commitment' = giải thưởng thể hiện cam kết."
+  },
+  {
+   "n": 178,
+   "w": "directing",
+   "syn": "leading (dẫn dắt, chỉ đạo)",
+   "note": "'directing this expansion' = chỉ đạo việc mở rộng."
+  }
+ ]
+}

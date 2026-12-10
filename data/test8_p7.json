@@ -1,0 +1,919 @@
+{
+ "test": 8,
+ "part7": [
+  {
+   "range": "147-148",
+   "kind": "Email",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: All Staff\nFrom: Karina Rybak, Marketing Dept.\nDate: 2 February\nSubject: Information\n\nAs some of you know, Sun-Yi Pak is transferring to our Seoul office. Her going-away party will take place at 3:00 P.M. on 21 February in the second-floor conference room. Please reply to this e-mail by 16 February to let me know if you plan to attend. The company will provide pizza and cake, and we want to make sure that there is enough food for everyone. I hope to see you there to celebrate Sun-Yi!"
+    }
+   ],
+   "qs": [
+    {
+     "n": 147,
+     "q": "What is the purpose of the e-mail?",
+     "opts": [
+      "To ask for help in planning a conference",
+      "To introduce a new employee",
+      "To invite staff to a social event",
+      "To announce the opening of the Seoul office"
+     ],
+     "ans": "C",
+     "type": "purpose",
+     "exp": "Email thông báo tiệc chia tay và mời nhân viên: \"Her going-away party will take place at 3:00 P.M. on 21 February\" và \"I hope to see you there\"."
+    },
+    {
+     "n": 148,
+     "q": "According to the e-mail, what should staff members do by February 16?",
+     "opts": [
+      "Make transfer requests",
+      "E-mail Ms. Rybak",
+      "Sign a card",
+      "Submit catering orders"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Email yêu cầu: \"Please reply to this e-mail by 16 February to let me know if you plan to attend\", tức là gửi email cho bà Rybak."
+    }
+   ]
+  },
+  {
+   "range": "149-150",
+   "kind": "Advertisement",
+   "docs": [
+    {
+     "title": "Flyer",
+     "text": "Johan's Power Washing\nServing the Meadowbrook community for over 25 years!\nPower washing beautifies your home and helps maintain the integrity of your structure!\nThe services we offer include:\n- Power washing of siding, porches, decks, and more\n- Gutter cleaning and brightening\n- Concrete scrubbing and sealing\n- Window washing\nJohan G. Matey\n506-555-0193\nwww.johanspowerwashing.ca\nCall now for a free estimate or to schedule a cleaning."
+    }
+   ],
+   "qs": [
+    {
+     "n": 149,
+     "q": "What is the purpose of the flyer?",
+     "opts": [
+      "To advertise a local business",
+      "To announce a community meeting",
+      "To request feedback on a company's services",
+      "To notify residents about home maintenance regulations"
+     ],
+     "ans": "A",
+     "type": "purpose",
+     "exp": "Tờ rơi giới thiệu dịch vụ rửa áp lực và mời gọi: \"Call now for a free estimate or to schedule a cleaning\", nên là quảng cáo doanh nghiệp địa phương."
+    },
+    {
+     "n": 150,
+     "q": "What information is NOT included in the flyer?",
+     "opts": [
+      "A Web address",
+      "A list of services",
+      "A phone number",
+      "A mailing address"
+     ],
+     "ans": "D",
+     "type": "NOT",
+     "exp": "Tờ rơi có website (www.johanspowerwashing.ca), danh sách dịch vụ và số điện thoại 506-555-0193, nhưng không có địa chỉ bưu điện."
+    }
+   ]
+  },
+  {
+   "range": "151-152",
+   "kind": "Text-message chain",
+   "docs": [
+    {
+     "title": "Text-message chain",
+     "text": "Mei Kim (10:02 A.M.): Hi, Stan. Do you have lunch plans?\nStan Snyder (10:05 A.M.): I was just going to grab a sandwich from the company cafe and eat at my desk. Why do you ask?\nMei Kim (10:06 A.M.): How about joining me at the Sunny Owl Restaurant? I'd love to talk to you about the McMillan project before we meet with the client this afternoon.\nStan Snyder (10:09 A.M.): That's a good idea. I have some questions too-about the project's budget. Maybe we should ask Maria Trujillo to join us as well?\nMei Kim (10:10 A.M.): I'll handle it. Shall we meet in the lobby at 11:45?\nStan Snyder (10:11 A.M.): That's perfect. I'll see you then."
+    }
+   ],
+   "qs": [
+    {
+     "n": 151,
+     "q": "What is most likely true about Ms. Trujillo?",
+     "opts": [
+      "She is Mr. Snyder's and Ms. Kim's supervisor.",
+      "She eats lunch regularly at the company cafe.",
+      "She has information about a project's budget.",
+      "She is unable to meet with the client in the afternoon."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Stan có thắc mắc \"about the project's budget\" rồi đề nghị \"ask Maria Trujillo to join us\", suy ra bà Trujillo nắm thông tin về ngân sách dự án."
+    },
+    {
+     "n": 152,
+     "q": "At 10:10 A.M., what does Ms. Kim most likely mean when she writes, \"I'll handle it\"?",
+     "opts": [
+      "She is on her way to the client's office.",
+      "She will invite a colleague to lunch.",
+      "She will ask the Sunny Owl Restaurant to deliver some food.",
+      "She remembered something she should bring to the client meeting."
+     ],
+     "ans": "B",
+     "type": "intent",
+     "exp": "Đáp lại gợi ý \"Maybe we should ask Maria Trujillo to join us\", Mei nói \"I'll handle it\" nghĩa là cô sẽ mời đồng nghiệp đó đi ăn trưa."
+    }
+   ]
+  },
+  {
+   "range": "153-154",
+   "kind": "Notice",
+   "docs": [
+    {
+     "title": "Notice",
+     "text": "Welcome to the Westover Zoo!\n- Admission tickets are required for all visitors, including infants. Tickets may be printed or presented electronically.\n- Your ticket is good only on the date indicated. Exchanges may be requested up to 24 hours before the date on your ticket. For exchanges and other information, visit our Web site, westoverzoo.org.\n- Our parking area is free but fills quickly. We encourage visitors to take public transportation. Buses on both the orange and the blue routes stop at the zoo entrance. During the summer months, extra buses run on these routes to accommodate visitors."
+    }
+   ],
+   "qs": [
+    {
+     "n": 153,
+     "q": "What is NOT indicated about the Westover Zoo?",
+     "opts": [
+      "Children visiting the zoo are required to have tickets.",
+      "The zoo is open only in the summer months.",
+      "The zoo has a Web site.",
+      "Visitors to the zoo may use paper or electronic tickets."
+     ],
+     "ans": "B",
+     "type": "NOT",
+     "exp": "Bài nêu vé bắt buộc kể cả trẻ sơ sinh, có web westoverzoo.org, vé in hoặc điện tử đều được; không nói sở thú chỉ mở mùa hè (chỉ có xe buýt phụ vào mùa hè)."
+    },
+    {
+     "n": 154,
+     "q": "What is mentioned about transportation in the notice?",
+     "opts": [
+      "Visitors must pay an additional fee to park at the zoo.",
+      "Visitors may ride public buses for free.",
+      "There is limited parking available for visitors.",
+      "There is a taxi stand for visitors at the zoo entrance."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"Our parking area is free but fills quickly\" cho thấy chỗ đậu xe có hạn."
+    }
+   ]
+  },
+  {
+   "range": "155-157",
+   "kind": "Article",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "Construction Projects Planned\nHILLSDALE (July 7)-To accommodate Hillsdale's ever-growing population, the town council announced on Thursday that two major construction projects are planned.\nThe first project is the construction of a new commercial area at the south end of town, since the downtown commercial district has no room to expand. [1] One section of the area will be dedicated exclusively to restaurants and small stores, while the other will be reserved for office space. [2]\nThe second project will build residential housing on a large empty lot at the south end. [3] The new residential area and the new commercial area will be connected by a park with paved pathways.\nCity planners hope both projects will begin within the next month, with businesses and residents moving in late next year. [4]"
+    }
+   ],
+   "qs": [
+    {
+     "n": 155,
+     "q": "What is suggested about the town of Hillsdale?",
+     "opts": [
+      "It has no restaurants downtown.",
+      "It is bordered by a large park on its south side.",
+      "It needs more housing.",
+      "It has undergone much construction in recent years."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Dự án xây nhà ở \"To accommodate Hillsdale's ever-growing population\" cho thấy thị trấn cần thêm nhà ở."
+    },
+    {
+     "n": 156,
+     "q": "What is indicated about the proposed commercial area?",
+     "opts": [
+      "It will be within walking distance of the new homes.",
+      "It will cost less to build than the new residential area.",
+      "It will be built after the new housing is finished.",
+      "It will be built on land currently used as a park."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Khu thương mại và khu dân cư \"will be connected by a park with paved pathways\", nên có thể đi bộ giữa hai khu."
+    },
+    {
+     "n": 157,
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This area will include apartments as well as single-family homes.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "C",
+     "type": "insert",
+     "exp": "\"This area\" chỉ khu dân cư vừa nhắc: \"residential housing on a large empty lot at the south end. [3]\", câu chèn đứng ngay sau đó."
+    }
+   ]
+  },
+  {
+   "range": "158-160",
+   "kind": "Table",
+   "docs": [
+    {
+     "title": "Information",
+     "text": "Mirei Hair Care\na Japanese subsidiary of Khalinde Global Cosmetics, Inc.\nInvestment Options for Mirei Hair Care\nOption | Estimated Cost | Main Benefit\n1. Construct bigger manufacturing facility | ¥418 million | Larger production capacity\n2. Increase advertising budget | ¥210 million | Better brand awareness\n3. Buy out leading competitor | ¥180 million | Reduced competition\n4. Expand distribution | ¥148 million | Increased sales\n5. Redesign packaging | ¥129 million | Lower per-item cost"
+    }
+   ],
+   "qs": [
+    {
+     "n": 158,
+     "q": "For whom is the information most likely intended?",
+     "opts": [
+      "Individuals who invest in the hair-care industry",
+      "Researchers who develop cosmetics products",
+      "The executives who lead an international company",
+      "The customers who buy Mirei Hair Care products"
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Bảng là các phương án đầu tư của công ty con thuộc tập đoàn Khalinde, kèm chi phí và lợi ích, dành cho ban lãnh đạo ra quyết định."
+    },
+    {
+     "n": 159,
+     "q": "What strategy is proposed to make the company more widely known by the public?",
+     "opts": [
+      "Option 2",
+      "Option 3",
+      "Option 4",
+      "Option 5"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"Increase advertising budget\" (Option 2) có lợi ích chính là \"Better brand awareness\"."
+    },
+    {
+     "n": 160,
+     "q": "What is NOT listed as a potential benefit?",
+     "opts": [
+      "Increased production capability",
+      "Fewer job vacancies",
+      "Lower costs",
+      "Higher sales"
+     ],
+     "ans": "B",
+     "type": "NOT",
+     "exp": "Các lợi ích có \"Larger production capacity\", \"Lower per-item cost\", \"Increased sales\"; không có việc giảm vị trí tuyển dụng."
+    }
+   ]
+  },
+  {
+   "range": "161-163",
+   "kind": "Web page",
+   "docs": [
+    {
+     "title": "Policy",
+     "text": "https://www.barbadosairlines.com/baggage\nBarbados Airlines Baggage Policies\nAll Barbados Airlines passengers may bring one personal item (for example, a handbag or laptop bag) into the cabin with them. [1] Personal items must fit under the seat; therefore, they cannot be larger than 45 x 35 x 20 centimetres. Child safety seats do not count toward a passenger's personal item allowance. [2]\nFor a fee of €20, a passenger may take on board a carry-on item such as a suitcase or duffel bag. To fit in the overhead storage compartment, carry-on items must not exceed 56 x 36 x 23 centimetres, including handles, straps, and wheels. Any carry-on item larger than these dimensions will be checked into the baggage hold and will incur a fee of €50.\n[3] With special permission, oversized items like sporting equipment and musical instruments can be taken into the cabin as carry-on items. [4]"
+    }
+   ],
+   "qs": [
+    {
+     "n": 161,
+     "q": "According to the policy, what is considered a personal item?",
+     "opts": [
+      "A purse",
+      "A guitar",
+      "A large suitcase",
+      "A child seat"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Ví dụ về vật dụng cá nhân là \"a handbag or laptop bag\", gần nghĩa nhất với túi xách (purse)."
+    },
+    {
+     "n": 162,
+     "q": "What is indicated about carry-on items?",
+     "opts": [
+      "They are free for all passengers.",
+      "They have a maximum allowable size.",
+      "They cannot have wheels.",
+      "They do not include sporting equipment."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"carry-on items must not exceed 56 x 36 x 23 centimetres\" cho thấy có kích thước tối đa."
+    },
+    {
+     "n": 163,
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Before bringing large items like these on board, please contact a customer service representative.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "D",
+     "type": "insert",
+     "exp": "\"large items like these\" chỉ \"oversized items like sporting equipment and musical instruments\" ở câu ngay trước [4], nên câu chèn đặt ở [4]."
+    }
+   ]
+  },
+  {
+   "range": "164-167",
+   "kind": "Letter",
+   "docs": [
+    {
+     "title": "Invitation",
+     "text": "Madson Industrial Supply Virtual Staff Event\n11 April, 7 to 10 P.M.\n\nCalling all Madson Industrial Supply employees! This year's staff gathering features a new twist: an online trivia competition to test your knowledge of popular culture, sports, and entertainment. To foster company-wide collaboration, employees based in the London and Glasgow offices will sign into the Z-Hype room from their homes and be combined into virtual teams for this friendly competition.\n\nOur virtual trivia night will last roughly two hours. Day passes to Good Stuff Theme Park in Manchester will be awarded to the winning team. Once the trivia competition has finished, we will keep the Z-Hype room open for another hour so that employees can mingle.\n\nIn addition to the trivia competition, we are excited to feature two contests that are old favourites: an award for the employee wearing the finest festive attire and an award for the most creative Z-Hype virtual background. We've seen many people work from a virtual beach, but how about from a famous World Heritage site or an extraterrestrial universe? Remember last year when Gerard Baxter sported a white tuxedo while phoning in from the rings of Saturn? Use your imagination to come up with something unexpected! Each prize winner will receive a gift card for a meal at Sondra's Grill.\n\nIf you plan to join the fun, please complete the questionnaire on the company Web site by 28 March. Friends and family are welcome to participate. We look forward to seeing you there!"
+    }
+   ],
+   "qs": [
+    {
+     "n": 164,
+     "q": "What is indicated about the staff event?",
+     "opts": [
+      "It will last for one hour.",
+      "It will be held in the London office.",
+      "It will be open only to employees.",
+      "It will take place on April 11."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Tiêu đề ghi \"11 April, 7 to 10 P.M.\", tức sự kiện diễn ra ngày 11 tháng 4 (online, hơn 3 giờ, bạn bè gia đình được tham gia)."
+    },
+    {
+     "n": 165,
+     "q": "What do the event's three competitions have in common?",
+     "opts": [
+      "They require participants to join a team.",
+      "They award prizes to the winners.",
+      "They involve responding to trivia questions.",
+      "They have been featured at previous staff events."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Đội thắng trivia nhận vé công viên, còn hai cuộc thi kia: \"Each prize winner will receive a gift card\", nên cả ba đều có giải thưởng."
+    },
+    {
+     "n": 166,
+     "q": "Why does the invitation mention Mr. Baxter?",
+     "opts": [
+      "To introduce a new leader",
+      "To address an attendee's concerns",
+      "To give an example of how people have participated in the past",
+      "To announce a longtime employee's promotion"
+     ],
+     "ans": "C",
+     "type": "purpose",
+     "exp": "\"Remember last year when Gerard Baxter sported a white tuxedo...\" là ví dụ về cách một người đã tham gia năm ngoái."
+    },
+    {
+     "n": 167,
+     "q": "What most likely is Z-Hype?",
+     "opts": [
+      "A video conferencing platform",
+      "An amusement park",
+      "An e-mail service",
+      "An online survey company"
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Nhân viên \"sign into the Z-Hype room\" từ nhà, có \"virtual background\" và \"phoning in\", nên Z-Hype là nền tảng họp video."
+    }
+   ]
+  },
+  {
+   "range": "168-171",
+   "kind": "Form",
+   "docs": [
+    {
+     "title": "Contract",
+     "text": "Grotel Corporation\nEVENT SPEAKER AGREEMENT\nThis agreement is between Grotel Corporation and Jack Kolman (Event Speaker). The parties agree that the Event Speaker shall deliver a speech lasting 60 minutes for the following:\nName: Annual Employee Recognition and Honors\nDate and Time: September 12, 7:00-8:00 P.M.\nLocation: Millar Conference Hall\n\n1. Compensation and Expenses. Upon fulfillment of the agreement, Grotel Corporation agrees to pay the Event Speaker a fee of $1,250. Grotel Corporation will reimburse the Event Speaker for lodging and transportation up to $500, provided that original receipts are submitted.\n2. Equipment. Grotel Corporation will provide the Event Speaker with the following equipment: projector, large screen, Internet connection, microphone. (Please see accompanying document for specific information.)\n3. Cancellation. Either party may cancel the agreement without obligation to the other as long as written notice of intent to cancel is provided at least 30 days before the date of the event.\n\nEvent Speaker Signature: Jack Kolman | Grotel Corporation Representative: Ezra Tan\nDate: June 2 | Date: June 4"
+    }
+   ],
+   "qs": [
+    {
+     "n": 168,
+     "q": "For what type of event has Mr. Kolman most likely been hired?",
+     "opts": [
+      "An academic conference",
+      "An industry trade show",
+      "An awards ceremony",
+      "A corporate training workshop"
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Tên sự kiện là \"Annual Employee Recognition and Honors\", tức lễ vinh danh/trao giải."
+    },
+    {
+     "n": 169,
+     "q": "What is indicated about the payment Mr. Kolman will receive?",
+     "opts": [
+      "It will be deposited directly to his bank.",
+      "It will be issued to him in advance.",
+      "It may be increased if the event takes longer than an hour.",
+      "It may include transportation costs."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Công ty \"will reimburse the Event Speaker for lodging and transportation up to $500\", nên khoản thanh toán có thể gồm chi phí đi lại."
+    },
+    {
+     "n": 170,
+     "q": "What information is included with the contract?",
+     "opts": [
+      "Details about equipment that will be provided",
+      "Instructions for submitting original receipts",
+      "Driving directions to the venue",
+      "An agenda for the event"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"Please see accompanying document for specific information\" nằm trong mục Equipment, nên tài liệu kèm theo nói về thiết bị."
+    },
+    {
+     "n": 171,
+     "q": "What is indicated about an event cancellation?",
+     "opts": [
+      "It may incur an administrative fee.",
+      "It may be announced by phone.",
+      "It will not be accepted unless a valid reason is provided.",
+      "It will not be permitted if the event is two weeks away."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Hủy phải có \"written notice ... at least 30 days before the date of the event\", nên nếu chỉ còn hai tuần thì không được phép hủy."
+    }
+   ]
+  },
+  {
+   "range": "172-175",
+   "kind": "Online chat",
+   "docs": [
+    {
+     "title": "Online chat discussion",
+     "text": "Brett Tennison (8:16 A.M.): Hi, Lianne and Shruthi. Did you two get the e-mail I sent yesterday?\nLianne Gammon (8:17 A.M.): About the company video you want to make?\nBrett Tennison (8:18 A.M.): Yes. People want to feel a personal connection to the companies they work with. A video could help potential clients relate better to our team and generate business.\nShruthi Mehta (8:19 A.M.): I drafted an e-mail in response, but I haven't sent it yet. I wanted to go over it in my mind before sharing.\nLianne Gammon (8:20 A.M.): I like the idea. We'll have to be creative to get people interested, though.\nShruthi Mehta (8:21 A.M.): I'm not convinced that a video about us is a good idea. I just work at my computer all day. Who would want to watch that?\nBrett Tennison (8:22 A.M.): That's why I asked for input. We'll want the video to show our personalities as well as what it is that we do. We can hire professionals to edit it. But let's first decide how we want it to be structured and then record it ourselves.\nLianne Gammon (8:23 A.M.): Why don't we make a few-so that we can reach different audiences? How about a short one to use as a paid ad and a longer one to post on our Web site?"
+    }
+   ],
+   "qs": [
+    {
+     "n": 172,
+     "q": "Why does Mr. Tennison want to make a video?",
+     "opts": [
+      "To generate new business",
+      "To highlight an innovative product",
+      "To train employees in a new process",
+      "To announce a change in leadership"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"A video could help potential clients relate better to our team and generate business.\""
+    },
+    {
+     "n": 173,
+     "q": "Why did Ms. Mehta not respond to an e-mail?",
+     "opts": [
+      "She needed more time to think about it.",
+      "She was too busy with other work.",
+      "She believed her input was not needed.",
+      "She misunderstood the contents of the e-mail."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Cô viết: \"I drafted an e-mail in response, but I haven't sent it yet. I wanted to go over it in my mind\", tức cần thêm thời gian suy nghĩ."
+    },
+    {
+     "n": 174,
+     "q": "At 8:21 A.M., what does Ms. Mehta imply when she writes, \"I just work at my computer all day\"?",
+     "opts": [
+      "She is not satisfied with her job.",
+      "She is not qualified to assist potential clients.",
+      "She has very few work responsibilities.",
+      "She thinks a video about her job would be boring."
+     ],
+     "ans": "D",
+     "type": "intent",
+     "exp": "Cô nói thêm \"Who would want to watch that?\", ngụ ý video về công việc ngồi máy tính của cô sẽ nhàm chán."
+    },
+    {
+     "n": 175,
+     "q": "What does Ms. Gammon suggest the writers do with a video?",
+     "opts": [
+      "Edit it in the office",
+      "Add original music to it",
+      "Make multiple versions of it",
+      "Include a company history in it"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"Why don't we make a few ... a short one ... and a longer one\", tức làm nhiều phiên bản."
+    }
+   ]
+  },
+  {
+   "range": "176-180",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "Advertisement",
+     "text": "Coming soon from Meridian Press!\nA Life in the Spotlight: The True Story of Ibra Maalim\nby Helena Mackay\n\nA Life in the Spotlight is the first biography of Ibra Maalim, who created some of the most memorable characters on the big screen. The son of a politician and a newspaper reporter, Mr. Maalim had originally planned to be an archaeologist. While he was a university student, he had a chance encounter with the director Nina Chen, who cast Mr. Maalim in a small role in her film The Winds of Sorrento. He quickly rose to fame. Over the next 30 years, Mr. Maalim became a household name, regularly appearing in motion pictures in Britain and the United States.\n\nMs. Mackay is known for giving balanced, objective views of her numerous biographical subjects, and A Life in the Spotlight is no exception. She sheds light on previously unknown details of Mr. Maalim's life, gathered from extensive interviews with his longtime agent. Written in straightforward and accessible prose by an award-winning author, this book explores Mr. Maalim's life beginning with his childhood in India. It is sure to inform and entertain all of his fans."
+    },
+    {
+     "title": "Review",
+     "text": "A must-read for Maalim fans! (4 stars)\nAs a longtime fan of Ibra Maalim, I was looking forward to reading A Life in the Spotlight. I was not disappointed. Mackay paints a fascinating portrait of this enigmatic figure. There are dozens of interesting anecdotes about his life on and off set, most of which were told to Mackay in interviews with Alidia Lugo, who knew Maalim well. Mackay reveals Maalim's strengths and shortcomings, making the book more credible.\n\nI only have two complaints. The book says almost nothing about his childhood years or his relationships with his fellow University of Leeds students. I also wish there were more than two photographs, especially considering how much Maalim's reputation was based on his photogenic qualities.\n-Salvador Guerrero"
+    }
+   ],
+   "qs": [
+    {
+     "n": 176,
+     "q": "What is Mr. Maalim most famous for doing?",
+     "opts": [
+      "Making archaeological discoveries",
+      "Writing fictional books",
+      "Being a politician",
+      "Acting in films"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Ông được chọn vào vai nhỏ trong phim và \"regularly appearing in motion pictures\", tức là diễn viên điện ảnh."
+    },
+    {
+     "n": 177,
+     "q": "What does the advertisement indicate about Ms. Mackay?",
+     "opts": [
+      "She interviewed Mr. Maalim several times.",
+      "She has written many biographies.",
+      "She worked as a newspaper reporter.",
+      "She has collaborated on projects with Ms. Chen."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"Ms. Mackay is known for ... her numerous biographical subjects\" cho thấy bà đã viết nhiều tiểu sử."
+    },
+    {
+     "n": 178,
+     "q": "In the advertisement, the word \"accessible\" in paragraph 2, line 4, is closest in meaning to",
+     "opts": [
+      "understandable",
+      "open",
+      "popular",
+      "fashionable"
+     ],
+     "ans": "A",
+     "type": "vocab",
+     "exp": "\"straightforward and accessible prose\" là văn phong đơn giản, dễ hiểu, nên nghĩa gần nhất là understandable."
+    },
+    {
+     "n": 179,
+     "q": "How most likely did Ms. Lugo know Mr. Maalim?",
+     "opts": [
+      "She was his university classmate.",
+      "She was his childhood friend.",
+      "She was his agent.",
+      "She was his favorite director."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Quảng cáo nói thông tin lấy từ phỏng vấn \"his longtime agent\"; bài review nói các giai thoại đến từ phỏng vấn Alidia Lugo, suy ra bà là người đại diện của ông."
+    },
+    {
+     "n": 180,
+     "q": "According to the review, what is one problem with A Life in the Spotlight?",
+     "opts": [
+      "It does not have enough photographs.",
+      "It has not won any awards.",
+      "It is too expensive.",
+      "It repeats too many well-known anecdotes."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"I also wish there were more than two photographs\"."
+    }
+   ]
+  },
+  {
+   "range": "181-185",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "Advertisement",
+     "text": "Big Strike Lanes\n20 Fortune Way, Glasgow, G41 4LM\n(0141) 496 0184\nThe excitement is all around you at Big Strike Lanes! Bring your family and friends to bowl, play video games, try out our unique virtual-reality station, and savour delicious meals at our own restaurant. With 18 bowling lanes, state-of-the-art gaming consoles, and award-winning food, Big Strike Lanes has something for everyone.\nVisit us for one of our deals today; they will not be available after 31 May!\nGold Deal: Enjoy one hour of bowling and a £25 gaming credit. A £40 value for only £30!\nPlatinum Deal: Enjoy two hours of bowling and two virtual-reality experiences. A £50 value for only £40!"
+    },
+    {
+     "title": "Review",
+     "text": "Big Strike Lanes: Plenty To Enjoy\n16 May\nI was very sad when Freeside Bowling shut its doors last year. Rustic, quaint, and run by the same family for three generations, it had the type of charm that only an old establishment can provide. I have many happy memories of good times there.\n\nThen Big Strike Lanes opened a few months ago, and I wondered how it would compare. A few friends and I decided to visit and take advantage of a promotional offer, and I'm happy to say that our experience was better than expected. The bowling was great, and I really enjoyed the virtual reality, which I had never tried before.\n\nAt the restaurant, our servers were friendly, and the food was delicious. My only criticism of the place is the location. Big Strike Lanes is situated in a large shopping centre next to a busy motorway, so the surroundings are not exactly inviting.\n-Sophie Shaw"
+    }
+   ],
+   "qs": [
+    {
+     "n": 181,
+     "q": "What can customers do at Big Strike Lanes?",
+     "opts": [
+      "Purchase movies",
+      "Eat on-site",
+      "Take bowling lessons",
+      "Reserve the site for parties"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Quảng cáo nhắc \"savour delicious meals at our own restaurant\", tức có thể ăn tại chỗ."
+    },
+    {
+     "n": 182,
+     "q": "According to the advertisement, what will happen on May 31?",
+     "opts": [
+      "A price reduction will end.",
+      "A review will be posted online.",
+      "A special menu will become available.",
+      "A game arcade will open."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"Visit us for one of our deals today; they will not be available after 31 May!\" nghĩa là các ưu đãi giá kết thúc."
+    },
+    {
+     "n": 183,
+     "q": "What does Ms. Shaw suggest in her review?",
+     "opts": [
+      "She has participated in virtual reality experiences before.",
+      "She prefers modern buildings to older ones.",
+      "She regrets that an entertainment business closed.",
+      "She used to work in a restaurant as a server."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Cô \"was very sad when Freeside Bowling shut its doors\" và có nhiều kỷ niệm đẹp, nên tiếc vì một cơ sở giải trí đã đóng cửa."
+    },
+    {
+     "n": 184,
+     "q": "How much did Ms. Shaw pay for entertainment activities?",
+     "opts": [
+      "£25",
+      "£30",
+      "£40",
+      "£50"
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Cô thích bowling và \"virtual reality\" khi dùng \"a promotional offer\"; chỉ Platinum Deal có trải nghiệm thực tế ảo nên giá là £40."
+    },
+    {
+     "n": 185,
+     "q": "In the review, the word \"situated\" in paragraph 3, line 2, is closest in meaning to",
+     "opts": [
+      "established",
+      "arranged",
+      "parked",
+      "positioned"
+     ],
+     "ans": "D",
+     "type": "vocab",
+     "exp": "\"is situated in a large shopping centre\" nghĩa là nằm ở, tức positioned."
+    }
+   ]
+  },
+  {
+   "range": "186-190",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "Meeting minutes",
+     "text": "Minutes of the Special Meeting of the Arlford City Council\n14 January\n1. Call to Order\nMayor Tremblay called the meeting to order at 6:30 P.M. All members were present.\n2. Vote Taken on Resolution No. 2023-167B\nThe council approved a resolution to earmark $1.5 million for costs related to establishing Winglite Airlines service at the Arlford Regional Airport. The resolution, authorising an adjustment to the Airport Operating Fund, was passed by a vote of 7-0.\nWinglite Airlines and the city will bear some costs equally. Costs to be split include recruitment and training of additional security and emergency services workers. Other expenses will be covered 100 percent by the city of Arlford. Chief among these is the construction of another lane on Aviation Boulevard to accommodate the expected increase in airport traffic. Work on the boulevard will start immediately so that it will be finished before the airline begins its service.\n3. Adjournment\nThe meeting was adjourned at 7:25 P.M."
+    },
+    {
+     "title": "Article",
+     "text": "Winglite Airlines to Begin Service from Arlford Regional Airport\nARLFORD (18 March)-Darwin-based carrier Winglite Airlines has announced plans to begin nonstop daily flights between Arlford Regional Airport and Cranton. Winglite Airlines is one of several recent start-ups specialising in flying to smaller markets in Australia that are not served by the main airlines. \"We look forward to providing the region's residents with affordable, convenient service to Cranton,\" stated Savita Grewal, public relations director at Winglite Airlines.\nAccording to Ms. Grewal, the airline has scheduled its inaugural flight from Arlford Regional Airport for 1 August. Initially, Winglite will offer two daily flights to Cranton. Additional destinations are being considered for the future, including Eider Bay and West Linport. A decision regarding added routes is expected by 31 December."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: oliverp01@roommateroundup.com\nFrom: sgirard@emailcloud.com\nDate: 15 July\nSubject: Room in downtown Arlford\n\nHello, Oliver,\nI am interested in sharing the apartment you listed on the Roommate Roundup Web site. I'm looking for a fully furnished space with a private bathroom, and I see that yours has all that plus the bonus of reserved parking. At $850, including utilities, the monthly rent is just within my budget. I agree to give you the required security deposit of one month's rent in advance.\n\nI am quiet, easygoing, and reasonably neat. I work as a flight attendant with Winglite Airlines. I have been assigned to the airline's new route out of Arlford that begins next month. I will be in Arlford only half the time and will stay in a hotel near my destination airport for the rest of the week. That means you would have the apartment to yourself much of the time.\n\nI'm currently in Eider Bay but will be back next week. Could we set a time when I can meet you and look at the apartment?\n\nMany thanks,\nStuart Girard"
+    }
+   ],
+   "qs": [
+    {
+     "n": 186,
+     "q": "For what activity will Winglite Airlines and the city of Arlford share expenses?",
+     "opts": [
+      "Extending a runway",
+      "Collecting data about airport usage",
+      "Improving roads near the airport",
+      "Paying for more security personnel"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"Costs to be split include recruitment and training of additional security and emergency services workers.\""
+    },
+    {
+     "n": 187,
+     "q": "What does the article indicate about Winglite Airlines?",
+     "opts": [
+      "It is headed by Ms. Grewal.",
+      "It flies to less popular airports.",
+      "It has been in operation for many decades.",
+      "It currently offers flights from Arlford to several destinations."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Winglite là một trong các hãng mới \"specialising in flying to smaller markets ... not served by the main airlines\", tức bay đến các sân bay nhỏ, ít phổ biến."
+    },
+    {
+     "n": 188,
+     "q": "When should the Aviation Boulevard project be completed?",
+     "opts": [
+      "By January 14",
+      "By March 18",
+      "By August 1",
+      "By December 31"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Biên bản: đường sẽ \"be finished before the airline begins its service\", và bài báo cho biết chuyến bay đầu tiên là \"1 August\"."
+    },
+    {
+     "n": 189,
+     "q": "According to the e-mail, what will Mr. Girard do if he moves into the apartment?",
+     "opts": [
+      "Park his car on the street",
+      "Provide his own furniture",
+      "Pay a deposit of $850",
+      "Share a bathroom"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Tiền thuê $850/tháng và \"required security deposit of one month's rent\", nên tiền đặt cọc là $850; căn hộ có sẵn đồ và phòng tắm riêng, có chỗ đậu xe riêng."
+    },
+    {
+     "n": 190,
+     "q": "Where will Mr. Girard usually stay when he is not in Arlford?",
+     "opts": [
+      "In Darwin",
+      "In Cranton",
+      "In Eider Bay",
+      "In West Linport"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Anh sẽ \"stay in a hotel near my destination airport\" trên tuyến mới từ Arlford; bài báo cho biết tuyến ban đầu chỉ đi Cranton (Eider Bay chỉ là nơi anh đang ở hiện tại)."
+    }
+   ]
+  },
+  {
+   "range": "191-195",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "Web page 1",
+     "text": "https://forklifttrainingacademy.com/certification\nAbout | Certification | Registration | Contact | Student Log-in\nForklift Operation Training and Certifications\nThe Forklift Training Academy's one-day courses satisfy all requirements for certification in Canada and the United States. We offer courses for first timers needing initial certification and for experienced operators needing recertification. A passing score on a final examination is required for certification. Certification is valid for three years.\nWe have recently transitioned from in-person to online courses only, available on mobile devices, tablets, or computers.\nVisit our registration page for more information or to sign up. All reservations must be booked and paid for at least three days in advance of the selected course date."
+    },
+    {
+     "title": "Web page 2",
+     "text": "https://forklifttrainingacademy.com/registration\nAbout | Certification | Registration | Contact | Student Log-in\nRegistration Form\nName: Philippe Durand\nE-mail: philippe.durand@silkmail.com\nSelect your preferred course date:\n- Certification - Instructor: Mr. Harris / April 4, 8:00 A.M.-4:00 P.M.\n- Recertification - Instructor: Ms. Gogh / April 7, 8:30 A.M.-2:30 P.M.\n- Certification - Instructor: Ms. Baldwin / April 10, 8:00 A.M.-4:00 P.M.\n- Recertification - Instructor: Ms. Baldwin / April 14, 8:30 A.M.-2:30 P.M.\n- Certification - Instructor: Mr. Minors / April 21, 8:00 A.M.-4:00 P.M."
+    },
+    {
+     "title": "Online review",
+     "text": "Review: Forklift Training Classes\nBy Julie Dye\nMay 18\n4 stars\nI took the forklift training class for recertification for my job at Able Industries last month. I was concerned about taking the course online; however, it covered all the material from the on-site training that I had for my original certification-and more. It was also great that I did not have to travel to take the course and that I received my recertification that very same day! The trainer, Ms. Gogh, was excellent. She answered all my questions and was attuned to the challenges that forklift operators face. My only recommendation for the Forklift Training Academy is that they offer more variety in course days and times."
+    }
+   ],
+   "qs": [
+    {
+     "n": 191,
+     "q": "What is indicated about Forklift Training Academy courses?",
+     "opts": [
+      "They are conducted online.",
+      "They take longer than one day.",
+      "They require an in-person examination.",
+      "They are difficult to pass."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"We have recently transitioned from in-person to online courses only.\""
+    },
+    {
+     "n": 192,
+     "q": "What is suggested about Mr. Durand?",
+     "opts": [
+      "He took his course to get a promotion.",
+      "He paid for his course at least three days in advance.",
+      "His exam scores were posted online.",
+      "His certification was about to expire."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Mọi đặt chỗ \"must be booked and paid for at least three days in advance\", nên anh Durand đăng ký khóa học cũng đã thanh toán trước ít nhất ba ngày."
+    },
+    {
+     "n": 193,
+     "q": "Who taught the course on April 14?",
+     "opts": [
+      "Mr. Harris",
+      "Ms. Gogh",
+      "Ms. Baldwin",
+      "Mr. Minors"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Trong biểu mẫu: \"Recertification - Instructor: Ms. Baldwin / April 14\"."
+    },
+    {
+     "n": 194,
+     "q": "When did Ms. Dye take her course?",
+     "opts": [
+      "On April 4",
+      "On April 7",
+      "On April 10",
+      "On April 21"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Bà Dye học khóa tái chứng nhận (\"recertification\") với giảng viên Ms. Gogh, khóa này là ngày April 7."
+    },
+    {
+     "n": 195,
+     "q": "What can be concluded about Ms. Dye?",
+     "opts": [
+      "She was unhappy with her training.",
+      "She taught an online course.",
+      "She writes reviews for a living.",
+      "She is an experienced forklift operator."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Bà học tái chứng nhận cho công việc ở Able Industries và đã có chứng nhận gốc (\"my original certification\"), nên là người vận hành xe nâng có kinh nghiệm."
+    }
+   ]
+  },
+  {
+   "range": "196-200",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: Janice Bledstone <jbledstone@nickbeatsband.com>\nFrom: Michael Cheung <mcheung@stickersbeyours.com>\nDate: June 13\nSubject: Nick Beats promotional stickers\n\nDear Ms. Bledstone:\nCongratulations on your remarkable success managing the Nick Beats band. I have a proposal for you. Why not have your group's logo made into bumper stickers, roll stickers, paper stickers, or vinyl stickers?\n\nStickers, or decals, are a great way to promote your band. They are a very affordable product that you can sell to your audiences. You could also give them away after a show. Whether you want to use stickers as giveaways or to make extra cash, Stickers Be Yours has you covered. Our stickers are waterproof and resist fading. They last a long time and will adhere to any surface. You can choose from hundreds of templates or upload your own artwork. For more information, please call me at 863-555-0128 or visit our Web site at stickersbeyours.com.\n\nBy the way, I am a personal fan of Matt Grimm. In fact, I play in a band myself, and I try to model my style of playing after his. Please send him my regards, whether or not we do business together.\n\nSincerely,\nMichael Cheung"
+    },
+    {
+     "title": "Chart",
+     "text": "Nick Beats Vinyl Stickers\nItem Number | Sticker Name | Description | Retail Price\n1022 | Signed Drum Set | Matt Grimm's drum set and signature | $1.99\n1028 | Portrait Shots | Collage showing all five musicians | $2.25\n1035 | Tour Bus | The group's famous striped bus | $2.99\n1042 | Album Cover | Cover art from Laurel in Love | $3.45\n1056 | Nick Beats Band | The group's logo and name in flaming colors | $4.99"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Michael Cheung <mcheung@stickersbeyours.com>\nFrom: Janice Bledstone <jbledstone@nickbeatsband.com>\nDate: August 4\nSubject: Reorder\n\nDear Mr. Cheung,\nThank you again for the outstanding work you did for Nick Beats. Matt Grimm and the other band members love the stickers, which are selling very well. They received the most comments on the group collage. It really came out beautifully, and we appreciate your help with it. Lorraine Farina, who did the original photography, thinks you could have a second career in graphic art!\n\nWe still have plenty of them left from our first order, but I do need 500 more of item 1056.\n\nGratefully,\nJanice Bledstone"
+    }
+   ],
+   "qs": [
+    {
+     "n": 196,
+     "q": "What is suggested in the first e-mail about products made by Stickers Be Yours?",
+     "opts": [
+      "They appeal mainly to children.",
+      "They cannot be used on surfaces made of brick or concrete.",
+      "They are intended solely for advertising purposes.",
+      "They remain sticky even in wet weather."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "\"Our stickers are waterproof and resist fading\" cho thấy chúng vẫn dùng tốt khi trời ướt, vẫn dính chắc."
+    },
+    {
+     "n": 197,
+     "q": "What is most likely true about Mr. Cheung?",
+     "opts": [
+      "He plays the drums.",
+      "He manages a band.",
+      "He and Mr. Grimm attended the same school.",
+      "He met Ms. Bledstone at a Nick Beats performance."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Cheung \"play in a band\" và \"model my style of playing after\" Matt Grimm; bảng cho thấy Grimm có \"drum set\", nên Cheung chơi trống."
+    },
+    {
+     "n": 198,
+     "q": "How much does a sticker that features a vehicle cost?",
+     "opts": [
+      "$2.25",
+      "$2.99",
+      "$3.45",
+      "$4.99"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Sticker \"Tour Bus\" (xe buýt của nhóm) giá $2.99."
+    },
+    {
+     "n": 199,
+     "q": "What can be concluded about Nick Beats' most popular sticker?",
+     "opts": [
+      "It is given out for free to the audience at Nick Beats concerts.",
+      "It will be changed to make Mr. Grimm's portrait bigger.",
+      "It was designed with the help of Mr. Cheung.",
+      "It features Ms. Farina's signature."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Email 2: sticker \"group collage\" nhận nhiều bình luận nhất và Bledstone cảm ơn \"your help with it\", nên Cheung hỗ trợ thiết kế."
+    },
+    {
+     "n": 200,
+     "q": "What is indicated about the sticker ordered by Ms. Bledstone?",
+     "opts": [
+      "It is smaller than the other stickers.",
+      "It was based on an album cover.",
+      "It has been reordered before.",
+      "It is the most expensive sticker sold."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Bà đặt thêm 500 sticker \"item 1056\" (Nick Beats Band) giá $4.99, cao nhất trong bảng."
+    }
+   ]
+  }
+ ]
+}

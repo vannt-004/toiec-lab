@@ -1,0 +1,919 @@
+{
+ "test": 5,
+ "part7": [
+  {
+   "range": "147-148",
+   "kind": "Advertisement",
+   "docs": [
+    {
+     "title": "Advertisement",
+     "text": "Your Business Gets Noticed When You Advertise Here!\nPrime advertising space is available with sizes ranging from a quarter column to a full page. The Clearpoint Times reaches thousands of your neighbors each week. Use the Clearpoint Times to spread the word about your business. It works! For rates and additional information, call us at 515-555-0130."
+    }
+   ],
+   "qs": [
+    {
+     "n": 147,
+     "q": "What is the main purpose of the information?",
+     "opts": [
+      "To announce the opening of a new business",
+      "To publicize storage spaces available for rent",
+      "To attract people who want to promote their businesses",
+      "To encourage people to buy newspaper subscriptions"
+     ],
+     "ans": "C",
+     "type": "purpose",
+     "exp": "Quảng cáo mời doanh nghiệp đăng quảng cáo: \"Prime advertising space is available\" và \"Use the Clearpoint Times to spread the word about your business.\""
+    },
+    {
+     "n": 148,
+     "q": "What is suggested about the Clearpoint Times?",
+     "opts": [
+      "It is currently for sale.",
+      "It is a real estate magazine.",
+      "It is a local weekly publication.",
+      "It is a national daily newspaper."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "\"reaches thousands of your neighbors each week\" cho thấy đây là ấn phẩm địa phương, phát hành hằng tuần."
+    }
+   ]
+  },
+  {
+   "range": "149-150",
+   "kind": "Email",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Donna Witt <d.witt@seemail.net>; Jack Witt <j.witt@seemail.net>\nFrom: David Paltz <dpaltz@emeraldglen.com>\nDate: August 5\nSubject: Barkley Drive patio project\n\nHello, Donna and Jack,\nI am just checking in as I finalize my schedule for the upcoming months. I would like to schedule a time to revisit your property and discuss your landscaping project in more detail. To get started, it would be helpful if the two of you could brainstorm some of your design expectations and overall vision for the project. Your ideas will help me better determine the materials and time needed. I can then give a more accurate price estimate.\n\nDavid Paltz\nEmerald Glen Landscaping"
+    }
+   ],
+   "qs": [
+    {
+     "n": 149,
+     "q": "What is the purpose of the e-mail?",
+     "opts": [
+      "To request a meeting",
+      "To confirm a recent price change",
+      "To apologize for a scheduling delay",
+      "To seek additional staff for some work"
+     ],
+     "ans": "A",
+     "type": "purpose",
+     "exp": "Ông Paltz viết: \"I would like to schedule a time to revisit your property and discuss your landscaping project\" - tức là đề nghị một cuộc gặp."
+    },
+    {
+     "n": 150,
+     "q": "What does Mr. Paltz ask Mr. and Ms. Witt to do?",
+     "opts": [
+      "Submit a payment",
+      "Reschedule a work project",
+      "Avoid parking near a job site",
+      "Provide him with landscaping ideas"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"it would be helpful if the two of you could brainstorm some of your design expectations and overall vision\" - nhờ họ đưa ra ý tưởng thiết kế."
+    }
+   ]
+  },
+  {
+   "range": "151-152",
+   "kind": "Advertisement",
+   "docs": [
+    {
+     "title": "Advertisement",
+     "text": "Cavalina Hotel\nBlue Globe Magazine's \"Best Hotel\" Award Winner!\nCavalina Hotel is a breathtaking sanctuary where guests can escape the hectic bustle of city life. Located 50 kilometers from the international airport in Jeel City, the hotel faces the beautiful Sea Mariner Bay. Windsurfing, paddleboarding, and several hiking and biking trails are all a short walk from our front door. Our knowledgeable staff are happy to arrange a kayaking excursion or a fishing trip to one of the nearby lakes. After a good night's sleep in one of our comfortable rooms, you'll be eager to explore the region right after breakfast!\n\nProperty Amenities: free parking, swimming pool, bicycle rental, fitness center, two restaurants\nRoom Types: single room, two-room suite with balcony, two-room suite with kitchen"
+    }
+   ],
+   "qs": [
+    {
+     "n": 151,
+     "q": "For whom is the advertisement most likely intended?",
+     "opts": [
+      "People who want to tour Jeel City",
+      "People who enjoy outdoor activities",
+      "Business conference organizers",
+      "Hotel industry professionals"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Quảng cáo nhấn mạnh \"Windsurfing, paddleboarding, and several hiking and biking trails\", kayaking, fishing - hướng đến người thích hoạt động ngoài trời."
+    },
+    {
+     "n": 152,
+     "q": "What is suggested about some of the rooms at Cavalina Hotel?",
+     "opts": [
+      "They contain antique furniture.",
+      "They have recently been updated.",
+      "Guests can view them online.",
+      "Guests can prepare food in them."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "\"two-room suite with kitchen\" cho thấy khách có thể tự nấu ăn trong một số phòng."
+    }
+   ]
+  },
+  {
+   "range": "153-154",
+   "kind": "Text-message chain",
+   "docs": [
+    {
+     "title": "Text-message chain",
+     "text": "Paul Cho (9:47 A.M.): Hi, Marisol. I wanted to let you know that I was talking to the director of Yadav Digital Marketing, Elise Mayer. There's an open position there, and I mentioned you. She says you should definitely apply.\nMarisol Rosetti (9:49 A.M.): That's wonderful to hear! Thanks for passing my name along.\nPaul Cho (9:50 A.M.): I know you'd be a great fit. You check all the boxes.\nMarisol Rosetti (9:51 A.M.): Do you think Ms. Mayer would want to see a cover letter in addition to my résumé?\nPaul Cho (9:52 A.M.): I wouldn't bother. Elise and I have been friends for years. Just make sure your résumé is up to date and reflects your relevant experience.\nMarisol Rosetti (9:53 A.M.): I'll do that. Thank you so much, Paul. I really appreciate it!"
+    }
+   ],
+   "qs": [
+    {
+     "n": 153,
+     "q": "At 9:50 A.M., what does Mr. Cho most likely mean when he writes, \"I know you'd be a great fit\"?",
+     "opts": [
+      "He would like to hire Ms. Rosetti.",
+      "He has worked at Yadav Digital Marketing for a long time.",
+      "He thinks Yadav Digital Marketing needs a new director.",
+      "He thinks Ms. Rosetti is a good candidate for a job."
+     ],
+     "ans": "D",
+     "type": "intent",
+     "exp": "Ông Cho vừa nói có vị trí trống và đã giới thiệu cô; \"great fit... You check all the boxes\" nghĩa là ông cho rằng cô là ứng viên phù hợp."
+    },
+    {
+     "n": 154,
+     "q": "What is indicated about Mr. Cho?",
+     "opts": [
+      "He has known Ms. Mayer for a long time.",
+      "He works at the same company as Ms. Mayer.",
+      "He will help Ms. Rosetti write a cover letter.",
+      "He is a director at a marketing firm."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"Elise and I have been friends for years.\" - ông đã quen bà Mayer nhiều năm."
+    }
+   ]
+  },
+  {
+   "range": "155-157",
+   "kind": "Article",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "Product Launch Delayed\nCovered Bridge Industries has delayed the launch of its new Balmy Breeze soft drink. The company had planned to release the product in June to take advantage of the higher sales demand during the summer months. The company said the delay was caused by a shortage of one of the drink's main components, mango extract, which led to the postponement of quality testing until August. Covered Bridge now hopes to complete all quality testing by November so that it can launch the product the following month. While sales will likely be weaker than originally hoped, the company will promote Balmy Breeze as an excellent choice for winter holiday celebrations."
+    }
+   ],
+   "qs": [
+    {
+     "n": 155,
+     "q": "What kind of company most likely is Covered Bridge Industries?",
+     "opts": [
+      "An ice cream producer",
+      "An advertising agency",
+      "A beverage manufacturer",
+      "A maker of electric fans"
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Công ty ra mắt \"Balmy Breeze soft drink\" - nước giải khát, nên là nhà sản xuất đồ uống."
+    },
+    {
+     "n": 156,
+     "q": "Why did the leaders of Covered Bridge Industries not follow their original plan?",
+     "opts": [
+      "They wanted to wait for more favorable market conditions.",
+      "Quality tests revealed several problems.",
+      "Their advertising campaign was not ready on time.",
+      "An essential ingredient was unavailable."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"a shortage of one of the drink's main components, mango extract\" - thiếu một nguyên liệu chính."
+    },
+    {
+     "n": 157,
+     "q": "During what month will Covered Bridge Industries most likely launch a new product?",
+     "opts": [
+      "In June",
+      "In August",
+      "In November",
+      "In December"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Kiểm tra chất lượng xong vào tháng 11 \"so that it can launch the product the following month\" - tức tháng 12."
+    }
+   ]
+  },
+  {
+   "range": "158-160",
+   "kind": "Memo",
+   "docs": [
+    {
+     "title": "Memo",
+     "text": "MEMO\nFrom: Leah Achen, Head of Technology Resources\nTo: All Employees\nDate: June 28\nSubject: Video-editing software change\n\nEffective July 20, employees will no longer have access to the Zipvid app for creating animated videos. [1] We will instead be using Curtain Call, which we trust will prove to be a more reliable program that is less likely to crash. [2] Employees who need to convert their videos from the format Zipvid uses to a format compatible with Curtain Call should install the converter utility to their work computers. This utility can be found in our company's online software library. [3] For assistance with this process, please contact Manuel Costa in Technology Support. [4]"
+    }
+   ],
+   "qs": [
+    {
+     "n": 158,
+     "q": "Why is the Zipvid app no longer being used?",
+     "opts": [
+      "It is more expensive than similar programs.",
+      "It was used by only a few employees.",
+      "It malfunctioned too frequently.",
+      "It is not compatible with new computers."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Curtain Call được cho là \"a more reliable program that is less likely to crash\" - Zipvid hay bị lỗi/treo."
+    },
+    {
+     "n": 159,
+     "q": "According to the memo, what can Mr. Costa help employees do?",
+     "opts": [
+      "Convert videos",
+      "Recover lost data",
+      "Order software",
+      "Complete a form"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Việc chuyển định dạng video cần cài tiện ích; \"For assistance with this process, please contact Manuel Costa\"."
+    },
+    {
+     "n": 160,
+     "q": "\"It has already been installed on all work computers, so you can begin using it immediately.\" In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "B",
+     "type": "insert",
+     "exp": "Câu \"It\" chỉ Curtain Call, nên đặt ngay sau câu giới thiệu Curtain Call ở vị trí [2], trước khi nói đến tiện ích chuyển đổi."
+    }
+   ]
+  },
+  {
+   "range": "161-164",
+   "kind": "Article",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "Local Businesses Thriving\nGREENWOOD (July 6)—Why a particular business succeeds is often a mystery, but a couple of local shops appear to have learned the secret. Two years after opening their doors, A Thousand Stories and Rosier's Garden Center are flourishing.\n\"There was a lot of trial and error at the outset, but we finally figured it out,\" said Liz Ohtani, who, together with Sandra Rivera, owns A Thousand Stories. \"I manage the stock, and Sandra handles the public-facing part, including special events with authors.\"\nMs. Rivera added, \"We make a fantastic team. But I think our strongest asset is our supportive neighborhood. People here love books and reading, and they visit us regularly. We also have an active social media presence, and that helps too.\"\nLouie Rosier, owner of Rosier's Garden Center, agreed that getting a business up and running takes effort and patience.\nMr. Rosier, whose store specializes in native plants and flowers, admitted that his first year with the garden center was tough. He recalled, \"It took a long time to turn a profit. Sometimes I considered shutting it all down and going back to my former job.\"\nDespite the difficult start, Mr. Rosier persevered. Now that the business is doing well, he is exploring opening another store. \"I'd like to reach customers beyond the Greenwood area,\" he said. \"I'm currently looking at Morganville to see if that would be the best location for a second store.\""
+    }
+   ],
+   "qs": [
+    {
+     "n": 161,
+     "q": "What type of business do Ms. Ohtani and Ms. Rivera most likely operate?",
+     "opts": [
+      "A real estate office",
+      "An event planning service",
+      "A bookshop",
+      "A media company"
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "\"I manage the stock\", \"special events with authors\", \"People here love books and reading\" - đây là hiệu sách."
+    },
+    {
+     "n": 162,
+     "q": "What is one similarity between A Thousand Stories and Rosier's Garden Center?",
+     "opts": [
+      "Both are operated by co-owners.",
+      "Both serve customers worldwide.",
+      "Both advertise primarily online.",
+      "Both struggled when they first opened."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Ohtani: \"a lot of trial and error at the outset\"; Rosier: \"first year... was tough\" - cả hai đều gặp khó khăn lúc đầu."
+    },
+    {
+     "n": 163,
+     "q": "The word \"turn\" in paragraph 5, line 4, is closest in meaning to",
+     "opts": [
+      "join",
+      "gain",
+      "change",
+      "reverse"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "\"turn a profit\" nghĩa là kiếm được lợi nhuận, gần nghĩa với \"gain\"."
+    },
+    {
+     "n": 164,
+     "q": "According to the article, what will Mr. Rosier most likely do soon?",
+     "opts": [
+      "He will write a book about his experience.",
+      "He will move his home to Morganville.",
+      "He will return to his previous career.",
+      "He will open another garden center."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"he is exploring opening another store... a second store\" - ông có thể sẽ mở thêm một cửa hàng cây cảnh nữa."
+    }
+   ]
+  },
+  {
+   "range": "165-167",
+   "kind": "Notice",
+   "docs": [
+    {
+     "title": "Notice",
+     "text": "Important Information Regarding Employee Safety\nAll employees are expected to follow the guidelines in the employee manual as well as posted safety rules. Certain jobs require employees to follow the additional safety guidelines provided by their supervisors. Because we take safety seriously, we urge any employee who becomes aware of a breach of these protocols to contact a supervisor or the safety coordinator. Further, any employee who has concerns about these protocols or would like to propose additional measures should contact the safety coordinator directly.\nAdditionally, contact information for employees who are trained in first aid can be found in the employee manual. Free first aid training and certification are available twice yearly to all employees. For more information about when trainings are held, please contact Lynn Schneider at lschneider@rinckindustry.com."
+    }
+   ],
+   "qs": [
+    {
+     "n": 165,
+     "q": "What responsibility of a supervisor is mentioned in the notice?",
+     "opts": [
+      "Distributing employee manuals",
+      "Overseeing the work of the safety coordinator",
+      "Regularly updating the posted safety rules",
+      "Providing safety guidelines for specific jobs"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"Certain jobs require employees to follow the additional safety guidelines provided by their supervisors.\""
+    },
+    {
+     "n": 166,
+     "q": "The word \"measures\" in paragraph 1, line 6, is closest in meaning to",
+     "opts": [
+      "amounts",
+      "procedures",
+      "dimensions",
+      "penalties"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "\"propose additional measures\" nghĩa là đề xuất thêm các biện pháp/quy trình an toàn, gần nghĩa \"procedures\"."
+    },
+    {
+     "n": 167,
+     "q": "According to the notice, why should employees contact Ms. Schneider?",
+     "opts": [
+      "To apply for a new position",
+      "To update their contact information",
+      "To suggest additional safety rules",
+      "To request a training schedule"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"For more information about when trainings are held, please contact Lynn Schneider\" - hỏi lịch đào tạo."
+    }
+   ]
+  },
+  {
+   "range": "168-171",
+   "kind": "Job description",
+   "docs": [
+    {
+     "title": "Job description",
+     "text": "Dora County Department of Transportation\nDivision of Administrative Services\nHIGHWAY SUPERVISOR\nThe highway supervisor oversees all tasks related to the construction and maintenance of road-related structures throughout Dora County, including creating work objectives for all emergency program activities. Key responsibilities include the organization of all snow-removal operations and construction projects. [1] Therefore, the supervisor must also be able to perform construction and maintenance work as needed and possess an appropriate level of skill in operating the relevant equipment.\n[2] The supervisor assists in the hiring and training of subordinates and works with division leaders to conduct evaluations and yearly performance reviews of crew members. Crucially, the supervisor instructs crew members in safety procedures and monitors the safety of works in progress. The supervisor informs the division director of major personnel problems; the director will recommend an appropriate course of action in all instances. [3] Significant concerns raised by employees are brought to the attention of division leaders by the supervisor, who functions as a liaison between crew members and the Division of Administrative Services.\nManaging the division's designated budget is a critical aspect of the position. The supervisor shows proficiency in the use of computers to keep track of the budget each month. [4] The supervisor prepares expenditure reports and time sheets as well as statistical and narrative reports related to maintenance and repair activities, being sure to record the amount of time, number of employees, and materials used for each activity."
+    }
+   ],
+   "qs": [
+    {
+     "n": 168,
+     "q": "What is suggested about Dora County?",
+     "opts": [
+      "It gets cold enough to snow there.",
+      "It has a large population.",
+      "It purchases equipment from local vendors.",
+      "It has many four-lane highways."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Giám sát viên phải tổ chức \"all snow-removal operations\" - nghĩa là quận có tuyết."
+    },
+    {
+     "n": 169,
+     "q": "According to the job description, what should the highway supervisor do if a serious problem with a crew member arises?",
+     "opts": [
+      "Suggest a replacement worker.",
+      "Restrict the crew member's activities.",
+      "Notify the division director of the issue.",
+      "Designate a liaison to explain the matter to management."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"The supervisor informs the division director of major personnel problems.\""
+    },
+    {
+     "n": 170,
+     "q": "What is NOT a responsibility of the highway supervisor?",
+     "opts": [
+      "Operating construction equipment",
+      "Conducting yearly performance reviews",
+      "Managing the monthly budget",
+      "Negotiating crew member salaries"
+     ],
+     "ans": "D",
+     "type": "NOT",
+     "exp": "Các việc A, B, C đều được nêu; bài không đề cập việc thương lượng lương nên D là đáp án."
+    },
+    {
+     "n": 171,
+     "q": "\"The position features several duties related to staff management.\" In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "B",
+     "type": "insert",
+     "exp": "Câu này mở đầu đoạn nói về tuyển dụng, đào tạo, đánh giá nhân viên (\"hiring and training of subordinates\"), nên đặt ở [2]."
+    }
+   ]
+  },
+  {
+   "range": "172-175",
+   "kind": "Text-message chain",
+   "docs": [
+    {
+     "title": "Text-message chain",
+     "text": "Marcus Gollancz (3:18 P.M.): Jennifer, can you be at the Browns' house at 7:00 A.M. tomorrow to remove the furnace ductwork? Arthur's foundation-repair crew will need to access that area of the crawl space under the house.\nJennifer Kaluza (3:20 P.M.): Ok, it should take me about an hour. That's 210 Leon Drive, right?\nMarcus Gollancz (3:20 P.M.): That's right.\nArthur Gruyter (3:21 P.M.): My crew will be there to start work shortly after 8:00 A.M. tomorrow. Our work patching and waterproofing the foundation will likely take three or four days. It's an unusually large job.\nJennifer Kaluza (3:22 P.M.): So, when would you like me to come back to reinstall the ductwork?\nMarcus Gollancz (3:23 P.M.): The Browns are away on vacation, so I think Friday afternoon should be fine.\nJennifer Kaluza (3:23 P.M.): I'm scheduled to work at Mr. Amadi's apartment on Friday—can the Browns' ductwork wait until Monday?\nMarcus Gollancz (3:24 P.M.): Sure. Early on Monday would work.\nJennifer Kaluza (3:25 P.M.): You got it, Marcus."
+    }
+   ],
+   "qs": [
+    {
+     "n": 172,
+     "q": "What is the purpose of the conversation?",
+     "opts": [
+      "To inform a homeowner about a construction project",
+      "To explain why a repair cannot be completed on time",
+      "To discuss the timing of a public event",
+      "To coordinate a work schedule"
+     ],
+     "ans": "D",
+     "type": "purpose",
+     "exp": "Cả nhóm sắp xếp thời gian tháo ống, đội sửa móng làm việc và lắp lại ống - tức phối hợp lịch làm việc."
+    },
+    {
+     "n": 173,
+     "q": "What can be concluded about 210 Leon Drive?",
+     "opts": [
+      "It is a private home.",
+      "It is an office building.",
+      "It is an apartment complex.",
+      "It is an industrial warehouse."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Địa chỉ 210 Leon Drive là \"the Browns' house\", và gia đình Brown đang đi nghỉ - đó là nhà riêng."
+    },
+    {
+     "n": 174,
+     "q": "What is suggested about the members of Mr. Gruyter's work crew?",
+     "opts": [
+      "They have added Ms. Kaluza to their group.",
+      "They are repairing Mr. Gollancz' office.",
+      "They usually complete jobs in fewer than three days.",
+      "They have already begun work on Mr. Amadi's apartment."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Ông Gruyter nói công việc mất 3-4 ngày và \"It's an unusually large job\" - nghĩa là thường các việc ngắn hơn 3 ngày."
+    },
+    {
+     "n": 175,
+     "q": "At 3:25 P.M., what does Ms. Kaluza most likely mean when she writes, \"You got it\"?",
+     "opts": [
+      "She wants to confirm that Mr. Gollancz understands her.",
+      "She will be at 210 Leon Drive early Monday morning.",
+      "She will send Mr. Gruyter a bill for some work.",
+      "She hopes Mr. Gollancz will contact the Brown family."
+     ],
+     "ans": "B",
+     "type": "intent",
+     "exp": "Marcus đề nghị \"Early on Monday would work\"; \"You got it\" là đồng ý, tức cô sẽ đến nhà Brown sáng sớm thứ Hai."
+    }
+   ]
+  },
+  {
+   "range": "176-180",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "Web page",
+     "text": "https://www.jjshomeandgarden.com/cementmixers\nJJ's Home and Garden Suppliers\nCement Mixers\nModel | Name | Description | Price\nHCC-TX | Easy Star | 2 cubic feet, 1 hp; In-store pickup only | $189\nCVY-XU | Mr. Buddy* | 2 cubic feet, 5 hp; Delivery only, 1-2 weeks | $359\nPIT-RX | Concretizer | 4 cubic feet, 3 hp; In-store pickup and 5-day delivery | $499\nHTK-LM | Big Mix | 5 cubic feet, 5 hp; In-store pickup only | $629\nPPP-HT | Max for Pros | 6 cubic feet, 7 hp; Delivery only, 2-4 weeks | $949\n*Out of stock until July 26"
+    },
+    {
+     "title": "E-mail",
+     "text": "To: Customer Service <customerservice@jjshomeandgarden.com>\nFrom: Marshall Weaver <mweaver01@gomail.net>\nDate: June 25\nSubject: Delayed order\n\nDear Customer Service Representative:\nI received a confirmation e-mail on June 15 that my 4-cubic-foot cement mixer would be delivered one week ago from JJ's Home and Garden Suppliers. I have a small business and am dependent on my equipment. I have not yet received the product, and I have already left several unanswered phone messages. If the cement mixer is not at my business by the end of the day today, I can still pick it up at either the New Gralen or the Paloner store if I have to, as I need it for a job tomorrow afternoon. If one is not available by tomorrow, I ask that you cancel my order and provide me with a full refund. I will instead buy a Mr. Buddy from Alliance Hardware Store, a small, local store where it is currently in stock (and at your same price).\nPlease advise me on the status of my order immediately. I hope that my order with you will arrive today and that no further action will be needed by either of us.\n\nSincerely,\nMarshall Weaver"
+    }
+   ],
+   "qs": [
+    {
+     "n": 176,
+     "q": "What is indicated on the Web page?",
+     "opts": [
+      "Big Mix is currently not available.",
+      "Mr. Buddy is the best-selling item.",
+      "Some items cannot be delivered.",
+      "All cement mixers have been discounted."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Easy Star và Big Mix ghi \"In-store pickup only\" - không giao hàng tận nơi."
+    },
+    {
+     "n": 177,
+     "q": "What item did Mr. Weaver order from JJ's Home and Garden Suppliers?",
+     "opts": [
+      "Easy Star",
+      "Concretizer",
+      "Big Mix",
+      "Max for Pros"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Ông đặt máy trộn 4 cubic feet, giao hàng; trên trang web chỉ Concretizer (4 cubic feet) có giao hàng (\"5-day delivery\")."
+    },
+    {
+     "n": 178,
+     "q": "In the e-mail, the word \"full\" in paragraph 1, line 7, is closest in meaning to",
+     "opts": [
+      "supplied",
+      "occupied",
+      "complete",
+      "abundant"
+     ],
+     "ans": "C",
+     "type": "vocab",
+     "exp": "\"a full refund\" là hoàn tiền đầy đủ, toàn bộ - gần nghĩa \"complete\"."
+    },
+    {
+     "n": 179,
+     "q": "What is suggested about JJ's Home and Garden Suppliers?",
+     "opts": [
+      "It specializes in the sale of large construction equipment.",
+      "It sells most of its products online.",
+      "It offers free delivery on all products.",
+      "It has stores in more than one location."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Ông Weaver viết \"either the New Gralen or the Paloner store\" - công ty có nhiều cửa hàng."
+    },
+    {
+     "n": 180,
+     "q": "What is the cost of a model CVY-XU cement mixer at Alliance Hardware Store?",
+     "opts": [
+      "$189",
+      "$359",
+      "$499",
+      "$629"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "CVY-XU là Mr. Buddy; ông nói Alliance bán Mr. Buddy \"at your same price\" nên giá là $359."
+    }
+   ]
+  },
+  {
+   "range": "181-185",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "Web page",
+     "text": "https://www.collingswoodglobal.com/about\nHome | About | Services | Contact Us\n\nThe international trade business can be complicated, especially if you are unfamiliar with the steps and documentation involved. Guidelines vary from country to country, and special licenses and permits may be needed.\nLet the experienced consultants at Collingswood Global help! First, you will complete our short questionnaire about your business. Once we assess your needs, we will match you with one of our team members, listed below.\n• Margaret Giordano: agricultural products\n• Jonah Woodrow: household appliances\n• Felicity Wong: precious stones\n• Malik Fadel: automotive parts\nWe offer a single introductory session for $329 per hour. Your consultant will determine the rates for any subsequent sessions based on your needs. If you would like to receive guidance regularly, you would pay a monthly retainer at a cost to be negotiated during the introductory session."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: contact@collingswoodglobal.com\nFrom: Sanjeev Yadav <sanjeev.yadav@isvaraniltd.com>\nDate: December 12\nSubject: Preconsultation questionnaire follow-up\n\nTo Whom It May Concern:\nI filled out the questionnaire on your Web page, but I am not sure that my form went through. I never got a confirmation e-mail. As I mentioned in the form, we are a five-year-old company specializing in high-end washers and dryers. We sell our machines to stores all along the East Coast of the United States and are well-informed about domestic cargo procedures. However, we want to venture into international trade, particularly throughout Europe, and we would like ongoing support in this endeavor. Please contact me to discuss Isvarani Ltd.'s needs in more detail.\n\nMany thanks,\nSanjeev Yadav, Owner, Isvarani Ltd."
+    }
+   ],
+   "qs": [
+    {
+     "n": 181,
+     "q": "What does the Web page indicate about guidelines for international trade?",
+     "opts": [
+      "They are different for each country.",
+      "They often serve multiple purposes.",
+      "They are updated on a regular basis.",
+      "They are stricter than they once were."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"Guidelines vary from country to country.\""
+    },
+    {
+     "n": 182,
+     "q": "What does the Web page mention about the cost of a monthly retainer?",
+     "opts": [
+      "It cannot be negotiated.",
+      "It costs $329 per month.",
+      "It is set during an initial meeting.",
+      "It may be waived based on client needs."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Phí duy trì hằng tháng \"to be negotiated during the introductory session\" - quyết định trong buổi đầu."
+    },
+    {
+     "n": 183,
+     "q": "Why does Mr. Yadav provide information about his company in the e-mail?",
+     "opts": [
+      "He is responding to a request from a prospective colleague.",
+      "He forgot to include the information on a form.",
+      "He is following an established process.",
+      "He is unsure whether a questionnaire he completed was received."
+     ],
+     "ans": "D",
+     "type": "purpose",
+     "exp": "Ông viết \"I am not sure that my form went through. I never got a confirmation e-mail\" rồi tóm tắt lại thông tin công ty."
+    },
+    {
+     "n": 184,
+     "q": "Who will Mr. Yadav most likely work with?",
+     "opts": [
+      "Ms. Giordano",
+      "Mr. Woodrow",
+      "Ms. Wong",
+      "Mr. Fadel"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Công ty ông chuyên máy giặt và máy sấy (washers and dryers) - thuộc \"household appliances\", do Jonah Woodrow phụ trách."
+    },
+    {
+     "n": 185,
+     "q": "What is mentioned in the e-mail about Isvarani Ltd.?",
+     "opts": [
+      "It wants its suppliers to remain confidential.",
+      "It violated an international policy by accident.",
+      "It has plans to expand its operations.",
+      "It needs more information about domestic cargo requirements."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"we want to venture into international trade, particularly throughout Europe\" - công ty dự định mở rộng hoạt động."
+    }
+   ]
+  },
+  {
+   "range": "186-190",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "Customers' Corner\nCustomers' Corner is a recurring feature in Atlas Financial Review (AFR) about customer-centric trends in Africa's banking industry. This installment of the series discusses Sonfaya Mutual's business advantage savings account (BASA).\nSonfaya Mutual's BASA has an annual percentage yield of 2.2 percent, which is 1.6 percent higher than the yield of the business savings account offered by its nearest competitor. Moreover, it comes with a range of customer privileges, including yearly tax preparation with a certified tax accountant, one-on-one consultations with a dedicated account manager, and financial education programmes, both in-person and online. Except for the assistance with tax paperwork, these offerings are provided at no expense to BASA holders.\nA minimum deposit of FRW 100,000 is required to open a BASA, while a monthly administration fee of FRW 1,500 is charged. For new BASA holders, the monthly cost is waived for the first six months. For more details, go to www.sonfayamutual.com/basa.\nSonfaya Mutual is headquartered in Kigali, Rwanda, with offices in the countries of Tanzania, Uganda, and Zambia. An in-depth article about Sonfaya Mutual's origins, growth, and milestones was published in AFR's January issue. Previous issues are at www.atlasfinancialreview.com/archives. Send questions about archived matters to archivist@atlasfinancialreview.com."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: archivist@atlasfinancialreview.com\nFrom: ochabinga@mesuradobankofliberia.com.lr\nDate: 1 November\nSubject: Missing AFR issue\n\nTo Whom It May Concern:\nI read the article on Sonfaya Mutual's BASA in the most recent issue of AFR with interest. Subsequently, I visited your Web site, looking for the previous AFR issue referenced in the article. Unfortunately, I could not locate it on the archival page. Please advise on how I can obtain that back issue.\n\nSincerely,\nOdette Chabinga\nVice President, Mesurado Bank of Liberia"
+    },
+    {
+     "title": "Letter",
+     "text": "23 November\nMs. Julienne Nirere\nB.P. 2581\nKIGALI\n\nDear Ms. Nirere,\nThank you for being a valued checking account holder with Sonfaya Mutual for fifteen years. We are, furthermore, pleased that you strengthened your relationship with us by opening a business advantage savings account (BASA).\nYour checking and savings accounts are now joined, enabling you to transfer money from one account to the other online. Moreover, if you wish to withdraw funds from your BASA, you can use your debit card at any of our ATMs.\nFinally, our recently launched online stock-trading platform, available to you at no charge, is excellent for allowing investors to manage their finances at their own pace. Contact our Wealth Management Department for details.\n\nSincerely,\nPhilbert Akamanzi, Senior Accounts Manager"
+    }
+   ],
+   "qs": [
+    {
+     "n": 186,
+     "q": "What is mentioned about Sonfaya Mutual's financial education programs?",
+     "opts": [
+      "They are offered for free.",
+      "They are held once a month.",
+      "They are led by account managers.",
+      "They are held in partnership with AFR."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Chỉ trừ việc hỗ trợ giấy tờ thuế, các quyền lợi (gồm \"financial education programmes\") \"are provided at no expense to BASA holders\"."
+    },
+    {
+     "n": 187,
+     "q": "What is indicated in the article about Sonfaya Mutual?",
+     "opts": [
+      "It raised the amount for opening a BASA.",
+      "It will continue to add customer privileges.",
+      "It updated its Web site recently.",
+      "It is an international company."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Trụ sở tại Kigali, Rwanda, \"with offices in the countries of Tanzania, Uganda, and Zambia\" - công ty hoạt động ở nhiều nước."
+    },
+    {
+     "n": 188,
+     "q": "Why is Ms. Chabinga looking for a previous AFR issue?",
+     "opts": [
+      "To learn about the offerings of Sonfaya Mutual's competitors",
+      "To know more about current customer-centric trends",
+      "To learn about the history of Sonfaya Mutual",
+      "To know more about Sonfaya Mutual's BASA"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Bài báo nhắc số tháng Giêng có bài về \"origins, growth, and milestones\" của Sonfaya Mutual - tức lịch sử công ty; bà tìm \"the previous AFR issue referenced in the article\"."
+    },
+    {
+     "n": 189,
+     "q": "What is suggested about Ms. Nirere?",
+     "opts": [
+      "She will not have to pay the BASA monthly fee for six months.",
+      "She did not receive her debit card in a timely fashion.",
+      "She is a new Sonfaya Mutual customer.",
+      "She met with Mr. Akamanzi recently."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Bà vừa mở BASA (thư ngày 23/11), mà người mới mở được miễn phí hằng tháng trong sáu tháng đầu (\"For new BASA holders... waived for the first six months\")."
+    },
+    {
+     "n": 190,
+     "q": "What is a purpose of the letter?",
+     "opts": [
+      "To explain the benefits of investing",
+      "To describe the options for managing funds",
+      "To explain how online stock trading works",
+      "To provide a department's contact information"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "Thư nêu cách chuyển tiền online, rút tiền bằng thẻ ghi nợ và nền tảng giao dịch chứng khoán - các cách quản lý tiền của bà."
+    }
+   ]
+  },
+  {
+   "range": "191-195",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Valley Road Bed and Breakfast <info@valleyroadbandb.com>\nFrom: Maya Rodriguez <m.rodriguez@intermountaingraphics.com>\nDate: March 30\nSubject: Breakfast schedule\n\nHello,\nI have a reservation to stay at your bed and breakfast next week. I wanted to inquire about breakfast times. I need to leave before 7 A.M. on Saturday morning, April 11, for my conference at the Ivor Hotel and Conference Center. Will breakfast be available before then? If not, what restaurants near the conference would you recommend that would be open at that time?\n\nSincerely,\nMaya Rodriguez"
+    },
+    {
+     "title": "Form",
+     "text": "Intermountain Graphics Travel Expense Reimbursement Form\nAll Intermountain Graphics employees who travel on official company business must fill out a Travel Expense Reimbursement Form and upload their receipts within 30 days of travel in TravelNow, our electronic travel reimbursement system. All forms must be approved and signed by the employee's department manager.\nEmployee: Maya Rodriguez    Date: April 28\nPurpose of Trip: To attend the Digital Graphic Designers Conference\nDate | Category | Description | Total\nApril 10 | Transportation | Flight to/from San Jose International Airport | $230.00\nApril 10 | Transportation | Taxi to Valley Road Bed and Breakfast | $31.00\nApril 11 | Transportation | Taxi to the Ivor Hotel and Conference Center | $22.50\nApril 11 | Meals | Breakfast at Eileen's Diner | $23.85\nApril 11 | Other | Conference Registration | $175.00\nApril 11 | Meals | Dinner at Antonio's | $48.67\nApril 12 | Lodging | Valley Road Bed and Breakfast, two nights | $299.00\nApril 12 | Transportation | Taxi to the San Jose International Airport | $31.00\n | | Total amount to be reimbursed | $861.02\nApproved by: Eun Park    Signature: Eun Park"
+    },
+    {
+     "title": "Receipt",
+     "text": "Eileen's Diner\nLocated in the Ivor Hotel and Conference Center\nFamily-owned and operated for over two decades!\n1000 Mission Rico Blvd.\nSanta Clara, CA 95054\n(408) 555-0126\nSaturday, April 11, 6:46 A.M.\nBreakfast Sandwich | $14.99\nCoffee | $3.50\nSubtotal | $18.49\nTax | $1.11\nTotal owed: | $19.60\nTip | $4.25\nTotal paid: | $23.85\nCredit Card: XXXXXXXXXXX5348\nCustomer Name: Maya Rodriguez\n***Customer Copy***"
+    }
+   ],
+   "qs": [
+    {
+     "n": 191,
+     "q": "What can be concluded about Valley Road Bed and Breakfast?",
+     "opts": [
+      "It does not serve breakfast before 7:00 A.M.",
+      "It provides a shuttle service to the airport.",
+      "It is located next to the Ivor Hotel and Conference Center.",
+      "It is no longer accepting reservations for April."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Bà Rodriguez phải rời đi trước 7 giờ sáng và hỏi có bữa sáng sớm không; sau đó bà ăn sáng tại Eileen's Diner lúc 6:46 và đi taxi - suy ra B&B không phục vụ bữa sáng trước 7 giờ."
+    },
+    {
+     "n": 192,
+     "q": "According to the form, what are employees expected to do?",
+     "opts": [
+      "Seek permission to travel from the finance department",
+      "Present their work at a conference",
+      "E-mail expense reports to a manager",
+      "Submit receipts within 30 days of travel"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"upload their receipts within 30 days of travel in TravelNow\"."
+    },
+    {
+     "n": 193,
+     "q": "What is most likely true about the Digital Graphic Designers Conference?",
+     "opts": [
+      "It lasted three days.",
+      "It began on April 28.",
+      "It was held in Santa Clara.",
+      "It provided meals to participants."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Hội nghị tại Ivor Hotel and Conference Center; hóa đơn cho thấy Eileen's Diner nằm trong khách sạn này, địa chỉ Santa Clara, CA."
+    },
+    {
+     "n": 194,
+     "q": "Based on the form, what is true about Ms. Park?",
+     "opts": [
+      "She is a financial analyst.",
+      "She organizes conferences.",
+      "She is a department manager.",
+      "She owns a bed-and-breakfast."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Mẫu ghi \"All forms must be approved and signed by the employee's department manager\", và Eun Park là người duyệt và ký."
+    },
+    {
+     "n": 195,
+     "q": "What is indicated on the receipt about Eileen's Diner?",
+     "opts": [
+      "It is open 24 hours a day.",
+      "It offers daily breakfast specials.",
+      "It has locations around the country.",
+      "It has been in business for more than twenty years."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Hóa đơn ghi \"Family-owned and operated for over two decades!\" - hơn hai mươi năm."
+    }
+   ]
+  },
+  {
+   "range": "196-200",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: Jae-Jun Nahm\nFrom: Stacy Landon\nDate: May 4\nSubject: Quinar 5000\n\nJae-Jun,\nThe Quinar 5000 in Building F is not working properly. It does not run at a steady speed and requires constant attention from line workers. It was checked at the monthly inspection and received an acceptable rating. However, it is now slowing production throughout Building F. I believe it may fail completely unless it is looked at very soon. Please send a technician to check it as soon as possible, since the production schedule will likely need to be adapted because of downtime during the service visit.\nThank you.\nStacy Landon\nProduction Manager"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Stacy Landon\nCc: Alex Nadiner\nFrom: Jae-Jun Nahm\nDate: May 4\nSubject: RE: Quinar 5000\n\nStacy,\nUnfortunately, our internal equipment repair schedule is beyond capacity, so I am bringing on some new technicians next week. Meanwhile, I have authorized Konner Services to send one of their technicians to inspect the machine and make any necessary repairs. We have used this company before, and they are excellent. They will send someone tomorrow between 1:00 and 2:00 P.M. They informed me that the equipment may be down for up to two hours because of testing. Since I know there is a large shipment of product due to Altran Motors next week, I took the liberty of copying Alex Nadiner, who may need to assign some line workers to put in overtime to make up for the delay.\nJae-Jun Nahm\nDirector of Maintenance"
+    },
+    {
+     "title": "Report",
+     "text": "Konner Services Inspection and Repair Report\nMachine: Quinar 5000\nLocation: Haverford Industries, 837 West Lorrie Street, Building F\nDate of inspection: May 5\nLabor charges: 2.5 hours\nResults:\nTest 102: Acceptable\nTest 393: Cleaning needed\nTest 477: Faulty Baum X33 main switch\nTest 488: Worn belts and hoses\nFluid levels: Good\nGauges: Good\nComments: The technician cleaned the machinery and replaced the malfunctioning switch. However, the belts and hoses should be replaced soon, which will require shutting down the line for about four hours. The line manager has been advised of this situation so that personnel can be reassigned accordingly during this repair."
+    }
+   ],
+   "qs": [
+    {
+     "n": 196,
+     "q": "What is the purpose of the first e-mail?",
+     "opts": [
+      "To verify an equipment order",
+      "To request machinery repair",
+      "To report on a monthly inspection",
+      "To encourage increased production"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "\"Please send a technician to check it as soon as possible\" - bà yêu cầu sửa máy."
+    },
+    {
+     "n": 197,
+     "q": "What has Mr. Nahm decided to do to solve the problem in Building F?",
+     "opts": [
+      "Employ additional workers",
+      "Hire an outside company",
+      "Lease a new building",
+      "Purchase a new machine"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"I have authorized Konner Services to send one of their technicians\" - thuê công ty bên ngoài. (Việc tuyển thêm kỹ thuật viên chỉ là kế hoạch chung, không phải giải pháp cho sự cố này.)"
+    },
+    {
+     "n": 198,
+     "q": "Who most likely is Mr. Nadiner?",
+     "opts": [
+      "The director of maintenance",
+      "The lead technician",
+      "A line worker",
+      "A line manager"
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Ông Nahm cc cho Nadiner vì ông \"may need to assign some line workers to put in overtime\"; báo cáo cũng nói \"The line manager has been advised\" - Nadiner là quản lý dây chuyền."
+    },
+    {
+     "n": 199,
+     "q": "What company does Ms. Landon most likely work for?",
+     "opts": [
+      "Quinar Machines",
+      "Altran Motors",
+      "Konner Services",
+      "Haverford Industries"
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Bà Landon là quản lý sản xuất ở Building F; báo cáo ghi máy Quinar 5000 đặt tại \"Haverford Industries... Building F\"."
+    },
+    {
+     "n": 200,
+     "q": "Based on the report, what test resulted in the replacement of a machine part?",
+     "opts": [
+      "102",
+      "393",
+      "477",
+      "488"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"replaced the malfunctioning switch\" ứng với Test 477 \"Faulty Baum X33 main switch\"; belts and hoses (488) mới chỉ cần thay sau này."
+    }
+   ]
+  }
+ ]
+}

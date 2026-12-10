@@ -1,0 +1,1416 @@
+{
+ "test": 1,
+ "part5": [
+  {
+   "n": 101,
+   "q": "The lecture will take place at 6:00 p.m., ______ which attendees may ask questions.",
+   "opts": [
+    "across",
+    "after",
+    "inside",
+    "among"
+   ],
+   "ans": "B",
+   "topic": "preposition",
+   "exp": "\"after which\" = sau đó (giới từ + đại từ quan hệ): sau buổi giảng, người tham dự có thể đặt câu hỏi. Các giới từ còn lại không hợp nghĩa."
+  },
+  {
+   "n": 102,
+   "q": "The ______ antique shop in Pepper Valley will close down next month.",
+   "opts": [
+    "last",
+    "lasts",
+    "lasted",
+    "lasting"
+   ],
+   "ans": "A",
+   "topic": "word-form",
+   "exp": "Cần tính từ đứng trước danh từ; \"last antique shop\" = cửa hàng đồ cổ cuối cùng. \"lasting\" nghĩa là lâu dài nên không hợp."
+  },
+  {
+   "n": 103,
+   "q": "Merryville residents will receive an online status ______ about the ongoing bridge construction project.",
+   "opts": [
+    "update",
+    "change",
+    "payment",
+    "request"
+   ],
+   "ans": "A",
+   "topic": "vocab",
+   "exp": "\"status update\" = bản cập nhật tình hình; cư dân nhận bản cập nhật trực tuyến về dự án cầu."
+  },
+  {
+   "n": 104,
+   "q": "As a result of ______ many years leading media organizations, Ms. Ayo was selected for the Dowel Journalism Prize.",
+   "opts": [
+    "she",
+    "her",
+    "hers",
+    "herself"
+   ],
+   "ans": "B",
+   "topic": "pronoun",
+   "exp": "Cần tính từ sở hữu đứng trước cụm danh từ \"many years\": her many years."
+  },
+  {
+   "n": 105,
+   "q": "To stop the ______ of computer viruses, do not open suspicious e-mails.",
+   "opts": [
+    "break",
+    "spread",
+    "balance",
+    "surface"
+   ],
+   "ans": "B",
+   "topic": "vocab",
+   "exp": "\"the spread of viruses\" = sự lây lan của virus; ngăn chặn lây lan bằng cách không mở e-mail đáng ngờ."
+  },
+  {
+   "n": 106,
+   "q": "The hiring manager ______ considered each applicant's resume and qualifications.",
+   "opts": [
+    "caring",
+    "careful",
+    "carefully",
+    "carefulness"
+   ],
+   "ans": "C",
+   "topic": "adverb",
+   "exp": "Cần trạng từ bổ nghĩa cho động từ \"considered\": carefully (xem xét cẩn thận)."
+  },
+  {
+   "n": 107,
+   "q": "In October, Mr. Sakamoto will leave for New Zealand ______ he will oversee the opening of the new Auckland branch.",
+   "opts": [
+    "because",
+    "in addition",
+    "and",
+    "prior to"
+   ],
+   "ans": "C",
+   "topic": "conjunction",
+   "exp": "Nối hai mệnh đề độc lập cùng chủ ngữ ngầm bằng \"and\". \"because\" sai nghĩa, \"in addition\" là trạng từ, \"prior to\" là giới từ (OCR mất một vài từ quanh chỗ trống, theo đáp án đã cho)."
+  },
+  {
+   "n": 108,
+   "q": "Tarateer Pharmaceuticals is varying its product ______ to include over-the-counter medications.",
+   "opts": [
+    "to line",
+    "lining",
+    "lined",
+    "line"
+   ],
+   "ans": "D",
+   "topic": "word-form",
+   "exp": "\"product line\" = dòng sản phẩm (danh từ ghép), sau tính từ sở hữu \"its\"."
+  },
+  {
+   "n": 109,
+   "q": "Dynart, Inc., continuously ______ new ways to reduce its use of plastics.",
+   "opts": [
+    "seeks",
+    "seeker",
+    "to seek",
+    "seeking"
+   ],
+   "ans": "A",
+   "topic": "verb-form",
+   "exp": "Chủ ngữ số ít \"Dynart, Inc.\" + trạng từ \"continuously\" cần động từ chia hiện tại đơn: seeks."
+  },
+  {
+   "n": 110,
+   "q": "The cash registers at Pirkle Books ______ the remaining inventory automatically ... of books available.",
+   "opts": [
+    "calculate",
+    "calculator",
+    "calculating",
+    "calculation"
+   ],
+   "ans": "A",
+   "topic": "verb-form",
+   "exp": "Chỗ trống cần động từ chia theo chủ ngữ số nhiều \"The cash registers\": calculate. Máy tính tiền tự động tính hàng tồn kho còn lại. (OCR làm mất một phần câu.)"
+  },
+  {
+   "n": 111,
+   "q": "The product team is designing mapping software that can ______ locate underground minerals.",
+   "opts": [
+    "infinitely",
+    "sincerely",
+    "precisely",
+    "greatly"
+   ],
+   "ans": "C",
+   "topic": "adverb",
+   "exp": "\"precisely locate\" = xác định chính xác vị trí khoáng sản; các trạng từ khác không hợp nghĩa."
+  },
+  {
+   "n": 112,
+   "q": "According to CEO Mayu Yamada, it would not be ______ responsible to expand the warehouse at this time.",
+   "opts": [
+    "finance",
+    "financials",
+    "financially",
+    "financing"
+   ],
+   "ans": "C",
+   "topic": "adverb",
+   "exp": "Trạng từ bổ nghĩa cho tính từ \"responsible\": financially responsible (có trách nhiệm về mặt tài chính)."
+  },
+  {
+   "n": 113,
+   "q": "Analysts cannot say with any ______ what the regional demand for electric trucks will be.",
+   "opts": [
+    "certainty",
+    "justice",
+    "excellence",
+    "denial"
+   ],
+   "ans": "A",
+   "topic": "vocab",
+   "exp": "\"with certainty\" = một cách chắc chắn; nhà phân tích không thể nói chắc về nhu cầu xe tải điện."
+  },
+  {
+   "n": 114,
+   "q": "As part of its marketing campaign, Elegancia Dishware is ______ soliciting feedback from customers.",
+   "opts": [
+    "lightly",
+    "loyally",
+    "actively",
+    "cleanly"
+   ],
+   "ans": "C",
+   "topic": "adverb",
+   "exp": "\"actively soliciting feedback\" = chủ động thu thập phản hồi, hợp ngữ cảnh chiến dịch marketing."
+  },
+  {
+   "n": 115,
+   "q": "Rain gardens are intended to ______ water to prevent flooding of local roads.",
+   "opts": [
+    "engage",
+    "undergo",
+    "absorb",
+    "overwhelm"
+   ],
+   "ans": "C",
+   "topic": "vocab",
+   "exp": "\"absorb water\" = hấp thụ nước, giúp tránh ngập đường."
+  },
+  {
+   "n": 116,
+   "q": "Theta Industries' training program aims to increase the ______ of its manufacturing systems.",
+   "opts": [
+    "producer",
+    "produced",
+    "productive",
+    "productivity"
+   ],
+   "ans": "D",
+   "topic": "word-form",
+   "exp": "Sau \"the\" và trước \"of\" cần danh từ; \"productivity\" (năng suất) hợp nghĩa nhất."
+  },
+  {
+   "n": 117,
+   "q": "The board of directors has voted to award Mr. Mitrakos a bonus for his role ______ obtaining the international contract.",
+   "opts": [
+    "in",
+    "at",
+    "except",
+    "apart"
+   ],
+   "ans": "A",
+   "topic": "preposition",
+   "exp": "\"role in + V-ing\" = vai trò trong việc làm gì."
+  },
+  {
+   "n": 118,
+   "q": "The finance director gave his approval ______ the project can move forward.",
+   "opts": [
+    "along",
+    "furthermore",
+    "cautiously",
+    "so that"
+   ],
+   "ans": "D",
+   "topic": "conjunction",
+   "exp": "\"so that\" nối mệnh đề chỉ mục đích: duyệt để dự án có thể tiến hành."
+  },
+  {
+   "n": 119,
+   "q": "The newspaper article describes ways job seekers can ______ for having little workplace experience.",
+   "opts": [
+    "reply",
+    "capture",
+    "compensate",
+    "accumulate"
+   ],
+   "ans": "C",
+   "topic": "vocab",
+   "exp": "\"compensate for\" = bù đắp cho (việc ít kinh nghiệm)."
+  },
+  {
+   "n": 120,
+   "q": "Mr. Ellis and Ms. Barnes were both highly qualified, but ______ got the job.",
+   "opts": [
+    "myself",
+    "neither",
+    "anybody",
+    "whoever"
+   ],
+   "ans": "B",
+   "topic": "pronoun",
+   "exp": "\"neither\" = không ai trong hai người; \"both ... but neither got the job\"."
+  },
+  {
+   "n": 121,
+   "q": "Ennis Photography purchased all new lighting equipment ______ the high cost.",
+   "opts": [
+    "even though",
+    "however",
+    "until",
+    "despite"
+   ],
+   "ans": "D",
+   "topic": "preposition",
+   "exp": "Sau chỗ trống là cụm danh từ \"the high cost\" nên dùng giới từ \"despite\" (mặc dù). \"even though\" cần một mệnh đề."
+  },
+  {
+   "n": 122,
+   "q": "Marburton residents who wish to ______ a home should contact the award-winning team at Kwan Real Estate.",
+   "opts": [
+    "seller",
+    "sold",
+    "sell",
+    "selling"
+   ],
+   "ans": "C",
+   "topic": "verb-form",
+   "exp": "Sau \"wish to\" cần động từ nguyên mẫu: wish to sell a home."
+  },
+  {
+   "n": 123,
+   "q": "Maswa Bistro began a ______ agreement with local farmers to purchase a set amount of produce each week.",
+   "opts": [
+    "disruptive",
+    "cooperative",
+    "grateful",
+    "concerned"
+   ],
+   "ans": "B",
+   "topic": "vocab",
+   "exp": "\"cooperative agreement\" = thỏa thuận hợp tác với nông dân địa phương."
+  },
+  {
+   "n": 124,
+   "q": "The City of Doyle's new downtown parking ______ have been met with opposition by residents and visitors.",
+   "opts": [
+    "restricts",
+    "restricted",
+    "restrictions",
+    "restricting"
+   ],
+   "ans": "C",
+   "topic": "word-form",
+   "exp": "Cần danh từ số nhiều làm chủ ngữ (đi với \"have been\"): parking restrictions."
+  },
+  {
+   "n": 125,
+   "q": "The plumbing position requires extensive training, even for those who studied ______ in technical school.",
+   "opts": [
+    "diligently",
+    "scientifically",
+    "objectively",
+    "decidedly"
+   ],
+   "ans": "A",
+   "topic": "adverb",
+   "exp": "\"studied diligently\" = học chăm chỉ; vẫn cần đào tạo thêm."
+  },
+  {
+   "n": 126,
+   "q": "With its fixed price ______, Omega Cellular guarantees no phone bill increases for three years.",
+   "opts": [
+    "assurance",
+    "assuredly",
+    "assuring",
+    "assures"
+   ],
+   "ans": "A",
+   "topic": "word-form",
+   "exp": "\"fixed price assurance\" = cam kết giá cố định (danh từ ghép), sau đó là mệnh đề chính."
+  },
+  {
+   "n": 127,
+   "q": "As chief analytics officer, Mr. Ko has worked at Lochston Ltd. with great ______ for more than twenty years.",
+   "opts": [
+    "deduction",
+    "duplication",
+    "declaration",
+    "dedication"
+   ],
+   "ans": "D",
+   "topic": "vocab",
+   "exp": "\"with great dedication\" = với sự tận tụy lớn; hợp ngữ cảnh làm việc 20 năm."
+  },
+  {
+   "n": 128,
+   "q": "Milltown Hospital's cafeteria serves lunch seven days a week ______ only on weekdays.",
+   "opts": [
+    "up to",
+    "as though",
+    "each time",
+    "rather than"
+   ],
+   "ans": "D",
+   "topic": "conjunction",
+   "exp": "\"rather than\" = thay vì: phục vụ cả bảy ngày chứ không chỉ các ngày trong tuần."
+  },
+  {
+   "n": 129,
+   "q": "The store's entire inventory of lumber comes from a nearby ______ supplier.",
+   "opts": [
+    "financial",
+    "promotional",
+    "chemical",
+    "commercial"
+   ],
+   "ans": "D",
+   "topic": "vocab",
+   "exp": "\"commercial supplier\" = nhà cung cấp thương mại; các tính từ khác không hợp với gỗ xây dựng."
+  },
+  {
+   "n": 130,
+   "q": "For a $95 ______ fee, our mechanics will determine what repairs are needed.",
+   "opts": [
+    "diagnosed",
+    "diagnostic",
+    "diagnosable",
+    "diagnose"
+   ],
+   "ans": "B",
+   "topic": "word-form",
+   "exp": "Tính từ bổ nghĩa cho \"fee\": diagnostic fee = phí chẩn đoán."
+  }
+ ],
+ "part6": [
+  {
+   "range": "131-134",
+   "title": "Flyer",
+   "text": "Look to Riessler Landscaping for your Garden Needs\nRiessler Landscaping has everything you need to create your dream garden. We will listen to your ideas and offer suggestions that match your gardening desires. [131] Riessler Landscaping includes plants of many varieties and sizes that burst with eye-catching colors year-round. You are guaranteed to find something that will add [132] to your garden. We [133] are equipped to construct small ponds or other water features. And as our name suggests, we can take on more ambitious landscaping projects-whatever you need! With more than 40 years in the landscape-design business, [134] expertise is unmatched.",
+   "qs": [
+    {
+     "n": 131,
+     "opts": [
+      "Staff members have written articles for the local newspaper.",
+      "Installing lights can enhance the effect of a well-designed garden.",
+      "Local competitors cannot beat the prices we charge.",
+      "Riessler Landscaping's goal is to make your vision a reality."
+     ],
+     "ans": "D",
+     "type": "sentence-insert",
+     "exp": "Câu trước nói sẽ lắng nghe ý tưởng của khách; câu D (mục tiêu là biến tầm nhìn của bạn thành hiện thực) nối tiếp tự nhiên."
+    },
+    {
+     "n": 132,
+     "opts": [
+      "years",
+      "space",
+      "beauty",
+      "moisture"
+     ],
+     "ans": "C",
+     "type": "vocab",
+     "exp": "Cây xanh nhiều màu sắc sẽ thêm \"beauty\" (vẻ đẹp) cho khu vườn."
+    },
+    {
+     "n": 133,
+     "opts": [
+      "also",
+      "rarely",
+      "somehow",
+      "nevertheless"
+     ],
+     "ans": "A",
+     "type": "vocab",
+     "exp": "\"We also are equipped...\" bổ sung thêm khả năng; các từ khác ngược nghĩa hoặc không hợp."
+    },
+    {
+     "n": 134,
+     "opts": [
+      "its",
+      "our",
+      "others",
+      "their"
+     ],
+     "ans": "B",
+     "type": "grammar",
+     "exp": "Công ty nói về chính mình (\"our name\", \"we\") nên dùng tính từ sở hữu \"our expertise\"."
+    }
+   ]
+  },
+  {
+   "range": "135-138",
+   "title": "Letter",
+   "text": "10 January\nCindy Mulligan\n88 Manchester Road\nHARROGATE HG8 2MJ\nDear Ms. Mulligan,\nWe are delighted to celebrate your 30th anniversary with Brandrix Distribution Centre. [135] Your dedication, loyalty, and hard work have contributed greatly to our success over the years. We appreciate your commitment to excellence. Over the years, you [136] initiative and leadership.\nYou will [137] be receiving a commemorative plaque by post. We hope this token of our gratitude reminds you how much you mean to us. Congratulations on reaching this [138]. Thank you for being part of our Brandrix family.\nSincerely,\nLance Powar, Vice President of Human Resources\nBrandrix Distribution Centre",
+   "qs": [
+    {
+     "n": 135,
+     "opts": [
+      "We especially value our long-term customers.",
+      "Please join our holiday celebration.",
+      "Our annual report will be released soon.",
+      "You have been a valuable member of our team."
+     ],
+     "ans": "D",
+     "type": "sentence-insert",
+     "exp": "Câu sau nói \"Your dedication, loyalty...\" nên câu trước phải nói về cá nhân nhân viên: bạn là thành viên quý giá của đội."
+    },
+    {
+     "n": 136,
+     "opts": [
+      "will show",
+      "must show",
+      "have shown",
+      "are showing"
+     ],
+     "ans": "C",
+     "type": "grammar",
+     "exp": "\"Over the years\" chỉ khoảng thời gian kéo dài đến nay nên dùng present perfect: have shown."
+    },
+    {
+     "n": 137,
+     "opts": [
+      "then",
+      "soon",
+      "instead",
+      "likewise"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "\"You will soon be receiving\" = sắp nhận được; phù hợp với thì tương lai."
+    },
+    {
+     "n": 138,
+     "opts": [
+      "milestone",
+      "consensus",
+      "destination",
+      "understanding"
+     ],
+     "ans": "A",
+     "type": "vocab",
+     "exp": "\"milestone\" = cột mốc, hợp với việc chúc mừng kỷ niệm năm làm việc."
+    }
+   ]
+  },
+  {
+   "range": "139-142",
+   "title": "E-mail",
+   "text": "To: Kay Berman <kberman@xmail.com>\nFrom: Ali Chaleby <achaleby@ralenciadesign.com>\nDate: August 21\nSubject: Plans for living room\nAttachment: Samples\nDear Ms. Berman,\nMy design team is in the process of [139] the plans for your living room. Based on our last conversation, I have chosen different paints for the walls and borders. Please review the attached file and decide whether you like those new [140]. If not, it is not too late to make a change. [141] Your review will help us refine the design before we start.\nPlease let [142] know if you have any questions. I look forward to hearing from you.\nKind regards,\nAli Chaleby, Ralencia Design",
+   "qs": [
+    {
+     "n": 139,
+     "opts": [
+      "finalizing",
+      "finalize",
+      "finalized",
+      "finalizes"
+     ],
+     "ans": "A",
+     "type": "grammar",
+     "exp": "Sau giới từ \"of\" cần V-ing: in the process of finalizing."
+    },
+    {
+     "n": 140,
+     "opts": [
+      "organizations",
+      "schedules",
+      "colors",
+      "times"
+     ],
+     "ans": "C",
+     "type": "vocab",
+     "exp": "Câu trước nói đã chọn sơn mới cho tường nên \"those new colors\"."
+    },
+    {
+     "n": 141,
+     "opts": [
+      "I have already begun drawing up plans for your kitchen.",
+      "We are not planning to begin work for another two weeks.",
+      "Your living room is particularly spacious and airy.",
+      "We have not yet received your current payment."
+     ],
+     "ans": "B",
+     "type": "sentence-insert",
+     "exp": "Câu sau nói \"your review will help us refine the design before we start\"; B cho biết chưa bắt đầu thi công nên còn thời gian chỉnh."
+    },
+    {
+     "n": 142,
+     "opts": [
+      "them",
+      "ours",
+      "his",
+      "me"
+     ],
+     "ans": "D",
+     "type": "grammar",
+     "exp": "Người viết là Ali Chaleby, \"Please let me know\"; tân ngữ ngôi thứ nhất."
+    }
+   ]
+  },
+  {
+   "range": "143-146",
+   "title": "E-mail",
+   "text": "To: Marsha Zalen <mzalen@mansfield.com>\nFrom: Kaymar PCP <info@kaymarpcp.com>\nDate: September 8\nSubject: Your recent office visit\nDear Ms. Zalen,\nThank you for your recent visit to Kaymar Primary Care Practice. We hope you found our services [143], and we welcome suggestions for improvement. We have posted a [144] of your visit in the patient portal. Please review it and let us know if you have any questions.\nAs a reminder, you can log in to the portal for various activities. [145] you can make appointments and payments, view your medical history, review lab results, and request medication refills. [146] Rest assured that your personal information is safe and secure.\nWe thank you for your business and look forward to serving you again.\nKaymar Primary Care Practice",
+   "qs": [
+    {
+     "n": 143,
+     "opts": [
+      "satisfied",
+      "satisfaction",
+      "satisfactory",
+      "satisfactorily"
+     ],
+     "ans": "C",
+     "type": "grammar",
+     "exp": "\"found + O + adj\": found our services satisfactory (thấy dịch vụ đạt yêu cầu)."
+    },
+    {
+     "n": 144,
+     "opts": [
+      "photo",
+      "picture",
+      "summary",
+      "schedule"
+     ],
+     "ans": "C",
+     "type": "vocab",
+     "exp": "\"a summary\" (bản tóm tắt) của buổi khám hợp ngữ cảnh đăng lên cổng thông tin. (OCR của đáp án B là \"iecture\", có thể là \"picture\")."
+    },
+    {
+     "n": 145,
+     "opts": [
+      "To repeat",
+      "For instance",
+      "Otherwise",
+      "Consequently"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "Câu sau liệt kê ví dụ về các hoạt động trên cổng nên dùng \"For instance\"."
+    },
+    {
+     "n": 146,
+     "opts": [
+      "We hope you will use this resource to manage your health-care needs.",
+      "The staff will close the office early on Friday afternoons.",
+      "Please be sure to come to our office fifteen minutes in advance.",
+      "We apologize for any confusion about your appointment time."
+     ],
+     "ans": "A",
+     "type": "sentence-insert",
+     "exp": "Câu đứng sau danh sách tính năng của cổng, nên A (hy vọng bạn dùng nguồn này để quản lý sức khỏe) hợp nhất."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "update",
+   "pos": "n",
+   "vi": "bản cập nhật",
+   "ex": "residents will receive an online status update",
+   "src": "Q103"
+  },
+  {
+   "w": "spread",
+   "pos": "n",
+   "vi": "sự lây lan",
+   "ex": "To stop the spread of computer viruses",
+   "src": "Q105"
+  },
+  {
+   "w": "suspicious",
+   "pos": "adj",
+   "vi": "đáng ngờ",
+   "ex": "do not open suspicious e-mails",
+   "src": "Q105"
+  },
+  {
+   "w": "hiring manager",
+   "pos": "n",
+   "vi": "quản lý tuyển dụng",
+   "ex": "The hiring manager carefully considered each applicant's resume",
+   "src": "Q106"
+  },
+  {
+   "w": "qualification",
+   "pos": "n",
+   "vi": "trình độ, năng lực",
+   "ex": "each applicant's resume and qualifications",
+   "src": "Q106"
+  },
+  {
+   "w": "oversee",
+   "pos": "v",
+   "vi": "giám sát",
+   "ex": "He will oversee the opening of the new Auckland branch",
+   "src": "Q107"
+  },
+  {
+   "w": "branch",
+   "pos": "n",
+   "vi": "chi nhánh",
+   "ex": "the new Auckland branch",
+   "src": "Q107"
+  },
+  {
+   "w": "over-the-counter",
+   "pos": "adj",
+   "vi": "không cần kê đơn",
+   "ex": "to include over-the-counter medications",
+   "src": "Q108"
+  },
+  {
+   "w": "continuously",
+   "pos": "adv",
+   "vi": "liên tục",
+   "ex": "Dynart continuously seeks new ways",
+   "src": "Q109"
+  },
+  {
+   "w": "inventory",
+   "pos": "n",
+   "vi": "hàng tồn kho",
+   "ex": "the remaining inventory",
+   "src": "Q110"
+  },
+  {
+   "w": "precisely",
+   "pos": "adv",
+   "vi": "chính xác",
+   "ex": "software that can precisely locate underground minerals",
+   "src": "Q111"
+  },
+  {
+   "w": "sincerely",
+   "pos": "adv",
+   "vi": "chân thành",
+   "ex": "(đáp án nhiễu Q111)",
+   "src": "Q111"
+  },
+  {
+   "w": "financially",
+   "pos": "adv",
+   "vi": "về mặt tài chính",
+   "ex": "it would not be financially responsible",
+   "src": "Q112"
+  },
+  {
+   "w": "expand",
+   "pos": "v",
+   "vi": "mở rộng",
+   "ex": "expand the warehouse at this time",
+   "src": "Q112"
+  },
+  {
+   "w": "certainty",
+   "pos": "n",
+   "vi": "sự chắc chắn",
+   "ex": "cannot say with any certainty",
+   "src": "Q113"
+  },
+  {
+   "w": "demand",
+   "pos": "n",
+   "vi": "nhu cầu",
+   "ex": "the regional demand for electric trucks",
+   "src": "Q113"
+  },
+  {
+   "w": "solicit",
+   "pos": "v",
+   "vi": "thu thập, xin (ý kiến)",
+   "ex": "is actively soliciting feedback from customers",
+   "src": "Q114"
+  },
+  {
+   "w": "actively",
+   "pos": "adv",
+   "vi": "một cách chủ động",
+   "ex": "actively soliciting feedback",
+   "src": "Q114"
+  },
+  {
+   "w": "absorb",
+   "pos": "v",
+   "vi": "hấp thụ",
+   "ex": "Rain gardens are intended to absorb water",
+   "src": "Q115"
+  },
+  {
+   "w": "undergo",
+   "pos": "v",
+   "vi": "trải qua",
+   "ex": "(đáp án nhiễu Q115)",
+   "src": "Q115"
+  },
+  {
+   "w": "productivity",
+   "pos": "n",
+   "vi": "năng suất",
+   "ex": "increase the productivity of its manufacturing systems",
+   "src": "Q116"
+  },
+  {
+   "w": "award",
+   "pos": "v",
+   "vi": "trao, tặng",
+   "ex": "voted to award Mr. Mitrakos a bonus",
+   "src": "Q117"
+  },
+  {
+   "w": "approval",
+   "pos": "n",
+   "vi": "sự phê duyệt",
+   "ex": "The finance director gave his approval",
+   "src": "Q118"
+  },
+  {
+   "w": "compensate for",
+   "pos": "phr",
+   "vi": "bù đắp cho",
+   "ex": "ways job seekers can compensate for having little workplace experience",
+   "src": "Q119"
+  },
+  {
+   "w": "accumulate",
+   "pos": "v",
+   "vi": "tích lũy",
+   "ex": "(đáp án nhiễu Q119)",
+   "src": "Q119"
+  },
+  {
+   "w": "qualified",
+   "pos": "adj",
+   "vi": "đủ tiêu chuẩn",
+   "ex": "both highly qualified",
+   "src": "Q120"
+  },
+  {
+   "w": "purchase",
+   "pos": "v",
+   "vi": "mua",
+   "ex": "purchased all new lighting equipment",
+   "src": "Q121"
+  },
+  {
+   "w": "despite",
+   "pos": "prep",
+   "vi": "mặc dù",
+   "ex": "despite the high cost",
+   "src": "Q121"
+  },
+  {
+   "w": "award-winning",
+   "pos": "adj",
+   "vi": "từng đoạt giải",
+   "ex": "the award-winning team at Kwan Real Estate",
+   "src": "Q122"
+  },
+  {
+   "w": "cooperative",
+   "pos": "adj",
+   "vi": "hợp tác",
+   "ex": "a cooperative agreement with local farmers",
+   "src": "Q123"
+  },
+  {
+   "w": "produce",
+   "pos": "n",
+   "vi": "nông sản",
+   "ex": "purchase a set amount of produce each week",
+   "src": "Q123"
+  },
+  {
+   "w": "restriction",
+   "pos": "n",
+   "vi": "hạn chế, quy định cấm",
+   "ex": "new downtown parking restrictions",
+   "src": "Q124"
+  },
+  {
+   "w": "opposition",
+   "pos": "n",
+   "vi": "sự phản đối",
+   "ex": "have been met with opposition",
+   "src": "Q124"
+  },
+  {
+   "w": "extensive",
+   "pos": "adj",
+   "vi": "sâu rộng, toàn diện",
+   "ex": "requires extensive training",
+   "src": "Q125"
+  },
+  {
+   "w": "diligently",
+   "pos": "adv",
+   "vi": "chăm chỉ",
+   "ex": "even for those who studied diligently",
+   "src": "Q125"
+  },
+  {
+   "w": "guarantee",
+   "pos": "v",
+   "vi": "đảm bảo",
+   "ex": "Omega Cellular guarantees no phone bill increases",
+   "src": "Q126"
+  },
+  {
+   "w": "dedication",
+   "pos": "n",
+   "vi": "sự tận tụy",
+   "ex": "worked with great dedication for more than twenty years",
+   "src": "Q127"
+  },
+  {
+   "w": "rather than",
+   "pos": "conj",
+   "vi": "thay vì",
+   "ex": "seven days a week rather than only on weekdays",
+   "src": "Q128"
+  },
+  {
+   "w": "supplier",
+   "pos": "n",
+   "vi": "nhà cung cấp",
+   "ex": "a nearby commercial supplier",
+   "src": "Q129"
+  },
+  {
+   "w": "lumber",
+   "pos": "n",
+   "vi": "gỗ xây dựng",
+   "ex": "The store's entire inventory of lumber",
+   "src": "Q129"
+  },
+  {
+   "w": "diagnostic",
+   "pos": "adj",
+   "vi": "chẩn đoán",
+   "ex": "a $95 diagnostic fee",
+   "src": "Q130"
+  },
+  {
+   "w": "mechanic",
+   "pos": "n",
+   "vi": "thợ máy",
+   "ex": "our mechanics will determine what repairs are needed",
+   "src": "Q130"
+  },
+  {
+   "w": "landscaping",
+   "pos": "n",
+   "vi": "thiết kế cảnh quan",
+   "ex": "Riessler Landscaping has everything you need",
+   "src": "P6-131"
+  },
+  {
+   "w": "eye-catching",
+   "pos": "adj",
+   "vi": "bắt mắt",
+   "ex": "burst with eye-catching colors year-round",
+   "src": "P6-131"
+  },
+  {
+   "w": "unmatched",
+   "pos": "adj",
+   "vi": "vô song",
+   "ex": "expertise is unmatched",
+   "src": "P6-134"
+  },
+  {
+   "w": "expertise",
+   "pos": "n",
+   "vi": "chuyên môn",
+   "ex": "our expertise is unmatched",
+   "src": "P6-134"
+  },
+  {
+   "w": "commemorative",
+   "pos": "adj",
+   "vi": "kỷ niệm",
+   "ex": "a commemorative plaque",
+   "src": "P6-137"
+  },
+  {
+   "w": "token of gratitude",
+   "pos": "phr",
+   "vi": "món quà tỏ lòng biết ơn",
+   "ex": "this token of our gratitude",
+   "src": "P6-137"
+  },
+  {
+   "w": "milestone",
+   "pos": "n",
+   "vi": "cột mốc",
+   "ex": "Congratulations on reaching this milestone",
+   "src": "P6-138"
+  },
+  {
+   "w": "finalize",
+   "pos": "v",
+   "vi": "hoàn tất",
+   "ex": "in the process of finalizing the plans",
+   "src": "P6-139"
+  },
+  {
+   "w": "refine",
+   "pos": "v",
+   "vi": "tinh chỉnh",
+   "ex": "help us refine the design",
+   "src": "P6-141"
+  },
+  {
+   "w": "satisfactory",
+   "pos": "adj",
+   "vi": "đạt yêu cầu",
+   "ex": "We hope you found our services satisfactory",
+   "src": "P6-143"
+  },
+  {
+   "w": "refill",
+   "pos": "n",
+   "vi": "lần cấp thêm (thuốc)",
+   "ex": "request medication refills",
+   "src": "P6-145"
+  },
+  {
+   "w": "resurface",
+   "pos": "v",
+   "vi": "lát lại mặt đường",
+   "ex": "to resurface the parking area",
+   "src": "P7-147"
+  },
+  {
+   "w": "commence",
+   "pos": "v",
+   "vi": "bắt đầu",
+   "ex": "for the work to commence",
+   "src": "P7-147"
+  },
+  {
+   "w": "inconvenient",
+   "pos": "adj",
+   "vi": "bất tiện",
+   "ex": "trying to find another place to park is inconvenient",
+   "src": "P7-147"
+  },
+  {
+   "w": "enroll",
+   "pos": "v",
+   "vi": "đăng ký tham gia",
+   "ex": "fifteen participants enrolled in your mosaic workshop",
+   "src": "P7-149"
+  },
+  {
+   "w": "transfer",
+   "pos": "v",
+   "vi": "chuyển công tác",
+   "ex": "will transfer to our Kingston headquarters",
+   "src": "P7-151"
+  },
+  {
+   "w": "headquarters",
+   "pos": "n",
+   "vi": "trụ sở chính",
+   "ex": "our Kingston headquarters",
+   "src": "P7-151"
+  },
+  {
+   "w": "farewell luncheon",
+   "pos": "n",
+   "vi": "tiệc trưa chia tay",
+   "ex": "a farewell luncheon for Mr. Norton",
+   "src": "P7-151"
+  },
+  {
+   "w": "refurbished",
+   "pos": "adj",
+   "vi": "được tân trang",
+   "ex": "Refurbished Theater Gives Town a Boost",
+   "src": "P7-153"
+  },
+  {
+   "w": "renovation",
+   "pos": "n",
+   "vi": "cải tạo",
+   "ex": "the cost of needed renovations",
+   "src": "P7-153"
+  },
+  {
+   "w": "back order",
+   "pos": "n",
+   "vi": "hàng đặt trước chưa có",
+   "ex": "the item you requested is on back order",
+   "src": "P7-155"
+  },
+  {
+   "w": "refund",
+   "pos": "v",
+   "vi": "hoàn tiền",
+   "ex": "refund $200 to your credit card",
+   "src": "P7-155"
+  },
+  {
+   "w": "specification",
+   "pos": "n",
+   "vi": "thông số kỹ thuật",
+   "ex": "a full list of specifications",
+   "src": "P7-157"
+  },
+  {
+   "w": "absence",
+   "pos": "n",
+   "vi": "sự vắng mặt",
+   "ex": "during my absence",
+   "src": "P7-158"
+  },
+  {
+   "w": "flash-freeze",
+   "pos": "v",
+   "vi": "cấp đông nhanh",
+   "ex": "can flash-freeze freshly harvested vegetables",
+   "src": "P7-161"
+  },
+  {
+   "w": "ripeness",
+   "pos": "n",
+   "vi": "độ chín",
+   "ex": "at their peak of ripeness",
+   "src": "P7-161"
+  },
+  {
+   "w": "expand",
+   "pos": "v",
+   "vi": "mở rộng",
+   "ex": "Karning Creative Designs is expanding",
+   "src": "P7-164"
+  },
+  {
+   "w": "substitute",
+   "pos": "v",
+   "vi": "thay thế",
+   "ex": "several years of experience may substitute for a degree",
+   "src": "P7-164"
+  },
+  {
+   "w": "accommodate",
+   "pos": "v",
+   "vi": "đáp ứng, chứa được",
+   "ex": "will accommodate larger parties",
+   "src": "P7-168"
+  },
+  {
+   "w": "data request",
+   "pos": "n",
+   "vi": "yêu cầu dữ liệu",
+   "ex": "your data request for the e-mail addresses",
+   "src": "P7-172"
+  },
+  {
+   "w": "queue",
+   "pos": "n",
+   "vi": "hàng chờ",
+   "ex": "You do not want to lose your place in the queue",
+   "src": "P7-174"
+  },
+  {
+   "w": "prototype",
+   "pos": "n",
+   "vi": "bản mẫu",
+   "ex": "the prototype Web site",
+   "src": "P7-178"
+  },
+  {
+   "w": "geothermal",
+   "pos": "adj",
+   "vi": "địa nhiệt",
+   "ex": "geothermal wells installed",
+   "src": "P7-181"
+  },
+  {
+   "w": "adjacent to",
+   "pos": "phr",
+   "vi": "kế bên",
+   "ex": "drilling adjacent to the Red Hills Business District",
+   "src": "P7-183"
+  },
+  {
+   "w": "warranty",
+   "pos": "n",
+   "vi": "bảo hành",
+   "ex": "all roofs installed by Lawal have a 25-year warranty",
+   "src": "P7-186"
+  },
+  {
+   "w": "estimate",
+   "pos": "n",
+   "vi": "bản báo giá",
+   "ex": "provide an estimate",
+   "src": "P7-187"
+  },
+  {
+   "w": "on-site",
+   "pos": "adj",
+   "vi": "tại hiện trường",
+   "ex": "Diana Perez was on-site for the whole job",
+   "src": "P7-189"
+  },
+  {
+   "w": "approval",
+   "pos": "n",
+   "vi": "sự duyệt",
+   "ex": "for your approval",
+   "src": "P7-191"
+  },
+  {
+   "w": "mentor",
+   "pos": "n",
+   "vi": "người hướng dẫn",
+   "ex": "addressed by her mentor, Max",
+   "src": "P7-198"
+  },
+  {
+   "w": "instrumental",
+   "pos": "adj",
+   "vi": "có vai trò quan trọng",
+   "ex": "has also been instrumental in encouraging satisfied customers",
+   "src": "P7-199"
+  }
+ ],
+ "phrases": [
+  {
+   "en": "after which + clause",
+   "vi": "sau đó (giới từ + which)",
+   "ex": "6:00 p.m., after which attendees may ask questions"
+  },
+  {
+   "en": "as a result of + N/V-ing",
+   "vi": "do kết quả của",
+   "ex": "As a result of her many years leading media organizations"
+  },
+  {
+   "en": "the spread of + N",
+   "vi": "sự lây lan của",
+   "ex": "the spread of computer viruses"
+  },
+  {
+   "en": "product line",
+   "vi": "dòng sản phẩm",
+   "ex": "varying its product line"
+  },
+  {
+   "en": "in the process of + V-ing",
+   "vi": "đang trong quá trình",
+   "ex": "in the process of finalizing the plans"
+  },
+  {
+   "en": "with certainty",
+   "vi": "một cách chắc chắn",
+   "ex": "say with any certainty"
+  },
+  {
+   "en": "solicit feedback from + N",
+   "vi": "thu thập phản hồi từ",
+   "ex": "soliciting feedback from customers"
+  },
+  {
+   "en": "role in + V-ing",
+   "vi": "vai trò trong việc",
+   "ex": "his role in obtaining the international contract"
+  },
+  {
+   "en": "so that + clause",
+   "vi": "để mà",
+   "ex": "approval so that the project can move forward"
+  },
+  {
+   "en": "compensate for + N/V-ing",
+   "vi": "bù đắp cho",
+   "ex": "compensate for having little workplace experience"
+  },
+  {
+   "en": "neither + V (số ít)",
+   "vi": "không ai trong hai",
+   "ex": "both highly qualified, but neither got the job"
+  },
+  {
+   "en": "despite + N",
+   "vi": "mặc dù",
+   "ex": "despite the high cost"
+  },
+  {
+   "en": "rather than + N/V",
+   "vi": "thay vì, chứ không phải",
+   "ex": "seven days a week rather than only on weekdays"
+  },
+  {
+   "en": "with great dedication",
+   "vi": "với sự tận tụy lớn",
+   "ex": "worked at Lochston Ltd. with great dedication"
+  },
+  {
+   "en": "be met with opposition",
+   "vi": "vấp phải sự phản đối",
+   "ex": "have been met with opposition by residents"
+  },
+  {
+   "en": "fixed price",
+   "vi": "giá cố định",
+   "ex": "With its fixed price assurance"
+  },
+  {
+   "en": "diagnostic fee",
+   "vi": "phí chẩn đoán",
+   "ex": "For a $95 diagnostic fee"
+  },
+  {
+   "en": "be on back order",
+   "vi": "đang hết hàng chờ nhập",
+   "ex": "the item you requested is on back order"
+  },
+  {
+   "en": "as long as + clause",
+   "vi": "miễn là",
+   "ex": "As long as you send your approval by June 11"
+  },
+  {
+   "en": "be scheduled to + V",
+   "vi": "được lên lịch",
+   "ex": "is scheduled to reopen in June"
+  },
+  {
+   "en": "be eligible/required to + V",
+   "vi": "bắt buộc phải",
+   "ex": "Reservations are required for the day of the celebration"
+  },
+  {
+   "en": "move forward with + N",
+   "vi": "tiếp tục tiến hành",
+   "ex": "we will move forward with the prototype Web site"
+  },
+  {
+   "en": "get the word out",
+   "vi": "truyền tin ra",
+   "ex": "help me get the word out to your membership"
+  },
+  {
+   "en": "in advance",
+   "vi": "trước",
+   "ex": "We apologize in advance for the inconvenience"
+  },
+  {
+   "en": "for instance",
+   "vi": "ví dụ",
+   "ex": "For instance, you can make appointments and payments"
+  }
+ ],
+ "patterns": [
+  {
+   "en": "We are delighted to celebrate your ... anniversary with ...",
+   "vi": "Chúng tôi vui mừng kỷ niệm ... của bạn",
+   "use": "cảm ơn"
+  },
+  {
+   "en": "We appreciate your commitment to ...",
+   "vi": "Chúng tôi trân trọng sự cam kết của bạn với ...",
+   "use": "cảm ơn"
+  },
+  {
+   "en": "Please review the attached file and decide whether ...",
+   "vi": "Vui lòng xem tệp đính kèm và quyết định xem ...",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "Please let me know if you have any questions.",
+   "vi": "Nếu có câu hỏi xin cho tôi biết.",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "I look forward to hearing from you.",
+   "vi": "Tôi mong sớm nhận được phản hồi của bạn.",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "Thank you for your recent visit to ...",
+   "vi": "Cảm ơn bạn đã ghé thăm ... gần đây",
+   "use": "cảm ơn"
+  },
+  {
+   "en": "We welcome suggestions for improvement.",
+   "vi": "Chúng tôi hoan nghênh góp ý cải thiện.",
+   "use": "đề nghị"
+  },
+  {
+   "en": "Rest assured that your personal information is safe and secure.",
+   "vi": "Hãy yên tâm thông tin của bạn an toàn.",
+   "use": "thông báo"
+  },
+  {
+   "en": "All vehicles must be removed by ... for the work to commence.",
+   "vi": "Tất cả xe phải dời đi trước ... để công việc bắt đầu.",
+   "use": "thông báo"
+  },
+  {
+   "en": "We realize that ... is inconvenient, but ...",
+   "vi": "Chúng tôi hiểu ... bất tiện, nhưng ...",
+   "use": "xin lỗi"
+  },
+  {
+   "en": "Unfortunately, the item you requested is on back order.",
+   "vi": "Rất tiếc mặt hàng bạn yêu cầu đang hết hàng.",
+   "use": "xin lỗi"
+  },
+  {
+   "en": "If you would prefer not to wait, we have a similar ...",
+   "vi": "Nếu bạn không muốn chờ, chúng tôi có ... tương tự.",
+   "use": "đề nghị"
+  },
+  {
+   "en": "Let me know by ... whether you will be able to attend.",
+   "vi": "Cho tôi biết trước ... bạn có tham dự được không.",
+   "use": "yêu cầu"
+  },
+  {
+   "en": "We apologize in advance for the inconvenience this may cause.",
+   "vi": "Xin lỗi trước vì sự bất tiện có thể gây ra.",
+   "use": "xin lỗi"
+  },
+  {
+   "en": "Contact ... at ... for further details.",
+   "vi": "Liên hệ ... theo số ... để biết thêm chi tiết.",
+   "use": "tuyển dụng"
+  },
+  {
+   "en": "We are currently seeking qualified ... who will ...",
+   "vi": "Chúng tôi đang tìm ... đủ tiêu chuẩn",
+   "use": "tuyển dụng"
+  }
+ ],
+ "p7vocab": [
+  {
+   "n": 162,
+   "w": "just",
+   "syn": "only (chỉ, đơn thuần)",
+   "note": "\"not just about convenience\" = không chỉ về sự tiện lợi."
+  },
+  {
+   "n": 182,
+   "w": "conduct",
+   "syn": "carry out (tiến hành)",
+   "note": "\"conduct test drilling\" = tiến hành khoan thử; không phải behave."
+  }
+ ]
+}

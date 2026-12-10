@@ -1,0 +1,919 @@
+{
+ "test": 6,
+ "part7": [
+  {
+   "range": "147-148",
+   "kind": "Advertisement",
+   "docs": [
+    {
+     "title": "Advertisement",
+     "text": "Bumbleberry Farm\n8715 71st Street NW, Stanfurt, Oregon 97074\n(971) 555-0144\nPick your own blueberries!\nBumbleberry Farm is known for its sweet, juicy blueberries. Come and enjoy an afternoon in our blueberry fields picking your own. We cater to families, but everyone is welcome!\nEnjoy fresh blueberries as a healthy snack, or use them in homemade jams and baked goods. They are also great for adding to your favorite cereal in the morning.\nPicking season this year is set to run from July 1 to September 15. Our fields are open Tuesday through Sunday from 10:00 A.M. to 3:00 P.M.\nAdmission to the fields is $2.00 per person, with a cost of $2.50 for each half liter of berries picked. Groups of up to 8 persons are welcome. Limit 1 liter per person.\nFor more information, visit our Web site at www.bumbleberryfarm.com."
+    }
+   ],
+   "qs": [
+    {
+     "n": 147,
+     "q": "What is indicated about Bumbleberry Farm?",
+     "opts": [
+      "It is open seven days a week.",
+      "It is family-friendly.",
+      "It operates a bakery.",
+      "It offers group discounts."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Quảng cáo nói \"We cater to families, but everyone is welcome!\", tức là phù hợp với gia đình. Nông trại mở Tuesday through Sunday (không đủ 7 ngày), không có bakery hay giảm giá nhóm."
+    },
+    {
+     "n": 148,
+     "q": "What is NOT mentioned as a way to enjoy blueberries?",
+     "opts": [
+      "In jams",
+      "In baked goods",
+      "On breakfast cereal",
+      "On ice cream"
+     ],
+     "ans": "D",
+     "type": "NOT",
+     "exp": "Bài nhắc \"homemade jams and baked goods\" và \"adding to your favorite cereal\", không nhắc đến kem (ice cream)."
+    }
+   ]
+  },
+  {
+   "range": "149-151",
+   "kind": "Article",
+   "docs": [
+    {
+     "title": "News article",
+     "text": "Tin Prices May Improve\nLONDON (12 September)--Prices for tin rose to a record high in August. International inventories are unusually low at this time, and problems with availability persist. The price increases are driven by reduced supply in countries that produce the metal, coupled with increasing worldwide demand for and manufacturing of electronics, whose components are joined together with tin compounds.\nChilean Smelting, Inc., a major producer, has invested in improved equipment and aims to increase production. As a result, tin traders predict some moderation in prices as supplies rise."
+    }
+   ],
+   "qs": [
+    {
+     "n": 149,
+     "q": "According to the article, what is contributing to the demand for tin?",
+     "opts": [
+      "Government regulations on tin production",
+      "Increased production of electronic goods",
+      "Improvements in mining technology",
+      "A global rise in the sale of canned foods"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Bài nói nhu cầu tăng do \"increasing worldwide demand for and manufacturing of electronics\", vì linh kiện điện tử được hàn bằng hợp chất thiếc."
+    },
+    {
+     "n": 150,
+     "q": "The word \"driven\" in paragraph 1, line 5, is closest in meaning to",
+     "opts": [
+      "urged",
+      "chased",
+      "transported",
+      "caused"
+     ],
+     "ans": "D",
+     "type": "vocab",
+     "exp": "\"The price increases are driven by reduced supply\" nghĩa là việc tăng giá được gây ra bởi nguồn cung giảm, nên \"caused\" gần nghĩa nhất."
+    },
+    {
+     "n": 151,
+     "q": "What is indicated about Chilean Smelting, Inc.?",
+     "opts": [
+      "It is a leading supplier of tin.",
+      "It recently hired more workers.",
+      "It is looking for new investors.",
+      "It regularly offers discounted pricing."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Bài gọi công ty là \"a major producer\" của thiếc, tức là nhà cung cấp hàng đầu."
+    }
+   ]
+  },
+  {
+   "range": "152-153",
+   "kind": "Letter",
+   "docs": [
+    {
+     "title": "Letter",
+     "text": "Langdale Exterior Solutions - 39 Alderson Road - Highfield, Sheffield S2 4UA\n17 September\nMr. Atharv Chatterjee\n7 Croft Road\nBrinsworth, Rotherham S60 5AP\nHello, Mr. Chatterjee,\nCongratulations on the purchase of your new home! I'd like to introduce Langdale Exterior Solutions. We have worked with clients in the Sheffield area for over 30 years. Our team of experienced professionals makes us the most trusted landscape company in the area.\nWe can assist you in finding optimal solutions for your outdoor spaces at reasonable prices. We perform services from lawn maintenance to tree and shrub care. If you are interested in hardscape features such as brick pathways or rustic stone walls, we will provide recommendations on materials and styles that suit your tastes. We will even bring samples directly to you to help you make your design selections.\nCall us today at 0114 496 0101 to schedule a free initial consultation.\nSincerely,\nTabatha Meyers, Owner, Langdale Exterior Solutions"
+    }
+   ],
+   "qs": [
+    {
+     "n": 152,
+     "q": "What is the main purpose of the letter?",
+     "opts": [
+      "To offer real estate sales services",
+      "To promote a landscaping business",
+      "To advertise a line of gardening products",
+      "To advise on local construction regulations"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "Thư giới thiệu \"Langdale Exterior Solutions\" - \"the most trusted landscape company\" và mời gọi đặt lịch tư vấn, nên mục đích là quảng bá doanh nghiệp cảnh quan."
+    },
+    {
+     "n": 153,
+     "q": "What is NOT indicated about Langdale Exterior Solutions?",
+     "opts": [
+      "They bring product samples to customers' homes.",
+      "They do not charge for a first meeting.",
+      "They work with clients on design decisions.",
+      "They specialize in the construction of houses."
+     ],
+     "ans": "D",
+     "type": "NOT",
+     "exp": "Thư nói họ \"bring samples directly to you\", \"free initial consultation\" và giúp \"make your design selections\"; không hề nói họ xây nhà."
+    }
+   ]
+  },
+  {
+   "range": "154-157",
+   "kind": "Letter",
+   "docs": [
+    {
+     "title": "Letter",
+     "text": "Katsunori Sanu\n860 Cottonwood Avenue, Apartment 5A\nWalkerton, ON N0G 2V0\nJanuary 3\nGisel Valdez\n3758 Fallon Drive\nOttawa, ON K1Z 7B5\nDear Ms. Valdez,\nPer my lease agreement, this letter constitutes written notice that I will be moving out of my apartment on February 28, the day my lease expires. [1] I have accepted a job offer in Toronto and will be relocating. Please let me know when I can expect the return of my security deposit.\n[2] I have enjoyed my three years living here. I will gladly recommend the Cottonwood Apartments to anyone looking to rent in the area. One thing I have really liked is that I have never had to wait long to use a washer or dryer in the laundry room since there are plenty of machines available. [3] Most impressive, though, is your maintenance service. The crew members quickly addressed all issues, replacing smoke detectors, changing filters in my furnace, and weatherproofing windows before the cold season set in.\nI will let you know my new address as soon as I have one. [4] You can always reach me on my mobile phone, 613-555-0129.\nSincerely,\nKatsunori Sanu"
+    }
+   ],
+   "qs": [
+    {
+     "n": 154,
+     "q": "Who most likely is Ms. Valdez?",
+     "opts": [
+      "Mr. Sanu's lawyer",
+      "Mr. Sanu's employer",
+      "A financial adviser",
+      "A property manager"
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Mr. Sanu gửi thông báo chấm dứt hợp đồng thuê (\"written notice that I will be moving out\", hỏi về \"security deposit\") và khen \"your maintenance service\", nên Ms. Valdez là quản lý bất động sản."
+    },
+    {
+     "n": 155,
+     "q": "What does the letter indicate about the laundry room at Cottonwood Apartments?",
+     "opts": [
+      "It has several washers and dryers.",
+      "It contains an oversized washer.",
+      "It is unavailable in the morning hours.",
+      "It is available to nonresidents for a fee."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Thư viết \"there are plenty of machines available\", nghĩa là có nhiều máy giặt và máy sấy."
+    },
+    {
+     "n": 156,
+     "q": "What is NOT mentioned about the maintenance crew?",
+     "opts": [
+      "They repaired kitchen appliances.",
+      "They installed smoke detectors.",
+      "They put clean filters in the furnaces.",
+      "They took extra steps to keep the apartments warm."
+     ],
+     "ans": "A",
+     "type": "NOT",
+     "exp": "Đội bảo trì \"replacing smoke detectors, changing filters in my furnace, and weatherproofing windows\"; không nhắc sửa thiết bị nhà bếp."
+    },
+    {
+     "n": 157,
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"I also appreciate that the landscaping is always well maintained.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "C",
+     "type": "insert",
+     "exp": "Câu \"I also appreciate...\" nối tiếp danh sách những điều tác giả thích (máy giặt) và đứng trước \"Most impressive, though, is your maintenance service\", nên hợp nhất ở vị trí [3]."
+    }
+   ]
+  },
+  {
+   "range": "158-159",
+   "kind": "Email",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Saral Malik <smalik@bristek.co.uk>\nFrom: Juna Schirmer <jschirmer@diedrichindustries.de>\nDate: 11 May\nSubject: RE: Information update\nAttachment: Brochure\nDear Mr. Malik:\nThank you for your e-mail. I can confirm that your shipment is now in transit. I apologise for the longer-than-expected wait. We recently started working with a new packaging supply company, and unfortunately, we experienced a miscommunication with them. The company supplied us with boxes that were too small to fulfill your order.\nSince we have now cleared up the problem, you should receive your items within the next five business days. In addition, I have taken the liberty to attach a brochure of our new products with a detailed price list. I think you may be interested in some of our latest offerings.\nSincerely,\nJuna Schirmer\nDiedrich Industries"
+    }
+   ],
+   "qs": [
+    {
+     "n": 158,
+     "q": "What is the purpose of the e-mail?",
+     "opts": [
+      "To explain the cause of a delay",
+      "To ask a question about a delivery",
+      "To confirm that payment was received",
+      "To request information about a product"
+     ],
+     "ans": "A",
+     "type": "purpose",
+     "exp": "Bà Schirmer xin lỗi \"for the longer-than-expected wait\" và giải thích do hộp đóng gói \"too small to fulfill your order\", tức là giải thích nguyên nhân chậm trễ."
+    },
+    {
+     "n": 159,
+     "q": "What did Ms. Schirmer provide with the e-mail?",
+     "opts": [
+      "A checklist for packaging items correctly",
+      "A list of new items for purchase",
+      "Revised box specifications",
+      "Information about a shipping warehouse"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Bà đính kèm \"a brochure of our new products with a detailed price list\", tức là danh sách sản phẩm mới có thể mua."
+    }
+   ]
+  },
+  {
+   "range": "160-161",
+   "kind": "Text-message chain",
+   "docs": [
+    {
+     "title": "Text-message chain",
+     "text": "Ervin Porter (10:04 A.M.): Hello, Mindy. I'm preparing the paperwork for tomorrow's open house at 431 Oakdale Lane. Is there anything else I need to prepare?\nMindy Warner (10:06 A.M.): Could you buy the pastries we want to provide to potential buyers? I've already bought some bottles of water, but I won't have time to stop by the bakery tomorrow.\nErvin Porter (10:08 A.M.): Consider it done.\nMindy Warner (10:09 A.M.): Thanks! See you tomorrow."
+    }
+   ],
+   "qs": [
+    {
+     "n": 160,
+     "q": "In what industry do Mr. Porter and Ms. Warner most likely work?",
+     "opts": [
+      "Finance",
+      "Real estate",
+      "Home security",
+      "Food distribution"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Họ chuẩn bị \"open house at 431 Oakdale Lane\" cho \"potential buyers\", là hoạt động của ngành bất động sản."
+    },
+    {
+     "n": 161,
+     "q": "At 10:08 A.M., what does Mr. Porter most likely mean when he writes, \"Consider it done\"?",
+     "opts": [
+      "He has already met the buyers.",
+      "He has already delivered the bottles of water.",
+      "He will purchase some baked goods.",
+      "He will help complete some paperwork."
+     ],
+     "ans": "C",
+     "type": "intent",
+     "exp": "Ms. Warner nhờ \"buy the pastries\", Mr. Porter đáp \"Consider it done\", nghĩa là anh sẽ mua bánh ngọt (đồ nướng)."
+    }
+   ]
+  },
+  {
+   "range": "162-164",
+   "kind": "Web page",
+   "docs": [
+    {
+     "title": "Blog post",
+     "text": "Games Now Blog\nA reader recently asked whether any innovations in 3-D printing are pertinent to the board game industry. [1] In this month's post, I am happy to report that some of the latest advances do indeed offer exciting possibilities for board game production.\nCustomization is a key benefit. [2] This allows components with intricate designs to be tailored to specific themes. Innovations in materials that can be loaded into a 3-D printer offer an unprecedented range of textures for game pieces, enhancing players' tactile experiences. [3]\n3-D printers are also getting faster. This is particularly relevant to small-batch production of board games. [4] Small batches are ideal for limited-edition games and new versions of existing games. Companies that exploit these advancements can give themselves an edge in a highly competitive market.\nSalvador Torres, June 1"
+    }
+   ],
+   "qs": [
+    {
+     "n": 162,
+     "q": "What is most likely true about Mr. Torres?",
+     "opts": [
+      "He works for a company that makes 3-D printers.",
+      "He writes a weekly blog about video game technology.",
+      "He began his career as a graphic artist.",
+      "He researched the answer to a question about 3-D printing."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Ông viết \"A reader recently asked whether any innovations in 3-D printing are pertinent...\" rồi \"I am happy to report...\" nên ông đã tìm hiểu để trả lời câu hỏi của độc giả."
+    },
+    {
+     "n": 163,
+     "q": "What is indicated about the small-batch production of games?",
+     "opts": [
+      "It is more common than mass production.",
+      "It costs the same with or without 3-D printing.",
+      "It is most often used to make children's games.",
+      "It is useful in making multiple versions of a game."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Bài nói \"Small batches are ideal for limited-edition games and new versions of existing games\", tức là hữu ích để làm nhiều phiên bản của một trò chơi."
+    },
+    {
+     "n": 164,
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Companies can even select materials that are biodegradable.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "C",
+     "type": "insert",
+     "exp": "Câu này bổ sung ví dụ về vật liệu cho máy in 3-D, đi liền sau câu \"Innovations in materials ... offer an unprecedented range of textures\", nên đặt ở [3]."
+    }
+   ]
+  },
+  {
+   "range": "165-168",
+   "kind": "Notice",
+   "docs": [
+    {
+     "title": "Notice",
+     "text": "Stay in Style!\nQRN Airport invites travelers to experience our new Repose Lounge. Just like Repose Lounges in other airports, it offers a peaceful, comfortable space where you can unwind if you have a long layover between flights, have arrived early for a flight, or are dealing with an unexpected delay. The Repose Lounge is open daily between 5:00 A.M. and 8:30 P.M. and features the following amenities.\n- A private conference room for meetings and calls\n- Printing and copying services\n- Wi-Fi and charging stations\n- Beverages, baked goods, and snacks\n- A selection of current newspapers and magazines\nRepose Lounge passes are available for $180 and are valid for one year from the date of purchase. To access a Repose Lounge, guests must present a government-issued photo ID and a same-day boarding pass.\nTo celebrate the grand opening at QRN Airport, we are offering Repose Lounge passes at half price between March 15 and March 30. To obtain a pass or make a reservation, go to www.qrnairport.com/repose or visit the service desk just outside the lounge in terminal B."
+    }
+   ],
+   "qs": [
+    {
+     "n": 165,
+     "q": "The word \"space\" in paragraph 1, line 2, is closest in meaning to",
+     "opts": [
+      "distance",
+      "area",
+      "condition",
+      "vacancy"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "\"a peaceful, comfortable space\" chỉ một khu vực/không gian để thư giãn, nên \"area\" là gần nghĩa nhất."
+    },
+    {
+     "n": 166,
+     "q": "What is indicated about the Repose Lounge at QRN Airport?",
+     "opts": [
+      "It is open 24 hours a day.",
+      "It is located in an airport hotel.",
+      "It is only for travelers flying internationally.",
+      "It has printers available."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Danh sách tiện nghi có \"Printing and copying services\", nên phòng chờ có máy in. Phòng chờ chỉ mở 5:00 A.M.-8:30 P.M."
+    },
+    {
+     "n": 167,
+     "q": "What is offered to Repose Lounge visitors?",
+     "opts": [
+      "Refreshments",
+      "Books",
+      "Movies",
+      "Computers"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Tiện nghi gồm \"Beverages, baked goods, and snacks\", tức là đồ ăn nhẹ và đồ uống (refreshments)."
+    },
+    {
+     "n": 168,
+     "q": "According to the notice, what will happen between March 15 and March 30?",
+     "opts": [
+      "Renovations will be completed.",
+      "A service-desk representative will be hired.",
+      "Terminal B will be closed.",
+      "A discount will be offered."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Thông báo viết \"we are offering Repose Lounge passes at half price between March 15 and March 30\", tức là có giảm giá."
+    }
+   ]
+  },
+  {
+   "range": "169-171",
+   "kind": "Article",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "Be Green Aware in Misford\nMarch 26--The village of Misford will celebrate its annual Green Awareness Week in April. This event is coordinated by the village's Green Earth Committee and is part of a long-term effort to keep Misford green and clean.\nThe activities will start on Sunday, April 1, with a cleanup of the Misford Stream trails. Two teams of volunteers will work on either side of the stream to pick up any rubbish and clear the paths of fallen branches.\nOn Monday, residents are encouraged to walk along the trails and take photographs. The Green Earth Committee is accepting digital images and will select the ten best to post to the village Web site.\nOn Tuesday and Wednesday, residents who come to the village hall can pick up cloth bags to replace single-use plastic shopping bags, the sale of which will be banned in our county starting next month.\nOn Thursday, the Misford Library will host a panel on ways to conserve energy and reduce and recycle waste. These are fundamental goals of the village and its Green Earth Committee. Children are welcome to attend with an adult.\nFinally, on Saturday, 500 tree saplings will be offered to residents free of charge. The trees are native to the region and can be planted in private gardens or in some public areas."
+    }
+   ],
+   "qs": [
+    {
+     "n": 169,
+     "q": "What will be posted to Misford's Web site?",
+     "opts": [
+      "An event registration page",
+      "Maps of Misford's hiking trails",
+      "Photographs of a specified area",
+      "A new-resident welcome packet"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Ủy ban sẽ \"select the ten best to post to the village Web site\" trong số ảnh chụp dọc các lối đi (trails), tức là ảnh của một khu vực nhất định."
+    },
+    {
+     "n": 170,
+     "q": "What is one goal of the Green Earth Committee?",
+     "opts": [
+      "To supervise children",
+      "To eliminate regulations",
+      "To encourage waste reduction",
+      "To advise village council members"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Bài nói \"conserve energy and reduce and recycle waste. These are fundamental goals of the village and its Green Earth Committee\"."
+    },
+    {
+     "n": 171,
+     "q": "What is NOT mentioned as a planned activity during Green Awareness Week?",
+     "opts": [
+      "Planting native trees",
+      "Riding bicycles on a trail",
+      "Participating in a cleanup effort",
+      "Distributing cloth bags"
+     ],
+     "ans": "B",
+     "type": "NOT",
+     "exp": "Có trồng cây bản địa (tree saplings), dọn dẹp lối đi, phát túi vải; không có hoạt động đạp xe. Cư dân chỉ được khuyến khích \"walk along the trails\"."
+    }
+   ]
+  },
+  {
+   "range": "172-175",
+   "kind": "Online chat",
+   "docs": [
+    {
+     "title": "Online chat discussion",
+     "text": "Catherine Radiss (9:12 A.M.): Good morning, Gina and Jay. Do you have a moment?\nGina Karp (9:13 A.M.): Sure.\nCatherine Radiss (9:14 A.M.): The department bulletin is going out tomorrow by e-mail. Do you have anything that you would like to add to it? We don't have a lot of news this month.\nGina Karp (9:15 A.M.): How soon do you need it?\nJay Nusaputra (9:16 A.M.): I do have something, Catherine. It's a quick reminder summarizing the process for requesting vacation time. Nothing else at the moment.\nCatherine Radiss (9:17 A.M.): I'll need anything you have by the end of the day today.\nGina Karp (9:18 A.M.): I'm afraid there's nothing I can get to you that quickly. I'm preparing for a full afternoon of interviews. I'll be sure to have a report on current projects ready for the next bulletin.\nJay Nusaputra (9:19 A.M.): I'll just need an hour or so to finish it up, as I have no client meetings this morning. I can send you the reminder before lunch."
+    }
+   ],
+   "qs": [
+    {
+     "n": 172,
+     "q": "What are the writers discussing?",
+     "opts": [
+      "An interview request",
+      "An office newsletter",
+      "A project evaluation",
+      "A vacation itinerary"
+     ],
+     "ans": "B",
+     "type": "main-idea",
+     "exp": "Họ bàn về \"The department bulletin is going out tomorrow by e-mail\" và nội dung để đưa vào, tức là bản tin nội bộ của văn phòng."
+    },
+    {
+     "n": 173,
+     "q": "At 9:16 A.M., what does Mr. Nusaputra most likely mean when he writes, \"I do have something\"?",
+     "opts": [
+      "He has received a colleague's reminder.",
+      "He must take time off from work.",
+      "He can make a contribution.",
+      "He has finished an assignment."
+     ],
+     "ans": "C",
+     "type": "intent",
+     "exp": "Đáp lại câu hỏi \"Do you have anything that you would like to add to it?\", \"I do have something\" nghĩa là anh có nội dung để đóng góp cho bản tin."
+    },
+    {
+     "n": 174,
+     "q": "When will Ms. Karp's report most likely be sent to the staff?",
+     "opts": [
+      "In an hour",
+      "In a day",
+      "In a week",
+      "In a month"
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Bà Karp không kịp nộp hôm nay và hứa báo cáo sẽ sẵn sàng cho \"the next bulletin\"; bản tin hiện tại là của \"this month\" nên bản tiếp theo khoảng một tháng sau."
+    },
+    {
+     "n": 175,
+     "q": "What will Mr. Nusaputra probably do next?",
+     "opts": [
+      "Take a lunch break",
+      "Meet with a client",
+      "Write to Ms. Karp",
+      "Finish drafting a reminder"
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Anh nói \"I'll just need an hour or so to finish it up\" và sẽ gửi \"the reminder before lunch\", nên việc tiếp theo là hoàn thành bản nhắc nhở."
+    }
+   ]
+  },
+  {
+   "range": "176-180",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: All Staff\nFrom: Liza Pacurar\nSubject: Special issue\nDate: November 12\nDear All,\nOnce again, I'd like to express my gratitude for the great efforts you have made to help us meet the publication deadline for our annual special issue of Best Design Insights magazine. What follows is a summary of the main points we discussed at today's meeting.\n- Karine Xu reported that advertisers have expressed heightened interest in the issue, so the deadline for submitting advertisements will be extended one week.\n- For this issue, we will use our alternate printing service, Sklarr Press, to meet our tight delivery deadline.\n- We've gotten approval to increase the budget so that Mark Janskee's team can work overtime to review the pages with special layout components, in particular multiple photographs arranged in a photomontage. Mark will then submit a custom design request to the printer.\n- The draft of the special issue is longer than we want. So, we reduced the page total by condensing the text of our interview with animation artist Bret Lusk.\nLiza Pacurar, Editor\nBest Design Publications"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Liza Pacurar\nFrom: Karine Xu\nSubject: RE: Special issue\nDate: November 14\nHi Liza,\nI'm happy with the plan to use Sklarr Press to print our magazine's special issue, just as we did last year. I'm confident they can meet our publication deadline. Our customization request will probably incur an extra fee, but any added expense should be offset by the expected boost in advertising revenue.\nNext on my agenda is to remind our subscribers that they have this extra issue to look forward to. I'll let them know via e-mail.\nKarine Xu, Marketing Coordinator\nBest Design Publications"
+    }
+   ],
+   "qs": [
+    {
+     "n": 176,
+     "q": "What is the purpose of the first e-mail?",
+     "opts": [
+      "To introduce a new staff member",
+      "To provide a summary of a meeting",
+      "To propose that a project be delayed",
+      "To request work samples from an artist"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "Thư viết \"What follows is a summary of the main points we discussed at today's meeting\", tức là tóm tắt cuộc họp."
+    },
+    {
+     "n": 177,
+     "q": "In the first e-mail, what is indicated about the magazine's special issue?",
+     "opts": [
+      "It will include an interview with an animator.",
+      "It will only be available online.",
+      "It will reprint articles from previous issues.",
+      "It will contain fewer advertisements than expected."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Thư nhắc \"our interview with animation artist Bret Lusk\" nên số đặc biệt có bài phỏng vấn một nghệ sĩ hoạt hình."
+    },
+    {
+     "n": 178,
+     "q": "In the second e-mail, what is mentioned about Sklarr Press?",
+     "opts": [
+      "It specializes in large orders.",
+      "It used to be owned by Ms. Xu.",
+      "It has printed issues of Best Design Insights in the past.",
+      "It is the oldest print service in the region."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Bà Xu viết \"use Sklarr Press to print our magazine's special issue, just as we did last year\", tức là họ đã in tạp chí trước đây."
+    },
+    {
+     "n": 179,
+     "q": "What most likely will add to the cost of printing this year's special issue?",
+     "opts": [
+      "A shortened deadline",
+      "An increase in advertisements",
+      "The large number of printed pages",
+      "The placement of photographs on pages"
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Thư 1 nói có \"custom design request to the printer\" cho các trang có nhiều ảnh ghép; thư 2 nói \"Our customization request will probably incur an extra fee\". Vậy chi phí tăng do cách bố trí ảnh."
+    },
+    {
+     "n": 180,
+     "q": "What will Ms. Xu probably do next?",
+     "opts": [
+      "Send subscribers a reminder",
+      "Reduce the length of some articles",
+      "Survey staff about preferences for the cover design",
+      "Meet with a team of graphic designers"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Bà Xu viết \"Next on my agenda is to remind our subscribers ... I'll let them know via e-mail\"."
+    }
+   ]
+  },
+  {
+   "range": "181-185",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: Shaan Iqbal\nFrom: Maggie Rosen\nDate: July 12\nSubject: Office celebration\nDear Shaan,\nAs you know, we have planned an office party in honor of Walter Weber for July 28. I was pleased to learn from my assistant that you will be attending, and I was wondering if you would be willing to say a few words about Walter during the event. He founded this firm 25 years ago and has always been an integral part of it. Since you work closely with him in the finance department, I thought you might be well positioned to talk about him as a mentor, worker, and leader. The party will begin at 6 P.M. The speeches will start at 7:30 P.M. and continue for about an hour. I am sure everyone, not just Walter, would love to hear from you! Please let me know as soon as possible.\nMany thanks,\nMaggie Rosen\nDirector of Human Resources\nWeber Richter Associates"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Maggie Rosen\nFrom: Shaan Iqbal\nDate: July 12\nSubject: Re: Office celebration\nDear Maggie,\nThanks for thinking of me! I have really been looking forward to Walter's party, and it would be a tremendous honor for me to speak about him. Walter actually interviewed me when I first applied for a job with the company fifteen years ago. His guidance over the years has been invaluable.\nPlease note that I have a meeting with the sales team scheduled for 5 P.M. that day, so I should arrive at the party just as the speeches begin. If you schedule me to deliver one of the later speeches, there should be no problem.\nSincerely,\nShaan Iqbal\nWeber Richter Associates"
+    }
+   ],
+   "qs": [
+    {
+     "n": 181,
+     "q": "Why did Ms. Rosen send an e-mail to Mr. Iqbal?",
+     "opts": [
+      "To invite him to a celebration",
+      "To ask for help organizing a party",
+      "To inform him about a colleague's accomplishments",
+      "To ask him to give a speech at an event"
+     ],
+     "ans": "D",
+     "type": "purpose",
+     "exp": "Bà Rosen hỏi \"if you would be willing to say a few words about Walter during the event\", tức là mời ông phát biểu. Ông đã biết về bữa tiệc nên không phải thư mời."
+    },
+    {
+     "n": 182,
+     "q": "What is indicated about Mr. Iqbal?",
+     "opts": [
+      "He regularly gives presentations.",
+      "He will reschedule a meeting with the sales team.",
+      "He has been with the company for 25 years.",
+      "He works in the finance department."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Thư 1 viết \"Since you work closely with him in the finance department\", cho biết ông Iqbal làm ở phòng tài chính."
+    },
+    {
+     "n": 183,
+     "q": "What is indicated about Mr. Weber?",
+     "opts": [
+      "He recently opened a new branch office.",
+      "He is planning to sell the company.",
+      "He was directly involved with Mr. Iqbal's hiring.",
+      "He will arrive late to the party on July 28."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Ông Iqbal viết \"Walter actually interviewed me when I first applied for a job\", tức là ông Weber trực tiếp tham gia tuyển dụng ông Iqbal."
+    },
+    {
+     "n": 184,
+     "q": "In the second e-mail, the word \"note\" in paragraph 2, line 1, is closest in meaning to",
+     "opts": [
+      "spread out",
+      "be aware",
+      "show",
+      "mention"
+     ],
+     "ans": "B",
+     "type": "vocab",
+     "exp": "\"Please note that I have a meeting...\" nghĩa là xin hãy biết/lưu ý rằng, nên \"be aware\" gần nghĩa nhất."
+    },
+    {
+     "n": 185,
+     "q": "At approximately what time does Mr. Iqbal plan to arrive at the party?",
+     "opts": [
+      "5:00 P.M.",
+      "6:00 P.M.",
+      "7:30 P.M.",
+      "8:30 P.M."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Ông có họp lúc 5 P.M. và nói \"I should arrive at the party just as the speeches begin\"; theo thư 1, phần phát biểu bắt đầu \"7:30 P.M.\"."
+    }
+   ]
+  },
+  {
+   "range": "186-190",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "Announcement",
+     "text": "Alamito Botanical Society\nSubmit your home garden to be one of several stops on this year's Gorgeous Gardens Tour, scheduled for July 3!\nThis year's tour theme is Winged Paradise, with a focus on flowering plants favored by regional birds and butterflies, including the lesser goldfinch and the ringlet butterfly. All proceeds from ticket sales for this year's tour will go toward replanting the cottonwood forest in Presidio County Park.\nHosting a tour garden is free for members of the Alamito Botanical Society. Simply complete the form at www.alamitobotanicalsociety.org/gorgeousgardens and submit it with digital photos of your garden by May 20. Gardens selected to participate in the tour must be within Presidio County and include only plants native to the region. If you have questions regarding participating as a tour stop, please send an e-mail to info@alamitobotanicalsociety.org."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: info@alamitobotanicalsociety.org\nFrom: rebeccaolton@mailhost.com\nDate: May 1\nSubject: Question about garden tour\nHello,\nI became a member of the Alamito Botanical Society last year shortly after moving to Presidio County. The society's Web site, resources, and educational lectures have been helpful regarding my ambitious project: to cover five acres of my land with various native plants that will attract birds and other animals. About one and a half acres of soil have been cultivated so far.\nIt would be a privilege to show my work to the public and to meet more people who value gardens as we members of the society do. Thus, I am writing to ask if I may participate in the Gorgeous Gardens Tour. I must admit that beautiful lavender bushes that are not native to the area were already growing on the property before I purchased it. However, lavender is not on the invasive-species list, and I continue to let them grow because the butterflies, bees, and other wildlife love the blooms.\nThank you,\nRebecca Olton"
+    },
+    {
+     "title": "Web page",
+     "text": "https://www.alamitobotanicalsociety.org/education/lectures\nThe leaders and members of the Alamito Botanical Society cordially invite the public to attend its educational lectures, held at the horticultural department of Marfa Community College. All lectures occur on the third Wednesday of the month at 7:00 P.M. Advance registration is not required.\nFebruary: Schedule Your Salad - Get tips for establishing a planting timetable and for selecting delicious vegetables to grow.\nMarch: Nourish the Neighbors - Understand how to use plants native to our region to create landscapes that are inviting to wildlife.\nApril: Pest Deterrence - Learn natural, pesticide-free techniques that can prevent harmful insects from eating your fruits and vegetables.\nMay: Pollen Transportation - No butterflies or bees visiting your garden? No worries. Humans can pollinate certain plants using simple techniques."
+    }
+   ],
+   "qs": [
+    {
+     "n": 186,
+     "q": "In the announcement, what is mentioned about the Gorgeous Gardens Tour?",
+     "opts": [
+      "Its focus will be on gardens that have a pond.",
+      "Profits from ticket sales will go toward planting trees.",
+      "One of the featured stops will be in a county park.",
+      "It will take place in May."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Thông báo viết \"All proceeds from ticket sales ... will go toward replanting the cottonwood forest in Presidio County Park\", tức là tiền bán vé dùng để trồng lại cây."
+    },
+    {
+     "n": 187,
+     "q": "What does Ms. Olton mention in her e-mail?",
+     "opts": [
+      "She would like to join the Alamito Botanical Society.",
+      "She plans to donate the land needed for a recreation area.",
+      "She wants to meet people who share her interest in plants.",
+      "She knows people who want to buy tickets for a tour."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Bà viết \"to meet more people who value gardens as we members of the society do\". Bà đã là thành viên từ năm ngoái."
+    },
+    {
+     "n": 188,
+     "q": "What most likely will prevent Ms. Olton's garden from being selected as a tour stop?",
+     "opts": [
+      "It includes a plant that comes from another region.",
+      "It does not meet the size requirement.",
+      "It features trees rather than flowers.",
+      "It is located outside the tour area."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Thông báo yêu cầu vườn \"include only plants native to the region\", còn bà Olton thừa nhận có \"lavender bushes that are not native to the area\", nên vườn có thể bị loại."
+    },
+    {
+     "n": 189,
+     "q": "On the Web page, what is suggested about the lectures?",
+     "opts": [
+      "They are for Alamito Botanical Society members only.",
+      "They require a printed invitation.",
+      "They take place every month.",
+      "They are given at various locations."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Trang web viết \"All lectures occur on the third Wednesday of the month\", nghĩa là diễn ra hằng tháng; còn \"invite the public\" và địa điểm cố định."
+    },
+    {
+     "n": 190,
+     "q": "What lecture is Ms. Olton most likely to be interested in?",
+     "opts": [
+      "Schedule Your Salad",
+      "Nourish the Neighbors",
+      "Pest Deterrence",
+      "Pollen Transportation"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Dự án của bà là trồng cây bản địa để thu hút chim và động vật; bài giảng \"Nourish the Neighbors\" nói về \"plants native to our region ... inviting to wildlife\"."
+    }
+   ]
+  },
+  {
+   "range": "191-195",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "Advertisement",
+     "text": "Opportunity for Landowners\nTerra Jaunts organizes nature hikes, farm stays, camping trips, athletic competitions, and other activities for company retreats. We are seeking farmers, ranchers, and other landowners who can help us expand our list of destinations. Terra Jaunts pays up to $300 per day to our partners for the daytime use of their property and provides all or most needed equipment.\nOur required criteria are as follows.\n1. The site is located within 100 kilometers of a medium to large city.\n2. The site is able to host a retreat one or two days per month.\n3. The site has adequate parking space for 50 cars or two buses.\n4. The site can accommodate up to 75 people."
+    },
+    {
+     "title": "E-mail 1",
+     "text": "To: Celia Newsom <cnewsom@pinkridgeranch.com>\nFrom: Oliver Jeong <ojeong@terrajaunts.com>\nDate: April 19\nSubject: Your application\nDear Ms. Newsom,\nThank you for applying to be a host. Even though you have less space for vehicles than we normally require, Pink Ridge Ranch might be suitable for our smaller events with fewer than 25 people. We appreciate your having created an illustrated list of all the native flowers and trees growing wild on your property; none of our other hosts offers anything like this. Your list of plants would be a real asset for groups engaged in activities involving the identification of species.\nI would like to arrange a site visit with my associate Peter Cumberland either this week or next. After 1 P.M. on a Thursday or Friday would work best for us, but we will try to accommodate your schedule if you prefer a morning or a different day.\nSincerely,\nOliver Jeong\nMontana Site Coordinator"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "From: Oliver Jeong <ojeong@terrajaunts.com>\nTo: Celia Newsom <cnewsom@pinkridgeranch.com>\nDate: May 1\nSubject: RE: Your application\nDear Mr. Jeong:\nThank you for touring my ranch on Thursday. I am glad you were able to follow my complicated written directions for driving to and from the ranch after your GPS app stopped working. It was wonderful to meet you both and have a chance to show you around.\nI received your follow-up voicemail yesterday. After further consideration, I have decided not to pursue this opportunity after all. The hiking paths on my property are quite overgrown, as your partner pointed out. Unfortunately, I do not have the time or staff to ensure that everything is properly groomed throughout the year. If this situation changes, I will reapply.\nKind regards,\nCelia Newsom, Owner, Pink Ridge Ranch"
+    }
+   ],
+   "qs": [
+    {
+     "n": 191,
+     "q": "What does the advertisement mention about Terra Jaunts?",
+     "opts": [
+      "It employs 75 people.",
+      "It arranges team-building trips for corporate clients.",
+      "It hosts monthly retreats for its staff.",
+      "It has a service contract with two bus companies."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Quảng cáo nói Terra Jaunts tổ chức các hoạt động \"for company retreats\", tức là chuyến đi cho khách hàng doanh nghiệp."
+    },
+    {
+     "n": 192,
+     "q": "What can be concluded about Pink Ridge Ranch?",
+     "opts": [
+      "It has a reliable wireless network.",
+      "It has several large greenhouses.",
+      "It earned $300 for hosting a group of hikers.",
+      "It is located within 100 kilometers of an urban area."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Bà Newsom đã nộp đơn và ông Jeong cho rằng trại có thể phù hợp, chỉ thiếu chỗ đậu xe; vậy trại đáp ứng tiêu chí \"within 100 kilometers of a medium to large city\"."
+    },
+    {
+     "n": 193,
+     "q": "According to Mr. Jeong, what distinguishes Ms. Newsom from other property owners?",
+     "opts": [
+      "The information that she provides about plants",
+      "The variety of flowers she is able to grow",
+      "Her flexible schedule",
+      "Her interest in art"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Ông Jeong viết bà đã làm \"an illustrated list of all the native flowers and trees ... none of our other hosts offers anything like this\"."
+    },
+    {
+     "n": 194,
+     "q": "What is suggested about Pink Ridge Ranch?",
+     "opts": [
+      "It requires an access code to enter.",
+      "It recently changed ownership.",
+      "It can be difficult to find.",
+      "It is a popular hiking destination."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Bà Newsom nhắc đến \"my complicated written directions\" và việc GPS của họ ngừng hoạt động, cho thấy trang trại khó tìm."
+    },
+    {
+     "n": 195,
+     "q": "What is most likely true about Mr. Cumberland?",
+     "opts": [
+      "He does not work on Fridays.",
+      "He expressed concern about a set of trails.",
+      "He owns an organic farm in Montana.",
+      "He left a voicemail for Ms. Newsom on April 22."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Ông Jeong đến thăm cùng \"my associate Peter Cumberland\"; bà Newsom viết \"The hiking paths ... are quite overgrown, as your partner pointed out\", nên ông Cumberland đã lo ngại về các lối đi bộ."
+    }
+   ]
+  },
+  {
+   "range": "196-200",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: Department Managers <managementteam@a-qualityelectronics.com>\nFrom: Eileen Wrenn <ewrenn@a-qualityelectronics.com>\nDate: October 7\nSubject: Upcoming visit with Kenji Tanaka\nAttachment: Draft schedule\nGood morning,\nMr. Harlington has asked me to let all department managers know that Kenji Tanaka, the chief operating officer of our Japanese subsidiary Kanazawa Electronics, will be visiting our corporate headquarters next week. Please let me know as soon as possible whether you will be able to attend the afternoon meeting and dinner on October 14 so I can make the appropriate arrangements.\nA draft schedule is attached to this e-mail. Mr. Tanaka will take the distinguished visitor slot, which Mr. Harlington created last quarter in an effort to reinvigorate our corporate culture.\nDepartmental reports will begin promptly at 3:00 P.M., following the presentations by Mr. Harlington and Mr. Tanaka, respectively. Details will be announced soon regarding the information that department managers will present in their status reports.\nBest,\nEileen Wrenn, Executive Assistant"
+    },
+    {
+     "title": "Draft schedule",
+     "text": "DRAFT SCHEDULE\nA-Quality Electronics Quarterly Meeting\nMonday, October 14\n12:00-1:00 P.M. | All staff | Catered lunch\n1:00-2:00 P.M. | President | Discussion of company goals and performance objectives; status of joint projects\n2:00-3:00 P.M. | Distinguished visitor | Update on Kanazawa Electronics: operational successes and challenges faced by the subsidiary in the third quarter\n3:00-5:00 P.M. | Department managers | Departmental reports: agenda to be determined\n6:00-9:00 P.M. | All staff | Dinner at Mapleton Grill, downtown Mapleton"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Eileen Wrenn <ewrenn@a-qualityelectronics.com>\nFrom: Deborah Powell <dpowell@a-qualityelectronics.com>\nDate: October 7\nSubject: Re: Upcoming visit with Kenji Tanaka\nHi Eileen,\nI'm confirming my availability for the meeting with Kenji Tanaka. I plan to update the executives on the marketing team's activities for the third quarter.\nQuestion: do you think Mr. Tanaka might like to go to a baseball game after dinner? He enjoyed seeing the Mapleton Ospreys play after he attended the second quarter meeting in July.\nThe only problem is that all games in October begin at 8:00 P.M., so we would need to begin dinner at around 5:00 P.M. That would give us enough time to get to the stadium before the game starts. I know this is a lot to ask for, but I think it is worth considering, knowing how much our distinguished visitor enjoyed the Ospreys game and how important he is to the company.\nLet me know what you think so I can secure tickets before his visit. Thanks!\nDeborah Powell"
+    }
+   ],
+   "qs": [
+    {
+     "n": 196,
+     "q": "Who most likely is Mr. Harlington?",
+     "opts": [
+      "The founder of Kanazawa Electronics",
+      "The president of A-Quality Electronics",
+      "A department manager",
+      "An executive assistant"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Lịch trình ghi khung 1:00-2:00 P.M. của \"President\" và thư nói bài trình bày của ông Harlington đứng trước ông Tanaka; ông cũng tạo ra khung \"distinguished visitor\", nên ông là chủ tịch công ty."
+    },
+    {
+     "n": 197,
+     "q": "According to the first e-mail, what should managers do as soon as possible?",
+     "opts": [
+      "Provide feedback on a schedule",
+      "Prepare presentations for a meeting",
+      "Save a date for lunch",
+      "Indicate their availability for a meeting"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Thư viết \"Please let me know as soon as possible whether you will be able to attend the afternoon meeting and dinner on October 14\"."
+    },
+    {
+     "n": 198,
+     "q": "According to the schedule, what happened in the third quarter?",
+     "opts": [
+      "New projects were profitable.",
+      "Corporate objectives changed.",
+      "A subsidiary faced some difficulties.",
+      "New operational staff were hired."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Lịch ghi \"operational successes and challenges faced by the subsidiary in the third quarter\", tức là công ty con gặp một số khó khăn."
+    },
+    {
+     "n": 199,
+     "q": "What will Ms. Powell most likely do on October 14?",
+     "opts": [
+      "She will join other managers in delivering reports.",
+      "She will discuss the marketing department's goals.",
+      "She will purchase some baseball tickets.",
+      "She will take Mr. Tanaka out to lunch."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Bà Powell là quản lý, xác nhận tham dự và \"update the executives on the marketing team's activities\"; lịch ghi 3:00-5:00 P.M. là báo cáo của các trưởng phòng."
+    },
+    {
+     "n": 200,
+     "q": "What does Ms. Powell request?",
+     "opts": [
+      "Moving a meeting date",
+      "Asking Mr. Tanaka to speak last",
+      "Rescheduling a meal",
+      "Arranging transportation to a stadium"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Bà đề nghị \"we would need to begin dinner at around 5:00 P.M.\" thay vì 6:00, tức là đổi giờ bữa tối để kịp trận bóng."
+    }
+   ]
+  }
+ ]
+}

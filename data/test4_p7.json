@@ -1,0 +1,915 @@
+{
+ "test": 4,
+ "part7": [
+  {
+   "range": "147-148",
+   "kind": "Advertisement",
+   "docs": [
+    {
+     "title": "Job posting",
+     "text": "Help Wanted\nZestful Cuisine is looking for a server to join our restaurant's team! We specialize in French and Spanish food.\nThis is a full-time or part-time position. Days and nights are available.\nCandidate must have a positive attitude, excellent customer service skills, and the ability to multitask in a fast-paced environment.\nZestful Cuisine offers competitive pay rates based on job experience. All servers receive one meal during each shift. We provide a career path with promotion and increased pay.\nApplications are available on our Web site, www.zestfulcuisine.com."
+    }
+   ],
+   "qs": [
+    {
+     "n": 147,
+     "q": "What is suggested about Zestful Cuisine?",
+     "opts": [
+      "It offers shift flexibility to employees.",
+      "It pays all employees the same base salary.",
+      "It offers promotions after six months.",
+      "It requires staff to attend a training session."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Bài nói vị trí \"full-time or part-time\" và \"Days and nights are available\", tức là nhà hàng linh hoạt về ca làm. Lương dựa trên kinh nghiệm nên B sai."
+    },
+    {
+     "n": 148,
+     "q": "According to the job posting, what is an essential quality for a candidate?",
+     "opts": [
+      "Knowledge of food safety regulations",
+      "Fluency in several languages",
+      "Previous experience at a restaurant",
+      "Ability to communicate with customers"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Ứng viên \"must have ... excellent customer service skills\", tương ứng với khả năng giao tiếp với khách hàng."
+    }
+   ]
+  },
+  {
+   "range": "149-151",
+   "kind": "Article",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "WINNIPEG (10 May)—Manitoba-based satellite manufacturer Alita Technology has been awarded a $9 million grant to develop an airborne sensing instrument to be used in the collection of climate data. The device will be engineered to calculate the density and depth of snowpack throughout Canada.\nAlita Technology is collaborating with the Microwave Engineering Lab at the University of Southam on the initiative.\nDr. Hugh Jaris, director of the lab's Remote Sensing Unit, will lead the effort to test one or more prototypes by collecting and analysing data next winter.\nSnowpack data is used to measure year-to-year snow trends and fluctuations as well as to help determine how much water from snowmelt will be available in key areas of the country."
+    }
+   ],
+   "qs": [
+    {
+     "n": 149,
+     "q": "According to the article, who is responsible for engineering the device?",
+     "opts": [
+      "Dr. Jaris",
+      "Alita Technology",
+      "The University of Southam's Microwave Engineering Lab",
+      "The government of Winnipeg"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"Alita Technology has been awarded a $9 million grant to develop...\" và thiết bị \"will be engineered\" bởi công ty này; phòng lab chỉ hợp tác."
+    },
+    {
+     "n": 150,
+     "q": "The word \"initiative\" in paragraph 2, line 3, is closest in meaning to",
+     "opts": [
+      "motivation",
+      "technique",
+      "advantage",
+      "project"
+     ],
+     "ans": "D",
+     "type": "vocab",
+     "exp": "\"collaborating ... on the initiative\" nghĩa là hợp tác trong một dự án."
+    },
+    {
+     "n": 151,
+     "q": "What is indicated about Dr. Jaris?",
+     "opts": [
+      "He is employed by a university laboratory.",
+      "He has published a book on device design and development.",
+      "He assembles prototypes of sensing instruments.",
+      "He works as an engineer at Alita Technology."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "\"Dr. Hugh Jaris, director of the lab's Remote Sensing Unit\" và lab thuộc University of Southam, nên ông làm việc tại phòng thí nghiệm của trường đại học."
+    }
+   ]
+  },
+  {
+   "range": "152-153",
+   "kind": "Receipt",
+   "docs": [
+    {
+     "title": "Receipt",
+     "text": "StubMaster - Your Ticket Source for Concerts, Sports, and Theater\nHello, Mr. Sato,\nThanks for your purchase! Your mobile ticket is ready and available in the Stub Master account you created online. All Stub Master tickets contain a unique barcode and to access your ticket so that it can be scanned electronically for entry to the event.\nConfirmation #: | 9035768\nDate: | Saturday, June 25\nTime: | 7 P.M.\nEvent: | Monterrey Medallions at Mayville Dodgers\nVenue: | Alonso Reyes Stadium\nOrder: | 1 ticket; bleachers - uncovered; regular season baseball\nTotal: | $25 (price includes a $3 building fee)\nNotes: | Participate in the burger and hot dog buffet for $15 on-site.\nFor corporate ticket purchases, contact service@stubmaster.com."
+    }
+   ],
+   "qs": [
+    {
+     "n": 152,
+     "q": "What is mentioned about StubMaster tickets?",
+     "opts": [
+      "They are mailed to customers.",
+      "They include parking fees in the price.",
+      "They are discounted for corporate purchases.",
+      "They are saved electronically."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"Your mobile ticket is ready and available in the Stub Master account ... scanned electronically\" nên vé được lưu dạng điện tử."
+    },
+    {
+     "n": 153,
+     "q": "What is true about the event Mr. Sato will attend?",
+     "opts": [
+      "It will take place on June 7.",
+      "It is a baseball game.",
+      "It will take place indoors.",
+      "It includes a free buffet."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Mục Order ghi \"regular season baseball\"; ngày là June 25, chỗ ngồi \"uncovered\", buffet tốn $15."
+    }
+   ]
+  },
+  {
+   "range": "154-156",
+   "kind": "Press release",
+   "docs": [
+    {
+     "title": "Press release",
+     "text": "FOR IMMEDIATE RELEASE\nContact: Nadia Khumalo, nadia_khumalo@gulfbrookcreations.co.za\nCAPE TOWN (20 August)—Gulfbrook Creations today announced the appointment of Ms. Candace Masondo as the company's chief design officer (CDO), effective 1 September. [1] Most recently, Ms. Masondo headed the materials development division at Deavora Dynamix, based in Durban. [2] She was the driving force behind that company's mission to develop accessibility products to enhance independent living in South Africa's domestic market.\nMr. Jonathan Ngobeni, Gulfbrook's president, acknowledges Ms. Masondo's skills and resourcefulness. \"In her three-decades-long design career, Ms. Masondo has designed numerous products that reflect inclusiveness and self-sufficiency. Throughout those years, she has emphasized and demonstrated the importance of collaboration between engineers, designers, and consumers. She has won several prestigious awards for her work. Her achievements demonstrate her commitment to colleagues and product users. We are excited that she will be joining our team.\" [3]\n\"It is a tremendous honour and privilege to be appointed Gulfbrook's CDO,\" Ms. Masondo said. \"I will do my best to advance the company's mission and strengthen its industry presence.\" [4]\nGulfbrook Creations is headquartered in Johannesburg. For 45 years, the company has been manufacturing equipment that facilitates independent living, including ergonomic furniture, audio- and visual-enhancement devices, and motorized mobility aids. Its products are marketed mainly in Africa."
+    }
+   ],
+   "qs": [
+    {
+     "n": 154,
+     "q": "What is mentioned about Ms. Masondo?",
+     "opts": [
+      "She received some awards in August.",
+      "She regularly meets with consumers.",
+      "She frequently travels abroad for business.",
+      "She has been a product designer for 30 years."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"In her three-decades-long design career, Ms. Masondo has designed numerous products\" nghĩa là bà làm thiết kế sản phẩm 30 năm."
+    },
+    {
+     "n": 155,
+     "q": "What do Gulfbrook Creations and Deavora Dynamix have in common?",
+     "opts": [
+      "Their export markets",
+      "Their types of products",
+      "Their years of operation",
+      "Their headquarters location"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Deavora phát triển \"accessibility products to enhance independent living\", còn Gulfbrook sản xuất \"equipment that facilitates independent living\"; hai công ty có loại sản phẩm tương tự."
+    },
+    {
+     "n": 156,
+     "q": "\"She served in that capacity for ten years, having joined Deavora Dynamix two years after it began operations.\" In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "B",
+     "type": "insert",
+     "exp": "Câu này nói về thời gian bà giữ chức vụ ở Deavora, nên đặt ngay sau câu \"headed the materials development division at Deavora Dynamix\" (\"that capacity\" = headed the division), tức vị trí [2]."
+    }
+   ]
+  },
+  {
+   "range": "157-158",
+   "kind": "Text-message chain",
+   "docs": [
+    {
+     "title": "Text-message chain",
+     "text": "Priya Gao (7:52 A.M.): Hi, Luis. Are you working in the office today?\nLuis Fuentes (7:53 A.M.): I'm leaving the house now.\nPriya Gao (7:54 A.M.): Perfect! I'm wondering if you can do me a big favor.\nLuis Fuentes (7:55 A.M.): Absolutely! What do you need?\nPriya Gao (7:56 A.M.): I'm working from home today and have a call with the regional managers at 9 A.M. But the notes I need for the call are on my desk. They're in a red folder next to my computer. I was hoping you could scan them and e-mail them to me since you usually get to the office early.\nLuis Fuentes (7:58 A.M.): I should be there by 8:30. I'll do it first thing.\nPriya Gao (7:59 A.M.): Thank you so much! I'll buy you lunch next time we're in the office together."
+    }
+   ],
+   "qs": [
+    {
+     "n": 157,
+     "q": "At 7:53 A.M., what does Mr. Fuentes imply when he writes, \"I'm leaving the house now\"?",
+     "opts": [
+      "He is late for work.",
+      "He will be home in time for lunch.",
+      "He is on his way to the office.",
+      "He already scanned a document."
+     ],
+     "ans": "C",
+     "type": "intent",
+     "exp": "Đáp lại câu hỏi \"Are you working in the office today?\", anh nói đang rời nhà, ngụ ý đang trên đường đến văn phòng (\"I should be there by 8:30\")."
+    },
+    {
+     "n": 158,
+     "q": "What problem does Ms. Gao have?",
+     "opts": [
+      "She mislabeled a folder.",
+      "She left important information in her office.",
+      "She needs help fixing her computer.",
+      "She forgot the number for a conference call."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"the notes I need for the call are on my desk\" trong khi cô làm việc ở nhà, tức là cô để lại ghi chú quan trọng ở văn phòng."
+    }
+   ]
+  },
+  {
+   "range": "159-161",
+   "kind": "Web page",
+   "docs": [
+    {
+     "title": "Web page",
+     "text": "https://www.morrisville.gov.za/cityplanning/buildingpermits\nRequesting a Building Permit\nA city-issued building permit may be required before initiating construction work within Morrisville city limits. No city permit is required for work on a building's interior systems, such as plumbing, electrical, or heating and cooling. A permit will be needed for adding to or expanding the size of a building, for changing the exterior appearance of a building, or for any brand-new construction project.\nBelow are the steps for obtaining a permit and for ensuring full compliance with city policies.\n1. Check that the building is appropriately registered. See the Registration and Land Use page for more information.\n2. Submit an application for a building permit. Please contact Ronald Abioye at the City Planning Office if you need assistance completing this application.\n3. You will receive a letter, and if your application is approved, your official building permit will be enclosed. Work may commence once the permit is received and then posted in an easily visible location at the main entrance of the construction site."
+    }
+   ],
+   "qs": [
+    {
+     "n": 159,
+     "q": "What type of project would require a permit?",
+     "opts": [
+      "Improving a building's plumbing system",
+      "Installing an air-conditioning system",
+      "Upgrading the wiring in a residence",
+      "Enlarging an office building"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Cần giấy phép khi \"adding to or expanding the size of a building\"; hệ thống nội thất (ống nước, điện, điều hòa) thì không cần."
+    },
+    {
+     "n": 160,
+     "q": "According to the Web page, why should someone contact Mr. Abioye?",
+     "opts": [
+      "To make changes to a plan",
+      "To schedule building maintenance",
+      "To receive help when filling out a form",
+      "To check on the status of an application"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"contact Ronald Abioye ... if you need assistance completing this application\"."
+    },
+    {
+     "n": 161,
+     "q": "What is indicated on the Web page as a step in the preconstruction process?",
+     "opts": [
+      "A document is displayed.",
+      "The worksite is inspected.",
+      "A plan is signed by an engineer.",
+      "The building owner receives an e-mail."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Bước 3: giấy phép phải được \"posted in an easily visible location\" tại lối vào công trường trước khi khởi công, tức là một tài liệu được dán/trưng bày."
+    }
+   ]
+  },
+  {
+   "range": "162-163",
+   "kind": "Schedule",
+   "docs": [
+    {
+     "title": "Schedule",
+     "text": "Millsberg Summer Festival\nMillsberg's annual Summer Festival returns this June for its sixtieth year!\nOpening Parade | June 20, 10:00 A.M.\nThis is the Summer Festival's oldest and best-known event. The parade marks the official start of the festival and features elaborate floats and marching bands.\nChildren's Fun Fair | June 20-26, noon-8:00 P.M.\nCarnival rides and entertainment at Millsberg Park\nOutdoor Concert Series | June 2026, 7:00 P.M.\nLive music, including folk, jazz, and classical, at Greenrow Park\nWood-fired pizza and other snacks will be available for purchase.\nOpen-Air Art Studio | June 26, 3:00 P.M.-9:00 P.M.\nOn the final day of the festival, local painters, photographers, and potters welcome the public to view their works at the park in front of the Riverside Art Complex."
+    }
+   ],
+   "qs": [
+    {
+     "n": 162,
+     "q": "What is indicated about the festival?",
+     "opts": [
+      "It takes place several times a year.",
+      "It has activities for all ages.",
+      "Its events are held indoors.",
+      "Its events are held at a single location."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Lễ hội có diễu hành, hội chợ thiếu nhi, hòa nhạc và triển lãm nghệ thuật, phù hợp mọi lứa tuổi; các sự kiện ở ngoài trời và nhiều địa điểm, diễn ra hằng năm."
+    },
+    {
+     "n": 163,
+     "q": "At what event can visitors purchase food?",
+     "opts": [
+      "Opening Parade",
+      "Children's Fun Fair",
+      "Outdoor Concert Series",
+      "Open-Air Art Studio"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"Wood-fired pizza and other snacks will be available for purchase\" nằm trong mục Outdoor Concert Series."
+    }
+   ]
+  },
+  {
+   "range": "164-167",
+   "kind": "Advertisement",
+   "docs": [
+    {
+     "title": "Information",
+     "text": "Watch the game you love for the price that's right!\nStream exciting, insightful content from the Total Basketball Channel (TBC) on your smartphone, tablet, or smart TV by subscribing to a TBC Plan! Download the TBC app or visit www.totalbasketballchannel.com to sign up for one of the following subscription options.\nTBC Platinum Plan: All live games, commercial-free\n- Stream all games and commentary\n- Watch on up to three devices\n- Includes nationally televised games\n- $29/month or $149/year\nTBC Gold Plan: Most live games, commercial-free\n- Stream games for any team\n- Watch on up to three devices\n- Excludes nationally televised games\n- $19/month or $99/year\nTBC Silver Plan: Most live games played by a team of your choice\n- Stream games played by your favorite TBC team\n- Watch on up to two devices\n- Includes commercials\n- Excludes nationally televised games\n- $9/month or $49/year\nTBC Copper Plan: TBC game highlights\n- Weekly replays of game highlights\n- Watch or download commentary shows\n- Includes commercials\n- Watch on one device\n- $5/month or $29/year"
+    }
+   ],
+   "qs": [
+    {
+     "n": 164,
+     "q": "Where would the information most likely be found?",
+     "opts": [
+      "In a journal for sports psychologists",
+      "In a manual of basketball rules",
+      "In a sports magazine",
+      "In a basketball player's biography"
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Đây là quảng cáo các gói xem trực tuyến bóng rổ, phù hợp với một tạp chí thể thao."
+    },
+    {
+     "n": 165,
+     "q": "What is unique about the TBC Platinum Plan?",
+     "opts": [
+      "It has no advertisements.",
+      "It does not have a monthly payment option.",
+      "It allows streaming on up to three devices.",
+      "It includes nationally televised games."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Chỉ Platinum có \"Includes nationally televised games\"; Gold và Silver đều \"Excludes\", còn không quảng cáo và ba thiết bị cũng áp dụng cho Gold."
+    },
+    {
+     "n": 166,
+     "q": "What plan is designed for a subscriber who is only interested in a single team?",
+     "opts": [
+      "The TBC Platinum Plan",
+      "The TBC Gold Plan",
+      "The TBC Silver Plan",
+      "The TBC Copper Plan"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Silver Plan: \"Most live games played by a team of your choice\"."
+    },
+    {
+     "n": 167,
+     "q": "How much is the TBC Gold Plan?",
+     "opts": [
+      "$9 per month",
+      "$19 per month",
+      "$29 per year",
+      "$49 per year"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Gold Plan có giá \"$19/month or $99/year\"."
+    }
+   ]
+  },
+  {
+   "range": "168-171",
+   "kind": "Blog post",
+   "docs": [
+    {
+     "title": "Blog post",
+     "text": "Regina's Art World Blog\nAs regular readers of my blog know, over the past few weeks, I have concentrated on the revitalization of the Brentler Heights waterfront district by developer and former architect David Greeley. [1] By far, the most impressive result of this program is the renovation of a former industrial building on Paxton Street. The building's first floor now houses a popular coffee shop and bookstore, and its beautifully landscaped gardens include creative metal sculptures. [2] I am pleased to report that the second floor will be occupied by the Brentler Heights Gallery.\nThe gallery will be run by Francine Skandar, a Brentler Heights artist I met years ago at a jewelry-making workshop. I always admired her work, and I obtained many of her creations to sell at my shop. I was delighted to learn that she will be managing this high-profile gallery. On a media tour, Ms. Skandar highlighted how Mr. Greeley retained nearly all of the Paxton Street building's original features to give it a vintage character. [3] This makes it an ideal backdrop for all types of art.\nThe gallery's inaugural exhibit will showcase Ms. Skandar's work. [4] The grand opening will occur on June 8 and 9 from 2:00 P.M. to 7:00 P.M. For more information, visit www.brentlerheightsgallery.org.\nRegina Nguyen, May 2"
+    }
+   ],
+   "qs": [
+    {
+     "n": 168,
+     "q": "What topic is reported on in the blog post?",
+     "opts": [
+      "The transformation of a city district",
+      "The new publication released by a local architect",
+      "An art class given at the Brentler Heights Gallery",
+      "A grant given to Brentler Heights artists"
+     ],
+     "ans": "A",
+     "type": "main-idea",
+     "exp": "Bài viết tập trung vào \"the revitalization of the Brentler Heights waterfront district\"."
+    },
+    {
+     "n": 169,
+     "q": "What is indicated about Ms. Skandar?",
+     "opts": [
+      "She teaches jewelry-making classes at a university.",
+      "She was a supplier for Ms. Nguyen's business.",
+      "She has lived in Brentler Heights for most of her life.",
+      "She creates large metal sculptures for gardens."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Regina viết \"I obtained many of her creations to sell at my shop\", nên Skandar từng là nhà cung cấp cho cửa hàng của Regina Nguyen."
+    },
+    {
+     "n": 170,
+     "q": "What is true about the Brentler Heights Gallery?",
+     "opts": [
+      "It opened five years ago in another location.",
+      "It is located in an older, refurbished space.",
+      "It occupies two floors of a building.",
+      "It will be managed by Mr. Greeley."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Phòng tranh nằm trong tòa nhà công nghiệp cũ được cải tạo, giữ \"original features to give it a vintage character\"; nó ở tầng hai và do Skandar quản lý."
+    },
+    {
+     "n": 171,
+     "q": "\"In the future, Ms. Skandar plans to feature collections from other local artists.\" In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "D",
+     "type": "insert",
+     "exp": "Câu này tiếp nối \"inaugural exhibit will showcase Ms. Skandar's work\" với ý \"In the future\" (sau triển lãm đầu tiên), nên đặt ở [4]."
+    }
+   ]
+  },
+  {
+   "range": "172-175",
+   "kind": "Online chat",
+   "docs": [
+    {
+     "title": "Online chat discussion",
+     "text": "Liz Yuen (8:58 A.M.): Hi, all. Thank you for your prompt feedback on the Web site content I sent out in the group e-mail. Everyone agrees that the photos and the accompanying content do not seem to market the calendars strongly enough.\nHelen Black (8:59 A.M.): Right. But, to confirm that we're looking at the same material—there are several photos showing our desktop calendar each with the caption \"The promise of a new year with a calendar from Stenmex Stationery.\"\nLiz Yuen (9:01 A.M.): That's correct. But the main problem is that the photos and the content that accompanies them need to be more engaging and interactive.\nJeff Spina (9:02 A.M.): I agree. What if we ask customers to send us their written comments on how they use our calendars to help them organize their home offices? They could also send us a picture of their home office with our calendar in the image.\nHelen Black (9:04 A.M.): I'd be happy to share a photo of my own setup—from one of the days that I'm working from home. And I could write an explanation of how using the calendar helps me keep track of things. We could use that as an example for customers to follow.\nLiz Yuen (9:05 A.M.): Great idea. And what about the problems with the functionality of the Web site?\nJeff Spina (9:06 A.M.): That would be great, Helen.\nHelen Black (9:07 A.M.): I saw those.\nJeff Spina (9:08 A.M.): I'll speak with Ryeo Jee about that. Her team should be able to get the pop-up window and social media links working again soon.\nLiz Yuen (9:09 A.M.): Thanks, Jeff. Once the site is functional and we have our content finalized, her team can update the homepage with what we have decided."
+    }
+   ],
+   "qs": [
+    {
+     "n": 172,
+     "q": "What are the chat participants discussing?",
+     "opts": [
+      "Changes to a Web site",
+      "Feedback from customers",
+      "How to order new stationery",
+      "What marketing firm to select"
+     ],
+     "ans": "A",
+     "type": "main-idea",
+     "exp": "Họ bàn về nội dung ảnh/chú thích và các lỗi chức năng của website cùng việc cập nhật trang chủ."
+    },
+    {
+     "n": 173,
+     "q": "What is indicated about Ms. Black?",
+     "opts": [
+      "She is a freelance photographer.",
+      "She sometimes works from home.",
+      "She designed a popular office calendar.",
+      "She bought new office furniture recently."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Black nói \"from one of the days that I'm working from home\", nghĩa là đôi khi cô làm việc tại nhà."
+    },
+    {
+     "n": 174,
+     "q": "At 9:07 A.M., what does Ms. Black imply when she writes, \"I saw those\"?",
+     "opts": [
+      "She has selected some photographs.",
+      "She accepted Ms. Yuen's meeting request.",
+      "She received several e-mails from Mr. Spina.",
+      "She knows that a Web site is not working correctly."
+     ],
+     "ans": "D",
+     "type": "intent",
+     "exp": "Đáp lại câu hỏi của Yuen về \"the problems with the functionality of the Web site\", \"those\" là các lỗi website; Black đã biết chúng."
+    },
+    {
+     "n": 175,
+     "q": "What does Ms. Yuen thank Mr. Spina for?",
+     "opts": [
+      "Offering to contact a colleague",
+      "Finalizing an employee contract",
+      "Reviewing Ms. Jee's performance",
+      "Taking photographs of a workspace"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Spina nói \"I'll speak with Ryeo Jee about that\", rồi Yuen cảm ơn \"Thanks, Jeff\"; tức là cảm ơn việc anh đề nghị liên hệ đồng nghiệp."
+    }
+   ]
+  },
+  {
+   "range": "176-180",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "Hillside House Is Ready for Business\nAUCKLAND (2 April)—Hillside House, Auckland's newest and most spectacular event space, is now open. This unique venue is a secluded haven only minutes away from the city centre. Its glass walls give guests an enchanted view of green gardens and bright flowers, while multiple windows in the ceiling make the sky part of the interior decoration.\nHillside House is the perfect setting for weddings and other social gatherings, as well as corporate events. The kitchen is under the direction of Chef Bashu Malik, a two-time Franklin Heard Foundation winner. Chef Malik oversees Hillside House's menus, whether the event hosts choose eclectic small plates, a family-style dinner, or a buffet brunch.\n\"Choosing the right venue is the key to success,\" says Hillside House Managing Director Russell Isley. \"We offer everything—a beautiful setting, an experienced staff, and great food. Our events coordinator will work with you to make your wedding or corporate function an occasion to remember.\""
+    },
+    {
+     "title": "E-mail",
+     "text": "To: Hayley Colling <hcolling@kitchendesigns.co.nz>\nFrom: Reka Taimona <rtaimona@hillsidehouse.co.nz>\nDate: 10 May\nSubject: Information\nAttachment: Hillside House options\nDear Ms. Colling:\nThank you for reaching out to Hillside House about your upcoming product launch! Yes, 16 June is available; your Kitchen Designs corporate celebration is now on our schedule.\nIn preparation for the event, please note that we offer several unique branding opportunities. For example, we can display your company's logo in neon lights and hang up banners. Chef Malik and his staff can also work with you to include logos on food items or a cake. I am attaching information about the menu options and pricing. We have a state-of-the-art sound system and audiovisual equipment for speeches and presentations. If you would like entertainment for your event, I can also supply you with a list of bands and musicians.\nPlease let me know if you have any other questions. We at Hillside House look forward to hosting your event.\nSincerely,\nReka Taimona, Events Coordinator\nHillside House"
+    }
+   ],
+   "qs": [
+    {
+     "n": 176,
+     "q": "What is indicated in the article about Hillside House?",
+     "opts": [
+      "It is far from downtown Auckland.",
+      "It is located in a recently renovated building.",
+      "It features a view of the outdoors.",
+      "It will be purchased by Mr. Isley."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"Its glass walls give guests an enchanted view of green gardens and bright flowers\"."
+    },
+    {
+     "n": 177,
+     "q": "In the article, the word \"function\" in paragraph 3, line 7, is closest in meaning to",
+     "opts": [
+      "occupation",
+      "use",
+      "organization",
+      "gathering"
+     ],
+     "ans": "D",
+     "type": "vocab",
+     "exp": "\"wedding or corporate function\" là một sự kiện/buổi họp mặt, tức gathering."
+    },
+    {
+     "n": 178,
+     "q": "What is one purpose of the e-mail?",
+     "opts": [
+      "To offer a discount on a service",
+      "To request feedback on a menu",
+      "To provide a reminder about a deadline",
+      "To confirm a reservation for a party"
+     ],
+     "ans": "D",
+     "type": "purpose",
+     "exp": "\"16 June is available; your Kitchen Designs corporate celebration is now on our schedule\" xác nhận việc đặt địa điểm."
+    },
+    {
+     "n": 179,
+     "q": "What did Ms. Taimona send with the e-mail?",
+     "opts": [
+      "Images of decorations",
+      "A list of musicians",
+      "Details about food and costs",
+      "Designs for a corporate logo"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"I am attaching information about the menu options and pricing\"; danh sách nhạc công chỉ được đề nghị cung cấp nếu cần."
+    },
+    {
+     "n": 180,
+     "q": "What can be concluded about Ms. Colling's corporate event?",
+     "opts": [
+      "It will feature food prepared by an award-winning chef.",
+      "It will be attended by more than 100 people.",
+      "It will conclude with a presentation of awards to Kitchen Designs staff.",
+      "It will include music performed by a live band."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Bài báo: Chef Malik là \"two-time Franklin Heard Foundation winner\"; e-mail cho biết Chef Malik và nhóm của ông sẽ làm việc với khách cho sự kiện, nên thức ăn do đầu bếp đoạt giải chuẩn bị."
+    }
+   ]
+  },
+  {
+   "range": "181-185",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: Customer Service <customerservice@takembootcompany.com>\nFrom: Bella Meyers <b.meyers@leadmail.com>\nDate: 15 August\nSubject: Order 13783\nHello,\nI recently ordered a pair of your Western boots in style Erin, size 40, in the chocolate colour. The boots arrived yesterday, but unfortunately, their actual colour is different from the colour pictured on your Web site. I had been hoping to wear the boots to a special event next month, but they are much darker than expected and do not match my planned outfit.\nI would like to exchange the boots for another pair of the same style and size but in the terracotta colour. Please let me know how to proceed. I have purchased several pairs of boots from your company in the past and have always been pleased with their durability and comfort.\nBella Meyers"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Bella Meyers <b.meyers@leadmail.com>\nFrom: Customer Service <customerservice@takembootcompany.com>\nDate: 16 August\nSubject: RE: Order 13783\nDear Ms. Meyers,\nThank you for your e-mail. I am sorry you were disappointed with your order. We are happy to arrange an exchange as long as the boots you wish to return have not been worn.\nAt the moment, boots in the size, style, and colour you are requesting are out of stock. Because we are a small company, our inventory is not always fully available. Other than what you have purchased, we currently have the Erin boots of your size in the following colours: sand and forest. Since you are interested in a paler colour, I recommend sand. It is a warm shade and very versatile. Additionally, we have other styles available in your preferred colour, including Viola boots, our most popular style.\nPlease let me know if you would like to exchange your boots for any of the above options. If so, I can send you a postage-paid return label via e-mail for you to print at home.\nThank you for your business. If you have not signed up for our newsletter yet, I suggest you do. We offer discounts on discontinued styles.\nSincerely,\nBrendan Stephens, Customer Service Representative\nTakem Boot Company"
+    }
+   ],
+   "qs": [
+    {
+     "n": 181,
+     "q": "What problem is explained in the first e-mail?",
+     "opts": [
+      "An order was received later than expected.",
+      "A product's color on a Web site is inaccurate.",
+      "Some boots were not as comfortable as previous pairs were.",
+      "An item was accidentally ordered in the wrong size."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"their actual colour is different from the colour pictured on your Web site\"."
+    },
+    {
+     "n": 182,
+     "q": "What does Ms. Meyers indicate?",
+     "opts": [
+      "She has been a frequent customer of Takem Boot Company.",
+      "She still needs to buy an outfit for an event.",
+      "She had difficulty navigating a Web site.",
+      "She prefers dark-colored boots."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "\"I have purchased several pairs of boots from your company in the past\" cho thấy bà là khách hàng thường xuyên."
+    },
+    {
+     "n": 183,
+     "q": "What color is currently NOT available for boots in the Erin style?",
+     "opts": [
+      "Sand",
+      "Forest",
+      "Chocolate",
+      "Terracotta"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "E-mail 2: kiểu Erin cỡ của bà chỉ còn sand và forest, còn màu bà muốn đổi (terracotta) \"out of stock\"; chocolate là màu bà đã mua."
+    },
+    {
+     "n": 184,
+     "q": "What does the second e-mail suggest about Takem Boot Company?",
+     "opts": [
+      "It has stores in several locations.",
+      "It charges a shipping fee for returns.",
+      "It sells a lot of Viola boots.",
+      "It is the most popular boot company in the region."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "\"Viola boots, our most popular style\" cho thấy mẫu này bán chạy; công ty gửi nhãn trả hàng đã trả cước nên B sai."
+    },
+    {
+     "n": 185,
+     "q": "What does Mr. Stephens offer to do?",
+     "opts": [
+      "Print a document",
+      "E-mail a shipping label",
+      "Send a product catalog",
+      "Give a discount on new-style boots"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"I can send you a postage-paid return label via e-mail\"."
+    }
+   ]
+  },
+  {
+   "range": "186-190",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Jessica Marpone <jmarpone@halecityca.gov>\nFrom: Greg Tanner <gtanner@halecitynews.com>\nDate: July 1\nSubject: Community comments\nDear Ms. Marpone,\nMy last article about East Core Park attracted quite a few online comments. The comments were from residents complaining about overgrown weeds and fallen branches on the Blue Trail. They say the Red Trail is in good condition, but maintenance issues have persisted on the Blue Trail for quite some time.\nAs the newest member of the city council, you might not have heard many complaints yet. However, if you do get briefings regarding the situation, I would be grateful for any updates you can pass along. I reached out to parks commissioner Oscar Lunes for comments about this, but he hasn't responded. Someone mentioned he might be busy preparing for retirement.\nSincerely,\nGreg Tanner\nHale City News"
+    },
+    {
+     "title": "Article",
+     "text": "Hale City News\nCity Parks Department Launches Volunteer Initiative\nBy Greg Tanner\nHale City (July 12)—In response to residents' concerns about conditions on the hiking paths at East Core Park, the Hale City Parks Department offers an explanation and an outline of its plans for trail upkeep.\n\"Trail maintenance is transitioning from being performed by city employees to an all-volunteer model,\" said newly appointed parks commissioner Helen Yancey. \"Before my predecessor stepped down after twenty years of service to the city, he began this shift. The result was a temporary suspension of maintenance on the Blue Trail.\"\nMs. Yancey added that the volunteer model will save money and allow residents greater involvement with the park system. Accordingly, the Hale City Parks Department has scheduled its first volunteer cleanup event, Trail Cleanup Day, on August 12, from 9:00 A.M. to 2:00 P.M. Those interested in volunteering may register online at www.halecityparks.org/events."
+    },
+    {
+     "title": "Web page",
+     "text": "Hale City Parks Department\nAugust Announcements\nThe Hale City Parks Department's inaugural Trail Cleanup Day, held on August 8, was a great success. An enthusiastic group of volunteers cleared debris and weeds from the Blue Trail at East Core Park and had the path clean and usable just before noon on the bright, warm day.\nSpecial thanks go to the following participants.\n• Amy Harris, for coordinating volunteer efforts and bringing beverages\n• Jason Skoda, resident of the adjacent East Heights neighborhood, for lending his power trimmer, pruning shears, and rakes to our crew of volunteers\nWe encourage residents to visit this page often to learn about upcoming volunteer events."
+    }
+   ],
+   "qs": [
+    {
+     "n": 186,
+     "q": "Why did Mr. Tanner write the e-mail?",
+     "opts": [
+      "To inform his supervisor of an upcoming event",
+      "To ask for information about trail maintenance",
+      "To discuss enlarging a city park",
+      "To congratulate a new city council member"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "Tanner viết \"I would be grateful for any updates you can pass along\" về tình trạng bảo trì đường mòn Blue Trail."
+    },
+    {
+     "n": 187,
+     "q": "What is suggested about Ms. Yancey?",
+     "opts": [
+      "She is a replacement for Mr. Lunes.",
+      "She lives near East Core Park.",
+      "She trains new park volunteers.",
+      "She is a fund-raising specialist."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Bài báo gọi bà là \"newly appointed parks commissioner\" thay cho người tiền nhiệm đã nghỉ sau 20 năm; e-mail cho biết Oscar Lunes là parks commissioner sắp nghỉ hưu."
+    },
+    {
+     "n": 188,
+     "q": "What interrupted the maintenance of the Blue Trail?",
+     "opts": [
+      "An expansion of the Red Trail",
+      "A departmental policy change",
+      "A large gathering held at a park",
+      "An extended period of wet weather"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Việc chuyển từ nhân viên thành mô hình tình nguyện \"The result was a temporary suspension of maintenance on the Blue Trail\"."
+    },
+    {
+     "n": 189,
+     "q": "What most likely is true about Trail Cleanup Day?",
+     "opts": [
+      "Mr. Tanner initially planned it.",
+      "The work took two days to complete.",
+      "Volunteers attended a training session before the event.",
+      "The date of the trail cleanup was changed."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Bài báo thông báo ngày 12 tháng 8, nhưng trang web cho biết sự kiện diễn ra vào ngày 8 tháng 8, nên ngày đã bị thay đổi."
+    },
+    {
+     "n": 190,
+     "q": "According to the Web page, what did one nearby resident provide volunteers with?",
+     "opts": [
+      "Breakfast foods",
+      "Advice on hiking for health",
+      "Landscaping tools",
+      "Transportation to a park"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Jason Skoda, cư dân khu lân cận, cho mượn \"power trimmer, pruning shears, and rakes\"."
+    }
+   ]
+  },
+  {
+   "range": "191-195",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "E-mail 1 and chart",
+     "text": "E-Mail Message\nTo: All Staff\nFrom: Miranda Noonan\nDate: June 26\nSubject: Art auction\nAttachment: Donations\nDear Employees,\nOgunsanya and Bolden Law Firm is hosting our annual art auction, with all proceeds going to building a community garden. Many local artists plan to donate pieces for our auction, and as always, we encourage all amateur artists in our firm to donate work as well. Get out those paintbrushes and pencils and unleash your creativity. It is always a treat to see our colleagues' art hanging alongside pieces by professional artists!\nThis year's auction will be at Seven Gates Hotel and Restaurant on Friday, July 27, at 7:00 P.M. Our event will be held in the hotel restaurant, which has excellent lighting for our purposes.\nI have attached a chart listing the professional art that has been donated so far. If you are interested in contributing this year, please e-mail me the details about your submission. Keep in mind that photographs, paintings, and drawings are the most popular mediums. However, one local artist donated a large sculpture, which will be the auction's centerpiece. Apart from that piece, we will only accept sculptures under 50 centimeters tall.\nBest regards,\nMiranda Noonan, Auction Chairperson\n\nOgunsanya and Bolden Art Auction: Local Artist Donations\nName | Name of piece and medium | Dimensions\nBrian Healey | Surface of the Moon (photograph) | 45 cm x 76 cm\nMichaela Green | Streetlight (sculpture) | 90 cm\nShinji Hasegawa | Shuki—Artist's Dog (drawing) | 30 cm x 45 cm\nKim Cheung | Cornfield Sunrise (painting) | 40 cm x 70 cm"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "E-Mail Message\nTo: Miranda Noonan\nFrom: Omonuwa Orou\nDate: June 29\nSubject: Re: Art auction\nHello, Ms. Noonan,\nI am planning to contribute a piece of art again this year, but I've noticed its subject is very similar to that of another piece listed in your e-mail attachment. I've painted an orchard near my parents' house as it looks just when the sun is rising above it. Could I ask that my painting be placed away from the similar artwork?\nThanks,\nOmonuwa Orou"
+    }
+   ],
+   "qs": [
+    {
+     "n": 191,
+     "q": "What is the purpose of the first e-mail?",
+     "opts": [
+      "To commission a work of art",
+      "To stress the importance of community gardens",
+      "To inform employees about an upcoming event",
+      "To share information about local artists"
+     ],
+     "ans": "C",
+     "type": "purpose",
+     "exp": "E-mail thông báo cho nhân viên về buổi đấu giá nghệ thuật thường niên (thời gian, địa điểm, cách đóng góp)."
+    },
+    {
+     "n": 192,
+     "q": "Why does Ms. Noonan comment on the event venue?",
+     "opts": [
+      "To reassure employees that the space will not be too crowded",
+      "To explain why the location is appropriate for the event",
+      "To ensure guests dress accordingly",
+      "To explain why the firm is donating money"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"the hotel restaurant, which has excellent lighting for our purposes\" giải thích vì sao địa điểm phù hợp."
+    },
+    {
+     "n": 193,
+     "q": "What artist donated the centerpiece of the auction?",
+     "opts": [
+      "Brian Healey",
+      "Michaela Green",
+      "Shinji Hasegawa",
+      "Kim Cheung"
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Tác phẩm trung tâm là \"a large sculpture\"; trong bảng chỉ có Streetlight (sculpture) của Michaela Green, cao 90 cm (lớn hơn giới hạn 50 cm)."
+    },
+    {
+     "n": 194,
+     "q": "What is indicated about Mr. Orou?",
+     "opts": [
+      "He has donated art in the past.",
+      "He wants his art to be hung near the entrance.",
+      "He usually paints every morning.",
+      "He has invited his parents to the event."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Orou viết \"I am planning to contribute a piece of art again this year\", nghĩa là ông đã đóng góp trước đây."
+    },
+    {
+     "n": 195,
+     "q": "What piece of art is similar in subject to Mr. Orou's painting?",
+     "opts": [
+      "Surface of the Moon",
+      "Streetlight",
+      "Shuki—Artist's Dog",
+      "Cornfield Sunrise"
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Orou vẽ vườn cây ăn quả lúc mặt trời mọc; \"Cornfield Sunrise\" (tranh của Kim Cheung) có chủ đề tương tự."
+    }
+   ]
+  },
+  {
+   "range": "196-200",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: Haruka Maeda <hmaeda@frantaexports.co.uk>\nFrom: Jerome Lennox <j.lennox@silkmail.co.uk>\nDate: 7 May\nSubject: Job 3723\nAttachment: lennox_resume\nDear Ms. Maeda,\nI am writing regarding the open office manager position (job 3723) at Franta Exports here in my hometown of Liverpool. With eight years of experience in office management and administration, I am confident that I have the skills and expertise required to excel in this role. In my current position as office manager at Wyler International, I am responsible for managing all aspects of office operations, including budgeting, scheduling, and staff management. My resume is attached.\nI am excited about the possibility of bringing my skills and experience to Franta Exports. I look forward to hearing from you soon.\nSincerely,\nJerome Lennox"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Jerome Lennox <j.lennox@silkmail.co.uk>\nFrom: Haruka Maeda <hmaeda@frantaexports.co.uk>\nDate: 23 May\nSubject: Upcoming interview\nDear Mr. Lennox,\nPlease respond to this e-mail to verify your intention to participate in a telephone interview with Franta Exports. You are scheduled for an interview with Alisha Scott at 11 A.M. on 28 May for the office manager position.\nYour initial interview is scheduled as an online telephone appointment. You may call from a smartphone or a computer. However, please ensure that you have a stable Internet connection. We will send you a text message 30 minutes before your scheduled interview with further instructions.\nWithin two days following your online interview, we will inform you whether we would like to schedule a follow-up in-person appointment at our headquarters in Portsmouth.\nSincerely,\nHaruka Maeda, Human Resources Associate"
+    },
+    {
+     "title": "Sign",
+     "text": "Welcome to the Franta Exports Liverpool Office!\nOffice hours: Monday to Saturday from 8 A.M. to 4 P.M.\nOffice manager: Jerome Lennox\nFranta Exports has eighteen offices worldwide, including five in the United Kingdom at the following convenient locations.\n• 732 Park Avenue, Portsmouth PO5 3QQ (U.K. Headquarters)\n• 10 Donegal Lane, Belfast BT1 3JF\n• 660 Richmond Avenue, Cardiff CF24 2PX\n• 42 Church Road, Edinburgh EH4 6DU\n• 9233 Victoria Street, Liverpool CH44 6PX"
+    }
+   ],
+   "qs": [
+    {
+     "n": 196,
+     "q": "What is the purpose of the first e-mail?",
+     "opts": [
+      "To express interest in an open position",
+      "To answer a question about an office job",
+      "To provide notice of a planned meeting",
+      "To request a transfer to another office"
+     ],
+     "ans": "A",
+     "type": "purpose",
+     "exp": "\"I am writing regarding the open office manager position (job 3723)\" kèm hồ sơ xin việc."
+    },
+    {
+     "n": 197,
+     "q": "In the second e-mail, what does Ms. Maeda request of Mr. Lennox?",
+     "opts": [
+      "That he travel to Ms. Scott's office",
+      "That he reschedule a telephone conference call",
+      "That he complete an online survey",
+      "That he confirm an interview appointment"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"Please respond to this e-mail to verify your intention to participate in a telephone interview\"."
+    },
+    {
+     "n": 198,
+     "q": "What is indicated on the sign?",
+     "opts": [
+      "The Franta Exports Liverpool office is open on Sundays until 4 P.M.",
+      "Franta Exports is currently hiring an office manager.",
+      "Franta Exports has offices in multiple countries.",
+      "Franta Exports has eighteen offices in the United Kingdom."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"eighteen offices worldwide, including five in the United Kingdom\" cho thấy công ty có văn phòng ở nhiều quốc gia."
+    },
+    {
+     "n": 199,
+     "q": "What can be concluded about Mr. Lennox?",
+     "opts": [
+      "He interviewed for a managerial position in Cardiff.",
+      "He was hired to work at an office in his hometown.",
+      "He is required to travel throughout the United Kingdom.",
+      "He works at the same location as Ms. Scott does."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Lennox ứng tuyển vị trí ở Liverpool (quê ông), và biển hiệu ghi \"Office manager: Jerome Lennox\" tại văn phòng Liverpool, nên ông đã được thuê."
+    },
+    {
+     "n": 200,
+     "q": "Where was Mr. Lennox's follow-up meeting held?",
+     "opts": [
+      "At 732 Park Avenue",
+      "At 10 Donegal Lane",
+      "At 660 Richmond Avenue",
+      "At 42 Church Road"
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Buổi phỏng vấn trực tiếp tiếp theo ở \"our headquarters in Portsmouth\", tức 732 Park Avenue (U.K. Headquarters)."
+    }
+   ]
+  }
+ ]
+}

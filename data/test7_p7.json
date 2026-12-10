@@ -1,0 +1,919 @@
+{
+ "test": 7,
+ "part7": [
+  {
+   "range": "147-148",
+   "kind": "Advertisement",
+   "docs": [
+    {
+     "title": "Coupon",
+     "text": "COUPON\nIf you love the delicious cheese and crackers served at Truli Cafés, you can now enjoy this popular snack at home! Truli crackers and cheese are now available at major supermarkets.\nSave $2.00 on the purchase of ONE box of Truli crackers (any size) when you buy any TWO packages of Truli cheese.\nLimit one coupon per customer. This coupon may not be combined with other special offers. Expires July 31."
+    }
+   ],
+   "qs": [
+    {
+     "n": 147,
+     "q": "What is indicated about boxes of Truli crackers?",
+     "opts": [
+      "They come in various sizes.",
+      "They are available in several flavors.",
+      "They are sold exclusively at Truli Cafés.",
+      "They cost $2.00 more than a package of Truli cheese."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Coupon ghi \"Truli crackers (any size)\", nghĩa là hộp bánh có nhiều cỡ. Bánh còn bán ở siêu thị nên (C) sai."
+    },
+    {
+     "n": 148,
+     "q": "What is indicated about the coupon?",
+     "opts": [
+      "It can be used more than once.",
+      "It requires the purchase of another product.",
+      "It can be used for buying hot drinks.",
+      "It must be used before July 1."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Phải mua hộp bánh khi \"you buy any TWO packages of Truli cheese\", tức phải mua thêm sản phẩm khác. Hết hạn 31/7 và giới hạn một coupon/khách."
+    }
+   ]
+  },
+  {
+   "range": "149-150",
+   "kind": "Text message",
+   "docs": [
+    {
+     "title": "Text message",
+     "text": "Brice's Ice Creamery\nJune 29, 2:02 P.M.\nThank you, Nathan Thielen, for joining Brice's Ice Creamery's rewards program. You have earned your first points just by signing up for our program.\nFor every $1.00 you spend in one of our ice cream shops, you earn 1 point. Every 100 points you earn can be redeemed for $5.00 off your purchase of ice cream or store merchandise, including T-shirts and tote bags. You are even entitled to a free scoop at any Brice's Ice Creamery on your birthday.\nYou have earned: 20 points. You are 80 points away from earning your next reward."
+    }
+   ],
+   "qs": [
+    {
+     "n": 149,
+     "q": "What does the text message indicate about Brice's Ice Creamery?",
+     "opts": [
+      "It has more than one location.",
+      "It rents space for birthday parties.",
+      "It sells ice cream cones for $5.00 each.",
+      "It rewards customers for referring friends."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"one of our ice cream shops\" và \"any Brice's Ice Creamery\" cho thấy có nhiều cửa hàng."
+    },
+    {
+     "n": 150,
+     "q": "What did Mr. Thielen receive for signing up for the rewards program?",
+     "opts": [
+      "1 point",
+      "20 points",
+      "80 points",
+      "100 points"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Tin nhắn ghi \"You have earned: 20 points\" ngay khi đăng ký."
+    }
+   ]
+  },
+  {
+   "range": "151-152",
+   "kind": "E-mail",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Charlie Tran <Charlie.Tran@mailcrate.com>\nFrom: Grace Drance <GDrance@hoppersmedicalcenter.org>\nDate: January 10\nSubject: Missed appointment\n\nDear Mr. Tran,\nI am contacting you because you did not appear for your 1:00 P.M. appointment for your annual physical exam at Hopper's Medical Center (HMC) today. As you know, it is our policy to charge the full appointment fee for missed appointments unless the patient notifies us at least 24 hours in advance of the scheduled visit.\nHowever, we are waiving the fee because this is your first missed appointment in fifteen years of being a patient at the center. Please contact the office as soon as possible to reschedule your appointment. Your physician, Dr. Ramanathan, has created additional appointment times this month because he will be on vacation in February.\nSincerely,\nGrace Drance, Scheduling Assistant"
+    }
+   ],
+   "qs": [
+    {
+     "n": 151,
+     "q": "What is one purpose of the e-mail?",
+     "opts": [
+      "To remind a patient of an upcoming appointment",
+      "To recommend that an appointment be rescheduled",
+      "To inform a patient that a fee has been charged",
+      "To provide a patient with the results of a recent physical exam"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "Email nhắc bệnh nhân đã lỡ hẹn và yêu cầu \"contact the office as soon as possible to reschedule\", tức khuyên đặt lại lịch. Phí được miễn nên (C) sai."
+    },
+    {
+     "n": 152,
+     "q": "What is indicated about Dr. Ramanathan?",
+     "opts": [
+      "He will be taking time off soon.",
+      "He is a longtime friend of Mr. Tran.",
+      "He earned his medical degree 24 years ago.",
+      "He is relocating his practice in February."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"he will be on vacation in February\" nghĩa là sắp nghỉ phép."
+    }
+   ]
+  },
+  {
+   "range": "153-154",
+   "kind": "Text-message chain",
+   "docs": [
+    {
+     "title": "Text-message chain",
+     "text": "Kanae Ikeda (5:46 P.M.): Hi, Anders. Are you still in the office by any chance?\nAnders Lorck (5:48 P.M.): I was just packing up.\nKanae Ikeda (5:50 P.M.): Thank goodness! Could you do me a favour and adjust the temperature setting on the office thermostat down to 20° on your way out? The custodian is out today, and I was supposed to do it. Unfortunately, I'm on a train to Melbourne for the weekend.\nAnders Lorck (5:51 P.M.): I'll take care of it right now. Enjoy your time in Melbourne!\nKanae Ikeda (5:52 P.M.): Thanks. I definitely will."
+    }
+   ],
+   "qs": [
+    {
+     "n": 153,
+     "q": "At 5:48 P.M., what does Mr. Lorck imply when he writes, \"I was just packing up\"?",
+     "opts": [
+      "He is preparing for a trip.",
+      "He has not yet left the office.",
+      "He must return some important documents.",
+      "He plans to work late this evening."
+     ],
+     "ans": "B",
+     "type": "intent",
+     "exp": "Đáp lại câu hỏi \"Are you still in the office?\", \"I was just packing up\" nghĩa là anh vẫn còn ở văn phòng, chưa rời đi."
+    },
+    {
+     "n": 154,
+     "q": "What is most likely true about Ms. Ikeda?",
+     "opts": [
+      "She forgot to perform a task.",
+      "She usually works from home.",
+      "She regularly travels to Melbourne.",
+      "She thinks the office is too cold."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Cô nói \"I was supposed to do it\" (chỉnh nhiệt độ) nhưng đang trên tàu đi Melbourne, nên cô đã không làm được việc phải làm (quên/không kịp)."
+    }
+   ]
+  },
+  {
+   "range": "155-157",
+   "kind": "Web page",
+   "docs": [
+    {
+     "title": "Web page",
+     "text": "https://www.qualitekkresearch.com/aboutus\nHome | About Us | Register | Testimonials\n\nThousands of large companies use surveys to measure customer satisfaction with the goal of improving their business. Qualitekk Research serves its client companies by analyzing survey results and producing detailed reports containing insights about customers' preferences. [1] Over twelve years of operation, Qualitekk Research has built a strong reputation for providing valuable data feedback on hundreds of different products. [2] We connect consumers with surveys about products that may interest them. Participants who submit a survey that we facilitate will earn reward points from us. After as few as five surveys, points can be redeemed for a gift card usable at many stores. [3]\nIf you would like to join, visit our Register page and complete the member profile questionnaire. This information will help us identify surveys that match your interests. We will then send you links to those surveys to complete at your leisure. If your interests change, simply update your profile. [4] All responses in Qualitekk Research surveys are confidential, and you will never be personally identified with survey data."
+    }
+   ],
+   "qs": [
+    {
+     "n": 155,
+     "q": "What is indicated about Qualitekk Research?",
+     "opts": [
+      "It recently revised its Web site.",
+      "It has won awards for its services.",
+      "It produces reports for companies.",
+      "It has been in business for twenty years."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"producing detailed reports\" cho các công ty khách hàng. Công ty hoạt động 12 năm chứ không phải 20."
+    },
+    {
+     "n": 156,
+     "q": "What are Qualitekk Research's participants encouraged to do?",
+     "opts": [
+      "Write their own survey questions",
+      "Persuade their friends to register",
+      "Submit photos of preferred products",
+      "Update their member profiles if necessary"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"If your interests change, simply update your profile.\""
+    },
+    {
+     "n": 157,
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"These numbers continue to grow as online commerce increases.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "B",
+     "type": "insert",
+     "exp": "Câu \"These numbers\" đứng sau câu nói về \"hundreds of different products\" (số sản phẩm được khảo sát) ở vị trí [2], nên hợp lý nhất."
+    }
+   ]
+  },
+  {
+   "range": "158-160",
+   "kind": "Memo",
+   "docs": [
+    {
+     "title": "Memo",
+     "text": "MEMO\nTo: Swansea Spotlight Theatre staff\nFrom: Rhian Griffud, Chief Executive\nDate: 7 September\nSubject: What's happening\n\nDear Staff:\nI am thrilled about the imminent reopening of our theatre, and I hope you are too. It has been a long process, and audiences will undoubtedly appreciate all the renovations, including the newly upholstered seats and the updated heating and air-conditioning system. I believe that all of us who work in the theatre will enjoy the changes as well. I know you must be eager to rehearse in the newly refurbished building next week.\nOne of the more visible updates to the space is the Swansea Spotlight Bistro, a new restaurant with a large seating area that replaces our previous concession stand. The bistro faces the street and will be open to the public even when no performances are scheduled. The menu will feature a wide selection of beverages, snacks, and meals, and it will change with the seasons to highlight locally available products.\nOn 2 October, we will celebrate the theatre's grand reopening with a one-night musical showcase starring some of the best actors and singers in Wales. One week later, we will begin the run of Blake's River. I appreciate all your hard work and patience as we start this new chapter in the history of Swansea Spotlight Theatre, and I look forward to our exciting future together."
+    }
+   ],
+   "qs": [
+    {
+     "n": 158,
+     "q": "What is the purpose of the memo?",
+     "opts": [
+      "To announce a collaboration with another theater group",
+      "To update employees about the completion of a project",
+      "To schedule some rehearsal spaces",
+      "To report on problems with a heating and cooling system"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "Memo thông báo cho nhân viên về việc nhà hát sắp mở lại sau cải tạo (\"imminent reopening\", \"all the renovations\")."
+    },
+    {
+     "n": 159,
+     "q": "What is indicated about the Swansea Spotlight Bistro?",
+     "opts": [
+      "It will feature a fixed menu.",
+      "It will be open only during performances.",
+      "It replaces a concession stand.",
+      "It needs more tables and chairs."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"a new restaurant ... that replaces our previous concession stand\"."
+    },
+    {
+     "n": 160,
+     "q": "What is mentioned about October 2?",
+     "opts": [
+      "A single performance of a show will take place.",
+      "Town officials will attend an event.",
+      "Blake's River will begin its run.",
+      "New costumes will be delivered for an upcoming play."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "\"On 2 October ... a one-night musical showcase\" là một buổi biểu diễn duy nhất. Blake's River bắt đầu một tuần sau đó."
+    }
+   ]
+  },
+  {
+   "range": "161-163",
+   "kind": "Web page",
+   "docs": [
+    {
+     "title": "Company Web page",
+     "text": "Join the Building Blocks Team\nBuilding Blocks is the newest employee-led volunteer group at Milos Tek Corporation. Unlike other company groups that organize charity fund-raisers or clean up local parks, Building Blocks asks its members to share their professional expertise with others. We offer free seminars on management, public relations, grant writing, and various types of application software to nonprofit organizations in Lalortown. These organizations include youth clubs, community sports leagues, the Lalortown Nature Center, and Lalortown's public radio station!\nParticipation in Building Blocks generally involves more time than what is encouraged by other volunteer groups at Milos Tek. While each seminar is typically one hour long, planning and preparation are also part of our activities. Those who choose to volunteer with us can expect to dedicate about two hours each week to our work.\nWe will hold a 30-minute information session on Friday, May 3, at 12:30 P.M. in conference room B-2. In the meantime, if you have questions, please contact Min-Gyu Byun at byun003@milostek.com."
+    }
+   ],
+   "qs": [
+    {
+     "n": 161,
+     "q": "For whom is the information most likely intended?",
+     "opts": [
+      "Lalortown residents who work for nonprofit organizations",
+      "Lalortown residents who are changing careers",
+      "Milos Tek employees who want to help the local community",
+      "Milos Tek employees who want to mentor newly hired staff members"
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Đây là nhóm tình nguyện của nhân viên Milos Tek, giúp các tổ chức phi lợi nhuận ở Lalortown, nên nhắm tới nhân viên muốn giúp cộng đồng."
+    },
+    {
+     "n": 162,
+     "q": "What is the main activity performed by Building Blocks?",
+     "opts": [
+      "Developing radio programming",
+      "Planning fund-raisers",
+      "Presenting informational sessions",
+      "Organizing job fairs"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"We offer free seminars on management, public relations, grant writing...\" tức tổ chức các buổi hội thảo cung cấp thông tin."
+    },
+    {
+     "n": 163,
+     "q": "What is required of Building Blocks members?",
+     "opts": [
+      "They must be residents of Lalortown.",
+      "They must give a fairly large amount of time.",
+      "They must hold advanced academic degrees.",
+      "They must attend a day-long seminar each month."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"involves more time than ... other volunteer groups\" và \"dedicate about two hours each week\" cho thấy cần dành khá nhiều thời gian."
+    }
+   ]
+  },
+  {
+   "range": "164-167",
+   "kind": "Article",
+   "docs": [
+    {
+     "title": "Article",
+     "text": "Mehan Motors Appoints New CEO\nBy Jonas Schulz\nDETROIT (January 2)—This will be a year of firsts at Mehan Motors. For the first time in its 35-year history, the company is changing its top leadership; Mehan will soon welcome the first American and the first woman to hold the title of CEO. [1]\nDana Loeb will begin her tenure at Mehan Motors on February 1, the company announced yesterday. Ms. Loeb graduated with top honors from Clover University of Technology in Boston, where she completed a degree in electrical engineering. [2] She eventually rose to lead the electric vehicle (EV) division at Tafts Motors in Detroit. Within two years, the company promoted her to the position of chief operating officer.\nMs. Loeb eventually left her position at Tafts Motors to become CEO of the British car company Norana, where she spearheaded the introduction of its popular subcompact EV, the Radar. Within its category, this vehicle achieved a stunning 20% higher range on a single charge than its nearest EV competitor. [3]\nMs. Loeb summarized her vision for Mehan Motors in a recent interview. [4] \"I look forward to leveraging the company's abundant talent to build EVs that are affordable to a mass market. The vehicles must be offered at a price that is reasonable for the average consumer.\""
+    }
+   ],
+   "qs": [
+    {
+     "n": 164,
+     "q": "What is the purpose of the article?",
+     "opts": [
+      "To describe the future of electric vehicles",
+      "To profile a company's incoming leader",
+      "To analyze trends in the sales prices of automobiles",
+      "To explain how a company decision was made"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "Bài báo giới thiệu Dana Loeb, CEO sắp nhậm chức, cùng học vấn, sự nghiệp và tầm nhìn."
+    },
+    {
+     "n": 165,
+     "q": "Where was Ms. Loeb's first experience working on electric vehicles?",
+     "opts": [
+      "At Mehan Motors",
+      "At Clover University of Technology",
+      "At Norana",
+      "At Tafts Motors"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"She eventually rose to lead the electric vehicle (EV) division at Tafts Motors\" là chỗ đầu tiên nhắc làm việc với EV. Norana đến sau, Mehan là nơi sắp làm."
+    },
+    {
+     "n": 166,
+     "q": "What is special about the Radar?",
+     "opts": [
+      "Its large size",
+      "Its attractive body design",
+      "Its long battery life",
+      "Its low price"
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "Radar có \"20% higher range on a single charge\" so với đối thủ, tức pin đi được xa hơn."
+    },
+    {
+     "n": 167,
+     "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"She also earned a certificate in corporate management.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "ans": "B",
+     "type": "insert",
+     "exp": "\"She also earned\" bổ sung cho bằng kỹ sư điện ở câu liền trước vị trí [2], sau đó \"She eventually rose...\" tiếp tục."
+    }
+   ]
+  },
+  {
+   "range": "168-171",
+   "kind": "Advertisement",
+   "docs": [
+    {
+     "title": "Advertisement",
+     "text": "Dan's Specialty Bicycles\n60 Everett Way, London, SW11 1AH\nHours: Monday–Sunday 10 A.M.–6 P.M.\nTenth Annual Sale of Secondhand Bicycles!\nWe are known for our stock of high-end racing bicycles, but for a limited time every year, we offer a wide selection of secondhand mountain, road, and hybrid bicycles for all ages and abilities. Each bicycle has been refurbished by a certified technician to ensure a smooth, safe ride. Prices range from £15 to £50.\nThe sale runs from 9 May to 22 May. Show or mention this advertisement to receive ten percent off the price of any secondhand or new bicycle. For more information, visit www.dansspecialtybicycles.co.uk."
+    }
+   ],
+   "qs": [
+    {
+     "n": 168,
+     "q": "What is the main purpose of the advertisement?",
+     "opts": [
+      "To announce a store's grand opening",
+      "To encourage bicyclists to compete in a race",
+      "To generate interest in an annual event",
+      "To invite people to attend a bicycle repair workshop"
+     ],
+     "ans": "C",
+     "type": "purpose",
+     "exp": "Quảng cáo \"Tenth Annual Sale of Secondhand Bicycles\" nhằm thu hút khách cho đợt bán hằng năm."
+    },
+    {
+     "n": 169,
+     "q": "What is indicated about Dan's Specialty Bicycles?",
+     "opts": [
+      "It will increase the price of most bicycles by ten percent next year.",
+      "It has several locations in London.",
+      "It is open seven days a week.",
+      "It will host a party in May."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"Hours: Monday–Sunday 10 A.M.–6 P.M.\" nghĩa là mở cửa cả bảy ngày."
+    },
+    {
+     "n": 170,
+     "q": "What is suggested about the secondhand bicycles?",
+     "opts": [
+      "They will be available for sale all year.",
+      "Each comes with a bicycle helmet.",
+      "Some are designed for children.",
+      "Some need to be repaired."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Xe cũ dành cho \"all ages and abilities\", hàm ý có xe cho trẻ em."
+    },
+    {
+     "n": 171,
+     "q": "What information is NOT included in the advertisement?",
+     "opts": [
+      "The type of bicycle regularly sold at Dan's Specialty Bicycles",
+      "The credentials of those who serviced some bicycles",
+      "How to save money on a purchase at Dan's Specialty Bicycles",
+      "Where to find bicycle trails in the London area"
+     ],
+     "ans": "D",
+     "type": "NOT",
+     "exp": "Quảng cáo có xe đua cao cấp (A), kỹ thuật viên được chứng nhận (B), giảm 10% (C), nhưng không nói gì về đường đạp xe ở London."
+    }
+   ]
+  },
+  {
+   "range": "172-175",
+   "kind": "Online chat",
+   "docs": [
+    {
+     "title": "Online chat discussion",
+     "text": "Morton Talbert (7:32 P.M.): Has anyone used the Internet device Bam Booster?\nChaya Leven (7:37 P.M.): I have used other brands in the past, but now I have the Bam Booster 10, and I love it.\nLaria Jones (7:38 P.M.): I have a poor connection to the Internet in my basement. I have tried several Internet boosters, but they haven't helped at all. They're just not worth the money.\nMorton Talbert (7:40 P.M.): I am looking for a reliable booster that's easy to set up.\nChaya Leven (7:41 P.M.): That one is the best.\nLeonard Keff (7:48 P.M.): I have the Bam Booster 7. It works fine and was easy to set up, but I've heard their newer Bam Booster 10 model is better.\nDanyelle Walken (7:52 P.M.): I have the Zeertox Signal Booster and it's somewhat big and unsightly. On the positive side, it's inexpensive and it works.\nChaya Leven (7:58 P.M.): The Bam Booster 10 is much smaller. It does cost more than other brands, though.\nMorton Talbert (8:02 P.M.): I didn't realize there was more than one Bam Booster model. Thanks, everybody! Now I know what to get."
+    }
+   ],
+   "qs": [
+    {
+     "n": 172,
+     "q": "Why did Mr. Talbert initiate the online chat discussion?",
+     "opts": [
+      "To solicit advice about purchasing a product",
+      "To provide a review of an appliance",
+      "To offer a specialized tool for sale",
+      "To ask how to install equipment in a basement"
+     ],
+     "ans": "A",
+     "type": "purpose",
+     "exp": "Anh hỏi \"Has anyone used ... Bam Booster?\" và nói đang tìm bộ khuếch đại đáng tin, tức xin lời khuyên trước khi mua."
+    },
+    {
+     "n": 173,
+     "q": "Who reported a negative experience with multiple products?",
+     "opts": [
+      "Mr. Talbert",
+      "Ms. Jones",
+      "Mr. Keff",
+      "Ms. Walken"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "Ms. Jones: \"I have tried several Internet boosters, but they haven't helped at all.\""
+    },
+    {
+     "n": 174,
+     "q": "At 7:41 P.M., what does Ms. Leven imply when she writes, \"That one is the best\"?",
+     "opts": [
+      "She appreciated a prior online chat discussion.",
+      "She has been eager to try a new product.",
+      "She finds Mr. Talbert's question helpful.",
+      "She is pleased with the device she uses."
+     ],
+     "ans": "D",
+     "type": "intent",
+     "exp": "\"That one\" là Bam Booster 10 mà cô đang dùng và nói \"I love it\", nên cô hài lòng với thiết bị của mình."
+    },
+    {
+     "n": 175,
+     "q": "What is indicated about the Zeertox Signal Booster?",
+     "opts": [
+      "It is too expensive.",
+      "It is unreliable.",
+      "It is better than the older version.",
+      "It is comparatively large."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Ms. Walken: \"somewhat big and unsightly\"; Ms. Leven nói Bam Booster 10 \"much smaller\", nên Zeertox khá to."
+    }
+   ]
+  },
+  {
+   "range": "176-180",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Mark Schroeder\nFrom: Ashley Nguyen\nDate: May 5\nSubject: Seasonal hiring\n\nHi, Mark,\nI hope you can take care of our summer hiring this year. Last year, Nancy Adams put an advertisement in the Shoreline Observer, and we had applicants right away. I suggest using that paper again. We should hire the same number of workers as last year, but this time, all four should be full-time. Please write a new advertisement, and we can look at it together next week before sending it out.\nAnd by the way, thanks for your work getting the Gravel Road store ready to open. I know you will be a great store manager when it is operational next month. One of your first responsibilities will be to put together a terrific staff.\nBest,\nAshley Nguyen, General Manager"
+    },
+    {
+     "title": "Advertisement",
+     "text": "Surf Bird Beachwear\nSurf Bird Beachwear is Hiring for the Summer!\nSurf Bird Beachwear, Jaxon Shore's best shop for casual clothing and beach supplies, has openings for four full-time workers. These seasonal positions will be available from the beginning of June until the end of August. Duties include handling sales, stocking shelves, assisting customers, and setting up displays. Some early morning and weekend work is required. We offer a competitive salary and excellent working conditions.\nSurf Bird Beachwear has two locations in Jaxon Shore: the original Pelican Inlet store and, opening in June, our new Gravel Road location. All interviews will be conducted at the Gravel Road store. Go to www.surfbirdbeachwear.com/jobs to apply."
+    }
+   ],
+   "qs": [
+    {
+     "n": 176,
+     "q": "Why did Ms. Nguyen write the e-mail?",
+     "opts": [
+      "To make a job offer to an applicant",
+      "To assign a task to an employee",
+      "To announce opening hours at a store",
+      "To ask a question about newspaper advertising"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "Cô nhờ Mark lo tuyển dụng mùa hè: \"I hope you can take care of our summer hiring\" và viết quảng cáo mới, tức giao việc cho nhân viên."
+    },
+    {
+     "n": 177,
+     "q": "What is suggested about the workers who were hired last year?",
+     "opts": [
+      "They will be rehired this year.",
+      "They will begin working in May.",
+      "They lived near Jaxon Shore.",
+      "They did not all work full-time."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Năm nay \"all four should be full-time\" với cùng số lượng như năm ngoái, hàm ý năm ngoái không phải tất cả đều làm toàn thời gian."
+    },
+    {
+     "n": 178,
+     "q": "What is NOT mentioned as a job duty in the advertisement?",
+     "opts": [
+      "Placing items on shelves",
+      "Displaying merchandise",
+      "Unloading deliveries",
+      "Helping shoppers"
+     ],
+     "ans": "C",
+     "type": "NOT",
+     "exp": "Quảng cáo liệt kê handling sales, stocking shelves (A), assisting customers (D), setting up displays (B); không có việc dỡ hàng giao tới."
+    },
+    {
+     "n": 179,
+     "q": "What is most likely true about the job interviews?",
+     "opts": [
+      "They will take place in July.",
+      "They will be held at the Pelican Inlet location.",
+      "They will be led by Mr. Schroeder.",
+      "They will be conducted online."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Phỏng vấn tại cửa hàng Gravel Road, nơi Mark sẽ làm quản lý và có trách nhiệm lập đội ngũ nhân viên, nên nhiều khả năng anh ấy phụ trách."
+    },
+    {
+     "n": 180,
+     "q": "In the advertisement, the word \"original\" in paragraph 2, line 1, is closest in meaning to",
+     "opts": [
+      "first",
+      "unique",
+      "imaginative",
+      "best"
+     ],
+     "ans": "A",
+     "type": "vocab",
+     "exp": "\"the original Pelican Inlet store\" đối lập với cửa hàng mới Gravel Road, nên \"original\" = first."
+    }
+   ]
+  },
+  {
+   "range": "181-185",
+   "kind": "Double passage",
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Executive Team\nFrom: Kota Adachi\nDate: October 11\nSubject: Trak-4 jets\n\nDear Team:\nIn late December, we will take possession of the first six of the twelve Trak-4 jets we ordered last year. The remaining jets will be delivered throughout the coming year. I believe these narrow-body jets represent the future of our airline. In addition to being the quietest jets on the market today, they are 20 percent more fuel efficient than the DB90s that we currently fly. They also have a smaller passenger capacity of 76 seats, making them ideally suited to underserved regional markets.\nIn anticipation of the upcoming delivery, we must decide what routes to fly the new aircraft on. Perhaps we need to rethink our entire hub system. We currently have seven regional urban hubs where our flights connect. Passengers flying between smaller cities must change planes at one of these hubs. Landing fees at these larger airports tend to be very high. We could drastically reduce our operating expenses by flying narrow-body craft directly to and from airports located away from these major urban centers.\nI am setting up a meeting one week from today to discuss this issue. We will analyze the profitability of each of our current routes in order to reach an informed decision.\nKota Adachi\nCEO, Ventana Airlines"
+    },
+    {
+     "title": "Blog post",
+     "text": "Travelaider: A Blog about Where, Why, and How to Travel\nBy Ken Ogawa\nSpringfield (January 20)—I recently flew nonstop from Silver City to Centerville on Ventana Airlines. That's right, I said \"nonstop.\" Ventana now offers direct flights between these two small cities with no need for travelers to change planes at Midwest National Airport, our only regional hub. I surely will not miss hurrying between terminals at Midwest through a sea of fellow passengers.\nAs for the flight itself, Ventana's new jets are a vast improvement over the old ones. The possibility of being stuck in the middle seat is no longer a concern. The new aircraft have only two seats on each side of the aisle, so everyone gets an aisle or window seat. The seats are also more comfortable than most airplane seats. The legroom was a little tight for a person my size, but someone of average height should have plenty of room to stretch out."
+    }
+   ],
+   "qs": [
+    {
+     "n": 181,
+     "q": "According to the e-mail, what will happen over the next twelve months?",
+     "opts": [
+      "Travel to smaller cities will decrease.",
+      "Landing fees at airports will increase.",
+      "Ventana Airlines will receive new aircraft.",
+      "Ventana Airlines will hire 76 additional staff."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"The remaining jets will be delivered throughout the coming year\" và sáu chiếc đầu nhận vào cuối tháng 12."
+    },
+    {
+     "n": 182,
+     "q": "How does the Trak-4 jet compare with the DB90 aircraft?",
+     "opts": [
+      "It has more legroom.",
+      "It has larger windows.",
+      "It can accommodate more passengers per flight.",
+      "It has no middle seats in its cabin."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Email nói Trak-4 là \"narrow-body\" 76 chỗ; blog nói máy bay mới có hai ghế mỗi bên lối đi, \"everyone gets an aisle or window seat\", trong khi máy bay cũ có ghế giữa."
+    },
+    {
+     "n": 183,
+     "q": "What can be concluded about the Ventana Airlines executive team?",
+     "opts": [
+      "It is no longer interested in using the Trak-4 jet.",
+      "Its next meeting will be held on January 20.",
+      "It decided to add routes that bypass urban hubs.",
+      "It received an award for achieving its profitability goals."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Sau họp, Ventana có chuyến bay thẳng Silver City - Centerville không qua hub Midwest National, nghĩa là đã thêm tuyến tránh hub."
+    },
+    {
+     "n": 184,
+     "q": "What does Mr. Ogawa dislike about connecting at a hub?",
+     "opts": [
+      "Waiting in line at security checkpoints",
+      "Rushing from one terminal to another",
+      "Having to eat quickly at the airport",
+      "Boarding and deboarding the aircraft"
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"I surely will not miss hurrying between terminals at Midwest\"."
+    },
+    {
+     "n": 185,
+     "q": "What is most likely true about Mr. Ogawa?",
+     "opts": [
+      "He is relatively tall.",
+      "He is a commercial pilot.",
+      "He lives in Centerville.",
+      "He prefers a window seat."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "\"The legroom was a little tight for a person my size, but someone of average height should have plenty of room\" hàm ý anh cao hơn mức trung bình."
+    }
+   ]
+  },
+  {
+   "range": "186-190",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "Notice",
+     "text": "Attention: Oxton Science Museum Visitors\nThe Gartner Wing of the museum is currently closed. We apologize for the inconvenience.\nPlease be patient as we prepare the space for our next exhibit, The Power of Light. Designed by curator Sachiko Morishita, it explores innovations that will affect the future, particularly in the world of lasers and optics. The exhibit will be open to members and private group tours starting August 15 and to the general public starting September 2."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: Summer Interns <interns@renmarksolutions.com>\nFrom: Tae-Ho Mun <thmun@renmarksolutions.com>\nDate: July 7\nSubject: August trip\n\nGood morning, team,\nInterns and their mentors are invited to take a trip to the Oxton Science Museum on Friday, August 19. Many of you have been on previous Renmark Solutions trips, so you know they are always educational and exciting. Participants will get a look at the science and technology that drives our company and customers.\nWe will see The Power of Light exhibit as part of our group tour. Vouchers will be handed out for lunch at the museum's restaurant.\nOur schedule is as follows.\n9:00 A.M. | Meet in the company lobby (The bus departs at 9:15 A.M.)\n10:00 A.M. to noon | Private group tour\nNoon to 1:00 P.M. | Lunch in the museum restaurant\n1:45 to 2:00 P.M. | Meet in room 203\n3:15 P.M. | Bus leaves for the return to Renmark Solutions offices\nYours,\nTae-Ho Mun\nResearch and Development Manager"
+    },
+    {
+     "title": "Schedule",
+     "text": "Oxton Science Museum\nViewing Room Schedule (Room 203)—August 19\nTime | Event Title | Event Description\n9:45 A.M. | \"Optical Systems and Applied Observation\" | Lecture by Professor Kaori Okada of Oxton University\n10:30 A.M. | \"Quantum Optics\" | Presentation by Oxton Science Museum curator Wallace McCabe\n1:00 P.M. | \"Increasing the Use of Lasers\" | Presentation by Jee-Min Hahm of Solfis University\n1:45 P.M. | Mirrors, Lenses, and Prisms | Short film by FK Institute of Technology\n2:45 P.M. | \"New Platforms, New Products\" | Product demonstrations by Bigham Industries"
+    }
+   ],
+   "qs": [
+    {
+     "n": 186,
+     "q": "What is one purpose of the notice?",
+     "opts": [
+      "To direct people to a different entrance",
+      "To warn visitors about a temporary closure",
+      "To announce the grand opening of an institution",
+      "To explain a change in operating hours"
+     ],
+     "ans": "B",
+     "type": "purpose",
+     "exp": "\"The Gartner Wing of the museum is currently closed\" và sẽ mở lại cho triển lãm mới, tức đóng cửa tạm thời."
+    },
+    {
+     "n": 187,
+     "q": "What is indicated about some of Renmark Solutions' interns?",
+     "opts": [
+      "They have volunteered at the Oxton Science Museum before.",
+      "They installed some audiovisual equipment for Mr. Mun.",
+      "They have joined Renmark Solutions trips in the past.",
+      "They assisted with the setup of an educational display."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"Many of you have been on previous Renmark Solutions trips\"."
+    },
+    {
+     "n": 188,
+     "q": "What is suggested about the trip on August 19?",
+     "opts": [
+      "It will be led by Mr. Mun.",
+      "Its participants will travel by train.",
+      "It includes a tour of Ms. Morishita's exhibit.",
+      "It must be paid for in advance by attendees."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "Email: \"We will see The Power of Light exhibit as part of our group tour\"; thông báo cho biết triển lãm này do giám tuyển Sachiko Morishita thiết kế, và nhóm riêng được vào từ 15/8."
+    },
+    {
+     "n": 189,
+     "q": "Why will the interns go to room 203?",
+     "opts": [
+      "To attend a lecture by Ms. Okada",
+      "To see a presentation by Mr. McCabe",
+      "To view a presentation by Solfis University",
+      "To watch a film by FK Institute of Technology"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Email: tập trung ở phòng 203 lúc 1:45-2:00 P.M.; lịch phòng 203 lúc 1:45 P.M. là phim ngắn của FK Institute of Technology."
+    },
+    {
+     "n": 190,
+     "q": "According to the schedule, when will a company give a presentation about its merchandise?",
+     "opts": [
+      "At 9:45 A.M.",
+      "At 10:30 A.M.",
+      "At 1:00 P.M.",
+      "At 2:45 P.M."
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Lúc 2:45 P.M. có \"Product demonstrations by Bigham Industries\", tức công ty trình diễn sản phẩm."
+    }
+   ]
+  },
+  {
+   "range": "191-195",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "Advertisement",
+     "text": "Protecto Umbrella Wrapping Machines\nVisitors entering and walking through a building with wet umbrellas unintentionally create wet and slippery floors. The Protecto Umbrella Wrapping machine (PUW machine) provides a simple and convenient way to address this problem. The machine is best placed in the entryway of your building. Upon entry, visitors insert their wet umbrellas into the machine. It automatically wraps the umbrella in a clear plastic bag, after which visitors can take their umbrellas. Upon leaving, they can discard the used bags in any nearby trash can.\nPUW machines are available with one or two umbrella-wrapping devices and come in stainless steel or black. The machine wraps umbrellas in 1.5 seconds. The stand is mobile and thus can be rolled around to different locations. Purchase a PUW machine throughout November and receive a lightweight umbrella featuring our company logo."
+    },
+    {
+     "title": "Price list",
+     "text": "Protecto Products Price List\nProduct Number | Description | Price per Unit\n143 | PUW machine with two umbrella-wrapping devices. Price includes 2,000 bags. Perfect for large, high-foot-traffic areas. Available in stainless steel or black. | $450\n144 | PUW machine with one umbrella-wrapping device. Price includes 1,000 bags. Available in stainless steel or black. | $350\n192 | Box of 3,000 plastic bags for refilling any of our units. Available online only. | $100\n194 | Box of 1,000 plastic bags for refilling any of our units. Available online only. | $35"
+    },
+    {
+     "title": "Review",
+     "text": "https://www.setterlyproductreviews.com/officeequipment\nOffice Equipment Review: Protecto Umbrella Wrapping Machines\nI love our new PUW machine! As the facilities manager of a medium-sized office building, I often have to deal with the inconvenience of wet floors caused by visitors entering with umbrellas. We used to have a large umbrella stand in the lobby where visitors could leave umbrellas, but only a few people used it. Then we tried an umbrella stand that included disposable plastic bags that visitors could tear off and put their umbrellas in. However, this method was ineffective because the bags were rather flimsy, thus failing to prevent water leakage.\nSo, in November, we decided to try a PUW machine. Because we have many visitors, we purchased the PUW machine with two devices and ordered it in stainless steel to match our modern-looking lobby.\nSince then, the entranceway has been safer and cleaner. Visitors love that it is automatic, and everyone is grateful that the lobby is no longer wet and slippery because of umbrellas dripping with water!\nAndrew Barr"
+    }
+   ],
+   "qs": [
+    {
+     "n": 191,
+     "q": "What does the advertisement suggest about PUW machines?",
+     "opts": [
+      "Their material makes them cost-efficient.",
+      "They can wrap an umbrella in less than one second.",
+      "Their wheels allow them to be moved around.",
+      "They contain a receptacle for used bags."
+     ],
+     "ans": "C",
+     "type": "inference",
+     "exp": "\"The stand is mobile and thus can be rolled around to different locations\" hàm ý có bánh xe."
+    },
+    {
+     "n": 192,
+     "q": "What does the price list indicate about bags?",
+     "opts": [
+      "They are available to buy in different quantities.",
+      "They fit in all brands of umbrella-wrapping machines.",
+      "They are not included in the price of PUW machines.",
+      "They are sold in retail stores."
+     ],
+     "ans": "A",
+     "type": "detail",
+     "exp": "Có hộp 3,000 túi (192) và hộp 1,000 túi (194), tức bán theo số lượng khác nhau. Máy đã kèm sẵn túi và túi chỉ bán online."
+    },
+    {
+     "n": 193,
+     "q": "What is suggested about Mr. Barr?",
+     "opts": [
+      "He is a longtime customer of Protecto.",
+      "He received an umbrella with his order.",
+      "He works in a quiet office building.",
+      "He recently changed jobs."
+     ],
+     "ans": "B",
+     "type": "inference",
+     "exp": "Anh mua máy vào tháng 11 (\"in November, we decided to try a PUW machine\"), đúng đợt khuyến mãi tặng ô khi mua máy trong tháng 11."
+    },
+    {
+     "n": 194,
+     "q": "What is the cost of the product that Mr. Barr reviewed?",
+     "opts": [
+      "$35",
+      "$100",
+      "$350",
+      "$450"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "Anh mua máy hai thiết bị (\"the PUW machine with two devices\"), mã 143 giá $450."
+    },
+    {
+     "n": 195,
+     "q": "What problem does Mr. Barr describe?",
+     "opts": [
+      "Protecto products are not modern-looking.",
+      "Visitors were not using an umbrella stand.",
+      "The lobby of his building is not clean.",
+      "Some disposable umbrella bags were too small."
+     ],
+     "ans": "B",
+     "type": "detail",
+     "exp": "\"We used to have a large umbrella stand ... but only a few people used it.\""
+    }
+   ]
+  },
+  {
+   "range": "196-200",
+   "kind": "Triple passage",
+   "docs": [
+    {
+     "title": "Web page",
+     "text": "https://www.croydonconstruction.co.nz/news\nHome | News | Jobs | Contact Us\n\nIn December, Croydon Construction will mark 25 years in business on the South Island of New Zealand. We take great pride in the many buildings we have built here in Christchurch, where our headquarters are located, and in other locations along the South Island's east coast.\nWe have been busy recently with some exciting projects. In Christchurch, we are building the Willoughby Medical Clinic on Grove Road, with a grand opening date of 1 November, and we are expanding the Blakefield Community Centre on Springdale Avenue. In Ashburton, we have nearly finished a 107-unit apartment complex on Passerine Way and have just broken ground on the new wing of the Dismus School on Sixth Street. Steve Kogler is our new chief site engineer.\nAre you interested in employment with Croydon Construction? We're hiring for both office and jobsite positions. Go to our Jobs page to view open positions and to apply."
+    },
+    {
+     "title": "E-mail 1",
+     "text": "To: Sanaa Rahija <srahija@wilmawindows.co.nz>\nFrom: Zack Makoare <zmakoare@croydonconstruction.co.nz>\nDate: 15 August\nSubject: Shipment overdue\n\nDear Ms. Rahija:\nI am writing to check on the status of order 47992, which should have arrived here by 31 July and is now two weeks overdue. We are extremely concerned. The building's completion date cannot be postponed. Please let me know when we can expect our windows to arrive. We shall withhold the balance of payment until the items have been received. Wilma Windows has been our supplier for many years, and this is the first time a problem like this has occurred.\nThank you for your prompt attention to this matter.\nSincerely,\nZack Makoare\nConstruction Manager, Croydon Construction"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Zack Makoare <zmakoare@croydonconstruction.co.nz>\nFrom: Sanaa Rahija <srahija@wilmawindows.co.nz>\nDate: 16 August\nSubject: RE: Shipment overdue\n\nDear Mr. Makoare:\nPlease accept my apologies for the lateness of order 47992. A machine in our factory malfunctioned, creating flaws in the window glass. The machine has been repaired, and the factory is back to its usual production schedule. We are expediting your order and will ship it tomorrow. It will arrive at your medical clinic construction site on 20 August. As a goodwill gesture, we will refund your entire shipping fee.\nSincerely,\nSanaa Rahija"
+    }
+   ],
+   "qs": [
+    {
+     "n": 196,
+     "q": "What is suggested on the Web page about Croydon Construction?",
+     "opts": [
+      "It recently hired Mr. Kogler.",
+      "It has been in business for only a short time.",
+      "It is planning to move its headquarters to Christchurch.",
+      "It completes projects in countries outside of New Zealand."
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "\"Steve Kogler is our new chief site engineer\" nghĩa là công ty mới thuê ông. Công ty hoạt động 25 năm và trụ sở đã ở Christchurch."
+    },
+    {
+     "n": 197,
+     "q": "According to the Web page, what should job applicants do?",
+     "opts": [
+      "Visit the company headquarters in person",
+      "Attend a career fair",
+      "Contact the hiring manager by e-mail",
+      "Submit an application online"
+     ],
+     "ans": "D",
+     "type": "detail",
+     "exp": "\"Go to our Jobs page to view open positions and to apply.\""
+    },
+    {
+     "n": 198,
+     "q": "In the second e-mail, what problem does Ms. Rahija describe?",
+     "opts": [
+      "The wrong product was manufactured.",
+      "The factory was understaffed.",
+      "Some equipment did not operate properly.",
+      "Some items in an order broke during transport."
+     ],
+     "ans": "C",
+     "type": "detail",
+     "exp": "\"A machine in our factory malfunctioned\" tức thiết bị hoạt động sai."
+    },
+    {
+     "n": 199,
+     "q": "Where most likely will order 47992 be delivered?",
+     "opts": [
+      "To Grove Road",
+      "To Springdale Avenue",
+      "To Passerine Way",
+      "To Sixth Street"
+     ],
+     "ans": "A",
+     "type": "inference",
+     "exp": "Email 2: giao đến \"your medical clinic construction site\"; trang web cho biết Willoughby Medical Clinic ở Grove Road."
+    },
+    {
+     "n": 200,
+     "q": "What can be concluded about Mr. Makoare?",
+     "opts": [
+      "He plans to retire on November 1.",
+      "He wants to change his order to a better type of window glass.",
+      "He will probably have to postpone a building's completion date.",
+      "He will soon pay a supplier in full."
+     ],
+     "ans": "D",
+     "type": "inference",
+     "exp": "Ông nói sẽ \"withhold the balance of payment until the items have been received\"; hàng sẽ đến ngày 20/8 nên sau đó ông sẽ thanh toán nốt cho nhà cung cấp."
+    }
+   ]
+  }
+ ]
+}
