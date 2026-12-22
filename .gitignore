@@ -9,3 +9,4 @@ __pycache__/
 .env.local
 .env*.local
 src/LISTENING/Audio.zip
+__MACOSX/
