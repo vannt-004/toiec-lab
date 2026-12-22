@@ -179,11 +179,8 @@ export function mastery(s) {
 export function maskExample(v) {
   const ex = v.ex || "";
   const i = ex.toLowerCase().indexOf(v.w.toLowerCase());
-  return i < 0
-    ? null
-    : {
-        before: ex.slice(0, i),
-        word: ex.slice(i, i + v.w.length),
-        after: ex.slice(i + v.w.length),
-      };
+  if (i < 0) return null;
+  // phủ trọn cả từ khi câu dùng dạng có đuôi (purchase → purchased, update → updates)
+  const end = i + v.w.length + (ex.slice(i + v.w.length).match(/^[a-z]*/i)?.[0].length || 0);
+  return { before: ex.slice(0, i), word: ex.slice(i, end), after: ex.slice(end) };
 }

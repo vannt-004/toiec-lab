@@ -1,133 +1,137 @@
-import { SourceSwitcher, activeSource } from "./SourceSwitcher.jsx";
+import { SourceSwitcher } from "./SourceSwitcher.jsx";
 import React, { useEffect, useState } from "react";
 import {
-  BookOpen,
   LayoutDashboard,
   Library,
+  BookOpenText,
   CalendarDays,
   Layers,
-  Target,
   ArrowLeftRight,
   GraduationCap,
   ListTree,
   Link2,
   NotebookPen,
-  ClipboardList,
+  Timer,
+  Languages,
+  Headphones,
   PanelLeftClose,
   PanelLeftOpen,
-  Flame,
-  ChevronRight,
-  Sparkles,
-  Award,
+  Volume2,
+  VolumeX,
+  Settings,
 } from "lucide-react";
+import { soundOn, setSound } from "./sound.js";
+
+// Nhóm theo Ngũ hành; mỗi mục: [url, nhãn, icon, hành, alias]
 const groups = [
-  ["KHÔNG GIAN HỌC TẬP", [["/", "Tổng quan", LayoutDashboard]]],
+  [["/", "Tổng quan", LayoutDashboard, "kim"]],
   [
-    "TỪ VỰNG",
-    [
-      ["/vocab", "Danh sách từ", Library],
-      ["/mastery", "Thẻ thông thạo", Award, "Mới"],
-      ["/schedule", "Lịch học từ", CalendarDays],
-      ["/flash", "Thẻ ghi nhớ", Layers],
-      ["/vquiz", "Kiểm tra từ", Target],
-      ["/p7", "Đồng nghĩa Part 7", ArrowLeftRight],
-    ],
+    ["/vocab", "Từ vựng", Library, "moc", ["/vocab", "/topics", "/mastery"]],
+    ["/reading", "Bài đọc", BookOpenText, "moc"],
+    ["/schedule", "Lịch học", CalendarDays, "moc"],
+    ["/flash", "Ôn tập", Layers, "moc", ["/flash", "/vquiz"]],
+    ["/p7", "Đồng nghĩa", ArrowLeftRight, "moc"],
   ],
   [
-    "NGỮ PHÁP & MẪU CÂU",
-    [
-      ["/grammar", "Ngữ pháp", GraduationCap],
-      ["/structures", "Cấu trúc theo câu", ListTree],
-      ["/phrases", "Cụm từ & cấu trúc", Link2],
-      ["/patterns", "Mẫu câu", NotebookPen],
-    ],
+    ["/grammar", "Ngữ pháp", GraduationCap, "tho"],
+    ["/structures", "Cấu trúc", ListTree, "tho"],
+    ["/phrases", "Cụm từ", Link2, "tho"],
+    ["/patterns", "Mẫu câu", NotebookPen, "tho"],
   ],
-  ["LUYỆN TẬP", [["/practice", "Luyện đề", ClipboardList]]],
+  [
+    ["/practice", "Luyện đề", Timer, "hoa"],
+    ["/listening", "Luyện nghe", Headphones, "thuy"],
+    ["/translate", "Dịch & viết", Languages, "thuy", ["/translate", "/writing"]],
+  ],
+  [["/settings", "Cài đặt", Settings, "kim", ["/settings", "/sound"]]],
 ];
-export function Sidebar({ due = 0, streak = 0 }) {
-  const [collapsed, C] = useState(
-      () => localStorage.getItem("ets-sidebar") === "collapsed",
-    ),
-    [path, P] = useState(location.hash.split("?")[0] || "#/");
+
+// Logo TOEIC Lab: hoa năm cánh; cánh ứng với khu vực đang học sáng lên.
+const PETALS = ["moc", "hoa", "tho", "kim", "thuy"];
+function BrandLogo() {
+  return (
+    <span className="brand-mark" aria-hidden="true">
+      <svg className="brand-logo" viewBox="0 0 36 36" width="36" height="36">
+        {PETALS.map((e, i) => (
+          <g key={e} transform={`rotate(${i * 72} 18 18)`}>
+            <path data-el={e} className="bl-petal" d="M18 17.4C13.9 14.6 13.2 8.6 18 2.6c4.8 6 4.1 12 0 14.8z" />
+          </g>
+        ))}
+        <circle cx="18" cy="18" r="2.2" className="bl-core" />
+      </svg>
+    </span>
+  );
+}
+
+export function Sidebar({ due = 0 }) {
+  const [collapsed, C] = useState(() => localStorage.getItem("ets-sidebar") === "collapsed"),
+    [path, P] = useState(location.hash.split("?")[0] || "#/"),
+    [sound, setS] = useState(soundOn);
   useEffect(() => {
-    document
-      .querySelector(".shell")
-      .classList.toggle("sidebar-collapsed", collapsed);
+    document.querySelector(".shell").classList.toggle("sidebar-collapsed", collapsed);
     localStorage.setItem("ets-sidebar", collapsed ? "collapsed" : "open");
   }, [collapsed]);
   useEffect(() => {
     const f = () => P(location.hash.split("?")[0] || "#/");
+    const s = () => setS(soundOn());
     addEventListener("hashchange", f);
-    return () => removeEventListener("hashchange", f);
+    addEventListener("ets-sound-changed", s);
+    return () => {
+      removeEventListener("hashchange", f);
+      removeEventListener("ets-sound-changed", s);
+    };
   }, []);
   return (
     <>
       <div className="sidebar-brand">
-        <a href="#/" aria-label="ETS Reading 2026">
-          <span className="brand-mark">
-            <BookOpen size={23} />
-          </span>
+        <a href="#/" aria-label="TOEIC Lab — Tổng quan">
+          <BrandLogo />
           <span className="brand-copy">
-            ETS Reading<small>2026 EDITION</small>
+            TOEIC Lab
           </span>
         </a>
-        <button
-          className="collapse-toggle"
-          aria-label={collapsed ? "Mở rộng sidebar" : "Thu gọn sidebar"}
-          aria-expanded={!collapsed}
-          onClick={() => C(!collapsed)}
-        >
-          {collapsed ? (
-            <PanelLeftOpen size={17} />
-          ) : (
-            <PanelLeftClose size={17} />
-          )}
-        </button>
       </div>
-      <SourceSwitcher />
       <nav className="nav" aria-label="Chính">
-        {groups.map(([title, links]) => (
-          <div className="nav-group" key={title}>
-            <h6>{title}</h6>
-            {links.map(([url, name, Icon, badge]) => (
-              <a
-                key={url}
-                href={"#" + url}
-                className={
-                  (url === "/" ? path === "#/" : path.startsWith("#" + url))
-                    ? "on"
-                    : ""
-                }
-                title={name}
-              >
-                <Icon size={18} />
-                <span className="nav-label">{name}</span>
-                {badge && <span className="new-badge">{badge}</span>}
-                {url === "/flash" && due > 0 && (
-                  <span className="due-badge">{due > 99 ? "99+" : due}</span>
-                )}
-              </a>
-            ))}
+        {groups.map((links, gi) => (
+          <div className="nav-group" key={gi}>
+            {links.map(([url, name, Icon, el, alias]) => {
+              const on = url === "/" ? path === "#/" : (alias || [url]).some((u) => path.startsWith("#" + u));
+              return (
+                <a key={url} href={"#" + url} className={on ? "on" : ""} title={name} data-el={el} aria-current={on ? "page" : undefined}>
+                  <span className="nav-ico">
+                    <Icon size={16} strokeWidth={2.1} />
+                  </span>
+                  <span className="nav-label">{name}</span>
+                  {url === "/flash" && due > 0 && <span className="due-badge">{due > 99 ? "99+" : due}</span>}
+                </a>
+              );
+            })}
           </div>
         ))}
       </nav>
-      <div className="sidebar-bottom">
-        <div className="streak-note">
-          <Flame size={21} />
-          <span>
-            {streak ? `${streak} ngày giữ nhịp!` : "Bắt đầu chuỗi ngày mới"}
-            <small>Mỗi ngày một bước tiến.</small>
-          </span>
-        </div>
-        <a className="sidebar-cta" href="#/flash">
-          <Sparkles size={15} /> Học một chút hôm nay <ChevronRight size={14} />
-        </a>
-        <div className="profile">
-          <span>YOU</span>
-          <div>
-            Học theo nhịp của bạn<small>Tiến độ lưu trên thiết bị</small>
-          </div>
-          <span className="online-dot" />
+      <div className="side-foot">
+        <SourceSwitcher />
+        <div className="side-tools">
+          <button
+            type="button"
+            className="icon-btn"
+            aria-label={sound ? "Tắt âm thanh" : "Bật âm thanh"}
+            title={sound ? "Tắt âm thanh" : "Bật âm thanh"}
+            aria-pressed={sound}
+            onClick={() => setSound(!sound)}
+          >
+            {sound ? <Volume2 size={17} /> : <VolumeX size={17} />}
+          </button>
+          <button
+            type="button"
+            className="icon-btn"
+            aria-label={collapsed ? "Mở rộng thanh bên" : "Thu gọn thanh bên"}
+            title={collapsed ? "Mở rộng" : "Thu gọn"}
+            aria-expanded={!collapsed}
+            onClick={() => C(!collapsed)}
+          >
+            {collapsed ? <PanelLeftOpen size={17} /> : <PanelLeftClose size={17} />}
+          </button>
         </div>
       </div>
     </>

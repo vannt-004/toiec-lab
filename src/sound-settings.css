@@ -1,0 +1,116 @@
+/* Màn "Âm thanh & tập trung" — dùng token Ngũ hành (--el-*) của element-aura.css */
+.snd { display: grid; gap: 16px; max-width: 920px; }
+.snd-card {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: grid; gap: 4px; padding: 18px 20px 14px; border-radius: 18px;
+  background: #fff; border: 1px solid var(--line);
+}
+.snd-card::before {
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background: radial-gradient(90% 70% at 100% 0%, var(--el-tint), transparent 60%);
+}
+.snd-card h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 16px; }
+.snd-card h2 svg { color: var(--el-primary); }
+
+.snd-row { display: flex; align-items: center; gap: 16px; padding: 10px 0; border-top: 1px solid var(--line); cursor: pointer; }
+.snd-card h2 + .snd-row { border-top: 0; }
+.snd-row.off { opacity: 0.5; }
+.snd-row-t { display: grid; gap: 2px; flex: 1; min-width: 0; }
+.snd-row-t b { font-size: 14px; font-weight: 600; }
+.snd-row-t small { font-size: 12.5px; color: var(--ink2); line-height: 1.4; }
+
+/* công tắc kiểu iOS */
+html body input.snd-switch {
+  appearance: none; -webkit-appearance: none; flex: none; position: relative; width: 46px; height: 28px; margin: 0;
+  border-radius: 99px; background: #e3e5ea; cursor: pointer; transition: background 0.25s var(--el-ease, ease);
+}
+html body input.snd-switch::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25) !important; transition: transform 0.25s var(--el-ease, ease);
+}
+html body input.snd-switch:checked { background: linear-gradient(135deg, var(--el-secondary), var(--el-glow)); }
+html body input.snd-switch:checked::after { transform: translateX(18px); }
+html body input.snd-switch:focus-visible { outline: 2px solid var(--el-secondary); outline-offset: 2px; }
+
+/* thanh trượt */
+.snd-slider { display: flex; align-items: center; gap: 10px; flex: 0 1 360px; }
+html body .snd-slider input[type="range"] {
+  flex: 1; appearance: none; -webkit-appearance: none; height: 6px; border-radius: 99px; margin: 0;
+  background: linear-gradient(90deg, var(--el-secondary), var(--el-glow)) 0 0 / var(--v) 100% no-repeat, #e7e9ee;
+  cursor: pointer;
+}
+html body .snd-slider input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 20px; height: 20px; border-radius: 50%; background: #fff;
+  border: 2px solid var(--el-secondary); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2) !important;
+}
+html body .snd-slider input[type="range"]::-moz-range-thumb {
+  width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 2px solid var(--el-secondary);
+}
+.snd-slider output { width: 30px; text-align: right; font: 600 13px var(--font); color: var(--ink2); font-variant-numeric: tabular-nums; }
+.snd-try, .snd-chips button {
+  display: inline-flex; align-items: center; gap: 5px; padding: 6px 11px; border-radius: 99px;
+  border: 1px solid var(--line); background: #fff; color: var(--ink); font: 600 12.5px var(--font); cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+.snd-try:hover:not(:disabled) { border-color: var(--el-border); color: var(--el-primary); }
+.snd-try:disabled, .snd-chips button:disabled { opacity: 0.45; cursor: default; }
+
+.snd-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 4px 0 6px; font-size: 12.5px; color: var(--ink2); }
+.snd-chips.off { opacity: 0.6; }
+.snd-chips button[data-el="thuy"] { --c: #0ea5e9; } .snd-chips button[data-el="moc"] { --c: #10b981; }
+.snd-chips button[data-el="hoa"] { --c: #e11d48; } .snd-chips button[data-el="tho"] { --c: #b45309; }
+.snd-chips button[data-el="kim"] { --c: #94a3b8; }
+.snd-chips button:hover:not(:disabled) { border-color: var(--c); background: color-mix(in srgb, var(--c) 8%, white); }
+.snd-glyph { display: inline-grid; place-items: center; line-height: 0; }
+.snd-glyph[data-el="thuy"] { color: #0ea5e9; } .snd-glyph[data-el="moc"] { color: #10b981; }
+.snd-glyph[data-el="hoa"] { color: #e11d48; } .snd-glyph[data-el="tho"] { color: #b45309; }
+.snd-glyph[data-el="kim"] { color: #a8915a; }
+
+/* thẻ chọn âm nền */
+.snd-modes { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; padding: 6px 0 10px; }
+.snd-mode {
+  --c: var(--el-secondary);
+  position: relative; display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; column-gap: 10px; row-gap: 2px;
+  align-items: start; text-align: left; padding: 12px; border-radius: 14px; cursor: pointer;
+  background: #fff; border: 1px solid var(--line); color: var(--ink);
+  transition: border-color 0.25s var(--el-ease, ease), background 0.25s, box-shadow 0.25s, transform 0.18s;
+}
+.snd-mode[data-el="thuy"] { --c: #0ea5e9; } .snd-mode[data-el="moc"] { --c: #10b981; }
+.snd-mode[data-el="hoa"] { --c: #e11d48; } .snd-mode[data-el="tho"] { --c: #b45309; }
+.snd-mode[data-el="kim"] { --c: #b89b55; }
+.snd-mode-ico { grid-row: span 3; width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center;
+  background: color-mix(in srgb, var(--c) 12%, white); color: var(--c); }
+.snd-mode b { font-size: 14px; }
+.snd-mode small { font-size: 12px; color: var(--ink2); line-height: 1.35; }
+.snd-mode em { font-style: normal; font-size: 11px; font-weight: 700; color: var(--c); }
+.snd-mode:hover { border-color: color-mix(in srgb, var(--c) 55%, white); transform: translateY(-1px); }
+html body .snd-mode.on {
+  border-color: var(--c); background: linear-gradient(135deg, color-mix(in srgb, var(--c) 9%, white), #fff 70%);
+  box-shadow: 0 0 0 1px var(--c), 0 8px 20px -12px var(--c) !important;
+}
+.snd-mode.on::after {
+  content: "✓"; position: absolute; top: 8px; right: 10px; width: 20px; height: 20px; border-radius: 50%;
+  display: grid; place-items: center; font: 700 11px var(--font); color: #fff; background: var(--c);
+}
+.snd-note { margin: 0; font-size: 12.5px; color: var(--ink2); }
+
+@media (prefers-reduced-motion: reduce) {
+  .snd-mode, html body input.snd-switch, html body input.snd-switch::after { transition: none; }
+}
+
+/* mục lục nhanh */
+.snd-jump { display: flex; flex-wrap: wrap; gap: 6px; margin-top: -4px; }
+.snd-jump a { padding: 6px 12px; border-radius: 99px; border: 1px solid var(--line); background: #fff; color: var(--ink2); font: 600 12.5px var(--font); text-decoration: none; transition: border-color 0.2s, color 0.2s; }
+.snd-jump a:hover { border-color: var(--el-border); color: var(--el-primary); }
+.snd-card { scroll-margin-top: 80px; }
+.snd-sub { margin: -2px 0 8px; font-size: 12.5px; color: var(--ink2); }
+.snd .vs-panel { display: grid; gap: 12px; max-width: 560px; }
+
+/* thẻ chọn âm nền: ghi đè style nút chung của .edtech */
+html body .snd button.snd-mode {
+  display: grid; grid-template-columns: 38px minmax(0, 1fr); grid-auto-rows: auto; column-gap: 12px; row-gap: 3px;
+  align-content: start; justify-items: start; height: auto; min-height: 0; white-space: normal; padding: 14px 14px 12px;
+}
+html body .snd button.snd-mode > .snd-mode-ico { grid-column: 1; grid-row: 1 / span 3; }
+html body .snd button.snd-mode > :not(.snd-mode-ico) { grid-column: 2; }
+html body .snd button.snd-mode b { font-size: 14px; line-height: 1.25; padding-right: 22px; }

@@ -4,3 +4,8 @@ dist/
 .collection-import/
 *.pdf
 *.log
+tools/listening/.work/
+__pycache__/
+.env.local
+.env*.local
+src/LISTENING/Audio.zip

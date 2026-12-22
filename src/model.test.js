@@ -291,3 +291,85 @@ test("sentences: tìm câu thật chứa từ (kể cả biến thể và cụm 
   assert.ok(p[0].text.includes("on time"));
   assert.equal(idx.has({ id: "ghost", w: "ghost" }), false);
 });
+
+import "../translate-core.js";
+const TR = globalThis.ETS_TRANSLATE;
+test("luyện dịch: dựng câu hoàn chỉnh và bản dịch chuẩn từ Dịch nghĩa", () => {
+  const ref = TR.buildReference({
+    part: 5, n: 1, q: "The ______ shop will close.", opts: ["last", "lasts"], ans: "A",
+    exp: "Dịch nghĩa:\nCửa hàng ______ sẽ đóng cửa.\n(A) cuối cùng\n(B) kéo dài\n\nGiải thích:\nx",
+  });
+  assert.equal(ref.en, "The last shop will close.");
+  assert.equal(ref.vi, "Cửa hàng cuối cùng sẽ đóng cửa.");
+  assert.equal(TR.buildReference({ part: 5, n: 1, q: "A ____ b", opts: ["x"], ans: "A", exp: "Giải thích ngắn" }), null);
+});
+test("luyện dịch: chấm điểm đúng thứ hạng", () => {
+  const ref = "Trong suốt chương trình onboarding, nhân viên mới phát triển những thói quen hiệu quả.";
+  const s = (u) => TR.compare(u, ref).score;
+  assert.equal(s(ref), 100);
+  assert.ok(s("Trong suốt chương trình onboarding nhan vien moi phat trien nhung thoi quen hieu qua") >= 80, "thiếu dấu vẫn khớp");
+  assert.ok(s("Nhân viên mới phát triển thói quen hiệu quả") > s("Hôm nay trời đẹp quá"));
+  assert.ok(s("Hôm nay trời đẹp quá, tôi muốn đi chơi") < 20);
+  assert.equal(s(""), 0);
+});
+test("luyện dịch ETS: 298 câu Part 5 có bản dịch bổ sung, câu ghép đúng và bỏ nhãn đáp án", async () => {
+  const fs = await import("node:fs"), vm = await import("node:vm");
+  const ctx = {}; ctx.window = ctx; vm.createContext(ctx);
+  for (const f of ["ets-2026-data.js", "ets-p5-vi.js"]) vm.runInContext(fs.readFileSync(new URL("../" + f, import.meta.url), "utf8"), ctx);
+  let n = 0;
+  for (const t of ctx.DATA.tests) for (const q of t.part5) {
+    const r = TR.buildReference({ ...q, part: 5 }, ctx.ETS_P5_VI[`${t.test}-${q.n}`]);
+    if (r) { n++; assert.ok(r.vi.length > 8); }
+  }
+  assert.equal(n, 298);
+  const r = TR.buildReference({ part: 5, n: 101, q: "Reliable ______ gas.", opts: ["A so", "B but", "C and", "D nor"], ans: "C" }, "x y z w v u t s");
+  assert.equal(r.en, "Reliable and gas.");
+});
+test("luyện dịch ETS Part 6: câu chứa chỗ trống được ghép đủ đáp án và có bản dịch", async () => {
+  const fs = await import("node:fs"), vm = await import("node:vm");
+  const ctx = {}; ctx.window = ctx; vm.createContext(ctx);
+  for (const f of ["ets-2026-data.js", "ets-p6-vi.js"]) vm.runInContext(fs.readFileSync(new URL("../" + f, import.meta.url), "utf8"), ctx);
+  let n = 0;
+  for (const t of ctx.DATA.tests) for (const p of t.part6) for (const q of p.qs) {
+    const r = TR.buildReference({ ...q, part: 6, passage: p.text, sibs: p.qs }, ctx.ETS_P6_VI[`${t.test}-${q.n}`]);
+    if (r) { n++; assert.ok(!/\[\d+\]/.test(r.en)); }
+  }
+  assert.equal(n, Object.keys(ctx.ETS_P6_VI).length);
+  assert.ok(n >= 140);
+});
+
+// ---- Thùng rác từ vựng ----
+import { withTrash, activeWords, trashedWords, viewState, isTrashed, trashCount } from "./trash.js";
+test("thùng rác: đưa vào / khôi phục không làm mất tiến độ SRS và không sửa state cũ", () => {
+  const s0 = { srs: { a: { b: 3 } }, stars: {}, trash: {} };
+  const s1 = withTrash(s0, ["a", "b"], true, 111);
+  assert.deepEqual(s1.trash, { a: 111, b: 111 });
+  assert.deepEqual(s0.trash, {}, "state cũ giữ nguyên");
+  assert.equal(s1.srs, s0.srs, "tiến độ SRS không bị đụng tới");
+  const s2 = withTrash(s1, ["a"], false);
+  assert.equal(isTrashed(s2, "a"), false);
+  assert.equal(isTrashed(s2, "b"), true);
+  assert.equal(trashCount(s2), 1);
+  assert.equal(trashCount({}), 0, "state cũ chưa có trường trash vẫn dùng được");
+});
+test("thùng rác: activeWords / trashedWords tách đúng, thùng rác trống giữ nguyên tham chiếu", () => {
+  const words = [{ id: "a" }, { id: "b" }, { id: "c" }];
+  assert.equal(activeWords(words, {}), words);
+  assert.equal(activeWords(words, { trash: {} }), words);
+  const st = { trash: { b: 1 } };
+  assert.deepEqual(activeWords(words, st).map((w) => w.id), ["a", "c"]);
+  assert.deepEqual(trashedWords(words, st).map((w) => w.id), ["b"]);
+});
+test("thùng rác: viewState bỏ từ khỏi lịch học nhưng giữ nguyên chuỗi ngày học (activity)", () => {
+  const state = {
+    trash: { b: 1 },
+    plan: { start: "2026-01-01", end: "2026-01-02", days: { "2026-01-01": ["a", "b"], "2026-01-02": ["b", "c"] } },
+    activity: { "2026-01-01": { learned: ["b"], reviews: 0, quiz: 0 } },
+  };
+  const v = viewState(state);
+  assert.deepEqual(v.plan.days, { "2026-01-01": ["a"], "2026-01-02": ["c"] });
+  assert.equal(v.activity, state.activity);
+  assert.deepEqual(state.plan.days["2026-01-01"], ["a", "b"], "state gốc không bị sửa");
+  const none = { plan: state.plan };
+  assert.equal(viewState(none), none, "không có thùng rác thì trả nguyên state");
+});

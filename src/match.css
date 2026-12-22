@@ -1,0 +1,52 @@
+/* Mini game Ghép đôi */
+.mg { max-width: 860px; margin: 0 auto; }
+.mg-bar { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.mg-title { display: inline-flex; align-items: center; gap: 8px; font: 700 20px var(--display); }
+.mg-title svg { color: var(--moc-ink); }
+.mg-rounds { display: inline-flex; gap: 5px; }
+.mg-rounds i { width: 22px; height: 6px; border-radius: 9px; background: var(--fill); }
+.mg-rounds i.ok { background: var(--moc); }
+.mg-rounds i.cur { background: var(--tho); }
+.mg-spacer { flex: 1; }
+.mg-pill, .mg-combo {
+  display: inline-flex; align-items: center; gap: 5px; height: 32px; padding: 0 12px; border-radius: 99px;
+  background: #fff; border: 1px solid var(--line); font: 650 14px var(--font); font-variant-numeric: tabular-nums;
+}
+.mg-combo { background: var(--tho-soft); color: var(--tho-ink); border-color: transparent; animation: mg-pop 0.35s var(--ease); }
+@keyframes mg-pop { 0% { transform: scale(0.6); } 60% { transform: scale(1.15); } 100% { transform: none; } }
+.mg-board { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; animation: ios-in 0.35s var(--ease) both; }
+.mg-col { display: grid; gap: 10px; align-content: start; }
+html body .mg-tile {
+  min-height: 58px; padding: 10px 14px; border-radius: 16px; border: 1.5px solid var(--line); background: #fff;
+  color: var(--ink); font: 600 15.5px/1.3 var(--font); text-align: center; cursor: pointer;
+  transition: transform 0.15s var(--ease), background 0.2s, border-color 0.2s, opacity 0.3s;
+}
+html body .mg-tile[lang="en"] { font-size: 17px; font-weight: 700; }
+html body .mg-tile:hover:not(:disabled) { border-color: var(--moc); }
+html body .mg-tile:active:not(:disabled) { transform: scale(0.96); }
+html body .mg-tile.sel { background: var(--thuy-soft); border-color: var(--thuy); color: var(--thuy-ink); }
+html body .mg-tile.bad { background: #fbeeee; border-color: #efb3b1; color: var(--bad); animation: mg-shake 0.42s; }
+html body .mg-tile.done { background: var(--moc-soft); border-color: var(--moc); color: var(--moc-ink); opacity: 0.45; transform: scale(0.97); cursor: default; }
+@keyframes mg-shake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+
+.mg-end { display: grid; justify-items: center; gap: 12px; padding: 30px 20px; text-align: center; }
+.mg-trophy { width: 64px; height: 64px; border-radius: 20px; display: grid; place-items: center; background: var(--tho-soft); color: var(--tho-ink); }
+.mg-final { font: 700 48px/1 var(--display); letter-spacing: -0.03em; }
+.mg-record { padding: 3px 10px; border-radius: 99px; background: var(--hoa-soft); color: var(--hoa-ink); font-weight: 700; font-size: 13px; }
+.mg-stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.mg-stats span { display: inline-flex; align-items: center; gap: 5px; padding: 6px 12px; border-radius: 99px; background: var(--fill2); font-weight: 650; color: var(--ink2); }
+.mg-missed { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: 640px; }
+.mg-missed span { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 10px; background: #fbeeee; color: var(--ink2); font-size: 13px; }
+.mg-missed svg { color: var(--bad); }
+.mg-missed b { color: var(--ink); }
+.mg-actions { display: flex; gap: 8px; margin-top: 4px; }
+html body .mg-actions .btn { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+.mg-empty { display: grid; place-items: center; padding: 40px; color: var(--ink3); }
+
+/* lối vào game ở màn Ôn tập */
+.mg-entry { display: flex; align-items: center; gap: 14px; }
+.mg-entry-ico { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--moc-soft); color: var(--moc-ink); flex: none; }
+.mg-entry > div { flex: 1; }
+.mg-entry b { font-size: 16px; }
+.mg-entry small { display: block; color: var(--ink2); }
+@media (max-width: 580px) { .mg-board { gap: 8px; } html body .mg-tile { font-size: 14px; min-height: 52px; padding: 8px; } html body .mg-tile[lang="en"] { font-size: 15px; } }

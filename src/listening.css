@@ -1,0 +1,233 @@
+/* Luyện nghe & chép chính tả — dùng màu nhấn của trang (--accent*) như các khu vực khác. */
+.ls { --ls-line: #e4e7ee; --ls-ink: #1c1f26; --ls-mute: #6b7280; --ok: #15803d; --ok-soft: #e7f6ec; --bad: #c2410c; --bad-soft: #fdeee6; --mid: #a16207; --mid-soft: #fdf5dc; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; color: var(--ls-ink); min-width: 0; }
+.ls-dict, .ls-quiz-main, .ls-card, .ls-lines, .ls-lines li { min-width: 0; }
+.ls .sp { flex: 1; }
+.edtech .ls button { min-height: 0; font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 10px; gap: 6px; }
+.edtech .ls button:disabled { opacity: 0.4; cursor: not-allowed; }
+.edtech .ls button.ls-primary { background: var(--accent); border-color: transparent; color: var(--on-accent, #fff); }
+.edtech .ls button.ls-primary:hover:not(:disabled) { filter: brightness(1.08); background: var(--accent); }
+.edtech .ls button.ls-ico { padding: 7px; border-radius: 9px; }
+.edtech .ls button.ls-ico.on { background: var(--accent-soft); border-color: var(--accent-line, var(--accent)); color: var(--accent-ink); }
+.ls kbd { font: 600 11px/1 ui-monospace, "JetBrains Mono", monospace; padding: 2px 5px; border: 1px solid var(--ls-line); border-bottom-width: 2px; border-radius: 5px; background: #fff; color: #3a4150; }
+.ls-note { color: var(--ls-mute); font-size: 13px; margin: 0; }
+
+/* ---- trang tổng ---- */
+.ls-stats { display: flex; flex-wrap: wrap; gap: 10px; align-items: stretch; }
+.ls-stats > div { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; padding: 12px 16px; border-radius: 14px; background: #fff; border: 1px solid var(--ls-line); min-width: 150px; }
+.ls-stats > div svg { grid-row: span 2; color: var(--accent-ink); }
+.ls-stats b { font-size: 20px; line-height: 1.1; }
+.ls-stats span { font-size: 12px; color: var(--ls-mute); }
+.ls-resume { display: inline-flex; align-items: center; gap: 8px; padding: 12px 16px; border-radius: 14px; background: var(--accent); color: var(--on-accent, #fff); font-weight: 650; text-decoration: none; margin-left: auto; align-self: center; }
+.ls-resume:hover { filter: brightness(1.08); }
+.ls-tests { display: flex; flex-wrap: wrap; gap: 6px; }
+.ls-tests a { position: relative; overflow: hidden; padding: 7px 14px 9px; border-radius: 10px; background: #fff; border: 1px solid var(--ls-line); color: #3a4150; font-weight: 600; font-size: 13px; text-decoration: none; }
+.ls-tests a i { position: absolute; left: 0; bottom: 0; height: 3px; width: var(--w); background: var(--accent); opacity: 0.7; }
+.ls-tests a.on { background: var(--accent-soft); border-color: var(--accent-line, var(--accent)); color: var(--accent-ink); }
+.ls-parts { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.ls-parts a { padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid var(--ls-line); color: var(--ls-mute); font-size: 13px; text-decoration: none; }
+.ls-parts a b { color: #3a4150; margin-right: 4px; }
+.ls-parts a.on { background: var(--accent); border-color: transparent; color: var(--on-accent, #fff); }
+.ls-parts a.on b { color: inherit; }
+.ls-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.ls-grid.p3, .ls-grid.p4 { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.ls-grid.p1 { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.ls-item { display: flex; flex-direction: column; gap: 6px; padding: 12px; border-radius: 14px; background: #fff; border: 1px solid var(--ls-line); color: var(--ls-ink); text-decoration: none; transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s; }
+.ls-item:hover { border-color: var(--accent); transform: translateY(-1px); box-shadow: 0 6px 18px rgba(20, 30, 60, 0.07); }
+.ls-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 9px; background: #f2f2f7; }
+.ls-item-h { display: flex; align-items: center; gap: 6px; font-size: 14px; }
+.ls-item-h svg { color: var(--accent-ink); }
+.ls-item-q { font-size: 12.5px; color: var(--ls-mute); line-height: 1.4; }
+.ls-item-s { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: auto; min-height: 20px; }
+.ls-item-s em { font-style: normal; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; display: inline-flex; align-items: center; gap: 3px; }
+em.good { background: var(--ok-soft); color: var(--ok); }
+em.mid { background: var(--mid-soft); color: var(--mid); }
+em.bad { background: var(--bad-soft); color: var(--bad); }
+em.dict { background: var(--accent-soft); color: var(--accent-ink); }
+.ls-tip { font-size: 12.5px; color: var(--ls-mute); margin: 4px 0 0; line-height: 1.5; }
+
+/* ---- màn một bài ---- */
+.ls-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ls-top h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+.ls-back { display: inline-flex; align-items: center; gap: 2px; font-size: 13px; font-weight: 600; text-decoration: none; color: var(--ls-mute); }
+.ls-back:hover { color: var(--accent-ink); }
+.ls-player { position: sticky; top: 8px; z-index: 5; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 10px 12px; border-radius: 16px; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(10px); border: 1px solid var(--ls-line); box-shadow: 0 6px 20px rgba(20, 30, 60, 0.06); }
+.edtech .ls .ls-play { width: 40px; height: 40px; padding: 0; border-radius: 50%; background: var(--accent); color: var(--on-accent, #fff); border-color: transparent; }
+.edtech .ls .ls-play:hover:not(:disabled) { background: var(--accent); filter: brightness(1.08); }
+.ls-bar { flex: 1; min-width: 160px; height: 10px; border-radius: 999px; background: #eceef3; position: relative; cursor: pointer; }
+.ls-bar:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.ls-bar > i { position: absolute; inset: 0 auto 0 0; border-radius: inherit; background: var(--accent); pointer-events: none; }
+.ls-bar > b { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: rgba(28, 31, 38, 0.22); border-radius: 2px; pointer-events: none; }
+.ls-bar-range { position: absolute; top: -4px; bottom: -4px; border-radius: 4px; background: color-mix(in srgb, var(--accent) 22%, transparent); pointer-events: none; }
+.ls-time { font: 500 12.5px/1 ui-monospace, "JetBrains Mono", monospace; color: var(--ls-mute); min-width: 86px; text-align: center; }
+.edtech .ls-player select { width: auto; min-width: 0; height: auto; padding: 6px 8px; border-radius: 9px; border: 1px solid var(--ls-line); background: #fff; font-size: 13px; font-weight: 600; }
+.ls-err { flex-basis: 100%; color: var(--bad); font-size: 12.5px; }
+.ls-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--ls-line); overflow-x: auto; scrollbar-width: none; }
+.ls-tabs a { white-space: nowrap; }
+.ls-tabs a { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; font-size: 13.5px; font-weight: 600; color: var(--ls-mute); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.ls-tabs a.on { color: var(--accent-ink); border-bottom-color: var(--accent); }
+.ls-foot-nav { display: flex; justify-content: space-between; gap: 10px; padding-top: 6px; }
+
+/* quiz */
+.ls-quiz { display: grid; gap: 14px; align-items: start; }
+.ls-quiz-main { display: grid; gap: 14px; min-width: 0; }
+.ls-quiz.p1 { grid-template-columns: minmax(0, 460px) minmax(0, 1fr); }
+.ls-photo { width: 100%; max-height: 62vh; object-fit: contain; border-radius: 14px; border: 1px solid var(--ls-line); background: #fff; }
+@media (max-width: 900px) { .ls-quiz.p1 { grid-template-columns: 1fr; } }
+.ls-graphic { margin: 0; display: grid; gap: 4px; justify-items: start; }
+.ls-graphic img { max-width: min(520px, 100%); border-radius: 12px; border: 1px solid var(--ls-line); background: #fff; }
+.ls-graphic figcaption { font-size: 12px; color: var(--ls-mute); display: inline-flex; gap: 4px; align-items: center; }
+.ls-q2 { margin: 0; font-size: 16px; }
+.ls-q2 em { color: var(--ls-mute); font-size: 13.5px; }
+.ls-qblock { border: 1px solid var(--ls-line); background: #fff; border-radius: 14px; padding: 12px 14px 14px; margin: 0; min-width: 0; }
+.ls-qblock legend { font-weight: 600; padding: 0 4px; font-size: 14.5px; }
+.ls-opts { display: grid; gap: 6px; margin-top: 6px; }
+.ls-opts.compact { display: flex; gap: 10px; }
+.ls-opt { display: flex; align-items: center; gap: 6px; }
+.edtech .ls .ls-opt > button:first-child { flex: 1; justify-content: flex-start; text-align: left; font-weight: 500; font-size: 14px; padding: 8px 10px; background: #fafbfc; }
+.ls-opts.compact .ls-opt > button:first-child { flex: none; }
+.ls-bub { width: 26px; height: 26px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid #cfd4de; font-weight: 700; font-size: 12.5px; color: #3a4150; }
+.ls-otext { flex: 1; }
+.ls-opt.sel .ls-bub { background: var(--accent); border-color: var(--accent); color: var(--on-accent, #fff); }
+.edtech .ls .ls-opt.sel > button:first-child { border-color: var(--accent); background: #fff; }
+.edtech .ls .ls-opt.right > button:first-child { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); opacity: 1; }
+.ls-opt.right .ls-bub { background: var(--ok); border-color: var(--ok); color: #fff; }
+.edtech .ls .ls-opt.wrong > button:first-child { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); opacity: 1; }
+.ls-opt.wrong .ls-bub { background: var(--bad); border-color: var(--bad); color: #fff; }
+.edtech .ls .ls-qblock.done .ls-opt > button:first-child { cursor: default; opacity: 1; }
+.ls-qblock.done .ls-opt:not(.right):not(.wrong) { opacity: 0.75; }
+.edtech .ls .ls-mini { padding: 7px; }
+.ls-actions { display: flex; gap: 10px; align-items: center; }
+.ls-result { font-weight: 700; font-size: 13.5px; padding: 6px 12px; border-radius: 999px; }
+.ls-result.good { background: var(--ok-soft); color: var(--ok); }
+.ls-result.mid { background: var(--mid-soft); color: var(--mid); }
+.ls-result.bad { background: var(--bad-soft); color: var(--bad); }
+
+/* dictation */
+.ls-dict { display: grid; gap: 12px; }
+.ls-dict-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.ls-seg { display: inline-flex; padding: 3px; border-radius: 11px; background: #eceef3; gap: 2px; }
+.edtech .ls .ls-seg button { border: 0; background: transparent; color: var(--ls-mute); padding: 6px 12px; border-radius: 8px; }
+.edtech .ls .ls-seg button.on { background: #fff; color: var(--ls-ink); box-shadow: 0 1px 3px rgba(20, 30, 60, 0.12); }
+.ls-check { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: #3a4150; }
+.ls-keys { font-size: 12px; color: var(--ls-mute); display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.ls-card { background: #fff; border: 1px solid var(--ls-line); border-radius: 16px; padding: 14px 16px; display: grid; gap: 12px; box-shadow: 0 4px 16px rgba(20, 30, 60, 0.05); }
+.ls-card header, .ls-card footer { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ls-count { font-size: 12.5px; font-weight: 700; color: var(--ls-mute); }
+.ls-spk { display: inline-block; font: 700 11.5px/1 ui-monospace, "JetBrains Mono", monospace; padding: 4px 7px; border-radius: 6px; background: #eef0f4; color: #3a4150; flex: none; }
+.ls-spk.M { background: #e6f0ff; color: #1d4ed8; }
+.ls-spk.W { background: #fde8f1; color: #be185d; }
+.edtech .ls textarea.ls-input { width: 100%; box-sizing: border-box; font: 500 17px/1.6 Inter, system-ui, sans-serif; color: var(--ls-ink); padding: 12px 14px; border-radius: 12px; border: 1.5px solid var(--ls-line); resize: vertical; background: #fbfbfd; max-width: none; }
+.edtech .ls textarea.ls-input:focus { outline: none; border-color: var(--accent); background: #fff; box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 14%, transparent); }
+.ls-cloze { margin: 0; font-size: 18px; line-height: 2.3; color: var(--ls-ink); word-spacing: 0.04em; }
+.ls-blank-wrap { white-space: nowrap; }
+/* beats .edtech input:not(...) in ui.css/redesign.css and html body input:not(...) in theme.css */
+html body .edtech .ls .ls-cloze input.ls-blank { box-sizing: content-box; display: inline-block; vertical-align: baseline; height: 1.35em; margin: 0 1px; padding: 0 6px; max-width: none; font: 600 17px/1.35 Inter, system-ui, sans-serif; color: var(--ls-ink); text-align: center; letter-spacing: 0.01em; background: color-mix(in srgb, var(--accent) 7%, #fff); border: 0; border-bottom: 2px solid color-mix(in srgb, var(--accent) 55%, #c8ccd6); border-radius: 6px 6px 2px 2px; outline: none; transition: background 0.15s, border-color 0.15s, box-shadow 0.15s; }
+html body .edtech .ls .ls-cloze input.ls-blank:hover { background: color-mix(in srgb, var(--accent) 11%, #fff); }
+html body .edtech .ls .ls-cloze input.ls-blank:focus { background: #fff; border-bottom-color: var(--accent); box-shadow: none; outline: 3px solid color-mix(in srgb, var(--accent) 22%, transparent); outline-offset: 1px; }
+html body .edtech .ls .ls-cloze input.ls-blank.right { color: var(--ok); background: var(--ok-soft); border-bottom-color: var(--ok); box-shadow: none; }
+.ls-blank-fix { display: inline-flex; align-items: baseline; gap: 4px; padding: 0 2px; }
+.ls-blank-fix s { color: var(--bad); text-decoration-thickness: 2px; font-weight: 500; }
+.ls-blank-fix b { color: #8a5a00; background: var(--mid-soft); padding: 0 6px; border-radius: 6px 6px 2px 2px; border-bottom: 2px solid #e0a526; font-weight: 600; }
+.ls-diff { margin: 0; font-size: 17px; line-height: 1.9; }
+.ls-diff .ok { color: var(--ok); }
+.ls-diff .wrong s, .ls-diff .extra s { color: var(--bad); text-decoration-thickness: 2px; }
+.ls-diff .wrong b { color: var(--ok); background: var(--ok-soft); padding: 1px 4px; border-radius: 4px; }
+.ls-diff .miss { color: #8a5a00; background: var(--mid-soft); padding: 1px 5px; border-radius: 5px; border-bottom: 2px dotted #e0a526; }
+.ls-diff .ok { font-weight: 500; }
+.ls-hint { margin: 0; font: 500 15px/1.6 ui-monospace, "JetBrains Mono", monospace; letter-spacing: 0.04em; color: var(--ls-mute); }
+.ls-legend { display: inline-flex; gap: 6px; align-items: center; font-size: 11.5px; color: var(--ls-mute); }
+.ls-legend i { width: 9px; height: 9px; border-radius: 3px; display: inline-block; }
+.ls-legend i.ok { background: var(--ok); }
+.ls-legend i.wrong, .ls-legend i.extra { background: var(--bad); }
+.ls-legend i.miss { background: #e0a526; }
+.ls-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 12px 16px; border-radius: 14px; background: var(--accent-soft); color: var(--accent-ink); font-size: 13.5px; }
+.ls-lines { list-style: none; margin: 0; padding: 4px; display: grid; gap: 2px; background: #fff; border: 1px solid var(--ls-line); border-radius: 14px; }
+.edtech .ls .ls-lines button { width: 100%; display: flex; align-items: center; justify-content: flex-start; gap: 12px; text-align: left; font-weight: 500; background: transparent; border: 1px solid transparent; border-radius: 10px; padding: 9px 10px; color: var(--ls-ink); }
+.edtech .ls .ls-lines button:hover { background: #f5f6f9; }
+.edtech .ls .ls-lines li.cur button { background: color-mix(in srgb, var(--accent) 7%, #fff); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+.ls-ln { flex: none; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: #eef0f4; color: var(--ls-mute); font-size: 11.5px; font-weight: 700; }
+.ls-lines li.cur .ls-ln { background: var(--accent); color: var(--on-accent, #fff); }
+.ls-lines li.done .ls-ln { background: var(--ok-soft); color: var(--ok); }
+.ls-lt { flex: 1; min-width: 0; font-size: 14px; line-height: 1.5; color: #3a4150; }
+.ls-ghost { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; overflow: hidden; max-height: 8px; }
+.ls-ghost i { display: block; height: 8px; border-radius: 4px; background: #e3e6ec; }
+.ls-lines li.cur .ls-ghost i { background: color-mix(in srgb, var(--accent) 22%, #e3e6ec); }
+.ls-lmeta { flex: none; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ls-mute); }
+.ls-lines b { flex: none; min-width: 44px; text-align: center; font-size: 12px; padding: 3px 8px; border-radius: 999px; }
+.ls-lines b.good { color: var(--ok); background: var(--ok-soft); }
+.ls-lines b.mid { color: var(--mid); background: var(--mid-soft); }
+.ls-lines b.bad { color: var(--bad); background: var(--bad-soft); }
+
+/* transcript */
+.ls-script { background: #fff; border: 1px solid var(--ls-line); border-radius: 16px; padding: 16px 18px; display: grid; gap: 10px; font-size: 16px; line-height: 1.7; }
+.ls-turn { margin: 0; display: flex; gap: 10px; align-items: baseline; }
+.ls-turn > svg { color: var(--ok); align-self: center; flex: none; }
+.ls-turn.ans { color: var(--ok); font-weight: 600; }
+.ls-sent { cursor: pointer; border-radius: 5px; padding: 1px 2px; transition: background 0.15s; }
+.ls-sent:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.ls-sent.on { background: color-mix(in srgb, var(--accent) 24%, transparent); }
+.ls-script h4 { margin: 8px 0 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ls-mute); }
+.ls-qa { display: grid; gap: 2px; font-size: 14.5px; line-height: 1.5; }
+.ls-qa span { color: var(--ok); }
+.ls-meta { margin: 4px 0 0; font-size: 12px; color: var(--ls-mute); }
+
+@media (max-width: 680px) {
+  .ls-top h1 { font-size: 17px; flex-basis: 100%; order: -1; }
+  .ls-cloze, .ls-diff { font-size: 16px; }
+  html body .edtech .ls .ls-cloze input.ls-blank { font-size: 16px; }
+  .ls-lmeta > span:not(.ls-spk) { display: none; }
+  .ls-stats > div { min-width: 0; flex: 1 1 40%; }
+  .ls-time { min-width: 0; }
+  .ls-bar { flex-basis: 100%; order: 10; }
+  .ls-keys { display: none; }
+  .ls-resume { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ls-item, .ls-sent { transition: none; }
+}
+
+/* chủ đề */
+.ls-tests.off a { opacity: 0.6; }
+.ls-topics { display: flex; flex-wrap: wrap; gap: 6px; }
+.ls-chip, .ls-topic { --h: 220; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; white-space: nowrap; }
+.ls-chip { padding: 6px 11px; border-radius: 999px; background: #fff; border: 1px solid var(--ls-line); color: #3a4150; font-size: 12.5px; font-weight: 600; transition: border-color 0.15s, background 0.15s; }
+.ls-chip:hover { border-color: hsl(var(--h) 55% 70%); }
+.ls-chip i, .ls-topic i { width: 8px; height: 8px; border-radius: 50%; background: hsl(var(--h) 60% 52%); flex: none; }
+.ls-chip small { font-size: 11px; font-weight: 700; color: var(--ls-mute); }
+.ls-chip.on { background: hsl(var(--h) 75% 95%); border-color: hsl(var(--h) 55% 62%); color: hsl(var(--h) 55% 28%); }
+.ls-chip.on small { color: inherit; }
+.ls-topic { font-size: 11.5px; font-weight: 600; color: hsl(var(--h) 45% 32%); background: hsl(var(--h) 70% 95%); padding: 2px 8px 2px 7px; border-radius: 999px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+a.ls-topic:hover { background: hsl(var(--h) 70% 91%); }
+.ls-topic-head { margin: 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13.5px; color: var(--ls-mute); }
+.ls-topic-head b { color: var(--ls-ink); }
+.ls-clear { display: inline-flex; align-items: center; gap: 3px; font-size: 12.5px; color: var(--accent-ink); text-decoration: none; }
+.ls-item-s em.voc { background: #eef0f4; color: #3a4150; }
+.ls-tabn { font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 999px; background: #eef0f4; color: var(--ls-mute); }
+.ls-tabs a.on .ls-tabn { background: var(--accent-soft); color: var(--accent-ink); }
+
+/* từ vựng của bài */
+.ls-vocab { display: grid; gap: 12px; }
+.ls-link { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 600; color: var(--accent-ink); text-decoration: none; }
+.ls-vlist { list-style: none; margin: 0; padding: 4px; display: grid; gap: 2px; background: #fff; border: 1px solid var(--ls-line); border-radius: 16px; }
+.ls-vlist li { padding: 10px 12px; border-radius: 12px; display: grid; gap: 4px; }
+.ls-vlist li:hover { background: #f7f8fa; }
+.ls-vlist li + li { border-top: 1px solid #f0f1f4; }
+.ls-vhead { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; }
+.ls-vhead b { font-size: 16.5px; letter-spacing: -0.005em; }
+.ls-pos { font: 600 11px/1 ui-monospace, "JetBrains Mono", monospace; padding: 3px 6px; border-radius: 5px; background: #eef0f4; color: #4b5260; }
+.ls-ipa { font-size: 13px; color: var(--ls-mute); }
+.ls-vi { font-size: 14.5px; color: #2c313b; }
+.edtech .ls .ls-reveal { padding: 3px 9px; font-size: 12.5px; border-style: dashed; color: var(--ls-mute); background: transparent; }
+.ls-vex { margin: 0 0 0 42px; display: flex; align-items: flex-start; gap: 8px; font-size: 14px; line-height: 1.6; color: #4b5260; }
+.ls-vex > span { flex: 1; min-width: 0; }
+.ls-vex mark { background: color-mix(in srgb, var(--accent) 16%, #fff); color: var(--ls-ink); font-weight: 600; padding: 0 2px; border-radius: 3px; }
+.edtech .ls .ls-vex .ls-mini { padding: 5px; flex: none; margin-top: 1px; }
+@media (max-width: 680px) {
+  .ls-vex { margin-left: 0; }
+  .ls-topics { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+}
+
+/* trang Từ vựng: bài nghe chứa từ */
+.listen-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.listen-links a { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; background: #eef4fb; color: #1d4e89; font-size: 12.5px; font-weight: 600; text-decoration: none; }
+.listen-links a:hover { background: #dfeaf7; }

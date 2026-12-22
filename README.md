@@ -41,7 +41,31 @@ Không xóa hay rút gọn bất kỳ tệp JSON, dữ liệu câu hỏi, ngữ 
 
 28 từ mẫu khác nhau có IPA, nghĩa, ví dụ tự biên soạn theo ngữ cảnh TOEIC, họ từ, đồng nghĩa và ghi chú cách dùng. Không tuyên bố ví dụ mẫu là trích nguyên văn đề ETS. Dữ liệu này mở rộng thành 3.900 thẻ ID độc lập để kiểm thử tải và phân bổ lịch; không phải 3.900 từ mẫu khác nhau. Heatmap demo có đúng 60 ngày, từ 29 ngày trước đến 30 ngày sau hôm nay, đủ ngày bỏ lỡ, bốn mức hoàn thành, hôm nay và tương lai. Tiến độ demo trong bộ nhớ tách khỏi dữ liệu thật và được khởi tạo lại khi tải trang hoặc quay từ legacy vào React.
 
-Dữ liệu thật lưu ở khóa `ets-reading-2026-v1`: giữ srs/ans/days, thêm stars/notes/activity/plan/xp. Dữ liệu này chỉ ở trình duyệt hiện tại, chưa có tài khoản hoặc đồng bộ thiết bị.
+Dữ liệu thật lưu ở khóa `ets-reading-2026-v1`: giữ srs/ans/days, thêm stars/notes/activity/plan/xp. Dữ liệu này nằm trong trình duyệt; nếu đã cấu hình Google Client ID thì có thể đăng nhập Google để đồng bộ lên Drive (xem mục bên dưới).
+
+## Đăng nhập Google & đồng bộ Google Drive
+
+Chạy hoàn toàn phía trình duyệt (không có backend), nên deploy tĩnh lên Vercel là đủ. Code nằm ở `src/cloud-sync.js` và nút trên thanh trên cùng là `src/CloudSync.jsx`.
+
+- Mọi khóa localStorage `ets-*` (tiến độ từng bộ đề, ghi chú, lịch, luyện nghe, bài viết…) được gói vào file **`Toiect/toeic-lab-backup.json`** trong Drive của người dùng. Trong menu đồng bộ có nút *Mở file trên Drive* để xem nội dung và thời gian cập nhật. App xin quyền `drive.file`, quyền này chỉ cho app truy cập những file do chính app tạo. Có thể chuyển file sang thư mục khác nhưng **không được đổi tên file**. Hai khóa không đồng bộ vì chỉ dùng cho từng máy: `ets-voice-audio-v1` (cache âm thanh) và `ets-sidebar`.
+- **Nhịp đồng bộ**, được thiết kế để không làm giật giao diện:
+  - Mỗi lần ghi dữ liệu, app chỉ bật cờ "có thay đổi", rất nhẹ. Khoảng 30 giây sau thay đổi đầu tiên, app mới đẩy lên Drive, và hai lần đẩy luôn cách nhau ít nhất **5 phút**. Việc gom và đóng gói dữ liệu chỉ chạy khi trình duyệt rảnh (`requestIdleCallback`). Nếu dữ liệu không thật sự đổi (so bằng hash) thì app không tải lên.
+  - Khi rời tab hoặc đóng trang, app đẩy ngay phần chưa lưu. Nếu lần đẩy đó không kịp, lần mở sau sẽ đẩy tiếp. Khi mất mạng, app chờ có mạng rồi mới đồng bộ.
+  - App kiểm tra bản mới từ máy khác lúc mở trang và khi quay lại tab, các lần kiểm tra cách nhau ít nhất 10 phút.
+  - **Không bao giờ tự tải lại trang khi đang học.** App chỉ tự áp dụng bản mới ngay lúc vừa mở trang, khi bạn chưa thao tác gì. Các trường hợp khác, nút đám mây hiện chấm xanh và menu có nút "Tải bản mới về".
+  - Nếu cả hai bên cùng có thay đổi, menu sẽ hỏi giữ bản máy này hay bản trên Drive. App ghi đè cả bản, không trộn từng trường.
+  - Các mốc thời gian là hằng số `PUSH_FIRST`, `PUSH_GAP` và `CHECK_GAP` ở đầu `src/cloud-sync.js`.
+- Token Google hết hạn sau khoảng 1 giờ. Khi đó nút chuyển sang trạng thái cảnh báo, bấm "Đăng nhập lại" để đồng bộ tiếp. Lúc này mọi thay đổi vẫn được lưu trên máy.
+
+### Cấu hình (làm một lần)
+
+1. Vào [Google Cloud Console](https://console.cloud.google.com/), tạo hoặc chọn một project, rồi bật **Google Drive API** trong *APIs & Services → Library*.
+2. Mở *OAuth consent screen*: chọn loại External, thêm scope `.../auth/drive.file`. Khi app còn ở chế độ Testing, thêm email người dùng vào *Test users*.
+3. Mở *Credentials → Create credentials → OAuth client ID*, chọn loại **Web application**. Trong *Authorized JavaScript origins*, thêm `http://127.0.0.1:5173` (dev), `https://<tên-app>.vercel.app` và domain riêng nếu có. Không cần redirect URI.
+4. Chạy local: tạo `.env.local` với nội dung `VITE_GOOGLE_CLIENT_ID=<client-id>.apps.googleusercontent.com`.
+5. Trên Vercel, vào *Project → Settings → Environment Variables*, thêm `VITE_GOOGLE_CLIENT_ID`, rồi deploy lại. Biến này được nhúng lúc build nên phải redeploy sau khi đổi. `vercel.json` đã đặt sẵn framework Vite và thư mục `dist`.
+
+Khi không có `VITE_GOOGLE_CLIENT_ID`, nút đồng bộ bị ẩn và app chạy như cũ.
 
 ## Hành vi học tập
 
@@ -114,3 +138,40 @@ Có **572 từ cùng mục từ** giữa ETS 2026 và Collection 1. So sánh chu
 
 Kiểm tra bổ sung: xác nhận 966 mục từ/1.000 câu, số câu từng Part, bản dịch bài đọc, Collection 3 có đúng 46 câu, nhận diện từ trùng và tách namespace tiến độ. Đã thử đổi mode qua dropdown trên trình duyệt, mở Collection 1 Part 5 từ câu 101 và Part 6 từ câu 131, xem bản dịch, lọc 572 từ trùng ở cả ETS và Collection 1, kiểm tra Part 7 bị khóa ở Collection 3.
 # toiec-lab
+
+## Luyện nghe & chép chính tả (`#/listening`)
+
+Dựa trên bộ ETS 2026 LC trong `src/LISTENING` (10 đề, 540 file mp3, sách đề và sách transcript bản scan).
+
+- `src/Listening.jsx`, `src/listening.css` — trang tổng (chọn Test/Part, lọc **theo chủ đề** xuyên 10 đề, tiến độ, bài ngẫu nhiên, học tiếp) và màn một bài gồm trình phát (tốc độ 0.6–1.3×, lùi/tiến 3 giây, lặp) với bốn tab:
+  - **Nghe & trả lời**: Part 1 có ảnh, Part 2 ẩn câu hỏi như đề thật, Part 3–4 có câu hỏi in sẵn và hình “Look at the graphic”. Sau khi chấm có thể nghe lại từng phương án.
+  - **Chép chính tả**: từng câu được căn thời gian tự động; ba mức *Điền từ · dễ* (ẩn ~25% từ có nghĩa), *Điền từ · khó* (~55%), *Chép cả câu* (so khớp từng từ: đúng / sai / thiếu / thừa, chấp nhận “I'm” = “I am”, “5” = “five”). Phím tắt: `Enter` kiểm tra/câu tiếp, `Ctrl+Space` hoặc `Shift+Enter` nghe lại câu, `Ctrl+↑/↓` đổi câu.
+  - **Từ vựng**: các từ/cụm từ trong ô “어휘” của sách transcript, kèm loại từ, nghĩa tiếng Việt, phát âm, câu chứa từ trong bài (tô sáng, bấm để nghe đúng câu đó trong audio) và chế độ ẩn nghĩa để tự kiểm tra.
+  - **Transcript**: bấm câu để nghe đúng đoạn đó, câu đang phát được tô sáng, kèm đáp án; bôi đen để tra từ.
+- `src/listen/model.js` (+ `model.test.js`) — tách câu, căn thời gian câu theo khoảng lặng của audio (Web Audio + quy hoạch động theo độ dài câu), chấm chính tả, chọn từ ẩn.
+- `src/listen/data.json` — 1.000 câu hỏi/10 đề (transcript, phương án, đáp án, tên file audio, ảnh, chủ đề). Được nạp lười thành chunk riêng khi mở trang.
+- `src/listen/vocab.json` — ~1.850 từ vựng phần nghe theo từng bài (`{ "T01-32-34": [{ w, pos, vi, ex }] }`). `src/shared.jsx` gộp vào kho từ chung khi đang dùng bộ ETS 2026 (qua `src/listen/vocab-merge.js`), nên từ nghe xuất hiện ở Từ vựng / Flashcard / Quiz với Part 1–4; chi tiết từ có liên kết “Gặp trong bài nghe”.
+- `src/listen/topic.js` — chủ đề bài nghe dùng chung bộ chủ đề của `src/topics.js`; nhãn lấy từ dữ liệu (gán tay), không có nhãn thì chấm theo từ khóa.
+- Tiến độ lưu ở `localStorage["ets-listening-v1"]`.
+- `vite.config.js` phục vụ `src/LISTENING/Audio/Audio` và `src/LISTENING/img` tại `listening/audio/…`, `listening/img/…` (có hỗ trợ Range để tua) và chép sang `dist/listening/` khi build (~390 MB).
+
+### Tạo lại dữ liệu từ PDF
+
+Hai PDF là bản scan nên dữ liệu được OCR bằng Windows OCR (en-US). Quy trình nằm trong `tools/listening/` (cần Windows, Python 3 và PyMuPDF; thư mục làm việc mặc định `tools/listening/.work`):
+
+```sh
+py -m pip install --target tools/listening/.work/pylib pymupdf
+set PYTHONPATH=tools/listening/.work/pylib
+py tools/listening/render_cols.py "src/LISTENING/TRANSCRIPT.pdf" tools/listening/.work/cols
+py tools/listening/render_cols.py "src/LISTENING/LISTENING ETS 2026.pdf" tools/listening/.work/qcols
+powershell -ExecutionPolicy Bypass -File tools/listening/ocr.ps1 -Dir tools/listening/.work/cols -Out tools/listening/.work/ocr
+powershell -ExecutionPolicy Bypass -File tools/listening/ocr.ps1 -Dir tools/listening/.work/qcols -Out tools/listening/.work/qocr
+py tools/listening/parse.py    # transcript → câu, lượt thoại, đáp án (màu hồng + bảng đáp án)
+py tools/listening/qparse.py   # sách đề → bù câu hỏi/phương án, cắt ảnh Part 1 và hình minh hoạ
+py tools/listening/vocab.py    # ô “어휘” (nhận diện nhãn hồng trong ảnh) → .work/vocab_raw.json
+py tools/listening/build.py    # gộp → src/listen/data.json + src/listen/vocab.json
+```
+
+`build.py` có bảng `PATCH_Q` sửa tay 4 chỗ OCR không đọc được; `parse.py` in ra các mục còn thiếu để kiểm tra.
+
+OCR en-US không đọc được nghĩa tiếng Hàn trong sách, nên nghĩa tiếng Việt lấy từ dữ liệu ETS/Collection sẵn có; từ chưa có nghĩa hoặc nghĩa không hợp ngữ cảnh nghe được soạn trong `tools/listening/vocab_vi.json` (ưu tiên hơn dữ liệu sẵn có; giá trị `null` = bỏ mảnh OCR lỗi, chuỗi = sửa chính tả). Chủ đề gán tay nằm trong `tools/listening/topics_p12.json` (Part 1–2) và `topics_p34.json` (Part 3–4).

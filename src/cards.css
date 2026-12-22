@@ -1,0 +1,89 @@
+/* =====================================================================
+   Thẻ từ (lưới) · phẳng, pastel, lật tại chỗ
+   ===================================================================== */
+.wc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(156px, 1fr)); gap: 12px; margin-top: 6px; }
+.wc { --rk: #e6e8ed; --rk-ink: #8a8f99; perspective: 900px; height: 186px; }
+.wc.lv-seen     { --rk: #edcdb2; --rk-ink: #8c5a33; }
+.wc.lv-learning { --rk: #d2d9e3; --rk-ink: #55606f; }
+.wc.lv-solid    { --rk: #f0d9a2; --rk-ink: #80601a; }
+.wc.lv-master   { --rk: linear-gradient(90deg, #bfe6f2, #d9cdf4, #f4cde0, #f3e2b8); --rk-ink: #6a55a6; }
+.wc-inner {
+  position: relative; height: 100%; border-radius: 18px; cursor: pointer; outline: none;
+  transform-style: preserve-3d; transition: transform 0.55s var(--ease);
+}
+.wc-inner:focus-visible { outline: 3px solid color-mix(in srgb, var(--accent) 50%, transparent); outline-offset: 2px; }
+.wc.is-flipped .wc-inner { transform: rotateY(180deg); }
+.wc-face {
+  position: absolute; inset: 0; border-radius: 18px; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  background: #fff; border: 1px solid var(--line); display: flex; flex-direction: column; padding: 16px 14px 12px;
+}
+.wc-front::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--rk); }
+.wc-inner:hover .wc-front { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.wc-inner:active .wc-front { transform: scale(0.985); }
+.wc-top { display: flex; align-items: center; justify-content: space-between; min-height: 16px; }
+.wc-gems { display: inline-flex; gap: 3px; }
+.wc-gems i { width: 7px; height: 7px; border-radius: 2px; transform: rotate(45deg); background: #e6e8ed; }
+.wc-gems i.on { background: var(--rk-ink); opacity: 0.7; }
+.wc-score { font: 700 12px var(--font); color: var(--rk-ink); }
+.wc-lock { color: var(--ink3); }
+.wc-topic {
+  position: absolute; right: 12px; top: 34px; width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center;
+  background: hsl(var(--h) 60% 94%); color: hsl(var(--h) 35% 45%);
+}
+.wc-word { margin-top: auto; font: 700 18px/1.2 var(--display); letter-spacing: -0.02em; color: var(--ink); overflow-wrap: anywhere; }
+.wc-pos { align-self: flex-start; margin-top: 5px; padding: 1px 7px; border-radius: 6px; background: var(--fill2); color: var(--ink2); font: 600 11px var(--font); font-style: italic; }
+.wc-vi { margin-top: 6px; color: var(--ink2); font-size: 13px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.wc-bar { margin-top: 10px; height: 4px; border-radius: 9px; background: var(--fill); overflow: hidden; flex: none; }
+.wc-bar i { display: block; height: 100%; border-radius: inherit; background: var(--rk); }
+.wc.is-locked .wc-face { background: #fafafb; }
+.wc.is-locked .wc-word { color: #767a84; }
+.wc.is-locked .wc-topic { background: var(--fill2); color: var(--ink3); }
+
+/* mặt sau */
+.wc-back { transform: rotateY(180deg); background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 50%, white); gap: 6px; }
+.wc-back-head { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.wc-back-head strong { font: 700 15px var(--display); }
+.wc-back-head small { color: var(--ink2); font-size: 12px; }
+.wc-back-vi { margin: 0; font-weight: 650; font-size: 13.5px; line-height: 1.35; color: var(--accent-ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.wc-ex { margin: 0; font-size: 12px; line-height: 1.4; color: #4a4d55; font-style: italic; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.wc-actions { margin-top: auto; display: flex; justify-content: space-between; gap: 2px; }
+html body .wc-actions button {
+  width: 30px; height: 30px; min-width: 0; padding: 0; border: 0 !important; border-radius: 9px; display: grid; place-items: center;
+  background: rgba(255, 255, 255, 0.75); color: var(--ink2); cursor: pointer;
+}
+html body .wc-actions button:hover { background: #fff; color: var(--ink); }
+html body .wc-actions button.on { color: var(--tho-ink); background: var(--tho-soft); }
+html body .wc-actions button.danger:hover { color: var(--bad); }
+
+/* chọn nhiều */
+.wc-check { width: 18px; height: 18px; border-radius: 6px; border: 1.5px solid var(--ink3); display: grid; place-items: center; color: #fff; }
+.wc.is-picked .wc-check { background: var(--accent-ink); border-color: var(--accent-ink); }
+.wc.is-picked .wc-front { border-color: var(--accent); background: var(--accent-soft); }
+
+@media (max-width: 580px) { .wc-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; } .wc { height: 176px; } }
+@media (prefers-reduced-motion: reduce) { .wc-inner { transition: none; } }
+
+/* ===== Thư viện từ vựng: gọn bằng icon ===== */
+/* chủ đề: chỉ chủ đề đang chọn hiện tên */
+html body .ws-role:not(.on) .ws-role-name { display: none; }
+html body .ws-roles { align-items: flex-start; }
+/* bộ lọc nguồn/từ loại/part: icon + giá trị ngắn */
+html body .ws-pick {
+  position: relative; display: inline-flex; align-items: center; gap: 0; flex: none;
+  border-radius: 14px; background: var(--fill2); color: var(--ink2);
+}
+html body .ws-pick > svg { position: absolute; left: 12px; pointer-events: none; }
+html body .edtech .ws .ws-bar .ws-pick select { padding-left: 34px !important; min-width: 0; width: auto; background-color: transparent !important; color: var(--ink); }
+html body .ws-pick.on { background: var(--accent-soft); color: var(--accent-ink); }
+html body .ws-pick.on select { color: var(--accent-ink) !important; font-weight: 650; }
+/* rank: ngọc + số; tên chỉ hiện khi đang chọn */
+html body .ws-rar { gap: 6px; }
+html body .ws-rar > span { font-weight: 650; }
+/* trạng thái: icon, tên chỉ hiện khi đang chọn */
+html body .edtech .ws .ws-status button { display: inline-flex; align-items: center; gap: 6px; min-width: 36px; justify-content: center; padding: 7px 10px; }
+html body .edtech .ws .ws-status button.on { padding: 7px 12px; }
+html body .edtech .ws .ws-status button.ws-trash-tab b { font-size: 11px; padding: 0 6px; border-radius: 99px; background: #fbeeee; color: #a14542; }
+html body .ws-status > span { font: 650 13px var(--font); color: var(--ink2); }
+/* xem & chọn nhiều: chỉ icon */
+html body .edtech .ws .ws-view button { padding: 0; width: 36px; height: 34px; display: grid; place-items: center; }
+html body .edtech .ws .ws-pick-toggle { display: inline-flex; align-items: center; gap: 6px; min-width: 38px; height: 38px; justify-content: center; padding: 0 10px; }

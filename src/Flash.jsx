@@ -1,5 +1,8 @@
 import { SentenceList } from "./SentenceList.jsx";
-import React, { useState, useEffect, useRef } from "react";
+import React, { Suspense, useState, useEffect, useRef } from "react";
+// hình động minh hoạ nghĩa trên mặt sau thẻ (Two.js nặng → tải lười)
+const WordStage = React.lazy(() => import("./WordStage.jsx"));
+import { play } from "./sound.js";
 import {
   ArrowRight,
   RotateCcw,
@@ -11,8 +14,10 @@ import {
   Zap,
   Trophy,
   X,
+  Trash2,
 } from "lucide-react";
 import { rating, isDue } from "./model.js";
+import { trashWords } from "./trash.js";
 import {
   SharedWordBadge,
   say,
@@ -43,7 +48,7 @@ export function Setup({ words, state, start }) {
   });
   return (
     <>
-      <Title title="Flashcard Studio">
+      <Title title="Thẻ ghi nhớ">
         Tập trung một chút. Ghi nhớ thật lâu.
       </Title>
       <div className="studio-setup-grid">
@@ -169,7 +174,7 @@ function WordChips({ value, onPick }) {
     </div>
   );
 }
-function Summary({ words, grades, next }) {
+function Summary({ words, grades, next, dumped = 0 }) {
   const correct = grades.filter((g) => g === 2).length,
     xp = grades.reduce((sum, g) => sum + (g === 2 ? 15 : g === 1 ? 10 : 5), 0);
   return (
@@ -195,7 +200,7 @@ function Summary({ words, grades, next }) {
       <div className="summary-stats">
         <div>
           <CheckCircle2 />
-          <b>{words.length}</b>
+          <b>{words.length - dumped}</b>
           <span>Thẻ đã hoàn thành</span>
         </div>
         <div>
@@ -214,6 +219,7 @@ function Summary({ words, grades, next }) {
       <p className="summary-detail">
         {grades.filter((g) => g === 0).length} từ cần ôn sau 10 phút ·{" "}
         {grades.filter((g) => g === 1).length} từ ôn vào ngày mai
+        {dumped > 0 && <> · {dumped} từ đã chuyển vào thùng rác</>}
       </p>
       <button className="primary" onClick={next}>
         Học tiếp 20 từ nữa <ArrowRight size={17} />
@@ -228,7 +234,8 @@ export function FlashcardStudio({ words, state, record, review, next }) {
     [reverse, R] = useState(false),
     [sel, Sel] = useState(1),
     [grades, G] = useState([]),
-    [detail, D] = useState(null);
+    [detail, D] = useState(null),
+    [dumped, Dm] = useState(0);
   const w = words[i],
     lock = useRef(false),
     timer = useRef(null);
@@ -244,11 +251,27 @@ export function FlashcardStudio({ words, state, record, review, next }) {
       lock.current = false;
     }, 220);
   };
+  // Từ không cần ôn nữa: chuyển vào thùng rác và sang thẻ kế tiếp (không tính điểm cho thẻ này).
+  const dump = () => {
+    if (!w || lock.current) return;
+    lock.current = true;
+    trashWords([w]);
+    Dm((n) => n + 1);
+    F(false);
+    timer.current = setTimeout(() => {
+      I((n) => n + 1);
+      lock.current = false;
+    }, 220);
+  };
   useEffect(() => Sel(1), [i, flipped]);
+  useEffect(() => {
+    if (flipped) play("flip");
+  }, [flipped]);
   // Bàn phím: Enter/Space/↑/↓ lật thẻ; sau khi lật: ←/→ chọn mức, Enter xác nhận, 1/2/3 chọn nhanh; R nghe lại.
   useKeys((e) => {
     if (!w) return false;
     if (e.key.toLowerCase() === "r") return say(w.w), true;
+    if (e.key === "Delete") return dump(), true;
     if (!flipped) {
       if (["Enter", " ", "ArrowUp", "ArrowDown"].includes(e.key)) return F(true), true;
       return false;
@@ -260,30 +283,12 @@ export function FlashcardStudio({ words, state, record, review, next }) {
     if (e.key === " " || e.key === "ArrowUp" || e.key === "ArrowDown") return F(false), true;
     return false;
   }, !detail);
-  if (!w) return <Summary words={words} grades={grades} next={next} />;
+  if (!w) return <Summary words={words} grades={grades} next={next} dumped={dumped} />;
   return (
     <div className="flash-studio">
-      <div className="studio-heading">
-        <div>
-          <span className="section-kicker">
-            {review ? "SPACED REPETITION" : "FLASHCARD STUDIO"}
-          </span>
-          <h1>
-            {review
-              ? "Gặp lại để nhớ lâu hơn."
-              : "Từng thẻ một. Từng bước tiến."}
-          </h1>
-        </div>
-        <span className="session-counter">
-          <Layers size={16} />
-          <b>{i + 1}</b> / {words.length}
-        </span>
-      </div>
-      <div className="progress-track session-progress">
-        <span style={{ width: `${(i / words.length) * 100}%` }} />
-      </div>
-      <div className="studio-toolbar">
-        <label>
+      {/* một hàng gọn: đảo mặt · tiến độ + số thẻ · bỏ từ — để thẻ + nút đánh giá vừa một màn hình */}
+      <div className="studio-bar">
+        <label className="studio-rev" title="Mặt trước hiện nghĩa tiếng Việt, đoán từ tiếng Anh">
           <input
             type="checkbox"
             checked={reverse}
@@ -291,12 +296,27 @@ export function FlashcardStudio({ words, state, record, review, next }) {
               R(e.target.checked);
               F(false);
             }}
-          />{" "}
-          Đảo mặt thẻ <span>VI → EN</span>
+          />
+          Đảo mặt <span>VI → EN</span>
         </label>
-        <span>
-          <kbd>R</kbd> Nghe lại <kbd>Enter</kbd> Lật / xác nhận <kbd>←</kbd><kbd>→</kbd> Chọn mức
-        </span>
+        <div className="studio-prog" title={review ? "Ôn lại theo lịch" : "Học mới"}>
+          <div className="progress-track session-progress">
+            <span style={{ width: `${(i / words.length) * 100}%` }} />
+          </div>
+          <span className="session-counter">
+            <Layers size={15} />
+            <b>{i + 1}</b> / {words.length}
+          </span>
+        </div>
+        <button
+          type="button"
+          className="trash-btn icon-only"
+          title="Không ôn từ này nữa (Del) — từ sẽ không xuất hiện trong thẻ ghi nhớ, kiểm tra và lịch học (khôi phục được ở mục Thùng rác)"
+          aria-label="Không ôn từ này nữa"
+          onClick={dump}
+        >
+          <Trash2 size={15} />
+        </button>
       </div>
       <div className={`flip-scene ${flipped ? "is-flipped" : ""}`}>
         <div className="flip-inner">
@@ -320,7 +340,7 @@ export function FlashcardStudio({ words, state, record, review, next }) {
               <h2>{reverse ? w.vi : w.w}</h2>
               {!reverse && (
                 <>
-                  <p className="ipa">{w.ipa || "IPA đang cập nhật"}</p>
+                  <p className="ipa">{w.ipa || ""}</p>
                   <div className="accent-buttons">
                     <Pronounce word={w.w} label="US" />
                     <Pronounce word={w.w} accent="en-GB" label="UK" />
@@ -349,12 +369,22 @@ export function FlashcardStudio({ words, state, record, review, next }) {
                 <RotateCcw size={14} /> Lật lại
               </button>
             </div>
-            <h2>{reverse ? w.w : w.vi}</h2>
-            <div className="answer-word">
-              {reverse ? w.vi : w.w}
-              <Pronounce word={w.w} />
+            <div className="back-head">
+              <Suspense fallback={null}>
+                <WordStage word={w} active={flipped} />
+              </Suspense>
+              <div className="back-text">
+                <h2>{reverse ? w.w : w.vi}</h2>
+                <div className="answer-word">
+                  {w.pos && !reverse && <span className="aw-pos">{w.pos}</span>}
+                  <b>{reverse ? w.vi : w.w}</b>
+                  {w.ipa && !reverse && <span className="aw-ipa">{w.ipa}</span>}
+                  <Pronounce word={w.w} />
+                </div>
+                <Example word={w} />
+              </div>
             </div>
-            <Example word={w} />
+            <div className="back-label">Câu trong đề thi</div>
             <SentenceList word={w} limit={2} />
             <div className="toeic-context">
               <BookContext />
@@ -366,33 +396,27 @@ export function FlashcardStudio({ words, state, record, review, next }) {
                 </p>
               </div>
             </div>
-            <div className="family-synonyms">
-              <div>
-                <h3>WORD FAMILY</h3>
-                {w.fam ? (
-                  <WordChips value={w.fam} onPick={D} />
-                ) : (
-                  <p>Chưa có dữ liệu họ từ.</p>
+            {/* họ từ + đồng nghĩa: một dòng chip gọn, chỉ hiện phần có dữ liệu */}
+            {(w.fam || w.syn) && (
+              <div className="family-synonyms">
+                {w.fam && (
+                  <div>
+                    <h3>Họ từ</h3>
+                    <WordChips value={w.fam} onPick={D} />
+                  </div>
+                )}
+                {w.syn && (
+                  <div>
+                    <h3>Đồng nghĩa</h3>
+                    <WordChips value={w.syn} onPick={D} />
+                  </div>
                 )}
               </div>
-              <div>
-                <h3>ĐỒNG NGHĨA THƯỜNG GẶP</h3>
-                {w.syn ? (
-                  <WordChips value={w.syn} onPick={D} />
-                ) : (
-                  <p>Chưa có dữ liệu đồng nghĩa.</p>
-                )}
-              </div>
-            </div>
+            )}
           </section>
         </div>
       </div>
-      <p className="rate-prompt">
-        {flipped
-          ? "Bạn nhớ từ này ở mức nào? Thành thật để học hiệu quả hơn."
-          : "Thử đoán nghĩa trước khi lật thẻ nhé."}
-      </p>
-      <div className="rating-grid">
+      <div className="rating-grid" role="group" aria-label="Bạn nhớ từ này ở mức nào?" title={flipped ? "Bạn nhớ từ này ở mức nào? (1/2/3 hoặc ←/→ rồi Enter)" : "Lật thẻ trước khi chọn mức"}>
         {[
           ["Quên rồi", "again"],
           ["Hơi nhớ", "hard"],

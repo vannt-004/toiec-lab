@@ -1,0 +1,193 @@
+/* =====================================================================
+   Aura Ngũ hành · hiệu ứng tràn có kiểm soát vào component
+   Token theo hành đang kích hoạt (html[data-el]); mặc định Hành Thủy.
+     --el-primary   sắc đậm: chữ/viền nhấn trên nền sáng
+     --el-secondary sắc chính: gradient, vạch nhấn
+     --el-glow      sắc sáng: hào quang, ánh viền
+     --el-tint      nền phủ rất nhạt
+     --el-border    viền bán trong suốt
+   Chỉ animate transform / opacity / background-position / box-shadow.
+   Tiền tố `html[data-el] body` để thắng các stylesheet nạp sau (listening.css…)
+   và quy tắc `box-shadow: none !important` của pastel.css.
+   ===================================================================== */
+
+@property --el-angle { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+
+:root,
+html[data-el="thuy"] {
+  --el-primary: #1d4ed8; --el-secondary: #0ea5e9; --el-glow: #38bdf8;
+  --el-tint: rgba(56, 189, 248, 0.1); --el-border: rgba(14, 165, 233, 0.42);
+}
+html[data-el="moc"] {
+  --el-primary: #047857; --el-secondary: #10b981; --el-glow: #34d399;
+  --el-tint: rgba(52, 211, 153, 0.1); --el-border: rgba(16, 185, 129, 0.42);
+}
+html[data-el="hoa"] {
+  --el-primary: #be123c; --el-secondary: #e11d48; --el-glow: #fb7185;
+  --el-tint: rgba(251, 113, 133, 0.1); --el-border: rgba(225, 29, 72, 0.38);
+}
+html[data-el="tho"] {
+  --el-primary: #92400e; --el-secondary: #b45309; --el-glow: #fbbf24;
+  --el-tint: rgba(251, 191, 36, 0.12); --el-border: rgba(180, 83, 9, 0.38);
+}
+html[data-el="kim"] {
+  --el-primary: #475569; --el-secondary: #cbd5e1; --el-glow: #e2c275;
+  --el-tint: rgba(226, 194, 117, 0.12); --el-border: rgba(148, 163, 184, 0.55);
+}
+
+:root {
+  --el-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --el-dur: 260ms;
+  /* viền gradient: primary → glow → tan dần, có vệt sáng lại ở góc đối diện */
+  --el-ring: linear-gradient(135deg, var(--el-secondary), var(--el-glow) 30%, transparent 55%, var(--el-border) 85%, var(--el-glow));
+  --el-halo: 0 10px 28px -14px color-mix(in srgb, var(--el-glow) 70%, transparent),
+             0 0 0 1px color-mix(in srgb, var(--el-glow) 22%, transparent);
+}
+
+/* ---------- Khung dùng chung: aura góc (::before) + viền gradient (::after) ---------- */
+html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item) {
+  position: relative;
+  isolation: isolate;
+  transition: transform var(--el-dur) var(--el-ease), box-shadow var(--el-dur) var(--el-ease), border-color var(--el-dur) var(--el-ease);
+}
+html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item)::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: 0; border-radius: inherit;
+  background: radial-gradient(120% 95% at 100% 0%, color-mix(in srgb, var(--el-glow) 26%, transparent) 0%, var(--el-tint) 38%, transparent 68%);
+  opacity: 0.75; transform-origin: 100% 0;
+  transition: opacity var(--el-dur) var(--el-ease), transform 420ms var(--el-ease);
+}
+html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item)::after {
+  content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: var(--el-ring); background-size: 220% 220%; background-position: 100% 100%;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  opacity: 0.45;
+  transition: opacity var(--el-dur) var(--el-ease), background-position 700ms var(--el-ease);
+}
+html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item):hover::before { opacity: 1; transform: scale(1.12); }
+html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item):hover::after { opacity: 1; background-position: 0% 0%; }
+
+/* ---------- 1a. Thẻ thống kê ---------- */
+html[data-el] body .ls-stats > div { overflow: hidden; }
+html[data-el] body .ls-stats > div svg { color: var(--el-primary); transition: transform var(--el-dur) var(--el-ease); }
+html[data-el] body .ls-stats > div:hover svg { transform: scale(1.08); }
+html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat):hover {
+  transform: translateY(-2px);
+  box-shadow: var(--el-halo) !important;
+}
+
+/* ---------- 1c. Thẻ câu hỏi: viền sáng + hào quang quanh khung, ảnh zoom nhẹ ---------- */
+html[data-el] body .ls-item::before {
+  background: radial-gradient(110% 70% at 0% 0%, color-mix(in srgb, var(--el-glow) 16%, transparent), transparent 60%);
+  opacity: 0;
+}
+html[data-el] body .ls-item:hover {
+  border-color: transparent;
+  transform: translateY(-2px);
+  box-shadow:
+    0 14px 34px -16px color-mix(in srgb, var(--el-secondary) 60%, transparent),
+    0 0 22px -6px color-mix(in srgb, var(--el-glow) 45%, transparent) !important;
+}
+html[data-el] body .ls-item img { transition: transform 420ms var(--el-ease); transform-origin: 50% 60%; }
+html[data-el] body .ls-item:hover img { transform: scale(1.03); }
+/* chữ & tag luôn nằm trên mọi lớp hiệu ứng, không bị phủ màu */
+html[data-el] body .ls-item > :not(img) { position: relative; z-index: 1; }
+html[data-el] body .ls-item:hover .ls-item-h b { color: var(--el-primary); }
+html[data-el] body .ls-item:focus-visible { outline: 2px solid var(--el-secondary); outline-offset: 2px; }
+
+/* ---------- 1b. Nút đang active: nền chuyển sắc + viền/underline ánh sắc ---------- */
+html[data-el] body :is(.ls-tests a, .ls-parts a, .ls-chip, .ls-tabs a, .ls-seg button, .xs-test, .nav a) {
+  transition: background-color var(--el-dur) var(--el-ease), border-color var(--el-dur) var(--el-ease),
+              color var(--el-dur) var(--el-ease), box-shadow var(--el-dur) var(--el-ease), transform 180ms var(--el-ease);
+}
+html[data-el] body :is(.ls-tests a.on, .ls-parts a.on, .ls-chip.on, .ls-seg button.on, .xs-test.on) {
+  background-color: #fff;
+  background-image: linear-gradient(115deg,
+    color-mix(in srgb, var(--el-glow) 10%, white) 0%,
+    color-mix(in srgb, var(--el-glow) 24%, white) 45%,
+    color-mix(in srgb, var(--el-secondary) 14%, white) 100%);
+  background-size: 220% 100%;
+  border-color: var(--el-border) !important;
+  color: var(--el-primary);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--el-glow) 20%, transparent),
+              0 6px 16px -10px color-mix(in srgb, var(--el-secondary) 70%, transparent) !important;
+  animation: el-surface 7s ease-in-out infinite alternate;
+}
+@keyframes el-surface { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+html[data-el] body .ls-parts a.on b, html[data-el] body .ls-chip.on small { color: inherit; }
+html[data-el] body .ls-chip.on i { box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px color-mix(in srgb, var(--el-glow) 55%, transparent) !important; }
+html[data-el] body :is(.ls-tests a, .ls-parts a, .ls-chip):not(.on):hover { border-color: var(--el-border); color: var(--el-primary); }
+html[data-el] body .ls-tests a i { background: linear-gradient(90deg, var(--el-secondary), var(--el-glow)); }
+html[data-el] body .xs-test.on :is(.xs-best, .xs-done-l) { color: var(--el-primary); }
+
+/* tab: underline gradient sáng */
+html[data-el] body .ls-tabs a { position: relative; }
+html[data-el] body .ls-tabs a.on { color: var(--el-primary); border-bottom-color: transparent; }
+html[data-el] body .ls-tabs a::after {
+  content: ""; position: absolute; left: 10px; right: 10px; bottom: -1px; height: 2px; border-radius: 2px;
+  background: linear-gradient(90deg, var(--el-secondary), var(--el-glow));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--el-glow) 70%, transparent) !important;
+  transform: scaleX(0); opacity: 0;
+  transition: transform var(--el-dur) var(--el-ease), opacity var(--el-dur) var(--el-ease);
+}
+html[data-el] body .ls-tabs a.on::after { transform: scaleX(1); opacity: 1; }
+
+/* menu sidebar: nền chuyển sắc + vạch sáng bên trái */
+html[data-el] body .side .nav a { position: relative; }
+html[data-el] body .side .nav a.on {
+  background-image: linear-gradient(100deg, color-mix(in srgb, var(--el-glow) 20%, white), color-mix(in srgb, var(--el-glow) 7%, white) 70%);
+  color: var(--el-primary);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--el-glow) 26%, transparent) !important;
+}
+html[data-el] body .side .nav a::before {
+  content: ""; position: absolute; left: -4px; top: 22%; bottom: 22%; width: 3px; border-radius: 3px;
+  background: linear-gradient(180deg, var(--el-glow), var(--el-secondary));
+  box-shadow: 0 0 8px color-mix(in srgb, var(--el-glow) 80%, transparent) !important;
+  transform: scaleY(0); opacity: 0;
+  transition: transform var(--el-dur) var(--el-ease), opacity var(--el-dur) var(--el-ease);
+}
+html[data-el] body .side .nav a.on::before { transform: scaleY(1); opacity: 1; }
+html[data-el] body .side .nav a.on .nav-label { color: var(--el-primary); }
+@media (max-width: 820px) {
+  html[data-el] body .side .nav a::before { display: none; }
+  html[data-el] body .side .nav a.on { background-image: none; box-shadow: none !important; }
+}
+
+/* ---------- 1d. Badge "Hành …": viền sáng mảnh xoay + ánh sáng chạy ---------- */
+html[data-el] body .el-seal {
+  position: relative; isolation: isolate; overflow: hidden;
+  border-color: transparent;
+  background: linear-gradient(#fff, #fff) padding-box,
+              conic-gradient(from var(--el-angle), var(--el-border), var(--el-glow), var(--el-secondary), var(--el-border) 40%, var(--el-border) 60%, var(--el-glow), var(--el-border)) border-box;
+  color: var(--el-primary);
+  box-shadow: 0 0 14px -4px color-mix(in srgb, var(--el-glow) 60%, transparent) !important;
+  animation: el-seal-in 0.5s var(--ease, ease) both, el-ring-spin 6s linear infinite;
+}
+html[data-el] body .el-seal svg { color: var(--el-secondary); }
+html[data-el] body .el-seal b { color: inherit; font-weight: 650; }
+html[data-el] body .el-seal::before {
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 30%, color-mix(in srgb, var(--el-glow) 26%, transparent) 48%, rgba(255, 255, 255, 0.85) 52%, transparent 70%);
+  transform: translateX(-120%);
+  animation: el-shimmer 4.2s var(--el-ease) infinite;
+}
+html[data-el] body .el-seal::after {
+  content: ""; position: absolute; z-index: -2; inset: 0; pointer-events: none;
+  background: var(--el-tint);
+}
+@keyframes el-ring-spin { to { --el-angle: 360deg; } }
+@keyframes el-shimmer { 0%, 55% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+
+/* ---------- Giảm chuyển động ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item, .ls-item img, .ls-tests a, .ls-parts a, .ls-chip,
+    .ls-tabs a, .ls-seg button, .xs-test, .nav a, .el-seal),
+  html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item, .ls-tabs a, .side .nav a, .el-seal)::before,
+  html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item, .ls-tabs a)::after {
+    animation: none !important; transition: none !important;
+  }
+  html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item):hover,
+  html[data-el] body .ls-item:hover img { transform: none; }
+  html[data-el] body .el-seal::before { display: none; }
+}

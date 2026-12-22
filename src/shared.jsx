@@ -1,4 +1,5 @@
 import { sharedWordIndex, wordIdentity } from "./collections-model.js";
+import { sayWord } from "./voice.js";
 import { availableTests, activeSource } from "./SourceSwitcher.jsx";
 import React, { useState, useEffect, useRef } from "react";
 import { Search, Volume2 } from "lucide-react";
@@ -9,13 +10,22 @@ import {
   maskExample,
   SAMPLE_WORDS,
 } from "./model.js";
+import LISTEN_VOCAB from "./listen/vocab.json";
+import { listeningTests, listeningIndex } from "./listen/vocab-merge.js";
 export const today = dateKey();
 const sharedIndex = sharedWordIndex(window.ETS_SOURCES || []);
-export const real = normalize(window.DATA?.tests || []).map((original) => {
+// Từ vựng phần nghe chỉ thuộc bộ ETS 2026 (cùng bộ đề với audio trong src/LISTENING).
+export const hasListening = activeSource.id === "ets-2026";
+const listenIndex = hasListening ? listeningIndex(LISTEN_VOCAB) : new Map();
+export const PARTS = hasListening ? [1, 2, 3, 4, 5, 6, 7] : [5, 6, 7];
+const baseTests = window.DATA?.tests || [];
+export const real = normalize(hasListening ? [...baseTests, ...listeningTests(LISTEN_VOCAB)] : baseTests).map((original) => {
   const w = {
     ...original,
     sharedSources: sharedIndex.get(wordIdentity(original.w)) || [],
   };
+  const listen = listenIndex.get(original.id);
+  if (listen) w.listen = listen;
   const sample = SAMPLE_WORDS.find((s) => s.w === w.w.toLowerCase());
   return sample
     ? {
@@ -29,15 +39,9 @@ export const real = normalize(window.DATA?.tests || []).map((original) => {
       }
     : w;
 });
-export const say = (w, accent = "en-US") => {
-  if (!window.speechSynthesis) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(w);
-  u.lang = accent;
-  const voice = speechSynthesis.getVoices().find((v) => v.lang === accent);
-  if (voice) u.voice = voice;
-  u.rate = 0.9;
-  speechSynthesis.speak(u);
+// Phát âm một từ: bản ghi âm người thật nếu có, không thì giọng máy tốt nhất (xem voice.js).
+export const say = (w, accent) => {
+  sayWord(w, accent);
 };
 export const labels = {
   new: "Chưa học",
@@ -49,11 +53,11 @@ export const IconButton = ({ children, ...p }) => (
     {children}
   </button>
 );
+// Tiêu đề trang gọn kiểu iOS: chỉ tiêu đề lớn, mô tả (nếu có) chuyển vào title khi rê chuột.
 export function Title({ title, children }) {
   return (
-    <header className="page-heading">
+    <header className="page-heading" title={typeof children === "string" ? children : undefined}>
       <h1>{title}</h1>
-      <p>{children}</p>
     </header>
   );
 }
@@ -109,7 +113,7 @@ export function Filters({ filter, setFilter, extra = true }) {
             onChange={(e) => change("part", e.target.value)}
           >
             <option value="">Mọi Part</option>
-            {[5, 6, 7].map((p) => (
+            {PARTS.map((p) => (
               <option key={p} value={p}>
                 Part {p}
               </option>
@@ -164,16 +168,16 @@ export function Ring({ value = 0, size = 42, label = false }) {
           cy="21"
           r={radius}
           fill="none"
-          stroke="#2a3252"
-          strokeWidth="3"
+          className="ring-track"
+          strokeWidth="3.5"
         />
         <circle
           cx="21"
           cy="21"
           r={radius}
           fill="none"
-          stroke={percent >= 90 ? "#10b981" : percent ? "#6366f1" : "#cbd5e1"}
-          strokeWidth="3"
+          className={"ring-value " + (percent >= 90 ? "is-done" : percent >= 40 ? "is-mid" : "is-low")}
+          strokeWidth="3.5"
           strokeDasharray={c}
           strokeDashoffset={c * (1 - percent / 100)}
           strokeLinecap="round"
@@ -189,7 +193,7 @@ export function Ring({ value = 0, size = 42, label = false }) {
     </span>
   );
 }
-export function Pronounce({ word, accent = "en-US", label }) {
+export function Pronounce({ word, accent, label }) {
   const [playing, P] = useState(false);
   return (
     <button

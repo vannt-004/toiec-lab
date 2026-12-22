@@ -4,9 +4,9 @@
 :root {
   --ink: #0f172a;
   --paper: #f8fafc;
-  --blue: #1d4ed8;
+  --blue: var(--accent-ink);
   --hi: #fde047;
-  --line: #e2e8f0;
+  --line: #dfe3ea;
   --r: 12px;
 }
 main {
@@ -26,28 +26,28 @@ main {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  border: 1px solid #30445d;
+  border: 1px solid #e4e7ee;
   border-radius: 9px;
   padding: 10px 14px;
-  background: #121830;
-  color: #b4c1d2;
+  background: #ffffff;
+  color: #3a4150;
   line-height: 1.5;
 }
 .edtech button:hover {
-  border-color: #94a3b8;
-  background: #182737;
+  border-color: #dfe3ea;
+  background: #ffffff;
 }
 .edtech button:disabled {
   opacity: 0.45;
   cursor: not-allowed;
 }
 .edtech .primary {
-  background: #1d4ed8;
-  color: white;
-  border-color: #1d4ed8;
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
 }
 .edtech .primary:hover {
-  background: #1e40af;
+  background: var(--accent);
 }
 .edtech .back,
 .edtech .icon-button,
@@ -58,7 +58,7 @@ main {
 }
 .edtech .word-link {
   font-weight: 700;
-  color: #dde2ef;
+  color: #1c1f26;
   text-align: left;
 }
 .edtech .icon-button {
@@ -71,7 +71,7 @@ main {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: #7685b5;
+  color: #6b7280;
   margin-bottom: 22px;
 }
 .demo-toggle {
@@ -91,11 +91,11 @@ main {
   margin-bottom: 10px;
 }
 .page-heading p {
-  color: #7685b5;
+  color: #6b7280;
 }
 .panel {
-  background: #121830;
-  border: 1px solid #30445d;
+  background: #ffffff;
+  border: 1px solid #e4e7ee;
   border-radius: 12px;
   padding: 22px;
 }
@@ -112,7 +112,7 @@ main {
   display: inline-block;
 }
 .new {
-  background: #3f556e;
+  background: #eceef3;
 }
 .review {
   background: #fbbf24;
@@ -124,7 +124,7 @@ main {
   display: flex;
   height: 8px;
   border-radius: 6px;
-  background: #1c2f42;
+  background: #ffffff;
   overflow: hidden;
 }
 .progress-track span {
@@ -140,13 +140,13 @@ main {
   display: flex;
   flex-direction: column;
   gap: 7px;
-  color: #9aa5c9;
+  color: #6b7280;
   font-size: 12px;
 }
 .filters .search {
   flex-direction: row;
   align-items: center;
-  border: 1px solid #30445d;
+  border: 1px solid #e4e7ee;
   border-radius: 8px;
   padding-left: 10px;
   flex: 1;
@@ -155,11 +155,11 @@ main {
 .edtech input:not([type="checkbox"]),
 .edtech select,
 .edtech textarea {
-  border: 1px solid #30445d;
+  border: 1px solid #e4e7ee;
   border-radius: 8px;
   padding: 10px 12px;
-  background: #121830;
-  color: #b4c1d2;
+  background: #ffffff;
+  color: #3a4150;
   max-width: 100%;
 }
 .search input {
@@ -180,23 +180,23 @@ main {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #7685b5;
-  background: #182737;
+  color: #6b7280;
+  background: #ffffff;
   padding: 12px 8px;
 }
 .vocab-table td {
   padding: 14px 8px;
-  border-bottom: 1px solid #1f3448;
+  border-bottom: 1px solid #e4e7ee;
   max-width: 380px;
 }
 .vocab-table tr:hover td {
-  background: #182737;
+  background: #ffffff;
   cursor: pointer;
 }
 .edtech small {
   display: block;
   font-size: 11px;
-  color: #7685b5;
+  color: #6b7280;
   margin-top: 5px;
 }
 .pagination {
@@ -207,35 +207,35 @@ main {
   font-size: 12px;
 }
 .word-dialog {
-  border: 1px solid #30445d;
+  border: 1px solid #e4e7ee;
   border-radius: 16px;
   padding: 26px;
   width: min(580px, 95vw);
   max-height: 90vh;
-  color: #dde2ef;
+  color: #1c1f26;
 }
 .word-dialog::backdrop {
-  background: #0f172a80;
+  background: #f3f4f7;
 }
 .word-dialog h2 {
   font-size: 28px;
 }
 .banner {
   padding: 12px 16px;
-  background: #493e15;
+  background: hsl(47 55% 95%);
   border: 1px solid #fde68a;
   border-radius: 10px;
   margin-bottom: 20px;
   font-size: 12px;
 }
 .flashcard {
-  background: #121830;
-  border: 1px solid #30445d;
+  background: #ffffff;
+  border: 1px solid #e4e7ee;
   border-radius: 18px;
   padding: 36px;
   min-height: 370px;
   text-align: center;
-  box-shadow: 0 8px 32px #0f172a05;
+  box-shadow: 0 8px 32px rgba(17, 24, 39, 0.006);
 }
 .flashcard .eyebrow {
   justify-content: center;
@@ -256,14 +256,14 @@ main {
   padding: 2px 4px;
 }
 .blank-word {
-  color: #819eee;
+  color: var(--accent-ink);
 }
 .flash-extra {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 18px;
   text-align: left;
-  border-top: 1px solid #30445d;
+  border-top: 1px solid #e4e7ee;
   font-size: 13px;
 }
 .rating-grid {
@@ -276,7 +276,7 @@ main {
   flex-direction: column;
 }
 .rating-grid .primary small {
-  color: #dbeafe;
+  color: hsl(214 85% 36%);
 }
 .quiz-panel {
   max-width: 800px;
@@ -293,22 +293,22 @@ main {
   padding: 16px;
 }
 .quiz-options button span {
-  border: 1px solid #3f556e;
+  border: 1px solid #e4e7ee;
   border-radius: 6px;
   padding: 3px 9px;
 }
 .quiz-options .correct {
-  background: #1b5e32;
+  background: hsl(141 55% 95%);
   border-color: #16a34a;
   opacity: 1;
 }
 .quiz-options .incorrect {
-  background: #541818;
+  background: hsl(0 56% 95%);
   border-color: #dc2626;
   opacity: 1;
 }
 .explanations {
-  background: #182737;
+  background: #ffffff;
   border-radius: 10px;
   padding: 12px 18px;
   margin: 14px 0;
@@ -323,7 +323,7 @@ main {
   position: relative;
 }
 .kpi-grid svg {
-  color: #94a3b8;
+  color: #6b7280;
   position: absolute;
   right: 20px;
   top: 24px;
@@ -340,7 +340,7 @@ main {
 }
 .kpi-grid span {
   font-size: 12px;
-  color: #7685b5;
+  color: #6b7280;
 }
 .heat-scroll {
   overflow: auto;
@@ -360,12 +360,12 @@ main {
 .weekday {
   font-size: 10px;
   margin-right: 8px;
-  color: #7685b5;
+  color: #6b7280;
   align-items: center;
 }
 .month {
   font-size: 10px;
-  color: #7685b5;
+  color: #6b7280;
   white-space: nowrap;
 }
 .edtech .heat-cell {
@@ -377,21 +377,21 @@ main {
   padding: 0;
 }
 .edtech .heat-cell:hover {
-  border-color: #0f172a;
+  border-color: #e4e7ee;
   transform: scale(1.1);
 }
 .future {
-  background: #1c2f42 !important;
+  background: #ffffff !important;
 }
 .today {
-  background: #787123 !important;
+  background: hsl(55 55% 95%) !important;
   border: 1px dashed #ca8a04 !important;
 }
 .missed {
-  background: #541818 !important;
+  background: hsl(0 56% 95%) !important;
 }
 .level1 {
-  background: #1b5e32 !important;
+  background: hsl(141 55% 95%) !important;
 }
 .level2 {
   background: #86efac !important;
@@ -403,7 +403,7 @@ main {
   background: #16a34a !important;
 }
 .edtech .heat-cell.selected {
-  outline: 2px solid #1d4ed8;
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 .legend {
@@ -411,7 +411,7 @@ main {
   gap: 15px;
   flex-wrap: wrap;
   font-size: 10px;
-  color: #7685b5;
+  color: #6b7280;
   margin-top: 14px;
 }
 .legend span {
@@ -430,7 +430,7 @@ main {
   justify-content: space-between;
   gap: 15px;
   align-items: center;
-  border-top: 1px solid #1f3448;
+  border-top: 1px solid #e4e7ee;
   padding: 18px 0;
 }
 .preview-words {
@@ -440,8 +440,8 @@ main {
   margin-top: 14px;
 }
 .preview-words > span {
-  border: 1px solid #30445d;
-  background: #182737;
+  border: 1px solid #e4e7ee;
+  background: #ffffff;
   border-radius: 8px;
   padding: 7px 12px;
   font-size: 12px;
@@ -456,7 +456,7 @@ details {
   margin-top: 14px;
 }
 .side {
-  background: #0f172a;
+  background: #ffffff;
 }
 @media (max-width: 700px) {
   .eyebrow {

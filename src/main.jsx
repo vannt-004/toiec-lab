@@ -1,19 +1,44 @@
 import { SourceNotice } from "./SourceSwitcher.jsx";
 import { WordLookup } from "./WordLookup.jsx";
 import { DropdownLayer } from "./DropdownLayer.jsx";
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef, useMemo } from "react";
 import { createRoot } from "react-dom/client";
-import { BookOpen, ChevronLeft, Beaker } from "lucide-react";
+import { finishPageTransition } from "./page-transition.js";
+import { createPortal } from "react-dom";
+import { BookOpen, ChevronLeft, Beaker, Trash2, Undo2, X } from "lucide-react";
 import { rating, MOCK, demoState } from "./model.js";
 import "./ui.css";
 import "./redesign.css";
+import "./theme.css";
+import "./exam.css";
+import "./pastel.css";
+import { installSounds } from "./sound.js";
+import { installAmbient } from "./ambient.js";
+import { SoundSettings } from "./SoundSettings.jsx";
+import { installElement } from "./element.js";
+import { installCloudSync } from "./cloud-sync.js";
+installCloudSync();
+installSounds();
+installAmbient();
+window.ETS_SAY = (t) => sayWord(t);
+installElement();
 import { PersistentChrome } from "./TopMotivationBar.jsx";
 import { today, real } from "./shared.jsx";
 import { Vocabulary } from "./Vocabulary.jsx";
-import { Setup, Flash } from "./Flash.jsx";
-import { QuizSetup, Quiz } from "./Quiz.jsx";
+import { Flash } from "./Flash.jsx";
+import { Study } from "./Study.jsx";
+import { Quiz } from "./Quiz.jsx";
+import { MatchGame, pickMatchWords } from "./MatchGame.jsx";
+import "./cards.css";
+import "./match.css";
 import { Schedule } from "./Schedule.jsx";
-import { Mastery } from "./Mastery.jsx";
+import { PracticeHub } from "./Practice.jsx";
+import Reading from "./Reading.jsx";
+import { Listening } from "./Listening.jsx";
+import { sayWord } from "./voice.js";
+import "./reading.css";
+import { flagWords } from "./watch.js";
+import { activeWords, viewState, withTrash } from "./trash.js";
 const KEY = window.ETS_PROGRESS_KEY || "ets-reading-2026-v1";
 const empty = () => ({
   srs: {},
@@ -22,6 +47,7 @@ const empty = () => ({
   stars: {},
   notes: {},
   activity: {},
+  trash: {},
 });
 function load() {
   try {
@@ -38,12 +64,25 @@ function App() {
     [demoData, setDemoData] = useState(() => demoState(today)),
     [route, setRoute] = useState(location.hash),
     [session, setSession] = useState(null),
-    [notice, setNotice] = useState("");
+    [notice, setNotice] = useState(""),
+    [toast, setToast] = useState(null);
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [route, session?.key]);
-  const state = demo ? demoData : data,
-    words = demo ? MOCK : real;
+  // raw = dữ liệu gốc đã lưu; state/words = phần còn ôn (đã loại từ trong thùng rác) cho mọi màn học.
+  // Nút "Xem thử" nằm trên thanh trên cùng (TopMotivationBar) và bật/tắt qua sự kiện.
+  useEffect(() => {
+    const h = (e) => {
+      setDemo(!!e.detail);
+      setSession(null);
+    };
+    addEventListener("ets-demo-set", h);
+    return () => removeEventListener("ets-demo-set", h);
+  }, []);
+  const raw = demo ? demoData : data,
+    allWords = demo ? MOCK : real;
+  const words = useMemo(() => activeWords(allWords, raw), [allWords, raw.trash]);
+  const state = useMemo(() => viewState(raw), [raw]);
   const update = (fn) => {
     if (demo) setDemoData((s) => fn(s));
     else
@@ -59,6 +98,30 @@ function App() {
         return next;
       });
   };
+  const updateRef = useRef(update);
+  updateRef.current = update;
+  // Bỏ từ vào / lấy từ ra khỏi thùng rác: các màn gửi sự kiện "ets-trash" (xem trash.js), ở đây lưu và báo "Hoàn tác".
+  useEffect(() => {
+    const onTrash = (e) => {
+      const list = e.detail?.words || [];
+      if (!list.length) return;
+      const on = !!e.detail.on;
+      updateRef.current((s) => withTrash(s, list.map((w) => w.id), on));
+      const what = list.length === 1 ? "“" + list[0].w + "”" : list.length + " từ";
+      setToast({
+        key: Date.now(),
+        text: on ? "Đã chuyển " + what + " vào thùng rác" : "Đã khôi phục " + what,
+        undo: on ? list : null,
+      });
+    };
+    addEventListener("ets-trash", onTrash);
+    return () => removeEventListener("ets-trash", onTrash);
+  }, []);
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(null), 8000);
+    return () => clearTimeout(t);
+  }, [toast]);
   useEffect(() => {
     const f = () => {
       setRoute(location.hash);
@@ -90,11 +153,19 @@ function App() {
     };
     addEventListener("ets-resume-today", resume);
     if (new URLSearchParams(route.split("?")[1]).has("today")) resume();
+    if (new URLSearchParams(route.split("?")[1]).has("match")) {
+      const { state, words } = current.current;
+      setSession({ kind: "match", words: pickMatchWords(words, state), key: crypto.randomUUID() });
+    }
     return () => removeEventListener("ets-resume-today", resume);
   }, [route, demo]);
   const path = (route || "#/").split("?")[0];
-  if (!["#/vocab", "#/flash", "#/vquiz", "#/schedule", "#/mastery"].includes(path))
+  if (!["#/vocab", "#/flash", "#/vquiz", "#/schedule", "#/mastery", "#/topics", "#/reading", "#/writing", "#/practice", "#/translate", "#/listening", "#/settings", "#/sound"].includes(path))
     return null;
+  if (path === "#/settings" || path === "#/sound") return <div className="edtech"><SoundSettings /></div>;
+  if (path === "#/listening") return <div className="edtech"><Listening query={route.split("?")[1] || ""} /></div>;
+  if (["#/practice", "#/translate", "#/writing"].includes(path))
+    return <PracticeHub words={real} path={path} query={route.split("?")[1] || ""} />;
   const start = (kind, list) => {
     setSession({ kind, words: list, key: crypto.randomUUID() });
   };
@@ -126,30 +197,21 @@ function App() {
         },
       };
     });
+  // Câu làm sai: mọi từ trong câu bị đánh dấu "chưa thuộc" (vào Cần ôn + danh sách cảnh báo).
+  const flag = (list, sentence = "") => {
+    if (!list.length) return;
+    update((s) => ({
+      ...s,
+      srs: {
+        ...s.srs,
+        ...Object.fromEntries(list.map((w) => [w.id, rating(s.srs[w.id], 0)])),
+      },
+    }));
+    if (!demo) flagWords(list.map((w) => w.id), sentence);
+  };
   return (
     <div className="edtech">
       {!session && <SourceNotice />}
-      <div className="eyebrow">
-        <BookOpen size={16} /> KHÔNG GIAN TỪ VỰNG{" "}
-        <label className="demo-toggle">
-          <input
-            type="checkbox"
-            checked={demo}
-            onChange={(e) => {
-              setDemo(e.target.checked);
-              setSession(null);
-            }}
-          />
-          <Beaker size={15} /> Xem thử 3.900 mục
-        </label>
-      </div>
-      {demo && (
-        <div className="banner">
-          Không gian xem thử · 28 từ TOEIC mẫu đầy đủ thông tin, mở rộng thành
-          3.900 thẻ để mô phỏng lịch học 60 ngày. Tiến độ demo tách riêng dữ
-          liệu thật.
-        </div>
-      )}
       {notice && (
         <div role="alert" className="banner">
           {notice}
@@ -160,12 +222,23 @@ function App() {
           <button className="back" onClick={() => setSession(null)}>
             <ChevronLeft size={16} /> Quay lại
           </button>
-          {session.kind === "quiz" ? (
+          {session.kind === "match" ? (
+            <MatchGame
+              key={session.key}
+              words={session.words}
+              state={state}
+              record={record}
+              flag={flag}
+              onReplay={() => start("match", pickMatchWords(words, state))}
+              onReview={(list) => start("flash", list)}
+            />
+          ) : session.kind === "quiz" ? (
             <Quiz
               key={session.key}
               words={session.words}
               pool={words}
               record={record}
+              flag={flag}
             />
           ) : (
             <Flash
@@ -185,14 +258,17 @@ function App() {
             />
           )}
         </>
-      ) : path === "#/vocab" ? (
+      ) : ["#/vocab", "#/topics", "#/mastery"].includes(path) ? (
         <Vocabulary
-          key={demo ? "demo" : "real"}
+          key={(demo ? "demo" : "real") + path + (new URLSearchParams(route.split("?")[1] || "").get("t") || "")}
           words={words}
+          allWords={allWords}
           state={state}
           update={update}
           start={start}
         />
+      ) : path === "#/reading" ? (
+        <Reading words={words} query={route.split("?")[1] || ""} start={start} />
       ) : path === "#/schedule" ? (
         <Schedule
           key={demo ? "demo" : "real"}
@@ -202,19 +278,31 @@ function App() {
           start={start}
           demo={demo}
         />
-      ) : path === "#/mastery" ? (
-        <Mastery
-          key={demo ? "demo" : "real"}
-          words={words}
-          state={state}
-          update={update}
-          start={start}
-        />
-      ) : path === "#/flash" ? (
-        <Setup words={words} state={state} start={start} />
       ) : (
-        <QuizSetup words={words} start={start} />
+        <Study words={words} state={state} start={start} />
       )}
+      {toast &&
+        createPortal(
+          <div className="trash-toast" role="status" key={toast.key}>
+            <Trash2 size={16} />
+            <span>{toast.text}</span>
+            {toast.undo && (
+              <button
+                type="button"
+                onClick={() => {
+                  update((s) => withTrash(s, toast.undo.map((w) => w.id), false));
+                  setToast(null);
+                }}
+              >
+                <Undo2 size={14} /> Hoàn tác
+              </button>
+            )}
+            <button type="button" className="trash-toast-x" aria-label="Đóng thông báo" onClick={() => setToast(null)}>
+              <X size={14} />
+            </button>
+          </div>,
+          document.body,
+        )}
     </div>
   );
 }
@@ -243,6 +331,7 @@ for (const [selector, area] of [
 }
 window.ETS_REACT.render();
 requestAnimationFrame(() => document.documentElement.classList.add("ets-ready"));
+finishPageTransition(); // gỡ màn chuyển cảnh (nếu vừa đổi bộ nội dung) khi app đã vẽ xong
 
 const utilitiesHost = document.createElement("div");
 utilitiesHost.id = "ets-utilities";

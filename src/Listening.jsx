@@ -1,0 +1,1116 @@
+import React, { Fragment, useEffect, useMemo, useRef, useState } from "react";
+import {
+  Headphones, Play, Pause, RotateCcw, RotateCw, Repeat, ChevronLeft, ChevronRight, Check, Eye, Lightbulb,
+  PenLine, ListChecks, FileText, Keyboard, CheckCircle2, XCircle, Shuffle, Image as ImageIcon, RefreshCw, Volume2,
+  BookOpen, X,
+} from "lucide-react";
+import { Title, say } from "./shared.jsx";
+import { TOPICS, OTHER } from "./topics.js";
+import LISTEN_VOCAB from "./listen/vocab.json";
+import { classifyItem, topicInfo } from "./listen/topic.js";
+import { buildUnits, rmsFrames, speechChunks, alignUnits, compare, clozeMask, hintOf, normWord } from "./listen/model.js";
+import "./listening.css";
+
+const MEDIA = "listening/";
+const KEY = "ets-listening-v1";
+const PARTS = {
+  1: ["Part 1", "Mô tả tranh"],
+  2: ["Part 2", "Hỏi – đáp"],
+  3: ["Part 3", "Hội thoại"],
+  4: ["Part 4", "Bài nói"],
+};
+const RATES = [0.6, 0.75, 0.85, 1, 1.15, 1.3];
+const LEVELS = [
+  ["easy", "Điền từ · dễ", 0.25],
+  ["hard", "Điền từ · khó", 0.55],
+  ["full", "Chép cả câu", 1],
+];
+const TABS = [
+  ["quiz", "Nghe & trả lời", ListChecks],
+  ["dict", "Chép chính tả", PenLine],
+  ["vocab", "Từ vựng", BookOpen],
+  ["script", "Transcript", FileText],
+];
+
+let dataPromise = null;
+const loadData = () => (dataPromise ??= import("./listen/data.json").then((m) => m.default));
+
+const go = (params) => {
+  const q = new URLSearchParams(Object.entries(params).filter(([, v]) => v != null && v !== "")).toString();
+  location.hash = "#/listening" + (q ? "?" + q : "");
+};
+const fmt = (s) => (isFinite(s) ? `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}` : "0:00");
+const label = (x) => (x.group ? `Câu ${x.group.replace("-", "–")}` : `Câu ${x.q}`);
+const vocabOf = (x) => LISTEN_VOCAB[x.id] || [];
+const TOPIC_LIST = [...TOPICS, OTHER];
+function TopicTag({ k, href }) {
+  const t = topicInfo(k);
+  const body = (
+    <>
+      <i /> {href ? t.name : t.name.split(/,| &/)[0]}
+    </>
+  );
+  return href ? (
+    <a className="ls-topic" style={{ "--h": t.hue }} href={href} title="Xem các bài cùng chủ đề">
+      {body}
+    </a>
+  ) : (
+    <span className="ls-topic" style={{ "--h": t.hue }} title={t.name}>
+      {body}
+    </span>
+  );
+}
+const questionsOf = (x) => (x.group ? x.questions : [{ q: x.q, question: x.question, options: x.options, answer: x.answer }]);
+
+/* ---------------- lưu tiến độ ---------------- */
+const readStore = () => {
+  try {
+    return { quiz: {}, dict: {}, settings: {}, ...JSON.parse(localStorage.getItem(KEY) || "{}") };
+  } catch {
+    return { quiz: {}, dict: {}, settings: {} };
+  }
+};
+function useStore() {
+  const [s, setS] = useState(readStore);
+  const update = (fn) =>
+    setS((cur) => {
+      const next = fn(cur);
+      try {
+        localStorage.setItem(KEY, JSON.stringify(next));
+      } catch {}
+      return next;
+    });
+  return [s, update];
+}
+
+/* ---------------- trình phát: tải audio, căn câu, phát đoạn ---------------- */
+function useAudio(item, rate) {
+  const elRef = useRef(null);
+  if (!elRef.current) elRef.current = new Audio();
+  const [st, setSt] = useState({ ready: false, playing: false, time: 0, dur: 0, error: "" });
+  const [segs, setSegs] = useState(null);
+  const [loop, setLoop] = useState(false);
+  const [rng, setRng] = useState(null);
+  const stopAt = useRef(null),
+    range = useRef(null),
+    loopRef = useRef(false);
+  loopRef.current = loop;
+
+  useEffect(() => {
+    const el = elRef.current;
+    let url = null,
+      alive = true,
+      raf = 0,
+      last = 0;
+    const src = MEDIA + "audio/" + item.audio;
+    setSt({ ready: false, playing: false, time: 0, dur: 0, error: "" });
+    setSegs(null);
+    setRng(null);
+    const tick = (now) => {
+      if (!alive) return;
+      if (stopAt.current != null && el.currentTime >= stopAt.current) {
+        if (loopRef.current && range.current) el.currentTime = range.current[0];
+        else {
+          el.pause();
+          stopAt.current = null;
+        }
+      }
+      if (now - last > 90) {
+        last = now;
+        setSt((s) => ({ ...s, time: el.currentTime }));
+      }
+      if (!el.paused) raf = requestAnimationFrame(tick);
+    };
+    const on = {
+      loadedmetadata: () => setSt((s) => ({ ...s, ready: true, dur: el.duration })),
+      play: () => {
+        setSt((s) => ({ ...s, playing: true }));
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(tick);
+      },
+      pause: () => setSt((s) => ({ ...s, playing: false, time: el.currentTime })),
+      seeked: () => setSt((s) => ({ ...s, time: el.currentTime })),
+      ended: () => {
+        if (loopRef.current && !range.current) {
+          el.currentTime = 0;
+          el.play();
+        } else setSt((s) => ({ ...s, playing: false }));
+      },
+      error: () => setSt((s) => ({ ...s, error: "Không phát được file audio " + item.audio })),
+    };
+    for (const [k, f] of Object.entries(on)) el.addEventListener(k, f);
+    fetch(src)
+      .then((r) => {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.arrayBuffer();
+      })
+      .then((buf) => {
+        if (!alive) return;
+        url = URL.createObjectURL(new Blob([buf], { type: "audio/mpeg" }));
+        el.src = url;
+        const Ctx = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+        return Ctx ? new Ctx(1, 2, 16000).decodeAudioData(buf.slice(0)) : null;
+      })
+      .then((ab) => {
+        if (!alive || !ab) return;
+        const chunks = speechChunks(rmsFrames(ab.getChannelData(0), ab.sampleRate));
+        setSegs(alignUnits(buildUnits(item), chunks, ab.duration));
+      })
+      .catch(() => {
+        if (alive && !el.src) el.src = src; // vẫn nghe được cả bài, chỉ không tách câu
+      });
+    return () => {
+      alive = false;
+      cancelAnimationFrame(raf);
+      el.pause();
+      for (const [k, f] of Object.entries(on)) el.removeEventListener(k, f);
+      el.removeAttribute("src");
+      el.load();
+      if (url) URL.revokeObjectURL(url);
+    };
+  }, [item.id]);
+
+  useEffect(() => {
+    elRef.current.playbackRate = rate;
+  }, [rate, st.ready]);
+
+  const el = elRef.current;
+  return {
+    ...st,
+    segs,
+    rng,
+    loop,
+    setLoop,
+    toggle() {
+      if (el.paused) {
+        stopAt.current = null;
+        range.current = null;
+        if (el.ended) el.currentTime = 0;
+        setRng(null);
+        el.play().catch(() => {});
+      } else el.pause();
+    },
+    playRange(a, b) {
+      el.currentTime = a;
+      stopAt.current = b;
+      range.current = [a, b];
+      setRng([a, b]);
+      el.play().catch(() => {});
+    },
+    playFrom(a) {
+      el.currentTime = a;
+      stopAt.current = null;
+      range.current = null;
+      setRng(null);
+      el.play().catch(() => {});
+    },
+    seek(t) {
+      el.currentTime = Math.max(0, Math.min(t, el.duration || t));
+    },
+    skip(d) {
+      el.currentTime = Math.max(0, Math.min(el.currentTime + d, el.duration || 0));
+    },
+    stop() {
+      el.pause();
+    },
+  };
+}
+
+function PlayerBar({ a, rate, setRate }) {
+  const activeRange = a.rng;
+  const barRef = useRef();
+  const pct = a.dur ? (a.time / a.dur) * 100 : 0;
+  const lines = (a.segs || []).filter((s) => s.kind === "line");
+  const seekAt = (e) => {
+    const r = barRef.current.getBoundingClientRect();
+    a.seek(((e.clientX - r.left) / r.width) * a.dur);
+  };
+  return (
+    <div className="ls-player" role="group" aria-label="Trình phát">
+      <button type="button" className="ls-play" onClick={a.toggle} disabled={!a.ready} aria-label={a.playing ? "Tạm dừng" : "Phát"}>
+        {a.playing ? <Pause size={18} /> : <Play size={18} />}
+      </button>
+      <button type="button" className="ls-ico" onClick={() => a.skip(-3)} disabled={!a.ready} title="Lùi 3 giây">
+        <RotateCcw size={15} />
+      </button>
+      <button type="button" className="ls-ico" onClick={() => a.skip(3)} disabled={!a.ready} title="Tiến 3 giây">
+        <RotateCw size={15} />
+      </button>
+      <div
+        className="ls-bar"
+        ref={barRef}
+        onClick={seekAt}
+        role="slider"
+        tabIndex={0}
+        aria-label="Vị trí phát"
+        aria-valuemin={0}
+        aria-valuemax={Math.round(a.dur)}
+        aria-valuenow={Math.round(a.time)}
+        onKeyDown={(e) => (e.key === "ArrowLeft" ? a.skip(-3) : e.key === "ArrowRight" ? a.skip(3) : null)}
+      >
+        {activeRange && a.dur > 0 && (
+          <span className="ls-bar-range" style={{ left: `${(activeRange[0] / a.dur) * 100}%`, width: `${((activeRange[1] - activeRange[0]) / a.dur) * 100}%` }} />
+        )}
+        <i style={{ width: pct + "%" }} />
+        {a.dur > 0 && lines.map((s, k) => <b key={k} style={{ left: `${(s.start / a.dur) * 100}%` }} />)}
+      </div>
+      <span className="ls-time">
+        {fmt(a.time)} / {fmt(a.dur)}
+      </span>
+      <select value={rate} onChange={(e) => setRate(+e.target.value)} aria-label="Tốc độ phát" title="Tốc độ">
+        {RATES.map((r) => (
+          <option key={r} value={r}>
+            {r}×
+          </option>
+        ))}
+      </select>
+      <button type="button" className={"ls-ico" + (a.loop ? " on" : "")} aria-pressed={a.loop} onClick={() => a.setLoop(!a.loop)} title="Lặp lại">
+        <Repeat size={15} />
+      </button>
+      {a.error && <span className="ls-err">{a.error}</span>}
+    </div>
+  );
+}
+
+/* ---------------- tab 1: nghe & trả lời ---------------- */
+function QuizPanel({ item, a, saved, onSave }) {
+  const qs = questionsOf(item);
+  const [picks, setPicks] = useState(() => saved?.picks || {});
+  const [done, setDone] = useState(!!saved?.picks && Object.keys(saved.picks).length === qs.length);
+  const letters = item.part === 2 ? "ABC" : "ABCD";
+  const ok = qs.filter((q) => picks[q.q] === q.answer).length;
+  const lineSeg = (k) => (a.segs || []).find((s) => s.kind === "line" && s.label === k);
+  const check = () => {
+    setDone(true);
+    onSave({ picks, ok, total: qs.length, at: Date.now() });
+  };
+  const reset = () => {
+    setPicks({});
+    setDone(false);
+  };
+  const reveal = done || item.part > 2; // Part 3–4 in sẵn câu hỏi như đề thật
+  return (
+    <div className={"ls-quiz p" + item.part}>
+      {item.image && <img className="ls-photo" src={MEDIA + "img/" + item.image} alt={`Tranh câu ${item.q}`} />}
+      <div className="ls-quiz-main">
+      {item.graphic && (
+        <figure className="ls-graphic">
+          <img src={MEDIA + "img/" + item.graphic} alt="Biểu đồ / hình đi kèm" />
+          <figcaption>
+            <ImageIcon size={13} /> Hình đi kèm câu “Look at the graphic”
+          </figcaption>
+        </figure>
+      )}
+      {item.part === 2 && (
+        <p className="ls-q2">{done ? item.question : <em>Mark your answer on your answer sheet. — nghe câu hỏi và chọn câu đáp phù hợp.</em>}</p>
+      )}
+      {qs.map((q) => (
+        <fieldset key={q.q} className={"ls-qblock" + (done ? " done" : "")}>
+          {item.part > 2 && (
+            <legend>
+              <b>{q.q}.</b> {q.question}
+            </legend>
+          )}
+          <div className={"ls-opts" + (reveal ? "" : " compact")}>
+            {letters.split("").map((k) => {
+              const st = done ? (k === q.answer ? "right" : picks[q.q] === k ? "wrong" : "") : picks[q.q] === k ? "sel" : "";
+              const seg = done && item.part <= 2 ? lineSeg(k) : null;
+              return (
+                <div key={k} className={"ls-opt " + st}>
+                  <button type="button" disabled={done} onClick={() => setPicks((p) => ({ ...p, [q.q]: k }))} aria-pressed={picks[q.q] === k}>
+                    <span className="ls-bub">{k}</span>
+                    {reveal && <span className="ls-otext">{q.options[k]}</span>}
+                    {st === "right" && <CheckCircle2 size={16} />}
+                    {st === "wrong" && <XCircle size={16} />}
+                  </button>
+                  {seg && (
+                    <button type="button" className="ls-mini" title="Nghe lại câu này" onClick={() => a.playRange(seg.start, seg.end)}>
+                      <Volume2 size={14} />
+                    </button>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </fieldset>
+      ))}
+      <div className="ls-actions">
+        {done ? (
+          <>
+            <span className={"ls-result " + (ok === qs.length ? "good" : ok ? "mid" : "bad")}>
+              Đúng {ok}/{qs.length}
+            </span>
+            <button type="button" onClick={reset}>
+              <RefreshCw size={14} /> Làm lại
+            </button>
+          </>
+        ) : (
+          <button type="button" className="ls-primary" disabled={Object.keys(picks).length < qs.length} onClick={check}>
+            <Check size={15} /> Kiểm tra
+          </button>
+        )}
+      </div>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------- tab 2: chép chính tả ---------------- */
+function DiffView({ result }) {
+  const one = (m) =>
+    m.t === "ok" ? (
+      <span className="ok">{m.exp.raw}</span>
+    ) : m.t === "wrong" ? (
+      <span className="wrong" title={"Bạn gõ: " + m.got.raw}>
+        <s>{m.got.raw}</s> <b>{m.exp.raw}</b>
+      </span>
+    ) : m.t === "miss" ? (
+      <span className="miss" title="Bạn bỏ sót từ này">
+        {m.exp.raw}
+      </span>
+    ) : (
+      <span className="extra" title="Từ thừa">
+        <s>{m.got.raw}</s>
+      </span>
+    );
+  return (
+    <p className="ls-diff" lang="en">
+      {result.marks.map((m, i) => (
+        <Fragment key={i}>
+          {one(m)}{" "}
+        </Fragment>
+      ))}
+    </p>
+  );
+}
+
+function ClozeLine({ line, seed, level, value, onChange, checked, onEnter, inputRef }) {
+  const words = useMemo(() => clozeMask(line.text, seed, level), [line.text, seed, level]);
+  let n = -1;
+  return (
+    <p className="ls-cloze" lang="en">
+      {words.map((w, i) => {
+        if (!w.hide) return <span key={i}>{w.w} </span>;
+        n++;
+        const k = n,
+          v = value[k] || "",
+          lead = w.w.match(/^[^A-Za-z0-9]*/)[0],
+          tail = w.w.match(/[^A-Za-z0-9%']*$/)[0],
+          core = w.w.slice(lead.length, w.w.length - tail.length);
+        const right = checked && normWord(v) === normWord(core);
+        return (
+          <span key={i} className="ls-blank-wrap">
+            {lead}
+            {checked && !right ? (
+              <span className="ls-blank-fix">
+                {v && <s>{v}</s>} <b>{core}</b>
+              </span>
+            ) : (
+              <input
+                ref={k === 0 ? inputRef : null}
+                className={"ls-blank" + (checked ? " right" : "")}
+                style={{ width: `${(Math.max(3, core.length, v.length) * 0.6 + 0.4).toFixed(2)}em` }}
+                value={v}
+                readOnly={checked}
+                autoComplete="off"
+                autoCapitalize="off"
+                spellCheck="false"
+                aria-label={`Ô trống ${k + 1}`}
+                onChange={(e) => onChange({ ...value, [k]: e.target.value })}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" && !e.shiftKey) {
+                    e.preventDefault();
+                    onEnter();
+                  }
+                }}
+              />
+            )}
+            {tail}{" "}
+          </span>
+        );
+      })}
+    </p>
+  );
+}
+
+const clozeScore = (line, seed, level, value) => {
+  const words = clozeMask(line.text, seed, level).filter((w) => w.hide);
+  const ok = words.filter((w, k) => normWord(value[k] || "") === normWord(w.w)).length;
+  return { ok, total: words.length, score: words.length ? Math.round((ok / words.length) * 100) : 100 };
+};
+
+function DictPanel({ item, a, saved, onSave, settings, setSettings, apiRef }) {
+  const lines = useMemo(() => {
+    const segs = a.segs || buildUnits(item);
+    return segs.filter((s) => s.kind === "line");
+  }, [a.segs, item]);
+  const level = settings.level || "easy";
+  const ratio = LEVELS.find((l) => l[0] === level)[2];
+  const full = level === "full";
+  const [cur, setCur] = useState(0);
+  const [inputs, setInputs] = useState({}); // idx -> string | {k: string}
+  const [checked, setChecked] = useState({}); // idx -> score
+  const [hint, setHint] = useState({});
+  const inputRef = useRef();
+  const line = lines[cur];
+  const seed = item.id + ":" + cur;
+  const timed = !!a.segs;
+
+  useEffect(() => {
+    inputRef.current?.focus({ preventScroll: true });
+  }, [cur, level]);
+
+  const play = (i = cur) => {
+    const l = lines[i];
+    if (l && l.start != null) a.playRange(l.start, l.end);
+    else a.toggle();
+  };
+  const result = (i) => {
+    const v = inputs[i] ?? (full ? "" : {});
+    if (full !== (typeof v === "string")) return full ? compare(lines[i].text, "") : clozeScore(lines[i], item.id + ":" + i, ratio, {});
+    return full ? compare(lines[i].text, v) : clozeScore(lines[i], item.id + ":" + i, ratio, v);
+  };
+  const doCheck = () => {
+    if (checked[cur] != null) return next();
+    const r = result(cur);
+    const nextChecked = { ...checked, [cur]: r.score };
+    setChecked(nextChecked);
+    const scores = Object.values(nextChecked);
+    const all = scores.length === lines.length;
+    const avg = Math.round(scores.reduce((x, y) => x + y, 0) / scores.length);
+    onSave({
+      level,
+      lines: nextChecked,
+      done: scores.length,
+      total: lines.length,
+      best: all ? Math.max(avg, saved?.level === level ? saved?.best || 0 : 0) : saved?.best,
+      at: Date.now(),
+    });
+  };
+  const next = () => {
+    if (cur + 1 < lines.length) {
+      setCur(cur + 1);
+      if (settings.autoplay !== false) setTimeout(() => play(cur + 1), 120);
+    }
+  };
+  const prev = () => cur > 0 && setCur(cur - 1);
+  apiRef.current = { play: () => play(), next, prev, check: doCheck };
+
+  const scores = Object.values(checked);
+  const finished = scores.length === lines.length && lines.length > 0;
+  const avg = scores.length ? Math.round(scores.reduce((x, y) => x + y, 0) / scores.length) : 0;
+  const isChecked = checked[cur] != null;
+  const r = isChecked ? result(cur) : null;
+
+  return (
+    <div className="ls-dict">
+      <div className="ls-dict-tools">
+        <div className="ls-seg" role="radiogroup" aria-label="Mức độ">
+          {LEVELS.map(([k, name]) => (
+            <button key={k} type="button" role="radio" aria-checked={level === k} className={level === k ? "on" : ""} onClick={() => setSettings({ level: k })}>
+              {name}
+            </button>
+          ))}
+        </div>
+        <label className="ls-check">
+          <input type="checkbox" checked={settings.autoplay !== false} onChange={(e) => setSettings({ autoplay: e.target.checked })} /> Tự phát câu tiếp
+        </label>
+        <span className="ls-keys" title="Phím tắt">
+          <Keyboard size={14} /> <kbd>Enter</kbd> kiểm tra/câu tiếp · <kbd>Ctrl</kbd>+<kbd>Space</kbd> hoặc <kbd>Shift</kbd>+<kbd>Enter</kbd> nghe lại · <kbd>Ctrl</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> đổi câu
+        </span>
+      </div>
+      {!timed && <p className="ls-note">Đang tách câu theo audio… Trong lúc chờ, nút nghe sẽ phát cả bài.</p>}
+
+      {line && (
+        <section className="ls-card" aria-label={`Câu ${cur + 1} trên ${lines.length}`}>
+          <header>
+            <span className="ls-count">
+              Câu {cur + 1}/{lines.length}
+            </span>
+            {line.speaker && <span className={"ls-spk " + line.speaker[0]}>{line.speaker}</span>}
+            {line.label && <span className="ls-spk">{line.label === "Q" ? "Câu hỏi" : "(" + line.label + ")"}</span>}
+            <span className="sp" />
+            <button type="button" className="ls-primary ls-listen" onClick={() => play()}>
+              <Play size={14} /> Nghe câu
+            </button>
+          </header>
+          {full ? (
+            isChecked ? (
+              <DiffView result={r} />
+            ) : (
+              <textarea
+                ref={inputRef}
+                className="ls-input"
+                rows={Math.min(4, Math.ceil(line.text.length / 70))}
+                value={inputs[cur] || ""}
+                placeholder="Gõ lại những gì bạn nghe được…"
+                autoComplete="off"
+                autoCapitalize="off"
+                spellCheck="false"
+                lang="en"
+                onChange={(e) => setInputs({ ...inputs, [cur]: e.target.value })}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" && !e.shiftKey) {
+                    e.preventDefault();
+                    doCheck();
+                  }
+                }}
+              />
+            )
+          ) : (
+            <ClozeLine
+              line={line}
+              seed={seed}
+              level={ratio}
+              value={inputs[cur] || {}}
+              onChange={(v) => setInputs({ ...inputs, [cur]: v })}
+              checked={isChecked}
+              onEnter={doCheck}
+              inputRef={inputRef}
+            />
+          )}
+          {hint[cur] && !isChecked && (
+            <p className="ls-hint" lang="en">
+              {full ? hintOf(line.text) : line.text.split(/\s+/).length + " từ trong câu"}
+            </p>
+          )}
+          <footer>
+            {isChecked ? (
+              <>
+                <span className={"ls-result " + (r.score >= 90 ? "good" : r.score >= 60 ? "mid" : "bad")}>
+                  {r.score}% · đúng {r.ok}/{r.total}
+                </span>
+                {full && <span className="ls-legend"><i className="ok" /> đúng <i className="wrong" /> sai <i className="miss" /> thiếu <i className="extra" /> thừa</span>}
+                <span className="sp" />
+                {cur + 1 < lines.length ? (
+                  <button type="button" className="ls-primary" onClick={next}>
+                    Câu tiếp <ChevronRight size={15} />
+                  </button>
+                ) : null}
+              </>
+            ) : (
+              <>
+                {full && (
+                  <button type="button" onClick={() => setHint({ ...hint, [cur]: true })} disabled={hint[cur]}>
+                    <Lightbulb size={14} /> Gợi ý chữ cái đầu
+                  </button>
+                )}
+                <button type="button" onClick={doCheck} title="Chấm luôn và hiện đáp án">
+                  <Eye size={14} /> Xem đáp án
+                </button>
+                <span className="sp" />
+                <button type="button" className="ls-primary" onClick={doCheck}>
+                  <Check size={15} /> Kiểm tra
+                </button>
+              </>
+            )}
+          </footer>
+        </section>
+      )}
+
+      {finished && (
+        <div className="ls-summary" role="status">
+          <b>Hoàn thành bài chép: trung bình {avg}%</b>
+          <span>{avg >= 90 ? "Rất tốt! Thử tăng tốc độ phát hoặc chuyển sang mức khó hơn." : avg >= 60 ? "Khá. Nghe lại các câu điểm thấp bên dưới." : "Hãy giảm tốc độ 0.75× và nghe từng câu nhiều lần."}</span>
+          <button type="button" onClick={() => (setInputs({}), setChecked({}), setHint({}), setCur(0))}>
+            <RefreshCw size={14} /> Chép lại
+          </button>
+        </div>
+      )}
+
+      <ol className="ls-lines">
+        {lines.map((l, i) => (
+          <li key={i} className={(i === cur ? "cur " : "") + (checked[i] != null ? "done" : "")}>
+            <button type="button" onClick={() => setCur(i)}>
+              <span className="ls-ln">{i + 1}</span>
+              {checked[i] != null ? (
+                <span className="ls-lt" lang="en">
+                  {l.text}
+                </span>
+              ) : (
+                <span className="ls-lt ls-ghost" aria-label={`Câu ${i + 1}, chưa làm`}>
+                  {l.text
+                    .split(/\s+/)
+                    .slice(0, 18)
+                    .map((w, k) => (
+                      <i key={k} style={{ width: Math.min(9, Math.max(2, w.replace(/[^A-Za-z0-9']/g, "").length)) * 6 + "px" }} />
+                    ))}
+                </span>
+              )}
+              <span className="ls-lmeta">
+                {(l.speaker || l.label) && <span className={"ls-spk " + (l.speaker ? l.speaker[0] : "")}>{l.speaker || (l.label === "Q" ? "Hỏi" : l.label)}</span>}
+                {checked[i] == null && <span>{l.text.split(/\s+/).length} từ</span>}
+              </span>
+              {checked[i] != null && <b className={checked[i] >= 90 ? "good" : checked[i] >= 60 ? "mid" : "bad"}>{checked[i]}%</b>}
+            </button>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+/* ---------------- tab 3: transcript ---------------- */
+function ScriptSentence({ i, seg, on, play, children }) {
+  if (i < 0 || !seg) return <span>{children}</span>;
+  return (
+    <span
+      className={"ls-sent" + (on ? " on" : "")}
+      role="button"
+      tabIndex={0}
+      title="Nghe câu này"
+      onClick={() => window.getSelection()?.isCollapsed !== false && play(seg.start, seg.end)}
+      onKeyDown={(e) => e.key === "Enter" && play(seg.start, seg.end)}
+    >
+      {children}
+    </span>
+  );
+}
+function ScriptPanel({ item, a }) {
+  const segs = a.segs;
+  const active = segs ? segs.findIndex((s) => a.time >= s.start && a.time < s.end) : -1;
+  const segIdx = (pred) => (segs ? segs.findIndex(pred) : -1);
+  const sent = (i, children) => (
+    <ScriptSentence i={i} seg={segs?.[i]} on={i === active && a.playing} play={a.playRange}>
+      {children}
+    </ScriptSentence>
+  );
+  if (item.part <= 2) {
+    const letters = item.part === 2 ? "ABC" : "ABCD";
+    return (
+      <div className="ls-script" lang="en">
+        {item.part === 2 && (
+          <p className="ls-turn">
+            <span className="ls-spk">{item.speakers[0] || "Q"}</span>
+            {sent(segIdx((s) => s.label === "Q"), item.question)}
+          </p>
+        )}
+        {letters.split("").map((k) => (
+          <p key={k} className={"ls-turn" + (k === item.answer ? " ans" : "")}>
+            <span className="ls-spk">({k})</span>
+            {sent(segIdx((s) => s.label === k), item.options[k])}
+            {k === item.answer && <CheckCircle2 size={15} />}
+          </p>
+        ))}
+        <p className="ls-meta">Giọng đọc: {item.speakers.join(" · ") || "—"} · Bôi đen từ bất kỳ để tra nghĩa.</p>
+      </div>
+    );
+  }
+  let n = 0;
+  const lineIdx = segs ? segs.map((s, i) => (s.kind === "line" ? i : -1)).filter((i) => i >= 0) : [];
+  return (
+    <div className="ls-script" lang="en">
+      {item.turns.map((t, ti) => (
+        <p key={ti} className="ls-turn">
+          {t.s && <span className={"ls-spk " + t.s[0]}>{t.s}</span>}
+          <span>
+            {buildUnits({ ...item, turns: [t], questions: [] })
+              .filter((u) => u.kind === "line")
+              .map((u, k) => (
+                <React.Fragment key={k}>
+                  {sent(lineIdx[n++] ?? -1, u.text)}{" "}
+                </React.Fragment>
+              ))}
+          </span>
+        </p>
+      ))}
+      <h4>Câu hỏi & đáp án</h4>
+      {item.questions.map((q) => (
+        <div key={q.q} className="ls-qa">
+          <b>
+            {q.q}. {q.question}
+          </b>
+          <span>
+            ({q.answer}) {q.options[q.answer]}
+          </span>
+        </div>
+      ))}
+      <p className="ls-meta">Giọng đọc: {item.speakers.join(" · ") || "—"} · Bấm vào câu để nghe lại · Bôi đen từ để tra nghĩa.</p>
+    </div>
+  );
+}
+
+/* ---------------- tab: từ vựng của bài ---------------- */
+const flatText = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const SKIP = new Set(["be", "one's", "oneself", "sb", "sth", "a", "an", "the", "~"]);
+function termRegex(term) {
+  const parts = term
+    .toLowerCase()
+    .split(/\s+/)
+    .map((w) => (SKIP.has(w) ? "[A-Za-z']+" : w.replace(/[^a-z0-9-]/g, "").replace(/(e|y|ie)$/, "").replace(/-/g, "[- ]?") + "[A-Za-z']*"))
+    .filter(Boolean);
+  try {
+    return new RegExp("\\b(" + parts.join("\\s+") + ")", "i");
+  } catch {
+    return null;
+  }
+}
+function Highlight({ text, term }) {
+  const re = termRegex(term);
+  const m = re && re.exec(text);
+  if (!m) return text;
+  return (
+    <>
+      {text.slice(0, m.index)}
+      <mark>{m[0]}</mark>
+      {text.slice(m.index + m[0].length)}
+    </>
+  );
+}
+function VocabPanel({ item, a }) {
+  const list = vocabOf(item);
+  const [hide, setHide] = useState(false);
+  const [shown, setShown] = useState({});
+  const segFor = (ex) => {
+    if (!ex || !a.segs) return null;
+    const e = flatText(ex);
+    return a.segs.find((s) => s.text && s.start != null && (flatText(s.text).includes(e.slice(0, 40)) || e.includes(flatText(s.text)))) || null;
+  };
+  if (!list.length)
+    return (
+      <p className="ls-note">
+        Bài này không có ô từ vựng trong sách. Mở <b>Transcript</b> và bôi đen từ bất kỳ để tra nghĩa.
+      </p>
+    );
+  return (
+    <div className="ls-vocab">
+      <div className="ls-dict-tools">
+        <span className="ls-count">{list.length} từ / cụm từ trong bài</span>
+        <label className="ls-check">
+          <input type="checkbox" checked={hide} onChange={(e) => (setHide(e.target.checked), setShown({}))} /> Ẩn nghĩa để tự kiểm tra
+        </label>
+        <span className="sp" />
+        <a className="ls-link" href="#/vocab" title="Các từ này đã được thêm vào kho Từ vựng (lọc Part 1–4)">
+          <BookOpen size={14} /> Mở kho Từ vựng
+        </a>
+      </div>
+      <ul className="ls-vlist">
+        {list.map((v, i) => {
+          const seg = segFor(v.ex);
+          const open = !hide || shown[i];
+          return (
+            <li key={i}>
+              <div className="ls-vhead">
+                <button type="button" className="ls-ico" onClick={() => say(v.w)} aria-label={"Phát âm " + v.w} title="Phát âm">
+                  <Volume2 size={15} />
+                </button>
+                <b lang="en">{v.w}</b>
+                {v.pos && <span className="ls-pos">{v.pos}</span>}
+                {v.ipa && <span className="ls-ipa">{v.ipa}</span>}
+                {open ? (
+                  <span className="ls-vi">{v.vi}</span>
+                ) : (
+                  <button type="button" className="ls-reveal" onClick={() => setShown({ ...shown, [i]: true })}>
+                    <Eye size={13} /> Xem nghĩa
+                  </button>
+                )}
+              </div>
+              {v.ex && (
+                <p className="ls-vex" lang="en">
+                  <button
+                    type="button"
+                    className="ls-mini"
+                    disabled={!seg}
+                    onClick={() => seg && a.playRange(seg.start, seg.end)}
+                    aria-label="Nghe câu chứa từ này"
+                    title={seg ? "Nghe câu chứa từ này" : a.segs ? "Câu này chỉ in trong đề, không có trong audio" : "Đang tách câu theo audio…"}
+                  >
+                    <Play size={12} />
+                  </button>
+                  <span>
+                    <Highlight text={v.ex} term={v.w} />
+                  </span>
+                </p>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+/* ---------------- màn một bài ---------------- */
+function ItemView({ item, prev, next, store, update, tab }) {
+  const settings = store.settings || {};
+  const rate = settings.rate || 1;
+  const setSettings = (p) => update((s) => ({ ...s, settings: { ...s.settings, ...p } }));
+  const a = useAudio(item, rate);
+  const dictApi = useRef({});
+
+  useEffect(() => {
+    update((s) => ({ ...s, last: item.id }));
+  }, [item.id]);
+  useEffect(() => {
+    const onKey = (e) => {
+      const replay = (e.ctrlKey && e.code === "Space") || (e.shiftKey && e.key === "Enter" && tab === "dict");
+      if (replay) {
+        e.preventDefault();
+        tab === "dict" ? dictApi.current.play?.() : a.toggle();
+      } else if (tab === "dict" && e.key === "Enter" && !e.shiftKey && !e.ctrlKey && !e.target.closest?.("input,textarea,button,a,select")) {
+        e.preventDefault();
+        dictApi.current.check?.();
+      } else if (e.ctrlKey && tab === "dict" && (e.key === "ArrowUp" || e.key === "ArrowDown")) {
+        e.preventDefault();
+        e.key === "ArrowUp" ? dictApi.current.prev?.() : dictApi.current.next?.();
+      }
+    };
+    addEventListener("keydown", onKey);
+    return () => removeEventListener("keydown", onKey);
+  });
+  const nav = (x) => x && go({ id: x.id, tab });
+  const q = new URLSearchParams(location.hash.split("?")[1] || "");
+  return (
+    <div className="ls">
+      <div className="ls-top">
+        <a className="ls-back" href={`#/listening?t=${item.test}&p=${item.part}`}>
+          <ChevronLeft size={16} /> Danh sách
+        </a>
+        <h1>
+          Test {item.test} · {PARTS[item.part][0]} · {label(item)}
+        </h1>
+        {item.topic && item.topic !== OTHER.key && <TopicTag k={item.topic} href={`#/listening?p=${item.part}&topic=${item.topic}`} />}
+        <span className="sp" />
+        <button type="button" className="ls-ico" disabled={!prev} onClick={() => nav(prev)} aria-label="Bài trước">
+          <ChevronLeft size={16} />
+        </button>
+        <button type="button" className="ls-ico" disabled={!next} onClick={() => nav(next)} aria-label="Bài sau">
+          <ChevronRight size={16} />
+        </button>
+      </div>
+      <PlayerBar a={a} rate={rate} setRate={(r) => setSettings({ rate: r })} />
+      <div className="ls-tabs" role="tablist">
+        {TABS.map(([k, name, Icon]) => (
+          <a
+            key={k}
+            role="tab"
+            aria-selected={tab === k}
+            className={tab === k ? "on" : ""}
+            href={`#/listening?${new URLSearchParams({ id: item.id, tab: k })}`}
+            onClick={() => q.get("tab") !== k && a.stop()}
+          >
+            <Icon size={15} /> {name}
+            {k === "vocab" && vocabOf(item).length > 0 && <small className="ls-tabn">{vocabOf(item).length}</small>}
+          </a>
+        ))}
+      </div>
+      {tab === "dict" ? (
+        <DictPanel
+          key={settings.level || "easy"}
+          item={item}
+          a={a}
+          saved={store.dict[item.id]}
+          onSave={(v) => update((s) => ({ ...s, dict: { ...s.dict, [item.id]: v } }))}
+          settings={settings}
+          setSettings={setSettings}
+          apiRef={dictApi}
+        />
+      ) : tab === "vocab" ? (
+        <VocabPanel item={item} a={a} />
+      ) : tab === "script" ? (
+        <ScriptPanel item={item} a={a} />
+      ) : (
+        <QuizPanel key={item.id} item={item} a={a} saved={store.quiz[item.id]} onSave={(v) => update((s) => ({ ...s, quiz: { ...s.quiz, [item.id]: v } }))} />
+      )}
+      <div className="ls-foot-nav">
+        {prev ? (
+          <button type="button" onClick={() => nav(prev)}>
+            <ChevronLeft size={15} /> {label(prev)}
+          </button>
+        ) : (
+          <span />
+        )}
+        {next && (
+          <button type="button" className="ls-primary" onClick={() => nav(next)}>
+            {next.test !== item.test ? `Test ${next.test} · ` : ""}
+            {label(next)} <ChevronRight size={15} />
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
+
+/* ---------------- trang tổng ---------------- */
+function itemStatus(x, store) {
+  const qz = store.quiz[x.id],
+    dc = store.dict[x.id];
+  return {
+    quiz: qz ? (qz.ok === qz.total ? "good" : qz.ok ? "mid" : "bad") : "",
+    quizText: qz ? `${qz.ok}/${qz.total}` : "",
+    dict: dc ? (dc.best != null ? dc.best + "%" : `${dc.done}/${dc.total}`) : "",
+  };
+}
+
+function Hub({ data, flat, store, t, p, topic }) {
+  const test = data.find((x) => x.test === t) || data[0];
+  const inPart = flat.filter((x) => x.part === p);
+  const items = topic ? inPart.filter((x) => x.topic === topic) : inPart.filter((x) => x.test === test.test);
+  const counts = new Map();
+  for (const x of inPart) counts.set(x.topic, (counts.get(x.topic) || 0) + 1);
+  const quizDone = Object.values(store.quiz);
+  const qTotal = quizDone.reduce((s, x) => s + x.total, 0),
+    qOk = quizDone.reduce((s, x) => s + x.ok, 0);
+  const dicts = Object.values(store.dict).filter((x) => x.best != null);
+  const lastItem = store.last && flat.find((x) => x.id === store.last);
+  const pickRandom = () => {
+    const pool = items.filter((x) => !store.quiz[x.id] && !store.dict[x.id]);
+    const list = pool.length ? pool : items;
+    go({ id: list[Math.floor(Math.random() * list.length)].id });
+  };
+  const href = (o) => "#/listening?" + new URLSearchParams(Object.entries({ t: test.test, p, topic, ...o }).filter(([, v]) => v)).toString();
+  const info = topic && topicInfo(topic);
+  const chips = useRef(null);
+  useEffect(() => {
+    const box = chips.current,
+      on = box?.querySelector(".on");
+    if (box && on && box.scrollWidth > box.clientWidth) box.scrollLeft = on.offsetLeft - box.offsetLeft - (box.clientWidth - on.offsetWidth) / 2;
+  }, [topic, p]);
+  return (
+    <div className="ls">
+      <Title title="Luyện nghe">Luyện nghe & chép chính tả · ETS 2026 · 10 đề</Title>
+      <div className="ls-stats">
+        <div>
+          <Headphones size={18} />
+          <b>{qTotal}</b>
+          <span>câu đã trả lời</span>
+        </div>
+        <div>
+          <CheckCircle2 size={18} />
+          <b>{qTotal ? Math.round((qOk / qTotal) * 100) + "%" : "–"}</b>
+          <span>độ chính xác</span>
+        </div>
+        <div>
+          <PenLine size={18} />
+          <b>{dicts.length}</b>
+          <span>bài đã chép xong</span>
+        </div>
+        <div>
+          <ListChecks size={18} />
+          <b>{dicts.length ? Math.round(dicts.reduce((s, x) => s + x.best, 0) / dicts.length) + "%" : "–"}</b>
+          <span>điểm chép TB</span>
+        </div>
+        {lastItem && (
+          <a className="ls-resume" href={`#/listening?id=${lastItem.id}`}>
+            <Play size={15} /> Tiếp tục: Test {lastItem.test} · {label(lastItem)}
+          </a>
+        )}
+      </div>
+      <div className={"ls-tests" + (topic ? " off" : "")} role="tablist" aria-label="Chọn đề">
+        {data.map((d) => {
+          const n = d.items.filter((x) => store.quiz[x.id] || store.dict[x.id]).length;
+          const on = !topic && d.test === test.test;
+          return (
+            <a key={d.test} role="tab" aria-selected={on} className={on ? "on" : ""} href={href({ t: d.test, topic: "" })}>
+              Test {d.test}
+              <i style={{ "--w": (n / d.items.length) * 100 + "%" }} />
+            </a>
+          );
+        })}
+      </div>
+      <div className="ls-parts" role="tablist" aria-label="Chọn Part">
+        {[1, 2, 3, 4].map((k) => (
+          <a key={k} role="tab" aria-selected={k === p} className={k === p ? "on" : ""} href={href({ p: k })}>
+            <b>{PARTS[k][0]}</b> {PARTS[k][1]}
+          </a>
+        ))}
+        <span className="sp" />
+        <button type="button" onClick={pickRandom} disabled={!items.length}>
+          <Shuffle size={14} /> Bài ngẫu nhiên
+        </button>
+      </div>
+      <div className="ls-topics" role="group" aria-label="Lọc theo chủ đề" ref={chips}>
+        <a className={"ls-chip" + (!topic ? " on" : "")} href={href({ topic: "" })}>
+          Tất cả chủ đề
+        </a>
+        {TOPIC_LIST.filter((x) => counts.get(x.key)).map((x) => (
+          <a key={x.key} className={"ls-chip" + (topic === x.key ? " on" : "")} style={{ "--h": x.hue }} href={href({ topic: topic === x.key ? "" : x.key })} title={x.desc}>
+            <i /> {x.name} <small>{counts.get(x.key)}</small>
+          </a>
+        ))}
+      </div>
+      {info && (
+        <p className="ls-topic-head">
+          <b>{info.name}</b> · {items.length} bài {PARTS[p][0]} trong 10 đề
+          <a href={href({ topic: "" })} className="ls-clear">
+            <X size={13} /> Bỏ lọc
+          </a>
+        </p>
+      )}
+      <div className={"ls-grid p" + p}>
+        {items.map((x) => {
+          const s = itemStatus(x, store);
+          const nv = vocabOf(x).length;
+          return (
+            <a key={x.id} className="ls-item" href={`#/listening?id=${x.id}`}>
+              {x.image && <img src={MEDIA + "img/" + x.image} alt="" loading="lazy" />}
+              <span className="ls-item-h">
+                <b>
+                  {topic ? `Test ${x.test} · ` : ""}
+                  {label(x)}
+                </b>
+                {x.graphic && <ImageIcon size={13} aria-label="Có hình" />}
+              </span>
+              {x.part > 2 && <span className="ls-item-q">{x.questions[0].question}</span>}
+              {x.part === 2 && <span className="ls-item-q">{x.speakers.join(" → ")}</span>}
+              <span className="ls-item-s">
+                {!topic && x.topic !== OTHER.key && <TopicTag k={x.topic} />}
+                {nv > 0 && (
+                  <em className="voc" title="Từ vựng của bài">
+                    <BookOpen size={11} /> {nv}
+                  </em>
+                )}
+                {s.quiz && (
+                  <em className={s.quiz} title="Kết quả trả lời">
+                    {s.quizText}
+                  </em>
+                )}
+                {s.dict && (
+                  <em className="dict" title="Chép chính tả">
+                    <PenLine size={11} /> {s.dict}
+                  </em>
+                )}
+              </span>
+            </a>
+          );
+        })}
+      </div>
+      {!items.length && <p className="ls-note">Không có bài nào thuộc chủ đề này ở {PARTS[p][0]}.</p>}
+      <p className="ls-tip">
+        Mẹo: nghe & trả lời trước như thi thật, sau đó mở <b>Chép chính tả</b> để nghe từng câu — bắt đầu ở mức <i>Điền từ · dễ</i> với tốc độ 0.85×, rồi tăng dần
+        tới <i>Chép cả câu</i> ở 1×. Học <b>Từ vựng</b> của bài trước khi nghe lại để bắt kịp các cụm khó.
+      </p>
+    </div>
+  );
+}
+
+export function Listening({ query }) {
+  const [data, setData] = useState(null),
+    [err, setErr] = useState("");
+  const [store, update] = useStore();
+  useEffect(() => {
+    loadData().then(setData, () => setErr("Không tải được dữ liệu bài nghe."));
+  }, []);
+  const params = new URLSearchParams(query);
+  const flat = useMemo(
+    () => (data ? data.flatMap((d) => d.items.map((x) => ({ ...x, test: d.test, topic: classifyItem(x, vocabOf(x)) }))) : []),
+    [data],
+  );
+  if (!data)
+    return (
+      <div className="ls">
+        <Title title="Luyện nghe" />
+        <p className="ls-note">{err || "Đang tải dữ liệu bài nghe…"}</p>
+      </div>
+    );
+  const id = params.get("id");
+  const idx = id ? flat.findIndex((x) => x.id === id) : -1;
+  if (idx >= 0) {
+    const tab = TABS.some((t) => t[0] === params.get("tab")) ? params.get("tab") : "quiz";
+    return <ItemView key={flat[idx].id} item={flat[idx]} prev={flat[idx - 1]} next={flat[idx + 1]} store={store} update={update} tab={tab} />;
+  }
+  const t = +params.get("t") || 1,
+    p = [1, 2, 3, 4].includes(+params.get("p")) ? +params.get("p") : 1,
+    topic = TOPIC_LIST.some((x) => x.key === params.get("topic")) ? params.get("topic") : "";
+  return <Hub data={data} flat={flat} store={store} t={t} p={p} topic={topic} />;
+}

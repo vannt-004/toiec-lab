@@ -1,4 +1,5 @@
 import React, { useState, useRef } from "react";
+import { play } from "./sound.js";
 import {
   ArrowRight,
   CheckCircle2,
@@ -11,50 +12,50 @@ import {
   Trophy,
   RotateCcw,
   BookOpenText,
+  Trash2,
 } from "lucide-react";
 import { maskExample } from "./model.js";
 import { sentenceIndex } from "./sentences.js";
 import { stem } from "./exposure.js";
+import { wordsInSentence } from "./watch.js";
+import { trashWords } from "./trash.js";
 import { useKeys, Title, Filters, filterWords, Example, Pronounce } from "./shared.jsx";
-const modes = [
+export const modes = [
   ["en", "Anh → Việt", "Nhận diện nghĩa của từ", Languages],
   ["vi", "Việt → Anh", "Chủ động gọi tên từ vựng", ArrowLeftRight],
   ["cloze", "Ngữ cảnh Part 5", "Điền từ vào câu ví dụ", TextCursorInput],
   ["sent", "Câu thật trong đề", "Điền từ vào câu lấy từ Part 5, 6, 7", BookOpenText],
 ];
+// Từ có làm được dạng câu hỏi này không (cloze cần câu ví dụ, sent cần câu thật trong đề).
+export const fitsMode = (w, m) => (m === "sent" ? sentenceIndex().has(w) : m !== "cloze" || !!maskExample(w));
+export const fitsAny = (w, list) => list.some((m) => fitsMode(w, m));
+// Bật/tắt một dạng trong danh sách chọn nhiều, luôn giữ ít nhất một dạng.
+export const toggleMode = (list, id) =>
+  list.includes(id) ? (list.length > 1 ? list.filter((x) => x !== id) : list) : modes.map((m) => m[0]).filter((x) => x === id || list.includes(x));
 export function QuizSetup({ words, start }) {
   const [filter, F] = useState({}),
-    [mode, M] = useState("en"),
+    [sel, M] = useState(["en"]),
     [count, N] = useState(10);
   const pool = filterWords(words, filter),
-    eligible = pool.filter(
-      (w) =>
-        mode === "sent"
-          ? sentenceIndex().has(w)
-          : mode !== "cloze" || maskExample(w),
-    );
+    eligible = pool.filter((w) => fitsAny(w, sel));
   const go = () =>
     eligible.length &&
     start(
       "quiz",
       Object.assign(
         shuffled(eligible).slice(0, Math.max(1, Math.min(50, +count || 10))),
-        { mode },
+        { modes: sel },
       ),
     );
   useKeys((e) => {
     const n = ["1", "2", "3", "4"].indexOf(e.key);
-    if (n >= 0) return M(modes[n][0]), true;
-    if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
-      const k = modes.findIndex((m) => m[0] === mode) + (e.key === "ArrowRight" ? 1 : -1);
-      return M(modes[(k + modes.length) % modes.length][0]), true;
-    }
+    if (n >= 0) return M((l) => toggleMode(l, modes[n][0])), true;
     if (e.key === "Enter") return go(), true;
     return false;
   });
   return (
     <>
-      <Title title="Quiz Arena">
+      <Title title="Kiểm tra từ">
         Thử thách trí nhớ. Khám phá điều bạn đã thực sự nắm vững.
       </Title>
       <section className="quiz-welcome">
@@ -78,9 +79,9 @@ export function QuizSetup({ words, start }) {
         {modes.map(([id, title, desc, Icon]) => (
           <button
             key={id}
-            aria-pressed={mode === id}
-            className={`quiz-mode ${mode === id ? "active" : ""}`}
-            onClick={() => M(id)}
+            aria-pressed={sel.includes(id)}
+            className={`quiz-mode ${sel.includes(id) ? "active" : ""}`}
+            onClick={() => M((l) => toggleMode(l, id))}
           >
             <span className="stat-icon">
               <Icon size={22} />
@@ -89,7 +90,7 @@ export function QuizSetup({ words, start }) {
             <kbd>{modes.findIndex((m) => m[0] === id) + 1}</kbd>
             <p>{desc}</p>
             <span className="mode-check">
-              {mode === id && <CheckCircle2 size={18} />}
+              {sel.includes(id) && <CheckCircle2 size={18} />}
             </span>
           </button>
         ))}
@@ -120,7 +121,7 @@ export function QuizSetup({ words, start }) {
                     0,
                     Math.max(1, Math.min(50, +count || 10)),
                   ),
-                  { mode },
+                  { modes: sel },
                 ),
               )
             }
@@ -132,19 +133,21 @@ export function QuizSetup({ words, start }) {
     </>
   );
 }
-const shuffled = (a) =>
+export const shuffled = (a) =>
   [...a]
     .map((v) => ({ v, r: Math.random() }))
     .sort((a, b) => a.r - b.r)
     .map((x) => x.v);
-export function QuizArena({ words, pool, record }) {
-  const mode = words.mode || "en";
+export function QuizArena({ words, pool, record, flag }) {
+  const sel = words.modes || [words.mode || "en"];
   const [qs] = useState(() =>
     words
       .map((w) => {
+        const can = sel.filter((m) => fitsMode(w, m));
+        const mode = can[Math.floor(Math.random() * can.length)] || "en";
         if (mode === "sent") {
           const found = sentenceIndex().find(w, 8);
-          if (!found.length) return { w, options: [] };
+          if (!found.length) return { w, mode, options: [] };
           const sentence = found[Math.floor(Math.random() * found.length)];
           const base = stem(w.w.toLowerCase().split(/\s+/)[0]);
           const posKey = (x) => (x.pos || "").split(/[\/,]/)[0].trim();
@@ -158,7 +161,7 @@ export function QuizArena({ words, pool, record }) {
               [...same, ...others].map((x) => [x.w.toLowerCase(), x]),
             ).values(),
           ].slice(0, 3);
-          return { w, sentence, options: shuffled([w, ...distract]) };
+          return { w, mode, sentence, options: shuffled([w, ...distract]) };
         }
         const unique = [
           ...new Map(
@@ -167,7 +170,7 @@ export function QuizArena({ words, pool, record }) {
               .map((x) => [mode === "en" ? x.vi : x.w, x]),
           ).values(),
         ];
-        return { w, options: shuffled([w, ...unique.slice(0, 3)]) };
+        return { w, mode, options: shuffled([w, ...unique.slice(0, 3)]) };
       })
       .filter((q) => q.options.length === 4),
   );
@@ -175,9 +178,13 @@ export function QuizArena({ words, pool, record }) {
     [cur, Cur] = useState(0),
     [picked, P] = useState(null),
     [score, S] = useState(0),
-    [wrong, W] = useState([]);
+    [wrong, W] = useState([]),
+    [flagged, setFlagged] = useState({}),
+    [dumped, setDumped] = useState(() => new Set()),
+    [allFlagged, setAllFlagged] = useState(() => new Map());
   const locked = useRef(false),
-    q = qs[i];
+    q = qs[i],
+    mode = q?.mode || "en";
   const next = () => {
     I(i + 1);
     P(null);
@@ -245,6 +252,19 @@ export function QuizArena({ words, pool, record }) {
             ) : (
               <p>Toàn bộ câu trả lời đều chính xác. Giữ vững nhịp học nhé!</p>
             )}
+            {allFlagged.size > 0 && (
+              <div className="warn-words">
+                <b>
+                  ⚠ {allFlagged.size} từ trong các câu sai bị cảnh báo chưa
+                  thuộc (xem ở Bộ sưu tập từ vựng):
+                </b>
+                <div className="word-chips">
+                  {[...allFlagged.values()].map((x) => (
+                    <span key={x.id}>{x.w}</span>
+                  ))}
+                </div>
+              </div>
+            )}
             <a className="summary-link" href="#/flash">
               <RotateCcw size={16} /> Ôn lại bằng Flashcard
             </a>
@@ -261,8 +281,24 @@ export function QuizArena({ words, pool, record }) {
     if (locked.current) return;
     locked.current = true;
     P(o.id);
+    play(o.id === q.w.id ? "correct" : "wrong");
     if (o.id === q.w.id) S(score + 1);
-    else W([...wrong, q.w]);
+    else {
+      W([...wrong, q.w]);
+      // Sai ở câu có ngữ cảnh: mọi từ vựng trong câu đó bị cảnh báo "chưa thuộc".
+      const text = q.sentence
+        ? q.sentence.before + q.sentence.match + q.sentence.after
+        : mode === "cloze"
+          ? q.w.ex
+          : "";
+      if (text && flag) {
+        const hit = wordsInSentence(text, pool);
+        if (!hit.some((x) => x.id === q.w.id)) hit.push(q.w);
+        flag(hit, text);
+        setFlagged((f) => ({ ...f, [q.w.id]: hit }));
+        setAllFlagged((f) => new Map([...f, ...hit.map((x) => [x.id, x])]));
+      }
+    }
     record(q.w, o.id === q.w.id ? 1 : 0, "quiz");
   };
   return (
@@ -351,6 +387,18 @@ export function QuizArena({ words, pool, record }) {
                 đáp án:
               </p>
             )}
+            {picked !== q.w.id && flagged[q.w.id]?.length > 0 && (
+              <div className="warn-words" role="status">
+                <b>⚠ Cảnh báo chưa thuộc — các từ trong câu này:</b>
+                <div className="word-chips">
+                  {flagged[q.w.id].map((x) => (
+                    <span key={x.id}>
+                      {x.w} · {x.vi}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
             <div className="explanations">
               {q.options.map((o) => (
                 <p key={o.id}>
@@ -358,6 +406,17 @@ export function QuizArena({ words, pool, record }) {
                 </p>
               ))}
             </div>
+            <button
+              type="button"
+              className="trash-btn"
+              disabled={dumped.has(q.w.id)}
+              onClick={() => {
+                trashWords([q.w]);
+                setDumped((s) => new Set(s).add(q.w.id));
+              }}
+            >
+              <Trash2 size={13} /> {dumped.has(q.w.id) ? "Đã chuyển vào thùng rác" : "Không ôn từ “" + q.w.w + "” nữa"}
+            </button>
             <button
               className="primary"
               onClick={next}

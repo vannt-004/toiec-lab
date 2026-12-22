@@ -1,4 +1,4 @@
-/* ETS Reading 2026 – ứng dụng ôn luyện (không cần server) */
+/* TOEIC Lab – ứng dụng ôn luyện TOEIC (không cần server); bộ đề mặc định: ETS Reading 2026 */
 (()=>{
 const $=(s,r=document)=>r.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -27,26 +27,29 @@ const QS=[];
 T.forEach(t=>{
  (t.part7||[]).forEach(s=>(s.qs||[]).forEach(q=>QS.push({id:`${t.test}-${q.n}`,test:t.test,n:q.n,part:7,setId:`${t.test}-${s.range}`,range:s.range,kind:s.kind,docs:s.docs||[],translation:s.translation||'',q:q.q,opts:q.opts.map(cleanOpt),ans:q.ans,topic:q.type||'detail',exp:q.exp})));
  (t.part5||[]).forEach(q=>QS.push({id:`${t.test}-${q.n}`,test:t.test,n:q.n,part:5,q:q.q,opts:q.opts.map(cleanOpt),ans:q.ans,topic:q.topic||'other',exp:q.exp}));
- (t.part6||[]).forEach(p=>(p.qs||[]).forEach(q=>QS.push({id:`${t.test}-${q.n}`,test:t.test,n:q.n,part:6,passage:p.text,ptitle:p.title,translation:p.translation||'',q:null,opts:q.opts.map(cleanOpt),ans:q.ans,topic:q.type||'grammar',exp:q.exp})));
+ (t.part6||[]).forEach(p=>(p.qs||[]).forEach(q=>QS.push({id:`${t.test}-${q.n}`,test:t.test,n:q.n,part:6,passage:p.text,sibs:p.qs,ptitle:p.title,translation:p.translation||'',q:null,opts:q.opts.map(cleanOpt),ans:q.ans,topic:q.type||'grammar',exp:q.exp})));
 });
 const QBY=Object.fromEntries(QS.map(q=>[q.id,q]));
+window.ETS_EXAM_DATA={QS,TOPIC,tests:T.map(t=>t.test)};
 
 /* ---------- tiện ích ---------- */
-const speak=t=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}};
+const speak=t=>{try{if(window.ETS_SAY)return window.ETS_SAY(t);speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b){e.preventDefault();e.stopPropagation();speak(b.dataset.say)}});
 const view=$('#view');
-const set=h=>{window.ETS_REACT?.dispose();view.innerHTML=h;window.scrollTo(0,0)};
+const set=h=>{const host=window.ETS_LEGACY_HOST;if(host&&host.isConnected){host.innerHTML=h;window.scrollTo(0,0);return}window.ETS_REACT?.dispose();view.innerHTML=h;window.scrollTo(0,0)};
 const testSel=(id='test',all=true)=>`<select id="${id}">${all?`<option value="all">Tất cả ${T.length} Test</option>`:''}${T.map(t=>`<option value="${t.test}">Test ${t.test}</option>`).join('')}</select>`;
-const spk=t=>`<button class="spk" data-say="${esc(t)}" aria-label="Nghe phát âm" title="Nghe">🔊</button>`;
+const spk=t=>`<button class="spk" data-say="${esc(t)}" aria-label="Nghe phát âm" title="Nghe"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>`;
 const emptyData=()=>`<p class="card">Chưa có dữ liệu. Chạy <code>node build.js</code> trong thư mục site rồi tải lại trang.</p>`;
 const fillBlank=(q,ans)=>esc(q).replace(/_{3,}/g,ans?`<span class="blank fill">${esc(ans)}</span>`:'<span class="blank">&nbsp;</span>');
 
 /* ---------- SRS (hộp Leitner) ---------- */
 const GAP=[0,1,2,4,8,16,32];
 const srs=id=>S.srs[id]||{b:0,d:0};
-const vocabDue=l=>l.filter(v=>srs(v.id).b>0&&srs(v.id).d<=day());
+const trashed=id=>!!(S.trash&&S.trash[id]);
+const vocabDue=l=>l.filter(v=>!trashed(v.id)&&srs(v.id).b>0&&srs(v.id).d<=day());
 const vocabNew=l=>l.filter(v=>!S.srs[v.id]);
-const learned=()=>VOC.filter(v=>srs(v.id).b>=3).length;
+const activeVoc=()=>VOC.filter(v=>!trashed(v.id));
+const learned=()=>activeVoc().filter(v=>srs(v.id).b>=3).length;
 
 /* ---------- trang chủ ---------- */
 function home(){
@@ -56,31 +59,38 @@ function home(){
  const byTopic={};Object.entries(S.ans).forEach(([id,a])=>{const q=QBY[id];if(!q)return;const k=q.topic;(byTopic[k]=byTopic[k]||{n:0,ok:0});byTopic[k].n++;if(a.ok)byTopic[k].ok++});
  const weak=Object.entries(byTopic).filter(([,v])=>v.n>=3).sort((a,b)=>a[1].ok/a[1].n-b[1].ok/b[1].n).slice(0,3);
  const streak=(()=>{let s=0,d=day();if(!S.days[d])d--;while(S.days[d]){s++;d--}return s})();
- set(`<h1>${esc(window.ETS_ACTIVE_SOURCE?.label||'ETS Reading 2026')}</h1>
- <p class="lead">Ôn TOEIC Reading từ ${T.length} Test của ${esc(window.ETS_ACTIVE_SOURCE?.label||'ETS Reading 2026')}: ${VOC.length} từ vựng, ${PH.length} cụm từ, ${PT.length} mẫu câu và ${QS.length} câu luyện Part 5, 6, 7 có đáp án và giải thích.</p>
- <div class="grid g3">
-  <div class="card stat"><b>${learned()}<small class="muted"> / ${VOC.length}</small></b><span>từ đã thuộc</span><div class="bar" style="margin-top:8px"><i style="width:${VOC.length?learned()/VOC.length*100:0}%"></i></div></div>
-  <div class="card stat"><b>${ans.length?Math.round(ok/ans.length*100)+'%':'–'}</b><span>đúng trong ${ans.length} câu đã làm</span></div>
-  <div class="card stat"><b>${streak}</b><span>ngày học liên tiếp</span></div>
+ const I=p=>`<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+ const IC={ear:'<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>',layers:'<path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/>',timer:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/>',cap:'<path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/>',check:'<rect x="3" y="3" width="18" height="18" rx="4"/><path d="m8 12 3 3 5-6"/>',link:'<path d="M9 17H7A5 5 0 0 1 7 7h2M15 7h2a5 5 0 0 1 0 10h-2M8 12h8"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/>',book:'<path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M19 17v4H6"/>',lang:'<path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/>',cal:'<rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/>',flame:'<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3.2.3 1 1 1.9 2.5 2.7Z"/>',trophy:'<path d="M6 9H4a2 2 0 0 1 0-4h2M18 9h2a2 2 0 0 0 0-4h-2M4 22h16M10 14.7V17c0 .6-.5 1-1 1.2C7.9 18.8 7 20.2 7 22M14 14.7V17c0 .6.5 1 1 1.2 1.1.6 2 2 2 3.8M18 2H6v7a6 6 0 0 0 12 0V2Z"/>',puzzle:'<path d="M15.4 3.6a2 2 0 0 1 3 3L17 8h2a2 2 0 0 1 2 2v2.5a2.5 2.5 0 1 0 0 5V20a2 2 0 0 1-2 2h-3.5a2.5 2.5 0 1 0-5 0H6a2 2 0 0 1-2-2v-3.5a2.5 2.5 0 1 0 0-5V8a2 2 0 0 1 2-2h3.5"/>',target:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>'};
+ let best=null;try{(JSON.parse(localStorage.getItem(KEY+':exams'))||[]).forEach(h=>{if(h.score!=null&&(!best||h.score>best))best=h.score})}catch(e){}
+ const pct=activeVoc().length?learned()/activeVoc().length*100:0;
+ const app=(href,el,icon,name,badge)=>`<a class="ios-app" href="${href}" data-el="${el}"><span class="ios-ico">${I(IC[icon])}${badge?`<em>${badge>99?'99+':badge}</em>`:''}</span><b>${name}</b></a>`;
+ set(`<h1 class="home-title">${esc(window.ETS_ACTIVE_SOURCE?.label||'ETS Reading 2026')}</h1>
+ <div class="ios-widgets">
+  <a class="ios-widget" data-el="moc" href="#/vocab" title="Từ đã thuộc"><span class="ios-wico">${I(IC.book)}</span><b>${learned()}<small>/${activeVoc().length}</small></b><div class="bar"><i style="width:${pct}%"></i></div></a>
+  <a class="ios-widget" data-el="hoa" href="#/practice" title="Độ chính xác luyện đề · điểm Reading cao nhất (ước tính)"><span class="ios-wico">${I(best!=null?IC.trophy:IC.target)}</span><b>${best!=null?best+'<small>/495</small>':ans.length?Math.round(ok/ans.length*100)+'<small>%</small>':'–'}</b><span class="ios-wsub">${ans.length?Math.round(ok/ans.length*100)+'% · '+ans.length+' câu':''}</span></a>
+  <div class="ios-widget" data-el="kim" title="Ngày học liên tiếp"><span class="ios-wico">${I(IC.flame)}</span><b>${streak}<small> ngày</small></b></div>
  </div>
- <h2>Bắt đầu học</h2>
- <div class="grid g2">
-  <a class="card tile" href="#/flash"><h3>Thẻ ghi nhớ${due?` · ${due} từ cần ôn`:''}</h3><p>Học từ mới và ôn lại theo lịch lặp ngắt quãng.</p></a>
-  <a class="card tile" href="#/practice"><h3>Luyện đề Part 5, 6 &amp; 7</h3><p>Chọn đề, phần thi hoặc dạng câu hỏi; làm xong xem giải thích bằng tiếng Việt.</p></a>
-  <a class="card tile" href="#/grammar"><h3>Ngữ pháp</h3><p>12 bài tóm tắt các dạng câu thường gặp, kèm nút luyện đúng chủ đề.</p></a>
-  <a class="card tile" href="#/vquiz"><h3>Kiểm tra từ vựng</h3><p>Chọn nghĩa đúng hoặc điền từ vào câu ví dụ.</p></a>
-  <a class="card tile" href="#/phrases"><h3>Cụm từ &amp; cấu trúc</h3><p>Collocation và cấu trúc hay ra thi.</p></a>
-  <a class="card tile" href="#/patterns"><h3>Mẫu câu email / thông báo</h3><p>Câu mẫu theo tình huống để đọc nhanh Part 6–7.</p></a>
+ <div class="ios-apps">
+  ${app('#/flash','moc','layers','Thẻ nhớ',due)}
+  ${app('#/vquiz','moc','check','Kiểm tra')}
+  ${app('#/flash?match=1','moc','puzzle','Ghép đôi')}
+  ${app('#/reading','moc','book','Bài đọc')}
+  ${app('#/schedule','moc','cal','Lịch học')}
+  ${app('#/practice','hoa','timer','Luyện đề')}
+  ${app('#/grammar','tho','cap','Ngữ pháp')}
+  ${app('#/phrases','tho','link','Cụm từ')}
+  ${app('#/patterns','tho','mail','Mẫu câu')}
+  ${app('#/listening','thuy','ear','Luyện nghe')}
+  ${app('#/translate','thuy','lang','Dịch')}
  </div>
- ${weak.length?`<h2>Chủ đề cần luyện thêm</h2><div class="card">${weak.map(([k,v])=>`<div class="row" style="margin:6px 0"><span style="width:200px">${esc(TOPIC[k]||k)}</span><div class="bar sp"><i style="width:${v.ok/v.n*100}%"></i></div><span class="muted">${v.ok}/${v.n}</span><a class="btn sm ghost" href="#/practice?topic=${k}">Luyện</a></div>`).join('')}</div>`:''}
- <p class="muted" style="margin-top:30px">Tiến độ được lưu ngay trong trình duyệt này.
- <button class="btn sm ghost" id="reset">Xoá tiến độ</button></p>`);
+ ${weak.length?`<h2 class="ios-h">${I(IC.target)} Cần luyện thêm</h2><div class="card ios-list">${weak.map(([k,v])=>`<a class="ios-row" href="#/practice?topic=${k}"><span>${esc(TOPIC[k]||k)}</span><div class="bar sp"><i style="width:${v.ok/v.n*100}%"></i></div><span class="muted">${v.ok}/${v.n}</span><span class="chev">›</span></a>`).join('')}</div>`:''}
+ <p class="home-reset"><button class="btn sm ghost" id="reset" title="Xoá toàn bộ tiến độ trong trình duyệt này">Xoá tiến độ</button></p>`);
  $('#reset').onclick=()=>{if(confirm('Xoá toàn bộ tiến độ học?')){S={srs:{},ans:{},days:{}};save();home()}};
 }
 
 /* ---------- từ vựng (danh sách) ---------- */
 function vocab(params){
- set(`<h1>Từ vựng</h1><p class="lead">${VOC.length} từ quan trọng trích từ 10 đề. Bấm 🔊 để nghe, bấm nghĩa để hiện khi đang tự kiểm tra.</p>
+ set(`<h1>Từ vựng</h1>
  <div class="row" style="margin-bottom:14px">
   <input type="search" id="q" placeholder="Tìm từ hoặc nghĩa…" aria-label="Tìm từ"> ${testSel()}
   <select id="pos"><option value="">Mọi từ loại</option>${[...new Set(VOC.map(v=>v.pos).filter(Boolean))].map(p=>`<option>${esc(p)}</option>`).join('')}</select>
@@ -100,7 +110,7 @@ function vocab(params){
 let fc=null;
 function flashSetup(){
  const due=vocabDue(VOC).length;
- set(`<h1>Thẻ ghi nhớ</h1><p class="lead">Từ nhớ càng chắc thì càng lâu mới hiện lại: 1 → 2 → 4 → 8 → 16 ngày. Từ quên sẽ quay về đầu.</p>
+ set(`<h1>Thẻ ghi nhớ</h1>
  <div class="card"><div class="row">
   <label class="f">Phạm vi ${testSel()}</label>
   <label class="f">Từ mới mỗi lượt<input type="number" id="nn" value="10" min="0" max="50" style="width:90px"></label>
@@ -134,7 +144,7 @@ function flashCard(){
 
 /* ---------- quiz từ vựng ---------- */
 function vquizSetup(){
- set(`<h1>Kiểm tra từ vựng</h1><p class="lead">Chọn nghĩa đúng, hoặc điền từ thích hợp vào câu ví dụ.</p>
+ set(`<h1>Kiểm tra từ vựng</h1>
  <div class="card"><div class="row">
   <label class="f">Dạng bài<select id="mode"><option value="mean">Từ → nghĩa tiếng Việt</option><option value="rev">Nghĩa → từ tiếng Anh</option><option value="cloze">Điền từ vào câu ví dụ</option></select></label>
   <label class="f">Phạm vi ${testSel()}</label>
@@ -176,7 +186,7 @@ function pagedList(host,items,render,size=6){
 /* ---------- cụm từ & mẫu câu ---------- */
 function listPage(title,lead,arr,kind){
  const uses=kind==='pt'?[...new Set(arr.map(x=>x.use).filter(Boolean))]:[];
- set(`<h1>${title}</h1><p class="lead">${lead}</p>
+ set(`<h1>${title}</h1>
  <div class="row" style="margin-bottom:12px"><input type="search" id="q" placeholder="Tìm…" aria-label="Tìm">${testSel()}
  ${uses.length?`<select id="use"><option value="">Mọi tình huống</option>${uses.map(u=>`<option>${esc(u)}</option>`).join('')}</select>`:''}
  <label class="row"><input type="checkbox" id="hide"> Ẩn nghĩa</label><span class="sp"></span><span class="muted" id="cnt"></span></div><div id="list"></div>`);
@@ -190,14 +200,14 @@ function listPage(title,lead,arr,kind){
 
 /* ---------- Part 7: từ đồng nghĩa ---------- */
 function p7(){
- set(`<h1>Đồng nghĩa trong ngữ cảnh</h1><p class="lead">Các câu hỏi "closest in meaning to…" của Part 7: từ trong bài và nghĩa đúng theo ngữ cảnh. Toàn bộ từ vựng của bài đọc Part 7 nằm ở <a href="#/vocab?part=7">Danh sách từ, lọc Part 7</a>.</p><div class="row legacy-filter"><input id="p7q" type="search" aria-label="Tìm từ đồng nghĩa" placeholder="Tìm từ hoặc nghĩa…">${testSel('p7test')}</div><div id="p7-list"></div>`);
+ set(`<h1>Đồng nghĩa trong ngữ cảnh</h1><div class="row legacy-filter"><input id="p7q" type="search" aria-label="Tìm từ đồng nghĩa" placeholder="Tìm từ hoặc nghĩa…">${testSel('p7test')}</div><div id="p7-list"></div>`);
  const draw=()=>{const q=$('#p7q').value.toLowerCase(),t=$('#p7test').value;const list=P7.filter(x=>(t==='all'||x.test===+t)&&(!q||(x.w+' '+x.syn+' '+x.note).toLowerCase().includes(q)));pagedList($('#p7-list'),list,chunk=>`<table class="t"><thead><tr><th>Đề / câu</th><th>Từ</th><th>Nghĩa trong ngữ cảnh</th><th>Ghi chú</th></tr></thead><tbody>${chunk.map(x=>`<tr><td>Test ${x.test} · ${x.n}</td><td><b>${esc(x.w)}</b> ${spk(x.w)}</td><td>${esc(x.syn)}</td><td class="muted">${esc(x.note||'')}</td></tr>`).join('')}</tbody></table>${!list.length?'<p>Không có mục phù hợp.</p>':''}`,6)};
  $('#p7q').oninput=draw;$('#p7test').onchange=draw;draw();
 }
 
 /* ---------- ngữ pháp ---------- */
 function grammarList(){
- set(`<h1>Ngữ pháp</h1><p class="lead">Mỗi bài gồm quy tắc, ví dụ và mẹo làm bài. Cuối bài có nút luyện đúng chủ đề.</p>
+ set(`<h1>Ngữ pháp</h1>
  <div class="grid g2">${GRAMMAR.map(g=>{const c=QS.filter(q=>q.topic===g.topic).length;return `<a class="card tile" href="#/grammar/${g.id}"><h3>${esc(g.title)}</h3><p>${esc(g.sum)}</p>${c?`<p style="margin-top:8px"><span class="chip">${c} câu luyện</span></p>`:''}</a>`}).join('')}</div>`);
 }
 function grammarLesson(id){
@@ -210,6 +220,78 @@ function grammarLesson(id){
  <div class="tip"><b>Mẹo:</b> ${g.tip}</div></div>
  ${c.length?`<h2>Ví dụ trong đề</h2>${sample.map(q=>`<div class="ex2"><em>Test ${q.test} · câu ${q.n}</em><br>${q.q?fillBlank(q.q,q.opts['ABCD'.indexOf(q.ans)]):`<span class="muted">(Part 6)</span> ${esc(q.opts['ABCD'.indexOf(q.ans)])}`}<br><em>${esc(q.exp)}</em></div>`).join('')}
  <a class="btn blue" href="#/practice?topic=${g.topic}">Luyện ${c.length} câu chủ đề này</a>`:''}`);
+}
+
+/* ---------- luyện dịch ---------- */
+const TR=window.ETS_TRANSLATE;
+const refCache=new Map();
+const trRef=q=>{if(!TR)return null;if(!refCache.has(q.id))refCache.set(q.id,TR.buildReference(q,window.ETS_ACTIVE_SOURCE?.id==='ets-2026'?(q.part===6?window.ETS_P6_VI:window.ETS_P5_VI||{})?.[q.id]:null));return refCache.get(q.id)};
+const trResult=(r,ref,text)=>`${r?`<div class="tr-score ${r.tone}"><strong>${r.score}%</strong><div><b>${r.label}</b><small>Thứ tự từ ${Math.round(r.lcsF*100)}% · Đủ ý ${Math.round(r.bagF*100)}% · Cụm từ ${Math.round(r.biF*100)}%</small></div></div>
+ <div class="tr-cmp"><div><small>Bản dịch của bạn <i>(đỏ = thừa/sai)</i></small><p>${TR.markup(text,r.user,r.userHit,esc,'tr-extra')}</p></div>
+ <div><small>Bản dịch chuẩn <i>(vàng = bạn chưa dịch)</i></small><p>${TR.markup(ref.vi,r.ref,r.refHit,esc,'tr-miss')}</p></div></div>`:`<div class="tr-cmp"><div><small>Bản dịch chuẩn</small><p>${esc(ref.vi)}</p></div></div>`}
+ <small class="tr-note">So khớp theo từ, thứ tự và cụm từ — câu dịch đúng nghĩa nhưng dùng từ khác vẫn có thể bị điểm thấp. Dùng như gợi ý, không phải đáp án tuyệt đối.</small>`;
+
+/* ---------- trang Luyện dịch (tách biệt với Luyện đề) ---------- */
+let trun=null;
+const trPool=()=>QS.filter(q=>q.part<7&&trRef(q)).sort((a,b)=>a.test-b.test||a.n-b.n);
+function translateSetup(params){
+ const pool=trPool();
+ const notice=window.ETS_ACTIVE_SOURCE?.partial?`<div class="source-notice partial-source"><b>${esc(window.ETS_ACTIVE_SOURCE.label)}</b> · ${esc(window.ETS_ACTIVE_SOURCE.description)}.</div>`:'';
+ if(!pool.length)return set(`${notice}<div class="practice-setup-heading"><h1>Luyện dịch</h1></div><section class="card"><h2>Bộ nội dung này chưa có bản dịch chuẩn</h2><p class="lead">Luyện dịch cần bản dịch tiếng Việt của từng câu để so khớp. Hãy chọn bộ <b>TOEIC LR Collection 1</b> ở bộ chọn BỘ NỘI DUNG đầu sidebar.</p></section>`);
+ const tests=[...new Set(pool.map(q=>q.test))];
+ set(`${notice}<div class="practice-setup-heading"><h1>Luyện dịch</h1></div>
+ <section class="practice-config card"><div class="practice-config-fields">
+ <label class="f">Đề thi<select id="t-test"><option value="all">Tất cả Test có bản dịch</option>${tests.map(t=>`<option value="${t}">Test ${t}</option>`).join('')}</select></label>
+ <label class="f">Phần thi<select id="t-part"><option value="all">Part 5 + Part 6</option><option value="5">Part 5</option><option value="6">Part 6 (câu chứa chỗ trống)</option></select></label>
+ <label class="f">Phạm vi<select id="t-scope"><option value="all">Tất cả câu</option><option value="new">Chưa dịch lần nào</option><option value="weak">Đã dịch, điểm tốt nhất dưới 65%</option></select></label>
+ <label class="f">Số câu<input id="t-n" type="number" min="1" max="1000" placeholder="Toàn bộ"></label>
+ <label class="f">Thứ tự<select id="t-ord"><option value="seq">Theo thứ tự đề gốc</option><option value="rand">Xáo trộn</option></select></label></div>
+ <div class="practice-scope-preview" id="t-prev" role="status"></div><div class="practice-config-actions"><button class="btn blue" id="t-go">Bắt đầu luyện dịch</button></div></section>`);
+ if(params.test&&tests.includes(+params.test))$('#t-test').value=params.test;
+ const scope=()=>{const t=$('#t-test').value,p=$('#t-part').value,sc=$('#t-scope').value;let l=pool.filter(q=>(t==='all'||q.test===+t)&&(p==='all'||q.part===+p));
+  const rec=q=>(S.tr||{})[q.id];if(sc==='new')l=l.filter(q=>!rec(q));if(sc==='weak')l=l.filter(q=>rec(q)&&rec(q).best<65);
+  if($('#t-ord').value==='rand')l=shuffle(l);const n=+$('#t-n').value;return n>0?l.slice(0,n):l};
+ const draw=()=>{const l=scope();$('#t-prev').innerHTML=`<div><span>BỘ CÂU SẮP DỊCH</span><strong>${l.length} câu</strong><small>Part 5: ${l.filter(q=>q.part===5).length} · Part 6: ${l.filter(q=>q.part===6).length}</small></div><span>Đã dịch: ${l.filter(q=>(S.tr||{})[q.id]).length} / ${l.length}</span>`;$('#t-go').disabled=!l.length};
+ ['t-test','t-part','t-scope','t-n','t-ord'].forEach(id=>$('#'+id).addEventListener('input',draw));draw();
+ $('#t-go').onclick=()=>{const l=scope();if(!l.length)return;trun={qs:l,i:0,res:{},t0:Date.now()};translateQuestion()};
+}
+function translateQuestion(){
+ const q=trun.qs[trun.i],ref=trRef(q),st=trun.res[q.id],rec=(S.tr||{})[q.id];
+ const dots=trun.qs.map((x,k)=>`<i class="${k===trun.i?'cur ':''}${trun.res[x.id]?.r?(trun.res[x.id].r.score>=65?'ok':'no'):''}"></i>`).join('');
+ const en=esc(ref.en).replace(esc(ref.answer),m=>`<mark class="tr-ans">${m}</mark>`);
+ set(`<div class="row"><span class="chip">Test ${q.test} · Part ${q.part} · câu ${q.n}</span><span class="chip g">${esc(TOPIC[q.topic]||q.topic)}</span>${rec?`<span class="chip g">Tốt nhất ${rec.best}% · ${rec.n} lần</span>`:''}<span class="sp"></span><span class="muted">${trun.i+1} / ${trun.qs.length}</span></div>
+ <div class="practice-inline-tools"><span>Dịch nguyên câu, không cần chọn đáp án.</span><button class="btn ghost sm" id="lookup-word">🔎 Tra từ · Ctrl / ⌘ + K</button></div>
+ <div class="prog" style="margin-top:12px">${dots}</div>
+ <div class="card practice-answer tr-card"><small class="muted">Dịch sang tiếng Việt (đáp án đúng được tô sáng)</small><p class="tr-en" lang="en">${en}</p>
+ <textarea id="tr-in" rows="4" placeholder="Nhập bản dịch tiếng Việt… (Ctrl/⌘ + Enter để chấm)" spellcheck="false">${esc(st?st.text:'')}</textarea>
+ <div class="row"><button class="btn" id="tr-go">Chấm bản dịch</button><button class="btn ghost" id="tr-show">Xem bản dịch chuẩn</button></div><div id="tr-out"></div></div>
+ <div class="row practice-navigation" style="margin-top:14px"><button class="btn ghost" id="prev" ${trun.i?'':'disabled'}>Câu trước</button><span class="sp"></span><button class="btn ghost sm" id="setup">Chọn lại phạm vi</button><button class="btn ghost sm" id="quit">Kết thúc</button><button class="btn" id="next">${trun.i+1<trun.qs.length?(st?.r?'Câu tiếp':'Bỏ qua'):'Xem kết quả'}</button></div>`);
+ const out=$('#tr-out'),inp=$('#tr-in');
+ const draw=()=>{const s=trun.res[q.id];out.innerHTML=s&&s.shown?trResult(s.r,ref,s.text):''};
+ const grade=()=>{const text=inp.value.trim();if(!text){inp.focus();return}
+  const r=TR.compare(text,ref.vi);trun.res[q.id]={text,r,shown:true};
+  S.tr=S.tr||{};const p=S.tr[q.id]||{};S.tr[q.id]={best:Math.max(p.best||0,r.score),last:r.score,n:(p.n||0)+1,t:Date.now()};mark();
+  $('#next').textContent=trun.i+1<trun.qs.length?'Câu tiếp':'Xem kết quả';
+  document.querySelectorAll('.prog i')[trun.i].classList.add(r.score>=65?'ok':'no');draw()};
+ $('#tr-go').onclick=grade;
+ $('#tr-show').onclick=()=>{const prev=trun.res[q.id];trun.res[q.id]={...(prev||{}),text:inp.value.trim(),shown:true};out.innerHTML=trResult(prev&&prev.r&&prev.text===inp.value.trim()?prev.r:null,ref,inp.value.trim())};
+ inp.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();grade()}});
+ inp.addEventListener('input',()=>{const p=trun.res[q.id];if(p&&!p.r)p.text=inp.value});
+ $('#lookup-word').onclick=()=>window.dispatchEvent(new CustomEvent('ets-lookup'));
+ $('#prev').onclick=()=>{trun.i--;translateQuestion()};
+ $('#next').onclick=()=>{if(trun.i+1<trun.qs.length){trun.i++;translateQuestion()}else translateResult()};
+ $('#quit').onclick=translateResult;
+ $('#setup').onclick=()=>translateSetup({test:q.test});
+ draw();inp.focus();
+}
+function translateResult(){
+ const done=trun.qs.filter(q=>trun.res[q.id]?.r),avg=done.length?Math.round(done.reduce((a,q)=>a+trun.res[q.id].r.score,0)/done.length):0;
+ const weak=done.filter(q=>trun.res[q.id].r.score<65).sort((a,b)=>trun.res[a.id].r.score-trun.res[b.id].r.score);
+ const mins=Math.max(1,Math.round((Date.now()-trun.t0)/6e4));
+ set(`<h1>Luyện dịch: ${done.length} / ${trun.qs.length} câu</h1><p class="lead">Điểm khớp trung bình <b>${avg}%</b> · ${mins} phút</p>
+ <div class="card"><div class="bar"><i style="width:${avg}%"></i></div></div>
+ ${weak.length?`<h2>Các câu cần dịch lại</h2>${weak.map(q=>{const ref=trRef(q),r=trun.res[q.id];return `<div class="card" style="margin-bottom:10px"><span class="chip">Test ${q.test} · câu ${q.n}</span> <span class="chip g">${r.r.score}%</span><p class="tr-en" lang="en">${esc(ref.en)}</p>${trResult(r.r,ref,r.text)}</div>`}).join('')}`:(done.length?'<p>Tất cả các câu đã dịch đều đạt từ 65% trở lên.</p>':'<p>Bạn chưa chấm câu nào.</p>')}
+ <div class="row" style="margin-top:16px"><a class="btn" href="#/translate">Luyện dịch tiếp</a><a class="btn ghost" href="#/practice">Luyện đề</a></div>`);
 }
 
 /* ---------- luyện đề ---------- */
@@ -282,7 +364,8 @@ function route(){
  const h=location.hash.slice(1)||'/';const [path,qs]=h.split('?');const params=Object.fromEntries(new URLSearchParams(qs||''));
  const seg=path.split('/').filter(Boolean);
  view.dataset.page=seg[0]||'home';view.dataset.detail=String(!!seg[1]);
- if(['vocab','flash','vquiz','schedule','mastery'].includes(seg[0])){document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+seg[0]));if(!document.getElementById('vocabulary-root')){set('<div id="vocabulary-root"></div>');window.ETS_REACT?.render()}return}
+ if(!['practice','translate','writing'].includes(seg[0]))window.ETS_LEGACY_HOST=null;
+ if(['vocab','flash','vquiz','schedule','mastery','topics','reading','writing','practice','translate','listening','settings','sound'].includes(seg[0])){document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+seg[0]));if(!document.getElementById('vocabulary-root')){set('<div id="vocabulary-root"></div>');window.ETS_REACT?.render()}return}
 
  document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+(seg[0]||'')));
  if(!T.length&&seg[0])return set(`<h1>Chưa có dữ liệu</h1>${emptyData()}`);
@@ -291,8 +374,9 @@ function route(){
   patterns:()=>listPage('Mẫu câu email &amp; thông báo','Câu mẫu theo tình huống, gặp nhiều ở Part 6 và Part 7.',PT,'pt'),
   structures:()=>listPage('Cấu trúc theo từng câu','Mỗi câu Part 5/6 kiểm tra một cấu trúc hoặc quy tắc ngữ pháp. Tra theo số câu để ôn lại.',ST,'st'),
   p7,grammar:()=>seg[1]?grammarLesson(seg[1]):grammarList(),
-  practice:()=>practiceSetup(params)}[seg[0]||'']||home)();
+  practice:()=>practiceSetup(params),translate:()=>translateSetup(params)}[seg[0]||'']||home)();
 }
-document.addEventListener('click',e=>{const a=e.target.closest('.nav a[href="#/practice"]');if(a&&location.hash.split('?')[0]==='#/practice'){e.preventDefault();practiceSetup({})}});
+document.addEventListener('click',e=>{const t=e.target.closest('.nav a[href="#/translate"]');if(t&&location.hash.split('?')[0]==='#/translate'){e.preventDefault();translateSetup({})}});
+window.ETS_LEGACY={practice:p=>practiceSetup(p||{}),translate:p=>translateSetup(p||{})};
 window.addEventListener('hashchange',route);route();
 })();

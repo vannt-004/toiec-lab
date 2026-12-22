@@ -4,6 +4,7 @@ import { LEVELS, nextLevel } from "./exposure.js";
 import { useMastery } from "./use-mastery.js";
 import { Title } from "./shared.jsx";
 import { WordDetail } from "./Vocabulary.jsx";
+import { WatchPanel } from "./WatchPanel.jsx";
 import { availableTests } from "./SourceSwitcher.jsx";
 
 const PAGE = 120;
@@ -98,9 +99,10 @@ export function Mastery({ words, state, update, start }) {
   const pct = (n) => (all.length ? (n / all.length) * 100 : 0);
   return (
     <>
-      <Title title="Bộ sưu tập từ vựng">
+      <Title title="Bộ sưu tập">
         Gặp từ trong đề để mở khóa thẻ. Gặp càng nhiều, rank càng cao.
       </Title>
+      <WatchPanel words={words} start={start} onOpen={D} />
       <div className="mt-bar">
         <label className="mt-search">
           <Search size={16} />

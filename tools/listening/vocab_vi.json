@@ -1,0 +1,2018 @@
+{
+ "_note": "Nghĩa tiếng Việt cho từ vựng phần nghe chưa có trong dữ liệu ETS/Collection. [loại từ, nghĩa]; null = mảnh OCR lỗi, bỏ qua; chuỗi = sửa thành từ đó.",
+ "an cartoon": "cartoon",
+ "be line up": "be lined up",
+ "draft a contact": "draft a contract",
+ "finance as": "finance",
+ "in total a negative": null,
+ "patrone add": null,
+ "traffic as delay": "traffic delay",
+ "cartoon": [
+  "n",
+  "phim hoạt hình, tranh biếm họa"
+ ],
+ "draft a contract": [
+  "phr",
+  "soạn thảo hợp đồng"
+ ],
+ "finance": [
+  "v",
+  "cấp vốn, tài trợ"
+ ],
+ "traffic delay": [
+  "n",
+  "sự chậm trễ do giao thông"
+ ],
+ "a record number of": [
+  "phr",
+  "số lượng kỷ lục"
+ ],
+ "a selection of": [
+  "phr",
+  "nhiều loại, tuyển chọn các"
+ ],
+ "a series of": [
+  "phr",
+  "một loạt"
+ ],
+ "a variety of": [
+  "phr",
+  "nhiều loại, đa dạng"
+ ],
+ "aboard": [
+  "adv",
+  "trên (tàu, xe, máy bay)"
+ ],
+ "abroad": [
+  "adv",
+  "ở nước ngoài"
+ ],
+ "acrylic": [
+  "adj",
+  "(bằng) nhựa acrylic"
+ ],
+ "additional pay": [
+  "n",
+  "tiền trả thêm, phụ cấp"
+ ],
+ "against": [
+  "prep",
+  "dựa vào, áp vào; chống lại"
+ ],
+ "agenda item": [
+  "n",
+  "mục trong chương trình họp"
+ ],
+ "agree": [
+  "v",
+  "đồng ý"
+ ],
+ "air traffic control": [
+  "n",
+  "kiểm soát không lưu"
+ ],
+ "alignment": [
+  "n",
+  "sự căn chỉnh, sự thẳng hàng"
+ ],
+ "all the time": [
+  "phr",
+  "lúc nào cũng, suốt"
+ ],
+ "allergy": [
+  "n",
+  "dị ứng"
+ ],
+ "alteration": [
+  "n",
+  "sự sửa đổi, sửa (quần áo)"
+ ],
+ "apologize for": [
+  "phr",
+  "xin lỗi về"
+ ],
+ "applaud": [
+  "v",
+  "vỗ tay, tán dương"
+ ],
+ "apply for": [
+  "phr",
+  "nộp đơn xin"
+ ],
+ "apprenticeship": [
+  "n",
+  "thời gian học việc, chương trình học nghề"
+ ],
+ "arcade gate": [
+  "n",
+  "cổng có mái vòm"
+ ],
+ "archaeology": [
+  "n",
+  "khảo cổ học"
+ ],
+ "as opposed to": [
+  "phr",
+  "trái với, thay vì"
+ ],
+ "ask for": [
+  "phr",
+  "yêu cầu, xin"
+ ],
+ "at no cost": [
+  "phr",
+  "miễn phí"
+ ],
+ "at this point": [
+  "phr",
+  "vào lúc này"
+ ],
+ "athlete": [
+  "n",
+  "vận động viên"
+ ],
+ "athletic": [
+  "adj",
+  "(thuộc) thể thao"
+ ],
+ "attend to": [
+  "phr",
+  "giải quyết, chăm lo"
+ ],
+ "attentive": [
+  "adj",
+  "chu đáo, chăm chú"
+ ],
+ "attorney": [
+  "n",
+  "luật sư"
+ ],
+ "auditor": [
+  "n",
+  "kiểm toán viên"
+ ],
+ "automobile": [
+  "n",
+  "ô tô"
+ ],
+ "autonomous": [
+  "adj",
+  "tự động, tự hành"
+ ],
+ "aviation": [
+  "n",
+  "ngành hàng không"
+ ],
+ "avoid": [
+  "v",
+  "tránh"
+ ],
+ "battery-operated": [
+  "adj",
+  "chạy bằng pin"
+ ],
+ "bay window": [
+  "n",
+  "cửa sổ lồi"
+ ],
+ "be allowed to": [
+  "phr",
+  "được phép"
+ ],
+ "be cleared for": [
+  "phr",
+  "được phép (cất cánh/hạ cánh), được thông qua cho"
+ ],
+ "be comfortable with": [
+  "phr",
+  "thấy thoải mái với"
+ ],
+ "be delighted to": [
+  "phr",
+  "rất vui được"
+ ],
+ "be disappointed by": [
+  "phr",
+  "thất vọng vì"
+ ],
+ "be lined up": [
+  "phr",
+  "được xếp thành hàng"
+ ],
+ "be made of": [
+  "phr",
+  "được làm bằng"
+ ],
+ "be made with": [
+  "phr",
+  "được làm với (nguyên liệu)"
+ ],
+ "be named after": [
+  "phr",
+  "được đặt theo tên"
+ ],
+ "be opposed to": [
+  "phr",
+  "phản đối"
+ ],
+ "be permitted to": [
+  "phr",
+  "được phép"
+ ],
+ "be prompted to": [
+  "phr",
+  "được nhắc (làm gì)"
+ ],
+ "be propped open": [
+  "phr",
+  "được chống cho mở"
+ ],
+ "be stuck": [
+  "phr",
+  "bị kẹt, mắc kẹt"
+ ],
+ "bed-and-breakfast": [
+  "n",
+  "nhà nghỉ có phục vụ bữa sáng"
+ ],
+ "below freezing": [
+  "phr",
+  "dưới điểm đóng băng"
+ ],
+ "bend over": [
+  "phr",
+  "cúi người xuống"
+ ],
+ "bin": [
+  "n",
+  "thùng (rác, đựng đồ)"
+ ],
+ "bloom": [
+  "v",
+  "nở hoa"
+ ],
+ "bookkeeping": [
+  "n",
+  "việc ghi sổ kế toán"
+ ],
+ "botanical garden": [
+  "n",
+  "vườn bách thảo"
+ ],
+ "bottling": [
+  "n",
+  "việc đóng chai"
+ ],
+ "bottom": [
+  "n",
+  "đáy, phần dưới cùng"
+ ],
+ "branded": [
+  "adj",
+  "có in thương hiệu"
+ ],
+ "brass": [
+  "n",
+  "đồng thau; kèn đồng"
+ ],
+ "brighten up": [
+  "phr",
+  "làm sáng sủa hơn"
+ ],
+ "broken": [
+  "adj",
+  "bị hỏng, vỡ"
+ ],
+ "browse": [
+  "v",
+  "xem lướt, duyệt"
+ ],
+ "bucket": [
+  "n",
+  "cái xô"
+ ],
+ "bulk": [
+  "n",
+  "số lượng lớn (in bulk: mua sỉ)"
+ ],
+ "bulletin board": [
+  "n",
+  "bảng tin"
+ ],
+ "burden": [
+  "n",
+  "gánh nặng"
+ ],
+ "call on": [
+  "phr",
+  "gọi (ai) phát biểu; ghé thăm"
+ ],
+ "cap": [
+  "n",
+  "mũ lưỡi trai; nắp"
+ ],
+ "carry": [
+  "v",
+  "mang, cầm; bán (mặt hàng)"
+ ],
+ "ceiling": [
+  "n",
+  "trần nhà"
+ ],
+ "certainly": [
+  "adv",
+  "chắc chắn, dĩ nhiên"
+ ],
+ "change": [
+  "n",
+  "tiền thối lại; sự thay đổi"
+ ],
+ "choreograph": [
+  "v",
+  "biên đạo (múa)"
+ ],
+ "cleanliness": [
+  "n",
+  "sự sạch sẽ"
+ ],
+ "climb down": [
+  "phr",
+  "trèo xuống"
+ ],
+ "clothing": [
+  "n",
+  "quần áo"
+ ],
+ "cold calling": [
+  "n",
+  "gọi điện chào hàng (không hẹn trước)"
+ ],
+ "column": [
+  "n",
+  "cột; chuyên mục báo"
+ ],
+ "come up": [
+  "phr",
+  "nảy sinh, xuất hiện"
+ ],
+ "comfortably": [
+  "adv",
+  "thoải mái"
+ ],
+ "communicator": [
+  "n",
+  "người giao tiếp"
+ ],
+ "compliment": [
+  "n",
+  "lời khen"
+ ],
+ "compliment on": [
+  "phr",
+  "khen về"
+ ],
+ "conductor": [
+  "n",
+  "nhạc trưởng; người soát vé"
+ ],
+ "confused": [
+  "adj",
+  "bối rối, khó hiểu"
+ ],
+ "correct": [
+  "v",
+  "sửa, chỉnh cho đúng"
+ ],
+ "cost estimate": [
+  "n",
+  "bảng ước tính chi phí"
+ ],
+ "costume": [
+  "n",
+  "trang phục (biểu diễn)"
+ ],
+ "council": [
+  "n",
+  "hội đồng"
+ ],
+ "county": [
+  "n",
+  "hạt, quận (đơn vị hành chính)"
+ ],
+ "covered": [
+  "adj",
+  "có mái che; được bao phủ"
+ ],
+ "cracked": [
+  "adj",
+  "bị nứt"
+ ],
+ "create": [
+  "v",
+  "tạo ra"
+ ],
+ "cross": [
+  "v",
+  "băng qua"
+ ],
+ "customs declaration": [
+  "n",
+  "tờ khai hải quan"
+ ],
+ "damaged": [
+  "adj",
+  "bị hư hại"
+ ],
+ "day off": [
+  "n",
+  "ngày nghỉ"
+ ],
+ "decision": [
+  "n",
+  "quyết định"
+ ],
+ "definition": [
+  "n",
+  "định nghĩa; độ nét"
+ ],
+ "demolition": [
+  "n",
+  "sự phá dỡ"
+ ],
+ "dental": [
+  "adj",
+  "(thuộc) nha khoa"
+ ],
+ "dental clinic": [
+  "n",
+  "phòng khám nha khoa"
+ ],
+ "depart from": [
+  "phr",
+  "khác với, rời xa (truyền thống)"
+ ],
+ "details": [
+  "n",
+  "chi tiết"
+ ],
+ "detergent": [
+  "n",
+  "chất tẩy rửa"
+ ],
+ "develop a plan": [
+  "phr",
+  "lập kế hoạch"
+ ],
+ "direct one's attention to": [
+  "phr",
+  "hướng sự chú ý vào"
+ ],
+ "disagree": [
+  "v",
+  "không đồng ý"
+ ],
+ "disagree with": [
+  "phr",
+  "không đồng ý với"
+ ],
+ "disappointment": [
+  "n",
+  "sự thất vọng"
+ ],
+ "disbelief": [
+  "n",
+  "sự không tin, hoài nghi"
+ ],
+ "discover": [
+  "v",
+  "phát hiện"
+ ],
+ "disinfectant": [
+  "n",
+  "chất khử trùng"
+ ],
+ "distance": [
+  "n",
+  "khoảng cách"
+ ],
+ "donor": [
+  "n",
+  "nhà tài trợ, người quyên góp"
+ ],
+ "doubt": [
+  "v",
+  "nghi ngờ"
+ ],
+ "doubtful": [
+  "adj",
+  "nghi ngờ, không chắc"
+ ],
+ "drawer": [
+  "n",
+  "ngăn kéo"
+ ],
+ "drawing": [
+  "n",
+  "bản vẽ, bức vẽ"
+ ],
+ "drop": [
+  "n",
+  "sự sụt giảm"
+ ],
+ "easily": [
+  "adv",
+  "dễ dàng"
+ ],
+ "easternmost": [
+  "adj",
+  "cực đông, xa nhất về phía đông"
+ ],
+ "economics": [
+  "n",
+  "kinh tế học"
+ ],
+ "editing": [
+  "n",
+  "việc biên tập"
+ ],
+ "effectiveness": [
+  "n",
+  "tính hiệu quả"
+ ],
+ "efficiency": [
+  "n",
+  "hiệu suất, sự hiệu quả"
+ ],
+ "emission": [
+  "n",
+  "khí thải, sự phát thải"
+ ],
+ "endorse": [
+  "v",
+  "ủng hộ, quảng cáo cho (sản phẩm)"
+ ],
+ "enter": [
+  "v",
+  "tham gia (cuộc thi); đi vào; nhập"
+ ],
+ "episode": [
+  "n",
+  "tập (phim, chương trình)"
+ ],
+ "especially": [
+  "adv",
+  "đặc biệt là"
+ ],
+ "excuse": [
+  "n",
+  "lý do, lời bào chữa"
+ ],
+ "expedition": [
+  "n",
+  "cuộc thám hiểm"
+ ],
+ "expired": [
+  "adj",
+  "hết hạn"
+ ],
+ "explain": [
+  "v",
+  "giải thích"
+ ],
+ "exploration": [
+  "n",
+  "sự thăm dò, khám phá"
+ ],
+ "exposition": [
+  "n",
+  "triển lãm, hội chợ"
+ ],
+ "express appreciation": [
+  "phr",
+  "bày tỏ lòng biết ơn"
+ ],
+ "factor": [
+  "n",
+  "yếu tố"
+ ],
+ "fair": [
+  "n",
+  "hội chợ"
+ ],
+ "fasten": [
+  "v",
+  "buộc, cài chặt"
+ ],
+ "feather": [
+  "n",
+  "lông vũ"
+ ],
+ "feed": [
+  "v",
+  "cho ăn"
+ ],
+ "fertilizer": [
+  "n",
+  "phân bón"
+ ],
+ "figure": [
+  "n",
+  "con số; hình"
+ ],
+ "filing cabinet": [
+  "n",
+  "tủ đựng hồ sơ"
+ ],
+ "fill in": [
+  "phr",
+  "điền vào; làm thay"
+ ],
+ "financial": [
+  "adj",
+  "(thuộc) tài chính"
+ ],
+ "financing plans": [
+  "n",
+  "các gói trả góp, kế hoạch tài chính"
+ ],
+ "fitted": [
+  "adj",
+  "vừa vặn; được lắp sẵn"
+ ],
+ "fitting": [
+  "n",
+  "sự thử đồ; phụ kiện lắp ráp"
+ ],
+ "fix": [
+  "v",
+  "sửa chữa"
+ ],
+ "fixture": [
+  "n",
+  "thiết bị cố định (đèn, vòi…)"
+ ],
+ "flair": [
+  "n",
+  "năng khiếu, phong cách riêng"
+ ],
+ "flat rate": [
+  "n",
+  "mức giá cố định"
+ ],
+ "flicker off and on": [
+  "phr",
+  "chập chờn tắt bật"
+ ],
+ "fold": [
+  "v",
+  "gấp"
+ ],
+ "follow": [
+  "v",
+  "theo dõi; đi theo"
+ ],
+ "for perspective": [
+  "phr",
+  "để so sánh, để dễ hình dung"
+ ],
+ "frame": [
+  "n",
+  "khung (tranh, kính)"
+ ],
+ "framing": [
+  "n",
+  "việc đóng khung"
+ ],
+ "freezing": [
+  "adj",
+  "lạnh cóng"
+ ],
+ "front office": [
+  "n",
+  "văn phòng tiếp tân, quầy lễ tân"
+ ],
+ "frustrated": [
+  "adj",
+  "bực bội, nản lòng"
+ ],
+ "frustrating": [
+  "adj",
+  "gây bực bội"
+ ],
+ "frustration": [
+  "n",
+  "sự bực bội"
+ ],
+ "general": [
+  "adj",
+  "chung, tổng quát"
+ ],
+ "geometric": [
+  "adj",
+  "(thuộc) hình học"
+ ],
+ "get in touch with": [
+  "phr",
+  "liên lạc với"
+ ],
+ "get into": [
+  "phr",
+  "lên (xe), vào"
+ ],
+ "get through": [
+  "phr",
+  "giải quyết xong, vượt qua"
+ ],
+ "get to": [
+  "phr",
+  "đến được; bắt tay vào"
+ ],
+ "getaway": [
+  "n",
+  "chuyến đi nghỉ ngắn"
+ ],
+ "give out": [
+  "phr",
+  "phát, phân phát"
+ ],
+ "give thought to": [
+  "phr",
+  "suy nghĩ về, cân nhắc"
+ ],
+ "go out of business": [
+  "phr",
+  "ngừng kinh doanh, phá sản"
+ ],
+ "go-ahead": [
+  "n",
+  "sự cho phép, bật đèn xanh"
+ ],
+ "grain": [
+  "n",
+  "ngũ cốc, hạt"
+ ],
+ "greet": [
+  "v",
+  "chào đón"
+ ],
+ "groceries": [
+  "n",
+  "thực phẩm, hàng tạp hóa"
+ ],
+ "growing": [
+  "adj",
+  "đang tăng"
+ ],
+ "guided": [
+  "adj",
+  "có hướng dẫn viên"
+ ],
+ "hang from": [
+  "phr",
+  "treo từ"
+ ],
+ "hang up": [
+  "phr",
+  "treo lên; cúp máy"
+ ],
+ "hanging plant": [
+  "n",
+  "chậu cây treo"
+ ],
+ "happen to": [
+  "phr",
+  "tình cờ"
+ ],
+ "have trouble with": [
+  "phr",
+  "gặp khó khăn với"
+ ],
+ "heads-up": [
+  "n",
+  "lời báo trước"
+ ],
+ "heated": [
+  "adj",
+  "có sưởi"
+ ],
+ "heating elements": [
+  "n",
+  "bộ phận làm nóng"
+ ],
+ "historic": [
+  "adj",
+  "có tính lịch sử"
+ ],
+ "hold": [
+  "v",
+  "tổ chức; cầm; giữ (máy)"
+ ],
+ "home appliance": [
+  "n",
+  "đồ gia dụng"
+ ],
+ "hydraulic": [
+  "adj",
+  "(thuộc) thủy lực"
+ ],
+ "hydraulic fluid": [
+  "n",
+  "dầu thủy lực"
+ ],
+ "imaginative": [
+  "adj",
+  "giàu trí tưởng tượng"
+ ],
+ "immediate": [
+  "adj",
+  "ngay lập tức"
+ ],
+ "in a row": [
+  "phr",
+  "liên tiếp"
+ ],
+ "in charge of": [
+  "phr",
+  "phụ trách"
+ ],
+ "in good shape": [
+  "phr",
+  "trong tình trạng tốt"
+ ],
+ "in luck": [
+  "phr",
+  "gặp may"
+ ],
+ "in time": [
+  "phr",
+  "kịp lúc"
+ ],
+ "incentive": [
+  "n",
+  "khoản ưu đãi, động lực"
+ ],
+ "inclement weather": [
+  "n",
+  "thời tiết khắc nghiệt"
+ ],
+ "income": [
+  "n",
+  "thu nhập"
+ ],
+ "incomplete": [
+  "adj",
+  "chưa hoàn tất"
+ ],
+ "incredibly": [
+  "adv",
+  "cực kỳ"
+ ],
+ "injection molding": [
+  "n",
+  "ép phun (khuôn nhựa)"
+ ],
+ "inspector": [
+  "n",
+  "thanh tra viên, người kiểm tra"
+ ],
+ "inspiration": [
+  "n",
+  "nguồn cảm hứng"
+ ],
+ "inspiring": [
+  "adj",
+  "truyền cảm hứng"
+ ],
+ "insufficient": [
+  "adj",
+  "không đủ"
+ ],
+ "insulated": [
+  "adj",
+  "được cách nhiệt"
+ ],
+ "intercom": [
+  "n",
+  "hệ thống liên lạc nội bộ, chuông cửa"
+ ],
+ "interest in": [
+  "phr",
+  "sự quan tâm đến"
+ ],
+ "interested": [
+  "adj",
+  "quan tâm, hứng thú"
+ ],
+ "invent": [
+  "v",
+  "phát minh"
+ ],
+ "invest": [
+  "v",
+  "đầu tư"
+ ],
+ "investigative": [
+  "adj",
+  "điều tra"
+ ],
+ "irrigation": [
+  "n",
+  "sự tưới tiêu"
+ ],
+ "it comes to one's attention that": [
+  "phr",
+  "(ai đó) nhận thấy rằng"
+ ],
+ "job posting": [
+  "n",
+  "tin tuyển dụng"
+ ],
+ "justify": [
+  "v",
+  "biện minh, chứng minh là hợp lý"
+ ],
+ "keynote speech": [
+  "n",
+  "bài phát biểu chính"
+ ],
+ "kiosk": [
+  "n",
+  "ki-ốt, quầy tự phục vụ"
+ ],
+ "know": [
+  "v",
+  "biết"
+ ],
+ "lab": [
+  "n",
+  "phòng thí nghiệm"
+ ],
+ "last-minute": [
+  "adj",
+  "vào phút chót"
+ ],
+ "laundry": [
+  "n",
+  "đồ giặt; tiệm giặt"
+ ],
+ "lay down": [
+  "phr",
+  "đặt xuống, trải xuống"
+ ],
+ "lead story": [
+  "n",
+  "tin chính, bài đầu trang"
+ ],
+ "let": [
+  "v",
+  "để cho"
+ ],
+ "lettering": [
+  "n",
+  "kiểu chữ"
+ ],
+ "light fixture": [
+  "n",
+  "đèn gắn cố định"
+ ],
+ "line": [
+  "v",
+  "xếp dọc theo"
+ ],
+ "linens": [
+  "n",
+  "khăn, ga trải (vải lanh)"
+ ],
+ "livestock": [
+  "n",
+  "gia súc"
+ ],
+ "local": [
+  "adj",
+  "địa phương"
+ ],
+ "locally": [
+  "adv",
+  "tại địa phương"
+ ],
+ "log on to": [
+  "phr",
+  "đăng nhập vào"
+ ],
+ "long-time": [
+  "adj",
+  "lâu năm"
+ ],
+ "look": [
+  "n",
+  "vẻ ngoài, kiểu dáng"
+ ],
+ "look over": [
+  "phr",
+  "xem qua, xem xét"
+ ],
+ "low-cost": [
+  "adj",
+  "chi phí thấp"
+ ],
+ "lower": [
+  "v",
+  "hạ thấp, giảm"
+ ],
+ "magnificent": [
+  "adj",
+  "tráng lệ"
+ ],
+ "make a correction": [
+  "phr",
+  "sửa lỗi"
+ ],
+ "mapping": [
+  "n",
+  "việc lập bản đồ"
+ ],
+ "meaning": [
+  "n",
+  "ý nghĩa"
+ ],
+ "meet": [
+  "v",
+  "đáp ứng (yêu cầu); gặp"
+ ],
+ "merge with": [
+  "phr",
+  "sáp nhập với"
+ ],
+ "metal scrap": [
+  "n",
+  "phế liệu kim loại"
+ ],
+ "method": [
+  "n",
+  "phương pháp"
+ ],
+ "microscope": [
+  "n",
+  "kính hiển vi"
+ ],
+ "misinformation": [
+  "n",
+  "thông tin sai"
+ ],
+ "miss": [
+  "v",
+  "lỡ, bỏ lỡ; nhớ"
+ ],
+ "mixed-use project": [
+  "n",
+  "dự án đa năng (ở + thương mại)"
+ ],
+ "mold": [
+  "n",
+  "khuôn; nấm mốc"
+ ],
+ "monetary": [
+  "adj",
+  "(bằng) tiền"
+ ],
+ "move on to": [
+  "phr",
+  "chuyển sang"
+ ],
+ "nature reserve": [
+  "n",
+  "khu bảo tồn thiên nhiên"
+ ],
+ "negative": [
+  "adj",
+  "tiêu cực"
+ ],
+ "nonallergenic": [
+  "adj",
+  "không gây dị ứng"
+ ],
+ "not quite": [
+  "phr",
+  "chưa hẳn"
+ ],
+ "not until": [
+  "phr",
+  "mãi đến khi"
+ ],
+ "note": [
+  "v",
+  "lưu ý, ghi nhận"
+ ],
+ "objection": [
+  "n",
+  "sự phản đối"
+ ],
+ "occupied": [
+  "adj",
+  "có người, đang được dùng"
+ ],
+ "on board": [
+  "phr",
+  "trên tàu/máy bay; tham gia"
+ ],
+ "on one's back": [
+  "phr",
+  "nằm ngửa"
+ ],
+ "on one's stomach": [
+  "phr",
+  "nằm sấp"
+ ],
+ "on top of": [
+  "phr",
+  "ở trên; ngoài ra"
+ ],
+ "opening": [
+  "n",
+  "vị trí trống; khai trương"
+ ],
+ "originate": [
+  "v",
+  "bắt nguồn"
+ ],
+ "outdated": [
+  "adj",
+  "lỗi thời"
+ ],
+ "over the phone": [
+  "phr",
+  "qua điện thoại"
+ ],
+ "overflow": [
+  "n",
+  "phần dư, tràn"
+ ],
+ "overflow parking area": [
+  "n",
+  "bãi đỗ xe dự phòng"
+ ],
+ "overhead expenses": [
+  "n",
+  "chi phí chung"
+ ],
+ "owner": [
+  "n",
+  "chủ sở hữu"
+ ],
+ "papers": [
+  "n",
+  "giấy tờ"
+ ],
+ "part": [
+  "n",
+  "linh kiện, bộ phận"
+ ],
+ "partial": [
+  "adj",
+  "một phần"
+ ],
+ "particular": [
+  "adj",
+  "cụ thể, đặc biệt"
+ ],
+ "pass out": [
+  "phr",
+  "phát (tài liệu)"
+ ],
+ "passenger seat": [
+  "n",
+  "ghế hành khách"
+ ],
+ "path": [
+  "n",
+  "lối đi"
+ ],
+ "patio umbrella": [
+  "n",
+  "ô che ngoài hiên"
+ ],
+ "peer": [
+  "n",
+  "đồng nghiệp, người cùng cấp"
+ ],
+ "pick": [
+  "v",
+  "hái, chọn"
+ ],
+ "pillow": [
+  "n",
+  "gối"
+ ],
+ "pilot": [
+  "n",
+  "chương trình thử nghiệm; phi công"
+ ],
+ "pin": [
+  "v",
+  "ghim"
+ ],
+ "pop up": [
+  "phr",
+  "xuất hiện bất ngờ"
+ ],
+ "potted plant": [
+  "n",
+  "cây trồng trong chậu"
+ ],
+ "practice": [
+  "n",
+  "phòng khám; sự luyện tập"
+ ],
+ "pride oneself on": [
+  "phr",
+  "tự hào về"
+ ],
+ "profession": [
+  "n",
+  "nghề nghiệp"
+ ],
+ "program": [
+  "v",
+  "lập trình, cài đặt"
+ ],
+ "pros and cons": [
+  "phr",
+  "ưu và nhược điểm"
+ ],
+ "province": [
+  "n",
+  "tỉnh"
+ ],
+ "publicity": [
+  "n",
+  "sự quảng bá"
+ ],
+ "radius": [
+  "n",
+  "bán kính"
+ ],
+ "raffle": [
+  "n",
+  "xổ số (gây quỹ)"
+ ],
+ "raise money": [
+  "phr",
+  "gây quỹ"
+ ],
+ "re-creation": [
+  "n",
+  "sự tái hiện"
+ ],
+ "reach for": [
+  "phr",
+  "với lấy"
+ ],
+ "reach into": [
+  "phr",
+  "thò tay vào"
+ ],
+ "rebate": [
+  "n",
+  "tiền hoàn lại"
+ ],
+ "recent": [
+  "adj",
+  "gần đây"
+ ],
+ "recently": [
+  "adv",
+  "gần đây"
+ ],
+ "recordkeeping": [
+  "n",
+  "việc lưu trữ hồ sơ"
+ ],
+ "recycling": [
+  "n",
+  "sự tái chế"
+ ],
+ "refuse": [
+  "v",
+  "từ chối"
+ ],
+ "remodel": [
+  "v",
+  "tu sửa, cải tạo"
+ ],
+ "rent out": [
+  "phr",
+  "cho thuê"
+ ],
+ "reorganize": [
+  "v",
+  "sắp xếp lại"
+ ],
+ "requirements": [
+  "n",
+  "các yêu cầu"
+ ],
+ "research": [
+  "v",
+  "nghiên cứu, tìm hiểu"
+ ],
+ "result": [
+  "n",
+  "kết quả"
+ ],
+ "rewire": [
+  "v",
+  "đi lại dây điện"
+ ],
+ "rideshare": [
+  "n",
+  "dịch vụ đi chung xe"
+ ],
+ "ring up": [
+  "phr",
+  "tính tiền (ở quầy)"
+ ],
+ "robotics": [
+  "n",
+  "ngành rô-bốt"
+ ],
+ "roll up": [
+  "phr",
+  "xắn lên, cuộn lên"
+ ],
+ "roll up one's sleeves": [
+  "phr",
+  "xắn tay áo"
+ ],
+ "room": [
+  "n",
+  "chỗ, không gian"
+ ],
+ "run into": [
+  "phr",
+  "gặp phải; tình cờ gặp"
+ ],
+ "run out of": [
+  "phr",
+  "hết, cạn"
+ ],
+ "rush": [
+  "n",
+  "sự vội vàng; giờ cao điểm"
+ ],
+ "sales": [
+  "n",
+  "doanh số"
+ ],
+ "say": [
+  "v",
+  "ghi, cho biết (biển, văn bản)"
+ ],
+ "scheme": [
+  "n",
+  "phối (màu); kế hoạch"
+ ],
+ "script": [
+  "n",
+  "kịch bản"
+ ],
+ "seedling": [
+  "n",
+  "cây giống"
+ ],
+ "sell out of": [
+  "phr",
+  "bán hết"
+ ],
+ "send out": [
+  "phr",
+  "gửi đi"
+ ],
+ "shelf": [
+  "n",
+  "kệ, giá"
+ ],
+ "shelter": [
+  "n",
+  "nơi trú ẩn"
+ ],
+ "shelving unit": [
+  "n",
+  "bộ kệ"
+ ],
+ "short-staffed": [
+  "adj",
+  "thiếu nhân viên"
+ ],
+ "short-term": [
+  "adj",
+  "ngắn hạn"
+ ],
+ "shut off": [
+  "phr",
+  "tắt, ngắt"
+ ],
+ "sign": [
+  "n",
+  "biển báo"
+ ],
+ "sink": [
+  "n",
+  "bồn rửa"
+ ],
+ "sit": [
+  "v",
+  "ngồi; đặt, nằm ở"
+ ],
+ "site": [
+  "n",
+  "địa điểm, công trường"
+ ],
+ "skill": [
+  "n",
+  "kỹ năng"
+ ],
+ "skilled": [
+  "adj",
+  "có tay nghề"
+ ],
+ "snowmobile": [
+  "n",
+  "xe trượt tuyết"
+ ],
+ "snowplow": [
+  "n",
+  "xe cào tuyết"
+ ],
+ "sold out": [
+  "adj",
+  "bán hết"
+ ],
+ "sort through": [
+  "phr",
+  "lọc, phân loại"
+ ],
+ "sourcing": [
+  "n",
+  "việc tìm nguồn cung"
+ ],
+ "specialized": [
+  "adj",
+  "chuyên dụng, chuyên môn"
+ ],
+ "spike": [
+  "n",
+  "sự tăng vọt"
+ ],
+ "sponsor": [
+  "n",
+  "nhà tài trợ"
+ ],
+ "spread out": [
+  "phr",
+  "trải ra, dàn trải"
+ ],
+ "spreadsheet": [
+  "n",
+  "bảng tính"
+ ],
+ "sprinkler": [
+  "n",
+  "vòi phun tưới"
+ ],
+ "staffing": [
+  "n",
+  "việc bố trí nhân sự"
+ ],
+ "stay on the phone line": [
+  "phr",
+  "giữ máy"
+ ],
+ "step": [
+  "n",
+  "bậc thang; bước"
+ ],
+ "step-by-step": [
+  "adj",
+  "từng bước"
+ ],
+ "sterile": [
+  "adj",
+  "vô trùng"
+ ],
+ "stiff": [
+  "adj",
+  "cứng"
+ ],
+ "stop in for": [
+  "phr",
+  "ghé vào để"
+ ],
+ "stormy": [
+  "adj",
+  "có bão"
+ ],
+ "storyboard": [
+  "n",
+  "bảng phân cảnh"
+ ],
+ "stretch": [
+  "n",
+  "đoạn (đường)"
+ ],
+ "subpanel": [
+  "n",
+  "bảng điện phụ"
+ ],
+ "subscribe to": [
+  "phr",
+  "đăng ký theo dõi"
+ ],
+ "successful": [
+  "adj",
+  "thành công"
+ ],
+ "sympathy": [
+  "n",
+  "sự cảm thông"
+ ],
+ "take a look": [
+  "phr",
+  "xem qua"
+ ],
+ "take an order": [
+  "phr",
+  "nhận đặt hàng/gọi món"
+ ],
+ "take down": [
+  "phr",
+  "tháo xuống; ghi lại"
+ ],
+ "take into consideration": [
+  "phr",
+  "cân nhắc, tính đến"
+ ],
+ "take measurements": [
+  "phr",
+  "đo đạc"
+ ],
+ "take off": [
+  "phr",
+  "cởi ra; cất cánh"
+ ],
+ "take out of": [
+  "phr",
+  "lấy ra khỏi"
+ ],
+ "takeoff": [
+  "n",
+  "sự cất cánh"
+ ],
+ "talent agent": [
+  "n",
+  "người đại diện tài năng"
+ ],
+ "target audience": [
+  "n",
+  "khán giả mục tiêu"
+ ],
+ "target customer": [
+  "n",
+  "khách hàng mục tiêu"
+ ],
+ "tear down": [
+  "phr",
+  "phá dỡ"
+ ],
+ "telephoto": [
+  "adj",
+  "(ống kính) chụp xa"
+ ],
+ "televise": [
+  "v",
+  "truyền hình"
+ ],
+ "test": [
+  "v",
+  "kiểm tra, thử nghiệm"
+ ],
+ "text": [
+  "v",
+  "nhắn tin"
+ ],
+ "themed": [
+  "adj",
+  "theo chủ đề"
+ ],
+ "thermometer": [
+  "n",
+  "nhiệt kế"
+ ],
+ "thorough": [
+  "adj",
+  "kỹ lưỡng"
+ ],
+ "tie up": [
+  "phr",
+  "buộc lên"
+ ],
+ "tied": [
+  "adj",
+  "được buộc"
+ ],
+ "tight": [
+  "adj",
+  "eo hẹp, sát (thời gian); chật"
+ ],
+ "time off work": [
+  "phr",
+  "thời gian nghỉ làm"
+ ],
+ "to be exact": [
+  "phr",
+  "nói chính xác là"
+ ],
+ "to begin": [
+  "phr",
+  "trước hết"
+ ],
+ "top-selling": [
+  "adj",
+  "bán chạy nhất"
+ ],
+ "topic": [
+  "n",
+  "chủ đề"
+ ],
+ "translate": [
+  "v",
+  "dịch"
+ ],
+ "travel expense": [
+  "n",
+  "chi phí đi lại"
+ ],
+ "trendy": [
+  "adj",
+  "hợp thời trang"
+ ],
+ "trim": [
+  "v",
+  "cắt tỉa"
+ ],
+ "try on": [
+  "phr",
+  "mặc thử"
+ ],
+ "turn": [
+  "v",
+  "rẽ; xoay"
+ ],
+ "turn on": [
+  "phr",
+  "bật"
+ ],
+ "turnaround time": [
+  "n",
+  "thời gian xử lý, hoàn thành"
+ ],
+ "under warranty": [
+  "phr",
+  "còn bảo hành"
+ ],
+ "unfriendly": [
+  "adj",
+  "không thân thiện"
+ ],
+ "unit": [
+  "n",
+  "thiết bị, bộ máy; căn hộ"
+ ],
+ "unpack": [
+  "v",
+  "dỡ (hàng), mở (đồ đóng gói)"
+ ],
+ "unsatisfied": [
+  "adj",
+  "không hài lòng"
+ ],
+ "until later": [
+  "phr",
+  "cho đến sau"
+ ],
+ "unused": [
+  "adj",
+  "chưa dùng"
+ ],
+ "up for lease": [
+  "phr",
+  "đang cho thuê"
+ ],
+ "upbeat": [
+  "adj",
+  "lạc quan, vui tươi"
+ ],
+ "upstairs": [
+  "adv",
+  "trên lầu"
+ ],
+ "varied": [
+  "adj",
+  "đa dạng"
+ ],
+ "verbal": [
+  "adj",
+  "bằng lời nói"
+ ],
+ "video conference": [
+  "n",
+  "hội nghị truyền hình"
+ ],
+ "videotape": [
+  "v",
+  "quay video"
+ ],
+ "view": [
+  "n",
+  "tầm nhìn, quang cảnh"
+ ],
+ "water fountain": [
+  "n",
+  "vòi nước uống; đài phun nước"
+ ],
+ "win an award": [
+  "phr",
+  "giành giải thưởng"
+ ],
+ "wind farm": [
+  "n",
+  "trang trại điện gió"
+ ],
+ "work": [
+  "v",
+  "hoạt động, chạy (máy)"
+ ],
+ "work overtime": [
+  "phr",
+  "làm thêm giờ"
+ ],
+ "worry-free": [
+  "adj",
+  "không phải lo lắng"
+ ],
+ "worth": [
+  "adj",
+  "đáng giá"
+ ],
+ "worth one's while": [
+  "phr",
+  "đáng để (ai) làm"
+ ],
+ "wrecking ball": [
+  "n",
+  "quả cầu phá dỡ"
+ ],
+ "remove": [
+  "v",
+  "cởi (mũ, áo); dọn đi, tháo bỏ"
+ ],
+ "addition": [
+  "n",
+  "sự bổ sung, cái được thêm vào"
+ ],
+ "reach": [
+  "v",
+  "liên lạc được (qua điện thoại); với tới"
+ ],
+ "issue": [
+  "n",
+  "vấn đề"
+ ],
+ "make": [
+  "n",
+  "hãng (xe), nhãn hiệu"
+ ],
+ "board": [
+  "n",
+  "hội đồng quản trị"
+ ],
+ "decline": [
+  "n",
+  "sự sụt giảm"
+ ],
+ "run": [
+  "v",
+  "chạy (bằng), vận hành; tổ chức"
+ ],
+ "last": [
+  "v",
+  "kéo dài; (adj) cuối cùng"
+ ],
+ "patient": [
+  "adj",
+  "kiên nhẫn; (n) bệnh nhân"
+ ],
+ "permit": [
+  "n",
+  "giấy phép"
+ ],
+ "shift": [
+  "n",
+  "ca làm việc"
+ ],
+ "manual": [
+  "n",
+  "sách hướng dẫn"
+ ],
+ "plant": [
+  "n",
+  "cây trồng; nhà máy"
+ ],
+ "yield": [
+  "n",
+  "sản lượng (mùa vụ)"
+ ],
+ "settle": [
+  "v",
+  "lún (nền nhà); ổn định"
+ ],
+ "cover": [
+  "v",
+  "chi trả; che phủ; đưa tin"
+ ],
+ "direct": [
+  "v",
+  "chỉ đạo; hướng (sự chú ý)"
+ ],
+ "cause": [
+  "v",
+  "gây ra"
+ ],
+ "plan": [
+  "n",
+  "bản vẽ, sơ đồ; kế hoạch"
+ ],
+ "form": [
+  "n",
+  "mẫu đơn"
+ ],
+ "present": [
+  "v",
+  "trình bày, thuyết trình; xuất trình"
+ ],
+ "charge": [
+  "v",
+  "sạc (pin); tính phí"
+ ],
+ "notice": [
+  "v",
+  "để ý, nhận thấy"
+ ],
+ "supply": [
+  "n",
+  "đồ dùng, vật tư; nguồn cung"
+ ],
+ "pick up": [
+  "phr",
+  "đến lấy, nhận; đón"
+ ],
+ "capture": [
+  "v",
+  "ghi lại, lưu giữ"
+ ],
+ "separate": [
+  "adj",
+  "riêng, tách biệt"
+ ],
+ "exhibit": [
+  "v",
+  "trưng bày; (n) cuộc triển lãm"
+ ],
+ "agent": [
+  "n",
+  "nhân viên (quầy vé); người đại diện"
+ ],
+ "secure": [
+  "v",
+  "có được, giành được (khoản vay)"
+ ],
+ "process": [
+  "v",
+  "xử lý; (n) quy trình"
+ ],
+ "document": [
+  "v",
+  "ghi lại, lập hồ sơ"
+ ],
+ "introduce": [
+  "v",
+  "ban hành, đưa vào áp dụng; giới thiệu"
+ ],
+ "volunteer": [
+  "v",
+  "tình nguyện"
+ ],
+ "display": [
+  "v",
+  "trưng bày; (n) khu trưng bày"
+ ],
+ "match": [
+  "v",
+  "đưa ra mức (giá) bằng; khớp với"
+ ],
+ "source": [
+  "n",
+  "nguồn"
+ ],
+ "fit": [
+  "v",
+  "vừa (kích cỡ)"
+ ],
+ "firm": [
+  "adj",
+  "chắc, cứng; (n) công ty"
+ ],
+ "bowl": [
+  "n",
+  "cái tô, bát"
+ ],
+ "lane": [
+  "n",
+  "làn đường"
+ ],
+ "apply": [
+  "v",
+  "áp dụng; nộp đơn"
+ ],
+ "organizer": [
+  "n",
+  "người tổ chức"
+ ],
+ "term": [
+  "n",
+  "thuật ngữ; điều khoản"
+ ],
+ "craft": [
+  "n",
+  "đồ thủ công"
+ ],
+ "respond to": [
+  "phr",
+  "phản hồi, trả lời"
+ ],
+ "receipt": [
+  "n",
+  "biên lai, hóa đơn"
+ ],
+ "extension": [
+  "n",
+  "sự gia hạn; số máy lẻ"
+ ],
+ "demonstrate": [
+  "v",
+  "trình diễn, giới thiệu (sản phẩm)"
+ ],
+ "grab": [
+  "v",
+  "thu hút (sự chú ý); lấy nhanh"
+ ],
+ "parcel": [
+  "n",
+  "mảnh (đất); bưu kiện"
+ ],
+ "production": [
+  "n",
+  "vở diễn, tác phẩm; sự sản xuất"
+ ],
+ "increase": [
+  "v",
+  "tăng"
+ ],
+ "delay": [
+  "v",
+  "làm chậm trễ; (n) sự chậm trễ"
+ ],
+ "estimate": [
+  "n",
+  "bản ước tính chi phí, báo giá"
+ ],
+ "trained": [
+  "adj",
+  "được đào tạo"
+ ],
+ "be set to": [
+  "phr",
+  "sẵn sàng; dự kiến (làm gì)"
+ ],
+ "package": [
+  "n",
+  "gói (dịch vụ, phần mềm)"
+ ],
+ "fund": [
+  "n",
+  "quỹ, nguồn tiền; (v) tài trợ"
+ ],
+ "construct": [
+  "v",
+  "xây dựng"
+ ]
+}

@@ -2,21 +2,41 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ETS Reading 2026 – Ôn luyện TOEIC Reading</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f2f2f7">
+<title>TOEIC Lab – Ôn luyện TOEIC</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 36 36%22%3E%3Crect width=%2236%22 height=%2236%22 rx=%229%22 fill=%22%23fff%22/%3E%3Cg%3E%3Cpath d=%22M18 17.4C13.9 14.6 13.2 8.6 18 2.6c4.8 6 4.1 12 0 14.8z%22 fill=%22%2310b981%22/%3E%3Cpath transform=%22rotate(72 18 18)%22 d=%22M18 17.4C13.9 14.6 13.2 8.6 18 2.6c4.8 6 4.1 12 0 14.8z%22 fill=%22%23e11d48%22/%3E%3Cpath transform=%22rotate(144 18 18)%22 d=%22M18 17.4C13.9 14.6 13.2 8.6 18 2.6c4.8 6 4.1 12 0 14.8z%22 fill=%22%23d97706%22/%3E%3Cpath transform=%22rotate(216 18 18)%22 d=%22M18 17.4C13.9 14.6 13.2 8.6 18 2.6c4.8 6 4.1 12 0 14.8z%22 fill=%22%2394a3b8%22/%3E%3Cpath transform=%22rotate(288 18 18)%22 d=%22M18 17.4C13.9 14.6 13.2 8.6 18 2.6c4.8 6 4.1 12 0 14.8z%22 fill=%22%230ea5e9%22/%3E%3C/g%3E%3Ccircle cx=%2218%22 cy=%2218%22 r=%222.2%22 fill=%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<script>
+// Đặt hành Ngũ hành của trang trước lần vẽ đầu tiên để không nháy màu.
+(function(){var m={"":"kim",mastery:"kim",vocab:"moc",topics:"moc",reading:"moc",schedule:"moc",flash:"moc",vquiz:"moc",p7:"moc",grammar:"tho",structures:"tho",phrases:"tho",patterns:"tho",practice:"hoa",translate:"thuy",writing:"thuy",listening:"thuy"};var k=location.hash.replace(/^#\/?/,"").split(/[/?]/)[0]||"";document.documentElement.dataset.el=m[k]||"kim"})();
+</script>
+<script>
+// Màn chuyển cảnh sau khi tải lại có chủ đích (đổi bộ nội dung, đồng bộ): bật ngay trước lần vẽ đầu tiên.
+// main.jsx gỡ khi app đã vẽ xong; hẹn giờ an toàn 8s phòng khi app lỗi.
+(function(){try{var t=sessionStorage.getItem("ets-switching");if(!t)return;sessionStorage.removeItem("ets-switching");var h=document.documentElement;h.dataset.switchLabel=t;h.classList.add("sw-on");setTimeout(function(){h.classList.remove("sw-on","sw-in","sw-out")},8000)}catch(e){}})();
+</script>
 <style id="critical">
-:root{color-scheme:dark;--paper:#0b0f1d;--card:#121830;--ink:#e4e9f7;--ink2:#8f9bc2;--line:#252d4a}
-html,body{background:#0b0f1d;color:#e4e9f7;margin:0}
-html .side{background:linear-gradient(180deg,#101733,#0a0f1f)}
+html{--sw-c:#64748b}html[data-el=moc]{--sw-c:#10b981}html[data-el=thuy]{--sw-c:#0ea5e9}html[data-el=hoa]{--sw-c:#e11d48}html[data-el=tho]{--sw-c:#d97706}html[data-el=kim]{--sw-c:#c9a24a}
+html.sw-on::after{content:attr(data-switch-label);position:fixed;inset:0;z-index:2147483646;display:flex;align-items:center;justify-content:center;padding:96px 24px 0;box-sizing:border-box;text-align:center;background:radial-gradient(70% 55% at 50% 45%,color-mix(in srgb,var(--sw-c) 9%,#fbfbfd),#f3f3f6);color:#1a181d;font:600 15px/1.4 Inter,-apple-system,"Segoe UI",system-ui,sans-serif;letter-spacing:-.01em;pointer-events:all;opacity:1;transition:opacity .45s ease}
+html.sw-on::before{content:"";position:fixed;z-index:2147483647;left:50%;top:50%;width:46px;height:46px;margin:-44px 0 0 -23px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 20%,color-mix(in srgb,var(--sw-c) 35%,transparent) 55%,var(--sw-c));-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2.5px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2.5px));animation:sw-spin .9s linear infinite;opacity:1;transition:opacity .3s ease}
+html.sw-in::after{animation:sw-fade .3s ease both}
+html.sw-in::before{animation:sw-fade .3s ease both,sw-spin .9s linear infinite}
+html.sw-out::after,html.sw-out::before{opacity:0}
+@keyframes sw-spin{to{transform:rotate(360deg)}}
+@keyframes sw-fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){html.sw-on::before{animation:none}html.sw-on::after,html.sw-on::before{transition:none}}
+:root{color-scheme:light;--paper:#f2f2f7;--card:#fff;--ink:#1c1c1e;--ink2:#6e6e73;--line:#e5e5ea}
+html,body{background:#f2f2f7;color:#1c1c1e;margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",system-ui,sans-serif}
+html .side{background:rgba(246,246,250,.82)}
 html:not(.ets-ready) .side>*,html:not(.ets-ready) .app-footer{visibility:hidden}
 .boot-skel{padding:28px 4px;display:grid;gap:12px}
-.bs-title,.bs-sub,.tcg-ghost{display:block;background:#161d38;position:relative;overflow:hidden;border-radius:12px}
+.bs-title,.bs-sub,.tcg-ghost{display:block;background:#e5e5ea;position:relative;overflow:hidden;border-radius:14px}
 .bs-title{width:min(340px,60%);height:34px}.bs-sub{width:min(480px,80%);height:14px;margin-bottom:14px}
 .tcg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:12px}
 .tcg-ghost{aspect-ratio:5/6.6}
-.bs-title::after,.bs-sub::after,.tcg-ghost::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.07) 50%,transparent 80%);transform:translateX(-100%);animation:skel-sweep 1.3s ease-in-out infinite;animation-delay:calc(var(--i,0)*45ms)}
+.bs-title::after,.bs-sub::after,.tcg-ghost::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.7) 50%,transparent 80%);transform:translateX(-100%);animation:skel-sweep 1.3s ease-in-out infinite;animation-delay:calc(var(--i,0)*45ms)}
 @keyframes skel-sweep{to{transform:translateX(100%)}}
 </style>
 <link rel="stylesheet" href="legacy-base.css">
@@ -25,30 +45,32 @@ html:not(.ets-ready) .side>*,html:not(.ets-ready) .app-footer{visibility:hidden}
 <script defer src="collections-data.js"></script>
 <script defer src="source-mode.js"></script>
 <script defer src="grammar.js"></script>
+<script defer src="ets-p5-vi.js"></script>
+<script defer src="ets-p6-vi.js"></script>
+<script defer src="translate-core.js"></script>
 <script defer src="legacy-router.js"></script>
 </head>
 <body>
 <div class="shell">
   <aside class="side">
-    <a class="brand" href="#/"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>ETS Reading 2026</a>
+    <a class="brand" href="#/">TOEIC Lab</a>
     <nav class="nav" aria-label="Chính">
       <a href="#/">Tổng quan</a>
-      <h6>Từ vựng</h6>
-      <a href="#/vocab">Danh sách từ</a>
-      <a href="#/schedule">Lịch học từ</a>
-      <a href="#/flash">Thẻ ghi nhớ</a>
-      <a href="#/vquiz">Kiểm tra từ</a>
-      <a href="#/p7">Đồng nghĩa Part 7</a>
-      <h6>Ngữ pháp &amp; mẫu câu</h6>
+      <a href="#/vocab">Từ vựng</a>
+      <a href="#/reading">Bài đọc</a>
+      <a href="#/schedule">Lịch học</a>
+      <a href="#/flash">Ôn tập</a>
+      <a href="#/p7">Đồng nghĩa</a>
       <a href="#/grammar">Ngữ pháp</a>
-      <a href="#/structures">Cấu trúc theo câu</a>
-      <a href="#/phrases">Cụm từ &amp; cấu trúc</a>
+      <a href="#/structures">Cấu trúc</a>
+      <a href="#/phrases">Cụm từ</a>
       <a href="#/patterns">Mẫu câu</a>
-      <h6>Luyện tập</h6>
       <a href="#/practice">Luyện đề</a>
+      <a href="#/listening">Luyện nghe</a>
+      <a href="#/translate">Dịch &amp; viết</a>
     </nav>
   </aside>
-  <div class="main-column"><div id="motivation-root"></div><main id="view"><div class="boot-skel" aria-busy="true" aria-label="Đang tải"><b class="bs-title"></b><b class="bs-sub"></b><div class="tcg-grid is-skeleton"><div class="tcg-ghost" style="--i:0"></div><div class="tcg-ghost" style="--i:1"></div><div class="tcg-ghost" style="--i:2"></div><div class="tcg-ghost" style="--i:3"></div><div class="tcg-ghost" style="--i:4"></div><div class="tcg-ghost" style="--i:5"></div><div class="tcg-ghost" style="--i:6"></div><div class="tcg-ghost" style="--i:7"></div><div class="tcg-ghost" style="--i:8"></div><div class="tcg-ghost" style="--i:9"></div><div class="tcg-ghost" style="--i:10"></div><div class="tcg-ghost" style="--i:11"></div><div class="tcg-ghost" style="--i:12"></div><div class="tcg-ghost" style="--i:13"></div><div class="tcg-ghost" style="--i:14"></div><div class="tcg-ghost" style="--i:15"></div><div class="tcg-ghost" style="--i:16"></div><div class="tcg-ghost" style="--i:17"></div></div></div></main><footer class="app-footer">ETS Reading 2026 <span>Small steps. Lasting knowledge.</span></footer></div>
+  <div class="main-column"><div id="motivation-root"></div><main id="view"><div class="boot-skel" aria-busy="true" aria-label="Đang tải"><b class="bs-title"></b><b class="bs-sub"></b><div class="tcg-grid is-skeleton"><div class="tcg-ghost" style="--i:0"></div><div class="tcg-ghost" style="--i:1"></div><div class="tcg-ghost" style="--i:2"></div><div class="tcg-ghost" style="--i:3"></div><div class="tcg-ghost" style="--i:4"></div><div class="tcg-ghost" style="--i:5"></div><div class="tcg-ghost" style="--i:6"></div><div class="tcg-ghost" style="--i:7"></div><div class="tcg-ghost" style="--i:8"></div><div class="tcg-ghost" style="--i:9"></div><div class="tcg-ghost" style="--i:10"></div><div class="tcg-ghost" style="--i:11"></div></div></div></main><footer class="app-footer"></footer></div>
 </div>
 <script type="module" src="/src/main.jsx"></script>
 </body>

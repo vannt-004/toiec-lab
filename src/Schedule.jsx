@@ -6,7 +6,6 @@ import {
   BookOpen,
   RotateCcw,
   Target,
-  Sparkles,
   ChevronRight,
   Check,
   CheckCircle2,
@@ -186,13 +185,10 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
   return (
     <>
       <div className="heading-with-action">
-        <Title title="Thiết kế hành trình của bạn.">
+        <Title title="Lịch học">
           Một kế hoạch vừa sức. Một nhịp học bền vững. Một mục tiêu trong tầm
           tay.
         </Title>
-        <span className="roadmap-label">
-          <span /> YOUR STUDY ROADMAP
-        </span>
       </div>
       <section className="planner-banner">
         <div className="planner-title">
@@ -200,10 +196,8 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             <CalendarDays size={24} />
           </span>
           <div>
-            <h2>Từ hôm nay đến ngày chinh phục TOEIC</h2>
-            <p>Lên lịch một lần. Mỗi ngày, biết chính xác mình cần làm gì.</p>
+            <h2>Lộ trình đến ngày thi</h2>
           </div>
-          <Sparkles className="planner-sparkle" size={28} />
         </div>
         <div className="planner-fields">
           <label>
@@ -215,7 +209,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             />
           </label>
           <label>
-            Ngày thi / ngày kết thúc
+            Ngày thi
             <input
               type="date"
               value={end}
@@ -223,7 +217,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             />
           </label>
           <div className="test-picker">
-            <label>Phạm vi từ vựng</label>
+            <label>Phạm vi</label>
             <details>
               <summary>
                 {tests.length
@@ -260,10 +254,10 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             </details>
           </div>
           <label>
-            Nhịp học cuối tuần
+            Cuối tuần
             <select value={weekend} onChange={(e) => W(e.target.value)}>
-              <option value="even">Học đều các ngày</option>
-              <option value="light">Giảm tải 50% T7–CN</option>
+              <option value="even">Học đều</option>
+              <option value="light">Giảm 50%</option>
             </select>
           </label>
         </div>
@@ -271,11 +265,11 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
           <span>
             <CheckCircle2 size={15} />{" "}
             {valid
-              ? `${ds.length} ngày · ${pool.length.toLocaleString("vi-VN")} từ · Phân bổ theo nhịp của bạn`
-              : "Chọn khoảng ngày hợp lệ để xem mục tiêu"}
+              ? `${ds.length} ngày · ${pool.length.toLocaleString("vi-VN")} từ `
+              : "Khoảng ngày chưa hợp lệ"}
           </span>
           <button className="primary" onClick={make}>
-            Áp dụng lịch học <ArrowRight size={16} />
+            Áp dụng <ArrowRight size={16} />
           </button>
         </div>
         {err && (
@@ -296,12 +290,11 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             <Clock3 size={20} />
           </span>
           <div>
-            <span>THỜI GIAN CÒN LẠI</span>
+            <span>Còn lại</span>
             <strong>
               {remainingDays}
               <small>ngày</small>
             </strong>
-            <p>Trong lộ trình đang áp dụng</p>
           </div>
         </div>
         <div className="panel">
@@ -309,10 +302,10 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             <BookOpen size={20} />
           </span>
           <div>
-            <span>NHỊP HỌC DỰ KIẾN</span>
+            <span>Mỗi ngày</span>
             <strong>
               {valid ? Math.ceil(pool.length / ds.length) : "—"}
-              <small>từ mới / ngày</small>
+              <small>từ mới</small>
             </strong>
             <p>
               +{" "}
@@ -320,7 +313,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                 words.filter((w) => isDue(w, state)).length /
                   Math.max(1, remainingDays),
               )}{" "}
-              từ ôn / ngày để xử lý tồn đọng
+              ôn
             </p>
           </div>
         </div>
@@ -329,25 +322,20 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             <Flag size={20} />
           </span>
           <div>
-            <span>DỰ KIẾN HOÀN THÀNH</span>
+            <span>Hoàn thành</span>
             <strong className="finish-date">
               {valid ? parseDate(end).toLocaleDateString("vi-VN") : "—"}
             </strong>
-            <p>100% phạm vi đã chọn, nếu theo lịch</p>
           </div>
         </div>
       </section>
       <section className="panel heatmap-panel">
         <div className="heatmap-heading">
           <div>
-            <span className="section-kicker">
-              CONSISTENCY IS YOUR SUPERPOWER
-            </span>
-            <h2>Mỗi ô xanh, một nỗ lực đáng ghi nhận.</h2>
+            <h2>Tiến độ</h2>
             <p>
-              {all.length} ngày trên hành trình ·{" "}
               {completed.toLocaleString("vi-VN")} /{" "}
-              {plannedCount.toLocaleString("vi-VN")} từ đã học theo lịch
+              {plannedCount.toLocaleString("vi-VN")} từ
             </p>
           </div>
           <div className="heatmap-period">
@@ -357,12 +345,9 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
           </div>
         </div>
         <div className="calendar-guide">
-          <span>
-            <CalendarDays size={16} /> Lịch học theo ngày
-          </span>
-          <span>Mỗi cột là một tuần · Mỗi ô là một ngày</span>
+          <span />
           <button className="back" onClick={() => D(today)}>
-            Chọn hôm nay <ArrowUpRight size={14} />
+            Hôm nay <ArrowUpRight size={14} />
           </button>
         </div>
         <div className="heat-scroll expanded-calendar-scroll">
@@ -466,8 +451,8 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
           <div>
             <small>
               {selected === today
-                ? "HÔM NAY · NGÀY ĐANG CHỌN"
-                : "NGÀY ĐANG CHỌN"}
+                ? "Hôm nay"
+                : "Đang chọn"}
             </small>
             <b>{selectedDateLabel}</b>
           </div>
@@ -477,19 +462,16 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                 {countFor(selected)}
                 <em>/{assigned.length}</em>
               </strong>
-              <small>Từ mới đã học</small>
+              <small>Từ mới</small>
             </span>
             <span>
               <strong>{activity.reviews}</strong>
-              <small>Lượt ôn tập</small>
+              <small>Lượt ôn</small>
             </span>
           </div>
         </div>
         <div className="heatmap-bottom">
-          <span>
-            <span className="selected-day-dot" /> Chạm vào một ngày để xem nhiệm
-            vụ
-          </span>
+          <span />
           <div className="legend">
             <span>
               <i className="missed" />
@@ -515,7 +497,6 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
       <section className="daily-deck">
         <div className="daily-heading">
           <div>
-            <span className="section-kicker">LET’S MAKE TODAY COUNT</span>
             <h2>
               {selected === today
                 ? "Kế hoạch hôm nay"
@@ -535,11 +516,11 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
           {[
             [
               "01",
-              "Học từ mới theo lịch",
-              `${assigned.length} từ · ${[...new Set(assigned.flatMap((w) => w.tests))].map((t) => "Test " + t).join(" & ") || "Ngày nghỉ"}`,
+              "Từ mới",
+              `${assigned.length} từ · ${[...new Set(assigned.flatMap((w) => w.tests))].map((t) => "T" + t).join(", ") || "Nghỉ"}`,
               selected < today && remaining.length
-                ? "Học bù ngay"
-                : "Vào học Flashcard ngay",
+                ? "Học bù"
+                : "Học",
               "flash",
               remaining,
               progress,
@@ -547,9 +528,9 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             ],
             [
               "02",
-              "Ôn tập ngắt quãng SRS",
-              `${due.length} từ đến hạn · Củng cố điều đã biết`,
-              "Ôn tập ngay",
+              "Ôn tập",
+              `${due.length} từ đến hạn`,
+              "Ôn",
               "review",
               due.slice(0, 100),
               activity.reviewIds?.length
@@ -564,9 +545,9 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             ],
             [
               "03",
-              "Thử thách Mini-Quiz",
-              `${Math.min(10, assigned.length)} câu · Khoảng 5 phút`,
-              "Làm bài test",
+              "Mini quiz",
+              `${Math.min(10, assigned.length)} câu · ~5′`,
+              "Làm",
               "quiz",
               assigned.slice(0, 10),
               Math.min(
@@ -583,7 +564,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                 <span className="step-icon">
                   <Icon size={21} />
                 </span>
-                <b>STEP {num}</b>
+                <b>{num}</b>
                 {pct >= 100 && <CheckCircle2 size={17} />}
               </div>
               <h3>{name}</h3>
@@ -600,7 +581,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                 onClick={() => start(kind, list)}
               >
                 {!list.length && kind === "flash" && assigned.length
-                  ? "Đã hoàn thành"
+                  ? "Xong"
                   : cta}
                 <ArrowRight size={15} />
               </button>
@@ -610,9 +591,8 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
         <div className="panel assigned-preview">
           <div>
             <h3>
-              Những từ đang chờ bạn khám phá <span>{assigned.length}</span>
+              Từ của ngày <span>{assigned.length}</span>
             </h3>
-            <p>Chạm vào một từ để nghe phát âm và làm quen trước.</p>
           </div>
           <div className="preview-words">
             {assigned.slice(0, 16).map((w) => (
@@ -636,16 +616,8 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             </details>
           )}
           {!assigned.length && (
-            <p>
-              Không có từ mới được phân bổ cho ngày này. Bạn có thể ôn tập hoặc
-              điều chỉnh lộ trình.
-            </p>
+            <p>—</p>
           )}
-          <small>
-            Tiến độ làm bài ghi vào ngày thực học. Số từ ôn ở ngày khác được ước
-            tính từ SRS hiện tại; mục tiêu ôn mỗi ngày là gợi ý, không phải dự
-            báo từ mới phát sinh.
-          </small>
         </div>
       </section>
       <HeatmapTooltip value={hover} />
