@@ -734,7 +734,8 @@
  "T03-56-58": {
   "turns": [
    "Oliver, anh đã kiểm tra bảo dưỡng xong chiếc máy bay nhỏ được đưa đến sáng nay chưa? Chủ máy bay mong là có thể bay vào cuối tuần này.",
-   "Tôi kiểm tra xong từ sáng sớm rồi. Nó cần một bơm phun nhiên liệu mới, nên tôi đã nhờ Camille đặt hàng. Ồ, cô ấy đến kìa. Camille, bơm mới hôm nay có về không? — (Camille:) Tiếc là không. Nhà sản xuất nói sẽ bị chậm trễ, phải đến thứ Hai mới về.",
+   "Tôi kiểm tra xong từ sáng sớm rồi. Nó cần một bơm phun nhiên liệu mới, nên tôi đã nhờ Camille đặt hàng. Ồ, cô ấy đến kìa. Camille, bơm mới hôm nay có về không?",
+   "Tiếc là không. Nhà sản xuất nói sẽ bị chậm trễ, phải đến thứ Hai mới về.",
    "Tôi nên báo cho khách hàng biết. Cô ấy định lái máy bay đến Toronto vào cuối tuần này để dự đám cưới của một người bạn. Cô ấy sẽ phải tìm cách khác để đến đó."
   ],
   "qs": {
@@ -773,7 +774,7 @@
  "T03-59-61": {
   "turns": [
    "Xin chào, quý khách đã gọi đến đường dây chăm sóc khách hàng của Quality Internet Service. Tôi có thể giúp gì cho quý khách?",
-   "Tôi là Mona Shannak, số tài khoản của tôi là… Tôi muốn đóng tài khoản vào ngày ba mươi tháng Sáu.",
+   "Tôi là Mona Shannak, số tài khoản của tôi là PK62H5. Tôi muốn đóng tài khoản vào ngày ba mươi tháng Sáu.",
    "Ồ, chị có gặp vấn đề gì với dịch vụ không ạ?",
    "Thật ra công ty tôi vừa yêu cầu tôi chuyển sang làm việc ở Tây Ban Nha.",
    "Thú vị quá! Vậy tôi sẽ xử lý yêu cầu giúp chị.",

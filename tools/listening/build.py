@@ -1,5 +1,5 @@
 """Merge transcript parse + question-book parse into src/listen/data.json (+ vocab.json: 어휘 boxes with Vietnamese meanings)."""
-import json, os, re
+import json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 S = os.environ.get("LISTENING_WORK") or os.path.join(ROOT, "tools", "listening", ".work")
@@ -100,6 +100,12 @@ for T in tr:
             stats["missingAudio"].append(x["audio"])
         items.append(x)
     out.append({"test": t, "items": items})
+
+# OCR errors checked against the scans (shared with `python3 tools/listening/ocr_fixes.py`)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ocr_fixes
+_applied, _, _problems = ocr_fixes.apply(out)
+stats["ocrFixes"] = len(_applied)
 
 # sanity
 bad = []
