@@ -2,11 +2,11 @@
    Thẻ từ (lưới) · phẳng, pastel, lật tại chỗ
    ===================================================================== */
 .wc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(156px, 1fr)); gap: 12px; margin-top: 6px; }
-.wc { --rk: #e6e8ed; --rk-ink: #8a8f99; perspective: 900px; height: 186px; }
-.wc.lv-seen     { --rk: #edcdb2; --rk-ink: #8c5a33; }
-.wc.lv-learning { --rk: #d2d9e3; --rk-ink: #55606f; }
-.wc.lv-solid    { --rk: #f0d9a2; --rk-ink: #80601a; }
-.wc.lv-master   { --rk: linear-gradient(90deg, #bfe6f2, #d9cdf4, #f4cde0, #f3e2b8); --rk-ink: #6a55a6; }
+.wc { --rk: #cfd3dc; --rk-ink: #6b7280; --rk-bg: #f1f2f5; perspective: 900px; height: 186px; }
+.wc.lv-seen     { --rk: linear-gradient(90deg, #e8a572, #b8692f); --rk-ink: #a4571f; --rk-bg: #fbeadb; --rk-line: #e3b48c; }
+.wc.lv-learning { --rk: linear-gradient(90deg, #aab4c6, #7d8aa1); --rk-ink: #465369; --rk-bg: #e7ebf2; --rk-line: #b9c2d2; }
+.wc.lv-solid    { --rk: linear-gradient(90deg, #f6c445, #e39a00); --rk-ink: #8a5a00; --rk-bg: #fdf0c8; --rk-line: #ecc457; }
+.wc.lv-master   { --rk: linear-gradient(90deg, #22b8d8, #8b5cf6, #ec5fa5, #f5a524); --rk-ink: #6d3fd1; --rk-bg: #efe8fd; --rk-line: #b79cf0; }
 .wc-inner {
   position: relative; height: 100%; border-radius: 18px; cursor: pointer; outline: none;
   transform-style: preserve-3d; transition: transform 0.55s var(--ease);
@@ -17,14 +17,17 @@
   position: absolute; inset: 0; border-radius: 18px; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden;
   background: #fff; border: 1px solid var(--line); display: flex; flex-direction: column; padding: 16px 14px 12px;
 }
-.wc-front::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--rk); }
+.wc-front::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 7px; background: var(--rk); }
+.wc:not(.lv-new) .wc-front { border-color: var(--rk-line, var(--line)); }
+.wc.lv-solid .wc-front, .wc.lv-master .wc-front { box-shadow: 0 4px 14px -6px var(--rk-ink); }
 .wc-inner:hover .wc-front { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
 .wc-inner:active .wc-front { transform: scale(0.985); }
 .wc-top { display: flex; align-items: center; justify-content: space-between; min-height: 16px; }
 .wc-gems { display: inline-flex; gap: 3px; }
-.wc-gems i { width: 7px; height: 7px; border-radius: 2px; transform: rotate(45deg); background: #e6e8ed; }
-.wc-gems i.on { background: var(--rk-ink); opacity: 0.7; }
-.wc-score { font: 700 12px var(--font); color: var(--rk-ink); }
+.wc-gems { gap: 4px; }
+.wc-gems i { width: 9px; height: 9px; border-radius: 2px; transform: rotate(45deg); background: #dde0e6; }
+.wc-gems i.on { background: var(--rk-ink); box-shadow: 0 0 0 1px color-mix(in srgb, var(--rk-ink) 25%, transparent); }
+.wc-score { padding: 1px 8px; border-radius: 99px; background: var(--rk-bg); color: var(--rk-ink); font: 800 12px var(--font); }
 .wc-lock { color: var(--ink3); }
 .wc-topic {
   position: absolute; right: 12px; top: 34px; width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center;
@@ -33,7 +36,7 @@
 .wc-word { margin-top: auto; font: 700 18px/1.2 var(--display); letter-spacing: -0.02em; color: var(--ink); overflow-wrap: anywhere; }
 .wc-pos { align-self: flex-start; margin-top: 5px; padding: 1px 7px; border-radius: 6px; background: var(--fill2); color: var(--ink2); font: 600 11px var(--font); font-style: italic; }
 .wc-vi { margin-top: 6px; color: var(--ink2); font-size: 13px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.wc-bar { margin-top: 10px; height: 4px; border-radius: 9px; background: var(--fill); overflow: hidden; flex: none; }
+.wc-bar { margin-top: 10px; height: 6px; border-radius: 9px; background: var(--fill); overflow: hidden; flex: none; }
 .wc-bar i { display: block; height: 100%; border-radius: inherit; background: var(--rk); }
 .wc.is-locked .wc-face { background: #fafafb; }
 .wc.is-locked .wc-word { color: #767a84; }
@@ -87,3 +90,14 @@ html body .ws-status > span { font: 650 13px var(--font); color: var(--ink2); }
 /* xem & chọn nhiều: chỉ icon */
 html body .edtech .ws .ws-view button { padding: 0; width: 36px; height: 34px; display: grid; place-items: center; }
 html body .edtech .ws .ws-pick-toggle { display: inline-flex; align-items: center; gap: 6px; min-width: 38px; height: 38px; justify-content: center; padding: 0 10px; }
+
+/* ---- Bộ lọc rank: viên ngọc đậm, chip luôn có màu ---- */
+html body .edtech .ws .ws-rar { height: 38px; padding: 0 14px 0 12px; gap: 9px; background: color-mix(in srgb, var(--c) 9%, #fff); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--c) 38%, transparent); color: var(--c); font-weight: 700; font-size: 13px; }
+html body .edtech .ws .ws-rar[data-lv="all"] { --c: #3a4150; }
+html body .ws-gem { width: 14px; height: 14px; border-radius: 3px; box-shadow: 0 0 0 1.5px #fff, 0 0 10px -1px var(--c); }
+html body .ws-rar b { font-size: 13px; font-weight: 800; opacity: 1; color: var(--c); }
+html body .edtech .ws .ws-rar:hover:not(:disabled) { background: color-mix(in srgb, var(--c) 16%, #fff); box-shadow: inset 0 0 0 1.5px var(--c); }
+html body .edtech .ws .ws-rar.on, html body .edtech .ws .ws-rar.on:hover:not(:disabled) { background: var(--c); color: #fff; box-shadow: 0 6px 16px -6px var(--c); }
+html body .edtech .ws .ws-rar.on b { color: #fff; }
+html body .edtech .ws .ws-rar.on .ws-gem { box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9); }
+html body .edtech .ws .ws-rar[data-lv="master"].on { background: linear-gradient(110deg, hsl(188 86% 38%), var(--accent-ink), hsl(329 85% 40%)); }
