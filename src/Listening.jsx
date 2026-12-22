@@ -2,7 +2,7 @@ import React, { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import {
   Headphones, Play, Pause, RotateCcw, RotateCw, Repeat, ChevronLeft, ChevronRight, Check, Eye, Lightbulb,
   PenLine, ListChecks, FileText, Keyboard, CheckCircle2, XCircle, Shuffle, Image as ImageIcon, RefreshCw, Volume2,
-  BookOpen, X, Languages,
+  BookOpen, X, Languages, ChevronDown,
 } from "lucide-react";
 import { Title, say } from "./shared.jsx";
 import { TOPICS, OTHER } from "./topics.js";
@@ -27,10 +27,10 @@ const LEVELS = [
   ["full", "Chép cả câu", 1],
 ];
 const TABS = [
-  ["quiz", "Nghe & trả lời", ListChecks],
-  ["dict", "Chép chính tả", PenLine],
-  ["vocab", "Từ vựng", BookOpen],
-  ["script", "Transcript", FileText],
+  ["quiz", "Nghe & trả lời", ListChecks, "Trả lời"],
+  ["dict", "Chép chính tả", PenLine, "Chính tả"],
+  ["vocab", "Từ vựng", BookOpen, "Từ vựng"],
+  ["script", "Transcript", FileText, "Transcript"],
 ];
 
 let dataPromise = null;
@@ -71,25 +71,26 @@ const richWhy = (s) =>
       <Fragment key={i}>{p}</Fragment>
     ),
   );
-function Explain({ text }) {
+// Thu gọn được: câu trả lời đúng chỉ còn một dòng "Giải thích" để đỡ phải cuộn.
+function Explain({ text, open = true }) {
   if (!text) return null;
   return (
-    <div className="ls-why" lang="vi">
-      <span className="ls-why-h">
-        <Lightbulb size={13} /> Giải thích
-      </span>
+    <details className="ls-why" lang="vi" open={open}>
+      <summary className="ls-why-h">
+        <Lightbulb size={13} /> Giải thích <ChevronDown size={14} className="ls-why-chev" />
+      </summary>
       {text
         .split("\n")
         .filter((l) => l.trim())
         .map((l, i) => (
           <p key={i}>{richWhy(l)}</p>
         ))}
-    </div>
+    </details>
   );
 }
 const Vi = ({ children }) =>
   children ? (
-    <span className="ls-vi" lang="vi">
+    <span className="ls-tr" lang="vi">
       {children}
     </span>
   ) : null;
@@ -404,10 +405,10 @@ function QuizPanel({ item, a, saved, onSave, vi, showVi, setShowVi }) {
               );
             })}
           </div>
-          {done && <Explain text={vi?.qs?.[q.q]?.why} />}
+          {done && <Explain text={vi?.qs?.[q.q]?.why} open={picks[q.q] !== q.answer} />}
         </fieldset>
       ))}
-      <div className="ls-actions">
+      <div className={"ls-actions" + (done ? "" : " pending")}>
         {done ? (
           <>
             <span className={"ls-result " + (ok === qs.length ? "good" : ok ? "mid" : "bad")}>
@@ -973,8 +974,8 @@ function ItemView({ item, prev, next, store, update, tab }) {
   return (
     <div className="ls">
       <div className="ls-top">
-        <a className="ls-back" href={`#/listening?t=${item.test}&p=${item.part}`}>
-          <ChevronLeft size={16} /> Danh sách
+        <a className="ls-back" href={`#/listening?t=${item.test}&p=${item.part}`} aria-label="Về danh sách bài">
+          <ChevronLeft size={16} /> <span>Danh sách</span>
         </a>
         <h1>
           Test {item.test} · {PARTS[item.part][0]} · {label(item)}
@@ -990,7 +991,7 @@ function ItemView({ item, prev, next, store, update, tab }) {
       </div>
       <PlayerBar a={a} rate={rate} setRate={(r) => setSettings({ rate: r })} />
       <div className="ls-tabs" role="tablist">
-        {TABS.map(([k, name, Icon]) => (
+        {TABS.map(([k, name, Icon, short]) => (
           <a
             key={k}
             role="tab"
@@ -999,7 +1000,9 @@ function ItemView({ item, prev, next, store, update, tab }) {
             href={`#/listening?${new URLSearchParams({ id: item.id, tab: k })}`}
             onClick={() => q.get("tab") !== k && a.stop()}
           >
-            <Icon size={15} /> {name}
+            <Icon size={15} />
+            <span className="ls-tab-l">{name}</span>
+            <span className="ls-tab-s">{short}</span>
             {k === "vocab" && vocabOf(item).length > 0 && <small className="ls-tabn">{vocabOf(item).length}</small>}
           </a>
         ))}
@@ -1079,12 +1082,15 @@ function Hub({ data, flat, store, t, p, topic }) {
   };
   const href = (o) => "#/listening?" + new URLSearchParams(Object.entries({ t: test.test, p, topic, ...o }).filter(([, v]) => v)).toString();
   const info = topic && topicInfo(topic);
-  const chips = useRef(null);
+  const chips = useRef(null),
+    tests = useRef(null);
   useEffect(() => {
-    const box = chips.current,
-      on = box?.querySelector(".on");
-    if (box && on && box.scrollWidth > box.clientWidth) box.scrollLeft = on.offsetLeft - box.offsetLeft - (box.clientWidth - on.offsetWidth) / 2;
-  }, [topic, p]);
+    // dải chip / dải đề cuộn ngang trên điện thoại: đưa mục đang chọn vào giữa
+    for (const box of [chips.current, tests.current]) {
+      const on = box?.querySelector(".on");
+      if (box && on && box.scrollWidth > box.clientWidth) box.scrollLeft = on.offsetLeft - box.offsetLeft - (box.clientWidth - on.offsetWidth) / 2;
+    }
+  }, [topic, p, t]);
   return (
     <div className="ls">
       <Title title="Luyện nghe">Luyện nghe & chép chính tả · ETS 2026 · 10 đề</Title>
@@ -1115,7 +1121,7 @@ function Hub({ data, flat, store, t, p, topic }) {
           </a>
         )}
       </div>
-      <div className={"ls-tests" + (topic ? " off" : "")} role="tablist" aria-label="Chọn đề">
+      <div className={"ls-tests" + (topic ? " off" : "")} role="tablist" aria-label="Chọn đề" ref={tests}>
         {data.map((d) => {
           const n = d.items.filter((x) => store.quiz[x.id] || store.dict[x.id]).length;
           const on = !topic && d.test === test.test;
@@ -1130,12 +1136,12 @@ function Hub({ data, flat, store, t, p, topic }) {
       <div className="ls-parts" role="tablist" aria-label="Chọn Part">
         {[1, 2, 3, 4].map((k) => (
           <a key={k} role="tab" aria-selected={k === p} className={k === p ? "on" : ""} href={href({ p: k })}>
-            <b>{PARTS[k][0]}</b> {PARTS[k][1]}
+            <b>{PARTS[k][0]}</b> <span>{PARTS[k][1]}</span>
           </a>
         ))}
         <span className="sp" />
-        <button type="button" onClick={pickRandom} disabled={!items.length}>
-          <Shuffle size={14} /> Bài ngẫu nhiên
+        <button type="button" className="ls-rand" onClick={pickRandom} disabled={!items.length} title="Bài ngẫu nhiên" aria-label="Bài ngẫu nhiên">
+          <Shuffle size={14} /> <span>Bài ngẫu nhiên</span>
         </button>
       </div>
       <div className="ls-topics" role="group" aria-label="Lọc theo chủ đề" ref={chips}>
