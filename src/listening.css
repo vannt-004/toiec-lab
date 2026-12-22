@@ -280,6 +280,7 @@ html body .edtech .ls .ls-cloze input.ls-blank.right { color: var(--ok); backgro
   /* transcript */
   .ls-script { gap: 8px; padding: 12px; border-radius: 14px; font-size: 15px; line-height: 1.6; }
   .ls-turn { gap: 8px; }
+}
 @media (prefers-reduced-motion: reduce) {
   .ls-item, .ls-sent { transition: none; }
 }
