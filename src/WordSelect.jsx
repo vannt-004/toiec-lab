@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useRef, useCallback } from "react";
 import { PARTS } from "./shared.jsx";
 import {
   Search,
@@ -185,9 +185,22 @@ export function Pager({ page, pages, total, size, sizes, onPage, onSize }) {
 
 // Lưới thẻ toàn chiều rộng; mỗi lúc chỉ một thẻ được lật.
 export function Roster({ items, topicByWord, state, inTrash, selecting, picked, onPick, onStar, onStudy, onOpen, onTrash, onRestore }) {
-  const [flip, setFlip] = useState(null);
+  const [flip, setFlip] = useState(null),
+    [busy, setBusy] = useState(false),
+    flipRef = useRef(null),
+    busyRef = useRef(false);
+  flipRef.current = flip;
+  // Đang đọc từ của thẻ vừa lật → chưa cho lật thẻ khác (gập thẻ hiện tại vẫn được).
+  const onFlip = useCallback((id) => {
+    if (id && id !== flipRef.current && busyRef.current) return;
+    setFlip(id);
+  }, []);
+  const onBusy = useCallback((b) => {
+    busyRef.current = b;
+    setBusy(b);
+  }, []);
   return (
-    <div className="wc-grid">
+    <div className={"wc-grid" + (busy ? " is-speaking" : "")} aria-busy={busy}>
       {items.map(({ w, m }) => (
         <RankCard
           key={w.id}
@@ -195,7 +208,8 @@ export function Roster({ items, topicByWord, state, inTrash, selecting, picked, 
           m={m}
           topic={topicByWord.get(w.id)}
           flipped={flip === w.id}
-          onFlip={setFlip}
+          onFlip={onFlip}
+          onBusy={onBusy}
           starred={!!state.stars?.[w.id]}
           inTrash={inTrash}
           onStar={onStar}

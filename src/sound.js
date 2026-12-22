@@ -9,7 +9,7 @@ let last = 0;
 
 // Cài đặt âm thanh chung (màn "Âm thanh & tập trung"); ambient.js dùng chung khoá này.
 const AKEY = "ets-audio";
-const DEF = { uiVol: 0.8, fx: true, amb: false, ambMode: "auto", ambVol: 0.5, duck: true, muteListen: true };
+const DEF = { uiVol: 0.8, fx: true, amb: false, ambMode: "auto", ambVol: 0.5, duck: true, muteListen: true, flipSay: true };
 export const audioSettings = () => {
   try {
     return { ...DEF, ...JSON.parse(localStorage.getItem(AKEY) || "{}") };
@@ -251,6 +251,25 @@ const SOUNDS = {
     tone({ type: "triangle", f: 880, dur: 0.1, vol: 0.09, at: 0.16 });
   },
   success: () => [523, 659, 784, 1047].forEach((f, i) => tone({ type: "sine", f, dur: 0.22, vol: 0.09, at: i * 0.09 })),
+  // Hoàn thành bài (ôn tập, thi, quiz…): marimba đi lên → hợp âm ấm ngân → lấp lánh nhẹ.
+  // Xuất sắc (≥80%): C5–E5–G5–C6 → Cmaj7 ngân 1.8s + ba tiếng chuông cao rơi nhẹ.
+  "complete-great": () => {
+    [523, 659, 784, 1047].forEach((f, i) => pluck(f, 0.09, i * 0.09, 0.35));
+    [262, 330, 392, 494].forEach((f) => soft({ f, dur: 1.8, vol: 0.04, at: 0.36, attack: 0.08 }));
+    [1319, 1568, 2093].forEach((f, i) => bell(f, 0.9, 0.028, 0.52 + i * 0.12));
+  },
+  // Tốt (50–79%): G4–C5–E5–G5 → hợp âm Đô trưởng ngân.
+  complete: () => {
+    [392, 523, 659, 784].forEach((f, i) => pluck(f, 0.085, i * 0.1, 0.32));
+    [262, 330, 392].forEach((f) => soft({ f, dur: 1.3, vol: 0.04, at: 0.38, attack: 0.08 }));
+    bell(1047, 0.8, 0.03, 0.46);
+  },
+  // Động viên (<50%): ba nốt đi lên + kết "amen" IV → I ấm áp, không buồn.
+  "complete-soft": () => {
+    [523, 587, 659].forEach((f, i) => pluck(f, 0.07, i * 0.14, 0.3));
+    [349, 440, 523].forEach((f) => soft({ f, dur: 0.7, vol: 0.032, at: 0.34, attack: 0.07 }));
+    [262, 330, 392].forEach((f) => soft({ f, dur: 1.3, vol: 0.036, at: 0.86, attack: 0.1 }));
+  },
   delete: () => swish({ dur: 0.18, vol: 0.05, from: 2400, to: 500 }),
 };
 
@@ -270,12 +289,19 @@ export function play(name) {
   }
 }
 
+// Hoàn thành một bài: chọn âm theo tỉ lệ đúng (0–1); không có điểm thì coi như hoàn thành tốt.
+export function celebrate(ratio = 0.8) {
+  play(ratio >= 0.8 ? "complete-great" : ratio >= 0.5 ? "complete" : "complete-soft");
+}
+
 // Âm phản hồi chung cho mọi thao tác: chạm nút/liên kết, chọn, chuyển trang.
 let installed = false;
 export function installSounds() {
   if (installed) return;
   installed = true;
   addEventListener("ets-sound", (e) => play(e.detail));
+  // trang cũ (legacy-router.js) báo hoàn thành bài: detail = tỉ lệ đúng
+  addEventListener("ets-complete", (e) => celebrate(+e.detail));
   document.addEventListener(
     "pointerdown",
     (e) => {

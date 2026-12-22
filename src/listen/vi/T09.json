@@ -1,0 +1,1305 @@
+{
+ "T09-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Một người đàn ông đang xếp sách vào kệ.",
+     "B": "Một người đàn ông đang treo vài tờ rơi.",
+     "C": "Một người đàn ông đang nhặt dụng cụ từ dưới sàn lên.",
+     "D": "Một người đàn ông đang cúi người xuống mấy sợi dây điện."
+    },
+    "why": "Tranh: người đàn ông khom lưng, tay với xuống đống dây điện nằm trên sàn. (D) đúng: “bending over some wires” tả đúng tư thế cúi người trên dây điện.\nBẫy: (A) có kệ và chồng sách nhưng sách đang nằm trên ghế, anh ấy không xếp sách; (C) trên sàn là dây điện chứ không phải dụng cụ; (B) không có tờ rơi nào được treo."
+   }
+  }
+ },
+ "T09-02": {
+  "qs": {
+   "2": {
+    "options": {
+     "A": "Một khu dã ngoại được che bằng mái.",
+     "B": "Một thùng đầy hoa.",
+     "C": "Một khu dã ngoại được cây che bóng.",
+     "D": "Một con đường dẫn tới khu dã ngoại."
+    },
+    "why": "Tranh: các bàn dã ngoại đặt dưới một mái che có cột chống, bên cạnh là thùng rác. (A) đúng: “covered by a roof” – khu dã ngoại có mái che.\nBẫy: (B) có thùng (bin) nhưng là thùng rác, không có hoa; (C) bóng mát đến từ mái che, cây ở rất xa phía sau; (D) xung quanh là bãi cỏ, không thấy con đường nào."
+   }
+  }
+ },
+ "T09-03": {
+  "qs": {
+   "3": {
+    "options": {
+     "A": "Cô ấy đang lau bụi mặt quầy.",
+     "B": "Cô ấy đang nạp giấy vào máy photocopy.",
+     "C": "Cô ấy đang phân phát mấy chiếc phong bì.",
+     "D": "Cô ấy đang mở mấy cánh tủ."
+    },
+    "why": "Tranh: người phụ nữ cầm vài phong bì, đưa tay bỏ vào các ô thư trên tường. (C) đúng: “distributing some envelopes” – chia phong bì vào từng ô thư.\nBẫy: (A) có mặt quầy nhưng cô không lau; (B) cầm giấy/phong bì nhưng không có máy photocopy; (D) các tủ phía trên đều đang đóng, cô không mở tủ."
+   }
+  }
+ },
+ "T09-04": {
+  "qs": {
+   "4": {
+    "options": {
+     "A": "Vài người đang xếp hàng chờ gọi món.",
+     "B": "Một bảng thực đơn đã được treo trên tường.",
+     "C": "Một nhân viên phục vụ đang đặt đồ ăn lên khay.",
+     "D": "Một nhân viên phục vụ đang nhận món từ khách hàng."
+    },
+    "why": "Tranh: quán ăn có khách ngồi tại bàn, bảng thực đơn lớn treo trên bức tường phía trên quầy. (B) đúng: “has been hung on a wall” (has been + V3) tả trạng thái bảng đã được treo sẵn.\nBẫy: (A) mọi người đều đang ngồi, không ai xếp hàng; (C), (D) không thấy nhân viên phục vụ nào đang làm việc."
+   }
+  }
+ },
+ "T09-05": {
+  "qs": {
+   "5": {
+    "options": {
+     "A": "Một trong những người đàn ông đang chất rau vào giỏ.",
+     "B": "Một trong những người đàn ông đang bán hàng trước một chiếc lều.",
+     "C": "Một trong những người đàn ông đang chạy xe máy trên phố.",
+     "D": "Một trong những người đàn ông đang bước vào một cửa hàng."
+    },
+    "why": "Tranh: một người đội mũ bảo hiểm chạy xe máy (có giỏ phía sau) trên con phố có chợ; một người khác đi bộ phía xa. (C) đúng: “riding a motorcycle down a street”.\nBẫy: (A) có rau và giỏ nhưng không ai đang chất rau; (B) có lều/ô che nhưng không ai đang bán hàng; (D) người đi bộ đang đi trên đường, không bước vào cửa hàng."
+   }
+  }
+ },
+ "T09-06": {
+  "qs": {
+   "6": {
+    "options": {
+     "A": "Người phụ nữ đang đứng trước một bức tranh.",
+     "B": "Người phụ nữ đang mang một bức tranh qua ô cửa.",
+     "C": "Một trong những bức tranh được trưng bày trong khung tròn.",
+     "D": "Vài bức tranh đang được dựa vào một chiếc ghế dài bằng gỗ."
+    },
+    "why": "Tranh: trong phòng trưng bày, người phụ nữ ngồi trên ghế dài bằng gỗ; trên tường có bức chân dung trong khung hình tròn. (C) đúng: “displayed in a round frame”.\nBẫy: (A) cô ấy đang ngồi, không đứng; (B) cô không mang tranh, ô cửa chỉ là chi tiết phía sau; (D) có ghế gỗ nhưng tranh treo trên tường, không dựa vào ghế."
+   }
+  }
+ },
+ "T09-07": {
+  "qs": {
+   "7": {
+    "question": "Anh có muốn tôi kiểm tra giá món hàng đó không?",
+    "options": {
+     "A": "Một vài cái bát.",
+     "B": "Tôi đã không để ý.",
+     "C": "Vâng, cảm ơn chị."
+    },
+    "why": "Câu đề nghị giúp đỡ (Would you like me to…?) → đáp lại bằng chấp nhận hoặc từ chối; (C) “Yes, thank you” nhận lời đề nghị.\n(A) trả lời số lượng, không liên quan đến lời đề nghị; (B) không khớp, người nghe không được hỏi có để ý hay không."
+   }
+  }
+ },
+ "T09-08": {
+  "qs": {
+   "8": {
+    "question": "Chẳng phải lẽ ra chúng ta đã phải nộp báo cáo chi phí rồi sao?",
+    "options": {
+     "A": "Không, hạn chót là ngày mai.",
+     "B": "Vâng, nó rất đắt.",
+     "C": "Anh đã kiểm tra pin chưa?"
+    },
+    "why": "Câu hỏi phủ định (Shouldn't we…?) – hỏi đã đến hạn nộp chưa; (A) phủ nhận và nêu lý do: hạn chót là ngày mai nên chưa trễ.\nBẫy: (B) “expensive” gần âm với “expense”; (C) không liên quan."
+   }
+  }
+ },
+ "T09-09": {
+  "qs": {
+   "9": {
+    "question": "Làm thế nào để chúng ta giải quyết vấn đề với khách hàng?",
+    "options": {
+     "A": "Vui lòng thay hộp mực.",
+     "B": "Bằng cách thuê một công ty tư vấn.",
+     "C": "Văn phòng của anh ấy ở tầng ba."
+    },
+    "why": "Câu hỏi How (cách thức) → (B) “By hiring a consulting firm” nêu cách giải quyết.\n(A) là một yêu cầu, không phải cách xử lý vấn đề với khách hàng; (C) trả lời nơi chốn (Where), “His” không có người được nhắc trước."
+   }
+  }
+ },
+ "T09-10": {
+  "qs": {
+   "10": {
+    "question": "Nhà hàng đó có thật sự đắt không?",
+    "options": {
+     "A": "Hôm nay tôi có thể đi lấy một ít.",
+     "B": "Có, tốn khá nhiều tiền.",
+     "C": "Được, tôi sẽ đóng cửa."
+    },
+    "why": "Câu hỏi Yes/No về giá → (B) xác nhận “Yes, it was a lot” (tốn nhiều tiền).\n(A) không liên quan; (C) “OK” dùng để đáp một yêu cầu, và “close the door” không liên quan đến giá."
+   }
+  }
+ },
+ "T09-11": {
+  "qs": {
+   "11": {
+    "question": "Khi nào nguyên mẫu máy rửa bát sẽ sẵn sàng?",
+    "options": {
+     "A": "Trên đại lộ Treetown.",
+     "B": "Thứ Ba tới.",
+     "C": "Được, cảm ơn vì đã cập nhật."
+    },
+    "why": "Câu hỏi When → cần thời gian; (B) “Next Tuesday”.\n(A) trả lời nơi chốn (Where); (C) là lời cảm ơn khi nhận tin, không trả lời thời điểm."
+   }
+  }
+ },
+ "T09-12": {
+  "qs": {
+   "12": {
+    "question": "Mình hủy cuộc hẹn đi.",
+    "options": {
+     "A": "Bộ phận gửi và nhận hàng.",
+     "B": "Nha sĩ của tôi có phòng khám ở trung tâm thành phố.",
+     "C": "Được, tôi sẽ làm ngay bây giờ."
+    },
+    "why": "Câu đề nghị (Let's…) → (C) đồng ý và sẽ hủy ngay.\nBẫy: (B) dùng từ cùng chủ đề “appointment” – “dentist” nhưng không đáp lại đề nghị; (A) không liên quan."
+   }
+  }
+ },
+ "T09-13": {
+  "qs": {
+   "13": {
+    "question": "Để sau mình mới kiểm tra mấy tờ biên lai này cũng được.",
+    "options": {
+     "A": "Tốt, vì lúc này tôi đang bận.",
+     "B": "Tôi cũng chưa xem chương trình đó.",
+     "C": "Khoảng 200 đô la."
+    },
+    "why": "Câu trần thuật (để sau kiểm tra cũng được) → (A) tán thành và giải thích: đang bận nên để sau là hợp lý.\n(B) “either” không có gì để đồng tình; (C) trả lời số tiền, gắn với “receipts” nhưng không đáp lại ý kiến."
+   }
+  }
+ },
+ "T09-14": {
+  "qs": {
+   "14": {
+    "question": "Tôi có thể tìm địa chỉ giao hàng ở đâu?",
+    "options": {
+     "A": "Anh ấy không phiền đâu.",
+     "B": "Nó có trên danh thiếp của tôi.",
+     "C": "Không, tôi ổn."
+    },
+    "why": "Câu hỏi Where → (B) chỉ nơi có địa chỉ: trên danh thiếp.\n(A) nhắc “He” không rõ là ai; (C) trả lời No cho câu hỏi Wh-."
+   }
+  }
+ },
+ "T09-15": {
+  "qs": {
+   "15": {
+    "question": "Trạm xe buýt nào gần tòa chung cư nhất?",
+    "options": {
+     "A": "Không, tôi không có đồng xu nào.",
+     "B": "Trạm trên đường số Tám.",
+     "C": "Thêm một túi đựng đồ tạp hóa."
+    },
+    "why": "Câu hỏi Which → chọn một trạm cụ thể; (B) “The one on Eighth Street” (one = bus stop).\nBẫy: (A) trả lời No cho câu Wh-, “coins” cùng chủ đề đi xe buýt; (C) không liên quan."
+   }
+  }
+ },
+ "T09-16": {
+  "qs": {
+   "16": {
+    "question": "Ai là nghệ sĩ biểu diễn chính tại lễ hội âm nhạc cuối tuần sau?",
+    "options": {
+     "A": "Ca sĩ nổi tiếng Bradley Patel.",
+     "B": "Vài chỗ ngồi gần sân khấu.",
+     "C": "Góc đường Main và đại lộ First."
+    },
+    "why": "Câu hỏi Who → cần người; (A) nêu tên ca sĩ Bradley Patel.\nBẫy: (B) “seats near the stage” cùng chủ đề âm nhạc; (C) trả lời nơi chốn (Where)."
+   }
+  }
+ },
+ "T09-17": {
+  "qs": {
+   "17": {
+    "question": "Khi nào chúng ta họp lại?",
+    "options": {
+     "A": "Ngày mai sau bữa trưa.",
+     "B": "Nó kéo dài khoảng hai tiếng.",
+     "C": "Tôi thích dùng nhà cung cấp địa phương hơn."
+    },
+    "why": "Câu hỏi When → (A) “Tomorrow after lunch” nêu thời điểm.\nBẫy: (B) nói về thời lượng (How long) và ở thì quá khứ; (C) không liên quan."
+   }
+  }
+ },
+ "T09-18": {
+  "qs": {
+   "18": {
+    "question": "Dự án đó đã được duyệt rồi, phải không?",
+    "options": {
+     "A": "Bữa tối lúc tám giờ.",
+     "B": "Chúng tôi đang chờ bản dự toán chi phí cuối cùng.",
+     "C": "Gần đây có một cửa hàng."
+    },
+    "why": "Câu hỏi đuôi (…, right?) hỏi dự án đã duyệt chưa → (B) trả lời gián tiếp: vẫn đang chờ dự toán cuối cùng, tức là chưa được duyệt.\n(A), (C) không liên quan."
+   }
+  }
+ },
+ "T09-19": {
+  "qs": {
+   "19": {
+    "question": "Anh đã để mấy cuốn tài liệu quảng cáo ở sảnh chưa?",
+    "options": {
+     "A": "Trung tâm hội nghị ở đại lộ Walnut.",
+     "B": "Anh có đặt chỗ trước không?",
+     "C": "Rồi, tôi để chúng ở quầy lễ tân."
+    },
+    "why": "Câu hỏi Yes/No → (C) “Yes, I left them at the front desk” (front desk nằm ở sảnh).\nBẫy: (A) nêu địa điểm, liên tưởng đến “lobby”; (B) liên tưởng sảnh khách sạn – đặt phòng."
+   }
+  }
+ },
+ "T09-20": {
+  "qs": {
+   "20": {
+    "question": "Bao lâu nữa chúng ta có thể thay đồ nội thất ở phòng chờ?",
+    "options": {
+     "A": "Chúng ta sẽ làm việc đó vào cuối mùa hè.",
+     "B": "Đồng ý – bức tranh đó trông đẹp trong căn phòng này!",
+     "C": "Hãy để toàn bộ hồ sơ cũ lên tầng trên."
+    },
+    "why": "Câu hỏi How soon (bao lâu nữa / khi nào) → (A) “at the end of the summer” nêu thời điểm.\nBẫy: (B) lặp từ “room” và cùng chủ đề trang trí; (C) không trả lời thời gian."
+   }
+  }
+ },
+ "T09-21": {
+  "qs": {
+   "21": {
+    "question": "Ai là diễn giả chính vào thứ Sáu?",
+    "options": {
+     "A": "Chìa khóa ở trên bàn tôi.",
+     "B": "Vâng, cô ấy đã có bài phát biểu hay.",
+     "C": "Đây là lịch trình."
+    },
+    "why": "Câu hỏi Who → (C) trả lời gián tiếp: đưa lịch trình để người hỏi tự xem tên diễn giả.\nBẫy: (A) “keys” phát âm gần “keynote”; (B) trả lời Yes cho câu Wh-, “speech” liên tưởng “speaker”."
+   }
+  }
+ },
+ "T09-22": {
+  "qs": {
+   "22": {
+    "question": "Khi nào chúng ta nên đặt mua giỏ quà?",
+    "options": {
+     "A": "Không, lần này chỉ mình tôi thôi.",
+     "B": "Từ cửa hàng hoa cuối phố.",
+     "C": "Để cuộc họp tới rồi bàn chuyện đó."
+    },
+    "why": "Câu hỏi When → (C) trả lời gián tiếp: chưa quyết định, sẽ bàn ở cuộc họp tới.\nBẫy: (A) trả lời No cho câu Wh-; (B) trả lời nơi mua (Where), “florist” cùng chủ đề quà tặng."
+   }
+  }
+ },
+ "T09-23": {
+  "qs": {
+   "23": {
+    "question": "Tại sao chương trình hội thảo bị thay đổi?",
+    "options": {
+     "A": "Thử khởi động lại máy tính xem.",
+     "B": "Vì có thêm một diễn giả.",
+     "C": "Ý hay đấy."
+    },
+    "why": "Câu hỏi Why → (B) “Because an additional speaker was added” nêu lý do.\n(A) là lời khuyên cho sự cố máy tính; (C) đáp lại một đề xuất, không nêu lý do."
+   }
+  }
+ },
+ "T09-24": {
+  "qs": {
+   "24": {
+    "question": "Anh đi xe buýt hay taxi đến văn phòng khách hàng?",
+    "options": {
+     "A": "Để đi mua chút cà phê.",
+     "B": "Hôm nay tôi tự lái xe đến.",
+     "C": "Chúng không đắt lắm."
+    },
+    "why": "Câu hỏi lựa chọn (bus or taxi) → (B) chọn phương án thứ ba: đi xe riêng của mình.\nBẫy: (A) trả lời mục đích (Why); (C) “expensive” liên tưởng giá taxi nhưng không trả lời."
+   }
+  }
+ },
+ "T09-25": {
+  "qs": {
+   "25": {
+    "question": "Anh giúp tôi sắp xếp mấy chiếc ghế này cho buổi dã ngoại được không?",
+    "options": {
+     "A": "Cô ấy đã chuyển đến Singapore năm ngoái.",
+     "B": "Cửa hàng nội thất trên phố Maple.",
+     "C": "Tôi sắp phải đi lấy bánh kem."
+    },
+    "why": "Câu yêu cầu giúp đỡ (Could you…?) → (C) từ chối gián tiếp: sắp phải đi lấy bánh nên không giúp được.\nBẫy: (B) “furniture” cùng chủ đề với “chairs”; (A) không liên quan."
+   }
+  }
+ },
+ "T09-26": {
+  "qs": {
+   "26": {
+    "question": "Ai sẽ được chọn để làm nguyên mẫu?",
+    "options": {
+     "A": "Không, nó không quá nặng.",
+     "B": "Nhóm của Jacob đã làm việc khá tốt.",
+     "C": "Tôi có sẵn một ít rồi."
+    },
+    "why": "Câu hỏi Who → (B) trả lời gián tiếp: nhóm của Jacob làm tốt nên có khả năng được chọn.\n(A) trả lời No cho câu Wh-; (C) không liên quan."
+   }
+  }
+ },
+ "T09-27": {
+  "qs": {
+   "27": {
+    "question": "Cô Lambert phụ trách bảng lương.",
+    "options": {
+     "A": "Ở tầng hai.",
+     "B": "Đúng, cô ấy đã làm việc đó nhiều năm rồi.",
+     "C": "Không, việc đó chắc không quá khó."
+    },
+    "why": "Câu trần thuật → (B) xác nhận và bổ sung thông tin: cô ấy đã lo bảng lương nhiều năm.\n(A) trả lời nơi chốn; (C) “No” mâu thuẫn và nói về độ khó, không khớp."
+   }
+  }
+ },
+ "T09-28": {
+  "qs": {
+   "28": {
+    "question": "Chẳng lẽ chúng ta không thể kéo dài chiến dịch quảng cáo sao?",
+    "options": {
+     "A": "Chúng ta đã vượt ngân sách rồi.",
+     "B": "Vâng, đó là một máy in mới.",
+     "C": "Một khoản thưởng hưu trí."
+    },
+    "why": "Câu hỏi phủ định (Can't we…?) → (A) trả lời gián tiếp: đã vượt ngân sách nên không thể kéo dài.\nBẫy: (B) “printer” liên tưởng in ấn quảng cáo; (C) không liên quan."
+   }
+  }
+ },
+ "T09-29": {
+  "qs": {
+   "29": {
+    "question": "Làm ơn đóng cửa lại để bài thuyết trình có thể bắt đầu.",
+    "options": {
+     "A": "Chìa khóa xe ở trên bàn tôi.",
+     "B": "Tủ hồ sơ của chúng ta đầy rồi.",
+     "C": "Chúng ta đang đợi thêm vài người nữa."
+    },
+    "why": "Câu yêu cầu (Please…) → (C) từ chối gián tiếp: vẫn còn người chưa đến nên chưa nên đóng cửa.\nBẫy: (A) “keys” liên tưởng đến cửa; (B) không liên quan."
+   }
+  }
+ },
+ "T09-30": {
+  "qs": {
+   "30": {
+    "question": "Hàng của chúng ta bị hư hỏng trong lúc giao thường xuyên đến mức nào?",
+    "options": {
+     "A": "Chúng ta cần tìm đối tác vận chuyển mới.",
+     "B": "Nhiều khách hàng đang chờ để được bảo dưỡng xe.",
+     "C": "Không, chúng ta không cần ăn."
+    },
+    "why": "Câu hỏi How often → (A) trả lời gián tiếp: hư hỏng nhiều đến mức cần đổi đơn vị vận chuyển.\nBẫy: (B) “cars serviced” liên tưởng xe giao hàng; (C) trả lời No cho câu Wh-."
+   }
+  }
+ },
+ "T09-31": {
+  "qs": {
+   "31": {
+    "question": "Họ sẽ mang một cây đàn piano vào quán cà phê, phải không?",
+    "options": {
+     "A": "Không đủ chỗ đâu.",
+     "B": "Đồ ăn rất tuyệt.",
+     "C": "Rẽ trái ở chỗ đèn giao thông."
+    },
+    "why": "Câu hỏi đuôi (…, aren't they?) → (A) phủ nhận gián tiếp: quán không đủ chỗ cho cây đàn.\nBẫy: (B) cùng chủ đề quán cà phê; (C) chỉ đường, không liên quan."
+   }
+  }
+ },
+ "T09-32-34": {
+  "turns": [
+   "Xin chào. Tôi gọi vì tuần sau tôi sẽ ở lại thành phố để làm việc, và tôi muốn mua một gói thành viên phòng gym tạm thời.",
+   "Tất nhiên rồi! Vé ngày tiêu chuẩn của chúng tôi là hai mươi đô la. Chúng tôi cũng cho thuê dụng cụ thể thao như thảm tập và vợt tennis nếu anh có nhu cầu.",
+   "Hiện giờ tôi chỉ mua vé thôi, cảm ơn chị.",
+   "Tuyệt. Trước tiên, tôi cần tạo hồ sơ cho anh trên hệ thống. Anh cho tôi xin tên và địa chỉ email được không?"
+  ],
+  "qs": {
+   "32": {
+    "question": "Mục đích cuộc gọi của người nam là gì?",
+    "options": {
+     "A": "Để thắc mắc về một khoản phí trên hóa đơn",
+     "B": "Để hỏi về một vị trí tuyển dụng",
+     "C": "Để mua gói thành viên",
+     "D": "Để hủy một đặt chỗ"
+    },
+    "why": "Ngay câu đầu người nam nói “I'd like to purchase a temporary gym membership” (muốn mua gói thành viên phòng gym tạm thời) → chọn (C)."
+   },
+   "33": {
+    "question": "Theo người nữ, doanh nghiệp còn cung cấp dịch vụ bổ sung nào?",
+    "options": {
+     "A": "Cho thuê dụng cụ",
+     "B": "Dịch vụ spa",
+     "C": "Buổi tập luyện cá nhân",
+     "D": "Tư vấn dinh dưỡng"
+    },
+    "why": "Người nữ nói “We also offer rentals on athletic equipment” (cho thuê dụng cụ thể thao như thảm tập, vợt tennis) → (A) Equipment rentals."
+   },
+   "34": {
+    "question": "Người nữ yêu cầu người nam cung cấp gì?",
+    "options": {
+     "A": "Vài thư giới thiệu",
+     "B": "Thông tin liên lạc",
+     "C": "Bản sao biên lai",
+     "D": "Một mã giảm giá"
+    },
+    "why": "Người nữ hỏi “Can I have your name and e-mail address?” → tên và email được diễn đạt lại thành “contact information”, chọn (B)."
+   }
+  }
+ },
+ "T09-35-37": {
+  "turns": [
+   "Chào mừng anh đến với Nhà máy kem Reynold's. Tôi rất vui vì anh sẽ gia nhập đội đảm bảo chất lượng của chúng tôi.",
+   "Cảm ơn chị! Tôi rất háo hức được làm việc cùng mọi người trong nhóm.",
+   "Tuyệt! Tôi thấy trong sơ yếu lý lịch rằng trước đây anh làm kiểm soát chất lượng ở một nhà máy tương tự.",
+   "Đúng vậy. Ở đó tôi đã học được rất nhiều về các quy định trong sản xuất thực phẩm.",
+   "Vậy thì anh hẳn đã quen với việc kiểm tra mà chúng tôi làm. Chúng tôi kiểm tra vào đầu mỗi ca để bảo đảm toàn bộ thiết bị đã được làm sạch và khử trùng."
+  ],
+  "qs": {
+   "35": {
+    "question": "Người nam nhiều khả năng là ai?",
+    "options": {
+     "A": "Một khách hàng doanh nghiệp",
+     "B": "Một thành viên hội đồng quản trị",
+     "C": "Một nhà đầu tư tiềm năng",
+     "D": "Một nhân viên mới"
+    },
+    "why": "Người nữ chào đón: “I'm so glad that you'll be joining our quality assurance team” (anh sẽ gia nhập đội đảm bảo chất lượng) → người nam là nhân viên mới, chọn (D)."
+   },
+   "36": {
+    "question": "Người nam nói anh ấy đã học được gì từ một nhà máy khác?",
+    "options": {
+     "A": "Lịch trình dây chuyền lắp ráp",
+     "B": "Chiến lược lập ngân sách",
+     "C": "Các quy định sản xuất",
+     "D": "Những cân nhắc về nguồn cung ứng"
+    },
+    "why": "Người nam nói “I learned a lot about food manufacturing regulations there” (học được nhiều về quy định sản xuất thực phẩm) → (C)."
+   },
+   "37": {
+    "question": "Việc gì được thực hiện vào đầu mỗi ca?",
+    "options": {
+     "A": "Rà soát cơ sở dữ liệu",
+     "B": "Kiểm tra độ sạch sẽ",
+     "C": "Điểm danh",
+     "D": "Kiểm tra đồng phục"
+    },
+    "why": "Người nữ: “We test at the beginning of each shift to make sure all the equipment has been cleaned and sanitized” (kiểm tra thiết bị đã được làm sạch, khử trùng) → “a cleanliness test”, chọn (B)."
+   }
+  }
+ },
+ "T09-38-40": {
+  "turns": [
+   "So-Jin, chị có rảnh một phút không? Tôi có một nhiệm vụ cho chị.",
+   "Được chứ. Việc gì vậy?",
+   "Phòng nhân sự lo ngại rằng nhân viên không đọc bản tin nội bộ hằng tuần. Họ hỏi liệu một trong các nhà thiết kế đồ họa của chúng ta có thể thiết kế lại bản tin cho hấp dẫn hơn không.",
+   "Được thôi. Tôi sẽ bắt tay vào làm sau khi xong việc cập nhật trang web.",
+   "Tôi sẽ nhờ Hiroki lo việc đó để chị rảnh tay làm bản tin."
+  ],
+  "qs": {
+   "38": {
+    "question": "Theo người nam, phòng nhân sự lo ngại về điều gì?",
+    "options": {
+     "A": "Sự thiếu quan tâm đến một bản tin",
+     "B": "Việc nhân viên tuân thủ một chính sách",
+     "C": "Tình trạng thiếu ứng viên đủ điều kiện",
+     "D": "Tài liệu đào tạo chưa đầy đủ"
+    },
+    "why": "Người nam nói phòng nhân sự lo “employees aren't reading their weekly staff newsletter” (nhân viên không đọc bản tin) → “Lack of interest in a newsletter”, chọn (A)."
+   },
+   "39": {
+    "question": "Người nữ nhiều khả năng làm việc ở bộ phận nào?",
+    "options": {
+     "A": "Kinh doanh",
+     "B": "Vận chuyển",
+     "C": "Pháp lý",
+     "D": "Thiết kế đồ họa"
+    },
+    "why": "Phòng nhân sự muốn “one of our graphic designers” thiết kế lại bản tin, và người nam giao việc đó cho người nữ → cô ấy là nhà thiết kế đồ họa, chọn (D)."
+   },
+   "40": {
+    "question": "Người nam nói anh ấy sẽ làm gì?",
+    "options": {
+     "A": "Giao lại một nhiệm vụ cho người khác",
+     "B": "Đăng một bản tin thời sự",
+     "C": "Dời hạn chót của một dự án",
+     "D": "Sửa một đường link trên trang web"
+    },
+    "why": "Người nam: “I'll ask Hiroki to take care of that” (nhờ Hiroki lo việc cập nhật trang web thay người nữ) → chuyển việc cho người khác = “Reassign a task”, chọn (A).\nBẫy: (D) có nhắc Web site nhưng không nói đến việc sửa link."
+   }
+  }
+ },
+ "T09-41-43": {
+  "turns": [
+   "Chị nghe tin bà Hamdy sắp nghỉ hưu chưa? Sẽ có một vị trí trống cho quản lý bộ phận các khoản phải trả. Tôi nghĩ chị rất hợp với công việc đó, Amanda.",
+   "Tôi đồng ý. Ai trong phòng kế toán có thắc mắc gì cũng đều tìm đến chị.",
+   "Cảm ơn hai anh. Điều duy nhất tôi lo là tôi chưa từng quản lý một nhóm nào trước đây.",
+   "Không thành vấn đề đâu. Công ty có chương trình đào tạo chuyên sâu cho các quản lý mới. Chị sẽ học cách tạo động lực cho nhân viên, cách xử lý ngân sách – đủ thứ như vậy.",
+   "Cảm ơn các anh đã động viên. Tôi sẽ nói chuyện với bà Hamdy để tìm hiểu thêm về công việc của bà ấy."
+  ],
+  "qs": {
+   "41": {
+    "question": "Những người nói chủ yếu đang thảo luận về điều gì?",
+    "options": {
+     "A": "Một chuyến công tác sắp tới",
+     "B": "Một hội thảo sắp diễn ra",
+     "C": "Một cơ hội việc làm",
+     "D": "Sự tiến bộ của một nhân viên mới"
+    },
+    "why": "Người nam 1 báo “There's going to be an opening for an accounts payable manager” và khuyên Amanda ứng tuyển → cả bài nói về một vị trí trống, chọn (C)."
+   },
+   "42": {
+    "question": "Người nữ lo lắng về điều gì?",
+    "options": {
+     "A": "Khó khăn khi nói trước đám đông",
+     "B": "Lỡ một cuộc hẹn",
+     "C": "Thiếu kinh nghiệm",
+     "D": "Một đánh giá hiệu suất không tốt"
+    },
+    "why": "Người nữ nói “I've never managed a team before” (chưa từng quản lý nhóm) → “A lack of experience”, chọn (C)."
+   },
+   "43": {
+    "question": "Người nữ nói cô ấy sẽ làm gì?",
+    "options": {
+     "A": "Cập nhật sơ yếu lý lịch",
+     "B": "Nói chuyện với một đồng nghiệp",
+     "C": "Xem xét một khoản ngân sách",
+     "D": "Đăng ký một chương trình đào tạo"
+    },
+    "why": "Người nữ: “I'll talk to Ms. Hamdy to learn more” (sẽ nói chuyện với bà Hamdy – người sắp nghỉ hưu, tức đồng nghiệp) → (B).\nBẫy: (D) chương trình đào tạo chỉ được người nam nhắc đến, cô không nói sẽ đăng ký."
+   }
+  }
+ },
+ "T09-44-46": {
+  "turns": [
+   "Chào Rodrigo. Anh có muốn đi ăn trưa cùng tôi và cả nhóm không? Chúng tôi định đến Café Milano. Mọi người đều đã làm việc vất vả để hoàn thành chiến dịch quảng cáo này cho khách hàng.",
+   "Được chứ! Tôi có thể lái xe nếu chị muốn.",
+   "Quán cà phê ở ngay cuối phố thôi.",
+   "Ồ, chắc họ đã mở thêm chi nhánh thứ hai. Tôi chỉ biết quán ở bên kia thành phố.",
+   "Đúng vậy, quán này mới mở. Anh có muốn xem thực đơn không? Tôi có một bản trong văn phòng."
+  ],
+  "qs": {
+   "44": {
+    "question": "Những người nói đã và đang làm việc gì?",
+    "options": {
+     "A": "Một chiến dịch quảng cáo",
+     "B": "Một bản cập nhật phần mềm",
+     "C": "Việc cải tạo văn phòng",
+     "D": "Một khóa đào tạo"
+    },
+    "why": "Người nữ nói “We've all been working hard to finish this advertising campaign for our client” → (A)."
+   },
+   "45": {
+    "question": "Tại sao người nữ nói “Quán cà phê ở ngay cuối phố thôi”?",
+    "options": {
+     "A": "Để khen một quyết định lên kế hoạch",
+     "B": "Để chỉ đường",
+     "C": "Để từ chối một lời đề nghị",
+     "D": "Để bày tỏ lo ngại về chỗ đỗ xe"
+    },
+    "why": "Người nam vừa đề nghị “I can drive if you'd like”; người nữ đáp quán ở ngay cuối phố, ý là đi bộ được, không cần lái xe → từ chối khéo lời đề nghị, chọn (C).\nBẫy: (B) câu này có nêu vị trí nhưng mục đích không phải chỉ đường."
+   },
+   "46": {
+    "question": "Người nữ đề nghị cho người nam xem gì?",
+    "options": {
+     "A": "Một lịch trình",
+     "B": "Một bức ảnh",
+     "C": "Một bản đồ",
+     "D": "Một thực đơn"
+    },
+    "why": "Người nữ hỏi “Would you like to see the menu? I have a copy in my office.” → (D)."
+   }
+  }
+ },
+ "T09-47-49": {
+  "turns": [
+   "Cảm ơn chị đã đồng ý trả lời phỏng vấn cho tạp chí Textiles Quarterly về quy trình tái chế của công ty chị. Độc giả của chúng tôi sẽ rất tò mò đấy.",
+   "Nói một cách đơn giản, chúng tôi xé vụn vải bỏ đi, biến nó thành một hỗn hợp lỏng gọi là bột nhão, rồi sấy khô và ép thành những tấm vải mới. Loại vải đó sau đó có thể được dùng để làm ra sản phẩm mới. Mục tiêu của chúng tôi là giảm lượng rác thải không cần thiết.",
+   "Nghe có vẻ là một cách tuyệt vời để tận dụng nguyên liệu thừa.",
+   "Đáng tiếc là hiện nay cơ sở của chúng tôi chỉ xử lý được rác thải từ vải cotton. Nhưng trong vài năm tới, chúng tôi sẽ có thể tái chế thêm nhiều loại vải tại đây. Tôi hy vọng rằng cuối cùng việc này có thể trở nên phổ biến như việc tái chế nhôm hiện nay."
+  ],
+  "qs": {
+   "47": {
+    "question": "Người nam nhiều khả năng là ai?",
+    "options": {
+     "A": "Một nhân viên bán hàng",
+     "B": "Một nhà báo",
+     "C": "Một thực tập sinh của công ty",
+     "D": "Một thanh tra an toàn"
+    },
+    "why": "Người nam cảm ơn người nữ đã nhận lời “to be interviewed for Textiles Quarterly” và nhắc “Our readers” → anh ấy phỏng vấn cho tạp chí, tức là nhà báo, chọn (B)."
+   },
+   "48": {
+    "question": "Người nữ nói mục tiêu của công ty cô là gì?",
+    "options": {
+     "A": "Giảm lượng nguyên liệu bị lãng phí",
+     "B": "Mở thêm cơ sở",
+     "C": "Nâng cao tinh thần nhân viên",
+     "D": "Giành được hợp đồng quốc tế"
+    },
+    "why": "Người nữ nói “Reducing unnecessary waste is our goal” → “reducing waste” = “decrease material waste”, chọn (A)."
+   },
+   "49": {
+    "question": "Người nữ hy vọng điều gì sẽ xảy ra?",
+    "options": {
+     "A": "Sẽ có nguồn tài trợ.",
+     "B": "Một dòng thời trang sẽ được ưa chuộng.",
+     "C": "Một quy trình sẽ được áp dụng rộng rãi.",
+     "D": "Phí xuất khẩu sẽ được giảm."
+    },
+    "why": "Người nữ: “It's my hope that it could eventually become as common as recycling aluminum” (hy vọng việc tái chế vải sẽ phổ biến như tái chế nhôm) → “widely adopted”, chọn (C)."
+   }
+  }
+ },
+ "T09-50-52": {
+  "turns": [
+   "Chà, tôi nghĩ chúng ta đã tìm được đúng người cho công việc này. Sergey rất tự tin khi nói chuyện với phóng viên, và anh ấy hiểu rõ ngành du lịch. Anh ấy sẽ là một người phát ngôn tuyệt vời cho hãng hàng không của chúng ta.",
+   "Tôi thích những đoạn clip truyền thông anh ấy gửi cho chúng ta. Anh ấy nói rõ ràng và tự nhiên. Tuy nhiên, anh ấy cũng làm thêm công việc tư vấn để có thêm thu nhập. Liệu anh ấy có sẵn sàng bất cứ khi nào chúng ta cần không?",
+   "Chị nêu một điểm hay đấy. Chúng ta nên gọi điện hỏi anh ấy về chuyện đó.",
+   "À, ngày mai chúng ta đã lên lịch phỏng vấn vòng cuối với anh ấy rồi. Hãy đợi đến lúc đó."
+  ],
+  "qs": {
+   "50": {
+    "question": "Những người nói nhiều khả năng đang tuyển người cho bộ phận nào?",
+    "options": {
+     "A": "Phát triển sản phẩm",
+     "B": "Hỗ trợ kỹ thuật",
+     "C": "Quan hệ công chúng",
+     "D": "Thiết kế đồ họa"
+    },
+    "why": "Người nam nói Sergey tự tin “when speaking with reporters” và sẽ là “a great spokesperson for our airline” (người phát ngôn) → công việc thuộc bộ phận quan hệ công chúng, chọn (C)."
+   },
+   "51": {
+    "question": "Tại sao người nữ còn băn khoăn về một ứng viên?",
+    "options": {
+     "A": "Anh ấy sống quá xa trụ sở chính.",
+     "B": "Anh ấy có thể không có nhiều thời gian sẵn sàng.",
+     "C": "Anh ấy không thể cung cấp người tham chiếu.",
+     "D": "Anh ấy không có kinh nghiệm liên quan."
+    },
+    "why": "Người nữ lo vì anh ấy còn làm tư vấn: “Will he be available whenever we need him?” (liệu có sẵn sàng bất cứ lúc nào cần không) → “limited availability”, chọn (B)."
+   },
+   "52": {
+    "question": "Người nữ đề xuất làm gì?",
+    "options": {
+     "A": "Lên lịch một buổi họp báo",
+     "B": "Hủy một buổi đào tạo",
+     "C": "Đặt bàn ăn trưa",
+     "D": "Hoãn một cuộc gọi điện thoại"
+    },
+    "why": "Người nam muốn “call him about that”, người nữ đáp “Let's wait until then” (đợi đến buổi phỏng vấn ngày mai) → tạm hoãn cuộc gọi, chọn (D)."
+   }
+  }
+ },
+ "T09-53-55": {
+  "turns": [
+   "Chào buổi sáng, ông Murray. Tôi đến đây để giúp ông bắt đầu lên kế hoạch khai trương phòng trưng bày nghệ thuật mới nhất của ông.",
+   "Tuyệt! Như cô biết, đây sẽ là chi nhánh thứ ba của chúng tôi. Vì vậy tôi nghĩ lần này tôi muốn thử một cách làm khác.",
+   "Tôi hiểu. Tôi có rất nhiều phương án để ông cân nhắc.",
+   "Rất vui khi nghe vậy.",
+   "Để tôi lấy thực đơn tiệc và cuốn mẫu hoa từ xe tải nhỏ của tôi. Xe đỗ ngay bên ngoài."
+  ],
+  "qs": {
+   "53": {
+    "question": "Cuộc hội thoại chủ yếu nói về điều gì?",
+    "options": {
+     "A": "Một buổi họp mặt ngày lễ",
+     "B": "Một lễ hội cộng đồng",
+     "C": "Lễ khai trương phòng trưng bày nghệ thuật",
+     "D": "Một buổi trình diễn thiết kế thời trang"
+    },
+    "why": "Người nữ nói ngay từ đầu: “help you start planning the opening of your newest art gallery” → (C)."
+   },
+   "54": {
+    "question": "Tại sao người nữ nói “Tôi có rất nhiều phương án để ông cân nhắc”?",
+    "options": {
+     "A": "Để khuyên lập ngân sách cẩn thận",
+     "B": "Để trấn an",
+     "C": "Để khen công việc nhóm của cô đã làm",
+     "D": "Để chất vấn một quyết định"
+    },
+    "why": "Ông Murray muốn “try a different kind of approach this time”; người nữ đáp có nhiều phương án để chọn, tức là ông yên tâm vì cô đáp ứng được mong muốn đổi mới → (B). Ông ấy đáp “Glad to hear it” cũng cho thấy đã được trấn an."
+   },
+   "55": {
+    "question": "Người nữ sẽ làm gì tiếp theo?",
+    "options": {
+     "A": "Liên lạc với một đồng nghiệp",
+     "B": "Lái xe đến ngân hàng",
+     "C": "Lấy đồ từ một chiếc xe",
+     "D": "Đưa người nam đến địa điểm tổ chức sự kiện"
+    },
+    "why": "Người nữ: “Let me grab the catering menu and the book of flower selections from my van” → “grab … from my van” = “Retrieve items from a vehicle”, chọn (C)."
+   }
+  }
+ },
+ "T09-56-58": {
+  "turns": [
+   "Cảm ơn chị đã tham gia podcast của tôi, Bianca. Tôi rất thích cuốn sách nấu ăn độc đáo của chị – lấy các món ăn truyền thống từ khắp thế giới và thêm vào những nguyên liệu khác lạ, tạo cho chúng một nét hiện đại. Nguồn cảm hứng của chị là gì vậy?",
+   "À, sau khi tốt nghiệp đại học, tôi tìm cách kết hợp kiến thức lịch sử mà tôi đã học ở đó với nấu ăn. Vì vậy tôi quyết định theo học trường dạy nấu ăn.",
+   "Tôi cũng để ý thấy chị cung cấp công thức bằng nhiều ngôn ngữ khác nhau. Đó là một điểm tinh tế mà nhiều độc giả sẽ trân trọng. Việc này có dựa trên nơi khởi nguồn của món ăn không?"
+  ],
+  "qs": {
+   "56": {
+    "question": "Các công thức trong sách nấu ăn của người nữ có gì độc đáo?",
+    "options": {
+     "A": "Chúng được lấy cảm hứng từ bạn bè đại học của người nữ.",
+     "B": "Chúng dành cho các bữa tiệc lễ lớn.",
+     "C": "Chúng được sưu tầm từ những nơi người nữ đã đi du lịch.",
+     "D": "Chúng thêm nguyên liệu khác lạ vào các món truyền thống."
+    },
+    "why": "Người nam mô tả cuốn sách “takes traditional dishes from around the world and adds unusual ingredients” → (D)."
+   },
+   "57": {
+    "question": "Người nữ nhiều khả năng đã học ngành gì ở đại học?",
+    "options": {
+     "A": "Kế toán",
+     "B": "Sinh học",
+     "C": "Lịch sử",
+     "D": "Khoa học máy tính"
+    },
+    "why": "Người nữ nói muốn kết hợp “my knowledge of history that I learned there” (kiến thức lịch sử học ở đại học) với nấu ăn → (C)."
+   },
+   "58": {
+    "question": "Theo người nam, một số độc giả sẽ trân trọng điều gì ở các công thức?",
+    "options": {
+     "A": "Chúng được viết bằng nhiều ngôn ngữ.",
+     "B": "Chúng hướng dẫn cách đong đo nguyên liệu.",
+     "C": "Chúng liệt kê các cách nấu thay thế.",
+     "D": "Chúng có ảnh màu."
+    },
+    "why": "Người nam: “you provide the recipes in a variety of other languages. That's a nice touch that many readers will appreciate” → “a variety of languages” = “multiple languages”, chọn (A)."
+   }
+  }
+ },
+ "T09-59-61": {
+  "turns": [
+   "Chào Ji-Soo và Alberto. Các anh có định tham dự hội nghị dược phẩm tháng sau không? Tôi nghĩ đó sẽ là cơ hội tuyệt vời để chúng ta học hỏi và mở rộng quan hệ với các chuyên gia khác trong ngành.",
+   "Có, chúng tôi sẽ đi. Thật ra, Alberto và tôi sẽ chủ trì một buổi thảo luận bàn tròn về chăm sóc sức khỏe bền vững.",
+   "Tuyệt quá. Khi nào vậy?",
+   "Tôi không nhớ giờ. Alberto, anh có lịch trình không?",
+   "Có, tôi vừa tải ứng dụng của hội nghị về. Chắc là có ghi trên đó. Để xem nào. Có vẻ là vào thứ Năm lúc bốn giờ.",
+   "Tuyệt! Tôi sẽ tải ứng dụng ngay bây giờ và đăng ký."
+  ],
+  "qs": {
+   "59": {
+    "question": "Những người nói làm việc trong ngành nào?",
+    "options": {
+     "A": "Dược phẩm",
+     "B": "Công nghệ",
+     "C": "Xây dựng",
+     "D": "Nông nghiệp"
+    },
+    "why": "Người nữ hỏi về “the pharmaceutical conference” và gọi đó là cơ hội gặp gỡ “other industry professionals” → họ làm trong ngành dược, chọn (A)."
+   },
+   "60": {
+    "question": "Hai người nam sẽ làm gì?",
+    "options": {
+     "A": "Lên kế hoạch cho quy trình tuyển dụng",
+     "B": "Chủ trì một buổi thảo luận",
+     "C": "Dẫn một chuyến tham quan",
+     "D": "Kiểm tra một dự án cải tạo"
+    },
+    "why": "Người nam 1: “Alberto and I will be leading a roundtable discussion on sustainable health care” → (B)."
+   },
+   "61": {
+    "question": "Người nữ nhiều khả năng sẽ làm gì tiếp theo?",
+    "options": {
+     "A": "Viết một bài đánh giá",
+     "B": "Tải một ứng dụng di động",
+     "C": "Hỏi ý kiến quản lý",
+     "D": "In vài tài liệu"
+    },
+    "why": "Câu cuối của người nữ: “I'll download the app now and sign up” → (B)."
+   }
+  }
+ },
+ "T09-62-64": {
+  "turns": [
+   "Công viên nước của chúng ta sắp mở cửa trở lại cho mùa hè, và chúng ta đang tìm cách tăng lượng khách đến công viên. Đây là vấn đề kéo dài lâu nay rồi.",
+   "Tôi đồng ý. Chủ yếu là các ngày trong tuần có ít khách. Nên tôi đã lên một kế hoạch với các ưu đãi đặc biệt cho những ngày đó. Chị thấy thế nào?",
+   "Hay đấy. Tôi thích phần đỗ xe miễn phí. Thật ra, tôi nghĩ chúng ta nên áp dụng nó cho một ngày khác nữa. Hay là mình thay vé chơi game miễn phí bằng thêm một ngày đỗ xe miễn phí?",
+   "Được. Nhưng trước tiên tôi sẽ nói chuyện với nhân viên bảo trì để bảo đảm việc sửa chữa bãi đỗ xe phụ được hoàn tất trước khi khách bắt đầu đến."
+  ],
+  "qs": {
+   "62": {
+    "question": "Người nữ nêu vấn đề gì?",
+    "options": {
+     "A": "Lượng khách thấp",
+     "B": "Chi phí bảo trì cao",
+     "C": "Ít nhân viên được đào tạo",
+     "D": "Dịch vụ khách hàng kém"
+    },
+    "why": "Người nữ nói họ đang tìm cách “increase park attendance. This has been an ongoing problem.” → vấn đề là lượng khách thấp, chọn (A)."
+   },
+   "63": {
+    "question": "Hãy nhìn hình. Người nữ muốn thay đổi ưu đãi đặc biệt của ngày nào?",
+    "options": {
+     "A": "Thứ Hai",
+     "B": "Thứ Ba",
+     "C": "Thứ Tư",
+     "D": "Thứ Năm"
+    },
+    "why": "Người nữ đề nghị “replace the free arcade tickets with another day of free parking”. Trong bảng, ưu đãi “Free arcade tickets” thuộc Thursday → (D).\nBẫy: (A) Thứ Hai là ngày đã có “Free parking”, không phải ngày cần đổi."
+   },
+   "64": {
+    "question": "Người nam nói anh ấy muốn xác nhận điều gì?",
+    "options": {
+     "A": "Một số áp phích đã được phát.",
+     "B": "Một lịch trình đã được in.",
+     "C": "Một số công việc sửa chữa đã hoàn tất.",
+     "D": "Một bản đồ công viên đã được cập nhật."
+    },
+    "why": "Người nam: “make sure the repairs to the overflow parking area are done” (bảo đảm việc sửa bãi đỗ xe phụ đã xong) → (C)."
+   }
+  }
+ },
+ "T09-65-67": {
+  "turns": [
+   "Tôi không tìm thấy chiếc áo này cỡ của tôi. Anh còn cỡ nhỏ không?",
+   "Triển lãm tranh vẽ của Narumi Azuma rất được yêu thích. Cửa hàng quà tặng đã bán hết nhiều mặt hàng rồi. Chị có muốn tôi xem chiếc áo trưng bày có phải cỡ nhỏ không?",
+   "Vâng. Hình in đó là một trong những hình tôi thích nhất.",
+   "Chị gặp may rồi. Nó là cỡ nhỏ. Tôi sẽ tính tiền cho chị. Chị có phải là thành viên của bảo tàng không?",
+   "Không, tôi không phải.",
+   "Chị có thể cân nhắc trở thành thành viên. Thành viên được giảm giá mười phần trăm tại cửa hàng quà tặng."
+  ],
+  "qs": {
+   "65": {
+    "question": "Cửa hàng quà tặng nhiều khả năng nằm ở đâu?",
+    "options": {
+     "A": "Ở sân bay",
+     "B": "Ở sân vận động",
+     "C": "Ở bảo tàng",
+     "D": "Ở phòng hòa nhạc"
+    },
+    "why": "Người nam nhắc “The exhibit of Narumi Azuma's drawings” và hỏi “Are you a museum member?” → cửa hàng nằm trong bảo tàng, chọn (C)."
+   },
+   "66": {
+    "question": "Hãy nhìn hình. Người nữ sẽ trả bao nhiêu tiền cho món hàng?",
+    "options": {
+     "A": "$35",
+     "B": "$18",
+     "C": "$25",
+     "D": "$12"
+    },
+    "why": "Người nữ mua chiếc áo thun (shirt); trong hình, áo thun có giá $35. Cô ấy không phải thành viên (“No, I'm not”) nên không được giảm 10% → trả đúng $35, chọn (A).\nBẫy: (B) $18 là túi vải, (C) $25 là mũ, (D) $12 là bình nước."
+   },
+   "67": {
+    "question": "Người nam đề xuất làm gì?",
+    "options": {
+     "A": "Truy cập một trang web",
+     "B": "Đăng ký một lớp học",
+     "C": "In vé",
+     "D": "Trở thành thành viên"
+    },
+    "why": "Người nam: “You might consider becoming one” (one = museum member), thành viên được giảm 10% → (D)."
+   }
+  }
+ },
+ "T09-68-70": {
+  "turns": [
+   "Xin chào. Tôi muốn lắp một hàng rào mới cho khu đất của mình.",
+   "Chị gọi đúng chỗ rồi. Chị đang tìm loại hàng rào nào?",
+   "Một loại chắc chắn để rào quanh khu vườn, ngăn thú vật ăn rau.",
+   "Được. Hàng rào lưới có thể sẽ phù hợp với chị. Thật ra, hiện giờ chúng tôi đang có chương trình khuyến mãi hàng rào. Nếu chị trả trước một nửa chi phí, chị sẽ được giảm hai mươi phần trăm.",
+   "Nghe hay quá. Anh có thể báo giá ước tính cho tôi không?",
+   "Phải đo đạc xong tôi mới báo giá được. Tôi có thể đến đo vào thứ Bảy, nếu chị rảnh."
+  ],
+  "qs": {
+   "68": {
+    "question": "Hãy nhìn hình. Người nữ muốn lắp hàng rào ở đâu?",
+    "options": {
+     "A": "Ở vị trí 1",
+     "B": "Ở vị trí 2",
+     "C": "Ở vị trí 3",
+     "D": "Ở vị trí 4"
+    },
+    "why": "Người nữ muốn rào “around the garden to keep animals from eating the vegetables”. Trên sơ đồ, khu vườn (Garden) đánh số 2 → (B).\nBẫy: 1 là lối xe vào, 3 là ao, 4 là cạnh ngôi nhà."
+   },
+   "69": {
+    "question": "Người nữ có thể được giảm giá bằng cách nào?",
+    "options": {
+     "A": "Đăng bài đánh giá trên mạng xã hội",
+     "B": "Trả trước một nửa chi phí",
+     "C": "Tham gia chương trình khách hàng thân thiết",
+     "D": "Giới thiệu một người bạn"
+    },
+    "why": "Người nam: “If you pay half the cost in advance, you'll get twenty percent off” → (B)."
+   },
+   "70": {
+    "question": "Tại sao người nam sẽ đến khu đất vào thứ Bảy?",
+    "options": {
+     "A": "Để lấy chữ ký",
+     "B": "Để giao vật liệu",
+     "C": "Để chụp ảnh",
+     "D": "Để đo đạc"
+    },
+    "why": "Người nam chưa thể báo giá “until I take measurements. I can do that on Saturday” → (D)."
+   }
+  }
+ },
+ "T09-71-73": {
+  "turns": [
+   "Chào mừng quý khách lên tàu của Sunshine Cruises. Trong chuyến tham quan hôm nay, quý khách sẽ có cơ hội ngắm nhìn một số tòa nhà nổi tiếng nhất của thành phố ngay từ sông Camille. Lộ trình dọc sông của chúng ta mang lại tầm nhìn tuyệt đẹp ra các công trình kiến trúc. Ngoài ra, trên tàu còn có một nhiếp ảnh gia chuyên nghiệp sẵn sàng chụp ảnh cho quý khách với một khoản phí nhỏ. Được rồi, đã đến lúc chúng ta khởi hành. Xin quý khách vui lòng ngồi vào chỗ để chuẩn bị xuất phát."
+  ],
+  "qs": {
+   "71": {
+    "question": "Chuyến tham quan tập trung vào điều gì?",
+    "options": {
+     "A": "Các khối đá tự nhiên",
+     "B": "Các loài động vật hoang dã",
+     "C": "Những cây cầu",
+     "D": "Các tòa nhà"
+    },
+    "why": "Người nói: “you'll have the opportunity to see several of the city's most famous buildings” và nhắc “a great view of the architecture” → (D)."
+   },
+   "72": {
+    "question": "Người nói cho biết trên tàu có dịch vụ gì?",
+    "options": {
+     "A": "Hàng hóa cá nhân hóa",
+     "B": "Chụp ảnh chuyên nghiệp",
+     "C": "Bữa ăn nấu theo yêu cầu",
+     "D": "Hướng dẫn bằng âm thanh thu sẵn"
+    },
+    "why": "Người nói: “we also have a professional photographer on board the boat who is available to take your picture” → (B)."
+   },
+   "73": {
+    "question": "Người nghe nhiều khả năng sẽ làm gì tiếp theo?",
+    "options": {
+     "A": "Về chỗ ngồi",
+     "B": "Xuất trình vé",
+     "C": "Đeo thẻ tên",
+     "D": "Cất đồ đạc"
+    },
+    "why": "Câu cuối: “Please take your seats for departure” → “take your seats” = “Go to their seats”, chọn (A)."
+   }
+  }
+ },
+ "T09-74-76": {
+  "turns": [
+   "Xin quý khách của George's Grocery chú ý. Chúng tôi vui mừng thông báo ra mắt chương trình tích điểm thưởng dành cho khách mua sắm và mong quý khách cùng tham gia! Chương trình mới này mang đến cho tất cả hội viên những đặc quyền riêng như phiếu giảm giá cá nhân hóa và các ưu đãi đặc biệt. Việc đăng ký rất dễ dàng và có thể thực hiện ngay tại quầy thu ngân khi quý khách thanh toán. Quý khách chỉ cần xuất trình bằng lái xe hoặc giấy tờ tùy thân khác là sẽ được cấp thẻ hội viên. Ngoài ra, xin đừng quên rằng ngày mai cửa hàng sẽ đóng cửa nhân dịp ngày lễ quốc gia."
+  ],
+  "qs": {
+   "74": {
+    "question": "Theo người nói, doanh nghiệp đang ra mắt điều gì?",
+    "options": {
+     "A": "Một chương trình tích điểm thưởng",
+     "B": "Một chương trình tái chế",
+     "C": "Một logo mới",
+     "D": "Một dịch vụ giao hàng"
+    },
+    "why": "Người nói: “We are pleased to share the launch of our shopper's rewards program” → (A)."
+   },
+   "75": {
+    "question": "Người nghe nên chuẩn bị xuất trình gì?",
+    "options": {
+     "A": "Phiếu giảm giá",
+     "B": "Biên lai",
+     "C": "Giấy tờ tùy thân",
+     "D": "Đơn đăng ký đã ký tên"
+    },
+    "why": "Người nói: “Just present your driver's license or other identification” → (C).\nBẫy: (A) “coupons” là quyền lợi của hội viên, không phải thứ cần xuất trình."
+   },
+   "76": {
+    "question": "Tại sao ngày mai doanh nghiệp đóng cửa?",
+    "options": {
+     "A": "Để sửa sàn nhà",
+     "B": "Vì ngày lễ quốc gia",
+     "C": "Để diễn tập đào tạo",
+     "D": "Để lắp đặt thiết bị"
+    },
+    "why": "Câu cuối: “we will be closed tomorrow in honor of the national holiday” → (B)."
+   }
+  }
+ },
+ "T09-77-79": {
+  "turns": [
+   "Tin vừa nhận được trên Kênh Tin tức số Sáu: đường cao tốc 59 đang bị ùn tắc, dự kiến chậm khoảng mười lăm phút theo hướng đi sân vận động. Có vẻ như một cái cây đã đổ xuống làn đường ngoài cùng phía đông. Nhiều cư dân sẽ nhận ra cái cây này – nó đã xuất hiện trong nhiều ấn phẩm viết về khu vực. Mời quý vị theo dõi cuộc phỏng vấn của tôi với Jingdao Wei, một nhiếp ảnh gia địa phương đã chụp được một số hình ảnh mang tính biểu tượng nhất về cái cây này. Anh Wei, cảm ơn anh đã trò chuyện với tôi."
+  ],
+  "qs": {
+   "77": {
+    "question": "Người nói đang đưa tin về điều gì?",
+    "options": {
+     "A": "Một cửa hàng khai trương",
+     "B": "Chuyến thăm của một người nổi tiếng",
+     "C": "Tình trạng chậm trễ giao thông",
+     "D": "Một giải đấu thể thao"
+    },
+    "why": "Ngay đầu bản tin: “there is a traffic delay on Highway 59” → (C).\nBẫy: (D) “sports stadium” chỉ là hướng đường bị tắc."
+   },
+   "78": {
+    "question": "Điều gì đang gây ra sự cố?",
+    "options": {
+     "A": "Một cái cây bị đổ",
+     "B": "Một thiết bị bị hỏng",
+     "C": "Một thủ tục cấp phép",
+     "D": "Một bãi đỗ xe bị đóng cửa"
+    },
+    "why": "Người nói: “a tree has fallen into the easternmost lane of the road” → (A)."
+   },
+   "79": {
+    "question": "Anh Wei là ai?",
+    "options": {
+     "A": "Một người làm cảnh quan",
+     "B": "Một nhiếp ảnh gia",
+     "C": "Một vận động viên",
+     "D": "Một công nhân bảo trì đường"
+    },
+    "why": "Người nói giới thiệu “Jingdao Wei, an area photographer” → (B)."
+   }
+  }
+ },
+ "T09-80-82": {
+  "turns": [
+   "Junko, tôi vừa đọc email của chị về ứng dụng chia sẻ ảnh mà công ty mạng xã hội của chúng ta sẽ ra mắt vào ngày mai. Chị biết đấy, cái email về việc cập nhật câu chữ trong bộ quy tắc cộng đồng của ứng dụng. Chúng ta đã dành rất nhiều thời gian rà soát tài liệu quy tắc đó, và thật ra tôi vừa định đăng nó lên. Vì cả hai chúng ta đều sẽ dự cuộc họp toàn thể nhân viên lúc một giờ, hãy ở lại sau khi họp xong để trao đổi nhanh về các dự án sắp tới."
+  ],
+  "qs": {
+   "80": {
+    "question": "Người nói làm việc ở đâu?",
+    "options": {
+     "A": "Ở một tiệm in",
+     "B": "Ở một công ty mạng xã hội",
+     "C": "Ở một cửa hàng điện tử",
+     "D": "Ở một trung tâm cộng đồng"
+    },
+    "why": "Người nói nhắc đến “the photo-sharing app that our social media company's launching tomorrow” → (B).\nBẫy: (D) “community” chỉ xuất hiện trong “community guidelines”."
+   },
+   "81": {
+    "question": "Người nói ngụ ý gì khi nói “tôi vừa định đăng nó lên”?",
+    "options": {
+     "A": "Anh ấy đã hiểu sai tiến độ của một công việc.",
+     "B": "Cần có hỗ trợ kỹ thuật.",
+     "C": "Đã quá muộn để thay đổi.",
+     "D": "Cần có câu trả lời ngay lập tức."
+    },
+    "why": "Junko gửi email đề nghị sửa câu chữ trong bộ quy tắc, nhưng người nói cho biết đã rà soát rất kỹ và sắp đăng rồi (ứng dụng ra mắt ngày mai) → ý là giờ sửa thì quá muộn, chọn (C)."
+   },
+   "82": {
+    "question": "Người nói cho biết điều gì sẽ diễn ra lúc một giờ?",
+    "options": {
+     "A": "Một khách hàng sẽ đến thăm.",
+     "B": "Một buổi phỏng vấn sẽ diễn ra.",
+     "C": "Một lô hàng sẽ đến.",
+     "D": "Một cuộc họp nhân viên sẽ được tổ chức."
+    },
+    "why": "Người nói: “we'll both be at the all-staff meeting at one o'clock” → (D)."
+   }
+  }
+ },
+ "T09-83-85": {
+  "turns": [
+   "Một lần nữa, cảm ơn các bạn đã nhận dự án này. Các bạn sẽ biên soạn một cuốn cẩm nang toàn diện mô tả tất cả các quy trình vận hành tiêu chuẩn dành cho tổ bay và nhân viên sân bay của chúng ta. Mục tiêu là có một tài liệu gốc để từ đó chúng ta có thể trích ra các phần khác nhau khi cần. Trên màn hình, các bạn sẽ thấy danh sách người phụ trách soạn thảo từng chương. Mỗi chương sẽ do hai tác giả cùng viết."
+  ],
+  "qs": {
+   "83": {
+    "question": "Trọng tâm của dự án là gì?",
+    "options": {
+     "A": "Phân tích kết quả khảo sát",
+     "B": "Ghi chép thành văn bản các quy trình vận hành",
+     "C": "Cắt giảm chi phí công nghệ",
+     "D": "Tuyển dụng nhân viên đủ năng lực"
+    },
+    "why": "Người nói: “a comprehensive handbook that describes all the standard operating procedures” → viết cẩm nang mô tả quy trình = “Documenting operating procedures”, chọn (B)."
+   },
+   "84": {
+    "question": "Người nói nhiều khả năng làm việc trong ngành nào?",
+    "options": {
+     "A": "Hàng không",
+     "B": "Quản lý lâm nghiệp",
+     "C": "Bất động sản",
+     "D": "Chăm sóc sức khỏe"
+    },
+    "why": "Cẩm nang dành cho “our flight crew and airport staff” (tổ bay và nhân viên sân bay) → ngành hàng không, chọn (A)."
+   },
+   "85": {
+    "question": "Người nghe sẽ thấy gì trên màn hình?",
+    "options": {
+     "A": "Các chính sách tại nơi làm việc",
+     "B": "Các đề xuất ngân sách",
+     "C": "Định nghĩa thuật ngữ kỹ thuật",
+     "D": "Phân công công việc"
+    },
+    "why": "Người nói: “On your screens, you'll see a list of who will be responsible for drafting each chapter” → danh sách ai phụ trách chương nào = “Work assignments”, chọn (D)."
+   }
+  }
+ },
+ "T09-86-88": {
+  "turns": [
+   "Còn một việc cuối cùng trước khi chúng ta kết thúc cuộc họp trưởng nhóm. Tuần sau, một số nhà giáo dục từ nhiều quốc gia sẽ đến thăm công ty chúng ta. Tôi sẽ có một bài thuyết trình ngắn giới thiệu tất cả các sản phẩm phần mềm giáo dục mà chúng ta làm ra. Sau đó, tôi muốn một vài người trong các bạn trình diễn phần mềm mà nhóm mình đã phát triển. Tôi sẽ sớm chuẩn bị xong chương trình cuối cùng và sẽ gặp những ai sẽ trình bày hôm đó để bàn chi tiết. Chúng tôi đã muốn đi ăn trưa cùng các vị khách sau đó ở nhà hàng bên cạnh, nhưng nhà hàng đang đóng cửa để sửa sang. May mắn là có một nhà hàng mới vừa mở gần đây."
+  ],
+  "qs": {
+   "86": {
+    "question": "Công ty của người nói phát triển sản phẩm gì?",
+    "options": {
+     "A": "Công thức nấu ăn",
+     "B": "Thiết bị y tế",
+     "C": "Phần mềm giáo dục",
+     "D": "Trang web"
+    },
+    "why": "Người nói: “introduce all of the educational software products we make” → (C)."
+   },
+   "87": {
+    "question": "Tại sao người nói sẽ gặp một số người nghe?",
+    "options": {
+     "A": "Để chốt kế hoạch chuyển địa điểm",
+     "B": "Để xem xét các chứng chỉ chuyên môn",
+     "C": "Để xác nhận hạn chót dự án",
+     "D": "Để chuẩn bị cho các buổi trình diễn sản phẩm"
+    },
+    "why": "Người nói muốn một số người “give demonstrations of the software” và sẽ “meet with those of you who will be presenting that day to go over the details” → gặp để chuẩn bị phần trình diễn, chọn (D)."
+   },
+   "88": {
+    "question": "Tại sao người nói nói “có một nhà hàng mới vừa mở gần đây”?",
+    "options": {
+     "A": "Để phàn nàn về tiếng ồn",
+     "B": "Để gợi ý một phương án thay thế",
+     "C": "Để nêu bật một thành tích",
+     "D": "Để làm rõ một hiểu lầm"
+    },
+    "why": "Nhà hàng bên cạnh định đến ăn trưa với khách “is closed for renovations”, nên câu này ý là có thể đưa khách đến nhà hàng mới thay thế → (B)."
+   }
+  }
+ },
+ "T09-89-91": {
+  "turns": [
+   "Bạn đã sẵn sàng bắt đầu sự nghiệp mới trong ngành công nghệ chưa? Tại Job Lift Enterprises, chúng tôi cung cấp chương trình đào tạo thực hành giúp bạn học các kỹ năng và lấy các chứng chỉ mà người làm công nghệ cần có. Khác với những chương trình đào tạo nghề khác, các khóa học của chúng tôi hoàn toàn miễn học phí. Vì vậy, học viên ra trường không mang nợ và sẵn sàng theo đuổi sự nghiệp. Các trường của chúng tôi có mặt ở những vị trí thuận tiện khắp vùng Grand Lakes. Hãy truy cập trang web của chúng tôi ngay hôm nay để tìm cơ sở gần bạn nhất!"
+  ],
+  "qs": {
+   "89": {
+    "question": "Loại dịch vụ nào đang được quảng cáo?",
+    "options": {
+     "A": "Đào tạo nghề nghiệp",
+     "B": "Lập kế hoạch tài chính",
+     "C": "Dịch thuật ngôn ngữ",
+     "D": "Kiểm định nhà ở"
+    },
+    "why": "Người nói: “we provide hands-on training to help you learn the skills… that tech professionals need” để “launch a new career” → (A)."
+   },
+   "90": {
+    "question": "Theo người nói, doanh nghiệp này có điểm gì đặc biệt?",
+    "options": {
+     "A": "Nhân viên làm việc từ xa.",
+     "B": "Dịch vụ của họ miễn phí.",
+     "C": "Dịch vụ của họ được bảo đảm.",
+     "D": "Họ hoạt động trên toàn thế giới."
+    },
+    "why": "Người nói: “Unlike other job-training programs, our courses are tuition-free” → “tuition-free” = “free of charge”, chọn (B).\nBẫy: (D) trường chỉ có ở vùng Grand Lakes, không phải toàn cầu."
+   },
+   "91": {
+    "question": "Tại sao người nghe nên truy cập trang web?",
+    "options": {
+     "A": "Để tải tài liệu giới thiệu",
+     "B": "Để hoàn thành một khảo sát",
+     "C": "Để tìm cơ sở ở gần",
+     "D": "Để đặt lịch hẹn"
+    },
+    "why": "Câu cuối: “Visit our Web site today to find the location closest to you!” → (C)."
+   }
+  }
+ },
+ "T09-92-94": {
+  "turns": [
+   "Tôi xin cảm ơn tất cả các bạn đã tham dự cuộc họp nhân viên của Cửa hàng bách hóa Omnicon. Như các bạn còn nhớ, sáu tháng trước chúng ta đã ký thỏa thuận với hãng đồ thể thao Euphora để bán độc quyền hàng của họ tại các cửa hàng bách hóa của chúng ta. Kỳ vọng là việc bán thương hiệu này sẽ thu hút khách hàng mới đến cửa hàng. Số liệu cho thấy lượng khách ghé thăm các cửa hàng có bán quần áo Euphora đã tăng hai mươi phần trăm so với năm ngoái. Tuy nhiên, các bạn hãy lưu ý rằng tổng doanh thu bán hàng vẫn đang được tính toán."
+  ],
+  "qs": {
+   "92": {
+    "question": "Người nghe là ai?",
+    "options": {
+     "A": "Các cổ đông",
+     "B": "Khách hàng",
+     "C": "Nhân viên",
+     "D": "Các nhà báo"
+    },
+    "why": "Người nói cảm ơn mọi người “for attending Omnicon Department Store's staff meeting” → người nghe là nhân viên, chọn (C)."
+   },
+   "93": {
+    "question": "Theo người nói, điều gì đã xảy ra sáu tháng trước?",
+    "options": {
+     "A": "Văn phòng công ty được chuyển đi.",
+     "B": "Một chiến dịch quảng cáo được khởi động.",
+     "C": "Một quan hệ hợp tác kinh doanh được thiết lập.",
+     "D": "Một giám đốc điều hành mới được tuyển."
+    },
+    "why": "Người nói: “six months ago we made a deal with Euphora sports clothing” (ký thỏa thuận bán độc quyền) → “a business partnership was formed”, chọn (C)."
+   },
+   "94": {
+    "question": "Tại sao người nói nói “tổng doanh thu bán hàng vẫn đang được tính toán”?",
+    "options": {
+     "A": "Để bày tỏ sự thất vọng",
+     "B": "Để cảnh báo đừng vội kết luận",
+     "C": "Để biện minh cho việc lỡ một hạn chót quan trọng",
+     "D": "Để đề xuất điều chỉnh ngân sách"
+    },
+    "why": "Vừa nêu số liệu tích cực (lượng khách tăng 20%), người nói thêm “Keep in mind, however…” doanh thu chưa tính xong → nhắc mọi người chưa nên kết luận thỏa thuận đã thành công, chọn (B)."
+   }
+  }
+ },
+ "T09-95-97": {
+  "turns": [
+   "Cảm ơn quý vị đã mời tôi đại diện cho cơ quan quản lý bãi đỗ xe tại cuộc họp hội đồng thành phố tháng này. Như quý vị đã biết, việc đỗ xe tại các nhà để xe của thành phố sẽ không còn miễn phí vào thứ Bảy nữa. Văn phòng của tôi đã cập nhật bảng giá đỗ xe và dán bản sao tại tất cả các nhà để xe của thành phố. Nếu quý vị nhìn lên màn hình, quý vị sẽ thấy mức giá mới đã có hiệu lực từ tuần này. Chúng tôi dự định dùng một phần doanh thu tăng thêm để chi trả cho các máy thanh toán tự động mới tại các nhà để xe. Tôi sẽ trình bày báo cáo doanh thu tại cuộc họp tháng sau."
+  ],
+  "qs": {
+   "95": {
+    "question": "Người nói nhiều khả năng là ai?",
+    "options": {
+     "A": "Một phóng viên",
+     "B": "Một nhân viên trông giữ xe",
+     "C": "Một kỹ sư",
+     "D": "Một viên chức thành phố"
+    },
+    "why": "Người nói “represent the parking authority at this month's city council meeting” (đại diện cơ quan quản lý bãi đỗ xe tại cuộc họp hội đồng thành phố) → viên chức thành phố, chọn (D)."
+   },
+   "96": {
+    "question": "Hãy nhìn hình. Mức giá đỗ xe nào đã được thay đổi?",
+    "options": {
+     "A": "$22",
+     "B": "$24",
+     "C": "$10",
+     "D": "Miễn phí"
+    },
+    "why": "Người nói: “parking… will no longer be free on Saturdays”. Trong bảng giá mới, Saturday là $10 → mức giá thứ Bảy (trước miễn phí, nay $10) là mức đã thay đổi, chọn (C).\nBẫy: (D) “Free” bây giờ là giá của Chủ nhật, không thay đổi."
+   },
+   "97": {
+    "question": "Điều gì sẽ được trình bày vào tháng sau?",
+    "options": {
+     "A": "Một đề xuất tiếp thị",
+     "B": "Một báo cáo doanh thu",
+     "C": "Kết quả khảo sát",
+     "D": "Một số bản kế hoạch xây dựng"
+    },
+    "why": "Câu cuối: “I will provide a revenue report at next month's meeting” → (B)."
+   }
+  }
+ },
+ "T09-98-100": {
+  "turns": [
+   "Xin hành khách chú ý! Chuyến bay AU354 giờ sẽ khởi hành từ một cổng khác. Cổng mới sẽ sớm hiển thị trên các màn hình khắp nhà ga. Giờ lên máy bay vẫn giữ nguyên như lịch trình và sẽ bắt đầu sau khoảng 25 phút nữa. Nếu quý khách chưa được xếp chỗ ngồi, vui lòng đến quầy ngay bây giờ để Claudia hỗ trợ. Và một lưu ý quan trọng: tất cả hành lý xách tay phải tuân thủ giới hạn về chiều cao và chiều rộng của chúng tôi. Khung kiểm tra kích thước được đặt khắp nhà ga để quý khách tham khảo."
+  ],
+  "qs": {
+   "98": {
+    "question": "Hãy nhìn hình. Điểm đến của chuyến bay bị ảnh hưởng là đâu?",
+    "options": {
+     "A": "Austin",
+     "B": "Los Angeles",
+     "C": "Detroit",
+     "D": "New Orleans"
+    },
+    "why": "Người nói thông báo “Flight AU354 will now be departing from a different gate”. Trong bảng, chuyến AU354 bay đến Los Angeles → (B)."
+   },
+   "99": {
+    "question": "Theo thông báo, Claudia sẽ cung cấp gì tại quầy?",
+    "options": {
+     "A": "Xếp chỗ ngồi",
+     "B": "Bản đồ sân bay",
+     "C": "Phiếu ăn",
+     "D": "Gợi ý khách sạn"
+    },
+    "why": "Người nói: “If you do not yet have a seat assignment, please come up to the counter now so that Claudia can assist you” → Claudia xếp chỗ ngồi, chọn (A)."
+   },
+   "100": {
+    "question": "Người nói nhắc nhở người nghe về điều gì?",
+    "options": {
+     "A": "Truy cập Internet miễn phí",
+     "B": "Thủ tục lên máy bay",
+     "C": "Thông báo tin nhắn tự động",
+     "D": "Giới hạn kích thước hành lý"
+    },
+    "why": "Người nói: “all carry-on baggage must comply with our height and width restrictions” → “carry-on baggage… restrictions” = “Luggage size restrictions”, chọn (D).\nBẫy: (B) giờ lên máy bay có nhắc nhưng không phải điều được “remind”."
+   }
+  }
+ }
+}

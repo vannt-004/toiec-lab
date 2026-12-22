@@ -1,5 +1,5 @@
-import React, { useState, useRef } from "react";
-import { play } from "./sound.js";
+import React, { useState, useRef, useEffect } from "react";
+import { play, celebrate } from "./sound.js";
 import {
   ArrowRight,
   CheckCircle2,
@@ -205,6 +205,10 @@ export function QuizArena({ words, pool, record, flag }) {
     if (e.key === "Enter" || e.key === " ") return answer(q.options[cur]), true;
     return false;
   });
+  // hết câu → âm hoàn thành theo tỉ lệ đúng
+  useEffect(() => {
+    if (!q && qs.length) celebrate(score / qs.length);
+  }, [!q]);
   if (!q)
     return (
       <section className="session-summary quiz-summary">

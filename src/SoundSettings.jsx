@@ -75,6 +75,8 @@ export function SoundSettings() {
         <h2><Mic size={18} /> Giọng đọc</h2>
         <p className="snd-sub">Giọng phát âm từ vựng, câu ví dụ và đoạn đọc. Bấm một giọng để nghe thử.</p>
         <VoicePanel />
+        <Switch on={s.flipSay} onChange={(v) => set({ flipSay: v })} label="Tự đọc từ khi lật thẻ"
+          hint="Lật thẻ sang mặt sau là nghe ngay phát âm của từ; đọc xong mới chuyển hoặc lật sang từ mới để nghe trọn vẹn." />
       </section>
 
       <section className="snd-card" id="snd-ui">

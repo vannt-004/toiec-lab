@@ -165,7 +165,7 @@ function vquizSetup(){
   runVQ(qs)};
 }
 function runVQ(qs){let i=0,sc=0;const wrong=[];
- const draw=()=>{if(i>=qs.length){mark();set(`<h1>Kết quả: ${sc} / ${qs.length}</h1><div class="card"><div class="bar"><i style="width:${sc/qs.length*100}%"></i></div></div>
+ const draw=()=>{if(i>=qs.length){mark();dispatchEvent(new CustomEvent('ets-complete',{detail:qs.length?sc/qs.length:1}));set(`<h1>Kết quả: ${sc} / ${qs.length}</h1><div class="card"><div class="bar"><i style="width:${sc/qs.length*100}%"></i></div></div>
   ${wrong.length?`<h2>Từ cần xem lại</h2><table class="t">${wrong.map(v=>`<tr><td><b>${esc(v.w)}</b> ${spk(v.w)}</td><td>${esc(v.vi)}</td></tr>`).join('')}</table>`:'<p>Không sai câu nào.</p>'}
   <div class="row" style="margin-top:16px"><a class="btn" href="#/vquiz">Làm lại</a><a class="btn ghost" href="#/flash">Học thẻ</a></div>`);return}
   const q=qs[i];
@@ -183,19 +183,83 @@ function pagedList(host,items,render,size=6){
  let page=0;
  const draw=()=>{const pages=Math.max(1,Math.ceil(items.length/size));page=Math.min(page,pages-1);host.innerHTML=`<div class="legacy-page-info"><span>${items.length? page*size+1:0}–${Math.min((page+1)*size,items.length)} / ${items.length} mục</span><div><button class="btn ghost sm" data-page="-1" ${page?'':'disabled'}>← Trước</button><span>Trang ${page+1} / ${pages}</span><button class="btn ghost sm" data-page="1" ${page+1<pages?'':'disabled'}>Sau →</button></div></div>${render(items.slice(page*size,(page+1)*size))}`;host.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{page+=+b.dataset.page;draw();host.scrollIntoView({block:'nearest'})})};draw();
 }
-/* ---------- cụm từ & mẫu câu ---------- */
-function listPage(title,lead,arr,kind){
- const uses=kind==='pt'?[...new Set(arr.map(x=>x.use).filter(Boolean))]:[];
- set(`<h1>${title}</h1>
- <div class="row" style="margin-bottom:12px"><input type="search" id="q" placeholder="Tìm…" aria-label="Tìm">${testSel()}
- ${uses.length?`<select id="use"><option value="">Mọi tình huống</option>${uses.map(u=>`<option>${esc(u)}</option>`).join('')}</select>`:''}
- <label class="row"><input type="checkbox" id="hide"> Ẩn nghĩa</label><span class="sp"></span><span class="muted" id="cnt"></span></div><div id="list"></div>`);
- const draw=()=>{const q=$('#q').value.toLowerCase().trim(),t=$('#test').value,u=$('#use')?$('#use').value:'';
-  const l=arr.filter(x=>(t==='all'||x.test===+t)&&(!u||x.use===u)&&(!q||(x.en+' '+x.vi).toLowerCase().includes(q)));
-  $('#cnt').textContent=l.length+' mục';$('#list').className=$('#hide').checked?'hide-vi':'';
-  pagedList($('#list'),l,chunk=>`<div class="legacy-items-grid">${chunk.map(x=>`<div class="card item"><div class="en">${esc(x.en)} ${spk(x.en)} ${x.use?`<span class="chip g">${esc(x.use)}</span>`:''}</div><div class="vi-t">${esc(x.vi)}</div>${x.ex?`<div class="ex">${esc(x.ex)}</div>`:''}</div>`).join('')||'<p class="muted">Không có mục phù hợp.</p>'}</div>`)};
+/* ---------- cụm từ · mẫu câu · cấu trúc (src/list-pages.css) ---------- */
+// Nhãn tình huống của mẫu câu rất vụn (~400 nhãn khác nhau) nên gom về vài nhóm để lọc; nhãn gốc vẫn hiện trên thẻ.
+// Thứ tự quan trọng: nhãn khớp nhóm đầu tiên ("xin lỗi / thông báo gián đoạn" → Xin lỗi).
+const PT_GROUPS=[
+ ['xin-loi','Xin lỗi & khiếu nại',/xin lỗi|khiếu nại|sự cố|chậm trễ|gián đoạn|vướng lịch|cảnh báo/],
+ ['cam-on','Cảm ơn & chúc mừng',/cảm ơn|tri ân|chúc mừng|khen|ghi nhận|vinh danh|trao giải|nhận giải|thành tích|tin vui|chia tay|nghỉ hưu/],
+ ['moi','Mời tham dự',/mời|sự kiện|thiệp|triển lãm|kêu gọi tham gia|tuyển người tham gia/],
+ ['tuyen-dung','Tuyển dụng & nhân sự',/tuyển|ứng tuyển|nhân sự|\bhr\b|phỏng vấn|bổ nhiệm|onboarding|nhận việc|mô tả công việc|nhân viên mới|hồ sơ/],
+ ['quang-cao','Quảng cáo & khuyến mãi',/quảng cáo|quảng bá|khuyến mãi|marketing|coupon|ưu đãi|chào hàng|chào mời|bán hàng|brochure|giảm giá|giới thiệu|khách hàng thân thiết|bảng giá|ra mắt|khai trương|mở cửa/],
+ ['xac-nhan','Xác nhận & lịch hẹn',/xác nhận|lịch|hẹn|đặt chỗ|đặt phòng/],
+ ['yeu-cau','Yêu cầu & hỏi',/yêu cầu|hỏi|nhờ|xin|làm rõ|góp ý|ý kiến|khảo sát|follow|theo dõi/],
+ ['de-nghi','Đề nghị & đề xuất',/đề nghị|đề xuất|thuyết phục|lời khuyên|gợi ý|hợp tác|quyên góp|đóng góp/],
+ ['bai-viet','Bài báo & đánh giá',/bài báo|bài viết|blog|đánh giá|review|trang web|báo chí/],
+ ['quy-dinh','Quy định & hướng dẫn',/quy định|chính sách|điều khoản|điều kiện|hợp đồng|hướng dẫn|nội quy|bảo mật|cam kết|quy trình|lưu ý|biểu mẫu|phí/],
+ ['don-hang','Đơn hàng & dịch vụ',/đơn hàng|đặt hàng|giao hàng|gửi hàng|hàng|dịch vụ|khách hàng|hỗ trợ|báo giá|sửa chữa|bảo hành|hoàn chi/],
+ ['thong-bao','Thông báo nội bộ',/thông báo|memo|thông cáo|bản tin|nội bộ|tin kinh doanh|tin tức|báo cáo|tiến độ|cập nhật|biên bản|bảo trì|giao việc|điều hành|kế hoạch|nhắc/],
+ ['ket-thu','Trả lời & kết thư',/kết|xã giao|đồng ý|nhận lời|từ chối|đồng tình|trả lời|phản hồi|gửi tài liệu|đính kèm|tin nhắn|chat|cho phép|vắng mặt/],
+];
+const ptGroup=u=>{const s=String(u||'').toLowerCase();const g=PT_GROUPS.find(g=>g[2].test(s));return g?g[0]:'khac'};
+const LX_SIZE=24;
+const fold=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+const EYE='<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
+// "..." là phần tự điền trong mẫu câu; "+ N", "+ V-ing"… là chỗ ghép ngữ pháp của cụm từ.
+const fmtEn=s=>esc(s).replace(/\s*(?:\.{3}|…)\s*/g,' <span class="lx-gap">…</span> ').replace(/\[([^\]]+)\]/g,'<span class="lx-gap">$1</span>').replace(/\+\s*([^+<]+?)(?=\s*\+|\s*<|$)/g,'<span class="lx-slot">+&nbsp;$1</span>').trim();
+// Tô phần cố định của cụm từ trong câu ví dụ, khi tìm thấy nguyên văn.
+const markEx=(ex,en)=>{const core=String(en).split(/\+|\.{3}|…|\b(?:sb|sth|someone|something|one's)\b/)[0].trim(),i=core.length>2?ex.toLowerCase().indexOf(core.toLowerCase()):-1;
+ return i<0?esc(ex):esc(ex.slice(0,i))+'<mark>'+esc(ex.slice(i,i+core.length))+'</mark>'+esc(ex.slice(i+core.length))};
+const pageNums=(p,n)=>{const a=[...new Set([0,p-1,p,p+1,n-1])].filter(i=>i>=0&&i<n).sort((x,y)=>x-y),out=[];a.forEach((v,i)=>{if(i&&v-a[i-1]>1)out.push(-1);out.push(v)});return out};
+const lxPager=(p,n,full)=>n<2?'':`<nav class="lx-pager${full?'':' sm'}" aria-label="Phân trang"><button type="button" class="lx-pg" data-go="${p-1}" ${p?'':'disabled'} aria-label="Trang trước">‹${full?' Trước':''}</button>${full?pageNums(p,n).map(i=>i<0?'<span class="lx-dots">…</span>':`<button type="button" class="lx-pg num" data-go="${i}" ${i===p?'aria-current="page"':''}>${i+1}</button>`).join(''):`<span class="lx-pnum">${p+1} / ${n}</span>`}<button type="button" class="lx-pg" data-go="${p+1}" ${p+1<n?'':'disabled'} aria-label="Trang sau">${full?'Sau ':''}›</button></nav>`;
+let lxHide=false;try{lxHide=localStorage.getItem('ets-list-hide')==='1'}catch(e){}
 
- ['q','test','use','hide'].forEach(i=>$('#'+i)&&$('#'+i).addEventListener('input',draw));draw();
+function listPage(title,lead,arr,kind){
+ // Cùng một cụm/mẫu câu thường lặp ở nhiều Test (vd "so that + clause" ở 4 Test): gộp thành một thẻ, ghi đủ các Test.
+ // Cấu trúc gắn với từng câu hỏi nên giữ nguyên.
+ const merged=new Map();
+ arr.forEach((x,i)=>{const key=kind==='st'?i:fold(x.en).replace(/\.{3}|…|\[[^\]]*\]/g,' ').replace(/[^a-z0-9]+/g,' ').trim(),o=merged.get(key);
+  if(o){if(!o.tests.includes(x.test))o.tests.push(x.test);if(!o.ex&&x.ex)o.ex=x.ex;return}merged.set(key,{...x,tests:[x.test]})});
+ const all=[...merged.values()].map((x,k)=>({...x,k,g:kind==='pt'?ptGroup(x.use):'',h:fold([x.en,x.vi,x.ex,x.use].join(' '))}));
+ const groups=kind==='pt'?[...PT_GROUPS.map(g=>({id:g[0],label:g[1]})),{id:'khac',label:'Khác'}]:[];
+ const what={ph:'cụm từ',pt:'mẫu câu',st:'cấu trúc theo câu'}[kind];
+ let page=0,cat='';const opened=new Set();
+ set(`<div class="lx" data-kind="${kind}"><header class="lx-head"><h1>${title}</h1><p class="lead">${esc(lead)}</p></header>
+ ${all.length?`<div class="lx-bar"><input type="search" id="q" placeholder="Tìm tiếng Anh hoặc tiếng Việt…" aria-label="Tìm">${testSel()}
+  <button type="button" class="lx-toggle" id="hide" aria-pressed="${lxHide}"><span class="lx-switch" aria-hidden="true"></span>Ẩn nghĩa</button>
+  <span class="lx-sr" id="cnt" aria-live="polite"></span></div>
+ ${groups.length?'<div class="lx-cats" id="cats" role="group" aria-label="Lọc theo tình huống"></div>':''}
+ <p class="lx-hint" id="hint" hidden>Đoán nghĩa trước, rồi bấm vào ô <b>Xem nghĩa</b> để tự kiểm tra. <button type="button" class="lx-link" data-showall>Hiện hết trang này</button></p>
+ <div id="list"></div>`:`<div class="card lx-empty"><b>Bộ nội dung này chưa có ${what}.</b><p class="muted">Chọn bộ <b>ETS Reading 2026</b> ở bộ chọn nội dung trên thanh bên để xem mục này.</p></div>`}</div>`);
+ if(!all.length)return;
+ const root=$('.lx'),list=$('#list');
+ const item=x=>{const st=kind==='st',ex=x.ex?(kind==='ph'?markEx(x.ex,x.en):esc(x.ex)):'';
+  return `<article class="lx-item"><div class="lx-en"${st?'':' lang="en"'}><span>${st?esc(x.en):fmtEn(x.en)}</span>${st?'':spk(x.en)}</div>
+  <div class="lx-vi${opened.has(x.k)?' open':''}" tabindex="-1"><span class="lx-vi-t">${esc(x.vi)}</span><button type="button" class="lx-peek" data-peek="${x.k}">${EYE}Xem nghĩa</button></div>
+  ${ex?`<p class="lx-ex" lang="en"><span>${ex}</span>${st?spk(x.ex):''}</p>`:''}
+  <div class="lx-meta">${x.use?`<span class="lx-tag">${esc(x.use)}</span>`:''}<span>Test ${x.tests.join(', ')}</span></div></article>`};
+ let shown=[];
+ const draw=()=>{const q=fold($('#q').value.trim()),t=$('#test').value;
+  const base=all.filter(x=>(t==='all'||x.tests.includes(+t))&&(!q||x.h.includes(q)));
+  if(groups.length){const c={};base.forEach(x=>c[x.g]=(c[x.g]||0)+1);
+   $('#cats').innerHTML=[`<button type="button" class="lx-cat" data-cat="" aria-pressed="${!cat}">Tất cả<small>${base.length}</small></button>`,
+    ...groups.filter(g=>c[g.id]||g.id===cat).map(g=>`<button type="button" class="lx-cat" data-cat="${g.id}" aria-pressed="${cat===g.id}">${esc(g.label)}<small>${c[g.id]||0}</small></button>`)].join('')}
+  const l=cat?base.filter(x=>x.g===cat):base,pages=Math.max(1,Math.ceil(l.length/LX_SIZE));page=Math.min(page,pages-1);
+  shown=l.slice(page*LX_SIZE,(page+1)*LX_SIZE);
+  $('#cnt').textContent=`${l.length} mục`;
+  $('#hide').setAttribute('aria-pressed',lxHide);$('#hint').hidden=!lxHide;list.className=lxHide?'lx-list is-hidden':'lx-list';
+  list.innerHTML=l.length?`<div class="lx-top"><span>${page*LX_SIZE+1}–${page*LX_SIZE+shown.length} / ${l.length} mục</span>${lxPager(page,pages,false)}</div>
+   <div class="lx-grid">${shown.map(item).join('')}</div>${lxPager(page,pages,true)}`
+   :`<div class="lx-none"><b>Không có mục phù hợp.</b><span>Thử từ khoá khác, hoặc chọn “Tất cả ${T.length} Test”.</span></div>`};
+ const reset=()=>{page=0;draw()};
+ $('#q').addEventListener('input',reset);$('#test').addEventListener('input',reset);
+ root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
+  if(b.id==='hide'){lxHide=!lxHide;opened.clear();try{localStorage.setItem('ets-list-hide',lxHide?'1':'0')}catch(err){}draw();return}
+  if('cat' in b.dataset){cat=b.dataset.cat;reset();return}
+  if('go' in b.dataset){page=+b.dataset.go;draw();const y=root.querySelector('.lx-bar').getBoundingClientRect().top+scrollY-84;if(scrollY>y)scrollTo({top:y});return}
+  if('peek' in b.dataset){opened.add(+b.dataset.peek);const v=b.closest('.lx-vi');v.classList.add('open');v.focus({preventScroll:true});return}
+  if('showall' in b.dataset){shown.forEach(x=>opened.add(x.k));list.querySelectorAll('.lx-vi').forEach(v=>v.classList.add('open'))}});
+ draw();
 }
 
 /* ---------- Part 7: từ đồng nghĩa ---------- */
@@ -350,6 +414,7 @@ function question(){
 function result(){
  const done=run.qs.filter(q=>run.res[q.id]),ok=done.filter(q=>run.res[q.id].ok).length,bad=done.filter(q=>!run.res[q.id].ok);
  const mins=Math.max(1,Math.round((Date.now()-run.t0)/6e4));
+ if(done.length)dispatchEvent(new CustomEvent('ets-complete',{detail:ok/done.length}));
  set(`<h1>Kết quả: ${ok} / ${done.length}</h1><p class="lead">${done.length?Math.round(ok/done.length*100):0}% đúng · ${mins} phút${run.mode==='full'&&done.length?` · ước tính ${Math.round(ok/done.length*100)}% phần Reading`:''}</p>
  <div class="card"><div class="bar"><i style="width:${done.length?ok/done.length*100:0}%"></i></div></div>
  ${bad.length?`<h2>Các câu cần xem lại</h2>${bad.map(q=>`<div class="card" style="margin-bottom:10px"><span class="chip">Test ${q.test} · câu ${q.n}</span> <span class="chip g">${esc(TOPIC[q.topic]||q.topic)}</span>

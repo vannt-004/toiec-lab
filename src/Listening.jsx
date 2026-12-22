@@ -2,7 +2,7 @@ import React, { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import {
   Headphones, Play, Pause, RotateCcw, RotateCw, Repeat, ChevronLeft, ChevronRight, Check, Eye, Lightbulb,
   PenLine, ListChecks, FileText, Keyboard, CheckCircle2, XCircle, Shuffle, Image as ImageIcon, RefreshCw, Volume2,
-  BookOpen, X,
+  BookOpen, X, Languages,
 } from "lucide-react";
 import { Title, say } from "./shared.jsx";
 import { TOPICS, OTHER } from "./topics.js";
@@ -10,6 +10,7 @@ import LISTEN_VOCAB from "./listen/vocab.json";
 import { classifyItem, topicInfo } from "./listen/topic.js";
 import { buildUnits, rmsFrames, speechChunks, alignUnits, compare, clozeMask, hintOf, normWord } from "./listen/model.js";
 import "./listening.css";
+import { celebrate } from "./sound.js";
 
 const MEDIA = "listening/";
 const KEY = "ets-listening-v1";
@@ -34,6 +35,64 @@ const TABS = [
 
 let dataPromise = null;
 const loadData = () => (dataPromise ??= import("./listen/data.json").then((m) => m.default));
+
+/* Bản dịch tiếng Việt + giải thích đáp án: mỗi đề một file (src/listen/vi/T01.json…), chỉ tải khi mở bài của đề đó. */
+const VI_FILES = import.meta.glob("./listen/vi/T*.json", { import: "default" });
+const viCache = {};
+function useVi(item) {
+  const path = `./listen/vi/${item.id.slice(0, 3)}.json`;
+  const [all, setAll] = useState(() => viCache[path]);
+  useEffect(() => {
+    if (viCache[path] || !VI_FILES[path]) return setAll(viCache[path]);
+    let alive = true;
+    VI_FILES[path]().then(
+      (d) => {
+        viCache[path] = d;
+        if (alive) setAll(d);
+      },
+      () => {},
+    );
+    return () => {
+      alive = false;
+    };
+  }, [path]);
+  return all?.[item.id] || null;
+}
+// Giải thích: mỗi dòng một đoạn; trích dẫn tiếng Anh “…” in nghiêng, nhãn đáp án (A)…(D) in đậm.
+const richWhy = (s) =>
+  s.split(/(“[^”]*”|\([A-D]\))/).map((p, i) =>
+    p.startsWith("“") ? (
+      <i key={i} lang="en">
+        {p}
+      </i>
+    ) : /^\([A-D]\)$/.test(p) ? (
+      <b key={i}>{p}</b>
+    ) : (
+      <Fragment key={i}>{p}</Fragment>
+    ),
+  );
+function Explain({ text }) {
+  if (!text) return null;
+  return (
+    <div className="ls-why" lang="vi">
+      <span className="ls-why-h">
+        <Lightbulb size={13} /> Giải thích
+      </span>
+      {text
+        .split("\n")
+        .filter((l) => l.trim())
+        .map((l, i) => (
+          <p key={i}>{richWhy(l)}</p>
+        ))}
+    </div>
+  );
+}
+const Vi = ({ children }) =>
+  children ? (
+    <span className="ls-vi" lang="vi">
+      {children}
+    </span>
+  ) : null;
 
 const go = (params) => {
   const q = new URLSearchParams(Object.entries(params).filter(([, v]) => v != null && v !== "")).toString();
@@ -273,7 +332,7 @@ function PlayerBar({ a, rate, setRate }) {
 }
 
 /* ---------------- tab 1: nghe & trả lời ---------------- */
-function QuizPanel({ item, a, saved, onSave }) {
+function QuizPanel({ item, a, saved, onSave, vi, showVi, setShowVi }) {
   const qs = questionsOf(item);
   const [picks, setPicks] = useState(() => saved?.picks || {});
   const [done, setDone] = useState(!!saved?.picks && Object.keys(saved.picks).length === qs.length);
@@ -283,12 +342,16 @@ function QuizPanel({ item, a, saved, onSave }) {
   const check = () => {
     setDone(true);
     onSave({ picks, ok, total: qs.length, at: Date.now() });
+    celebrate(qs.length ? ok / qs.length : 1);
   };
   const reset = () => {
     setPicks({});
     setDone(false);
   };
   const reveal = done || item.part > 2; // Part 3–4 in sẵn câu hỏi như đề thật
+  // Bản dịch: luôn hiện sau khi kiểm tra; Part 3–4 có thể bật trước để đọc hiểu câu hỏi (không lộ đáp án).
+  const viOn = !!vi && (done || (item.part > 2 && showVi));
+  const tv = (q) => (viOn ? vi.qs?.[q.q] : null);
   return (
     <div className={"ls-quiz p" + item.part}>
       {item.image && <img className="ls-photo" src={MEDIA + "img/" + item.image} alt={`Tranh câu ${item.q}`} />}
@@ -302,13 +365,17 @@ function QuizPanel({ item, a, saved, onSave }) {
         </figure>
       )}
       {item.part === 2 && (
-        <p className="ls-q2">{done ? item.question : <em>Mark your answer on your answer sheet. — nghe câu hỏi và chọn câu đáp phù hợp.</em>}</p>
+        <p className="ls-q2">
+          {done ? item.question : <em>Mark your answer on your answer sheet. — nghe câu hỏi và chọn câu đáp phù hợp.</em>}
+          {done && <Vi>{tv(item)?.question}</Vi>}
+        </p>
       )}
       {qs.map((q) => (
         <fieldset key={q.q} className={"ls-qblock" + (done ? " done" : "")}>
           {item.part > 2 && (
             <legend>
               <b>{q.q}.</b> {q.question}
+              <Vi>{tv(q)?.question}</Vi>
             </legend>
           )}
           <div className={"ls-opts" + (reveal ? "" : " compact")}>
@@ -319,7 +386,12 @@ function QuizPanel({ item, a, saved, onSave }) {
                 <div key={k} className={"ls-opt " + st}>
                   <button type="button" disabled={done} onClick={() => setPicks((p) => ({ ...p, [q.q]: k }))} aria-pressed={picks[q.q] === k}>
                     <span className="ls-bub">{k}</span>
-                    {reveal && <span className="ls-otext">{q.options[k]}</span>}
+                    {reveal && (
+                      <span className="ls-otext">
+                        {q.options[k]}
+                        <Vi>{tv(q)?.options?.[k]}</Vi>
+                      </span>
+                    )}
                     {st === "right" && <CheckCircle2 size={16} />}
                     {st === "wrong" && <XCircle size={16} />}
                   </button>
@@ -332,6 +404,7 @@ function QuizPanel({ item, a, saved, onSave }) {
               );
             })}
           </div>
+          {done && <Explain text={vi?.qs?.[q.q]?.why} />}
         </fieldset>
       ))}
       <div className="ls-actions">
@@ -345,11 +418,19 @@ function QuizPanel({ item, a, saved, onSave }) {
             </button>
           </>
         ) : (
-          <button type="button" className="ls-primary" disabled={Object.keys(picks).length < qs.length} onClick={check}>
-            <Check size={15} /> Kiểm tra
-          </button>
+          <>
+            <button type="button" className="ls-primary" disabled={Object.keys(picks).length < qs.length} onClick={check}>
+              <Check size={15} /> Kiểm tra
+            </button>
+            {vi && item.part > 2 && (
+              <button type="button" className={showVi ? "on" : ""} aria-pressed={!!showVi} onClick={() => setShowVi(!showVi)} title="Dịch câu hỏi và phương án sang tiếng Việt">
+                <Languages size={14} /> {showVi ? "Ẩn bản dịch" : "Dịch câu hỏi"}
+              </button>
+            )}
+          </>
         )}
       </div>
+      {done && !vi && <p className="ls-note">Bài này chưa có bản dịch và giải thích.</p>}
       </div>
     </div>
   );
@@ -499,6 +580,12 @@ function DictPanel({ item, a, saved, onSave, settings, setSettings, apiRef }) {
   const scores = Object.values(checked);
   const finished = scores.length === lines.length && lines.length > 0;
   const avg = scores.length ? Math.round(scores.reduce((x, y) => x + y, 0) / scores.length) : 0;
+  // vừa chép xong câu cuối → âm hoàn thành (không phát lại khi mở bài đã xong từ trước)
+  const wasFinished = useRef(finished);
+  useEffect(() => {
+    if (finished && !wasFinished.current) celebrate(avg / 100);
+    wasFinished.current = finished;
+  }, [finished]);
   const isChecked = checked[cur] != null;
   const r = isChecked ? result(cur) : null;
 
@@ -666,7 +753,7 @@ function ScriptSentence({ i, seg, on, play, children }) {
     </span>
   );
 }
-function ScriptPanel({ item, a }) {
+function ScriptPanel({ item, a, vi, showVi, setShowVi }) {
   const segs = a.segs;
   const active = segs ? segs.findIndex((s) => a.time >= s.start && a.time < s.end) : -1;
   const segIdx = (pred) => (segs ? segs.findIndex(pred) : -1);
@@ -675,23 +762,40 @@ function ScriptPanel({ item, a }) {
       {children}
     </ScriptSentence>
   );
+  const on = !!vi && showVi;
+  const tq = (q) => (on ? vi.qs?.[q] : null);
+  const bar = vi && (
+    <div className="ls-script-bar" lang="vi">
+      <button type="button" className={on ? "on" : ""} aria-pressed={on} onClick={() => setShowVi(!showVi)} title="Hiện / ẩn bản dịch tiếng Việt">
+        <Languages size={14} /> {on ? "Ẩn bản dịch" : "Hiện bản dịch"}
+      </button>
+    </div>
+  );
   if (item.part <= 2) {
     const letters = item.part === 2 ? "ABC" : "ABCD";
     return (
       <div className="ls-script" lang="en">
+        {bar}
         {item.part === 2 && (
           <p className="ls-turn">
             <span className="ls-spk">{item.speakers[0] || "Q"}</span>
-            {sent(segIdx((s) => s.label === "Q"), item.question)}
+            <span className="ls-tx">
+              {sent(segIdx((s) => s.label === "Q"), item.question)}
+              <Vi>{tq(item.q)?.question}</Vi>
+            </span>
           </p>
         )}
         {letters.split("").map((k) => (
           <p key={k} className={"ls-turn" + (k === item.answer ? " ans" : "")}>
             <span className="ls-spk">({k})</span>
-            {sent(segIdx((s) => s.label === k), item.options[k])}
+            <span className="ls-tx">
+              {sent(segIdx((s) => s.label === k), item.options[k])}
+              <Vi>{tq(item.q)?.options?.[k]}</Vi>
+            </span>
             {k === item.answer && <CheckCircle2 size={15} />}
           </p>
         ))}
+        <Explain text={vi?.qs?.[item.q]?.why} />
         <p className="ls-meta">Giọng đọc: {item.speakers.join(" · ") || "—"} · Bôi đen từ bất kỳ để tra nghĩa.</p>
       </div>
     );
@@ -700,10 +804,11 @@ function ScriptPanel({ item, a }) {
   const lineIdx = segs ? segs.map((s, i) => (s.kind === "line" ? i : -1)).filter((i) => i >= 0) : [];
   return (
     <div className="ls-script" lang="en">
+      {bar}
       {item.turns.map((t, ti) => (
         <p key={ti} className="ls-turn">
           {t.s && <span className={"ls-spk " + t.s[0]}>{t.s}</span>}
-          <span>
+          <span className="ls-tx">
             {buildUnits({ ...item, turns: [t], questions: [] })
               .filter((u) => u.kind === "line")
               .map((u, k) => (
@@ -711,6 +816,7 @@ function ScriptPanel({ item, a }) {
                   {sent(lineIdx[n++] ?? -1, u.text)}{" "}
                 </React.Fragment>
               ))}
+            <Vi>{on ? vi.turns?.[ti] : null}</Vi>
           </span>
         </p>
       ))}
@@ -719,10 +825,13 @@ function ScriptPanel({ item, a }) {
         <div key={q.q} className="ls-qa">
           <b>
             {q.q}. {q.question}
+            <Vi>{tq(q.q)?.question}</Vi>
           </b>
           <span>
             ({q.answer}) {q.options[q.answer]}
+            <Vi>{tq(q.q)?.options?.[q.answer]}</Vi>
           </span>
+          <Explain text={vi?.qs?.[q.q]?.why} />
         </div>
       ))}
       <p className="ls-meta">Giọng đọc: {item.speakers.join(" · ") || "—"} · Bấm vào câu để nghe lại · Bôi đen từ để tra nghĩa.</p>
@@ -836,6 +945,7 @@ function ItemView({ item, prev, next, store, update, tab }) {
   const rate = settings.rate || 1;
   const setSettings = (p) => update((s) => ({ ...s, settings: { ...s.settings, ...p } }));
   const a = useAudio(item, rate);
+  const vi = useVi(item);
   const dictApi = useRef({});
 
   useEffect(() => {
@@ -908,9 +1018,18 @@ function ItemView({ item, prev, next, store, update, tab }) {
       ) : tab === "vocab" ? (
         <VocabPanel item={item} a={a} />
       ) : tab === "script" ? (
-        <ScriptPanel item={item} a={a} />
+        <ScriptPanel item={item} a={a} vi={vi} showVi={settings.viScript !== false} setShowVi={(v) => setSettings({ viScript: v })} />
       ) : (
-        <QuizPanel key={item.id} item={item} a={a} saved={store.quiz[item.id]} onSave={(v) => update((s) => ({ ...s, quiz: { ...s.quiz, [item.id]: v } }))} />
+        <QuizPanel
+          key={item.id}
+          item={item}
+          a={a}
+          saved={store.quiz[item.id]}
+          onSave={(v) => update((s) => ({ ...s, quiz: { ...s.quiz, [item.id]: v } }))}
+          vi={vi}
+          showVi={!!settings.viQuiz}
+          setShowVi={(v) => setSettings({ viQuiz: v })}
+        />
       )}
       <div className="ls-foot-nav">
         {prev ? (

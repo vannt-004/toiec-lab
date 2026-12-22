@@ -1,14 +1,14 @@
-import React, { memo } from "react";
+import React, { memo, useEffect } from "react";
 import { Lock, Shapes, Check, Layers, Star, Trash2, Undo2, ArrowUpRight } from "lucide-react";
 import { LEVELS, nextLevel } from "./exposure.js";
 import { ICONS } from "./Topics.jsx";
-import { Pronounce } from "./shared.jsx";
+import { Pronounce, sayOnFlip } from "./shared.jsx";
 
 export const rankIndex = (key) => LEVELS.findIndex((l) => l.key === key);
 
 // Thẻ từ phẳng, pastel: dải màu trên đầu theo rank, chủ đề là icon nhỏ.
 // Bấm để lật tại chỗ: mặt sau có IPA, ví dụ và các nút icon (nghe, học, từ khó, thùng rác, chi tiết).
-function Card({ w, m, topic, flipped, onFlip, starred, inTrash, onStar, onStudy, onOpen, onTrash, onRestore, selecting = false, picked = false, onPick }) {
+function Card({ w, m, topic, flipped, onFlip, onBusy, starred, inTrash, onStar, onStudy, onOpen, onTrash, onRestore, selecting = false, picked = false, onPick }) {
   const rank = rankIndex(m.level.key);
   const locked = rank === 0;
   const next = nextLevel(m.score);
@@ -18,6 +18,16 @@ function Card({ w, m, topic, flipped, onFlip, starred, inTrash, onStar, onStudy,
     fn();
   };
   const toggle = () => (selecting ? onPick(w) : onFlip(flipped ? null : w.id));
+  // lật sang mặt sau → đọc từ tiếng Anh; báo "bận" cho lưới tới khi đọc xong
+  useEffect(() => {
+    if (!flipped || selecting) return;
+    onBusy?.(true);
+    const cancel = sayOnFlip(w.w, () => onBusy?.(false));
+    return () => {
+      cancel();
+      onBusy?.(false);
+    };
+  }, [flipped, selecting, w.w]);
   return (
     <div
       className={`wc lv-${m.level.key}${locked ? " is-locked" : ""}${flipped && !selecting ? " is-flipped" : ""}${selecting ? " is-selecting" : ""}${picked ? " is-picked" : ""}`}

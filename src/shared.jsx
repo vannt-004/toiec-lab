@@ -1,5 +1,5 @@
 import { sharedWordIndex, wordIdentity } from "./collections-model.js";
-import { sayWord } from "./voice.js";
+import { sayWord, sayWordUntilDone } from "./voice.js";
 import { availableTests, activeSource } from "./SourceSwitcher.jsx";
 import React, { useState, useEffect, useRef } from "react";
 import { Search, Volume2 } from "lucide-react";
@@ -12,6 +12,7 @@ import {
 } from "./model.js";
 import LISTEN_VOCAB from "./listen/vocab.json";
 import { listeningTests, listeningIndex } from "./listen/vocab-merge.js";
+import { audioSettings } from "./sound.js";
 export const today = dateKey();
 const sharedIndex = sharedWordIndex(window.ETS_SOURCES || []);
 // Từ vựng phần nghe chỉ thuộc bộ ETS 2026 (cùng bộ đề với audio trong src/LISTENING).
@@ -43,6 +44,21 @@ export const real = normalize(hasListening ? [...baseTests, ...listeningTests(LI
 export const say = (w, accent) => {
   sayWord(w, accent);
 };
+// Lật thẻ sang mặt sau → tự đọc từ (bật/tắt ở Cài đặt › Giọng đọc).
+// Trễ một nhịp để tiếng lật thẻ và hoạt ảnh lật đi qua trước. onDone được gọi khi đã đọc xong
+// (hoặc ngay lập tức nếu tắt tính năng) để nơi gọi mở khoá việc chuyển sang từ mới. Trả về hàm huỷ.
+export function sayOnFlip(word, onDone = () => {}, delay = 160) {
+  if (!word || !audioSettings().flipSay) {
+    onDone();
+    return () => {};
+  }
+  let alive = true;
+  const t = setTimeout(() => sayWordUntilDone(word).then(() => alive && onDone()), delay);
+  return () => {
+    alive = false;
+    clearTimeout(t);
+  };
+}
 export const labels = {
   new: "Chưa học",
   review: "Đang ôn tập",

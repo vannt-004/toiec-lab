@@ -220,6 +220,29 @@ const audioFor = (url) => {
   return audios.get(url);
 };
 
+// Đọc một từ và chờ tới khi đọc XONG (bản ghi đã tải + phát hết, hoặc giọng máy nói xong).
+// Cũng kết thúc khi lỗi, khi bị một lần đọc khác thay thế, hoặc quá maxMs (phòng trình duyệt không báo onend).
+export function sayWordUntilDone(raw, accent, maxMs = 5000) {
+  return new Promise((resolve) => {
+    let mine = null, done = false, timer = 0;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      removeEventListener("ets-say", on);
+      clearTimeout(timer);
+      resolve();
+    };
+    const on = (e) => {
+      if (mine === null) return;
+      if (token !== mine || e.detail?.state === "idle") finish();
+    };
+    addEventListener("ets-say", on);
+    timer = setTimeout(finish, maxMs);
+    sayWord(raw, accent).then((r) => r === "stale" && finish(), finish);
+    mine = token; // begin() chạy đồng bộ trong sayWord trước lần await đầu tiên
+  });
+}
+
 let current;
 export async function sayWord(raw, accent) {
   const p = readPref();
@@ -245,6 +268,9 @@ export async function sayWord(raw, accent) {
         await a.play();
         return "human";
       } catch {
+        // không phát được bản ghi → chuyển sang giọng máy; gỡ handler để thẻ audio lỗi
+        // về sau không báo "đọc xong" nhầm trong lúc giọng máy còn đang nói
+        a.onplaying = a.onended = a.onerror = null;
         if (id !== token) return "stale";
       }
     }

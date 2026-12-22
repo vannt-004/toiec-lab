@@ -37,6 +37,7 @@ import Reading from "./Reading.jsx";
 import { Listening } from "./Listening.jsx";
 import { sayWord } from "./voice.js";
 import "./reading.css";
+import "./list-pages.css";
 import { flagWords } from "./watch.js";
 import { activeWords, viewState, withTrash } from "./trash.js";
 const KEY = window.ETS_PROGRESS_KEY || "ets-reading-2026-v1";

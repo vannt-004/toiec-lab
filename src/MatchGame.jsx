@@ -5,7 +5,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Puzzle, Clock, Zap, Trophy, RotateCcw, Layers, Check, X } from "lucide-react";
 import { isDue, status } from "./model.js";
 import { readWatch } from "./watch.js";
-import { play } from "./sound.js";
+import { play, celebrate } from "./sound.js";
 
 const PAIRS = 6;
 const ROUNDS = 3;
@@ -82,7 +82,7 @@ export function MatchGame({ words, state, record, flag, onReplay, onReview }) {
     const missed = words.filter((w) => mistakes.current.has(w.id));
     if (missed.length) flag(missed);
     if (f > best) localStorage.setItem(BEST_KEY, String(f));
-    play("success");
+    celebrate(total ? 1 - missed.length / total : 1);
   };
 
   const attempt = (en, vi) => {

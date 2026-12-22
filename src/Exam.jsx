@@ -27,7 +27,7 @@ import {
   Target,
   Shuffle,
 } from "lucide-react";
-import { play } from "./sound.js";
+import { play, celebrate } from "./sound.js";
 import { flagWords, wordsInSentence } from "./watch.js";
 import { real } from "./shared.jsx";
 
@@ -972,7 +972,12 @@ export function Exam({ query = "" }) {
     setSheet(null);
     setEntry(e);
     setView("result");
-    play(timeout ? "warn" : "success");
+    // hết giờ: chuông báo trước, rồi âm hoàn thành theo kết quả
+    const ratio = e.total ? e.correct / e.total : 0;
+    if (timeout) {
+      play("warn");
+      setTimeout(() => celebrate(ratio), 650);
+    } else celebrate(ratio);
     window.scrollTo({ top: 0 });
   };
   const askSubmit = () => {

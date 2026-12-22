@@ -2,7 +2,7 @@ import { SentenceList } from "./SentenceList.jsx";
 import React, { Suspense, useState, useEffect, useRef } from "react";
 // hình động minh hoạ nghĩa trên mặt sau thẻ (Two.js nặng → tải lười)
 const WordStage = React.lazy(() => import("./WordStage.jsx"));
-import { play } from "./sound.js";
+import { play, celebrate } from "./sound.js";
 import {
   ArrowRight,
   RotateCcw,
@@ -27,6 +27,7 @@ import {
   Example,
   useKeys,
   Pronounce,
+  sayOnFlip,
 } from "./shared.jsx";
 export function Setup({ words, state, start }) {
   const [filter, F] = useState({}),
@@ -177,6 +178,10 @@ function WordChips({ value, onPick }) {
 function Summary({ words, grades, next, dumped = 0 }) {
   const correct = grades.filter((g) => g === 2).length,
     xp = grades.reduce((sum, g) => sum + (g === 2 ? 15 : g === 1 ? 10 : 5), 0);
+  // hoàn thành phiên ôn: "nhớ" = 1, "mơ hồ" = ½, "quên" = 0
+  useEffect(() => {
+    if (grades.length) celebrate(grades.reduce((s, g) => s + g / 2, 0) / grades.length);
+  }, []);
   return (
     <section className="session-summary">
       <div className="confetti" aria-hidden="true">
@@ -235,13 +240,14 @@ export function FlashcardStudio({ words, state, record, review, next }) {
     [sel, Sel] = useState(1),
     [grades, G] = useState([]),
     [detail, D] = useState(null),
-    [dumped, Dm] = useState(0);
+    [dumped, Dm] = useState(0),
+    [speaking, Sp] = useState(false); // đang đọc từ vừa lật → chưa cho chuyển sang thẻ mới
   const w = words[i],
     lock = useRef(false),
     timer = useRef(null);
   useEffect(() => () => clearTimeout(timer.current), []);
   const rate = (g) => {
-    if (!w || !flipped || lock.current) return;
+    if (!w || !flipped || lock.current || speaking) return;
     lock.current = true;
     record(w, g, review ? "review" : "learn");
     G((old) => [...old, g]);
@@ -264,8 +270,16 @@ export function FlashcardStudio({ words, state, record, review, next }) {
     }, 220);
   };
   useEffect(() => Sel(1), [i, flipped]);
+  // lật sang mặt sau → đọc từ tiếng Anh; nút đánh giá mở lại khi đã đọc xong
   useEffect(() => {
-    if (flipped) play("flip");
+    if (!flipped) return;
+    play("flip");
+    Sp(true);
+    const cancel = sayOnFlip(w?.w, () => Sp(false));
+    return () => {
+      cancel();
+      Sp(false);
+    };
   }, [flipped]);
   // Bàn phím: Enter/Space/↑/↓ lật thẻ; sau khi lật: ←/→ chọn mức, Enter xác nhận, 1/2/3 chọn nhanh; R nghe lại.
   useKeys((e) => {
@@ -416,7 +430,13 @@ export function FlashcardStudio({ words, state, record, review, next }) {
           </section>
         </div>
       </div>
-      <div className="rating-grid" role="group" aria-label="Bạn nhớ từ này ở mức nào?" title={flipped ? "Bạn nhớ từ này ở mức nào? (1/2/3 hoặc ←/→ rồi Enter)" : "Lật thẻ trước khi chọn mức"}>
+      <div
+        className={"rating-grid" + (flipped && speaking ? " is-waiting" : "")}
+        role="group"
+        aria-label="Bạn nhớ từ này ở mức nào?"
+        aria-busy={flipped && speaking}
+        title={!flipped ? "Lật thẻ trước khi chọn mức" : speaking ? "Đang phát âm… chọn mức khi đọc xong" : "Bạn nhớ từ này ở mức nào? (1/2/3 hoặc ←/→ rồi Enter)"}
+      >
         {[
           ["Quên rồi", "again"],
           ["Hơi nhớ", "hard"],
@@ -427,7 +447,7 @@ export function FlashcardStudio({ words, state, record, review, next }) {
             <button
               key={g}
               className={`rate-${key} ${flipped && sel === g ? "kb-sel" : ""}`}
-              disabled={!flipped}
+              disabled={!flipped || speaking}
               onClick={() => rate(g)}
             >
               <span>

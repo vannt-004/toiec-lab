@@ -266,3 +266,16 @@ html[data-el] body .xs-go small { color: rgba(255, 255, 255, 0.82) !important; o
   .el-edge .ee-rim b { display: none; }
 }
 @media print { .el-edge { display: none; } }
+
+/* ---------- Thẻ ghi nhớ: chờ đọc xong từ vừa lật rồi mới chuyển thẻ ---------- */
+html body .rating-grid.is-waiting { position: relative; }
+html body .rating-grid.is-waiting::before {
+  content: ""; position: absolute; left: 10%; right: 10%; top: -7px; height: 2px; border-radius: 2px; pointer-events: none;
+  background: linear-gradient(90deg, transparent, var(--el-edge-secondary), var(--el-edge-primary), transparent) no-repeat;
+  background-size: 45% 100%;
+  animation: rate-wait 1.1s ease-in-out infinite;
+}
+@keyframes rate-wait { from { background-position: -60% 0; } to { background-position: 160% 0; } }
+html body .rating-grid.is-waiting button:disabled { cursor: progress; }
+html body .wc-grid.is-speaking .wc:not(.is-flipped) .wc-inner { cursor: progress; }
+@media (prefers-reduced-motion: reduce) { html body .rating-grid.is-waiting::before { animation: none; background-position: 50% 0; } }
