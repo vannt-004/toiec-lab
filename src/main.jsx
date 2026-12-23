@@ -17,7 +17,9 @@ import { installAmbient } from "./ambient.js";
 import { SoundSettings } from "./SoundSettings.jsx";
 import { installElement } from "./element.js";
 import { installCloudSync } from "./cloud-sync.js";
+import { installStudyLog, result as logResult } from "./study-log.js";
 installCloudSync();
+installStudyLog();
 installSounds();
 installAmbient();
 window.ETS_SAY = (t) => sayWord(t);
@@ -35,6 +37,7 @@ import { Schedule } from "./Schedule.jsx";
 import { PracticeHub } from "./Practice.jsx";
 import Reading from "./Reading.jsx";
 import { Listening } from "./Listening.jsx";
+import { GrammarHub } from "./GrammarHub.jsx";
 import { sayWord } from "./voice.js";
 import "./reading.css";
 import "./list-pages.css";
@@ -161,6 +164,9 @@ function App() {
     return () => removeEventListener("ets-resume-today", resume);
   }, [route, demo]);
   const path = (route || "#/").split("?")[0];
+  const sec = path.split("/")[1];
+  if (["grammar", "structures", "phrases", "patterns"].includes(sec))
+    return <div className="edtech"><GrammarHub key={sec} kind={sec} /></div>;
   if (!["#/vocab", "#/flash", "#/vquiz", "#/schedule", "#/mastery", "#/topics", "#/reading", "#/writing", "#/practice", "#/translate", "#/listening", "#/settings", "#/sound"].includes(path))
     return null;
   if (path === "#/settings" || path === "#/sound") return <div className="edtech"><SoundSettings /></div>;
@@ -170,7 +176,8 @@ function App() {
   const start = (kind, list) => {
     setSession({ kind, words: list, key: crypto.randomUUID() });
   };
-  const record = (v, g, type = "learn") =>
+  const record = (v, g, type = "learn") => {
+    if (!demo) logResult("vocab", g > 0, { learn: "Học thẻ mới", review: "Ôn tập", quiz: "Trắc nghiệm" }[type] || null);
     update((s) => {
       const a = s.activity?.[today] || { learned: [], reviews: 0, quiz: 0 };
       const learned =
@@ -198,6 +205,7 @@ function App() {
         },
       };
     });
+  };
   // Câu làm sai: mọi từ trong câu bị đánh dấu "chưa thuộc" (vào Cần ôn + danh sách cảnh báo).
   const flag = (list, sentence = "") => {
     if (!list.length) return;

@@ -23,6 +23,7 @@ import {
   isDue,
 } from "./model.js";
 import { Title, say } from "./shared.jsx";
+import { StudyLog } from "./StudyLog.jsx";
 function HeatmapTooltip({ value }) {
   if (!value) return null;
   return (
@@ -190,6 +191,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
           tay.
         </Title>
       </div>
+      <StudyLog />
       <section className="planner-banner">
         <div className="planner-title">
           <span className="planner-icon">

@@ -7,6 +7,7 @@ import { Title } from "./shared.jsx";
 import { TOPICS, topicMeta } from "./topics.js";
 import { EMAILS, ESSAYS, sentenceRound } from "./writing-library.js";
 import { flagWords } from "./watch.js";
+import { result as logResult } from "./study-log.js";
 import { checkSentence, checkEmail, checkEssay, countWords, passed, allGood, baseOf, TRANSITIONS } from "./writing-check.js";
 
 const KEY = "ets-writing-v1";
@@ -211,6 +212,7 @@ function SentenceMode({ words }) {
   const check = () => {
     const checks = checkSentence(text[task.id] || "", task.words);
     setRes((r) => ({ ...r, [task.id]: checks }));
+    logResult("writing", passed(checks), "Viết câu");
     // Không dùng được từ khóa trong câu → cảnh báo từ đó là chưa thuộc.
     const missed = task.words.filter((_, i) => checks[i].status === "bad");
     if (missed.length) flagWords(missed.map((w) => w.id), text[task.id] || "");
@@ -370,6 +372,7 @@ function EmailMode() {
   const check = () => {
     const checks = checkEmail(text, task);
     setRes((r) => ({ ...r, [task.id]: checks }));
+    logResult("writing", passed(checks), "Viết email");
     if (passed(checks)) update((s) => ({ ...s, done: { ...s.done, [task.id]: { at: Date.now(), words: countWords(text) } } }));
   };
   return (
@@ -457,6 +460,7 @@ function EssayMode() {
   const check = () => {
     const checks = checkEssay(text, task);
     setRes((r) => ({ ...r, [task.id]: checks }));
+    logResult("writing", passed(checks), "Viết luận");
     if (passed(checks)) update((s) => ({ ...s, done: { ...s.done, [task.id]: { at: Date.now(), words: countWords(text) } } }));
   };
   return (

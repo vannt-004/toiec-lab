@@ -4,6 +4,7 @@
 // - Bảng số câu: đã làm, đánh dấu (cờ), chuyển nhanh giữa các Part.
 // - Tự lưu bài đang làm; kết quả có điểm Reading ước tính, phân tích theo Part/dạng câu, xem lại có giải thích.
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import { results as logResults } from "./study-log.js";
 import {
   Timer,
   Clock,
@@ -877,10 +878,12 @@ function persist(entry) {
   S.ans = S.ans || {};
   S.days = S.days || {};
   let n = 0;
-  const weak = [];
+  const weak = [],
+    logged = [];
   for (const [id, { sel, ok }] of Object.entries(entry.review)) {
     if (sel == null) continue;
     n++;
+    logged.push({ ok, sub: QBY[id] ? `Part ${QBY[id].part}` : null });
     const p = S.ans[id] || {};
     S.ans[id] = { ok, t: Date.now(), n: (p.n || (p.t ? 1 : 0)) + 1, c: (p.c || (p.ok ? 1 : 0)) + (ok ? 1 : 0) };
     const q = QBY[id];
@@ -890,6 +893,7 @@ function persist(entry) {
   S.days[d] = (S.days[d] || 0) + n;
   writeJSON(PKEY, S);
   writeJSON(HKEY, [entry, ...readHistory().filter((h) => h.id !== entry.id)].slice(0, 60));
+  logResults("practice", logged);
   for (const q of weak) {
     const text = String(q.q).replace(/_{3,}/, q.opts[L.indexOf(q.ans)]);
     const ws = wordsInSentence(text, real);

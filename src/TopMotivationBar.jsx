@@ -7,6 +7,7 @@ import { Sidebar } from "./Sidebar.jsx";
 import { QuickNotes } from "./QuickNotes.jsx";
 import { VoiceStatus } from "./VoiceSettings.jsx";
 import { CloudSync } from "./CloudSync.jsx";
+import { TodayTime } from "./StudyLog.jsx";
 import { Ring, real } from "./shared.jsx";
 import { activeWords, viewState } from "./trash.js";
 const key = window.ETS_PROGRESS_KEY || "ets-reading-2026-v1";
@@ -84,6 +85,7 @@ export function TopMotivationBar({ state, words, demo }) {
           </a>
         </div>
         <div className="hb-group hb-stats">
+          <TodayTime />
           <span className={"streak-pill" + (streak ? " lit" : "")} title={`${streak} ngày liên tiếp`} aria-label={`${streak} ngày liên tiếp`}>
             <Flame size={16} fill="currentColor" />
             <b>{streak}</b>

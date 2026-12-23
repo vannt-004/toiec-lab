@@ -20,7 +20,7 @@ const ROUTES = {
   vocab: "moc",
   topics: "moc",
   reading: "moc",
-  schedule: "moc",
+  schedule: "kim",
   flash: "moc",
   vquiz: "moc",
   p7: "moc",

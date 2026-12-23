@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 import { LEVELS, nextLevel } from "./exposure.js";
 import { ICONS } from "./Topics.jsx";
-import { RankCard } from "./RankCard.jsx";
+import { RankCard, RankGem } from "./RankCard.jsx";
 
 const nf = (n) => n.toLocaleString("vi-VN");
 // "Tuyển dụng & Nhân sự" → "Tuyển dụng": tên ngắn để vừa dưới biểu tượng.
@@ -55,7 +55,7 @@ export function RoleStrip({ topics, counts, total, value, onChange }) {
   );
 }
 
-// Lọc theo rank (rarity): viên ngọc phát sáng theo màu từng hạng.
+// Lọc theo rank (rarity): khối tinh thể + tên + số từ, màu theo từng hạng.
 export function RarityStrip({ counts, ready, value, onChange }) {
   return (
     <div className="ws-rarity" role="group" aria-label="Lọc theo rank">
@@ -81,8 +81,8 @@ export function RarityStrip({ counts, ready, value, onChange }) {
           aria-label={l.label}
           onClick={() => onChange(l.key)}
         >
-          <i className="ws-gem" aria-hidden="true" />
-          {value === l.key && <span>{l.label}</span>}
+          <RankGem tier={l.key} />
+          <span className="ws-rar-name">{l.label}</span>
           <b>{ready ? nf(counts[l.key] || 0) : "–"}</b>
         </button>
       ))}

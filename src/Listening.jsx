@@ -1,4 +1,5 @@
 import React, { Fragment, useEffect, useMemo, useRef, useState } from "react";
+import { result as logResult } from "./study-log.js";
 import {
   Headphones, Play, Pause, RotateCcw, RotateCw, Repeat, ChevronLeft, ChevronRight, Check, Eye, Lightbulb,
   PenLine, ListChecks, FileText, Keyboard, CheckCircle2, XCircle, Shuffle, Image as ImageIcon, RefreshCw, Volume2,
@@ -343,6 +344,7 @@ function QuizPanel({ item, a, saved, onSave, vi, showVi, setShowVi }) {
   const check = () => {
     setDone(true);
     onSave({ picks, ok, total: qs.length, at: Date.now() });
+    logResult("listening", ok, `Part ${item.part}`, { n: qs.length });
     celebrate(qs.length ? ok / qs.length : 1);
   };
   const reset = () => {
@@ -466,11 +468,34 @@ function DiffView({ result }) {
   );
 }
 
+// Ô trống chỉ chứa một từ: Space (hoặc gõ/dán có khoảng trắng trên điện thoại) nhảy sang ô kế,
+// Backspace ở ô rỗng quay lại ô trước, ←/→ ở mép ô cũng chuyển ô.
 function ClozeLine({ line, seed, level, value, onChange, checked, onEnter, inputRef }) {
   const words = useMemo(() => clozeMask(line.text, seed, level), [line.text, seed, level]);
+  const boxRef = useRef();
+  const total = words.filter((w) => w.hide).length;
+  const focusBlank = (k, atEnd = false) => {
+    const el = boxRef.current?.querySelector(`input[data-k="${k}"]`);
+    if (!el) return false;
+    el.focus({ preventScroll: true });
+    const at = atEnd ? el.value.length : 0;
+    el.setSelectionRange(at, atEnd ? at : el.value.length);
+    return true;
+  };
+  const type = (k, raw) => {
+    if (!/\s/.test(raw)) return onChange({ ...value, [k]: raw });
+    // có khoảng trắng: từ đầu giữ ở ô này, các từ sau (khi dán cả cụm) rải sang các ô kế
+    const parts = raw.split(/\s+/);
+    const typed = parts.filter(Boolean);
+    const nextVal = { ...value, [k]: typed[0] || "" };
+    typed.slice(1).forEach((w, j) => k + 1 + j < total && (nextVal[k + 1 + j] = w));
+    onChange(nextVal);
+    const to = Math.min(total - 1, k + Math.max(0, typed.length - 1) + (parts[parts.length - 1] === "" ? 1 : 0));
+    requestAnimationFrame(() => focusBlank(to, to === k));
+  };
   let n = -1;
   return (
-    <p className="ls-cloze" lang="en">
+    <p className="ls-cloze" lang="en" ref={boxRef}>
       {words.map((w, i) => {
         if (!w.hide) return <span key={i}>{w.w} </span>;
         n++;
@@ -490,6 +515,7 @@ function ClozeLine({ line, seed, level, value, onChange, checked, onEnter, input
             ) : (
               <input
                 ref={k === 0 ? inputRef : null}
+                data-k={k}
                 className={"ls-blank" + (checked ? " right" : "")}
                 style={{ width: `${(Math.max(3, core.length, v.length) * 0.6 + 0.4).toFixed(2)}em` }}
                 value={v}
@@ -498,11 +524,23 @@ function ClozeLine({ line, seed, level, value, onChange, checked, onEnter, input
                 autoCapitalize="off"
                 spellCheck="false"
                 aria-label={`Ô trống ${k + 1}`}
-                onChange={(e) => onChange({ ...value, [k]: e.target.value })}
+                onChange={(e) => type(k, e.target.value)}
                 onKeyDown={(e) => {
+                  const el = e.currentTarget,
+                    mod = e.ctrlKey || e.metaKey || e.altKey;
                   if (e.key === "Enter" && !e.shiftKey) {
                     e.preventDefault();
                     onEnter();
+                  } else if (e.key === " " && !mod && !e.nativeEvent.isComposing) {
+                    e.preventDefault();
+                    focusBlank(k + 1);
+                  } else if (e.key === "Backspace" && !mod && !el.value && k > 0) {
+                    e.preventDefault();
+                    focusBlank(k - 1, true);
+                  } else if (e.key === "ArrowRight" && !mod && el.selectionStart === el.value.length && el.selectionEnd === el.value.length) {
+                    if (focusBlank(k + 1)) e.preventDefault();
+                  } else if (e.key === "ArrowLeft" && !mod && el.selectionStart === 0 && el.selectionEnd === 0 && k > 0) {
+                    if (focusBlank(k - 1, true)) e.preventDefault();
                   }
                 }}
               />
@@ -555,6 +593,7 @@ function DictPanel({ item, a, saved, onSave, settings, setSettings, apiRef }) {
   const doCheck = () => {
     if (checked[cur] != null) return next();
     const r = result(cur);
+    logResult("listening", r.ok, "Chép chính tả", { n: r.total, unit: "từ" });
     const nextChecked = { ...checked, [cur]: r.score };
     setChecked(nextChecked);
     const scores = Object.values(nextChecked);
@@ -604,7 +643,7 @@ function DictPanel({ item, a, saved, onSave, settings, setSettings, apiRef }) {
           <input type="checkbox" checked={settings.autoplay !== false} onChange={(e) => setSettings({ autoplay: e.target.checked })} /> Tự phát câu tiếp
         </label>
         <span className="ls-keys" title="Phím tắt">
-          <Keyboard size={14} /> <kbd>Enter</kbd> kiểm tra/câu tiếp · <kbd>Ctrl</kbd>+<kbd>Space</kbd> hoặc <kbd>Shift</kbd>+<kbd>Enter</kbd> nghe lại · <kbd>Ctrl</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> đổi câu
+          <Keyboard size={14} /> <kbd>Enter</kbd> kiểm tra/câu tiếp · {!full && <><kbd>Space</kbd> sang ô kế · </>}<kbd>Ctrl</kbd>+<kbd>Space</kbd> hoặc <kbd>Shift</kbd>+<kbd>Enter</kbd> nghe lại · <kbd>Ctrl</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> đổi câu
         </span>
       </div>
       {!timed && <p className="ls-note">Đang tách câu theo audio… Trong lúc chờ, nút nghe sẽ phát cả bài.</p>}
@@ -978,9 +1017,18 @@ function ItemView({ item, prev, next, store, update, tab }) {
           <ChevronLeft size={16} /> <span>Danh sách</span>
         </a>
         <h1>
-          Test {item.test} · {PARTS[item.part][0]} · {label(item)}
+          <span className="ls-h-ctx">
+            Test {item.test} · {PARTS[item.part][0]} ·{" "}
+          </span>
+          {label(item)}
         </h1>
-        {item.topic && item.topic !== OTHER.key && <TopicTag k={item.topic} href={`#/listening?p=${item.part}&topic=${item.topic}`} />}
+        {/* điện thoại: "Test · Part" xuống dòng phụ cạnh chủ đề để tiêu đề không bị cắt */}
+        <div className="ls-top-sub">
+          <span className="ls-h-sub">
+            Test {item.test} · {PARTS[item.part][0]}
+          </span>
+          {item.topic && item.topic !== OTHER.key && <TopicTag k={item.topic} href={`#/listening?p=${item.part}&topic=${item.topic}`} />}
+        </div>
         <span className="sp" />
         <button type="button" className="ls-ico" disabled={!prev} onClick={() => nav(prev)} aria-label="Bài trước">
           <ChevronLeft size={16} />

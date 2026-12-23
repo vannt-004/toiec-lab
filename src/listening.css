@@ -195,6 +195,8 @@ html body .edtech .ls .ls-cloze input.ls-blank.right { color: var(--ok); backgro
 .ls-why[open] .ls-why-chev { transform: rotate(180deg); }
 .ls-why:not([open]) { padding-block: 7px; }
 .ls-tab-s { display: none; }
+.ls-top-sub { display: contents; }
+.ls-h-sub { display: none; }
 
 @media (max-width: 680px) {
   .ls { gap: 10px; }
@@ -224,6 +226,11 @@ html body .edtech .ls .ls-cloze input.ls-blank.right { color: var(--ok); backgro
   .ls-item { gap: 4px; padding: 10px 12px; border-radius: 12px; }
   .ls-grid.p1 .ls-item { padding: 8px; }
   .ls-item-q { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  /* Part 3–4: "Câu …" và chip trên cùng một hàng, câu hỏi bên dưới */
+  .ls-grid.p3 .ls-item, .ls-grid.p4 .ls-item { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "h s" "q q"; column-gap: 8px; row-gap: 3px; align-items: center; }
+  .ls-grid.p3 .ls-item-h, .ls-grid.p4 .ls-item-h { grid-area: h; }
+  .ls-grid.p3 .ls-item-s, .ls-grid.p4 .ls-item-s { grid-area: s; justify-content: flex-end; margin: 0; min-height: 0; }
+  .ls-grid.p3 .ls-item-q, .ls-grid.p4 .ls-item-q { grid-area: q; -webkit-line-clamp: 1; }
   .ls-tip { font-size: 12px; }
 
   /* đầu bài: quay lại · tiêu đề (+ chủ đề) · bài trước/sau trong một khối */
@@ -232,7 +239,11 @@ html body .edtech .ls .ls-cloze input.ls-blank.right { color: var(--ok); backgro
   html body #view .ls-top h1::after { display: none; }
   .ls-top > .ls-back { grid-area: back; width: 36px; height: 36px; justify-content: center; border-radius: 10px; background: #fff; border: 1px solid var(--ls-line); color: var(--ls-ink); }
   .ls-back span { display: none; }
-  .ls-top > .ls-topic { grid-area: topic; justify-self: start; font-size: 11px; padding-block: 1px; }
+  .ls-h-ctx { display: none; }
+  .ls-top-sub { grid-area: topic; display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .ls-h-sub { display: inline; flex: none; font-size: 12px; font-weight: 600; color: var(--ls-mute); }
+  .ls-top-sub .ls-topic { display: block; min-width: 0; font-size: 11px; padding-block: 1px; }
+  .ls-top-sub .ls-topic i { display: inline-block; vertical-align: 1px; margin-right: 2px; }
   .ls-top > .sp { display: none; }
   .ls-top > button:nth-last-child(2) { grid-area: prev; }
   .ls-top > button:last-child { grid-area: next; }
@@ -267,8 +278,10 @@ html body .edtech .ls .ls-cloze input.ls-blank.right { color: var(--ok); backgro
   .ls-opts.compact .ls-bub { width: 34px; height: 34px; font-size: 15px; }
   .ls-why { margin-top: 8px; padding: 8px 10px; font-size: 13px; }
   /* chưa kiểm tra: thanh hành động dính đáy, ngay trên thanh tab của app */
-  .ls-actions.pending { position: sticky; bottom: calc(80px + env(safe-area-inset-bottom)); z-index: 6; padding: 8px; border-radius: 14px; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(10px); border: 1px solid var(--ls-line); box-shadow: 0 6px 22px rgba(20, 30, 60, 0.13); }
+  .ls-actions.pending { position: sticky; bottom: calc(80px + env(safe-area-inset-bottom)); z-index: 6; padding: 8px; border-radius: 14px; background: #fff; border: 1px solid var(--ls-line); box-shadow: 0 6px 22px rgba(20, 30, 60, 0.13); }
   .edtech .ls .ls-actions.pending .ls-primary { flex: 1; justify-content: center; padding: 10px 12px; font-size: 14px; }
+  /* nút bị khoá: màu đặc thay cho opacity để chữ phía sau không lộ qua thanh nổi */
+  .edtech .ls .ls-actions.pending .ls-primary:disabled { opacity: 1; background: color-mix(in srgb, var(--accent) 16%, #fff); color: color-mix(in srgb, var(--accent-ink, var(--accent)) 55%, #fff); }
 
   /* chép chính tả */
   .ls-dict-tools { gap: 8px 12px; }

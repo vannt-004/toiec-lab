@@ -24,11 +24,13 @@ import { soundOn, setSound } from "./sound.js";
 
 // Nhóm theo Ngũ hành; mỗi mục: [url, nhãn, icon, hành, alias]
 const groups = [
-  [["/", "Tổng quan", LayoutDashboard, "kim"]],
+  [
+    ["/", "Tổng quan", LayoutDashboard, "kim"],
+    ["/schedule", "Lịch học", CalendarDays, "kim"],
+  ],
   [
     ["/vocab", "Từ vựng", Library, "moc", ["/vocab", "/topics", "/mastery"]],
     ["/reading", "Bài đọc", BookOpenText, "moc"],
-    ["/schedule", "Lịch học", CalendarDays, "moc"],
     ["/flash", "Ôn tập", Layers, "moc", ["/flash", "/vquiz"]],
     ["/p7", "Đồng nghĩa", ArrowLeftRight, "moc"],
   ],
