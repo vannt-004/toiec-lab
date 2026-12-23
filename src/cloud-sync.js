@@ -4,6 +4,8 @@ import { reloadWithTransition } from "./page-transition.js";
 //   drive.file chỉ cho app đọc/ghi những file do chính app tạo, không xem được file khác trên Drive.
 // - Lưu trữ: file "toeic-lab-backup.json" trong thư mục "Toiect" ở Drive của người dùng (xem và mở được bằng link).
 // - Dữ liệu: mọi khóa localStorage bắt đầu bằng "ets-" (trừ cache/tùy chọn riêng của từng máy).
+// - Thư mục ẩn appDataFolder (quyền drive.appdata, chỉ xin khi người dùng bật một tính năng cần nó, ví dụ đồng bộ key AI):
+//   không hiện trong Drive, chỉ app này đọc được. Dùng qua appData.* và các hook onCloudSync / onCloudSignOut.
 //
 // Nhịp đồng bộ (ưu tiên không làm giật giao diện, không cần liên tục):
 // - Ghi localStorage chỉ bật cờ "có thay đổi" (O(1), không đọc lại giá trị cũ, không ghi gì thêm).
@@ -19,6 +21,7 @@ export const CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID || "";
 export const enabled = !!CLIENT_ID;
 
 const DRIVE_SCOPE = "https://www.googleapis.com/auth/drive.file";
+const APPDATA_SCOPE = "https://www.googleapis.com/auth/drive.appdata";
 const SCOPE = `${DRIVE_SCOPE} openid email profile`;
 const FILE_NAME = "toeic-lab-backup.json";
 const FOLDER_NAME = "Toiect";
@@ -48,7 +51,7 @@ const whenIdle = (fn) => (window.requestIdleCallback ? requestIdleCallback(fn, {
 // ---------- trạng thái ----------
 // meta: { user:{email,name,picture}, fileId, folderId, lastRemoteAt, lastHash, dirty, localAt, lastSyncAt }
 let meta = readJSON(META_KEY, {});
-let token = readJSON(TOKEN_KEY, null); // { access_token, scope, exp }
+let token = readJSON(TOKEN_KEY, null); // { access_token, scope, exp, appdata }
 // phase: idle | syncing (chỉ khi người dùng bấm) | update (Drive có bản mới) | conflict | error | reauth
 let status = { phase: "idle", error: "" };
 let pendingRemote = null,
@@ -79,6 +82,7 @@ export function snapshot() {
     dirty: !!meta.dirty,
     lastSyncAt: meta.lastSyncAt || null,
     hasToken: tokenValid(),
+    appData: tokenValid() && !!token.appdata,
     remoteAt: pendingRemote?.updatedAt || null,
     localAt: meta.localAt || null,
     fileLink: meta.fileId ? `https://drive.google.com/file/d/${meta.fileId}/view` : null,
@@ -154,18 +158,22 @@ function loadGis() {
 }
 
 // Phải gọi trực tiếp từ thao tác click để trình duyệt không chặn popup.
-function requestToken(prompt) {
+// appdata: xin thêm quyền thư mục ẩn (cấp quyền tăng dần, các quyền đã cấp trước vẫn giữ nhờ include_granted_scopes).
+function requestToken(prompt, { appdata = false } = {}) {
   return loadGis().then(
     () =>
       new Promise((ok, fail) => {
         const client = google.accounts.oauth2.initTokenClient({
           client_id: CLIENT_ID,
-          scope: SCOPE,
+          scope: appdata ? `${SCOPE} ${APPDATA_SCOPE}` : SCOPE,
+          include_granted_scopes: true,
           callback: (r) => {
             if (r.error) return fail(new Error(r.error_description || r.error));
             if (!google.accounts.oauth2.hasGrantedAllScopes(r, DRIVE_SCOPE))
               return fail(new Error("Cần tích chọn quyền truy cập Google Drive để đồng bộ."));
-            token = { access_token: r.access_token, scope: SCOPE, exp: Date.now() + (Number(r.expires_in) || 3600) * 1000 };
+            const hasAppData = google.accounts.oauth2.hasGrantedAllScopes(r, APPDATA_SCOPE);
+            if (appdata && !hasAppData) return fail(new Error("Cần tích chọn quyền lưu dữ liệu riêng của ứng dụng trên Google Drive."));
+            token = { access_token: r.access_token, scope: SCOPE, exp: Date.now() + (Number(r.expires_in) || 3600) * 1000, appdata: hasAppData };
             rawSet.call(localStorage, TOKEN_KEY, JSON.stringify(token));
             ok(token);
           },
@@ -184,7 +192,7 @@ async function api(url, opts = {}) {
     rawRemove.call(localStorage, TOKEN_KEY);
     throw Object.assign(new Error("Phiên Google đã hết hạn."), { reauth: true });
   }
-  if (!res.ok) throw new Error(`Google Drive lỗi ${res.status}: ${(await res.text()).slice(0, 200)}`);
+  if (!res.ok) throw Object.assign(new Error(`Google Drive lỗi ${res.status}: ${(await res.text()).slice(0, 200)}`), { status: res.status });
   return res;
 }
 
@@ -269,6 +277,91 @@ async function upload(fileId, force = false) {
   markClean(seq);
 }
 
+// ---------- thư mục ẩn appDataFolder ----------
+// Chỉ app này đọc/ghi được, không hiện trong giao diện Drive. Cần token có quyền drive.appdata.
+export const appDataReady = () => enabled && !!meta.user && tokenValid() && !!token.appdata;
+
+/** Xin quyền thư mục ẩn (mở popup nếu cần) — phải gọi từ thao tác click. */
+export async function grantAppData() {
+  if (!enabled) throw new Error("Bản này chưa bật đồng bộ Google Drive.");
+  if (!meta.user) throw new Error("Đăng nhập đồng bộ Google Drive (nút đám mây ở thanh trên) trước.");
+  if (appDataReady()) return;
+  await requestToken("", { appdata: true });
+  emit();
+}
+
+export const appData = {
+  /** Tìm file theo tên → { id, updatedAt } | null */
+  async find(name) {
+    const q = encodeURIComponent(`name='${name}' and trashed=false`);
+    const r = await (await api(`${DRIVE}?spaces=appDataFolder&q=${q}&fields=files(id,appProperties,modifiedTime)&orderBy=modifiedTime desc`)).json();
+    const f = r.files?.[0];
+    return f ? { id: f.id, updatedAt: Number(f.appProperties?.updatedAt) || Date.parse(f.modifiedTime) } : null;
+  },
+  /** Lấy theo id (khi danh sách tìm kiếm chưa kịp cập nhật) → { id, updatedAt } | null nếu đã xoá */
+  async get(id) {
+    try {
+      const f = await (await api(`${DRIVE}/${id}?fields=id,trashed,appProperties,modifiedTime`)).json();
+      return f.trashed ? null : { id: f.id, updatedAt: Number(f.appProperties?.updatedAt) || Date.parse(f.modifiedTime) };
+    } catch (e) {
+      if (e.status === 404) return null;
+      throw e;
+    }
+  },
+  async read(id) {
+    return (await api(`${DRIVE}/${id}?alt=media`)).json();
+  },
+  /** Ghi đè (có id) hoặc tạo mới → { id, updatedAt } */
+  async write(name, obj, id = null) {
+    const updatedAt = Date.now();
+    const metadata = id
+      ? { appProperties: { updatedAt: String(updatedAt) } }
+      : { name, parents: ["appDataFolder"], mimeType: "application/json", appProperties: { updatedAt: String(updatedAt) } };
+    const boundary = "toeiclab" + Math.random().toString(36).slice(2);
+    const body =
+      `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(metadata)}\r\n` +
+      `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify({ ...obj, updatedAt })}\r\n--${boundary}--`;
+    const r = await (
+      await api(`${UPLOAD}${id ? "/" + id : ""}?uploadType=multipart&fields=id`, {
+        method: id ? "PATCH" : "POST",
+        headers: { "Content-Type": `multipart/related; boundary=${boundary}` },
+        body,
+      })
+    ).json();
+    return { id: r.id, updatedAt };
+  },
+  async remove(id) {
+    try {
+      await api(`${DRIVE}/${id}`, { method: "DELETE" });
+    } catch (e) {
+      if (e.status !== 404) throw e; // đã xoá rồi
+    }
+  },
+};
+
+// Tính năng khác gắn vào nhịp đồng bộ / lúc đăng xuất (ví dụ đồng bộ key AI) mà cloud-sync không cần biết chi tiết.
+const syncHooks = new Set(),
+  signOutHooks = new Set();
+export const onCloudSync = (fn) => (syncHooks.add(fn), () => syncHooks.delete(fn));
+export const onCloudSignOut = (fn) => (signOutHooks.add(fn), () => signOutHooks.delete(fn));
+async function runSyncHooks() {
+  for (const fn of syncHooks) {
+    try {
+      await fn();
+    } catch (e) {
+      if (e?.reauth) throw e;
+      console.warn("[cloud-sync] hook:", e);
+    }
+  }
+}
+const runSignOutHooks = () => signOutHooks.forEach((fn) => {
+  try {
+    fn();
+  } catch (e) {
+    console.warn("[cloud-sync] sign-out hook:", e);
+  }
+});
+
 async function download(remote) {
   const file = await (await api(`${DRIVE}/${remote.id}?alt=media`)).json();
   if (!file || typeof file.data !== "object") throw new Error("File sao lưu trên Drive không hợp lệ.");
@@ -309,6 +402,7 @@ export function sync(mode = "auto", { interactive = false, boot = false } = {}) 
   let failed = false;
   running = (async () => {
     try {
+      await runSyncHooks();
       const remote = await findRemote();
       if (mode === "pull") {
         if (!remote) throw new Error("Chưa có bản sao lưu nào trên Drive.");
@@ -351,7 +445,8 @@ export async function signIn() {
     await requestToken(meta.user ? "" : "consent");
     const u = await (await api("https://www.googleapis.com/oauth2/v3/userinfo")).json();
     if (meta.user && meta.user.email !== u.email) {
-      // Đổi tài khoản: coi như lần đầu với tài khoản mới.
+      // Đổi tài khoản: coi như lần đầu với tài khoản mới (dữ liệu riêng của tài khoản cũ như key AI đồng bộ thì gỡ).
+      runSignOutHooks();
       meta = { dirty: meta.dirty, localAt: meta.localAt };
       pendingRemote = null;
     }
@@ -364,6 +459,7 @@ export async function signIn() {
 }
 
 export function signOut() {
+  runSignOutHooks();
   if (token && window.google?.accounts?.oauth2) google.accounts.oauth2.revoke(token.access_token, () => {});
   token = null;
   pendingRemote = null;

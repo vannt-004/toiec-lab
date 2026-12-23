@@ -1,0 +1,199 @@
+/* Luyện viết · AI chữa bài (Gemini) + 2 dạng mới: Viết với cụm từ, Nhập vai hội thoại.
+   pastel.css tắt mọi box-shadow → dùng viền thật. Tiền tố `html body .edtech` để thắng `.edtech .wr button:hover`. */
+.wa-bar, .wa-panel, .wa-res, .wa-setup, .wd-chat, .wx-card { --ai: #6d28d9; --ai-2: #2563eb; --ai-soft: #f3efff; --ai-line: #ddd3fb; }
+
+/* 5 dạng bài trên một hàng */
+html body .edtech .wr .wr-modes { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+html body .edtech .wr .wr-modes button { padding: 12px 12px; gap: 10px; min-width: 0; }
+html body .edtech .wr .wr-modes button svg { flex: none; }
+.wr-modes b { font-size: 13.5px; }
+.wr-modes small { font-size: 11.5px; line-height: 1.35; }
+@media (max-width: 1100px) { html body .edtech .wr .wr-modes { display: flex; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; } html body .edtech .wr .wr-modes button { flex: none; width: 210px; } }
+
+/* ---------- trạng thái & kết nối ---------- */
+.wa-bar { display: flex; justify-content: flex-end; margin: -4px 0 10px; }
+html body .edtech .wr .wa-status, html body .edtech .wa-status {
+  display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 999px;
+  border: 1px dashed var(--ai-line); background: #fff; color: var(--ai); font: 650 12.5px var(--font); cursor: pointer;
+}
+html body .edtech .wr .wa-status.on { border-style: solid; background: var(--ai-soft); }
+html body .edtech .wr .wa-status:hover:not(:disabled), html body .edtech .wr .wa-status.open { border-color: var(--ai); background: var(--ai-soft); }
+.wa-status b { font-weight: 750; }
+.wa-panel { margin: 0 0 14px; padding: 16px 18px; border-radius: 16px; border: 1px solid var(--ai-line); background: linear-gradient(135deg, #faf8ff, #fff 60%); animation: wa-in 0.25s ease; }
+@keyframes wa-in { from { opacity: 0; transform: translateY(-4px); } }
+
+.wa-setup { display: grid; gap: 10px; --ai: #6d28d9; --ai-soft: #f3efff; --ai-line: #ddd3fb; }
+.wa-steps { margin: 0; padding-left: 20px; display: grid; gap: 4px; font-size: 13.5px; color: #3a4150; line-height: 1.5; }
+.wa-steps a, .wa-getkey { display: inline-flex; align-items: center; gap: 3px; color: var(--ai); font-weight: 700; text-decoration: none; }
+.wa-steps a:hover, .wa-getkey:hover { text-decoration: underline; }
+.wa-getkey { font-size: 12.5px; }
+.wa-keyrow { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 12px; border-radius: 12px; border: 1px solid var(--ai-line); background: #fff; color: var(--ai); }
+html body .edtech .wa-keyrow input { flex: 1; min-width: 0; height: 34px; padding: 0; border: 0; outline: 0; background: transparent; font: 500 14px var(--font); color: #1c1f26; box-shadow: none; }
+html body .edtech .wa-setup button { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 6px 12px; border-radius: 10px; border: 1px solid #e4e7ee; background: #fff; color: #3a4150; font: 650 13px var(--font); cursor: pointer; }
+html body .edtech .wa-setup button.wr-primary { border-color: transparent; background: linear-gradient(120deg, var(--ai), #4f46e5); color: #fff; }
+html body .edtech .wa-setup button:disabled { opacity: 0.5; cursor: default; }
+.wa-setup-row { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #1c1f26; }
+.wa-setup-row code { padding: 1px 7px; border-radius: 6px; background: #f2f3f7; color: #6b7280; font: 600 12px var(--font); }
+.wa-dot { width: 9px; height: 9px; border-radius: 50%; background: #22c55e; outline: 3px solid #dcfce7; }
+.wa-field { display: grid; gap: 4px; font: 650 12px var(--font); color: #6b7280; }
+html body .edtech .wa-field select { height: 38px; padding: 0 10px; border-radius: 10px; border: 1px solid #e4e7ee; background: #fff; font: 600 13.5px var(--font); color: #1c1f26; max-width: 100%; }
+.wa-setup-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.wa-privacy { display: flex; align-items: flex-start; gap: 6px; margin: 0; font-size: 12px; line-height: 1.45; color: #6b7280; }
+.wa-privacy svg { flex: none; margin-top: 2px; color: #16a34a; }
+.wa-err { margin: 0; color: #b91c1c; font-size: 13px; line-height: 1.5; }
+.wa-ok { margin: 0; color: #15803d; font-size: 13px; font-weight: 650; }
+.wa-setup.compact { padding: 12px 14px; border-radius: 14px; border: 1px solid var(--ai-line); background: #fff; }
+/* đồng bộ key qua thư mục ẩn trên Drive */
+.wa-sync { display: grid; gap: 6px; padding: 12px 14px; border-radius: 14px; border: 1px solid #e4e7ee; background: #fafbfd; }
+.wa-sync.on { border-color: var(--ai-line); background: var(--ai-soft); }
+.wa-sync-row { display: flex; align-items: center; gap: 14px; cursor: pointer; }
+.wa-sync-t { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.wa-sync-t b { font: 700 14px var(--font); color: #1c1f26; }
+.wa-sync-t small { font-size: 12px; line-height: 1.45; color: #6b7280; }
+html body input.wa-switch { appearance: none; -webkit-appearance: none; flex: none; position: relative; width: 44px; height: 26px; margin: 0; border: 0; border-radius: 99px; background: #dfe2e8; cursor: pointer; transition: background 0.2s; }
+html body input.wa-switch::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25) !important; transition: transform 0.2s; }
+html body input.wa-switch:checked { background: linear-gradient(120deg, var(--ai), #4f46e5); }
+html body input.wa-switch:checked::after { transform: translateX(18px); }
+html body input.wa-switch:disabled { opacity: 0.55; cursor: default; }
+html body input.wa-switch:focus-visible { outline: 2px solid var(--ai); outline-offset: 2px; }
+.wa-sync-st { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 12.5px; line-height: 1.45; color: #6b7280; }
+.wa-sync-st.ok { color: #15803d; font-weight: 600; }
+.wa-sync-st svg { flex: none; }
+.wa-sync-hint { display: flex; align-items: flex-start; gap: 6px; margin: 0; font-size: 12.5px; line-height: 1.45; color: #6b7280; }
+.wa-sync-hint svg { flex: none; margin-top: 2px; color: var(--ai); }
+.wa-fromdrive { display: grid; gap: 6px; justify-items: start; }
+html body .edtech .wa-setup .wa-fromdrive button { border-color: var(--ai-line); color: var(--ai); background: #fff; }
+
+/* ---------- nút AI ---------- */
+.wr-editor-btns { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+html body .edtech .wr .wa-run {
+  display: inline-flex; align-items: center; gap: 6px; border: 1px solid transparent;
+  background: linear-gradient(120deg, #6d28d9, #2563eb); color: #fff; font-weight: 700;
+}
+html body .edtech .wr .wa-run:hover:not(:disabled) { border-color: transparent; background: linear-gradient(120deg, #7c3aed, #3b82f6); }
+html body .edtech .wr .wa-run.ghost { background: #fff; color: #6d28d9; border-color: #ddd3fb; }
+html body .edtech .wr .wa-run.ghost:hover:not(:disabled) { background: #f3efff; border-color: #6d28d9; }
+.wa-spin { animation: wa-spin 0.9s linear infinite; }
+@keyframes wa-spin { to { transform: rotate(360deg); } }
+.wa-busy { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 14px; border: 1px solid #ddd3fb; color: #6d28d9; font-size: 13.5px; font-weight: 600;
+  background: linear-gradient(90deg, #f6f2ff 0%, #ffffff 50%, #f6f2ff 100%) 0 0 / 200% 100%; animation: wa-shimmer 1.6s linear infinite; }
+.wa-busy button { margin-left: auto; }
+@keyframes wa-shimmer { to { background-position: -200% 0; } }
+.wa-need { display: grid; gap: 10px; padding: 14px 16px; border-radius: 16px; border: 1px solid #ddd3fb; background: #faf8ff; }
+.wa-need > p { display: flex; align-items: center; gap: 8px; margin: 0; color: #4c1d95; font-weight: 650; font-size: 14px; }
+.wa-need .wa-setup.compact { border: 0; padding: 0; background: transparent; }
+.wa-err-box { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 10px 14px; border-radius: 12px; background: #fff3f2; border: 1px solid #fde2e0; }
+
+/* ---------- kết quả chữa bài ---------- */
+.wa-res { display: grid; gap: 12px; padding: 16px 18px; border-radius: 18px; border: 1px solid var(--ai-line); background: #fff; animation: wa-in 0.3s ease; }
+.wa-res > header { display: flex; align-items: center; gap: 14px; }
+.wa-res > header small { display: inline-flex; align-items: center; gap: 4px; color: #8b8fa0; font-size: 11.5px; }
+.wa-verdict { margin: 0 0 2px; font-size: 14.5px; line-height: 1.55; color: #1c1f26; font-weight: 550; }
+.wa-score { flex: none; display: grid; place-items: center; width: 74px; height: 74px; border-radius: 20px; border: 2px solid; text-align: center; }
+.wa-score b { font: 800 26px/1 var(--display); }
+.wa-score b small { font-size: 14px; font-weight: 700; opacity: 0.6; }
+.wa-score span { font: 750 11px var(--font); letter-spacing: 0.03em; }
+.wa-score.good { border-color: #86efac; background: #effbf2; color: #15803d; }
+.wa-score.warn { border-color: #fcd34d; background: #fffbeb; color: #b45309; }
+.wa-score.bad { border-color: #fca5a5; background: #fff3f2; color: #b91c1c; }
+.wa-stale { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0; padding: 8px 12px; border-radius: 10px; background: #fffbeb; color: #92400e; font-size: 13px; }
+.wa-block { display: grid; gap: 6px; }
+.wa-block h5 { display: flex; align-items: center; gap: 4px; margin: 0; font: 800 11.5px var(--font); text-transform: uppercase; letter-spacing: 0.06em; color: #6b7280; }
+.wa-block h5 .wa-mini:first-of-type { margin-left: 4px; }
+.wa-diff { margin: 0; padding: 12px 14px; border-radius: 12px; background: #f7f8fb; font: 15.5px/1.8 var(--font); color: #1c1f26; white-space: normal; overflow-wrap: anywhere; }
+.wa-diff del, .wa-fix del { background: #fde2e2; color: #b91c1c; text-decoration: line-through; text-decoration-thickness: 1.5px; border-radius: 4px; padding: 0 2px; }
+.wa-diff ins, .wa-fix ins { background: #d9f7e3; color: #166534; text-decoration: none; border-radius: 4px; padding: 0 2px; font-weight: 600; }
+.wa-clean { display: flex; align-items: center; gap: 6px; margin: 0; padding: 10px 14px; border-radius: 12px; background: #effbf2; color: #15803d; font-weight: 650; font-size: 14px; }
+.wa-edits { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.wa-edits li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; align-items: baseline; padding: 8px 12px; border-radius: 12px; border: 1px solid #eef0f4; }
+.wa-edits li small { grid-column: 2; color: #4b5563; font-size: 13px; line-height: 1.5; }
+.wa-fix { font-size: 14.5px; }
+.wa-fix i { margin: 0 6px; font-style: normal; color: #9ca3af; }
+.wa-kind { align-self: start; padding: 2px 8px; border-radius: 999px; font: 750 11px var(--font); background: #f2f3f7; color: #3a4150; white-space: nowrap; }
+.wa-kind.k-grammar { background: #fee2e2; color: #991b1b; }
+.wa-kind.k-vocab { background: #e0e7ff; color: #3730a3; }
+.wa-kind.k-spelling { background: #fef3c7; color: #92400e; }
+.wa-kind.k-punctuation { background: #e0f2fe; color: #075985; }
+.wa-kind.k-style { background: #f3e8ff; color: #6b21a8; }
+.wa-kind.k-task { background: #ffedd5; color: #9a3412; }
+.wa-targets { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.wa-targets li { display: grid; grid-template-columns: 18px auto minmax(0, 1fr); gap: 8px; align-items: baseline; font-size: 13.5px; color: #3a4150; }
+.wa-targets li.ok svg { color: #16a34a; }
+.wa-targets li.no svg { color: #dc2626; }
+.wa-targets b { color: #1c1f26; }
+.wa-better p { margin: 0; padding: 12px 14px; border-radius: 12px; background: var(--ai-soft); border-left: 3px solid var(--ai); font: 15.5px/1.75 var(--font); color: #2e1065; white-space: pre-line; }
+.wa-alts { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.wa-alts li { display: flex; align-items: center; gap: 6px; font-size: 14.5px; color: #1c1f26; }
+.wa-alts li::before { content: "•"; color: var(--ai); }
+.wa-tips { margin: 0; padding: 10px 14px; list-style: none; display: grid; gap: 6px; border-radius: 12px; background: #fffbeb; }
+.wa-tips li { display: flex; gap: 8px; align-items: flex-start; font-size: 13.5px; line-height: 1.5; color: #713f12; }
+.wa-tips svg { flex: none; margin-top: 2px; color: #d97706; }
+html body .edtech .wa-mini { display: inline-grid; place-items: center; width: 24px; height: 24px; min-height: 0; padding: 0; border-radius: 7px; border: 1px solid #e4e7ee; background: #fff; color: #6b7280; cursor: pointer; }
+html body .edtech .wa-mini:hover:not(:disabled) { border-color: var(--ai, #6d28d9); color: var(--ai, #6d28d9); background: #fff; }
+
+/* gợi ý ý tưởng */
+.wa-hint { display: grid; gap: 10px; justify-items: start; }
+.wa-hint-body { width: 100%; box-sizing: border-box; display: grid; gap: 10px; padding: 12px 14px; border-radius: 14px; border: 1px solid #ddd3fb; background: #faf8ff; animation: wa-in 0.25s ease; }
+.wa-ideas { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14px; line-height: 1.55; color: #3a4150; }
+.wa-ideas li { list-style: disc; }
+.wa-starters { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; }
+.wa-starters li { display: grid; gap: 1px; padding: 8px 10px; border-radius: 10px; background: #fff; border: 1px solid #ece7fb; }
+.wa-starters b { font-size: 14px; color: #2e1065; }
+.wa-starters span { font-size: 12.5px; color: #6b7280; }
+
+/* ---------- Nhập vai hội thoại ---------- */
+.wd-src, .wx-src { display: flex; gap: 4px; margin: 0; }
+html body .edtech .wr .wd-src button, html body .edtech .wr .wx-src button { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.wd-roles { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; font-size: 13px; color: #4b5563; }
+html body .edtech .wr .wd-roles button { padding: 5px 12px; border-radius: 999px; }
+html body .edtech .wr .wd-roles button.on { background: var(--accent-ink); border-color: transparent; color: #fff; }
+.wd-opts { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 10px; font-size: 13px; color: #4b5563; }
+.wd-opts label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.wd-chat { margin: 0; padding: 14px; list-style: none; display: grid; gap: 10px; border-radius: 18px; border: 1px solid #e4e7ee; background: #f7f8fb; }
+.wd-line { display: grid; gap: 3px; max-width: 82%; animation: wa-in 0.25s ease; }
+.wd-line.them { justify-self: start; }
+.wd-line.me { justify-self: end; justify-items: end; }
+.wd-who { font: 700 11.5px var(--font); color: #6b7280; padding: 0 6px; }
+.wd-bubble { display: grid; gap: 4px; padding: 10px 14px; border-radius: 16px; background: #fff; border: 1px solid #e4e7ee; }
+.wd-line.them .wd-bubble { border-top-left-radius: 6px; }
+.wd-line.me .wd-bubble { border-top-right-radius: 6px; background: var(--accent-soft); border-color: var(--accent-line); }
+.wd-line.me.now .wd-bubble { background: #fff; border: 1.5px dashed var(--accent); min-width: min(320px, 100%); }
+.wd-bubble p { margin: 0; font-size: 15px; line-height: 1.6; color: #1c1f26; }
+.wd-vi { display: flex; gap: 6px; align-items: flex-start; color: #6b7280 !important; font-size: 13.5px !important; }
+.wd-vi svg { flex: none; margin-top: 4px; }
+.wd-orig { color: #3a4150 !important; font-size: 13.5px !important; }
+.wd-orig small { display: inline-block; margin-right: 4px; padding: 1px 6px; border-radius: 6px; background: #fff; border: 1px solid #e4e7ee; font: 700 10.5px var(--font); color: #6b7280; text-transform: uppercase; letter-spacing: 0.04em; }
+.wd-turn { color: var(--accent-ink) !important; font-weight: 650; }
+.wd-sugg { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 12.5px; color: #6b7280; }
+.wd-sugg code { cursor: help; }
+html body .edtech .wd-spk { display: inline-grid; place-items: center; width: 22px; height: 22px; min-height: 0; padding: 0; vertical-align: -4px; border-radius: 7px; border: 0; background: #eef0f4; color: #6b7280; cursor: pointer; }
+html body .edtech .wd-spk:hover:not(:disabled) { background: var(--accent-soft); color: var(--accent-ink); }
+.wd-end { height: 0; }
+.wd-self { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 12px; background: #f7f8fb; font-size: 13.5px; color: #3a4150; }
+html body .edtech .wr .wd-self button { display: inline-flex; align-items: center; gap: 4px; }
+.wd-done { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 16px; background: #effbf2; border: 1px solid #bbf7d0; color: #15803d; }
+.wd-done > div { flex: 1; min-width: 200px; display: grid; gap: 2px; }
+.wd-done b { font-size: 15px; }
+.wd-done small { color: #3f6f52 !important; }
+html body .edtech .wr .wd-done button { display: inline-flex; align-items: center; gap: 6px; }
+
+/* ---------- Viết với cụm từ ---------- */
+html body .edtech .wr .wr-tasks button small { margin-left: auto; padding-left: 8px; color: #9ca3af; font-size: 11.5px; font-weight: 650; }
+.wx-score { margin-left: 6px; }
+.wx-target { margin: 6px 0 2px !important; font: 800 22px/1.35 var(--display) !important; color: #1c1f26; overflow-wrap: anywhere; }
+.wx-vi { margin: 0; color: var(--accent-ink); font-size: 14.5px; font-weight: 600; }
+.wx-use { margin: 4px 0 0; color: #4b5563; font-size: 13px; }
+.wx-task { margin: 10px 0 0; color: #1c1f26; font-size: 14px; font-weight: 650; }
+.wx-ctx { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; font-size: 13px; color: #4b5563; }
+html body .edtech .wr .wx-ex-btn { display: inline-flex; align-items: center; gap: 5px; margin-left: auto; padding: 4px 10px; font-size: 12.5px; }
+.wx-ex { margin: 10px 0 0; padding: 10px 12px; border-radius: 12px; background: #fff; border-left: 3px solid var(--accent); font-size: 14.5px; font-style: italic; color: #3a4150; line-height: 1.6; }
+
+@media (max-width: 760px) {
+  .wa-res { padding: 14px; }
+  .wa-res > header { align-items: flex-start; }
+  .wa-score { width: 62px; height: 62px; border-radius: 16px; }
+  .wa-score b { font-size: 22px; }
+  .wd-line { max-width: 94%; }
+  .wa-bar { justify-content: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { .wa-spin, .wa-busy, .wa-res, .wa-panel, .wd-line { animation: none !important; } }

@@ -6,7 +6,7 @@
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --test src/model.test.js src/listen/model.test.js src/listen/vocab.test.js src/listen/vi.test.js",
+    "test": "node --test src/model.test.js src/listen/model.test.js src/listen/vocab.test.js src/listen/vi.test.js src/ai-key-plan.test.js",
     "data": "node build.cjs",
     "import:collections": "node tools/import-collections.cjs"
   },

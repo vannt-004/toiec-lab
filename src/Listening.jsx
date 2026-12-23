@@ -3,7 +3,7 @@ import { result as logResult } from "./study-log.js";
 import {
   Headphones, Play, Pause, RotateCcw, RotateCw, Repeat, ChevronLeft, ChevronRight, Check, Eye, Lightbulb,
   PenLine, ListChecks, FileText, Keyboard, CheckCircle2, XCircle, Shuffle, Image as ImageIcon, RefreshCw, Volume2,
-  BookOpen, X, Languages, ChevronDown,
+  BookOpen, X, Languages, ChevronDown, Trophy,
 } from "lucide-react";
 import { Title, say } from "./shared.jsx";
 import { TOPICS, OTHER } from "./topics.js";
@@ -12,6 +12,8 @@ import { classifyItem, topicInfo } from "./listen/topic.js";
 import { buildUnits, rmsFrames, speechChunks, alignUnits, compare, clozeMask, hintOf, normWord } from "./listen/model.js";
 import "./listening.css";
 import { celebrate } from "./sound.js";
+import { ListenExam, bestExam, examMinutes } from "./ListenExam.jsx";
+import "./listen-hub.css";
 
 const MEDIA = "listening/";
 const KEY = "ets-listening-v1";
@@ -126,9 +128,9 @@ const questionsOf = (x) => (x.group ? x.questions : [{ q: x.q, question: x.quest
 /* ---------------- lưu tiến độ ---------------- */
 const readStore = () => {
   try {
-    return { quiz: {}, dict: {}, settings: {}, ...JSON.parse(localStorage.getItem(KEY) || "{}") };
+    return { quiz: {}, dict: {}, settings: {}, exams: {}, ...JSON.parse(localStorage.getItem(KEY) || "{}") };
   } catch {
-    return { quiz: {}, dict: {}, settings: {} };
+    return { quiz: {}, dict: {}, settings: {}, exams: {} };
   }
 };
 function useStore() {
@@ -1130,129 +1132,172 @@ function Hub({ data, flat, store, t, p, topic }) {
   };
   const href = (o) => "#/listening?" + new URLSearchParams(Object.entries({ t: test.test, p, topic, ...o }).filter(([, v]) => v)).toString();
   const info = topic && topicInfo(topic);
-  const chips = useRef(null),
-    tests = useRef(null);
+  const best = bestExam(store, test.test);
+  const exams = Object.values(store.exams || {}).flat();
+  const partQ = (k) => test.items.filter((x) => x.part === k).reduce((s, x) => s + questionsOf(x).length, 0);
+  const rail = useRef(null);
   useEffect(() => {
-    // dải chip / dải đề cuộn ngang trên điện thoại: đưa mục đang chọn vào giữa
-    for (const box of [chips.current, tests.current]) {
-      const on = box?.querySelector(".on");
-      if (box && on && box.scrollWidth > box.clientWidth) box.scrollLeft = on.offsetLeft - box.offsetLeft - (box.clientWidth - on.offsetWidth) / 2;
-    }
-  }, [topic, p, t]);
+    // thanh đề nằm ngang trên điện thoại: đưa đề đang chọn vào giữa
+    const box = rail.current,
+      on = box?.querySelector(".on");
+    if (box && on && box.scrollWidth > box.clientWidth) box.scrollLeft += on.getBoundingClientRect().left - box.getBoundingClientRect().left - (box.clientWidth - on.offsetWidth) / 2;
+  }, [t, topic]);
   return (
-    <div className="ls">
-      <Title title="Luyện nghe">Luyện nghe & chép chính tả · ETS 2026 · 10 đề</Title>
-      <div className="ls-stats">
-        <div>
-          <Headphones size={18} />
-          <b>{qTotal}</b>
-          <span>câu đã trả lời</span>
-        </div>
-        <div>
-          <CheckCircle2 size={18} />
-          <b>{qTotal ? Math.round((qOk / qTotal) * 100) + "%" : "–"}</b>
-          <span>độ chính xác</span>
-        </div>
-        <div>
-          <PenLine size={18} />
-          <b>{dicts.length}</b>
-          <span>bài đã chép xong</span>
-        </div>
-        <div>
-          <ListChecks size={18} />
-          <b>{dicts.length ? Math.round(dicts.reduce((s, x) => s + x.best, 0) / dicts.length) + "%" : "–"}</b>
-          <span>điểm chép TB</span>
-        </div>
-        {lastItem && (
-          <a className="ls-resume" href={`#/listening?id=${lastItem.id}`}>
-            <Play size={15} /> Tiếp tục: Test {lastItem.test} · {label(lastItem)}
-          </a>
-        )}
-      </div>
-      <div className={"ls-tests" + (topic ? " off" : "")} role="tablist" aria-label="Chọn đề" ref={tests}>
-        {data.map((d) => {
-          const n = d.items.filter((x) => store.quiz[x.id] || store.dict[x.id]).length;
-          const on = !topic && d.test === test.test;
-          return (
-            <a key={d.test} role="tab" aria-selected={on} className={on ? "on" : ""} href={href({ t: d.test, topic: "" })}>
-              Test {d.test}
-              <i style={{ "--w": (n / d.items.length) * 100 + "%" }} />
-            </a>
-          );
-        })}
-      </div>
-      <div className="ls-parts" role="tablist" aria-label="Chọn Part">
-        {[1, 2, 3, 4].map((k) => (
-          <a key={k} role="tab" aria-selected={k === p} className={k === p ? "on" : ""} href={href({ p: k })}>
-            <b>{PARTS[k][0]}</b> <span>{PARTS[k][1]}</span>
-          </a>
-        ))}
-        <span className="sp" />
-        <button type="button" className="ls-rand" onClick={pickRandom} disabled={!items.length} title="Bài ngẫu nhiên" aria-label="Bài ngẫu nhiên">
-          <Shuffle size={14} /> <span>Bài ngẫu nhiên</span>
-        </button>
-      </div>
-      <div className="ls-topics" role="group" aria-label="Lọc theo chủ đề" ref={chips}>
-        <a className={"ls-chip" + (!topic ? " on" : "")} href={href({ topic: "" })}>
-          Tất cả chủ đề
-        </a>
-        {TOPIC_LIST.filter((x) => counts.get(x.key)).map((x) => (
-          <a key={x.key} className={"ls-chip" + (topic === x.key ? " on" : "")} style={{ "--h": x.hue }} href={href({ topic: topic === x.key ? "" : x.key })} title={x.desc}>
-            <i /> {x.name} <small>{counts.get(x.key)}</small>
-          </a>
-        ))}
-      </div>
-      {info && (
-        <p className="ls-topic-head">
-          <b>{info.name}</b> · {items.length} bài {PARTS[p][0]} trong 10 đề
-          <a href={href({ topic: "" })} className="ls-clear">
-            <X size={13} /> Bỏ lọc
-          </a>
-        </p>
-      )}
-      <div className={"ls-grid p" + p}>
-        {items.map((x) => {
-          const s = itemStatus(x, store);
-          const nv = vocabOf(x).length;
-          return (
-            <a key={x.id} className="ls-item" href={`#/listening?id=${x.id}`}>
-              {x.image && <img src={MEDIA + "img/" + x.image} alt="" loading="lazy" />}
-              <span className="ls-item-h">
-                <b>
-                  {topic ? `Test ${x.test} · ` : ""}
-                  {label(x)}
-                </b>
-                {x.graphic && <ImageIcon size={13} aria-label="Có hình" />}
+    <div className="ls lh">
+      <Title title="Luyện nghe">Làm đề, nghe & trả lời từng bài, chép chính tả · ETS 2026 · 10 đề</Title>
+
+      <section className="lh-top">
+        <div className="lh-exam">
+          <span className="lh-exam-ico" aria-hidden="true">
+            <Headphones size={26} />
+          </span>
+          <div className="lh-exam-t">
+            <small>Làm đề nghe · Test {test.test}</small>
+            <b>Full test như phòng thi</b>
+            <span>
+              100 câu · khoảng {examMinutes(test.items)} phút · audio chạy liên tục, tô phiếu trả lời rồi nộp bài
+            </span>
+            <div className="lh-exam-parts">
+              {[1, 2, 3, 4].map((k) => (
+                <a key={k} href={`#/listening?exam=${test.test}&parts=${k}`}>
+                  {PARTS[k][0]} <small>{partQ(k)} câu</small>
+                </a>
+              ))}
+            </div>
+          </div>
+          <div className="lh-exam-go">
+            {best && (
+              <span className="lh-best" title="Kết quả full test cao nhất của đề này">
+                <Trophy size={14} /> {best.ok}/100{best.scaled ? ` · ≈${best.scaled}` : ""}
               </span>
-              {x.part > 2 && <span className="ls-item-q">{x.questions[0].question}</span>}
-              {x.part === 2 && <span className="ls-item-q">{x.speakers.join(" → ")}</span>}
-              <span className="ls-item-s">
-                {!topic && x.topic !== OTHER.key && <TopicTag k={x.topic} />}
-                {nv > 0 && (
-                  <em className="voc" title="Từ vựng của bài">
-                    <BookOpen size={11} /> {nv}
-                  </em>
-                )}
-                {s.quiz && (
-                  <em className={s.quiz} title="Kết quả trả lời">
-                    {s.quizText}
-                  </em>
-                )}
-                {s.dict && (
-                  <em className="dict" title="Chép chính tả">
-                    <PenLine size={11} /> {s.dict}
-                  </em>
-                )}
-              </span>
+            )}
+            <a className="lh-start" href={`#/listening?exam=${test.test}`}>
+              <Play size={16} /> Làm đề
             </a>
-          );
-        })}
+          </div>
+        </div>
+        <div className="lh-kpis">
+          <div>
+            <b>{qTotal}</b>
+            <span>câu đã trả lời</span>
+          </div>
+          <div>
+            <b>{qTotal ? Math.round((qOk / qTotal) * 100) + "%" : "–"}</b>
+            <span>độ chính xác</span>
+          </div>
+          <div>
+            <b>{exams.length}</b>
+            <span>lần làm đề</span>
+          </div>
+          <div>
+            <b>{dicts.length ? Math.round(dicts.reduce((s, x) => s + x.best, 0) / dicts.length) + "%" : "–"}</b>
+            <span>điểm chép TB · {dicts.length} bài</span>
+          </div>
+        </div>
+      </section>
+
+      <div className="lh-layout">
+        <nav className={"lh-rail" + (topic ? " off" : "")} aria-label="Chọn đề" ref={rail}>
+          {data.map((d) => {
+            const n = d.items.filter((x) => store.quiz[x.id] || store.dict[x.id]).length;
+            const b = bestExam(store, d.test);
+            const on = !topic && d.test === test.test;
+            return (
+              <a key={d.test} className={on ? "on" : ""} aria-current={on ? "true" : undefined} href={href({ t: d.test, topic: "" })}>
+                <span className="lh-rail-n">Test {d.test}</span>
+                <small>{b ? `${b.ok}/100` : `${n}/${d.items.length}`}</small>
+                <i className="lh-rail-bar" aria-hidden="true">
+                  <i style={{ width: (n / d.items.length) * 100 + "%" }} />
+                </i>
+              </a>
+            );
+          })}
+        </nav>
+
+        <section className="lh-main">
+          <div className="lh-tools">
+            <div className="lh-parts" role="tablist" aria-label="Chọn Part">
+              {[1, 2, 3, 4].map((k) => (
+                <a key={k} role="tab" aria-selected={k === p} className={k === p ? "on" : ""} href={href({ p: k })}>
+                  <b>{PARTS[k][0]}</b>
+                  <span>{PARTS[k][1]}</span>
+                </a>
+              ))}
+            </div>
+            <label className="lh-topic">
+              <span className="sr-only">Lọc theo chủ đề</span>
+              <select value={topic} onChange={(e) => (location.hash = href({ topic: e.target.value }))}>
+                <option value="">Mọi chủ đề · Test {test.test}</option>
+                {TOPIC_LIST.filter((x) => counts.get(x.key)).map((x) => (
+                  <option key={x.key} value={x.key}>
+                    {x.name} ({counts.get(x.key)} bài, 10 đề)
+                  </option>
+                ))}
+              </select>
+              <ChevronDown size={15} aria-hidden="true" />
+            </label>
+            <button type="button" className="lh-rand" onClick={pickRandom} disabled={!items.length} title="Mở một bài ngẫu nhiên chưa làm">
+              <Shuffle size={14} /> <span>Ngẫu nhiên</span>
+            </button>
+          </div>
+          {lastItem && !topic && (
+            <a className="lh-resume" href={`#/listening?id=${lastItem.id}`}>
+              <Play size={14} /> Tiếp tục bài đang nghe: <b>Test {lastItem.test} · {label(lastItem)}</b> <ChevronRight size={14} />
+            </a>
+          )}
+          {info && (
+            <p className="ls-topic-head">
+              <b>{info.name}</b> · {items.length} bài {PARTS[p][0]} trong 10 đề
+              <a href={href({ topic: "" })} className="ls-clear">
+                <X size={13} /> Bỏ lọc
+              </a>
+            </p>
+          )}
+          <div className={"ls-grid lh-grid p" + p}>
+            {items.map((x) => {
+              const s = itemStatus(x, store);
+              const nv = vocabOf(x).length;
+              return (
+                <a key={x.id} className={"ls-item" + (s.quiz ? " is-" + s.quiz : "")} href={`#/listening?id=${x.id}`}>
+                  {x.image && <img src={MEDIA + "img/" + x.image} alt="" loading="lazy" />}
+                  <span className="ls-item-h">
+                    <b>
+                      {topic ? `Test ${x.test} · ` : ""}
+                      {label(x)}
+                    </b>
+                    {x.graphic && <ImageIcon size={13} aria-label="Có hình" />}
+                  </span>
+                  {x.part > 2 && <span className="ls-item-q">{x.questions[0].question}</span>}
+                  {x.part === 2 && <span className="ls-item-q">{x.speakers.join(" → ")}</span>}
+                  <span className="ls-item-s">
+                    {!topic && x.topic !== OTHER.key && <TopicTag k={x.topic} />}
+                    {nv > 0 && (
+                      <em className="voc" title="Từ vựng của bài">
+                        <BookOpen size={11} /> {nv}
+                      </em>
+                    )}
+                    {s.quiz && (
+                      <em className={s.quiz} title="Kết quả trả lời">
+                        {s.quizText}
+                      </em>
+                    )}
+                    {s.dict && (
+                      <em className="dict" title="Chép chính tả">
+                        <PenLine size={11} /> {s.dict}
+                      </em>
+                    )}
+                  </span>
+                </a>
+              );
+            })}
+          </div>
+          {!items.length && <p className="ls-note">Không có bài nào thuộc chủ đề này ở {PARTS[p][0]}.</p>}
+          <p className="ls-tip">
+            Mẹo: làm full test để biết điểm, rồi mở lại từng câu sai để nghe & trả lời, xem transcript. Sau đó dùng <b>Chép chính tả</b> — bắt đầu ở <i>Điền từ · dễ</i>{" "}
+            0.85×, tăng dần tới <i>Chép cả câu</i> ở 1×.
+          </p>
+        </section>
       </div>
-      {!items.length && <p className="ls-note">Không có bài nào thuộc chủ đề này ở {PARTS[p][0]}.</p>}
-      <p className="ls-tip">
-        Mẹo: nghe & trả lời trước như thi thật, sau đó mở <b>Chép chính tả</b> để nghe từng câu — bắt đầu ở mức <i>Điền từ · dễ</i> với tốc độ 0.85×, rồi tăng dần
-        tới <i>Chép cả câu</i> ở 1×. Học <b>Từ vựng</b> của bài trước khi nghe lại để bắt kịp các cụm khó.
-      </p>
     </div>
   );
 }
@@ -1276,6 +1321,8 @@ export function Listening({ query }) {
         <p className="ls-note">{err || "Đang tải dữ liệu bài nghe…"}</p>
       </div>
     );
+  const exam = +params.get("exam");
+  if (exam) return <ListenExam data={data} test={exam} parts={params.get("parts")} mode={params.get("mode")} store={store} update={update} />;
   const id = params.get("id");
   const idx = id ? flat.findIndex((x) => x.id === id) : -1;
   if (idx >= 0) {

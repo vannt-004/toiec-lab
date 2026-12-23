@@ -1,10 +1,11 @@
 import React, { useEffect, useState } from "react";
-import { Volume2, Sparkles, AudioLines, ShieldCheck, Play, Mic } from "lucide-react";
+import { Volume2, Sparkles, AudioLines, ShieldCheck, Play, Mic, Bot } from "lucide-react";
 import { VoicePanel } from "./VoiceSettings.jsx";
 import { Title } from "./shared.jsx";
 import { soundOn, setSound, play, audioSettings, setAudioSettings } from "./sound.js";
 import { AMBIENTS, previewAmbient } from "./ambient.js";
 import { EL_META, glyphSvg } from "./element-art.js";
+import { AiSetup } from "./WritingAI.jsx";
 import "./sound-settings.css";
 
 const ORDER = ["thuy", "moc", "hoa", "tho", "kim"];
@@ -63,10 +64,10 @@ export function SoundSettings() {
 
   return (
     <div className="snd">
-      <Title title="Cài đặt">Giọng đọc, âm thao tác và âm nền giúp tập trung khi học.</Title>
+      <Title title="Cài đặt">Giọng đọc, âm thao tác, âm nền giúp tập trung và trợ lý AI chữa bài viết.</Title>
 
       <nav className="snd-jump" aria-label="Mục cài đặt">
-        {[["snd-voice", "Giọng đọc"], ["snd-ui", "Âm thao tác"], ["snd-amb", "Âm nền"], ["snd-guard", "Bài nghe"]].map(([id, l]) => (
+        {[["snd-voice", "Giọng đọc"], ["snd-ui", "Âm thao tác"], ["snd-amb", "Âm nền"], ["snd-guard", "Bài nghe"], ["snd-ai", "AI chữa bài"]].map(([id, l]) => (
           <a key={id} href={"#/settings"} onClick={(e) => { e.preventDefault(); document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" }); }}>{l}</a>
         ))}
       </nav>
@@ -128,6 +129,12 @@ export function SoundSettings() {
           hint="Khi phát bài nghe, câu chép chính tả hay phát âm từ, âm nền lặng hẳn và chỉ trở lại sau khi âm đó dừng." />
         <Switch on={s.muteListen} onChange={(v) => set({ muteListen: v })} label="Tắt âm nền trong trang Luyện nghe"
           hint="Giữ trang nghe hoàn toàn yên tĩnh, kể cả lúc chưa bấm phát." />
+      </section>
+
+      <section className="snd-card" id="snd-ai">
+        <h2><Bot size={18} /> AI chữa bài viết</h2>
+        <p className="snd-sub">Kết nối Google AI Studio (Gemini) để chấm điểm, sửa lỗi và gợi ý trong trang Luyện viết.</p>
+        <AiSetup />
       </section>
     </div>
   );

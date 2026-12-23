@@ -1,44 +1,27 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
-  PenLine, Mail, FileText, CheckCircle2, AlertTriangle, XCircle, Languages, Eye, EyeOff, Timer, Play, Pause, RotateCcw,
-  Copy, NotebookPen, Lightbulb, ChevronRight, ChevronLeft, RefreshCw, Check, ListChecks,
+  PenLine, Mail, FileText, Languages, Eye, EyeOff, Timer, Play, Pause, RotateCcw,
+  Copy, NotebookPen, Lightbulb, ChevronRight, ChevronLeft, RefreshCw, Check, ListChecks, MessagesSquare, Link2,
 } from "lucide-react";
 import { Title } from "./shared.jsx";
 import { TOPICS, topicMeta } from "./topics.js";
 import { EMAILS, ESSAYS, sentenceRound } from "./writing-library.js";
 import { flagWords } from "./watch.js";
 import { result as logResult } from "./study-log.js";
-import { checkSentence, checkEmail, checkEssay, countWords, passed, allGood, baseOf, TRANSITIONS } from "./writing-check.js";
+import { checkSentence, checkEmail, checkEssay, countWords, passed, baseOf, TRANSITIONS } from "./writing-check.js";
+import { Editor, Feedback, TopicChips, useStore } from "./writing-ui.jsx";
+import { useAiReview, AiHint, AiStatus, AiSetup } from "./WritingAI.jsx";
+import { DialogueMode, ExpressionMode } from "./WritingPlus.jsx";
 
-const KEY = "ets-writing-v1";
 const NOTES_KEY = "ets-quick-notes-v1";
 const MODES = [
   ["sentence", "Viết câu từ khóa", "Q1–5 · 1 câu với 2 từ cho sẵn", PenLine],
   ["email", "Trả lời email", "Q6–7 · phản hồi theo yêu cầu", Mail],
   ["essay", "Viết ý kiến", "Q8 · luận ngắn có lý do + ví dụ", FileText],
+  ["phrase", "Viết với cụm từ", "Cụm từ · mẫu câu · cấu trúc trong đề", Link2],
+  ["dialogue", "Nhập vai hội thoại", "Viết lời một vai trong hội thoại", MessagesSquare],
 ];
-const nf = (n) => n.toLocaleString("vi-VN");
 
-// ---- lưu nháp/tiến độ ----
-const readStore = () => {
-  try {
-    return { drafts: {}, done: {}, ...JSON.parse(localStorage.getItem(KEY) || "{}") };
-  } catch {
-    return { drafts: {}, done: {} };
-  }
-};
-function useStore() {
-  const [s, setS] = useState(readStore);
-  const update = (fn) =>
-    setS((cur) => {
-      const next = fn(cur);
-      try {
-        localStorage.setItem(KEY, JSON.stringify(next));
-      } catch {}
-      return next;
-    });
-  return [s, update];
-}
 function saveToNotes(title, text) {
   try {
     const list = JSON.parse(localStorage.getItem(NOTES_KEY) || "[]");
@@ -52,33 +35,6 @@ function saveToNotes(title, text) {
 }
 
 // ---- thành phần dùng chung ----
-function Feedback({ checks }) {
-  const Icon = { ok: CheckCircle2, warn: AlertTriangle, bad: XCircle };
-  const good = allGood(checks);
-  return (
-    <div className={`wr-feedback ${good ? "all" : passed(checks) ? "mostly" : "fail"}`} role="status">
-      <strong>
-        {good ? "Rất tốt! Đạt mọi tiêu chí tự động." : passed(checks) ? "Gần xong, còn vài điểm nên cải thiện." : "Chưa đạt, hãy xem các mục đỏ."}
-      </strong>
-      <ul>
-        {checks.map((c, i) => {
-          const I = Icon[c.status];
-          return (
-            <li key={i} className={c.status}>
-              <I size={16} />
-              <span>
-                {c.label}
-                {c.detail && c.status !== "ok" && <small>{c.detail}</small>}
-              </span>
-            </li>
-          );
-        })}
-      </ul>
-      <small className="wr-note">Máy chỉ kiểm tra từ khóa, độ dài và bố cục. Ngữ pháp và độ tự nhiên cần bạn tự đối chiếu với bài mẫu.</small>
-    </div>
-  );
-}
-
 const REVIEW = [
   "Chủ ngữ và động từ hợp nhau (số ít/số nhiều)",
   "Thì của động từ đúng với thời điểm nói tới",
@@ -154,48 +110,6 @@ function TimerBar({ t }) {
   );
 }
 
-function Editor({ value, onChange, min, rows = 8, placeholder, onCheck, disabled }) {
-  const n = countWords(value);
-  return (
-    <div className="wr-editor">
-      <textarea
-        value={value}
-        rows={rows}
-        spellCheck="true"
-        lang="en"
-        placeholder={placeholder}
-        onChange={(e) => onChange(e.target.value)}
-        onKeyDown={(e) => (e.ctrlKey || e.metaKey) && e.key === "Enter" && (e.preventDefault(), onCheck())}
-        aria-label="Bài viết của bạn"
-      />
-      <div className="wr-editor-foot">
-        <span className={min && n >= min ? "ok" : ""}>
-          {nf(n)} từ{min ? ` / tối thiểu ${min}` : ""}
-        </span>
-        <button type="button" className="wr-primary" disabled={disabled || !value.trim()} onClick={onCheck}>
-          <Check size={15} /> Kiểm tra bài viết
-        </button>
-      </div>
-    </div>
-  );
-}
-
-function TopicChips({ value, onChange, counts }) {
-  return (
-    <div className="wr-chips" role="group" aria-label="Lọc theo chủ đề">
-      <button type="button" className={!value ? "on" : ""} onClick={() => onChange("")}>
-        Tất cả
-      </button>
-      {TOPICS.filter((t) => !counts || counts[t.key]).map((t) => (
-        <button key={t.key} type="button" className={value === t.key ? "on" : ""} style={{ "--h": t.hue }} onClick={() => onChange(t.key)}>
-          {t.name.split(/[,&]/)[0].trim()}
-          {counts && <b>{counts[t.key]}</b>}
-        </button>
-      ))}
-    </div>
-  );
-}
-
 // ---- 1. Viết câu từ khóa ----
 function SentenceMode({ words }) {
   const [topic, setTopic] = useState("");
@@ -208,6 +122,16 @@ function SentenceMode({ words }) {
   const timer = useTimer(8, round);
   useEffect(() => (setIdx(0), setText({}), setRes({})), [round]);
   const task = round[idx];
+  const ai = useAiReview({
+    id: "sen:" + task?.id,
+    text: text[task?.id] || "",
+    build: () => ({
+      kind: "sentence",
+      context: `TOEIC Writing Q1–5 (write a sentence based on two words). Topic: ${topicMeta(task.topic)?.name || task.topic}.\nExamples from the tests: ${task.words.map((w) => `${baseOf(w.w)}: "${w.ex}"`).join(" / ")}`,
+      task: `Write ONE sentence that uses both words: ${task.words.map((w) => `"${baseOf(w.w)}" (${w.pos}; ${w.vi})`).join(" and ")}. The word form may change.`,
+      targets: task.words.map((w) => baseOf(w.w)),
+    }),
+  });
   if (!task) return <p className="wr-empty">Chưa đủ từ vựng để tạo đề cho chủ đề này.</p>;
   const check = () => {
     const checks = checkSentence(text[task.id] || "", task.words);
@@ -266,7 +190,9 @@ function SentenceMode({ words }) {
           rows={3}
           placeholder="Viết câu của bạn tại đây…"
           onCheck={check}
+          extra={ai.button}
         />
+        {ai.panel}
         {res[task.id] && (
           <>
             <Feedback checks={res[task.id]} />
@@ -366,8 +292,14 @@ function EmailMode() {
     [sample, setSample] = useState(false),
     timer = useTimer(10, task?.id);
   useEffect(() => setSample(false), [task?.id]);
+  const text = (task && store.drafts[task.id]) || "";
+  const emailCtx = () => `TOEIC Writing Q6–7 (respond to an e-mail).\nE-mail received:\nFrom: ${task.from}\nSubject: ${task.subject}\n${task.body.join("\n")}`;
+  const ai = useAiReview({
+    id: "mail:" + task?.id,
+    text,
+    build: () => ({ kind: "email", context: emailCtx(), task: `${task.task} (at least ${task.minWords} words)` }),
+  });
   if (!task) return <p className="wr-empty">Chưa có đề email.</p>;
-  const text = store.drafts[task.id] || "";
   const setText = (v) => update((s) => ({ ...s, drafts: { ...s.drafts, [task.id]: v } }));
   const check = () => {
     const checks = checkEmail(text, task);
@@ -419,8 +351,10 @@ function EmailMode() {
             ))}
           </ul>
         </details>
-        <Editor value={text} onChange={setText} min={task.minWords} rows={10} placeholder={"Dear …,\n\n…"} onCheck={check} />
+        <AiHint id={"mail:" + task.id} build={() => ({ context: emailCtx(), task: task.task, bank: task.phrases.map((p) => p.en) })} />
+        <Editor value={text} onChange={setText} min={task.minWords} rows={10} placeholder={"Dear …,\n\n…"} onCheck={check} extra={ai.button} />
         <Actions title={task.title} text={text} />
+        {ai.panel}
         {res[task.id] && (
           <>
             <Feedback checks={res[task.id]} />
@@ -454,8 +388,18 @@ function EssayMode() {
     [sample, setSample] = useState(false),
     timer = useTimer(30, task?.id);
   useEffect(() => setSample(false), [task?.id]);
+  const text = (task && store.drafts[task.id]) || "";
+  const ai = useAiReview({
+    id: "essay:" + task?.id,
+    text,
+    build: () => ({
+      kind: "essay",
+      context: "TOEIC Writing Q8 (write an opinion essay). The real test recommends about 300 words in 30 minutes.",
+      task: `${task.question} Give reasons and examples. (at least ${task.minWords} words)`,
+      targets: [],
+    }),
+  });
   if (!task) return <p className="wr-empty">Chưa có đề luận.</p>;
-  const text = store.drafts[task.id] || "";
   const setText = (v) => update((s) => ({ ...s, drafts: { ...s.drafts, [task.id]: v } }));
   const check = () => {
     const checks = checkEssay(text, task);
@@ -512,8 +456,10 @@ function EssayMode() {
             Từ nối nên dùng: {TRANSITIONS.filter((x) => /^(first|in addition|however|for example|therefore|in conclusion|as a result|on the other hand)$/.test(x)).join(", ")}
           </p>
         </details>
-        <Editor value={text} onChange={setText} min={task.minWords} rows={14} placeholder="Viết bài của bạn, xuống dòng để tách đoạn…" onCheck={check} />
+        <AiHint id={"essay:" + task.id + side} build={() => ({ context: "TOEIC Writing Q8 opinion essay.", task: `${task.question} The learner wants to ${side === "agree" ? "agree" : "disagree"}.`, bank: [...task.keywords, ...TRANSITIONS.slice(0, 12)] })} />
+        <Editor value={text} onChange={setText} min={task.minWords} rows={14} placeholder="Viết bài của bạn, xuống dòng để tách đoạn…" onCheck={check} extra={ai.button} />
         <Actions title={task.title} text={text} />
+        {ai.panel}
         {res[task.id] && (
           <>
             <Feedback checks={res[task.id]} />
@@ -533,6 +479,7 @@ function EssayMode() {
 }
 
 export function Writing({ words }) {
+  const [aiOpen, setAiOpen] = useState(false);
   const [mode, setMode] = useState(() => new URLSearchParams(location.hash.split("?")[1] || "").get("m") || "sentence");
   useEffect(() => {
     const f = () => setMode(new URLSearchParams(location.hash.split("?")[1] || "").get("m") || "sentence");
@@ -543,8 +490,16 @@ export function Writing({ words }) {
   return (
     <div className="wr">
       <Title title="Luyện viết">
-        Ba dạng bài theo TOEIC Writing: viết câu từ khóa, trả lời email và viết ý kiến. Bài được lưu nháp tự động, máy kiểm tra từ khóa, độ dài và bố cục rồi đối chiếu với bài mẫu.
+        Ba dạng bài TOEIC Writing cùng hai dạng luyện với cụm từ, mẫu câu, cấu trúc và hội thoại trong đề. Bài được lưu nháp tự động; AI (Google Gemini) chấm điểm, sửa lỗi và gợi ý cách viết hay hơn.
       </Title>
+      <div className="wa-bar">
+        <AiStatus open={aiOpen} onToggle={() => setAiOpen(!aiOpen)} />
+      </div>
+      {aiOpen && (
+        <div className="wa-panel">
+          <AiSetup onDone={() => setTimeout(() => setAiOpen(false), 900)} />
+        </div>
+      )}
       <div className="wr-modes" role="tablist">
         {MODES.map(([k, name, sub, Icon]) => (
           <button key={k} type="button" role="tab" aria-selected={m === k} className={m === k ? "on" : ""} onClick={() => (location.hash = `#/writing?m=${k}`)}>
@@ -556,7 +511,7 @@ export function Writing({ words }) {
           </button>
         ))}
       </div>
-      {m === "sentence" ? <SentenceMode words={words} /> : m === "email" ? <EmailMode /> : <EssayMode />}
+      {m === "sentence" ? <SentenceMode words={words} /> : m === "email" ? <EmailMode /> : m === "essay" ? <EssayMode /> : m === "phrase" ? <ExpressionMode /> : <DialogueMode />}
     </div>
   );
 }

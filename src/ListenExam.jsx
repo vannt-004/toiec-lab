@@ -1,0 +1,579 @@
+// Làm đề nghe: phát liên tục audio của cả đề (hoặc các Part đã chọn) như phòng thi, tô phiếu trả lời,
+// nộp bài → điểm theo Part, điểm quy đổi ước tính (full test) và danh sách câu sai để xem lại.
+// File audio ETS đã gồm lời dẫn, câu hỏi và khoảng dừng sau mỗi câu → chỉ cần nối các file với một quãng nghỉ ngắn.
+import React, { useEffect, useMemo, useRef, useState } from "react";
+import { Play, Pause, RotateCcw, ChevronLeft, ChevronRight, Send, Timer, Headphones, CheckCircle2, XCircle, MinusCircle, ArrowLeft, Trophy, ListChecks, Image as ImageIcon, Volume2, Flag } from "lucide-react";
+import { results as logResults } from "./study-log.js";
+import { celebrate } from "./sound.js";
+import "./listen-exam.css";
+
+const MEDIA = "listening/";
+export const PART_INFO = {
+  1: ["Part 1", "Mô tả tranh", "Chọn câu mô tả đúng nhất bức tranh."],
+  2: ["Part 2", "Hỏi – đáp", "Nghe câu hỏi và chọn câu đáp phù hợp nhất."],
+  3: ["Part 3", "Hội thoại", "Nghe hội thoại rồi trả lời 3 câu hỏi in sẵn."],
+  4: ["Part 4", "Bài nói", "Nghe bài nói rồi trả lời 3 câu hỏi in sẵn."],
+};
+// thời lượng trung bình một bài (giây) theo Part, để ước tính thời gian làm
+const AVG = { 1: 25, 2: 19, 3: 76, 4: 80 };
+const GAP = 1400; // nghỉ giữa hai file audio (ms)
+const questionsOf = (x) => (x.group ? x.questions : [{ q: x.q, question: x.question, options: x.options, answer: x.answer }]);
+const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+
+// Điểm quy đổi ước tính (thang 5–495) từ số câu đúng / 100. Bảng thật của ETS đổi theo từng đề; đây chỉ để tham khảo.
+export const scaledListening = (raw) => (raw <= 6 ? 5 : Math.min(495, Math.round((5 * raw + 20) / 5) * 5));
+export const examMinutes = (items) => Math.round(items.reduce((s, x) => s + AVG[x.part] + GAP / 1000, 0) / 60);
+
+export function bestExam(store, test) {
+  const list = (store.exams?.[test] || []).filter((e) => e.parts === "1234");
+  return list.length ? list.reduce((a, b) => (b.ok > a.ok ? b : a)) : null;
+}
+
+export function ListenExam({ data, test, parts: partsParam, mode: modeParam, store, update }) {
+  const t = data.find((d) => d.test === test) || data[0];
+  const [parts, setParts] = useState(() => new Set(String(partsParam || "1234").split("").map(Number).filter((p) => p >= 1 && p <= 4)));
+  const [mode, setMode] = useState(modeParam === "free" ? "free" : "real");
+  const [phase, setPhase] = useState("setup"); // setup · run · result
+  const items = useMemo(() => t.items.filter((x) => parts.has(x.part)).sort((a, b) => (a.q || +a.group.split("-")[0]) - (b.q || +b.group.split("-")[0])), [t, parts]);
+  const qs = useMemo(() => items.flatMap((x) => questionsOf(x).map((q) => ({ ...q, part: x.part, item: x }))), [items]);
+  const [result, setResult] = useState(null);
+
+  if (phase === "setup")
+    return <Setup t={t} data={data} items={items} qs={qs} parts={parts} setParts={setParts} mode={mode} setMode={setMode} store={store} onStart={() => setPhase("run")} />;
+  if (phase === "result" && result) return <Result t={t} res={result} onAgain={() => (setResult(null), setPhase("setup"))} />;
+  return (
+    <Run
+      t={t}
+      items={items}
+      qs={qs}
+      mode={mode}
+      onSubmit={(ans, secs) => {
+        const res = grade(t, items, qs, ans, parts, mode, secs);
+        save(update, res, items, qs, ans);
+        logResults("listening", qs.map((q) => ({ ok: ans[q.q] === q.answer, sub: "Làm đề" })));
+        celebrate(res.ok / res.total);
+        setResult(res);
+        setPhase("result");
+      }}
+      onQuit={() => setPhase("setup")}
+    />
+  );
+}
+
+/* ---------------- chọn đề ---------------- */
+function Setup({ t, data, items, qs, parts, setParts, mode, setMode, store, onStart }) {
+  const full = parts.size === 4;
+  const hist = (store.exams?.[t.test] || []).slice(-3).reverse();
+  const toggle = (p) => {
+    const n = new Set(parts);
+    n.has(p) ? n.size > 1 && n.delete(p) : n.add(p);
+    setParts(n);
+  };
+  return (
+    <div className="lx">
+      <a className="lx-back" href={`#/listening?t=${t.test}`}>
+        <ArrowLeft size={15} /> Luyện nghe
+      </a>
+      <header className="lx-hero">
+        <span className="lx-hero-ico">
+          <Headphones size={26} />
+        </span>
+        <div>
+          <small>Làm đề nghe</small>
+          <h1>Test {t.test}</h1>
+          <p>Audio phát liên tục như phòng thi, bạn tô đáp án trên phiếu. Nộp bài để xem điểm từng Part và câu sai.</p>
+        </div>
+      </header>
+
+      <section className="lx-card">
+        <h2>Chọn đề</h2>
+        <div className="lx-tests" role="radiogroup" aria-label="Chọn đề">
+          {data.map((d) => {
+            const b = bestExam(store, d.test);
+            return (
+              <a key={d.test} role="radio" aria-checked={d.test === t.test} className={d.test === t.test ? "on" : ""} href={`#/listening?exam=${d.test}&parts=${[...parts].sort().join("")}&mode=${mode}`}>
+                <b>{d.test}</b>
+                {b && <small>{b.ok}/100</small>}
+              </a>
+            );
+          })}
+        </div>
+
+        <h2>Phạm vi</h2>
+        <div className="lx-parts">
+          <button type="button" className={"lx-full" + (full ? " on" : "")} aria-pressed={full} onClick={() => setParts(new Set([1, 2, 3, 4]))}>
+            <b>Full test</b>
+            <small>Part 1–4 · 100 câu</small>
+          </button>
+          {[1, 2, 3, 4].map((p) => {
+            const n = t.items.filter((x) => x.part === p).reduce((s, x) => s + questionsOf(x).length, 0);
+            return (
+              <button key={p} type="button" className={!full && parts.has(p) ? "on" : ""} aria-pressed={!full && parts.has(p)} onClick={() => (full ? setParts(new Set([p])) : toggle(p))}>
+                <b>{PART_INFO[p][0]}</b>
+                <small>
+                  {PART_INFO[p][1]} · {n} câu
+                </small>
+              </button>
+            );
+          })}
+        </div>
+
+        <h2>Cách làm</h2>
+        <div className="lx-modes" role="radiogroup" aria-label="Cách làm">
+          <button type="button" role="radio" aria-checked={mode === "real"} className={mode === "real" ? "on" : ""} onClick={() => setMode("real")}>
+            <Flag size={18} />
+            <span>
+              <b>Như thi thật</b>
+              <small>Audio tự chạy hết đề, không quay lại câu trước. Được tạm dừng khi cần.</small>
+            </span>
+          </button>
+          <button type="button" role="radio" aria-checked={mode === "free"} className={mode === "free" ? "on" : ""} onClick={() => setMode("free")}>
+            <ListChecks size={18} />
+            <span>
+              <b>Luyện tự do</b>
+              <small>Audio vẫn tự chuyển câu, nhưng được nghe lại, lùi/tiến và nhảy câu trên phiếu.</small>
+            </span>
+          </button>
+        </div>
+
+        <div className="lx-go">
+          <p>
+            <b>{qs.length} câu</b> · khoảng <b>{examMinutes(items)} phút</b> · đeo tai nghe và chuẩn bị sẵn sàng.
+          </p>
+          <button type="button" className="lx-primary" onClick={onStart}>
+            <Play size={17} /> Bắt đầu làm bài
+          </button>
+        </div>
+      </section>
+
+      {hist.length > 0 && (
+        <section className="lx-card">
+          <h2>Lần làm gần đây · Test {t.test}</h2>
+          <ul className="lx-hist">
+            {hist.map((e) => (
+              <li key={e.at}>
+                <span>{new Date(e.at).toLocaleString("vi-VN", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}</span>
+                <span>{e.parts === "1234" ? "Full test" : "Part " + e.parts.split("").join(", ")}</span>
+                <b>
+                  {e.ok}/{e.total}
+                </b>
+                {e.scaled && <em>≈ {e.scaled}</em>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
+  );
+}
+
+/* ---------------- làm bài ---------------- */
+function Run({ t, items, qs, mode, onSubmit, onQuit }) {
+  const [i, setI] = useState(0),
+    [ans, setAns] = useState({}),
+    [paused, setPaused] = useState(false),
+    [ended, setEnded] = useState(false),
+    [time, setTime] = useState(0),
+    [dur, setDur] = useState(0),
+    [err, setErr] = useState(""),
+    [needTap, setNeedTap] = useState(false),
+    [secs, setSecs] = useState(0),
+    [over, setOver] = useState(null); // đếm ngược tự nộp khi hết audio
+  const el = useRef(null),
+    pre = useRef(null),
+    timer = useRef(0),
+    pausedRef = useRef(false);
+  if (!el.current) el.current = new Audio();
+  pausedRef.current = paused;
+  const it = items[i];
+  const last = i === items.length - 1;
+  const free = mode === "free";
+  const ansRef = useRef(ans);
+  ansRef.current = ans;
+
+  // sự kiện audio
+  useEffect(() => {
+    const a = el.current;
+    a.preload = "auto";
+    const on = {
+      ended: () => setEnded(true),
+      timeupdate: () => setTime(a.currentTime),
+      loadedmetadata: () => setDur(a.duration),
+      error: () => setErr("Không phát được audio của câu này."),
+      playing: () => (setNeedTap(false), setErr("")),
+    };
+    for (const [k, f] of Object.entries(on)) a.addEventListener(k, f);
+    return () => {
+      for (const [k, f] of Object.entries(on)) a.removeEventListener(k, f);
+      a.pause();
+      a.removeAttribute("src");
+      a.load();
+      clearTimeout(timer.current);
+    };
+  }, []);
+  // đổi câu → phát file của câu, tải trước file kế tiếp
+  useEffect(() => {
+    const a = el.current;
+    clearTimeout(timer.current);
+    setEnded(false);
+    setTime(0);
+    setDur(0);
+    setErr("");
+    a.src = MEDIA + "audio/" + it.audio;
+    if (!pausedRef.current) a.play().catch(() => setNeedTap(true));
+    const nx = items[i + 1];
+    if (nx) {
+      pre.current = new Audio();
+      pre.current.preload = "auto";
+      pre.current.src = MEDIA + "audio/" + nx.audio;
+    }
+  }, [i]);
+  // hết file → nghỉ ngắn rồi sang câu tiếp; hết đề → đếm ngược tự nộp
+  useEffect(() => {
+    if (!ended || paused) return;
+    if (!last) timer.current = setTimeout(() => setI((k) => Math.min(k + 1, items.length - 1)), GAP);
+    else setOver((o) => (o == null ? 15 : o));
+    return () => clearTimeout(timer.current);
+  }, [ended, paused, last]);
+  useEffect(() => {
+    if (over == null || paused) return;
+    if (over <= 0) return onSubmit(ansRef.current, secs);
+    const id = setTimeout(() => setOver(over - 1), 1000);
+    return () => clearTimeout(id);
+  }, [over, paused]);
+  // đồng hồ làm bài (không tính lúc tạm dừng)
+  useEffect(() => {
+    if (paused) return;
+    const id = setInterval(() => setSecs((s) => s + 1), 1000);
+    return () => clearInterval(id);
+  }, [paused]);
+
+  const togglePause = () => {
+    const a = el.current;
+    if (paused) {
+      setPaused(false);
+      if (!ended) a.play().catch(() => setNeedTap(true));
+    } else {
+      setPaused(true);
+      a.pause();
+    }
+  };
+  const goto = (k) => {
+    if (k < 0 || k >= items.length) return;
+    setOver(null);
+    setI(k);
+  };
+  const replay = () => {
+    const a = el.current;
+    a.currentTime = 0;
+    setEnded(false);
+    setPaused(false);
+    a.play().catch(() => setNeedTap(true));
+  };
+  const pick = (q, k) => setAns((s) => ({ ...s, [q]: k }));
+  const submit = () => {
+    const left = qs.length - Object.keys(ans).length;
+    if (left && !confirm(`Còn ${left} câu chưa chọn đáp án. Nộp bài luôn?`)) return;
+    el.current.pause();
+    onSubmit(ans, secs);
+  };
+  const quit = () => confirm("Thoát bài làm? Đáp án đã chọn sẽ không được lưu.") && (el.current.pause(), onQuit());
+
+  // phím tắt: A–D hoặc 1–4 tô câu đầu tiên chưa chọn của bài đang nghe; Space tạm dừng
+  useEffect(() => {
+    const h = (e) => {
+      if (e.target.closest?.("input,textarea,select") || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.code === "Space") {
+        e.preventDefault();
+        return togglePause();
+      }
+      const L = it.part === 2 ? "ABC" : "ABCD";
+      const k = /^[1-4]$/.test(e.key) ? L[+e.key - 1] : e.key.toUpperCase();
+      if (!k || !L.includes(k) || e.key.length !== 1) return;
+      const list = questionsOf(it);
+      const q = list.find((x) => !ansRef.current[x.q]) || list[list.length - 1];
+      pick(q.q, k);
+    };
+    addEventListener("keydown", h);
+    return () => removeEventListener("keydown", h);
+  });
+
+  const done = Object.keys(ans).length;
+  const pct = ((i + (dur ? Math.min(time / dur, 1) : 0)) / items.length) * 100;
+  const L = it.part === 2 ? "ABC" : "ABCD";
+  const byPart = [1, 2, 3, 4].map((p) => [p, qs.filter((q) => q.part === p)]).filter(([, l]) => l.length);
+  return (
+    <div className="lx lx-run">
+      <div className="lx-bar">
+        <button type="button" className="lx-ico" onClick={quit} aria-label="Thoát bài làm" title="Thoát">
+          <ArrowLeft size={17} />
+        </button>
+        <div className="lx-bar-t">
+          <b>
+            Test {t.test} · {PART_INFO[it.part][0]} <span>{PART_INFO[it.part][1]}</span>
+          </b>
+          <span className="lx-prog" aria-hidden="true">
+            <i style={{ width: pct + "%" }} />
+          </span>
+        </div>
+        <span className="lx-chip" title="Thời gian làm bài">
+          <Timer size={14} /> {fmt(secs)}
+        </span>
+        <span className="lx-chip">
+          <ListChecks size={14} /> {done}/{qs.length}
+        </span>
+        <button type="button" className="lx-submit" onClick={submit}>
+          <Send size={15} /> Nộp bài
+        </button>
+      </div>
+
+      <div className="lx-body">
+        <main className="lx-stage" aria-live="polite">
+          <div className={"lx-audio" + (paused ? " paused" : ended ? " ended" : "")}>
+            <button type="button" className="lx-play" onClick={needTap ? replay : togglePause} aria-label={paused || needTap ? "Phát" : "Tạm dừng"}>
+              {paused || needTap ? <Play size={20} /> : <Pause size={20} />}
+            </button>
+            <div className="lx-audio-t">
+              <b>{it.group ? `Câu ${it.group.replace("-", "–")}` : `Câu ${it.q}`}</b>
+              <span>{needTap ? "Bấm phát để tiếp tục audio" : paused ? "Đang tạm dừng" : ended ? (last ? "Đã hết phần nghe" : "Chuẩn bị câu tiếp…") : PART_INFO[it.part][2]}</span>
+            </div>
+            <span className="lx-eq" aria-hidden="true">
+              <i />
+              <i />
+              <i />
+              <i />
+            </span>
+            <span className="lx-time">
+              {fmt(time)} / {fmt(dur || 0)}
+            </span>
+            {free && (
+              <span className="lx-nav">
+                <button type="button" className="lx-ico" onClick={() => goto(i - 1)} disabled={i === 0} aria-label="Bài trước">
+                  <ChevronLeft size={16} />
+                </button>
+                <button type="button" className="lx-ico" onClick={replay} aria-label="Nghe lại bài này" title="Nghe lại">
+                  <RotateCcw size={15} />
+                </button>
+                <button type="button" className="lx-ico" onClick={() => goto(i + 1)} disabled={last} aria-label="Bài sau">
+                  <ChevronRight size={16} />
+                </button>
+              </span>
+            )}
+            <span className="lx-audio-bar" aria-hidden="true">
+              <i style={{ width: (dur ? (time / dur) * 100 : 0) + "%" }} />
+            </span>
+          </div>
+          {err && (
+            <p className="lx-err">
+              {err}{" "}
+              {!last && (
+                <button type="button" onClick={() => goto(i + 1)}>
+                  Bỏ qua câu này
+                </button>
+              )}
+            </p>
+          )}
+          {over != null && (
+            <div className="lx-over" role="status">
+              <Flag size={18} />
+              <span>
+                Hết phần nghe. Tự nộp bài sau <b>{over}</b> giây.
+              </span>
+              <button type="button" className="lx-primary" onClick={() => onSubmit(ansRef.current, secs)}>
+                <Send size={15} /> Nộp ngay
+              </button>
+            </div>
+          )}
+
+          <section key={it.id} className={"lx-item p" + it.part}>
+            {it.image && <img className="lx-photo" src={MEDIA + "img/" + it.image} alt={`Tranh câu ${it.q}`} />}
+            {it.graphic && (
+              <figure className="lx-graphic">
+                <img src={MEDIA + "img/" + it.graphic} alt="Hình đi kèm" />
+                <figcaption>
+                  <ImageIcon size={13} /> Hình đi kèm
+                </figcaption>
+              </figure>
+            )}
+            <div className="lx-qs">
+              {it.part === 2 && <p className="lx-mark">Mark your answer on your answer sheet.</p>}
+              {questionsOf(it).map((q) => (
+                <fieldset key={q.q} className="lx-q">
+                  <legend>
+                    <b>{q.q}.</b> {it.part > 2 ? q.question : it.part === 1 ? "Chọn câu mô tả đúng bức tranh" : "Chọn câu đáp phù hợp"}
+                  </legend>
+                  <div className={"lx-opts" + (it.part > 2 ? "" : " bubbles")}>
+                    {L.split("").map((k) => (
+                      <button key={k} type="button" className={ans[q.q] === k ? "on" : ""} aria-pressed={ans[q.q] === k} onClick={() => pick(q.q, k)}>
+                        <span className="lx-bub">{k}</span>
+                        {it.part > 2 && <span className="lx-otext">{q.options[k]}</span>}
+                      </button>
+                    ))}
+                  </div>
+                </fieldset>
+              ))}
+            </div>
+          </section>
+          <p className="lx-keys">
+            Phím tắt: <kbd>A</kbd>–<kbd>D</kbd> hoặc <kbd>1</kbd>–<kbd>4</kbd> tô đáp án · <kbd>Space</kbd> tạm dừng
+          </p>
+        </main>
+
+        <aside className="lx-sheet" aria-label="Phiếu trả lời">
+          <h3>Phiếu trả lời</h3>
+          {byPart.map(([p, list]) => (
+            <div key={p} className="lx-sheet-part">
+              <small>{PART_INFO[p][0]}</small>
+              <div className="lx-cells">
+                {list.map((q) => {
+                  const k = items.indexOf(q.item);
+                  const cls = (ans[q.q] ? "a" : "") + (k === i ? " now" : "") + (k < i && !ans[q.q] ? " miss" : "");
+                  return (
+                    <button key={q.q} type="button" className={cls} disabled={!free} onClick={() => goto(k)} title={free ? `Tới câu ${q.q}` : undefined} aria-label={`Câu ${q.q}${ans[q.q] ? ", đã chọn " + ans[q.q] : ""}`}>
+                      <span>{q.q}</span>
+                      <b>{ans[q.q] || ""}</b>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+        </aside>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------- chấm & lưu ---------------- */
+function grade(t, items, qs, ans, parts, mode, secs) {
+  const byPart = {};
+  for (const q of qs) {
+    const b = (byPart[q.part] ||= [0, 0]);
+    b[1]++;
+    if (ans[q.q] === q.answer) b[0]++;
+  }
+  const ok = qs.filter((q) => ans[q.q] === q.answer).length;
+  const key = [...parts].sort().join("");
+  return {
+    test: t.test,
+    at: Date.now(),
+    parts: key,
+    mode,
+    secs,
+    ok,
+    total: qs.length,
+    scaled: key === "1234" && qs.length === 100 ? scaledListening(ok) : null,
+    byPart,
+    rows: qs.map((q) => ({ q: q.q, part: q.part, id: q.item.id, pick: ans[q.q] || "", answer: q.answer, question: q.item.part > 2 ? q.question : "" })),
+  };
+}
+function save(update, res, items, qs, ans) {
+  update((s) => {
+    const quiz = { ...s.quiz };
+    // ghi kết quả từng bài vào tiến độ chung để trang tổng và tab "Nghe & trả lời" thấy
+    for (const x of items) {
+      const list = questionsOf(x);
+      const picks = {};
+      for (const q of list) if (ans[q.q]) picks[q.q] = ans[q.q];
+      if (!Object.keys(picks).length) continue;
+      quiz[x.id] = { picks, ok: list.filter((q) => ans[q.q] === q.answer).length, total: list.length, at: res.at };
+    }
+    const prev = s.exams?.[res.test] || [];
+    const entry = { at: res.at, parts: res.parts, mode: res.mode, secs: res.secs, ok: res.ok, total: res.total, scaled: res.scaled, byPart: res.byPart, picks: ans };
+    return { ...s, quiz, exams: { ...(s.exams || {}), [res.test]: [...prev, entry].slice(-8) } };
+  });
+}
+
+/* ---------------- kết quả ---------------- */
+function Result({ t, res, onAgain }) {
+  const [all, setAll] = useState(false);
+  const rows = all ? res.rows : res.rows.filter((r) => r.pick !== r.answer);
+  const pct = Math.round((res.ok / res.total) * 100);
+  const tone = pct >= 85 ? "good" : pct >= 60 ? "mid" : "bad";
+  return (
+    <div className="lx">
+      <a className="lx-back" href={`#/listening?t=${t.test}`}>
+        <ArrowLeft size={15} /> Luyện nghe
+      </a>
+      <section className={"lx-score " + tone}>
+        <Trophy size={28} />
+        <div className="lx-score-main">
+          <small>
+            Test {t.test} · {res.parts === "1234" ? "Full test" : "Part " + res.parts.split("").join(", ")} · {fmt(res.secs)}
+          </small>
+          <b>
+            {res.ok}
+            <span>/{res.total} câu đúng</span>
+          </b>
+          <span className="lx-pct">{pct}%</span>
+        </div>
+        {res.scaled != null && (
+          <div className="lx-scaled" title="Quy đổi ước tính, chỉ để tham khảo">
+            <b>{res.scaled}</b>
+            <small>/495 · ước tính</small>
+          </div>
+        )}
+      </section>
+
+      <section className="lx-card">
+        <h2>Theo từng Part</h2>
+        <ul className="lx-byp">
+          {Object.entries(res.byPart).map(([p, [ok, n]]) => (
+            <li key={p}>
+              <span>
+                <b>{PART_INFO[p][0]}</b> {PART_INFO[p][1]}
+              </span>
+              <span className="lx-byp-bar" aria-hidden="true">
+                <i style={{ width: (ok / n) * 100 + "%" }} />
+              </span>
+              <b>
+                {ok}/{n}
+              </b>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="lx-card">
+        <div className="lx-review-h">
+          <h2>{all ? "Tất cả câu" : `Câu sai và bỏ trống (${res.rows.filter((r) => r.pick !== r.answer).length})`}</h2>
+          <button type="button" onClick={() => setAll(!all)}>
+            {all ? "Chỉ câu sai" : "Xem tất cả"}
+          </button>
+        </div>
+        {rows.length ? (
+          <ul className="lx-review">
+            {rows.map((r) => {
+              const st = !r.pick ? "skip" : r.pick === r.answer ? "ok" : "no";
+              const Icon = st === "ok" ? CheckCircle2 : st === "no" ? XCircle : MinusCircle;
+              return (
+                <li key={r.q} className={st}>
+                  <Icon size={16} />
+                  <b>Câu {r.q}</b>
+                  <span className="lx-rv-q">{r.question || PART_INFO[r.part][1]}</span>
+                  <span className="lx-rv-a">
+                    {r.pick ? <>Bạn: <em>{r.pick}</em></> : "Bỏ trống"} · Đáp án: <em>{r.answer}</em>
+                  </span>
+                  <a href={`#/listening?id=${r.id}&tab=script`}>
+                    <Volume2 size={13} /> Nghe lại
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        ) : (
+          <p className="lx-perfect">
+            <CheckCircle2 size={16} /> Không sai câu nào. Xuất sắc!
+          </p>
+        )}
+      </section>
+
+      <div className="lx-end">
+        <button type="button" className="lx-primary" onClick={onAgain}>
+          <RotateCcw size={15} /> Làm lại / đề khác
+        </button>
+        <a href={`#/listening?t=${t.test}`}>Về trang Luyện nghe</a>
+      </div>
+    </div>
+  );
+}

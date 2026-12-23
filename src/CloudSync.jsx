@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Cloud, CloudOff, CloudUpload, CloudDownload, RefreshCw, LogOut, AlertTriangle, ExternalLink, FolderOpen } from "lucide-react";
 import { enabled, snapshot, signIn, signOut, sync, useRemote, keepLocal } from "./cloud-sync.js";
+import { aiConf } from "./ai.js";
 import "./cloud.css";
 
 const ago = (t) => {
@@ -178,7 +179,7 @@ export function CloudSync() {
                     setOpen(false);
                   }}
                 >
-                  <LogOut size={14} /> Đăng xuất (dữ liệu trên máy vẫn giữ nguyên)
+                  <LogOut size={14} /> {aiConf().synced ? "Đăng xuất (tiến độ vẫn giữ, key AI đồng bộ sẽ gỡ khỏi máy này)" : "Đăng xuất (dữ liệu trên máy vẫn giữ nguyên)"}
                 </button>
               </>
             )}
