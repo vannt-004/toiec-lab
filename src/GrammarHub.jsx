@@ -11,16 +11,16 @@ import "./grammar.css";
 
 const PAGE = 40;
 const META = {
-  grammar: { title: "Ngữ pháp", lead: "Chọn một chủ điểm: đọc quy tắc rồi chơi thử thách bằng câu Part 5 thật." },
-  structures: { title: "Cấu trúc theo câu", lead: "Cấu trúc mà từng câu Part 5/6 kiểm tra, gom theo chủ điểm ngữ pháp." },
-  phrases: { title: "Cụm từ & collocation", lead: "Nhóm theo thứ đi kèm phía sau: V-ing, to V, mệnh đề, danh từ hay cụm cố định." },
-  patterns: { title: "Mẫu câu email & thông báo", lead: "Câu mẫu theo tình huống, gặp nhiều ở Part 6 và Part 7." },
+  grammar: { title: "Ngữ pháp" },
+  structures: { title: "Cấu trúc theo câu" },
+  phrases: { title: "Cụm từ & collocation" },
+  patterns: { title: "Mẫu câu email & thông báo" },
 };
 const GAME_INFO = {
-  quiz: { icon: Swords, name: "Thử thách", desc: "Trắc nghiệm 3 tim, combo cộng điểm" },
-  fill: { icon: Swords, name: "Điền cụm", desc: "Chọn cụm đúng cho chỗ trống trong câu" },
-  pair: { icon: Puzzle, name: "Ghép nghĩa", desc: "Ghép tiếng Anh với nghĩa, tính giờ" },
-  order: { icon: Shuffle, name: "Xếp câu", desc: "Bấm các mảnh để dựng lại câu" },
+  quiz: { icon: Swords, name: "Thử thách" },
+  fill: { icon: Swords, name: "Điền cụm" },
+  pair: { icon: Puzzle, name: "Ghép nghĩa" },
+  order: { icon: Shuffle, name: "Xếp câu" },
 };
 const LABEL = { quiz: "Thử thách", fill: "Điền cụm", pair: "Ghép nghĩa", order: "Xếp câu" };
 
@@ -123,6 +123,25 @@ function initialGroup(kind, groups) {
   return groups.some((g) => g.id === id) ? id : groups[0]?.id;
 }
 
+// Thổ: đồi giấy với một bậc ruộng cho mỗi nhóm (dưới rộng, trên hẹp). Bậc ≥80% vàng đậm,
+// bậc đang luyện ngả vàng theo điểm, bậc chưa làm màu đất nhạt.
+function Terraces({ scores }) {
+  const n = scores.length || 1, top = 6, base = 46, h = (base - top) / n;
+  const hill = "M2 46C10 40 16 22 26 12Q32 4 38 12C48 22 54 40 62 46Z";
+  return (
+    <svg className="gx-terrace" viewBox="0 0 64 48" aria-hidden="true">
+      <defs><clipPath id="gx-hill"><path d={hill} /></clipPath></defs>
+      <path d={hill} fill="#f3e8cf" />
+      <g clipPath="url(#gx-hill)">
+        {scores.map((s, i) => (
+          <rect key={i} x="0" width="64" y={base - (i + 1) * h + 0.5} height={h - 0.8}
+            fill={s >= 80 ? "#d39a35" : "#e2b45e"} opacity={s >= 80 ? 1 : (s / 100) * 0.75} />
+        ))}
+      </g>
+      <path d={hill} fill="none" stroke="#c99343" strokeOpacity=".45" strokeWidth=".8" />
+    </svg>
+  );
+}
 export function GrammarHub({ kind }) {
   const data = useMemo(grammarData, []);
   const meta = META[kind];
@@ -177,11 +196,20 @@ export function GrammarHub({ kind }) {
     );
 
   const count = (x) => (kind === "grammar" ? x.qs.filter((q) => q.part === 5).length : x.items.length);
+  // Thổ · nền móng: mỗi nhóm là một bậc ruộng trên đồi, sáng dần theo điểm minigame cao nhất.
+  const scores = groups.map((x) => groupBest(best, `${kind}:${x.id}`));
+  const mastered = scores.filter((v) => v >= 80).length;
   return (
     <div className="gx" data-kind={kind}>
       <header className="page-heading gx-heading">
         <h1>{meta.title}</h1>
-        <p>{meta.lead}</p>
+        <span className="gx-pyr" title={`${mastered}/${groups.length} nhóm đạt từ 80%`}>
+          <Terraces scores={scores} />
+          <b>
+            {mastered}
+            <small>/{groups.length}</small>
+          </b>
+        </span>
       </header>
       <div className="gx-layout">
         <nav className="gx-rail" aria-label="Nhóm" ref={railRef}>
@@ -234,7 +262,7 @@ export function GrammarHub({ kind }) {
                         </span>
                         <span className="gx-game-txt">
                           <b>{GAME_INFO[t].name}</b>
-                          <small>{b ? `Cao nhất ${b.score.toLocaleString("vi-VN")} điểm · đúng ${b.pct}%` : GAME_INFO[t].desc}</small>
+                          {b && <small>{b.pct}%</small>}
                         </span>
                         <ArrowRight size={17} className="gx-game-go" />
                       </button>

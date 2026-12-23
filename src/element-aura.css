@@ -107,14 +107,11 @@ html[data-el] body :is(.ls-tests a.on, .ls-parts a.on, .ls-chip.on, .ls-seg butt
     color-mix(in srgb, var(--el-glow) 10%, white) 0%,
     color-mix(in srgb, var(--el-glow) 24%, white) 45%,
     color-mix(in srgb, var(--el-secondary) 14%, white) 100%);
-  background-size: 220% 100%;
   border-color: var(--el-border) !important;
   color: var(--el-primary);
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--el-glow) 20%, transparent),
               0 6px 16px -10px color-mix(in srgb, var(--el-secondary) 70%, transparent) !important;
-  animation: el-surface 7s ease-in-out infinite alternate;
 }
-@keyframes el-surface { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
 html[data-el] body .ls-parts a.on b, html[data-el] body .ls-chip.on small { color: inherit; }
 html[data-el] body .ls-chip.on i { box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px color-mix(in srgb, var(--el-glow) 55%, transparent) !important; }
 html[data-el] body :is(.ls-tests a, .ls-parts a, .ls-chip):not(.on):hover { border-color: var(--el-border); color: var(--el-primary); }
@@ -154,7 +151,7 @@ html[data-el] body .side .nav a.on .nav-label { color: var(--el-primary); }
   html[data-el] body .side .nav a.on { background-image: none; box-shadow: none !important; }
 }
 
-/* ---------- 1d. Badge "Hành …": viền sáng mảnh xoay + ánh sáng chạy ---------- */
+/* ---------- 1d. Badge "Hành …": viền gradient mảnh, đứng yên ---------- */
 html[data-el] body .el-seal {
   position: relative; isolation: isolate; overflow: hidden;
   border-color: transparent;
@@ -162,22 +159,14 @@ html[data-el] body .el-seal {
               conic-gradient(from var(--el-angle), var(--el-border), var(--el-glow), var(--el-secondary), var(--el-border) 40%, var(--el-border) 60%, var(--el-glow), var(--el-border)) border-box;
   color: var(--el-primary);
   box-shadow: 0 0 14px -4px color-mix(in srgb, var(--el-glow) 60%, transparent) !important;
-  animation: el-seal-in 0.5s var(--ease, ease) both, el-ring-spin 6s linear infinite;
+  animation: el-seal-in 0.5s var(--ease, ease) both;
 }
 html[data-el] body .el-seal svg { color: var(--el-secondary); }
 html[data-el] body .el-seal b { color: inherit; font-weight: 650; }
-html[data-el] body .el-seal::before {
-  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
-  background: linear-gradient(105deg, transparent 30%, color-mix(in srgb, var(--el-glow) 26%, transparent) 48%, rgba(255, 255, 255, 0.85) 52%, transparent 70%);
-  transform: translateX(-120%);
-  animation: el-shimmer 4.2s var(--el-ease) infinite;
-}
 html[data-el] body .el-seal::after {
   content: ""; position: absolute; z-index: -2; inset: 0; pointer-events: none;
   background: var(--el-tint);
 }
-@keyframes el-ring-spin { to { --el-angle: 360deg; } }
-@keyframes el-shimmer { 0%, 55% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
 
 /* ---------- Giảm chuyển động ---------- */
 @media (prefers-reduced-motion: reduce) {

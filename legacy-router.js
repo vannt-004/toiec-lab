@@ -49,44 +49,22 @@ const srs=id=>S.srs[id]||{b:0,d:0};
 const trashed=id=>!!(S.trash&&S.trash[id]);
 const vocabDue=l=>l.filter(v=>!trashed(v.id)&&srs(v.id).b>0&&srs(v.id).d<=day());
 const vocabNew=l=>l.filter(v=>!S.srs[v.id]);
-const activeVoc=()=>VOC.filter(v=>!trashed(v.id));
-const learned=()=>activeVoc().filter(v=>srs(v.id).b>=3).length;
 
 /* ---------- trang chủ ---------- */
 function home(){
  if(!T.length)return set(`<h1>${esc(window.ETS_ACTIVE_SOURCE?.label||'ETS Reading 2026')}</h1>${emptyData()}`);
  const ans=Object.values(S.ans),ok=ans.filter(a=>a.ok).length;
- const due=vocabDue(VOC).length;
  const byTopic={};Object.entries(S.ans).forEach(([id,a])=>{const q=QBY[id];if(!q)return;const k=q.topic;(byTopic[k]=byTopic[k]||{n:0,ok:0});byTopic[k].n++;if(a.ok)byTopic[k].ok++});
  const weak=Object.entries(byTopic).filter(([,v])=>v.n>=3).sort((a,b)=>a[1].ok/a[1].n-b[1].ok/b[1].n).slice(0,3);
- const streak=(()=>{let s=0,d=day();if(!S.days[d])d--;while(S.days[d]){s++;d--}return s})();
- const I=p=>`<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
- const IC={ear:'<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>',layers:'<path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/>',timer:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/>',cap:'<path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/>',check:'<rect x="3" y="3" width="18" height="18" rx="4"/><path d="m8 12 3 3 5-6"/>',link:'<path d="M9 17H7A5 5 0 0 1 7 7h2M15 7h2a5 5 0 0 1 0 10h-2M8 12h8"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/>',book:'<path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M19 17v4H6"/>',lang:'<path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/>',cal:'<rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/>',flame:'<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3.2.3 1 1 1.9 2.5 2.7Z"/>',trophy:'<path d="M6 9H4a2 2 0 0 1 0-4h2M18 9h2a2 2 0 0 0 0-4h-2M4 22h16M10 14.7V17c0 .6-.5 1-1 1.2C7.9 18.8 7 20.2 7 22M14 14.7V17c0 .6.5 1 1 1.2 1.1.6 2 2 2 3.8M18 2H6v7a6 6 0 0 0 12 0V2Z"/>',puzzle:'<path d="M15.4 3.6a2 2 0 0 1 3 3L17 8h2a2 2 0 0 1 2 2v2.5a2.5 2.5 0 1 0 0 5V20a2 2 0 0 1-2 2h-3.5a2.5 2.5 0 1 0-5 0H6a2 2 0 0 1-2-2v-3.5a2.5 2.5 0 1 0 0-5V8a2 2 0 0 1 2-2h3.5"/>',target:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>'};
- let best=null;try{(JSON.parse(localStorage.getItem(KEY+':exams'))||[]).forEach(h=>{if(h.score!=null&&(!best||h.score>best))best=h.score})}catch(e){}
- const pct=activeVoc().length?learned()/activeVoc().length*100:0;
- const app=(href,el,icon,name,badge)=>`<a class="ios-app" href="${href}" data-el="${el}"><span class="ios-ico">${I(IC[icon])}${badge?`<em>${badge>99?'99+':badge}</em>`:''}</span><b>${name}</b></a>`;
- set(`<h1 class="home-title">${esc(window.ETS_ACTIVE_SOURCE?.label||'ETS Reading 2026')}</h1>
- <div class="ios-widgets">
-  <a class="ios-widget" data-el="moc" href="#/vocab" title="Từ đã thuộc"><span class="ios-wico">${I(IC.book)}</span><b>${learned()}<small>/${activeVoc().length}</small></b><div class="bar"><i style="width:${pct}%"></i></div></a>
-  <a class="ios-widget" data-el="hoa" href="#/practice" title="Độ chính xác luyện đề · điểm Reading cao nhất (ước tính)"><span class="ios-wico">${I(best!=null?IC.trophy:IC.target)}</span><b>${best!=null?best+'<small>/495</small>':ans.length?Math.round(ok/ans.length*100)+'<small>%</small>':'–'}</b><span class="ios-wsub">${ans.length?Math.round(ok/ans.length*100)+'% · '+ans.length+' câu':''}</span></a>
-  <div class="ios-widget" data-el="kim" title="Ngày học liên tiếp"><span class="ios-wico">${I(IC.flame)}</span><b>${streak}<small> ngày</small></b></div>
- </div>
- <div class="ios-apps">
-  ${app('#/flash','moc','layers','Thẻ nhớ',due)}
-  ${app('#/vquiz','moc','check','Kiểm tra')}
-  ${app('#/flash?match=1','moc','puzzle','Ghép đôi')}
-  ${app('#/reading','moc','book','Bài đọc')}
-  ${app('#/schedule','moc','cal','Lịch học')}
-  ${app('#/practice','hoa','timer','Luyện đề')}
-  ${app('#/grammar','tho','cap','Ngữ pháp')}
-  ${app('#/phrases','tho','link','Cụm từ')}
-  ${app('#/patterns','tho','mail','Mẫu câu')}
-  ${app('#/listening','thuy','ear','Luyện nghe')}
-  ${app('#/translate','thuy','lang','Dịch')}
- </div>
- ${weak.length?`<h2 class="ios-h">${I(IC.target)} Cần luyện thêm</h2><div class="card ios-list">${weak.map(([k,v])=>`<a class="ios-row" href="#/practice?topic=${k}"><span>${esc(TOPIC[k]||k)}</span><div class="bar sp"><i style="width:${v.ok/v.n*100}%"></i></div><span class="muted">${v.ok}/${v.n}</span><span class="chev">›</span></a>`).join('')}</div>`:''}
- <p class="home-reset"><button class="btn sm ghost" id="reset" title="Xoá toàn bộ tiến độ trong trình duyệt này">Xoá tiến độ</button></p>`);
- $('#reset').onclick=()=>{if(confirm('Xoá toàn bộ tiến độ học?')){S={srs:{},ans:{},days:{}};save();home()}};
+ let best=null;try{(JSON.parse(localStorage.getItem(KEY+':exams'))||[]).forEach(h=>{if(h.score!=null&&(best==null||h.score>best))best=h.score})}catch(e){}
+ set('<div id="home-root"></div>');
+ document.getElementById('home-root').homeData={
+   state:S, best,
+   accuracy:ans.length?Math.round(ok/ans.length*100):null, answers:ans.length,
+   weak:weak.map(([id,v])=>({id,label:TOPIC[id]||id,...v})),
+   reset:()=>{if(confirm('Xoá toàn bộ tiến độ học?')){S={srs:{},ans:{},days:{}};save();home();dispatchEvent(new Event('storage'))}},
+ };
+ window.ETS_REACT?.render();
 }
 
 /* ---------- từ vựng (danh sách) ---------- */
@@ -216,7 +194,7 @@ function translateSetup(params){
  <label class="f">Phạm vi<select id="t-scope"><option value="all">Tất cả câu</option><option value="new">Chưa dịch lần nào</option><option value="weak">Đã dịch, điểm tốt nhất dưới 65%</option></select></label>
  <label class="f">Số câu<input id="t-n" type="number" min="1" max="1000" placeholder="Toàn bộ"></label>
  <label class="f">Thứ tự<select id="t-ord"><option value="seq">Theo thứ tự đề gốc</option><option value="rand">Xáo trộn</option></select></label></div>
- <div class="practice-scope-preview" id="t-prev" role="status"></div><div class="practice-config-actions"><button class="btn blue" id="t-go">Bắt đầu luyện dịch</button></div></section>`);
+ <div class="practice-scope-preview" id="t-prev" role="status"></div><div class="practice-config-actions"><button class="btn blue" id="t-go"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m6 3 15 9-15 9z"/></svg>Bắt đầu luyện dịch</button></div></section>`);
  if(params.test&&tests.includes(+params.test))$('#t-test').value=params.test;
  const scope=()=>{const t=$('#t-test').value,p=$('#t-part').value,sc=$('#t-scope').value;let l=pool.filter(q=>(t==='all'||q.test===+t)&&(p==='all'||q.part===+p));
   const rec=q=>(S.tr||{})[q.id];if(sc==='new')l=l.filter(q=>!rec(q));if(sc==='weak')l=l.filter(q=>rec(q)&&rec(q).best<65);

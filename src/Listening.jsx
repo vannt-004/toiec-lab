@@ -1,7 +1,7 @@
 import React, { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { result as logResult } from "./study-log.js";
 import {
-  Headphones, Play, Pause, RotateCcw, RotateCw, Repeat, ChevronLeft, ChevronRight, Check, Eye, Lightbulb,
+  Play, Pause, RotateCcw, RotateCw, Repeat, ChevronLeft, ChevronRight, Check, Eye, Lightbulb,
   PenLine, ListChecks, FileText, Keyboard, CheckCircle2, XCircle, Shuffle, Image as ImageIcon, RefreshCw, Volume2,
   BookOpen, X, Languages, ChevronDown, Trophy,
 } from "lucide-react";
@@ -9,6 +9,7 @@ import { Title, say } from "./shared.jsx";
 import { TOPICS, OTHER } from "./topics.js";
 import LISTEN_VOCAB from "./listen/vocab.json";
 import { classifyItem, topicInfo } from "./listen/topic.js";
+import { Lottie } from "./lottie.jsx";
 import { buildUnits, rmsFrames, speechChunks, alignUnits, compare, clozeMask, hintOf, normWord } from "./listen/model.js";
 import "./listening.css";
 import { celebrate } from "./sound.js";
@@ -1125,6 +1126,7 @@ function Hub({ data, flat, store, t, p, topic }) {
     qOk = quizDone.reduce((s, x) => s + x.ok, 0);
   const dicts = Object.values(store.dict).filter((x) => x.best != null);
   const lastItem = store.last && flat.find((x) => x.id === store.last);
+  const practiced = flat.filter((x) => store.quiz[x.id] || store.dict[x.id]).length;
   const pickRandom = () => {
     const pool = items.filter((x) => !store.quiz[x.id] && !store.dict[x.id]);
     const list = pool.length ? pool : items;
@@ -1148,14 +1150,15 @@ function Hub({ data, flat, store, t, p, topic }) {
 
       <section className="lh-top">
         <div className="lh-exam">
-          <span className="lh-exam-ico" aria-hidden="true">
-            <Headphones size={26} />
+          <span className="lh-pool" title={`Đã luyện ${practiced}/${flat.length} bài`}>
+            <Lottie name="water" progress={practiced / (flat.length || 1)} growMs={1600} label={`Đã luyện ${practiced}/${flat.length} bài`} />
+            <b>{Math.round((practiced / (flat.length || 1)) * 100)}%</b>
           </span>
           <div className="lh-exam-t">
-            <small>Làm đề nghe · Test {test.test}</small>
-            <b>Full test như phòng thi</b>
+            <small>Test {test.test}</small>
+            <b>Full test</b>
             <span>
-              100 câu · khoảng {examMinutes(test.items)} phút · audio chạy liên tục, tô phiếu trả lời rồi nộp bài
+              100 câu · {examMinutes(test.items)} phút
             </span>
             <div className="lh-exam-parts">
               {[1, 2, 3, 4].map((k) => (
@@ -1171,7 +1174,7 @@ function Hub({ data, flat, store, t, p, topic }) {
                 <Trophy size={14} /> {best.ok}/100{best.scaled ? ` · ≈${best.scaled}` : ""}
               </span>
             )}
-            <a className="lh-start" href={`#/listening?exam=${test.test}`}>
+            <a className="btn" href={`#/listening?exam=${test.test}`}>
               <Play size={16} /> Làm đề
             </a>
           </div>

@@ -11,7 +11,9 @@
     "import:collections": "node tools/import-collections.cjs"
   },
   "dependencies": {
+    "lottie-web": "^5.13.0",
     "lucide-react": "^0.468.0",
+    "pixi.js": "^8.24.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "two.js": "^0.8.26"

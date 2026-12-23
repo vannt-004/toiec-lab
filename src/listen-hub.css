@@ -7,7 +7,10 @@
 .lh-exam { position: relative; overflow: hidden; display: flex; align-items: center; gap: 18px; padding: 20px 22px; border-radius: 22px; border: 1px solid var(--accent-line, #cfe0ff);
   background: radial-gradient(90% 160% at 100% 0%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 60%), linear-gradient(135deg, #fff 30%, color-mix(in srgb, var(--accent) 8%, #fff)); }
 .lh-exam::after { content: ""; position: absolute; right: -40px; bottom: -60px; width: 200px; height: 200px; border-radius: 50%; border: 22px solid color-mix(in srgb, var(--accent) 10%, transparent); pointer-events: none; }
-.lh-exam-ico { flex: none; width: 58px; height: 58px; border-radius: 18px; display: grid; place-items: center; color: #fff; background: linear-gradient(145deg, var(--accent), var(--accent-ink)); }
+/* Thủy: hồ nước Lottie dâng theo số bài đã luyện */
+.lh-pool { flex: none; display: grid; justify-items: center; gap: 2px; width: 84px; }
+.lh-pool .lt { width: 84px; height: 84px; }
+.lh-pool b { font: 750 13px var(--font); color: var(--accent-ink); font-variant-numeric: tabular-nums; }
 .lh-exam-t { flex: 1; min-width: 0; display: grid; gap: 3px; }
 .lh-exam-t > small { font: 800 11.5px var(--font); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); }
 .lh-exam-t b { font: 800 22px/1.2 var(--display); color: var(--ls-ink); }
@@ -18,9 +21,6 @@
 .lh-exam-parts a:hover { border-color: var(--accent); color: var(--accent-ink); }
 .lh-exam-go { position: relative; z-index: 1; flex: none; display: grid; justify-items: end; gap: 8px; }
 .lh-best { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; background: #fff7e0; color: #92400e; font: 750 12.5px var(--font); }
-.lh-start { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 14px; border-bottom: 3px solid color-mix(in srgb, var(--accent-ink) 70%, #000); background: var(--accent-ink); color: #fff; font: 800 15px var(--font); text-decoration: none; transition: transform 0.15s, filter 0.15s; }
-.lh-start:hover { filter: brightness(1.1); transform: translateY(-1px); }
-.lh-start:active { transform: translateY(2px); }
 .lh-kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .lh-kpis > div { display: grid; align-content: center; gap: 2px; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--ls-line); background: #fff; }
 .lh-kpis b { font: 800 22px/1.1 var(--display); color: var(--ls-ink); font-variant-numeric: tabular-nums; }
@@ -79,7 +79,8 @@ html body .edtech .lh .lh-rand:hover:not(:disabled) { border-color: var(--accent
   .lh-rail a.on::before { left: 12px; right: 12px; top: auto; bottom: 2px; width: auto; height: 2px; }
   .lh-main { padding: 12px; border-radius: 16px; }
   .lh-exam { flex-wrap: wrap; padding: 16px; gap: 12px; }
-  .lh-exam-ico { width: 46px; height: 46px; border-radius: 14px; }
+  .lh-pool, .lh-pool .lt { width: 60px; }
+  .lh-pool .lt { height: 60px; }
   .lh-exam-t { flex-basis: calc(100% - 60px); }
   .lh-exam-go { flex-basis: 100%; grid-auto-flow: column; justify-content: space-between; align-items: center; }
   .lh-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }

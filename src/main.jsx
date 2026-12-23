@@ -45,6 +45,9 @@ import "./reading.css";
 import "./list-pages.css";
 import { flagWords } from "./watch.js";
 import { activeWords, viewState, withTrash } from "./trash.js";
+import { Home } from "./Home.jsx";
+import "./atlas.css";
+import "./actions.css";
 const KEY = window.ETS_PROGRESS_KEY || "ets-reading-2026-v1";
 const empty = () => ({
   srs: {},
@@ -319,17 +322,17 @@ function App() {
 }
 window.ETS_REACT = {
   dispose() {
-    const host = document.getElementById("vocabulary-root");
+    const host = document.querySelector("#vocabulary-root, #home-root");
     if (host?._root) {
       host._root.unmount();
       host._root = null;
     }
   },
   render() {
-    const host = document.getElementById("vocabulary-root");
+    const host = document.querySelector("#vocabulary-root, #home-root");
     if (host && !host._root) {
       host._root = createRoot(host);
-      host._root.render(<App />);
+      host._root.render(host.homeData ? <Home {...host.homeData} /> : <App />);
     }
   },
 };

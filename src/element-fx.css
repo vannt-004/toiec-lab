@@ -2,23 +2,20 @@
    Hiệu ứng Ngũ hành phía trên giao diện (element-fx.js)
    ===================================================================== */
 
-/* ---- Lớp hạt & chuyển cảnh: trên mọi thứ, không bắt chuột ---- */
+/* ---- Quầng màu khi đổi hành: trên mọi thứ, không bắt chuột ---- */
 .el-fx { position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; overflow: hidden; }
-.el-fx-p { position: absolute; will-change: transform, opacity; }
-.el-fx-p > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.el-bloom { position: absolute; inset: 0; opacity: 0; }
 
 /* ---- Thanh trên cùng: sạch, chỉ giữ sợi sáng ở đáy ---- */
 html body .motivation-bar { position: sticky; }
-/* viền đáy: sợi sáng gradient theo hành, có ánh chạy */
+/* viền đáy: sợi mảnh gradient theo hành */
 html[data-el] body .motivation-bar { border-bottom-color: transparent; }
 html[data-el] body .motivation-bar::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; z-index: 2; pointer-events: none;
   background: linear-gradient(90deg, transparent, var(--el-border) 18%, var(--el-secondary) 42%, var(--el-glow) 50%, var(--el-secondary) 58%, var(--el-border) 82%, transparent);
-  background-size: 200% 100%; animation: el-hairline 9s linear infinite;
 }
-@keyframes el-hairline { from { background-position: 0% 0; } to { background-position: -200% 0; } }
 
-/* ---- Glyph động cạnh tiêu đề trang ---- */
+/* ---- Glyph hành cạnh tiêu đề trang ---- */
 #view h1::after, main > h1::after, .page-heading h1::after, .home-title::after {
   content: ""; display: inline-block; width: 1.05em; height: 1.05em; margin-left: 0.32em; vertical-align: -0.1em;
   background: var(--el-anim) center / contain no-repeat;
@@ -26,7 +23,7 @@ html[data-el] body .motivation-bar::after {
 }
 @keyframes el-pop { from { transform: scale(0) rotate(-30deg); opacity: 0; } to { transform: none; opacity: 1; } }
 
-/* ---- Mục menu đang mở: glyph động ở cuối dòng ---- */
+/* ---- Mục menu đang mở: glyph hành ở cuối dòng ---- */
 html body .nav a.on::after {
   content: ""; flex: none; width: 20px; height: 20px; margin-left: auto;
   background: var(--el-anim) center / contain no-repeat;

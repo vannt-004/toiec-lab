@@ -32,6 +32,7 @@ import {
 import { play, celebrate } from "./sound.js";
 import { flagWords, wordsInSentence } from "./watch.js";
 import { real } from "./shared.jsx";
+import { FireBed, heatLevel } from "./FireBed.jsx";
 
 const L = "ABCD";
 const data = () => window.ETS_EXAM_DATA || { QS: [], TOPIC: {}, tests: [] };
@@ -559,6 +560,7 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
   const answers = review ? Object.fromEntries(Object.entries(review).map(([k, v]) => [k, v.sel])) : session.answers;
   const answered = qs.filter((q) => answers[q.id] != null).length;
   const flagged = qs.filter((q) => session.flags[q.id]).length;
+  const heat = qs.length ? answered / qs.length : 0;
   const low = remaining != null && remaining <= 300;
   const state = (q) => (review ? (review[q.id]?.sel == null ? "skip" : review[q.id].ok ? "ok" : "no") : answers[q.id] != null ? "done" : "");
   return (
@@ -734,7 +736,12 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
           )}
         </div>
 
-        <aside className={"xm-nav" + (navOpen ? " open" : "")} aria-label="Bảng câu hỏi">
+        <aside
+          className={"xm-nav" + (navOpen ? " open" : "") + (review ? "" : " xm-fire")}
+          aria-label="Bảng câu hỏi"
+          style={review ? undefined : { "--heat": heat }}
+          data-heat={review ? undefined : heatLevel(heat)}
+        >
           <div className="xm-nav-head">
             {review ? (
               <>
@@ -765,6 +772,7 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
           <div className="xm-progress">
             <i style={{ width: (answered / (qs.length || 1)) * 100 + "%" }} />
           </div>
+          <div className="xm-nav-scroll">
           {partList.map((p) => (
             <section key={p}>
               <h5>Part {p}</h5>
@@ -785,6 +793,8 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
               </div>
             </section>
           ))}
+          </div>
+          {!review && <FireBed heat={heat} count={answered} />}
           {!review && (
             <button className="btn xm-submit-side" onClick={onSubmit}>
               <Send size={15} /> Nộp bài

@@ -9,69 +9,35 @@ export const rankIndex = (key) => LEVELS.findIndex((l) => l.key === key);
 const tierPct = (score, level, next) =>
   next ? Math.max(4, Math.round(((score - level.min) / (next.min - level.min)) * 100)) : 100;
 
-// Khối tinh thể rank (kiểu huy hiệu bậc skin): rank càng cao, khối càng nhiều mặt cắt.
-// Mỗi mặt tô một sắc (f1 sáng → f4 tối) lấy từ biến --g1..--g4 của rank (cards.css);
-// Kim cương đổi màu liên tục, Vàng/Kim cương có ánh lóe và hạt lấp lánh.
-const GEMS = {
-  // đá thô chưa mài
-  new: [
-    ["f2", "12,3 19,8 20,19 13,25 5,21 4,9"],
-    ["f1", "12,3 19,8 12,12 4,9"],
-    ["f3", "12,12 19,8 20,19 13,25"],
-  ],
-  // viên thoi 4 mặt
-  seen: [
-    ["f1", "12,2 21,14 12,14"],
-    ["f2", "12,2 12,14 3,14"],
-    ["f3", "3,14 12,14 12,26"],
-    ["f4", "12,14 21,14 12,26"],
-  ],
-  // tinh thể lục giác 6 mặt
-  learning: [
-    ["f1", "12,1 20,6 12,14"],
-    ["f2", "4,6 12,1 12,14"],
-    ["f2", "20,6 20,21 12,14"],
-    ["f3", "4,21 4,6 12,14"],
-    ["f4", "12,27 20,21 12,14"],
-    ["f3", "4,21 12,14 12,27"],
-  ],
-  // ngọc giác cắt kiểu brilliant: mặt bàn, vai, đáy nhọn
-  solid: [
-    ["f1", "8,4 16,4 14,10 10,10"],
-    ["f2", "2,10 8,4 10,10"],
-    ["f2", "16,4 22,10 14,10"],
-    ["f3", "2,10 10,10 12,26"],
-    ["f1", "10,10 14,10 12,26"],
-    ["f4", "14,10 22,10 12,26"],
-  ],
-  // cụm tinh thể ba mũi
-  master: [
-    ["f3", "2,13 5,8 8,12 8,24 4,24"],
-    ["f4", "22,13 19,8 16,12 16,24 20,24"],
-    ["f1", "12,1 16,6 12,9"],
-    ["f2", "12,1 12,9 8,6"],
-    ["f1", "8,6 12,9 12,27 8,22"],
-    ["f3", "16,6 16,22 12,27 12,9"],
-  ],
+// Huy hiệu rank: lục giác pastel phẳng (cùng kiểu ô icon pastel của app, không bóng đổ),
+// bên trong là viên đá vẽ nét mảnh như icon lucide, càng lên rank càng được mài kỹ:
+// khoá → đá thoi → đá cắt giác → ngọc giác (Vàng) → ngọc giác sáng (Kim cương).
+// Màu, ánh kim chạy qua và hạt lấp lánh nằm ở cards.css (.rk[data-tier]).
+const GEM = ["M8.6 7h6.8l2.2 3.3-5.6 7.3-5.6-7.3Z", "M11.4 7 9.8 10.3l2.2 7.3 2.2-7.3L12.6 7", "M6.4 10.3h11.2"];
+const GLYPH = {
+  new: ["M9.4 11V9.3a2.6 2.6 0 0 1 5.2 0V11", "M8.6 11h6.8a1 1 0 0 1 1 1v4.2a1 1 0 0 1-1 1H8.6a1 1 0 0 1-1-1V12a1 1 0 0 1 1-1Z"],
+  seen: ["M12 6.8 17 12 12 17.2 7 12Z"],
+  learning: ["M12 6.6 17.2 10.8 12 17.6 6.8 10.8Z", "M6.8 10.8h10.4", "M12 10.8v6.8"],
+  solid: GEM,
+  master: GEM,
 };
-export function RankGem({ tier = "new", className = "" }) {
-  const shape = GEMS[tier] || GEMS.new;
+export function RankBadge({ tier = "new", className = "" }) {
+  const g = GLYPH[tier] || GLYPH.new;
   return (
-    <span className={"rk-gem " + className} data-gem={tier} aria-hidden="true">
-      <svg viewBox="0 0 24 28" focusable="false">
-        {shape.map(([f, pts], k) => (
-          <polygon key={k} className={f} points={pts} />
+    <span className={"rk " + className} data-tier={tier} aria-hidden="true">
+      <i className="rk-hex" />
+      <svg viewBox="0 0 24 24" focusable="false">
+        {tier === "master" && <path className="rk-fill" d={g[0]} />}
+        {g.map((d) => (
+          <path key={d} d={d} />
         ))}
-        <polygon className="glint" points={tier === "solid" ? "9,5 12,5 11,9 9.5,9" : "11,3 13,5 11,10"} />
       </svg>
-      <i className="rk-spark s1" />
-      <i className="rk-spark s2" />
-      <i className="rk-spark s3" />
+      {tier === "master" && <i className="rk-star" />}
     </span>
   );
 }
 
-// Thẻ từ kiểu thẻ game: khối tinh thể, khung và nền đổi theo rank; chủ đề là icon nhỏ.
+// Thẻ từ kiểu thẻ game: huy hiệu, khung và nền đổi theo rank; chủ đề là icon nhỏ.
 // Bấm để lật tại chỗ: mặt sau có IPA, ví dụ và các nút icon (nghe, học, từ khó, thùng rác, chi tiết).
 function Card({ w, m, topic, flipped, onFlip, onBusy, starred, inTrash, onStar, onStudy, onOpen, onTrash, onRestore, selecting = false, picked = false, onPick }) {
   const rank = rankIndex(m.level.key);
@@ -117,18 +83,9 @@ function Card({ w, m, topic, flipped, onFlip, onBusy, starred, inTrash, onStar, 
         }}
       >
         <div className="wc-face wc-front" inert={flipped ? true : undefined}>
-          {!locked && <RankGem tier={m.level.key} className="wc-ghost" />}
-          {rank >= 3 && (
-            <span className="wc-bling" aria-hidden="true">
-              <i />
-              <i />
-              <i />
-              <i />
-            </span>
-          )}
           <div className="wc-top">
             <span className="wc-tier">
-              <RankGem tier={m.level.key} />
+              <RankBadge tier={m.level.key} />
               <span className="wc-tier-name">{m.level.label}</span>
             </span>
             {selecting ? (

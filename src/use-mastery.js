@@ -25,10 +25,11 @@ export function useMastery(words, state) {
     const src = stats || EMPTY;
     const fn = (w) => {
       const e = src.get(w.id) || { q: 0, ok: 0, tries: 0, points: 0 };
-      const score = masteryScore(state.srs?.[w.id], e);
+      const fixed = state.mastery?.[w.id]; // chỉ chế độ xem thử có điểm cố định (model.js demoState)
+      const score = fixed ?? masteryScore(state.srs?.[w.id], e);
       return { score, level: levelOf(score), ...e };
     };
     fn.ready = !!stats;
     return fn;
-  }, [stats, state.srs]);
+  }, [stats, state.srs, state.mastery]);
 }

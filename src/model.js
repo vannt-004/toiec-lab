@@ -131,7 +131,12 @@ export function demoState(today) {
     plan,
     xp: 1260,
   };
+  // Điểm thông thạo cố định cho chế độ xem thử: xoay vòng đủ 5 rank (Chưa mở → Kim cương)
+  // để thấy hết các kiểu thẻ ngay trang đầu. Dữ liệu thật không có trường này.
+  const DEMO_SCORES = [0, 12, 35, 64, 92, 20, 48, 76, 100, 6];
+  s.mastery = {};
   MOCK.forEach((w, i) => {
+    s.mastery[w.id] = DEMO_SCORES[i % DEMO_SCORES.length];
     if (i % 5)
       s.srs[w.id] = {
         b: i % 3 ? 2 : 3,

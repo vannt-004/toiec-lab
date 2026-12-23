@@ -2,7 +2,13 @@
    Ngữ pháp · Cấu trúc · Cụm từ · Mẫu câu — bố cục hai cột + minigame
    ===================================================================== */
 .gx { --gx-card: #fff; --gx-line: var(--line, #e5e5ea); }
-.gx-heading p { margin: 4px 0 0; color: var(--ink2); font-size: 14px; }
+/* Thổ · kim tự tháp Lottie ở đầu trang: xây theo điểm minigame của các nhóm */
+.gx-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.gx-pyr { display: flex; align-items: center; gap: 8px; }
+.gx-terrace { width: 64px; height: 48px; display: block; }
+.gx-terrace rect { transition: opacity 0.6s ease, fill 0.6s ease; }
+.gx-pyr b { font: 700 22px/1 var(--font); color: var(--tho-ink, #634810); font-variant-numeric: tabular-nums; }
+.gx-pyr b small { font-size: 14px; font-weight: 550; color: var(--ink3); }
 .gx-layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 18px; align-items: start; margin-top: 14px; }
 
 /* thanh nhóm */

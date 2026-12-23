@@ -1,0 +1,75 @@
+/* =====================================================================
+   Không khí Ngũ hành (element-drift.js): vài hạt trôi qua màn hình, mức vừa phải.
+   Phía trên nội dung nhưng không bắt chuột; chỉ animate transform/opacity.
+   ===================================================================== */
+.el-drift { position: fixed; inset: 0; z-index: 30; pointer-events: none; overflow: hidden; contain: strict; }
+.dr-set { position: absolute; inset: 0; opacity: 0; transition: opacity 0.8s ease; }
+.dr-set.in { opacity: 1; }
+.dr-set.out { opacity: 0; }
+
+/* i: quỹ đạo (trôi từ điểm xuất phát một quãng --dx/--dy, hiện dần rồi tan) · b: hình hạt + nhịp lắc riêng */
+.dr-set > i {
+  position: absolute; left: var(--x); top: var(--y); width: var(--s); height: var(--s);
+  animation: dr-path var(--dur) linear var(--delay) infinite;
+  will-change: transform, opacity;
+}
+.dr-set > i > b { display: block; width: 100%; height: 100%; animation: var(--b-anim) var(--sway) ease-in-out infinite alternate; }
+@keyframes dr-path {
+  0% { transform: translate3d(0, 0, 0) rotate(0); opacity: 0; }
+  14% { opacity: var(--op, 0.8); }
+  80% { opacity: var(--op, 0.8); }
+  100% { transform: translate3d(var(--dx), var(--dy), 0) rotate(var(--rot)); opacity: 0; }
+}
+
+/* Hỏa: tro lửa — lõi kem, quầng cam, chập chờn và lắc nhẹ khi bay chéo lên */
+.dr-set[data-el="hoa"] { --op: 0.85; --b-anim: dr-ember; }
+.dr-set[data-el="hoa"] b {
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff8dc 0 20%, #ffc04f 36%, rgba(255, 112, 48, 0.55) 54%, rgba(255, 90, 40, 0) 72%);
+}
+@keyframes dr-ember {
+  from { transform: translateX(-7px) scale(0.8); opacity: 0.55; }
+  to { transform: translateX(7px) scale(1.12); opacity: 1; }
+}
+
+/* Mộc: lá hai sắc, chao lượn khi rơi */
+.dr-set[data-el="moc"] { --op: 0.8; --b-anim: dr-flutter; }
+.dr-set[data-el="moc"] > i { height: calc(var(--s) * 0.68); }
+.dr-set[data-el="moc"] b {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Cpath d='M0 10C8 0 22 0 30 10Z' fill='%236ccb8a'/%3E%3Cpath d='M0 10C8 20 22 20 30 10Z' fill='%233fa566'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+@keyframes dr-flutter {
+  from { transform: translateX(-14px) rotate(-24deg); }
+  to { transform: translateX(14px) rotate(28deg); }
+}
+
+/* Thủy: bọt nước trong, có đốm sáng, lắc nhẹ khi nổi */
+.dr-set[data-el="thuy"] { --op: 0.75; --b-anim: dr-wobble; }
+.dr-set[data-el="thuy"] b {
+  border-radius: 50%; border: 1.3px solid rgba(40, 140, 230, 0.5);
+  background: radial-gradient(circle at 34% 30%, rgba(255, 255, 255, 0.95) 0 14%, rgba(186, 224, 255, 0.35) 38%, rgba(120, 190, 250, 0.08) 70%);
+}
+@keyframes dr-wobble { from { transform: translateX(-8px); } to { transform: translateX(8px); } }
+
+/* Kim: ánh sao bốn cánh loé lên rồi tắt tại chỗ */
+.dr-set[data-el="kim"] { --op: 1; --b-anim: none; }
+.dr-set[data-el="kim"] b {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24'%3E%3Cpath d='M0-12C1.4-3 3-1.4 12 0 3 1.4 1.4 3 0 12-1.4 3-3 1.4-12 0-3-1.4-1.4-3 0-12Z' fill='%23e2c66e'/%3E%3C/svg%3E") center / contain no-repeat;
+  animation: dr-twinkle var(--dur) ease-in-out var(--delay) infinite;
+}
+.dr-set[data-el="kim"] > i:nth-child(3n) b { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24'%3E%3Cpath d='M0-12C1.4-3 3-1.4 12 0 3 1.4 1.4 3 0 12-1.4 3-3 1.4-12 0-3-1.4-1.4-3 0-12Z' fill='%23aab6c6'/%3E%3C/svg%3E"); }
+@keyframes dr-twinkle {
+  0%, 30%, 100% { transform: scale(0) rotate(0); }
+  50% { transform: scale(1) rotate(45deg); }
+  70% { transform: scale(0) rotate(90deg); }
+}
+
+/* Thổ: bụi nắng ấm trôi ngang, bồng bềnh lên xuống */
+.dr-set[data-el="tho"] { --op: 0.7; --b-anim: dr-bob; }
+.dr-set[data-el="tho"] b {
+  border-radius: 50%;
+  background: radial-gradient(circle, #f2c46b 0 34%, rgba(226, 169, 74, 0.4) 56%, rgba(226, 169, 74, 0) 74%);
+}
+@keyframes dr-bob { from { transform: translateY(-10px); } to { transform: translateY(10px); } }
+
+@media (prefers-reduced-motion: reduce) { .el-drift { display: none; } }

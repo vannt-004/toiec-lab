@@ -37,6 +37,8 @@ import { trashedWords, trashWords, restoreWords } from "./trash.js";
 import { parseItemId } from "./listen/vocab-merge.js";
 import { TopicPanel } from "./Topics.jsx";
 import { WatchPanel } from "./WatchPanel.jsx";
+import { Lottie } from "./lottie.jsx";
+import "./vocab-tree.css";
 import {
   SharedWordBadge,
   say,
@@ -49,39 +51,6 @@ import {
   Ring,
   Pronounce,
 } from "./shared.jsx";
-function Progress({ words, state }) {
-  const counts = { new: 0, review: 0, known: 0 };
-  words.forEach((w) => counts[status(state.srs[w.id])]++);
-  return (
-    <section className="hub-stats">
-      {[
-        ["new", "Chưa học", BookOpen, "Bắt đầu từ điều nhỏ nhất"],
-        ["review", "Đang ôn tập", Clock3, "Củng cố trí nhớ mỗi ngày"],
-        ["known", "Đã thuộc", CheckCircle2, "Những từ đã trở nên quen thuộc"],
-      ].map(([key, title, Icon, caption]) => (
-        <div className={`hub-stat ${key}-stat`} key={key}>
-          <span className="stat-icon">
-            <Icon size={20} />
-          </span>
-          <div>
-            <span>{title}</span>
-            <strong>
-              {counts[key].toLocaleString("vi-VN")}
-              <small>từ</small>
-            </strong>
-          </div>
-          <div className="stat-bottom-line">
-            <i
-              style={{
-                width: `${words.length ? (counts[key] / words.length) * 100 : 0}%`,
-              }}
-            />
-          </div>
-        </div>
-      ))}
-    </section>
-  );
-}
 function FocusMeaning({ meaning, hidden }) {
   const [revealed, R] = useState(false);
   useEffect(() => R(false), [hidden]);
@@ -117,6 +86,47 @@ const store = {
   },
 };
 const PAGE_SIZES = { list: [8, 20, 40], cards: [24, 48, 96] };
+// Mộc: icon của thẻ "Đã thuộc" là cây Lottie mọc theo vốn từ (căn bậc hai để vài chục từ đầu đã thấy cây nhú).
+function Progress({ words, state }) {
+  const counts = { new: 0, review: 0, known: 0 };
+  words.forEach((w) => counts[status(state.srs[w.id])]++);
+  const grow = 0.5 + 0.5 * Math.sqrt((counts.known + 0.35 * counts.review) / (words.length || 1));
+  return (
+    <section className="hub-stats">
+      {[
+        ["new", "Chưa học", BookOpen],
+        ["review", "Đang ôn tập", Clock3],
+        ["known", "Đã thuộc", null],
+      ].map(([key, title, Icon]) => (
+        <div className={`hub-stat ${key}-stat`} key={key}>
+          {Icon ? (
+            <span className="stat-icon">
+              <Icon size={20} />
+            </span>
+          ) : (
+            <span className="stat-icon stat-tree">
+              <Lottie name="tree" progress={grow} growMs={1800} viewBox="90 180 543 880" label="Cây từ vựng" />
+            </span>
+          )}
+          <div>
+            <span>{title}</span>
+            <strong>
+              {counts[key].toLocaleString("vi-VN")}
+              <small>từ</small>
+            </strong>
+          </div>
+          <div className="stat-bottom-line">
+            <i
+              style={{
+                width: `${words.length ? (counts[key] / words.length) * 100 : 0}%`,
+              }}
+            />
+          </div>
+        </div>
+      ))}
+    </section>
+  );
+}
 export function VocabListView({ words, allWords = words, state, update, start }) {
   const hashQ = new URLSearchParams(location.hash.split("?")[1] || "");
   const [filter, F] = useState({ part: hashQ.get("part") || "" }),
@@ -221,9 +231,7 @@ export function VocabListView({ words, allWords = words, state, update, start })
   return (
     <>
       <div className="heading-with-action">
-        <Title title="Từ vựng">
-          Khám phá, ghi nhớ và biến vốn từ thành lợi thế của bạn.
-        </Title>
+        <Title title="Từ vựng" />
         <button
           className="primary"
           disabled={!list.length || inTrash}

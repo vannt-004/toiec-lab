@@ -1,5 +1,6 @@
 import { installElementArt } from "./element-art.js";
 import { installElementFx } from "./element-fx.js";
+import { installElementDrift } from "./element-drift.js";
 // Ngũ hành: mỗi khu vực học mang một hành, quyết định màu nhấn (--accent) của trang.
 //  Kim  – tổng quan, thành tích   (bạc ánh kim)
 //  Mộc  – từ vựng, sinh trưởng    (xanh lá)
@@ -42,4 +43,5 @@ export function installElement() {
   addEventListener("hashchange", apply);
   installElementArt();
   installElementFx();
+  installElementDrift();
 }
