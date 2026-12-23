@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Ông Choi, người vừa gia nhập ban cố vấn, là một kế toán viên và nhà đầu tư giàu kinh nghiệm.",
+   "opts": [
+    "nhưng (liên từ)",
+    "mà / rằng (đại từ quan hệ / liên từ)",
+    "và (liên từ)",
+    "nhưng / tuy vậy (liên từ)"
+   ]
+  },
+  "102": {
+   "q": "150 khách đầu tiên đến công viên thể dục mới sẽ được tặng mỗi người một chai nước miễn phí.",
+   "opts": [
+    "chai, bình (n)",
+    "được đóng chai (adj / V3)",
+    "việc đóng chai (n / V-ing)",
+    "để đóng chai (to-V)"
+   ]
+  },
+  "103": {
+   "q": "Hướng dẫn vận hành máy in sẽ sớm được gửi qua e-mail cho nhân viên.",
+   "opts": [
+    "ngắn (adj)",
+    "sớm, chẳng bao lâu nữa (adv)",
+    "ngắn hơn (adj so sánh hơn)",
+    "đang rút ngắn (V-ing)"
+   ]
+  },
+  "104": {
+   "q": "Hàng chục khách hàng hài lòng đã đăng những bài đánh giá tích cực về Stellenbosch Cycle Works.",
+   "opts": [
+    "làm hài lòng (v)",
+    "hài lòng (adj / V3)",
+    "sự hài lòng (n)",
+    "làm hài lòng (v, ngôi 3 số ít)"
+   ]
+  },
+  "105": {
+   "q": "Cuốn tiểu thuyết bán chạy nhất của cô Lim đã được ca ngợi rộng rãi.",
+   "opts": [
+    "lần lượt, tương ứng (adv)",
+    "chặt chẽ, khít (adv)",
+    "một cách không vui (adv)",
+    "rộng rãi (adv)"
+   ]
+  },
+  "106": {
+   "q": "Trưởng phòng tiếp thị, cô Abyola, dự định gặp báo chí sau cuộc họp của cô ấy với phó chủ tịch.",
+   "opts": [
+    "của cô ấy (tính từ sở hữu)",
+    "cô ấy (đại từ chủ ngữ)",
+    "của cô ấy (đại từ sở hữu)",
+    "chính cô ấy (đại từ phản thân)"
+   ]
+  },
+  "107": {
+   "q": "Cuối tuần trước, Trung tâm Cộng đồng Terriville đã tổ chức một đêm trò chơi sôi động cho trẻ em trong khu phố.",
+   "opts": [
+    "có thể tháo rời (adj)",
+    "dồi dào, phong phú (adj)",
+    "sôi nổi, sôi động (adj)",
+    "hiện tại (adj)"
+   ]
+  },
+  "108": {
+   "q": "Ông Lenthe sẽ phát các bản sao chương trình hội thảo cho tất cả các quản lý trước sáng thứ Ba.",
+   "opts": [
+    "các bản sao (n, số nhiều)",
+    "máy photocopy (n)",
+    "bản sao (n, số ít) / sao chép (v)",
+    "việc sao chép (V-ing)"
+   ]
+  },
+  "109": {
+   "q": "Nhân viên đủ điều kiện được hưởng thêm ngày nghỉ phép sau khi họ đã làm việc được năm năm.",
+   "opts": [
+    "sau khi (liên từ)",
+    "không… cũng không (neither)",
+    "vì vậy (liên từ)",
+    "do đó (trạng từ)"
+   ]
+  },
+  "110": {
+   "q": "Các quản lý tại Afton Accounting được khuyến khích đưa ra phản hồi mang tính xây dựng cho nhân viên một cách thường xuyên.",
+   "opts": [
+    "xây dựng (v)",
+    "người xây dựng, nhà thầu (n)",
+    "mang tính xây dựng (adj)",
+    "sự xây dựng, công trình (n)"
+   ]
+  },
+  "111": {
+   "q": "Nhiều chợ nông sản hoạt động theo mùa, mở cửa vào mùa xuân và đóng cửa vào cuối mùa thu.",
+   "opts": [
+    "chủ đề (n)",
+    "cơ sở, nền tảng (n)",
+    "gốc rễ (n)",
+    "tổng số (n)"
+   ]
+  },
+  "112": {
+   "q": "Sự suy yếu của thị trường nhà ở tiếp tục kéo giảm lợi nhuận bất động sản.",
+   "opts": [
+    "yếu (adj)",
+    "một cách yếu ớt (adv)",
+    "sự yếu kém (n)",
+    "bị làm suy yếu (V3 / adj)"
+   ]
+  },
+  "113": {
+   "q": "Việc sáp nhập đột ngột giữa Alvy Brothers và Craford Enterprises đã khiến hầu hết các nhà phân tích tài chính bất ngờ.",
+   "opts": [
+    "cho phép, giúp có thể",
+    "sắp xếp",
+    "làm ngạc nhiên",
+    "nghi ngờ"
+   ]
+  },
+  "114": {
+   "q": "Trong tất cả những lỗi mà mọi người mắc phải ở văn phòng, không đọc soát lại e-mail là một trong những lỗi phổ biến nhất.",
+   "opts": [
+    "thường dân (n, số nhiều)",
+    "phổ biến nhất (adj so sánh nhất)",
+    "chung, giống nhau (cụm từ)",
+    "thường xuyên hơn (adv so sánh hơn)"
+   ]
+  },
+  "115": {
+   "q": "Sứ mệnh chính của Cayfair Global là vận chuyển và giao hàng hóa của khách hàng đúng thời hạn.",
+   "opts": [
+    "nhanh chóng, kịp thời",
+    "chính, chủ yếu",
+    "sáng, rực rỡ",
+    "gần nhất"
+   ]
+  },
+  "116": {
+   "q": "Giám sát bộ phận chịu trách nhiệm đảm bảo rằng tất cả đồ bảo hộ được cất giữ đúng cách vào cuối ca làm việc.",
+   "opts": [
+    "các trách nhiệm (n, số nhiều)",
+    "trách nhiệm (n)",
+    "một cách có trách nhiệm (adv)",
+    "chịu trách nhiệm (adj)"
+   ]
+  },
+  "117": {
+   "q": "Một dự án kéo dài ba năm đã nạo vét sâu bến cảng, giúp nó có thể đón những tàu chở hàng lớn nhất.",
+   "opts": [
+    "thủy triều",
+    "thuyền",
+    "bến cảng",
+    "hòn đảo"
+   ]
+  },
+  "118": {
+   "q": "Kết quả ban đầu của thí nghiệm khác hẳn so với dự kiến.",
+   "opts": [
+    "hoang dã (adj)",
+    "hoang dã nhất (adj so sánh nhất)",
+    "cực kỳ, hết sức (adv)",
+    "sự hoang dã (n)"
+   ]
+  },
+  "119": {
+   "q": "Bất chấp những lời phê bình gay gắt, bộ phim vẫn thành công lớn về doanh thu phòng vé.",
+   "opts": [
+    "trong suốt (giới từ)",
+    "về (giới từ)",
+    "mặc dù, bất chấp (giới từ)",
+    "trên, qua (giới từ)"
+   ]
+  },
+  "120": {
+   "q": "Chất trám dạng xịt đóng vai trò như một lớp bảo vệ giúp gạch lát của bạn không bị trầy xước.",
+   "opts": [
+    "đóng vai trò (v, ngôi 3 số ít)",
+    "đang hoạt động (V-ing)",
+    "hành động (n)",
+    "một cách tích cực (adv)"
+   ]
+  },
+  "121": {
+   "q": "Hợp đồng cải tạo công viên sẽ không được trao cho đến khi tất cả hồ sơ dự thầu đã được nộp.",
+   "opts": [
+    "cũng không (liên từ)",
+    "tiếp theo (adj / adv)",
+    "cho đến khi (liên từ)",
+    "bởi vì (liên từ)"
+   ]
+  },
+  "122": {
+   "q": "Một nghiên cứu gần đây cho thấy việc thay thế đường tinh luyện bằng siro phong có thể mang lại một số lợi ích quan trọng cho sức khỏe.",
+   "opts": [
+    "duy nhất",
+    "đầy đủ",
+    "pháp lý",
+    "sức khỏe"
+   ]
+  },
+  "123": {
+   "q": "Margie Fung nằm trong số những người đoạt giải tại cuộc thi nghệ thuật của Viện Sternetz.",
+   "opts": [
+    "từ (giới từ)",
+    "trên, ngay khi (giới từ)",
+    "trong số (giới từ)",
+    "vượt quá (giới từ)"
+   ]
+  },
+  "124": {
+   "q": "Đăng cập nhật quá thưa thớt trên mạng xã hội có thể khiến các doanh nghiệp nhỏ bị khách hàng lãng quên.",
+   "opts": [
+    "quên (v, ngôi 3 số ít)",
+    "quên (to-V chủ động)",
+    "đã bị quên (V3 bị động, thiếu trợ động từ)",
+    "bị lãng quên (to-V bị động)"
+   ]
+  },
+  "125": {
+   "q": "Lý tưởng cho phòng hội nghị, các tấm cách âm của chúng tôi được thiết kế đặc biệt để hấp thụ tiếng ồn nền không mong muốn.",
+   "opts": [
+    "cạnh tranh",
+    "hấp thụ",
+    "vượt qua",
+    "vẫn còn, duy trì"
+   ]
+  },
+  "126": {
+   "q": "Ông Sato sẽ gọi vào cuộc họp bằng mạng không dây của khách sạn.",
+   "opts": [
+    "đã dùng (quá khứ / V3)",
+    "sử dụng, bằng cách dùng (V-ing)",
+    "dùng (v nguyên mẫu)",
+    "đã từng dùng (quá khứ hoàn thành)"
+   ]
+  },
+  "127": {
+   "q": "Ông Ogbu không chỉ làm việc chăm chỉ cho dự án mà còn đào tạo cô Jeong để tiếp tục công việc.",
+   "opts": [
+    "một cách dễ tiếp cận (adv)",
+    "một cách siêng năng (adv)",
+    "một cách đầy biến cố (adv)",
+    "hoàn toàn (adv)"
+   ]
+  },
+  "128": {
+   "q": "Belker Auto cung cấp chế độ bảo hành mười năm cho những ai muốn yên tâm hơn.",
+   "opts": [
+    "cái này (đại từ số ít)",
+    "những người (đại từ số nhiều)",
+    "ai đó (đại từ bất định)",
+    "mọi người (đại từ bất định, số ít)"
+   ]
+  },
+  "129": {
+   "q": "Sau nhiều tháng lên kế hoạch, chương trình đọc sách cho học sinh của Nhà sách Lanton cuối cùng sẽ bắt đầu vào tháng Mười.",
+   "opts": [
+    "quan sát, tuân thủ",
+    "đại diện",
+    "bắt đầu, khởi động",
+    "truy cập, tiếp cận"
+   ]
+  },
+  "130": {
+   "q": "Các chuyên gia tư vấn độc lập có thể là nguồn đưa ra lời khuyên khách quan quý giá cho những doanh nhân mới khởi nghiệp.",
+   "opts": [
+    "chưa được thực hiện",
+    "không xác định, vô thời hạn",
+    "ngoan ngoãn, vâng lời",
+    "công bằng, khách quan"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Thư điện tử",
+   "text": "Đến: Nhóm Sáng tạo\nTừ: Camille Patel\nNgày: 9 tháng 12\nV/v: Đồng nghiệp nghỉ việc\n\nThân gửi các thành viên trong nhóm,\n\nNhư nhiều bạn đã biết gần đây, Claudia Hoffman sẽ kết thúc nhiệm kỳ giám đốc nghệ thuật vào thứ Hai, ngày 30 tháng 12. Sau mười năm đảm nhiệm [131] vai trò này, cô ấy sẽ nhận một thử thách nghề nghiệp mới tại Paris. [132] Ở đó, … Ông Molina đến từ Spencer Design sẽ trở thành giám đốc nghệ thuật mới của chúng ta. [133] Ông ấy sẽ gia nhập cùng chúng ta vào ngày 12 tháng 1.\n\nCá nhân tôi xin cảm ơn cô Hoffman vì khả năng lãnh đạo tuyệt vời của cô ấy. Cô ấy [134] đã là nhân tố then chốt làm nên thành công của công ty chúng ta. Mời các bạn cùng tôi chúc mừng những thành tựu của cô ấy tại buổi tiệc chia tay sau giờ làm vào thứ Sáu, ngày 27 tháng 12. Thông tin chi tiết sẽ được gửi sau.\n\nTrân trọng,\nCamille Patel\nCán bộ Nhân sự",
+   "qs": {
+    "131": {
+     "opts": [
+      "vai trò, vị trí (n)",
+      "trường học (n)",
+      "sự sản xuất (n)",
+      "nhà kho (n)"
+     ]
+    },
+    "132": {
+     "opts": [
+      "Ở đó (trạng từ chỉ nơi chốn)",
+      "Thay vào đó (trạng từ)",
+      "Nếu không thì (trạng từ)",
+      "Sau đó (trạng từ)"
+     ]
+    },
+    "133": {
+     "opts": [
+      "Hãy cho ông ấy biết nếu bạn muốn ứng tuyển",
+      "Mức lương cạnh tranh hơn.",
+      "Ông ấy sẽ gia nhập cùng chúng ta vào ngày 12 tháng 1.",
+      "Spencer Design đã sụt giảm doanh thu trong hai năm qua."
+     ]
+    },
+    "134": {
+     "opts": [
+      "sẽ là (tương lai đơn)",
+      "có thể là (khả năng)",
+      "đã luôn là (hiện tại hoàn thành)",
+      "lẽ ra đã là (điều kiện loại 3)"
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Tập sách giới thiệu",
+   "text": "Hội thảo Lãnh đạo Nhóm Tominos\n\nThành công của bạn [135] với vai trò là trưởng nhóm phụ thuộc vào khả năng liên tục truyền cảm hứng để các thành viên trong nhóm làm việc ở mức cao nhất. Những nhà lãnh đạo giỏi biết cách tìm ra giải pháp khả thi cho các vấn đề nơi công sở và triển khai chúng phù hợp. [136] Họ thường xuyên trao đổi với nhóm để mọi người luôn nắm được thông tin. Làm thế nào để bạn có được những kỹ năng này?\n\nTrong hội thảo này, bạn [137] sẽ học cách gắn kết hiệu quả làm việc của các thành viên trong nhóm với mục tiêu của tổ chức tốt hơn. [138] Học viên tham gia hội thảo sẽ được trang bị những công cụ và kỹ thuật đã được kiểm chứng để dẫn dắt một nhóm thành công trong môi trường kinh doanh nhịp độ nhanh ngày nay.",
+   "qs": {
+    "135": {
+     "opts": [
+      "nơi mà (trạng từ quan hệ)",
+      "vì vậy (trạng từ)",
+      "cho, dành cho (giới từ)",
+      "với vai trò là (giới từ)"
+     ]
+    },
+    "136": {
+     "opts": [
+      "Một vấn đề phổ biến là nhân viên đi trễ.",
+      "Các buổi hội thảo của chúng tôi có giá 120 đô la mỗi buổi.",
+      "Họ thường xuyên trao đổi với nhóm để mọi người luôn nắm được thông tin.",
+      "Đăng ký ngay để được giảm 10% phí đăng ký."
+     ]
+    },
+    "137": {
+     "opts": [
+      "đã học (quá khứ đơn / V3)",
+      "sẽ học (tương lai đơn)",
+      "đã học (quá khứ hoàn thành)",
+      "sẽ đã học xong (tương lai hoàn thành)"
+     ]
+    },
+    "138": {
+     "opts": [
+      "Nhà chức trách (n)",
+      "Ứng viên (n)",
+      "Người tham gia, học viên (n)",
+      "Người đăng ký, thuê bao (n)"
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Thư điện tử",
+   "text": "Đến: Kana Inoue <kana.inoue@mymail.co.uk>\nTừ: Brian Halstan <bhalstan@impressionise.co.uk>\nNgày: 9 tháng 5\nTiêu đề: Đề nghị tư vấn miễn phí\n\nKính gửi cô Inoue,\n\nTôi viết thư này thay mặt cho Impressionise. Chúng tôi là công ty thiết kế chuyên về các cơ sở y tế: phòng chờ, văn phòng, phòng khám và phòng trị liệu. Theo tìm hiểu của chúng tôi, cô đang có kế hoạch mở một phòng khám vật lý trị liệu tại Queen's Point [139] trong vòng vài tháng tới. Chắc hẳn cô muốn cơ sở của mình thoải mái, mang lại cảm giác thư thái, đồng thời nâng tầm hoạt động chuyên môn và phù hợp với hình ảnh thương hiệu. [140] Hãy để chúng tôi giúp cô đạt được những mục tiêu này. Chúng tôi rất mong được hợp tác cùng cô để tạo nên một [141] không gian hấp dẫn mà cô có thể tự hào. Cô có thể xem ảnh các công trình [142] trước đây của chúng tôi tại www.impressionise.co.uk/portfolio. Nếu cô quan tâm, vui lòng trả lời e-mail này để đặt lịch tư vấn miễn phí.\n\nTrân trọng,\nBrian Halstan, Giám đốc Kinh doanh\nImpressionise",
+   "qs": {
+    "139": {
+     "opts": [
+      "hoặc (either…or)",
+      "có lẽ (trạng từ)",
+      "trong vòng (giới từ)",
+      "kể từ (giới từ / liên từ)"
+     ]
+    },
+    "140": {
+     "opts": [
+      "Hãy để chúng tôi giúp cô đạt được những mục tiêu này.",
+      "Hãy hỏi chúng tôi về các lợi ích thuế tiềm năng.",
+      "Phần mềm của chúng tôi giúp đặt lịch hẹn thật dễ dàng.",
+      "Một đội ngũ nhân viên được đào tạo tốt là tất cả những gì cô cần để thành công."
+     ]
+    },
+    "141": {
+     "opts": [
+      "không gian (n)",
+      "sự kiện (n)",
+      "tín hiệu (n)",
+      "khoảnh khắc (n)"
+     ]
+    },
+    "142": {
+     "opts": [
+      "mang tính giáo dục (adj)",
+      "thuộc khu dân cư (adj)",
+      "phòng ngừa (adj)",
+      "trước đây (adj)"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thông tin",
+   "text": "Digital Chicory là tạp chí hằng tháng cung cấp tài nguyên và hướng dẫn cho các nhà thiết kế web. Digital Chicory nhận các bài viết giàu thông tin, được viết tốt, dài từ 800 đến 1.200 từ. [143] Những bài viết dài hơn đôi khi cũng được xem xét. [144] Trước khi gửi bài, vui lòng e-mail cho chúng tôi một đoạn mô tả ngắn về ý tưởng của bạn. [145] Chúng tôi hoan nghênh các đề xuất, và đề xuất nên được gửi dưới dạng dàn ý dài một trang. Thông thường, chúng tôi không khuyến khích gửi [146] bản thảo hoàn chỉnh ở giai đoạn đề xuất. Tuy nhiên, nếu bạn là cây bút mới của tạp chí chúng tôi, vui lòng gửi kèm các mẫu bài viết đã từng được xuất bản.",
+   "qs": {
+    "143": {
+     "opts": [
+      "Những bài viết dài hơn đôi khi cũng được xem xét.",
+      "Ban biên tập đã giành được nhiều giải thưởng.",
+      "Đăng ký ngay để nhận một túi vải miễn phí.",
+      "Vui lòng chờ từ bốn đến sáu tuần để nhận hàng."
+     ]
+    },
+    "144": {
+     "opts": [
+      "Dù thế nào đi nữa (cụm trạng từ)",
+      "Nếu bạn không thể (mệnh đề điều kiện)",
+      "Trước khi bạn làm vậy (mệnh đề thời gian)",
+      "Ngược lại (cụm trạng từ)"
+     ]
+    },
+    "145": {
+     "opts": [
+      "Chúng tôi (đại từ ngôi 1 số nhiều)",
+      "Họ (đại từ ngôi 3 số nhiều)",
+      "Một số (đại từ bất định)",
+      "Những cái này (đại từ chỉ định)"
+     ]
+    },
+    "146": {
+     "opts": [
+      "biểu mẫu (n)",
+      "bản thảo (n)",
+      "hợp đồng (n)",
+      "lịch trình (n)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Doanh nghiệp của bạn sẽ được chú ý khi quảng cáo tại đây!\nHiện đang có các vị trí quảng cáo đắc địa với kích thước từ một phần tư cột đến trọn một trang. Clearpoint Times đến tay hàng nghìn người hàng xóm của bạn mỗi tuần. Hãy dùng Clearpoint Times để quảng bá doanh nghiệp của bạn. Hiệu quả thật sự! Để biết giá và thêm thông tin, hãy gọi cho chúng tôi theo số 515-555-0130."
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Mục đích chính của thông tin này là gì?",
+     "opts": [
+      "Thông báo khai trương một doanh nghiệp mới",
+      "Quảng bá các không gian kho chứa cho thuê",
+      "Thu hút những người muốn quảng bá doanh nghiệp của mình",
+      "Khuyến khích mọi người đặt mua báo dài hạn"
+     ]
+    },
+    "148": {
+     "q": "Có thể suy ra điều gì về Clearpoint Times?",
+     "opts": [
+      "Nó hiện đang được rao bán.",
+      "Nó là một tạp chí bất động sản.",
+      "Nó là một ấn phẩm địa phương phát hành hằng tuần.",
+      "Nó là một tờ nhật báo toàn quốc."
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Donna Witt <d.witt@seemail.net>; Jack Witt <j.witt@seemail.net>\nTừ: David Paltz <dpaltz@emeraldglen.com>\nNgày: 5 tháng 8\nTiêu đề: Dự án sân hiên ở Barkley Drive\n\nChào Donna và Jack,\nTôi viết thư để liên lạc với anh chị trong lúc đang chốt lịch làm việc cho mấy tháng tới. Tôi muốn hẹn một thời điểm để quay lại khu nhà của anh chị và bàn kỹ hơn về dự án cảnh quan. Để bắt đầu, sẽ rất hữu ích nếu hai anh chị cùng nghĩ ra một số mong muốn về thiết kế và hình dung tổng thể cho dự án. Ý tưởng của anh chị sẽ giúp tôi xác định rõ hơn vật liệu và thời gian cần thiết. Khi đó tôi có thể đưa ra báo giá chính xác hơn.\n\nDavid Paltz\nEmerald Glen Landscaping"
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Mục đích của e-mail là gì?",
+     "opts": [
+      "Đề nghị một cuộc gặp",
+      "Xác nhận một thay đổi giá gần đây",
+      "Xin lỗi vì lịch làm việc bị chậm trễ",
+      "Tìm thêm nhân sự cho một công việc"
+     ]
+    },
+    "150": {
+     "q": "Ông Paltz đề nghị ông bà Witt làm gì?",
+     "opts": [
+      "Thanh toán một khoản tiền",
+      "Dời lịch một dự án thi công",
+      "Tránh đỗ xe gần công trường",
+      "Cung cấp cho ông ấy ý tưởng về cảnh quan"
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Khách sạn Cavalina\nĐạt giải “Khách sạn tốt nhất” của Tạp chí Blue Globe!\nKhách sạn Cavalina là chốn nghỉ dưỡng tuyệt đẹp, nơi du khách có thể thoát khỏi nhịp sống hối hả của thành phố. Nằm cách sân bay quốc tế ở Jeel City 50 km, khách sạn hướng ra Vịnh Sea Mariner xinh đẹp. Lướt ván buồm, chèo ván đứng cùng nhiều cung đường đi bộ đường dài và đạp xe đều chỉ cách cửa khách sạn một quãng đi bộ ngắn. Đội ngũ nhân viên am hiểu của chúng tôi luôn sẵn lòng sắp xếp một chuyến chèo thuyền kayak hoặc một chuyến câu cá tại một trong những hồ gần đó. Sau một đêm ngon giấc trong những căn phòng tiện nghi của chúng tôi, bạn sẽ háo hức khám phá khu vực ngay sau bữa sáng!\n\nTiện ích: bãi đỗ xe miễn phí, hồ bơi, cho thuê xe đạp, phòng tập thể dục, hai nhà hàng\nLoại phòng: phòng đơn, phòng suite hai gian có ban công, phòng suite hai gian có bếp"
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Quảng cáo này nhiều khả năng dành cho ai?",
+     "opts": [
+      "Những người muốn tham quan Jeel City",
+      "Những người thích các hoạt động ngoài trời",
+      "Những người tổ chức hội nghị kinh doanh",
+      "Những người làm trong ngành khách sạn"
+     ]
+    },
+    "152": {
+     "q": "Có thể suy ra điều gì về một số phòng tại Khách sạn Cavalina?",
+     "opts": [
+      "Phòng có đồ nội thất cổ.",
+      "Phòng vừa được nâng cấp gần đây.",
+      "Khách có thể xem phòng trực tuyến.",
+      "Khách có thể tự nấu ăn trong phòng."
+     ]
+    }
+   }
+  },
+  "153-154": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Paul Cho (9:47 sáng): Chào Marisol. Mình muốn báo bạn là mình vừa nói chuyện với giám đốc của Yadav Digital Marketing, chị Elise Mayer. Bên đó đang có một vị trí trống, và mình đã nhắc đến bạn. Chị ấy bảo bạn nhất định nên nộp đơn.\nMarisol Rosetti (9:49 sáng): Nghe tuyệt quá! Cảm ơn bạn đã giới thiệu mình nhé.\nPaul Cho (9:50 sáng): Mình biết bạn sẽ rất hợp với vị trí đó. Bạn đáp ứng đủ mọi tiêu chí.\nMarisol Rosetti (9:51 sáng): Bạn có nghĩ chị Mayer muốn xem thư xin việc ngoài sơ yếu lý lịch của mình không?\nPaul Cho (9:52 sáng): Mình nghĩ không cần đâu. Elise với mình là bạn bè nhiều năm rồi. Bạn chỉ cần đảm bảo sơ yếu lý lịch được cập nhật và thể hiện rõ kinh nghiệm liên quan là được.\nMarisol Rosetti (9:53 sáng): Mình sẽ làm vậy. Cảm ơn Paul nhiều lắm. Mình thật sự rất cảm kích!"
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Lúc 9:50 sáng, khi ông Cho viết “I know you'd be a great fit” (Mình biết bạn sẽ rất hợp), nhiều khả năng ông ấy muốn nói gì?",
+     "opts": [
+      "Ông ấy muốn tuyển cô Rosetti.",
+      "Ông ấy đã làm việc tại Yadav Digital Marketing trong thời gian dài.",
+      "Ông ấy cho rằng Yadav Digital Marketing cần một giám đốc mới.",
+      "Ông ấy cho rằng cô Rosetti là ứng viên phù hợp cho một công việc."
+     ]
+    },
+    "154": {
+     "q": "Điều gì được nêu về ông Cho?",
+     "opts": [
+      "Ông ấy đã quen biết cô Mayer từ lâu.",
+      "Ông ấy làm cùng công ty với cô Mayer.",
+      "Ông ấy sẽ giúp cô Rosetti viết thư xin việc.",
+      "Ông ấy là giám đốc tại một công ty tiếp thị."
+     ]
+    }
+   }
+  },
+  "155-157": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Trì hoãn ra mắt sản phẩm\nCovered Bridge Industries đã hoãn việc ra mắt loại nước ngọt mới Balmy Breeze. Công ty từng lên kế hoạch tung sản phẩm vào tháng 6 để tận dụng nhu cầu mua sắm tăng cao trong những tháng hè. Công ty cho biết việc trì hoãn là do thiếu hụt một trong những thành phần chính của thức uống là chiết xuất xoài, khiến việc kiểm tra chất lượng bị lùi đến tháng 8. Covered Bridge hiện hy vọng hoàn tất toàn bộ khâu kiểm tra chất lượng trước tháng 11 để có thể ra mắt sản phẩm vào tháng tiếp theo. Dù doanh số nhiều khả năng sẽ thấp hơn kỳ vọng ban đầu, công ty sẽ quảng bá Balmy Breeze như một lựa chọn tuyệt vời cho các dịp lễ mùa đông."
+    }
+   ],
+   "qs": {
+    "155": {
+     "q": "Covered Bridge Industries nhiều khả năng là loại công ty nào?",
+     "opts": [
+      "Một nhà sản xuất kem",
+      "Một công ty quảng cáo",
+      "Một nhà sản xuất đồ uống",
+      "Một nhà sản xuất quạt điện"
+     ]
+    },
+    "156": {
+     "q": "Tại sao ban lãnh đạo Covered Bridge Industries không thực hiện theo kế hoạch ban đầu?",
+     "opts": [
+      "Họ muốn chờ điều kiện thị trường thuận lợi hơn.",
+      "Kiểm tra chất lượng phát hiện ra một số vấn đề.",
+      "Chiến dịch quảng cáo của họ không sẵn sàng kịp thời.",
+      "Một nguyên liệu thiết yếu không có sẵn."
+     ]
+    },
+    "157": {
+     "q": "Covered Bridge Industries nhiều khả năng sẽ ra mắt sản phẩm mới vào tháng nào?",
+     "opts": [
+      "Tháng 6",
+      "Tháng 8",
+      "Tháng 11",
+      "Tháng 12"
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Bản ghi nhớ",
+     "text": "BẢN GHI NHỚ\nTừ: Leah Achen, Trưởng bộ phận Tài nguyên Công nghệ\nĐến: Toàn thể nhân viên\nNgày: 28 tháng 6\nTiêu đề: Thay đổi phần mềm biên tập video\n\nKể từ ngày 20 tháng 7, nhân viên sẽ không còn quyền truy cập ứng dụng Zipvid để tạo video hoạt hình. [1] Thay vào đó, chúng ta sẽ sử dụng Curtain Call, chương trình mà chúng tôi tin rằng sẽ ổn định hơn và ít bị treo hơn. [2] Nhân viên cần chuyển đổi video từ định dạng của Zipvid sang định dạng tương thích với Curtain Call nên cài đặt tiện ích chuyển đổi vào máy tính làm việc của mình. Tiện ích này có trong thư viện phần mềm trực tuyến của công ty. [3] Để được hỗ trợ trong quá trình này, vui lòng liên hệ Manuel Costa ở bộ phận Hỗ trợ Kỹ thuật. [4]"
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Tại sao ứng dụng Zipvid không còn được sử dụng nữa?",
+     "opts": [
+      "Nó đắt hơn các chương trình tương tự.",
+      "Chỉ có vài nhân viên sử dụng nó.",
+      "Nó gặp trục trặc quá thường xuyên.",
+      "Nó không tương thích với máy tính mới."
+     ]
+    },
+    "159": {
+     "q": "Theo bản ghi nhớ, ông Costa có thể giúp nhân viên làm gì?",
+     "opts": [
+      "Chuyển đổi video",
+      "Khôi phục dữ liệu bị mất",
+      "Đặt mua phần mềm",
+      "Hoàn thành một biểu mẫu"
+     ]
+    },
+    "160": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? “Chương trình này đã được cài đặt sẵn trên tất cả máy tính làm việc, vì vậy bạn có thể bắt đầu sử dụng ngay.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "161-164": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Các doanh nghiệp địa phương phát triển mạnh\nGREENWOOD (6 tháng 7) — Vì sao một doanh nghiệp thành công thường là điều bí ẩn, nhưng có vẻ như một vài cửa hàng địa phương đã tìm ra bí quyết. Hai năm sau khi khai trương, A Thousand Stories và Rosier's Garden Center đang làm ăn phát đạt.\n“Lúc đầu chúng tôi đã phải thử và sai rất nhiều, nhưng cuối cùng chúng tôi cũng tìm ra cách,” Liz Ohtani, người cùng Sandra Rivera sở hữu A Thousand Stories, cho biết. “Tôi quản lý hàng hóa, còn Sandra phụ trách phần tiếp xúc với khách hàng, bao gồm cả các sự kiện đặc biệt với tác giả.”\nCô Rivera nói thêm: “Chúng tôi là một cặp ăn ý tuyệt vời. Nhưng tôi nghĩ lợi thế lớn nhất của chúng tôi là cộng đồng dân cư luôn ủng hộ. Người dân ở đây yêu sách và thích đọc, và họ thường xuyên ghé thăm chúng tôi. Chúng tôi cũng hoạt động tích cực trên mạng xã hội, và điều đó cũng giúp ích.”\nLouie Rosier, chủ Rosier's Garden Center, đồng tình rằng để đưa một doanh nghiệp vào hoạt động cần có nỗ lực và sự kiên nhẫn.\nÔng Rosier, người có cửa hàng chuyên về cây và hoa bản địa, thừa nhận năm đầu tiên kinh doanh trung tâm cây cảnh rất khó khăn. Ông nhớ lại: “Phải mất một thời gian dài mới có lãi. Đôi khi tôi đã tính đến chuyện đóng cửa hẳn và quay lại công việc cũ.”\nBất chấp khởi đầu khó khăn, ông Rosier vẫn kiên trì. Giờ đây, khi việc kinh doanh đã thuận lợi, ông đang tính đến việc mở thêm một cửa hàng. “Tôi muốn tiếp cận khách hàng ở ngoài khu vực Greenwood,” ông nói. “Hiện tôi đang xem xét Morganville để xem đó có phải là địa điểm tốt nhất cho cửa hàng thứ hai hay không.”"
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Cô Ohtani và cô Rivera nhiều khả năng điều hành loại hình kinh doanh nào?",
+     "opts": [
+      "Một văn phòng bất động sản",
+      "Một dịch vụ tổ chức sự kiện",
+      "Một hiệu sách",
+      "Một công ty truyền thông"
+     ]
+    },
+    "162": {
+     "q": "Một điểm giống nhau giữa A Thousand Stories và Rosier's Garden Center là gì?",
+     "opts": [
+      "Cả hai đều do các đồng chủ sở hữu điều hành.",
+      "Cả hai đều phục vụ khách hàng trên toàn thế giới.",
+      "Cả hai chủ yếu quảng cáo trực tuyến.",
+      "Cả hai đều gặp khó khăn khi mới mở cửa."
+     ]
+    },
+    "163": {
+     "q": "Từ “turn” ở đoạn 5, dòng 4, gần nghĩa nhất với",
+     "opts": [
+      "join (tham gia)",
+      "gain (thu được, đạt được)",
+      "change (thay đổi)",
+      "reverse (đảo ngược)"
+     ]
+    },
+    "164": {
+     "q": "Theo bài báo, ông Rosier nhiều khả năng sẽ sớm làm gì?",
+     "opts": [
+      "Ông ấy sẽ viết sách về trải nghiệm của mình.",
+      "Ông ấy sẽ chuyển nhà đến Morganville.",
+      "Ông ấy sẽ quay lại nghề nghiệp trước đây.",
+      "Ông ấy sẽ mở thêm một trung tâm cây cảnh."
+     ]
+    }
+   }
+  },
+  "165-167": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Thông tin quan trọng về an toàn của nhân viên\nTất cả nhân viên phải tuân thủ các hướng dẫn trong sổ tay nhân viên cũng như các quy định an toàn được niêm yết. Một số công việc nhất định yêu cầu nhân viên tuân thủ thêm các hướng dẫn an toàn do người giám sát cung cấp. Vì chúng tôi rất coi trọng vấn đề an toàn, chúng tôi đề nghị bất kỳ nhân viên nào phát hiện hành vi vi phạm các quy trình này hãy liên hệ với người giám sát hoặc điều phối viên an toàn. Ngoài ra, bất kỳ nhân viên nào có băn khoăn về các quy trình này hoặc muốn đề xuất thêm biện pháp nên liên hệ trực tiếp với điều phối viên an toàn.\nBên cạnh đó, thông tin liên lạc của những nhân viên đã được đào tạo sơ cứu có trong sổ tay nhân viên. Khóa đào tạo và cấp chứng nhận sơ cứu miễn phí được tổ chức hai lần mỗi năm cho tất cả nhân viên. Để biết thêm thông tin về thời gian tổ chức các khóa đào tạo, vui lòng liên hệ Lynn Schneider theo địa chỉ lschneider@rinckindustry.com."
+    }
+   ],
+   "qs": {
+    "165": {
+     "q": "Thông báo đề cập đến trách nhiệm nào của người giám sát?",
+     "opts": [
+      "Phát sổ tay nhân viên",
+      "Giám sát công việc của điều phối viên an toàn",
+      "Thường xuyên cập nhật các quy định an toàn được niêm yết",
+      "Cung cấp hướng dẫn an toàn cho những công việc cụ thể"
+     ]
+    },
+    "166": {
+     "q": "Từ “measures” ở đoạn 1, dòng 6, gần nghĩa nhất với",
+     "opts": [
+      "amounts (số lượng)",
+      "procedures (quy trình, biện pháp)",
+      "dimensions (kích thước)",
+      "penalties (hình phạt)"
+     ]
+    },
+    "167": {
+     "q": "Theo thông báo, tại sao nhân viên nên liên hệ cô Schneider?",
+     "opts": [
+      "Để ứng tuyển vào một vị trí mới",
+      "Để cập nhật thông tin liên lạc của họ",
+      "Để đề xuất thêm quy định an toàn",
+      "Để yêu cầu lịch đào tạo"
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Mô tả công việc",
+     "text": "Sở Giao thông Vận tải Hạt Dora\nPhòng Dịch vụ Hành chính\nGIÁM SÁT ĐƯỜNG BỘ\nGiám sát đường bộ quản lý mọi công việc liên quan đến việc xây dựng và bảo trì các công trình đường sá trên toàn Hạt Dora, bao gồm việc đặt ra mục tiêu công việc cho tất cả các hoạt động của chương trình ứng phó khẩn cấp. Các trách nhiệm chính bao gồm tổ chức mọi hoạt động dọn tuyết và các dự án xây dựng. [1] Do đó, người giám sát cũng phải có khả năng thực hiện công việc xây dựng và bảo trì khi cần thiết, đồng thời có trình độ kỹ năng phù hợp trong việc vận hành các thiết bị liên quan.\n[2] Người giám sát hỗ trợ tuyển dụng và đào tạo nhân viên cấp dưới, đồng thời phối hợp với lãnh đạo phòng để tiến hành đánh giá và xét duyệt hiệu suất hằng năm đối với các thành viên đội thi công. Đặc biệt quan trọng, người giám sát hướng dẫn các thành viên đội thi công về quy trình an toàn và giám sát mức độ an toàn của các công việc đang thực hiện. Người giám sát báo cáo các vấn đề nhân sự lớn cho giám đốc phòng; giám đốc sẽ đề xuất hướng xử lý phù hợp trong mọi trường hợp. [3] Những mối quan ngại đáng kể do nhân viên nêu ra sẽ được người giám sát chuyển đến lãnh đạo phòng, với vai trò là cầu nối giữa các thành viên đội thi công và Phòng Dịch vụ Hành chính.\nQuản lý ngân sách được phân bổ cho phòng là một khía cạnh then chốt của vị trí này. Người giám sát sử dụng thành thạo máy tính để theo dõi ngân sách hằng tháng. [4] Người giám sát lập các báo cáo chi tiêu và bảng chấm công, cũng như các báo cáo thống kê và báo cáo mô tả liên quan đến các hoạt động bảo trì và sửa chữa, đảm bảo ghi lại lượng thời gian, số lượng nhân viên và vật liệu đã sử dụng cho mỗi hoạt động."
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Có thể suy ra điều gì về Hạt Dora?",
+     "opts": [
+      "Ở đó đủ lạnh để có tuyết rơi.",
+      "Hạt này có dân số đông.",
+      "Hạt này mua thiết bị từ các nhà cung cấp địa phương.",
+      "Hạt này có nhiều đường cao tốc bốn làn xe."
+     ]
+    },
+    "169": {
+     "q": "Theo bản mô tả công việc, giám sát đường bộ nên làm gì nếu phát sinh vấn đề nghiêm trọng với một thành viên đội thi công?",
+     "opts": [
+      "Đề xuất một nhân viên thay thế.",
+      "Hạn chế hoạt động của thành viên đó.",
+      "Thông báo vấn đề cho giám đốc phòng.",
+      "Chỉ định một người liên lạc để giải thích vấn đề với ban quản lý."
+     ]
+    },
+    "170": {
+     "q": "Điều nào KHÔNG phải là trách nhiệm của giám sát đường bộ?",
+     "opts": [
+      "Vận hành thiết bị xây dựng",
+      "Tiến hành đánh giá hiệu suất hằng năm",
+      "Quản lý ngân sách hằng tháng",
+      "Thương lượng lương cho các thành viên đội thi công"
+     ]
+    },
+    "171": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? “Vị trí này bao gồm một số nhiệm vụ liên quan đến quản lý nhân sự.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Marcus Gollancz (3:18 chiều): Jennifer, 7 giờ sáng mai chị có thể qua nhà Brown để tháo hệ thống ống dẫn khí của lò sưởi không? Đội sửa móng nhà của Arthur sẽ cần vào khu vực đó trong gầm nhà.\nJennifer Kaluza (3:20 chiều): Được, chắc tôi mất khoảng một tiếng. Địa chỉ là 210 Leon Drive đúng không?\nMarcus Gollancz (3:20 chiều): Đúng rồi.\nArthur Gruyter (3:21 chiều): Đội của tôi sẽ có mặt để bắt đầu làm việc ngay sau 8 giờ sáng mai. Việc vá và chống thấm móng nhà có lẽ sẽ mất ba hoặc bốn ngày. Đây là một công việc lớn bất thường.\nJennifer Kaluza (3:22 chiều): Vậy khi nào anh muốn tôi quay lại lắp lại đường ống?\nMarcus Gollancz (3:23 chiều): Nhà Brown đang đi nghỉ, nên tôi nghĩ chiều thứ Sáu là được.\nJennifer Kaluza (3:23 chiều): Thứ Sáu tôi có lịch làm ở căn hộ của ông Amadi rồi — đường ống nhà Brown có thể đợi đến thứ Hai được không?\nMarcus Gollancz (3:24 chiều): Được chứ. Sáng sớm thứ Hai là ổn.\nJennifer Kaluza (3:25 chiều): Rõ rồi, Marcus."
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Mục đích của cuộc trò chuyện là gì?",
+     "opts": [
+      "Thông báo cho chủ nhà về một dự án xây dựng",
+      "Giải thích tại sao việc sửa chữa không thể hoàn thành đúng hạn",
+      "Thảo luận về thời gian tổ chức một sự kiện công cộng",
+      "Sắp xếp lịch làm việc"
+     ]
+    },
+    "173": {
+     "q": "Có thể kết luận điều gì về 210 Leon Drive?",
+     "opts": [
+      "Đó là một ngôi nhà riêng.",
+      "Đó là một tòa nhà văn phòng.",
+      "Đó là một khu chung cư.",
+      "Đó là một nhà kho công nghiệp."
+     ]
+    },
+    "174": {
+     "q": "Có thể suy ra điều gì về các thành viên trong đội của ông Gruyter?",
+     "opts": [
+      "Họ đã thêm cô Kaluza vào nhóm của mình.",
+      "Họ đang sửa văn phòng của ông Gollancz.",
+      "Họ thường hoàn thành công việc trong chưa đến ba ngày.",
+      "Họ đã bắt đầu làm việc tại căn hộ của ông Amadi."
+     ]
+    },
+    "175": {
+     "q": "Lúc 3:25 chiều, khi cô Kaluza viết “You got it” (Rõ rồi), nhiều khả năng cô ấy muốn nói gì?",
+     "opts": [
+      "Cô ấy muốn xác nhận rằng ông Gollancz hiểu ý mình.",
+      "Cô ấy sẽ có mặt ở 210 Leon Drive vào sáng sớm thứ Hai.",
+      "Cô ấy sẽ gửi hóa đơn cho ông Gruyter về một số công việc.",
+      "Cô ấy hy vọng ông Gollancz sẽ liên hệ với gia đình Brown."
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.jjshomeandgarden.com/cementmixers\nJJ's Home and Garden Suppliers\nMáy trộn bê tông\nMẫu | Tên | Mô tả | Giá\nHCC-TX | Easy Star | 2 feet khối, 1 mã lực; Chỉ nhận hàng tại cửa hàng | $189\nCVY-XU | Mr. Buddy* | 2 feet khối, 5 mã lực; Chỉ giao hàng, 1–2 tuần | $359\nPIT-RX | Concretizer | 4 feet khối, 3 mã lực; Nhận tại cửa hàng và giao hàng trong 5 ngày | $499\nHTK-LM | Big Mix | 5 feet khối, 5 mã lực; Chỉ nhận hàng tại cửa hàng | $629\nPPP-HT | Max for Pros | 6 feet khối, 7 mã lực; Chỉ giao hàng, 2–4 tuần | $949\n*Hết hàng đến ngày 26 tháng 7"
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Bộ phận Chăm sóc Khách hàng <customerservice@jjshomeandgarden.com>\nTừ: Marshall Weaver <mweaver01@gomail.net>\nNgày: 25 tháng 6\nTiêu đề: Đơn hàng bị giao trễ\n\nKính gửi Nhân viên Chăm sóc Khách hàng:\nNgày 15 tháng 6, tôi đã nhận được e-mail xác nhận rằng chiếc máy trộn bê tông 4 feet khối tôi đặt từ JJ's Home and Garden Suppliers sẽ được giao, theo đó lẽ ra tôi đã nhận được hàng từ một tuần trước. Tôi có một doanh nghiệp nhỏ và phụ thuộc vào thiết bị của mình. Tôi vẫn chưa nhận được sản phẩm, và tôi đã để lại nhiều tin nhắn thoại nhưng không được hồi đáp. Nếu đến cuối ngày hôm nay máy trộn bê tông vẫn chưa được giao đến cơ sở của tôi, tôi vẫn có thể đến lấy máy tại cửa hàng New Gralen hoặc Paloner nếu cần, vì tôi cần nó cho một công việc vào chiều mai. Nếu đến ngày mai vẫn không có máy, tôi đề nghị quý công ty hủy đơn hàng và hoàn lại toàn bộ tiền cho tôi. Thay vào đó, tôi sẽ mua một chiếc Mr. Buddy từ Alliance Hardware Store, một cửa hàng nhỏ ở địa phương hiện đang có sẵn mẫu này (và với giá giống như bên quý công ty).\nVui lòng thông báo ngay cho tôi về tình trạng đơn hàng. Tôi hy vọng đơn hàng sẽ được giao đến trong hôm nay và cả hai bên sẽ không cần phải làm gì thêm.\n\nTrân trọng,\nMarshall Weaver"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Trang web cho biết điều gì?",
+     "opts": [
+      "Mẫu Big Mix hiện không có sẵn.",
+      "Mr. Buddy là sản phẩm bán chạy nhất.",
+      "Một số sản phẩm không thể giao tận nơi.",
+      "Tất cả máy trộn bê tông đều đã được giảm giá."
+     ]
+    },
+    "177": {
+     "q": "Ông Weaver đã đặt mua sản phẩm nào từ JJ's Home and Garden Suppliers?",
+     "opts": [
+      "Easy Star",
+      "Concretizer",
+      "Big Mix",
+      "Max for Pros"
+     ]
+    },
+    "178": {
+     "q": "Trong e-mail, từ “full” ở đoạn 1, dòng 7, gần nghĩa nhất với",
+     "opts": [
+      "supplied (được cung cấp)",
+      "occupied (bị chiếm chỗ, bận)",
+      "complete (toàn bộ, trọn vẹn)",
+      "abundant (dồi dào)"
+     ]
+    },
+    "179": {
+     "q": "Có thể suy ra điều gì về JJ's Home and Garden Suppliers?",
+     "opts": [
+      "Công ty chuyên bán thiết bị xây dựng cỡ lớn.",
+      "Công ty bán phần lớn sản phẩm qua mạng.",
+      "Công ty giao hàng miễn phí cho tất cả sản phẩm.",
+      "Công ty có cửa hàng ở nhiều địa điểm."
+     ]
+    },
+    "180": {
+     "q": "Một máy trộn bê tông mẫu CVY-XU tại Alliance Hardware Store có giá bao nhiêu?",
+     "opts": [
+      "$189",
+      "$359",
+      "$499",
+      "$629"
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.collingswoodglobal.com/about\nTrang chủ | Giới thiệu | Dịch vụ | Liên hệ\n\nHoạt động kinh doanh thương mại quốc tế có thể phức tạp, đặc biệt nếu bạn chưa quen với các bước và giấy tờ liên quan. Quy định khác nhau giữa các quốc gia, và có thể cần đến các loại giấy phép đặc biệt.\nHãy để các chuyên gia tư vấn giàu kinh nghiệm tại Collingswood Global giúp bạn! Đầu tiên, bạn sẽ điền bảng câu hỏi ngắn về doanh nghiệp của mình. Sau khi đánh giá nhu cầu của bạn, chúng tôi sẽ ghép bạn với một trong các thành viên trong đội ngũ của chúng tôi được liệt kê dưới đây.\n• Margaret Giordano: nông sản\n• Jonah Woodrow: đồ gia dụng\n• Felicity Wong: đá quý\n• Malik Fadel: phụ tùng ô tô\nChúng tôi cung cấp một buổi tư vấn giới thiệu duy nhất với giá $329 mỗi giờ. Chuyên gia tư vấn của bạn sẽ quyết định mức phí cho các buổi tiếp theo dựa trên nhu cầu của bạn. Nếu bạn muốn được hướng dẫn thường xuyên, bạn sẽ trả phí duy trì hằng tháng với mức giá được thương lượng trong buổi tư vấn giới thiệu."
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: contact@collingswoodglobal.com\nTừ: Sanjeev Yadav <sanjeev.yadav@isvaraniltd.com>\nNgày: 12 tháng 12\nTiêu đề: Theo dõi bảng câu hỏi trước buổi tư vấn\n\nKính gửi Quý công ty:\nTôi đã điền bảng câu hỏi trên trang web của quý công ty, nhưng tôi không chắc biểu mẫu của mình đã được gửi đi thành công. Tôi không hề nhận được e-mail xác nhận. Như tôi đã nêu trong biểu mẫu, chúng tôi là một công ty đã hoạt động được năm năm, chuyên về máy giặt và máy sấy cao cấp. Chúng tôi bán máy cho các cửa hàng dọc khắp Bờ Đông Hoa Kỳ và nắm rõ các thủ tục vận chuyển hàng hóa trong nước. Tuy nhiên, chúng tôi muốn thử sức với thương mại quốc tế, đặc biệt là trên khắp châu Âu, và chúng tôi mong muốn được hỗ trợ lâu dài trong nỗ lực này. Vui lòng liên hệ với tôi để thảo luận chi tiết hơn về nhu cầu của Isvarani Ltd.\n\nXin chân thành cảm ơn,\nSanjeev Yadav, Chủ sở hữu, Isvarani Ltd."
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Trang web cho biết điều gì về các quy định trong thương mại quốc tế?",
+     "opts": [
+      "Chúng khác nhau ở mỗi quốc gia.",
+      "Chúng thường phục vụ nhiều mục đích.",
+      "Chúng được cập nhật thường xuyên.",
+      "Chúng nghiêm ngặt hơn trước đây."
+     ]
+    },
+    "182": {
+     "q": "Trang web đề cập gì về chi phí của khoản phí duy trì hằng tháng?",
+     "opts": [
+      "Không thể thương lượng.",
+      "Có giá $329 mỗi tháng.",
+      "Được ấn định trong buổi gặp đầu tiên.",
+      "Có thể được miễn tùy theo nhu cầu của khách hàng."
+     ]
+    },
+    "183": {
+     "q": "Tại sao ông Yadav cung cấp thông tin về công ty của mình trong e-mail?",
+     "opts": [
+      "Ông ấy đang phản hồi yêu cầu từ một đồng nghiệp tương lai.",
+      "Ông ấy đã quên ghi thông tin đó vào một biểu mẫu.",
+      "Ông ấy đang làm theo một quy trình đã được thiết lập.",
+      "Ông ấy không chắc bảng câu hỏi mình đã điền có được nhận hay chưa."
+     ]
+    },
+    "184": {
+     "q": "Ông Yadav nhiều khả năng sẽ làm việc với ai?",
+     "opts": [
+      "Cô Giordano",
+      "Ông Woodrow",
+      "Cô Wong",
+      "Ông Fadel"
+     ]
+    },
+    "185": {
+     "q": "E-mail đề cập điều gì về Isvarani Ltd.?",
+     "opts": [
+      "Công ty muốn giữ bí mật về các nhà cung cấp của mình.",
+      "Công ty đã vô tình vi phạm một chính sách quốc tế.",
+      "Công ty có kế hoạch mở rộng hoạt động.",
+      "Công ty cần thêm thông tin về các yêu cầu vận chuyển hàng hóa trong nước."
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Góc Khách hàng\nGóc Khách hàng là chuyên mục định kỳ trên Atlas Financial Review (AFR) về các xu hướng lấy khách hàng làm trung tâm trong ngành ngân hàng châu Phi. Kỳ này của chuyên mục bàn về tài khoản tiết kiệm ưu đãi doanh nghiệp (BASA) của Sonfaya Mutual.\nBASA của Sonfaya Mutual có lợi suất hằng năm là 2,2%, cao hơn 1,6% so với lợi suất của tài khoản tiết kiệm doanh nghiệp do đối thủ cạnh tranh gần nhất cung cấp. Hơn nữa, tài khoản này đi kèm nhiều đặc quyền dành cho khách hàng, bao gồm dịch vụ chuẩn bị hồ sơ thuế hằng năm cùng một kế toán thuế được chứng nhận, các buổi tư vấn riêng với một quản lý tài khoản chuyên trách, và các chương trình giáo dục tài chính cả trực tiếp lẫn trực tuyến. Ngoại trừ dịch vụ hỗ trợ giấy tờ thuế, các ưu đãi này được cung cấp miễn phí cho chủ tài khoản BASA.\nCần khoản tiền gửi tối thiểu FRW 100,000 để mở tài khoản BASA, đồng thời tài khoản chịu phí quản lý hằng tháng là FRW 1,500. Đối với chủ tài khoản BASA mới, phí hằng tháng được miễn trong sáu tháng đầu tiên. Để biết thêm chi tiết, hãy truy cập www.sonfayamutual.com/basa.\nSonfaya Mutual có trụ sở chính tại Kigali, Rwanda, cùng các văn phòng tại Tanzania, Uganda và Zambia. Một bài viết chuyên sâu về nguồn gốc, quá trình phát triển và các cột mốc của Sonfaya Mutual đã được đăng trên số tháng 1 của AFR. Các số báo trước có tại www.atlasfinancialreview.com/archives. Mọi câu hỏi về các số báo lưu trữ xin gửi đến archivist@atlasfinancialreview.com."
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: archivist@atlasfinancialreview.com\nTừ: ochabinga@mesuradobankofliberia.com.lr\nNgày: 1 tháng 11\nTiêu đề: Không tìm thấy số báo AFR\n\nKính gửi Quý báo:\nTôi đã đọc với nhiều hứng thú bài viết về tài khoản BASA của Sonfaya Mutual trong số AFR mới nhất. Sau đó, tôi đã truy cập trang web của quý báo để tìm số AFR trước đó được nhắc đến trong bài viết. Tiếc là tôi không tìm thấy số báo đó trên trang lưu trữ. Vui lòng hướng dẫn tôi cách để có được số báo cũ đó.\n\nTrân trọng,\nOdette Chabinga\nPhó Chủ tịch, Mesurado Bank of Liberia"
+    },
+    {
+     "title": "Thư",
+     "text": "Ngày 23 tháng 11\nBà Julienne Nirere\nB.P. 2581\nKIGALI\n\nKính gửi bà Nirere,\nCảm ơn bà đã là khách hàng quý giá sử dụng tài khoản thanh toán của Sonfaya Mutual trong suốt mười lăm năm qua. Hơn nữa, chúng tôi rất vui khi bà đã thắt chặt mối quan hệ với chúng tôi bằng việc mở tài khoản tiết kiệm ưu đãi doanh nghiệp (BASA).\nTài khoản thanh toán và tài khoản tiết kiệm của bà nay đã được liên kết, cho phép bà chuyển tiền trực tuyến từ tài khoản này sang tài khoản kia. Ngoài ra, nếu muốn rút tiền từ tài khoản BASA, bà có thể dùng thẻ ghi nợ tại bất kỳ máy ATM nào của chúng tôi.\nCuối cùng, nền tảng giao dịch chứng khoán trực tuyến mới ra mắt của chúng tôi, được cung cấp miễn phí cho bà, là công cụ tuyệt vời giúp nhà đầu tư quản lý tài chính theo nhịp độ của riêng mình. Hãy liên hệ Phòng Quản lý Tài sản của chúng tôi để biết thêm chi tiết.\n\nTrân trọng,\nPhilbert Akamanzi, Quản lý Tài khoản Cấp cao"
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Điều gì được đề cập về các chương trình giáo dục tài chính của Sonfaya Mutual?",
+     "opts": [
+      "Chúng được cung cấp miễn phí.",
+      "Chúng được tổ chức mỗi tháng một lần.",
+      "Chúng do các quản lý tài khoản phụ trách.",
+      "Chúng được tổ chức với sự hợp tác của AFR."
+     ]
+    },
+    "187": {
+     "q": "Bài báo cho biết điều gì về Sonfaya Mutual?",
+     "opts": [
+      "Công ty đã tăng số tiền tối thiểu để mở BASA.",
+      "Công ty sẽ tiếp tục bổ sung các đặc quyền cho khách hàng.",
+      "Công ty vừa cập nhật trang web.",
+      "Công ty hoạt động ở nhiều quốc gia."
+     ]
+    },
+    "188": {
+     "q": "Tại sao bà Chabinga tìm một số AFR trước đây?",
+     "opts": [
+      "Để tìm hiểu về các ưu đãi của những đối thủ cạnh tranh của Sonfaya Mutual",
+      "Để biết thêm về các xu hướng lấy khách hàng làm trung tâm hiện nay",
+      "Để tìm hiểu về lịch sử của Sonfaya Mutual",
+      "Để biết thêm về tài khoản BASA của Sonfaya Mutual"
+     ]
+    },
+    "189": {
+     "q": "Có thể suy ra điều gì về bà Nirere?",
+     "opts": [
+      "Bà ấy sẽ không phải trả phí BASA hằng tháng trong sáu tháng.",
+      "Bà ấy không nhận được thẻ ghi nợ kịp thời.",
+      "Bà ấy là khách hàng mới của Sonfaya Mutual.",
+      "Gần đây bà ấy đã gặp ông Akamanzi."
+     ]
+    },
+    "190": {
+     "q": "Một mục đích của lá thư là gì?",
+     "opts": [
+      "Giải thích lợi ích của việc đầu tư",
+      "Mô tả các lựa chọn để quản lý tiền",
+      "Giải thích cách thức hoạt động của giao dịch chứng khoán trực tuyến",
+      "Cung cấp thông tin liên hệ của một phòng ban"
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Valley Road Bed and Breakfast <info@valleyroadbandb.com>\nTừ: Maya Rodriguez <m.rodriguez@intermountaingraphics.com>\nNgày: 30 tháng 3\nTiêu đề: Giờ phục vụ bữa sáng\n\nXin chào,\nTôi đã đặt phòng ở nhà nghỉ của quý vị vào tuần tới. Tôi muốn hỏi về giờ phục vụ bữa sáng. Tôi cần rời đi trước 7 giờ sáng thứ Bảy, ngày 11 tháng 4, để dự hội nghị tại Ivor Hotel and Conference Center. Liệu bữa sáng có được phục vụ trước giờ đó không? Nếu không, quý vị có thể giới thiệu những nhà hàng nào gần nơi tổ chức hội nghị mở cửa vào giờ đó không?\n\nTrân trọng,\nMaya Rodriguez"
+    },
+    {
+     "title": "Biểu mẫu",
+     "text": "Mẫu đơn Hoàn trả Chi phí Công tác của Intermountain Graphics\nTất cả nhân viên Intermountain Graphics đi công tác chính thức cho công ty phải điền Mẫu đơn Hoàn trả Chi phí Công tác và tải biên lai lên TravelNow, hệ thống hoàn trả chi phí công tác điện tử của chúng tôi, trong vòng 30 ngày kể từ chuyến đi. Tất cả các mẫu đơn phải được trưởng phòng của nhân viên phê duyệt và ký tên.\nNhân viên: Maya Rodriguez    Ngày: 28 tháng 4\nMục đích chuyến đi: Tham dự Hội nghị các Nhà thiết kế Đồ họa Kỹ thuật số\nNgày | Hạng mục | Mô tả | Tổng\n10 tháng 4 | Di chuyển | Vé máy bay khứ hồi đến/từ Sân bay Quốc tế San Jose | $230.00\n10 tháng 4 | Di chuyển | Taxi đến Valley Road Bed and Breakfast | $31.00\n11 tháng 4 | Di chuyển | Taxi đến Ivor Hotel and Conference Center | $22.50\n11 tháng 4 | Ăn uống | Bữa sáng tại Eileen's Diner | $23.85\n11 tháng 4 | Khác | Phí đăng ký hội nghị | $175.00\n11 tháng 4 | Ăn uống | Bữa tối tại Antonio's | $48.67\n12 tháng 4 | Lưu trú | Valley Road Bed and Breakfast, hai đêm | $299.00\n12 tháng 4 | Di chuyển | Taxi đến Sân bay Quốc tế San Jose | $31.00\n | | Tổng số tiền được hoàn trả | $861.02\nNgười phê duyệt: Eun Park    Chữ ký: Eun Park"
+    },
+    {
+     "title": "Biên lai",
+     "text": "Eileen's Diner\nNằm trong Ivor Hotel and Conference Center\nDo gia đình sở hữu và điều hành hơn hai thập kỷ!\n1000 Mission Rico Blvd.\nSanta Clara, CA 95054\n(408) 555-0126\nThứ Bảy, ngày 11 tháng 4, 6:46 sáng\nBánh sandwich ăn sáng | $14.99\nCà phê | $3.50\nTạm tính | $18.49\nThuế | $1.11\nTổng phải trả: | $19.60\nTiền boa | $4.25\nTổng đã thanh toán: | $23.85\nThẻ tín dụng: XXXXXXXXXXX5348\nTên khách hàng: Maya Rodriguez\n***Liên giao khách hàng***"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Có thể kết luận điều gì về Valley Road Bed and Breakfast?",
+     "opts": [
+      "Nơi này không phục vụ bữa sáng trước 7 giờ sáng.",
+      "Nơi này có dịch vụ xe đưa đón ra sân bay.",
+      "Nơi này nằm cạnh Ivor Hotel and Conference Center.",
+      "Nơi này không còn nhận đặt phòng cho tháng 4."
+     ]
+    },
+    "192": {
+     "q": "Theo mẫu đơn, nhân viên phải làm gì?",
+     "opts": [
+      "Xin phép bộ phận tài chính để đi công tác",
+      "Trình bày công việc của mình tại một hội nghị",
+      "Gửi báo cáo chi phí qua e-mail cho quản lý",
+      "Nộp biên lai trong vòng 30 ngày kể từ chuyến đi"
+     ]
+    },
+    "193": {
+     "q": "Điều gì nhiều khả năng đúng về Hội nghị các Nhà thiết kế Đồ họa Kỹ thuật số?",
+     "opts": [
+      "Hội nghị kéo dài ba ngày.",
+      "Hội nghị bắt đầu vào ngày 28 tháng 4.",
+      "Hội nghị được tổ chức tại Santa Clara.",
+      "Hội nghị cung cấp bữa ăn cho người tham dự."
+     ]
+    },
+    "194": {
+     "q": "Dựa vào mẫu đơn, điều gì đúng về cô Park?",
+     "opts": [
+      "Cô ấy là chuyên viên phân tích tài chính.",
+      "Cô ấy tổ chức các hội nghị.",
+      "Cô ấy là trưởng phòng.",
+      "Cô ấy sở hữu một nhà nghỉ phục vụ bữa sáng (B&B)."
+     ]
+    },
+    "195": {
+     "q": "Biên lai cho biết điều gì về Eileen's Diner?",
+     "opts": [
+      "Quán mở cửa 24 giờ mỗi ngày.",
+      "Quán có món ăn sáng đặc biệt mỗi ngày.",
+      "Quán có chi nhánh trên khắp cả nước.",
+      "Quán đã kinh doanh được hơn hai mươi năm."
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Jae-Jun Nahm\nTừ: Stacy Landon\nNgày: 4 tháng 5\nTiêu đề: Quinar 5000\n\nJae-Jun,\nMáy Quinar 5000 ở Tòa nhà F đang hoạt động không bình thường. Máy không chạy ở tốc độ ổn định và công nhân dây chuyền phải liên tục để mắt đến nó. Máy đã được kiểm tra trong đợt kiểm định hằng tháng và đạt mức đánh giá chấp nhận được. Tuy nhiên, hiện nó đang làm chậm hoạt động sản xuất trong toàn bộ Tòa nhà F. Tôi cho rằng máy có thể hỏng hoàn toàn nếu không được kiểm tra thật sớm. Vui lòng cử một kỹ thuật viên đến kiểm tra càng sớm càng tốt, vì lịch sản xuất có lẽ sẽ phải điều chỉnh do máy ngừng hoạt động trong lúc sửa chữa.\nCảm ơn anh.\nStacy Landon\nQuản lý Sản xuất"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Stacy Landon\nĐồng gửi: Alex Nadiner\nTừ: Jae-Jun Nahm\nNgày: 4 tháng 5\nTiêu đề: Trả lời: Quinar 5000\n\nStacy,\nThật không may, lịch sửa chữa thiết bị nội bộ của chúng ta đã quá tải, nên tuần sau tôi sẽ nhận thêm một số kỹ thuật viên mới. Trong lúc chờ đợi, tôi đã cho phép Konner Services cử một kỹ thuật viên của họ đến kiểm tra máy và thực hiện mọi sửa chữa cần thiết. Chúng ta đã từng thuê công ty này và họ làm rất tốt. Họ sẽ cử người đến vào ngày mai trong khoảng từ 1 giờ đến 2 giờ chiều. Họ báo với tôi rằng thiết bị có thể phải ngừng hoạt động đến hai tiếng để chạy kiểm tra. Vì tôi biết tuần sau có một lô hàng lớn phải giao cho Altran Motors, tôi đã chủ động gửi kèm cho Alex Nadiner, người có thể sẽ cần phân công một số công nhân dây chuyền làm thêm giờ để bù lại sự chậm trễ.\nJae-Jun Nahm\nGiám đốc Bảo trì"
+    },
+    {
+     "title": "Báo cáo",
+     "text": "Báo cáo Kiểm tra và Sửa chữa của Konner Services\nMáy: Quinar 5000\nĐịa điểm: Haverford Industries, 837 West Lorrie Street, Tòa nhà F\nNgày kiểm tra: 5 tháng 5\nChi phí nhân công: 2,5 giờ\nKết quả:\nKiểm tra 102: Đạt yêu cầu\nKiểm tra 393: Cần vệ sinh\nKiểm tra 477: Công tắc chính Baum X33 bị lỗi\nKiểm tra 488: Dây curoa và ống dẫn bị mòn\nMức chất lỏng: Tốt\nĐồng hồ đo: Tốt\nNhận xét: Kỹ thuật viên đã vệ sinh máy móc và thay công tắc bị trục trặc. Tuy nhiên, cần sớm thay dây curoa và ống dẫn, việc này sẽ đòi hỏi phải ngừng dây chuyền khoảng bốn giờ. Quản lý dây chuyền đã được thông báo về tình hình này để có thể điều chuyển nhân sự phù hợp trong thời gian sửa chữa."
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Mục đích của e-mail thứ nhất là gì?",
+     "opts": [
+      "Xác minh một đơn đặt hàng thiết bị",
+      "Yêu cầu sửa chữa máy móc",
+      "Báo cáo về một đợt kiểm tra hằng tháng",
+      "Khuyến khích tăng sản lượng"
+     ]
+    },
+    "197": {
+     "q": "Ông Nahm đã quyết định làm gì để giải quyết vấn đề ở Tòa nhà F?",
+     "opts": [
+      "Tuyển thêm công nhân",
+      "Thuê một công ty bên ngoài",
+      "Thuê một tòa nhà mới",
+      "Mua một chiếc máy mới"
+     ]
+    },
+    "198": {
+     "q": "Ông Nadiner nhiều khả năng là ai?",
+     "opts": [
+      "Giám đốc bảo trì",
+      "Kỹ thuật viên trưởng",
+      "Một công nhân dây chuyền",
+      "Một quản lý dây chuyền"
+     ]
+    },
+    "199": {
+     "q": "Cô Landon nhiều khả năng làm việc cho công ty nào?",
+     "opts": [
+      "Quinar Machines",
+      "Altran Motors",
+      "Konner Services",
+      "Haverford Industries"
+     ]
+    },
+    "200": {
+     "q": "Dựa vào báo cáo, bài kiểm tra nào dẫn đến việc thay thế một bộ phận của máy?",
+     "opts": [
+      "102",
+      "393",
+      "477",
+      "488"
+     ]
+    }
+   }
+  }
+ }
+}

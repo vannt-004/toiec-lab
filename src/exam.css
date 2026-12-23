@@ -170,8 +170,20 @@ html body .xm-submit { display: inline-flex; align-items: center; gap: 6px; bord
 }
 .xm-gap.ok { background: var(--ok-soft); color: var(--ok); }
 .xm-gap.no { background: var(--bad-soft); color: var(--bad); }
-.xm-trans summary { cursor: pointer; color: var(--thuy-ink); font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
-.xm-trans div { white-space: pre-wrap; margin-top: 8px; color: var(--ink2); line-height: 1.6; }
+/* bản dịch khi xem lại: song ngữ từng dòng */
+.xm-text.bi { white-space: normal; }
+.xm-l { display: block; }
+.xm-l + .xm-l { margin-top: 8px; }
+.xm-l.gap { height: 4px; }
+.xm-l-en { display: block; white-space: pre-wrap; }
+.xm-l-vi { display: block; margin-top: 2px; white-space: pre-wrap; font: 450 14px/1.55 var(--font); color: #5b6474; }
+.xm-vi-block { display: block; margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); white-space: pre-wrap; font: 450 14px/1.6 var(--font); color: #5b6474; }
+.xm-doc h4 small { font-weight: 600; text-transform: none; letter-spacing: 0; color: var(--ink3); }
+.xm-q-vi { margin: 6px 0 0 50px; font-size: 14.5px; line-height: 1.5; color: #5b6474; }
+.xm-opt-t { display: grid; gap: 2px; min-width: 0; }
+.xm-opt-vi { font-size: 13px; line-height: 1.4; font-weight: 450; color: #5b6474; }
+html body .xm-vi { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 99px; border: 1px solid var(--line); background: #fff; font: 650 13px var(--font); color: var(--ink2); cursor: pointer; }
+html body .xm-vi.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); }
 
 .xm-qs { display: grid; align-content: start; }
 .xm-q { padding: 14px 14px 16px; border-radius: 16px; scroll-margin-top: calc(var(--bar) + 20px); transition: background 0.4s; }
@@ -340,7 +352,8 @@ html body .xr-k.skip small { color: var(--ink3); }
 @media (max-width: 820px) {
   .xm-group.has-passage { grid-template-columns: 1fr; }
   .xm-passage { position: static; max-height: 46vh; }
-  .xm-opts, .xm-exp { margin-left: 0; }
+  .xm-opts, .xm-exp, .xm-q-vi { margin-left: 0; }
+  .xm-vi span { display: none; }
   .xm-title { display: none; }
   html body .xm-submit { padding: 8px 12px; }
   .xs-fields, .xs-parts { grid-template-columns: 1fr; }

@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Mặc dù còn trẻ, cô Cho đã khá nổi tiếng trên mạng xã hội.",
+   "opts": [
+    "cô ấy (đại từ chủ ngữ)",
+    "của cô ấy (tính từ sở hữu) / cô ấy (tân ngữ)",
+    "của cô ấy (đại từ sở hữu)",
+    "chính cô ấy (đại từ phản thân)"
+   ]
+  },
+  "102": {
+   "q": "Phần lớn tài liệu được phát tại hội nghị kế toán tháng trước hiện đã có sẵn trên mạng.",
+   "opts": [
+    "có sẵn (adj)",
+    "được dự định (adj / V3)",
+    "có thể so sánh (adj)",
+    "quyết đoán, mang tính quyết định (adj)"
+   ]
+  },
+  "103": {
+   "q": "Phòng kế toán sẽ tiến hành một cuộc rà soát toàn diện.",
+   "opts": [
+    "người đánh giá (n, chỉ người)",
+    "cuộc rà soát, đánh giá (n)",
+    "đã xem xét (quá khứ / V3)",
+    "các bài đánh giá (n, số nhiều) / xem xét (v, ngôi 3 số ít)"
+   ]
+  },
+  "104": {
+   "q": "Phó chủ tịch Lucille Jeris của Poshy Shoes đã được thăng chức lên làm chủ tịch công ty.",
+   "opts": [
+    "được cung cấp (V3)",
+    "được trang trí (V3)",
+    "được thăng chức (V3)",
+    "đã đáp lại (V3)"
+   ]
+  },
+  "105": {
+   "q": "Báo cáo cho thấy những nhân viên nghỉ giải lao thường xuyên làm việc năng suất hơn những người không nghỉ.",
+   "opts": [
+    "sự sản xuất (n)",
+    "một cách năng suất (adv)",
+    "năng suất (n)",
+    "năng suất, hiệu quả (adj)"
+   ]
+  },
+  "106": {
+   "q": "Khách hàng của Twins Photocopiers được khuyến khích liên hệ với một kỹ thuật viên nếu máy của họ cần sửa chữa.",
+   "opts": [
+    "sự thay thế / người thay thế",
+    "kỹ thuật viên",
+    "sự gia hạn",
+    "cấu trúc, công trình"
+   ]
+  },
+  "107": {
+   "q": "Tình trạng kẹt xe nghiêm trọng trên đường ra sân bay suýt khiến cô Ikeda lỡ chuyến bay.",
+   "opts": [
+    "suýt, gần như (adv)",
+    "gần (adj / giới từ / adv)",
+    "đến gần (v, ngôi 3 số ít)",
+    "sự gần gũi (n)"
+   ]
+  },
+  "108": {
+   "q": "Một nguồn tin cho biết thương vụ sáp nhập có lẽ sẽ diễn ra vào năm sau.",
+   "opts": [
+    "ban đầu, vốn dĩ (adv)",
+    "có lẽ, có khả năng (adv)",
+    "thường xuyên, đều đặn (adv)",
+    "một cách chu đáo (adv)"
+   ]
+  },
+  "109": {
+   "q": "Seaborne Inn có nhiều phòng nghỉ đẹp với đủ kiểu khác nhau, có thể đặt theo tháng.",
+   "opts": [
+    "nhiều, đa dạng (adj)",
+    "trong số, giữa (giới từ)",
+    "khắp, suốt (giới từ)",
+    "chính nó (đại từ phản thân)"
+   ]
+  },
+  "110": {
+   "q": "Cửa hàng bán lẻ của Ahearn Accessories nằm ở góc đại lộ Gordon và phố Hutch.",
+   "opts": [
+    "cho đến khi (giới từ / liên từ)",
+    "chống lại, dựa vào (giới từ)",
+    "tại, ở (giới từ)",
+    "ngoài … ra (giới từ)"
+   ]
+  },
+  "111": {
+   "q": "Đa số cư dân thành phố đánh giá ứng dụng giao thông của thành phố là chấp nhận được.",
+   "opts": [
+    "khả năng chấp nhận được (n)",
+    "có thể chấp nhận được (adj)",
+    "sự chấp nhận (n)",
+    "chấp nhận (V-ing)"
+   ]
+  },
+  "112": {
+   "q": "Bác sĩ Cheung sẽ đại diện cho Bệnh viện Silk Valley tại hội chợ y tế vào cuối tuần tới.",
+   "opts": [
+    "đại diện (v, nguyên mẫu)",
+    "đã thực sự đại diện (quá khứ nhấn mạnh)",
+    "sẽ đại diện (hiện tại tiếp diễn chỉ kế hoạch)",
+    "đã đại diện (quá khứ hoàn thành)"
+   ]
+  },
+  "113": {
+   "q": "Frankie's Boutique đã có một quý sinh lời về mặt tài chính sau khi áp dụng các biện pháp cắt giảm chi phí.",
+   "opts": [
+    "giản dị, đơn giản (adj)",
+    "có lãi, sinh lời (adj)",
+    "đầy, đầy đủ (adj)",
+    "thêm, bổ sung (adj)"
+   ]
+  },
+  "114": {
+   "q": "Vì đưa ra mức giá thầu thấp nhất, Deb's Gifting đã được chọn làm nhà cung cấp thiệp chúc mừng ngày lễ năm nay.",
+   "opts": [
+    "nguồn cung (n) / cung cấp (v)",
+    "nhà cung cấp (n, chỉ người/công ty)",
+    "đồ dùng, vật tư (n, số nhiều) / cung cấp (v, ngôi 3 số ít)",
+    "việc cung cấp (V-ing)"
+   ]
+  },
+  "115": {
+   "q": "Viện Whitetail là tổ chức duy nhất theo dõi số lượng hươu ở các khu vực ngoại ô đang mở rộng nhanh chóng.",
+   "opts": [
+    "ban lãnh đạo, sự lãnh đạo",
+    "khu dân cư, vùng lân cận",
+    "quan chức / chính thức",
+    "tổ chức"
+   ]
+  },
+  "116": {
+   "q": "Các thành viên ủy ban đã tham dự cuộc họp được liệt kê trong phần phụ lục.",
+   "opts": [
+    "người mà (đại từ quan hệ)",
+    "họ (đại từ chủ ngữ)",
+    "khi (liên từ / trạng từ quan hệ)",
+    "một vài (từ hạn định / đại từ)"
+   ]
+  },
+  "117": {
+   "q": "Ứng dụng mới của chúng tôi được thiết kế riêng để cung cấp những thông tin chuyên sâu dựa trên dữ liệu cho các chuyên gia đầu tư.",
+   "opts": [
+    "chỉ rõ (v)",
+    "cụ thể (adj)",
+    "tính cụ thể (n)",
+    "một cách đặc biệt, riêng (adv)"
+   ]
+  },
+  "118": {
+   "q": "Kết quả nghiên cứu cho thấy số người gặp khó khăn khi lái xe ban đêm nhiều hơn so với suy nghĩ trước đây.",
+   "opts": [
+    "gặp khó khăn (v, ngôi 3 số ít)",
+    "đang vật lộn (V-ing)",
+    "để vật lộn (to V)",
+    "gặp khó khăn (v, số nhiều)"
+   ]
+  },
+  "119": {
+   "q": "Mỗi phòng ban đã được yêu cầu xây dựng một kế hoạch hành động để ứng phó với việc cắt giảm ngân sách được công bố tuần trước.",
+   "opts": [
+    "sự phản hồi (in response to: để đáp lại)",
+    "tác động, hiệu lực",
+    "lời xin lỗi",
+    "sự xác nhận"
+   ]
+  },
+  "120": {
+   "q": "Các tài liệu đào tạo trực tuyến được ưa chuộng của chúng tôi đã liên tục được chứng minh là giúp nâng cao kỹ năng của người tìm việc.",
+   "opts": [
+    "một cách nhất quán, liên tục (adv)",
+    "về mặt cảm xúc (adv)",
+    "một cách rộng rãi (adv)",
+    "một cách ngẫu nhiên (adv)"
+   ]
+  },
+  "121": {
+   "q": "Bà Yamada, nguyên giám đốc Phòng Thương mại Midlands, vừa được bổ nhiệm vào ủy ban thương mại của bang.",
+   "opts": [
+    "đã thành lập (quá khứ / V3)",
+    "trước đây, cựu (adj)",
+    "chính thức hóa (v)",
+    "thủ tục, nghi thức (n)"
+   ]
+  },
+  "122": {
+   "q": "Phần mềm sử dụng bộ nhớ máy tính hiệu quả, cho phép người dùng mở cùng lúc tối đa năm tệp.",
+   "opts": [
+    "còn xa mới, cách xa",
+    "còn về, đối với",
+    "lên đến, tối đa",
+    "ra khỏi / trong số"
+   ]
+  },
+  "123": {
+   "q": "Bản tin hằng tháng là một cách tuyệt vời để quảng bá các hoạt động và sự kiện của nhóm bạn.",
+   "opts": [
+    "nhận ra, thực hiện",
+    "đề xuất",
+    "quan sát, tuân thủ",
+    "quảng bá, thúc đẩy"
+   ]
+  },
+  "124": {
+   "q": "Mặc dù khách sạn không có nhà hàng trong khuôn viên, nhưng có rất nhiều lựa chọn ăn uống ở gần đó.",
+   "opts": [
+    "mặc dù / trong khi (liên từ)",
+    "chẳng hạn như",
+    "trừ khi (liên từ)",
+    "không có (giới từ)"
+   ]
+  },
+  "125": {
+   "q": "Mặc dù doanh thu giảm nhẹ so với quý trước, Blakely Components vẫn đang tiến hành kế hoạch mở rộng của mình.",
+   "opts": [
+    "sang một bên (adv)",
+    "mặc dù (giới từ)",
+    "trở thành (V-ing)",
+    "thường xuyên (adv)"
+   ]
+  },
+  "126": {
+   "q": "Công ty Abelia Dairy đã trải qua nhiều lần thay đổi ban lãnh đạo trong mười năm qua.",
+   "opts": [
+    "trong suốt, qua (giới từ)",
+    "vào trong (giới từ)",
+    "kể từ (giới từ / liên từ)",
+    "bên cạnh (giới từ)"
+   ]
+  },
+  "127": {
+   "q": "Nhà hát Cộng đồng của thành phố Opal sẽ tổ chức các buổi thử vai cho vở diễn mùa xuân trong tuần đầu tiên của tháng Mười Hai.",
+   "opts": [
+    "để thử vai (to V)",
+    "đã thử vai (quá khứ / V3)",
+    "các buổi thử vai (n, số nhiều)",
+    "buổi thử vai (n, số ít) / thử vai (v)"
+   ]
+  },
+  "128": {
+   "q": "Anh Kane nói sáng nay anh ấy đóng gói đồ vội vàng đến nỗi quên mang theo bộ com-lê và cà vạt cho bữa tối ngày mai.",
+   "opts": [
+    "cực kỳ, vô cùng (adv)",
+    "ngắn gọn, trong thời gian ngắn (adv)",
+    "vội vàng, hấp tấp (adv)",
+    "một cách bí ẩn (adv)"
+   ]
+  },
+  "129": {
+   "q": "Từ rất lâu trước khi chương trình đào tạo bắt đầu, bà Morris đã điều chỉnh lịch trình để nhóm của bà có thể tham dự.",
+   "opts": [
+    "đã được sửa đổi (bị động quá khứ)",
+    "đang sửa đổi (hiện tại tiếp diễn)",
+    "đã sửa đổi (quá khứ hoàn thành)",
+    "phải sửa đổi (has to + V)"
+   ]
+  },
+  "130": {
+   "q": "Ông Swan sẽ quay lại cuộc họp lập kế hoạch ngay khi các thực tập sinh đến.",
+   "opts": [
+    "ngay khi, một khi (liên từ)",
+    "không giống như (giới từ)",
+    "trong khi, trái lại (liên từ)",
+    "về việc, liên quan đến (giới từ)"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Quảng cáo của ngân hàng",
+   "text": "Tận dụng ưu đãi thưởng gấp đôi trong thời gian có hạn!\nHãy kéo dài đợt mua sắm thả ga mùa lễ sang tháng Một, và chúng tôi sẽ thưởng cho bạn $4 tiền hoàn lại cho mỗi [131] giao dịch mua từ $50 trở lên. Ngoài ra, tiền thưởng hoàn lại sẽ được [132] tự động gửi vào một tài khoản tiết kiệm Avanti riêng và hưởng lãi suất 3% mỗi năm. [133] Hoặc, bạn có thể đăng ký chương trình thưởng gấp đôi của chúng tôi trên ứng dụng Avanti dành cho điện thoại hoặc máy tính. [134] Đừng chần chừ—chương trình khuyến mãi thưởng gấp đôi sẽ kết thúc vào ngày 31 tháng 1. Từ ngày 1 tháng 2, tiền thưởng hoàn lại sẽ trở về mức $2 cho mỗi giao dịch $50.",
+   "qs": {
+    "131": {
+     "opts": [
+      "giao dịch mua, sự mua (n)",
+      "người mua (n, chỉ người)",
+      "đã mua (quá khứ / V3)",
+      "việc mua (V-ing)"
+     ]
+    },
+    "132": {
+     "opts": [
+      "tự động hóa (v)",
+      "tự động (adj)",
+      "sự tự động hóa (n)",
+      "một cách tự động (adv)"
+     ]
+    },
+    "133": {
+     "opts": [
+      "Hoặc, theo cách khác",
+      "Tương tự như vậy",
+      "Tuy nhiên, dù vậy",
+      "Thường xuyên"
+     ]
+    },
+    "134": {
+     "opts": [
+      "Việc áp dụng thưởng gấp đôi là một thông lệ phổ biến trong ngành ngân hàng.",
+      "Đừng chần chừ—chương trình khuyến mãi thưởng gấp đôi sẽ kết thúc vào ngày 31 tháng 1.",
+      "Vui lòng đảm bảo kiểm tra số dư thẻ tín dụng của bạn hằng tuần.",
+      "Cảm ơn bạn đã gửi phản hồi về giao dịch gần đây của mình."
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Thư điện tử",
+   "text": "Đến: Nhóm Vận chuyển\nTừ: Martina West\nNgày: 21 tháng 2\nTiêu đề: Tin vui\n\nThân gửi cả nhóm,\nTôi rất vui được chia sẻ tin rằng Winnie Liu, trưởng nhóm lâu năm của chúng ta, sắp chuyển sang vị trí mới. Thật may là cô ấy sẽ không rời công ty. [135] Thay vào đó, Winnie sẽ đảm nhận vai trò quản lý phân phối khu vực mới của chúng ta. Chúng tôi rất vui mừng về việc cô ấy được [136] thăng chức.\nChúng tôi muốn bày tỏ lòng biết ơn đối với tất cả những gì Winnie đã làm cho phòng ban, đặc biệt là cho nhóm của chúng ta. Chúng tôi sẽ tổ chức một bữa tiệc cho Winnie tại phòng nghỉ lúc 3 giờ chiều ngày 28 tháng 2, ngày làm việc [137] cuối cùng của cô ấy với chúng ta. [138] Mời mọi người đến cùng thưởng thức cà phê và bánh ngọt. Rất mong được gặp các bạn ở đó.\n\nTrân trọng,\nMartina West\nTrưởng phòng Vận chuyển\nCroce Company",
+   "qs": {
+    "135": {
+     "opts": [
+      "Ban đầu, lúc đầu",
+      "Thay vào đó",
+      "Bất kể, dù sao đi nữa",
+      "Hơn nữa"
+     ]
+    },
+    "136": {
+     "opts": [
+      "sự sẵn có, sẵn sàng",
+      "sự thăng chức",
+      "sự hợp tác",
+      "sự hào phóng"
+     ]
+    },
+    "137": {
+     "opts": [
+      "cuối cùng (adj)",
+      "hoàn tất, chốt lại (v)",
+      "đã được hoàn tất (quá khứ / V3)",
+      "cuối cùng, rốt cuộc (adv)"
+     ]
+    },
+    "138": {
+     "opts": [
+      "Ngày làm việc của chúng ta sẽ bắt đầu lúc 8 giờ sáng như thường lệ.",
+      "Cô ấy là ứng viên tốt nhất cho công việc này.",
+      "Mời mọi người đến cùng thưởng thức cà phê và bánh ngọt.",
+      "Phòng nghỉ hiện đang đóng cửa để bảo trì."
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Bài đăng blog",
+   "text": "Cách trình bày ý tưởng khởi nghiệp với nhà đầu tư tiềm năng\nKhi lên kế hoạch thuyết trình trước các nhà đầu tư tiềm năng, đừng khiến họ phải chờ đợi trong hồi hộp. [139] Hãy nêu rõ thế mạnh lớn nhất của công ty bạn ngay từ đầu. Cách này còn có thêm lợi ích là thu hút sự chú ý của nhà đầu tư. Đội ngũ trẻ trung, năng động có thể là tài sản lớn nhất của công ty bạn. Mặt khác, nếu đội ngũ của bạn đã có nhiều năm kinh nghiệm quý báu làm việc cùng nhau và điều này [140] có liên quan đến sản phẩm hoặc dịch vụ bạn cung cấp, hãy đề cập điều đó sớm. Cuối cùng, nếu [141] điều làm công ty bạn khác biệt là tầm nhìn độc đáo, hãy biến nó thành câu mở đầu của bạn.\nNếu bạn có thể thuyết phục người nghe rằng sản phẩm hoặc dịch vụ của công ty mình chắc chắn sẽ thành công, nhiều khả năng bạn sẽ nhận được [142] nguồn vốn mà bạn cần.",
+   "qs": {
+    "139": {
+     "opts": [
+      "Các nhà đầu tư thường mong muốn được nắm một phần quyền sở hữu.",
+      "Hãy nêu rõ thế mạnh lớn nhất của công ty bạn ngay từ đầu.",
+      "Hãy nhớ trích dẫn nguồn của bất kỳ nội dung nào bạn dẫn lại trong bài thuyết trình.",
+      "Một khoản tiền mặt rót vào thường là cần thiết để tăng trưởng."
+     ]
+    },
+    "140": {
+     "opts": [
+      "có năng lực, có khả năng (adj)",
+      "tiến bộ, cấp tiến (adj)",
+      "đầu tiên (adj)",
+      "có liên quan (adj)"
+     ]
+    },
+    "141": {
+     "opts": [
+      "nó (đại từ)",
+      "rằng / cái đó (liên từ / đại từ)",
+      "điều mà, cái mà (đại từ quan hệ)",
+      "bất cứ điều gì (đại từ)"
+     ]
+    },
+    "142": {
+     "opts": [
+      "nguồn vốn, tài trợ",
+      "tài sản, bất động sản",
+      "vật liệu, tài liệu",
+      "giải thưởng"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thư điện tử",
+   "text": "Đến: Nhân viên Botswana Mining\nTừ: Phildah Ramogapi, Giám đốc Nhân sự\nNgày: 4 tháng 4\nTiêu đề: Nâng cấp cổng thông tin bảng lương\n\nChào buổi sáng,\nCổng thông tin bảng lương trực tuyến của Botswana Mining sẽ tạm ngừng hoạt động từ ngày 8 đến ngày 12 tháng 4 để nâng cấp phần mềm. Vui lòng không truy cập [143] hệ thống trong năm ngày này.\nTrang web sau khi cập nhật [144] sẽ cho phép người dùng thực hiện các thao tác nâng cao, bao gồm thiết lập và quản lý tùy chọn nhận lương chuyển khoản trực tiếp và truy cập các chứng từ thuế. Trang web cũng sẽ có tính năng trò chuyện trực tiếp để người dùng có thể liên hệ thẳng với nhân viên phòng nhân sự khi cần. [145] Chức năng này sẽ tối ưu hóa các dịch vụ do phòng nhân sự cung cấp.\nNếu bạn cần truy cập thông tin bảng lương và phúc lợi của mình [146] trong khoảng thời gian nêu trên, vui lòng gửi e-mail đến hr@botswanamining.co.bw hoặc đến văn phòng của chúng tôi tại phòng 107, Tòa tháp Ujima.\n\nTrân trọng,\nPhildah Ramogapi\nGiám đốc Nhân sự",
+   "qs": {
+    "143": {
+     "opts": [
+      "khóa học, tiến trình",
+      "hệ thống",
+      "tài khoản",
+      "kế hoạch"
+     ]
+    },
+    "144": {
+     "opts": [
+      "đã cho phép (quá khứ / V3)",
+      "cho phép (V-ing)",
+      "sẽ cho phép (tương lai đơn)",
+      "lẽ ra đã cho phép (would have V3)"
+     ]
+    },
+    "145": {
+     "opts": [
+      "Buổi gặp mặt này sẽ thúc đẩy sự đổi mới trong đội ngũ nhân viên.",
+      "Các cổ đông của chúng ta sẽ hài lòng với sản phẩm mới này.",
+      "Năng suất nhiều khả năng sẽ sụt giảm vào tháng tới.",
+      "Chức năng này sẽ tối ưu hóa các dịch vụ do phòng nhân sự cung cấp."
+     ]
+    },
+    "146": {
+     "opts": [
+      "ngoài … ra, ngoại trừ",
+      "cùng với",
+      "trong suốt (giới từ)",
+      "về phía, hướng tới"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Sumner Auto Supply\nƯu đãi dịch vụ đặc biệt\n$29.95\nDịch vụ bao gồm:\n• Thay dầu nhớt thông thường\n• Thay lọc dầu loại cao cấp\n• Kiểm tra xe miễn phí\nƯu đãi này chỉ áp dụng tại các chi nhánh Smithville và Parkertown của chúng tôi đến hết ngày 31 tháng 8. Khách hàng phải xuất trình phiếu giảm giá này khi sử dụng dịch vụ. Mỗi khách hàng chỉ được dùng một phiếu."
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Dịch vụ nào KHÔNG nằm trong gói ưu đãi đặc biệt?",
+     "opts": [
+      "Thay dầu nhớt",
+      "Thay lọc",
+      "Kiểm tra xe",
+      "Rửa xe"
+     ]
+    },
+    "148": {
+     "q": "Điều gì được nêu về phiếu giảm giá?",
+     "opts": [
+      "Có thể sử dụng tại tất cả các chi nhánh của Sumner Auto Supply.",
+      "Chỉ dành cho khách hàng lần đầu.",
+      "Phải được sử dụng trước cuối tháng 8.",
+      "Có thể sử dụng nhiều lần."
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Tin vắn của Melbury Daily News\n(Ngày 2 tháng 2) Người đi làm hằng ngày cảm thấy nhẹ nhõm khi cuối cùng Ga đường sắt River Avenue cũng sắp được cải tạo. Nhà ga 100 năm tuổi này là một trong những ga đông đúc nhất thành phố và đang rất cần được sửa chữa.\nTại cuộc họp ngày 31 tháng 1, hội đồng thành phố đã phê duyệt lần cuối các kế hoạch cải tạo do sở kỹ thuật đô thị đệ trình, bao gồm một lối vào mới và mái mới. Theo kế hoạch, các bức tường bên trong nhà ga cũng sẽ được vẽ tranh tường. Các nghệ sĩ địa phương đã được giao nhiệm vụ nộp đề xuất vào tháng 3.\nCông việc sẽ bắt đầu sau hai tuần nữa và mất khoảng tám tháng để hoàn thành. Nhà ga vẫn sẽ mở cửa trong suốt thời gian này."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Mục đích chính của bài báo là gì?",
+     "opts": [
+      "Đưa tin về việc đóng cửa một nhà ga đường sắt",
+      "Thông báo rộng rãi về việc khởi động một dự án cải tạo",
+      "Mô tả tầm quan trọng của một công trình lịch sử",
+      "Nhấn mạnh vai trò quan trọng của các nghệ sĩ địa phương"
+     ]
+    },
+    "150": {
+     "q": "Theo bài báo, điều gì sẽ diễn ra vào tháng 3?",
+     "opts": [
+      "Một tuyến đường sắt mới sẽ bắt đầu hoạt động.",
+      "Mái của một nhà ga đường sắt sẽ được thay mới.",
+      "Hội đồng thành phố sẽ biểu quyết về một kế hoạch bãi đỗ xe cho River Avenue.",
+      "Các nghệ sĩ sẽ gửi ý tưởng trang trí tường."
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Từ: Jun Osman <josman@oregonartmuseum.org>\nĐến: Tom Sanchez <tsanchez65@mailcurrent.net>\nNgày: 19 tháng 9\nTiêu đề: Khai trương khu trưng bày mới của bảo tàng\n\nKính gửi ông Sanchez:\nChúng tôi trân trọng kính mời ông đến dự lễ khai trương chính thức Khu Prosner của Bảo tàng Nghệ thuật Oregon. Buổi lễ sẽ được tổ chức vào lúc 6 giờ chiều ngày 3 tháng 11. Đồ khai vị và đồ uống sẽ được phục vụ. Nghệ sĩ đầu tiên được giới thiệu tại khu trưng bày, Taro Mifune, sẽ có mặt để giao lưu cùng khách mời và trò chuyện về triển lãm Oregonian Reflections của mình.\nBuổi lễ riêng tư này chỉ dành cho những hội viên vô cùng quý giá của bảo tàng như ông. Ông có thể đưa theo một khách mời đến sự kiện. Để chúng tôi nắm được chính xác số lượng người tham dự, vui lòng phản hồi chậm nhất vào ngày 20 tháng 10.\nTrân trọng,\nJun Osman\nGiám đốc, Bảo tàng Nghệ thuật Oregon"
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Mục đích của thư điện tử là gì?",
+     "opts": [
+      "Yêu cầu ông Sanchez thanh toán cho một bức tranh",
+      "Mời một người nổi tiếng làm người dẫn chương trình",
+      "Mời ông Sanchez đến dự một sự kiện",
+      "Thông báo việc khai trương một bảo tàng mới"
+     ]
+    },
+    "152": {
+     "q": "Điều gì được nêu về ông Sanchez?",
+     "opts": [
+      "Ông sẽ cung cấp dịch vụ ăn uống cho một sự kiện tại bảo tàng.",
+      "Ông đang làm việc tại Bảo tàng Nghệ thuật Oregon.",
+      "Ông trưng bày tác phẩm nghệ thuật của mình khắp bang Oregon.",
+      "Ông là hội viên của một bảo tàng nghệ thuật."
+     ]
+    }
+   }
+  },
+  "153-154": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Avani Mehta (8:57 sáng): Chào Ed. Mình đang trên xe buýt đến nhà kho. Còn nhớ cái ứng dụng điện thoại mình kể với bạn không--cái dùng để tìm chỗ kho bãi còn trống ấy? Mình đang dùng nó đây, và hình như mình tìm được một chỗ cho tụi mình ở số 10 phố Maple.\nEd Beiger (8:59 sáng): Tuyệt. Bạn chắc đó không phải chỉ là một chỗ tổ chức sự kiện chứ?\nAvani Mehta (9:01 sáng): Phần mô tả nói chỗ đó rất lý tưởng cho các nhà bán lẻ cần không gian lưu kho, và có cho thuê ngắn hạn.\nEd Beiger (9:02 sáng): Vậy có thể được đấy. Chiều nay sau khi kiểm kho xong, tụi mình cùng đi xem chi tiết nhé.\nAvani Mehta (9:04 sáng): Được. Xe tải của tụi mình đã chất sẵn hàng tồn kho dư rồi. Bạn có thể lái nó qua đó. Nếu chỗ đó phù hợp, tụi mình có thể dùng ứng dụng để đặt chỗ và dỡ hàng xuống ngay tại đó luôn.\nEd Beiger (9:05 sáng): Mình cũng đang nghĩ y như vậy.\nAvani Mehta (9:06 sáng): Tuyệt vời. Gặp bạn sau nhé."
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Những người viết chủ yếu đang thảo luận về điều gì?",
+     "opts": [
+      "Thuê một không gian ngắn hạn",
+      "Tuyển nhân viên thời vụ",
+      "Lên kế hoạch cho một sự kiện bán hàng",
+      "Phát triển một ứng dụng điện thoại di động"
+     ]
+    },
+    "154": {
+     "q": "Lúc 9:05 sáng, nhiều khả năng ông Beiger có ý gì khi viết “Mình cũng đang nghĩ y như vậy”?",
+     "opts": [
+      "Ông sẽ có mặt ở nhà kho trước khi cô Mehta đến.",
+      "Ông sẽ chất hàng tồn kho dư lên một chiếc xe tải.",
+      "Ông sẵn lòng lái xe tải đến một địa điểm.",
+      "Ông sẽ tải về một ứng dụng điện thoại di động."
+     ]
+    }
+   }
+  },
+  "155-157": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.dannlabrothers.com/about\nTrang chủ | Giới thiệu | Sản phẩm | Cảm nhận khách hàng\n\nDannla Brothers có thể giúp bạn tận dụng tối đa thời gian làm việc trước màn hình.\n\nMáy tính là một phần quan trọng trong cuộc sống của chúng ta, và đặc biệt máy tính xách tay đã trở thành loại máy tính mặc định ở nơi làm việc. Chúng cho phép người dùng làm việc không chỉ ở nhà hay văn phòng mà hầu như ở bất cứ đâu. Dù bạn chọn làm việc ở đâu, Dannla Brothers đều có sản phẩm giúp bạn đạt năng suất tối đa trước màn hình. Chúng tôi sản xuất giá đỡ máy tính xách tay công thái học, ghế ngồi thoải mái và bàn đứng có thể điều chỉnh độ cao, cùng nhiều sản phẩm khác.\n\nVì bạn sử dụng sản phẩm của chúng tôi suốt cả ngày trong mọi ngày làm việc, chúng tôi luôn nỗ lực cải tiến thiết kế. Được chế tạo để sử dụng lâu dài, mọi sản phẩm chúng tôi bán đều được bảo hành mười năm về kết cấu và lớp hoàn thiện. Mời bạn ghé trang Cảm nhận khách hàng để xem các đánh giá độc lập về sản phẩm của chúng tôi từ những ấn phẩm kinh doanh và công nghệ có uy tín.\n\nĐể xem các sản phẩm và tính năng của chúng, hãy truy cập trang Sản phẩm. Lưu ý rằng chúng tôi miễn phí giao hàng tiêu chuẩn cho mọi đơn hàng trên $150. Giao hàng nhanh được cung cấp với một khoản phí bổ sung. Nếu bạn đại diện cho một doanh nghiệp muốn trang bị giải pháp công thái học cho toàn bộ nhân viên, chúng tôi có thể giảm giá đáng kể cho đơn hàng số lượng lớn. Để nhận báo giá miễn phí cho đơn hàng số lượng lớn, vui lòng gửi e-mail cho chúng tôi theo địa chỉ info@dannlabrothers.com. Chúng tôi sẽ trả lời yêu cầu của bạn trong vòng 24 giờ."
+    }
+   ],
+   "qs": {
+    "155": {
+     "q": "Dannla Brothers là loại hình doanh nghiệp gì?",
+     "opts": [
+      "Nhà sản xuất đồ nội thất dùng cho máy tính",
+      "Nhà cung cấp dịch vụ Internet",
+      "Nơi bán thiết bị máy tính đã qua sử dụng",
+      "Nhà phân phối linh kiện máy tính"
+     ]
+    },
+    "156": {
+     "q": "Khách truy cập trang web được khuyến khích làm gì?",
+     "opts": [
+      "Mua gói bảo hành mở rộng",
+      "Gửi ảnh chụp không gian làm việc của họ",
+      "Tham dự các buổi hội thảo công nghệ",
+      "Đọc các bài đánh giá sản phẩm"
+     ]
+    },
+    "157": {
+     "q": "Theo trang web, tại sao ai đó nên gửi e-mail?",
+     "opts": [
+      "Để đặt lịch tham quan một cơ sở",
+      "Để tìm hiểu về các lựa chọn giao hàng nhanh hơn",
+      "Để nhận báo giá cho một đơn hàng lớn",
+      "Để nhận thông tin lắp ráp sản phẩm"
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Bản ghi nhớ",
+     "text": "BẢN GHI NHỚ\nĐến: Toàn thể nhân viên\nTừ: Joan Paulsen, Giám đốc điều hành, Osmond Microtronics Ltd.\nNgày: 19 tháng 5\nTiêu đề: Thông tin tiếp theo\n\nTôi rất vui khi được gặp đông đảo các bạn tại cuộc họp toàn công ty tuần trước. Một lần nữa, xin chúc mừng các bạn về mức tăng doanh số cũng như việc ra mắt các sản phẩm mới nhất của chúng ta, những sản phẩm đang giúp ta giành lại thị phần đáng kể từ tay các đối thủ cạnh tranh.\nTôi xin thông báo rằng một số vị trí điều hành đã có người đảm nhiệm. Frank Gruen sẽ là giám đốc tài chính, Patricia Lesner sẽ giữ chức phó chủ tịch phụ trách nghiên cứu và phát triển, Lana Avon sẽ là giám đốc tiếp thị, còn nhà thiết kế sản phẩm Lewis Sung từ nay sẽ phụ trách bộ phận của mình với cương vị giám đốc thiết kế sản phẩm.\nCòn một vị trí vẫn đang để trống: giám đốc nhân sự. Mặc dù vị trí điều hành của ông Marcus Bromley dự kiến được giữ nguyên, ông ấy gần đây đã quyết định nghỉ hưu. Chúng ta sẽ rất nhớ khả năng phân tích và óc hài hước tươi vui của ông. Ông Bromley dự định về định cư lâu dài tại quê nhà Pretoria vào tháng 6. Tất cả chúng ta xin chúc ông một tương lai hạnh phúc mà ông hoàn toàn xứng đáng."
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Bà Paulsen đã làm gì tại một cuộc họp gần đây?",
+     "opts": [
+      "Bà thảo luận về việc sáp nhập của một số đối thủ cạnh tranh.",
+      "Bà chia sẻ các kế hoạch sắp tới để tiếp thị sản phẩm mới.",
+      "Bà chúc mừng nhân viên về số liệu doanh số mới nhất.",
+      "Bà giới thiệu một số giám đốc điều hành mới được tuyển dụng."
+     ]
+    },
+    "159": {
+     "q": "Ai đã được thăng chức từ nội bộ Osmond Microtronics Ltd.?",
+     "opts": [
+      "Ông Gruen",
+      "Bà Lesner",
+      "Bà Avon",
+      "Ông Sung"
+     ]
+    },
+    "160": {
+     "q": "Tại sao bà Paulsen nhắc đến Pretoria?",
+     "opts": [
+      "Một đồng nghiệp dự định chuyển đến đó.",
+      "Osmond Microtronics Ltd. sẽ chuyển trụ sở đến đó.",
+      "Hầu hết các đối thủ cạnh tranh đặt trụ sở chính ở đó.",
+      "Sản phẩm của công ty hiện đã có bán ở đó."
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Henry Able <henryable@bormaninstitute.edu>\nTừ: Martha McGrath <mmcgrath@delahuntgreene.com>\nNgày: 2 tháng 12\nTiêu đề: Bài thuyết trình của ông\n\nKính gửi Tiến sĩ Able:\n[1] Cảm ơn ông đã dẫn dắt buổi hội thảo phát triển chuyên môn tại Delahunt, Greene, and Associates (DGA) vào tuần trước. Chúng tôi rất trân trọng những góc nhìn mới, đặc biệt là từ những người làm việc trong giới học thuật. Đội ngũ quan hệ công chúng của chúng tôi rất ấn tượng với những hiểu biết sâu sắc của ông về giao tiếp liên văn hóa hiệu quả. Chúng tôi đặc biệt quan tâm đến nghiên cứu của ông về tầm quan trọng của việc chọn từ trong giao tiếp quốc tế. [2] Ông có thể vui lòng gửi cho chúng tôi một bản của bài báo mà ông đã trích dẫn không?\nDGA mong muốn tìm thêm những cách hợp tác với ông hoặc các nhà nghiên cứu khác tại Viện Borman. [3] Xin ông cho biết thời gian thuận tiện để tôi có thể gọi điện trao đổi về cách chúng ta có thể hợp tác trong tương lai. Trong lúc chờ đợi, một lần nữa cảm ơn ông đã dành thời gian và chia sẻ những suy nghĩ của mình với chúng tôi. [4]\nTrân trọng,\nMartha McGrath, Giám đốc Quan hệ Công chúng DGA"
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Điều gì nhiều khả năng đúng về Tiến sĩ Able?",
+     "opts": [
+      "Ông làm công việc tư vấn cho các cơ quan chính phủ.",
+      "Ông thực hiện nghiên cứu tại một viện.",
+      "Ông đã từng phát biểu tại DGA vào những dịp khác trước đây.",
+      "Ông có nhiều kinh nghiệm với vai trò giám đốc điều hành doanh nghiệp."
+     ]
+    },
+    "162": {
+     "q": "Bà McGrath cho biết bà muốn làm gì trong tương lai?",
+     "opts": [
+      "Giảng dạy tại Viện Borman",
+      "Thuyết trình tại một buổi hội thảo",
+      "Mời Tiến sĩ Able về làm việc tại DGA",
+      "Hợp tác với nhóm của Tiến sĩ Able"
+     ]
+    },
+    "163": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]?\n“Chúng tôi rất muốn được đọc toàn bộ báo cáo nghiên cứu của ông.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Tin tuyển dụng",
+     "text": "Nhân viên thẩm định báo cáo\nNeveck Associates đang tuyển một nhân viên thẩm định báo cáo cho nhóm khu vực New York của chúng tôi. Đây là vị trí làm việc tại nhà, phối hợp với các kỹ sư để xem xét và chỉnh sửa báo cáo kỹ thuật của họ. Giờ làm việc thông thường của vị trí toàn thời gian này là từ thứ Hai đến thứ Sáu, 9 giờ sáng đến 5 giờ chiều. Mức lương tương xứng với kinh nghiệm. [1]\nCông việc bao gồm biên tập các báo cáo kỹ thuật để đảm bảo chúng đạt các tiêu chí chất lượng và tuân thủ tiêu chuẩn ngành. [2] Nhân viên thẩm định báo cáo cũng sẽ cần theo dõi các nội dung chỉnh sửa và trao đổi với các tác giả về những lỗi thường gặp trong các cuộc họp nội bộ hằng tuần. [3] Kỹ năng giao tiếp ứng xử tốt và khả năng phối hợp, trao đổi với các phòng ban trong công ty là điều thiết yếu. [4] Ứng viên phải có bằng cử nhân và ít nhất hai năm kinh nghiệm làm việc trong lĩnh vực liên quan. Đã qua đào tạo chính quy về viết tài liệu kỹ thuật là một lợi thế. Ứng viên quan tâm vui lòng gửi thư xin việc và sơ yếu lý lịch đến hiringmanager@neveckassociates.com."
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Điều gì được nêu về vị trí đang tuyển?",
+     "opts": [
+      "Đây là vị trí làm việc từ xa.",
+      "Đây là vai trò quản lý.",
+      "Đây là công việc bán thời gian.",
+      "Đây là vị trí thực tập sinh."
+     ]
+    },
+    "165": {
+     "q": "Điều gì được liệt kê là một yêu cầu của công việc?",
+     "opts": [
+      "Có nền tảng về kỹ thuật",
+      "Ba năm kinh nghiệm biên tập",
+      "Kỹ năng giao tiếp tốt",
+      "Từng làm việc tại Neveck Associates"
+     ]
+    },
+    "166": {
+     "q": "Tin tuyển dụng KHÔNG đề cập đến điều gì?",
+     "opts": [
+      "Trách nhiệm công việc",
+      "Lịch làm việc",
+      "Ngày bắt đầu làm việc",
+      "Yêu cầu về trình độ học vấn"
+     ]
+    },
+    "167": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]?\n“Công ty có bảo hiểm y tế và chế độ hưu trí.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Công viên Raxford sắp có khu vườn mới\n\nTHÀNH PHỐ ELBART (ngày 30 tháng 3)--Nhóm cộng đồng địa phương Friends of Green Spaces (FGS) đang gây quỹ để xây dựng một khu vườn mới trong Công viên Raxford. Nhóm này hoạt động hoàn toàn dựa vào tiền quyên góp và phối hợp với sở công viên thành phố trong các công việc phục hồi và cải tạo cảnh quan. Nhóm cũng tổ chức các chuyến tham quan thiên nhiên có hướng dẫn viên và các chương trình giáo dục khác.\n“Mục tiêu của dự án hiện tại,” giám đốc FGS Carol Reynoso cho biết, “là tạo ra một không gian hấp dẫn để thu hút thêm nhiều loài chim vốn rất phong phú trong vùng.” Bà Reynoso, thành viên 25 năm của FGS, đã sống cả đời tại thành phố Elbart. Bà đặc biệt hào hứng với dự án vì trường tiểu học của thành phố nằm sát công viên. Điều này có nghĩa là học sinh của trường sẽ có thể tận hưởng khu vườn mỗi ngày.\nBà Reynoso cho biết nhóm đã huy động đủ kinh phí để FGS có thể bắt đầu xây dựng khu vườn vào giữa tháng 4. Việc lựa chọn cây trồng sẽ do các giảng viên Đại học Elbart thực hiện. Tình nguyện viên của FGS sẽ trồng cây sau khi các đội của sở công viên rải lớp đất mặt mới lên khu vực được chỉ định làm vườn. Lễ khai trương dự kiến được tổ chức vào tháng 5."
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Điều gì được đề cập về FGS?",
+     "opts": [
+      "Nhóm được thành lập cách đây mười năm.",
+      "Nhóm đã ngừng tổ chức các chuyến đi bộ có hướng dẫn viên.",
+      "Nhóm có các khóa học liên quan đến thiên nhiên.",
+      "Nhóm được chính quyền thành phố tài trợ."
+     ]
+    },
+    "169": {
+     "q": "Tại sao FGS muốn xây dựng một khu vườn trong Công viên Raxford?",
+     "opts": [
+      "Để trưng bày các loài hoa bản địa của vùng",
+      "Để trồng rau cho bữa trưa ở trường học",
+      "Để tạo một phòng thí nghiệm thiên nhiên ngoài trời",
+      "Để thu hút nhiều loài chim khác nhau"
+     ]
+    },
+    "170": {
+     "q": "Ai sẽ lựa chọn cây trồng cho khu vườn mới?",
+     "opts": [
+      "Bà Reynoso",
+      "Các thành viên của cộng đồng địa phương",
+      "Các giảng viên đại học",
+      "Học sinh và giáo viên của các em"
+     ]
+    },
+    "171": {
+     "q": "Nhân viên của thành phố Elbart sẽ thực hiện công việc gì?",
+     "opts": [
+      "Gây quỹ",
+      "Tổ chức lễ khai trương",
+      "Mua vật tư",
+      "Chuẩn bị đất để trồng cây"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Trò chuyện trực tuyến",
+     "text": "Eva Parkin (3:00 chiều): Chào mọi người. Cảm ơn mọi người đã họp để bàn về bài thuyết trình trước hội đồng quản trị vào thứ Sáu tới. Chúng ta sẽ chỉ có vài phút để trình bày quan điểm của mình, nên phải chuẩn bị kỹ.\nNijad Naifeh (3:01 chiều): Tôi nghe nói có khả năng hội đồng sẽ không tăng ngân sách cho chúng ta. Tôi cứ tưởng họ ủng hộ tiếp thị mạnh tay chứ.\nEva Parkin (3:02 chiều): Đúng là họ ủng hộ, nhưng họ có một số thắc mắc về sản phẩm của chúng ta. Họ lo ngại về đợt sụt giảm doanh số gần đây.\nNijad Naifeh (3:03 chiều): Nhưng đây là xu hướng chung của cả ngành. Doanh số thường chậm lại vào thời điểm này trong năm.\nEva Parkin (3:04 chiều): Ý đó hay đấy. Anh có thể gửi cho tôi dữ liệu liên quan không?\nNijad Naifeh (3:05 chiều): Tôi đang mở sẵn thông tin chi tiết trên màn hình đây. Chờ tôi một phút.\nEva Parkin (3:06 chiều): Hội đồng cũng sẽ hỏi tại sao ngân sách tiếp thị chúng ta đề xuất lại tập trung vào mạng xã hội thay vì báo chí hay đài phát thanh. Lili, chị giúp phần đó được không?\nLili Tuan (3:07 chiều): Được chứ. Chị muốn tôi trình bày về điều gì?\nEva Parkin (3:08 chiều): Họ băn khoăn liệu chúng ta có đủ kinh nghiệm với loại hình quảng cáo này không. Vì đây là chuyên môn của chị ở công việc trước, chị có thể nói về những chiến lược mà chúng ta có thể áp dụng ở đây không?\nLili Tuan (3:09 chiều): Vâng, không vấn đề gì. Tôi có thể nêu ra vài chiến lược tại cuộc họp."
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Bà Parkin muốn hội đồng quản trị làm gì?",
+     "opts": [
+      "Tăng ngân sách tiếp thị cho nhóm của bà",
+      "Áp dụng thang lương cạnh tranh hơn",
+      "Phê duyệt một cơ cấu tổ chức mới",
+      "Ủng hộ một chiến lược phát triển sản phẩm"
+     ]
+    },
+    "173": {
+     "q": "Những người viết cho biết điều gì về sản phẩm của họ?",
+     "opts": [
+      "Sản phẩm cần được cập nhật.",
+      "Sản phẩm chỉ được bán tại các cửa hàng bán lẻ.",
+      "Sản phẩm không được ưa chuộng bằng sản phẩm của đối thủ.",
+      "Sản phẩm bán không chạy vào một thời điểm nhất định trong năm."
+     ]
+    },
+    "174": {
+     "q": "Lúc 3:05 chiều, ông Naifeh ngụ ý gì khi viết “Tôi đang mở sẵn thông tin chi tiết trên màn hình đây”?",
+     "opts": [
+      "Ông có thể sửa một số lỗi dữ liệu.",
+      "Ông có thể đáp ứng yêu cầu của bà Parkin.",
+      "Ông đã ghi chép rất kỹ lưỡng.",
+      "Ông sẽ chia sẻ thông tin về sản phẩm của một đối thủ."
+     ]
+    },
+    "175": {
+     "q": "Ở công việc trước, bà Tuan đã tập trung vào loại hình quảng cáo nào?",
+     "opts": [
+      "Đài phát thanh",
+      "Truyền hình",
+      "Báo chí",
+      "Mạng xã hội"
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.branxleycycles.com.my/about\nTrang chủ | Giới thiệu | Cửa hàng | Liên hệ\n\nVề sản phẩm của chúng tôi\nChúng tôi sản xuất xe đạp chở hàng ba bánh cho mục đích thương mại và cá nhân. Tất cả xe đạp của chúng tôi đều được làm thủ công tại cơ sở sản xuất ở Kuala Lumpur, với các bộ phận do thợ thủ công địa phương chế tạo. Trong hơn 40 năm qua, chúng tôi đã sản xuất những chiếc xe đạp chất lượng cao, thân thiện với môi trường, tốt cho sức khỏe của cả con người lẫn hành tinh. Chúng tôi tự hào về sản phẩm của mình và mời khách hàng chụp ảnh những chiếc xe Branxley của họ khi đang sử dụng và chia sẻ hình ảnh lên mạng xã hội.\n\nCập nhật--ngày 30 tháng 8\nChúng tôi đang nhận được lượng đơn hàng tăng vọt. Dù nhân viên đã làm thêm giờ để kịp tiến độ, khách hàng có thể phải chờ lâu hơn bình thường để nhận được xe. Hiện tại, chúng tôi dự kiến thời gian giao hàng là 10 đến 12 tuần đối với tất cả xe đạp được đặt từ ngày 15 tháng 8 trở đi. Chúng tôi rất cảm ơn sự thông cảm của quý khách về vấn đề này."
+    },
+    {
+     "title": "Bài đánh giá trực tuyến",
+     "text": "https://www.consumerreviewsplus.com.my\nĐánh giá về Branxley Cycles\n\nTôi là người đam mê đạp xe gần như cả đời. Gần đây, tôi quyết định mình cần một chiếc xe đạp để chở những món đồ cồng kềnh từ cửa hàng về nhà. Tôi đã tìm kiếm trên mạng và hỏi ở các cửa hàng địa phương, nhưng không nơi nào có đúng thứ tôi muốn. Sau khi nói chuyện với một đồng nghiệp, tôi biết đến Branxley Cycles. Tôi liên hệ với công ty qua e-mail, và mọi câu hỏi của tôi đều được trả lời nhanh chóng và đầy đủ. Tôi đặt mua một chiếc xe đạp chở hàng ba bánh của họ vào ngày 20 tháng 8 và chỉ hai tuần sau đã nhận được xe. Xe đạp chở hàng của Branxley Cycles đã trở nên rất phổ biến với các doanh nghiệp trong vùng; giờ tôi thấy chúng ở khắp nơi. Thật khó tin là công ty có thể đáp ứng được nhu cầu, nhưng họ vẫn làm được. Tôi rất hài lòng với chiếc xe mua từ Branxley Cycles và giới thiệu nó cho tất cả những ai bình phẩm về nó khi tôi đạp xe quanh thị trấn.\nJason Stewart, ngày 20 tháng 9"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Theo trang web, điều gì đúng về Branxley Cycles?",
+     "opts": [
+      "Công ty đang được điều hành bởi ban quản lý mới.",
+      "Công ty vừa mở một phòng trưng bày.",
+      "Công ty sản xuất sản phẩm bằng các bộ phận có nguồn gốc địa phương.",
+      "Công ty đã giành được nhiều giải thưởng cho sản phẩm của mình."
+     ]
+    },
+    "177": {
+     "q": "Branxley Cycles khuyến khích khách hàng làm gì?",
+     "opts": [
+      "Tham gia các chuyến đạp xe theo nhóm",
+      "Đăng ảnh lên mạng",
+      "Tham quan một cơ sở sản xuất",
+      "Tham dự một sự kiện bán hàng"
+     ]
+    },
+    "178": {
+     "q": "Theo bài đánh giá, ông Stewart biết đến Branxley Cycles bằng cách nào?",
+     "opts": [
+      "Qua trò chuyện với một đồng nghiệp ở chỗ làm",
+      "Qua việc ghé một cửa hàng địa phương",
+      "Qua tìm kiếm trên mạng",
+      "Qua những chuyến đi khắp đất nước"
+     ]
+    },
+    "179": {
+     "q": "Có thể kết luận điều gì về người viết bài đánh giá?",
+     "opts": [
+      "Ông làm nhân viên giao hàng ở quê nhà.",
+      "Ông thích tự lắp ráp xe đạp như một sở thích.",
+      "Ông được dẫn đi tham quan riêng một nhà máy sản xuất xe đạp.",
+      "Ông nhận được hàng sớm hơn dự kiến."
+     ]
+    },
+    "180": {
+     "q": "Trong bài đánh giá, từ “meet” ở đoạn 1, dòng 8, có nghĩa gần nhất với",
+     "opts": [
+      "reach (đạt tới, chạm tới)",
+      "satisfy (đáp ứng, thỏa mãn)",
+      "encounter (bắt gặp, đối mặt)",
+      "connect (kết nối)"
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "EDINBURGH (ngày 2 tháng 7)--Jackson Milne cho biết làm việc trong một doanh nghiệp gia đình mang lại cảm giác rất tuyệt. Anh đùa rằng mình có một “chỗ ngồi đẹp” trong công ty, và theo một cách nào đó, đúng là như vậy. Công ty Milne Associates có lịch sử một thế kỷ chuyên thiết kế và cung cấp ghế ngồi cho các nhà hát tại Edinburgh cũng như ở London và New York. Công ty do cụ cố của anh là Angus Milne sáng lập. Jackson Milne đã làm việc ở mọi bộ phận của công ty, từ xưởng sản xuất cho đến ban điều hành. Năm ngoái, anh trở thành giám đốc thiết kế của công ty.\n“Làm những chiếc ghế này có thể khá khó khăn, đặc biệt là ghế cho các tòa nhà cũ,” anh Milne, người đã thiết kế ghế cho Nhà hát Wolff 135 năm tuổi, cho biết. Đó chính là nơi vở nhạc kịch ăn khách Skyscraping hiện đang được trình diễn trước khán phòng chật kín hầu như mỗi tối.\n“Ưu tiên của chúng tôi là tạo ra những sản phẩm vừa tiện dụng vừa hài hòa với không gian xung quanh,” anh nói. “Chúng tôi cố gắng cân bằng giữa tính thẩm mỹ, tính thực tiễn và sự tiện lợi.”"
+    },
+    {
+     "title": "Bài đánh giá",
+     "text": "City Travel Review: Có rất nhiều điều để xem và làm ở Edinburgh\n\nTuần trước tôi đã có một ngày tuyệt vời ở Edinburgh. Đã khá lâu rồi tôi chưa đến thành phố này--hơn 25 năm--và mọi thứ đã thay đổi rất nhiều! Một ngày là không đủ để xem hết mọi thứ, vì vậy tôi đã lên kế hoạch cho một chuyến đi nữa vào cuối mùa hè này.\nTôi và bạn tôi đi tàu hỏa đến đó, và việc đầu tiên chúng tôi làm là tham gia một chuyến tham quan Khu Phố Cổ có hướng dẫn viên. Thật tuyệt vời! Chúng tôi ăn trưa tại Red Rose Cafe, nơi tôi rất muốn giới thiệu cho bất kỳ ai coi trọng đồ ăn ngon với giá cả hợp lý.\nĐiểm nhấn của ngày hôm đó là đi xem một buổi diễn Skyscraping. Buổi diễn thật tuyệt vời! Tôi thích mọi thứ ở vở diễn--diễn xuất, cốt truyện và các bài hát. Nhà hát Wolff là một địa điểm lịch sử rất đẹp. Sau một ngày dài dạo quanh thành phố, chúng tôi rất biết ơn những hàng ghế mới, êm ái của nhà hát.\nPunam Nandi, ngày 15 tháng 7"
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Mục đích của bài báo là gì?",
+     "opts": [
+      "Đưa tin về việc khai trương một cửa hàng do gia đình sở hữu",
+      "Giới thiệu chân dung một doanh nghiệp địa phương thành công",
+      "Thảo luận về những thay đổi trong thiết kế ghế ngồi",
+      "Quảng bá một vở diễn hiện đang được trình diễn tại nhà hát"
+     ]
+    },
+    "182": {
+     "q": "Bài báo cho biết điều gì về Angus Milne?",
+     "opts": [
+      "Ông từng đến New York hằng năm.",
+      "Ông đã chuyển công ty từ London đến Edinburgh.",
+      "Ông đã thành lập một công ty cách đây 100 năm.",
+      "Ông đã viết một vở nhạc kịch nổi tiếng."
+     ]
+    },
+    "183": {
+     "q": "Bà Nandi đề cập đến điều gì trong bài đánh giá của mình?",
+     "opts": [
+      "Bà đã đi tham quan cùng gia đình vào đầu tháng 7.",
+      "Bà muốn quay lại Edinburgh.",
+      "Bà đã xem Skyscraping nhiều lần.",
+      "Bà từng sống ở Khu Phố Cổ của Edinburgh."
+     ]
+    },
+    "184": {
+     "q": "Trong bài đánh giá, từ “appreciates” ở đoạn 2, dòng 3, có nghĩa gần nhất với",
+     "opts": [
+      "values (coi trọng, quý trọng)",
+      "increases (tăng lên)",
+      "comprehends (hiểu thấu)",
+      "knows (biết)"
+     ]
+    },
+    "185": {
+     "q": "Có thể kết luận điều gì về bà Nandi?",
+     "opts": [
+      "Bà không mong chờ chuyến đi đến Edinburgh.",
+      "Bà cho rằng Red Rose Cafe có giá quá đắt.",
+      "Bà thường xuyên xem các buổi diễn tại Nhà hát Wolff.",
+      "Bà đã có trải nghiệm tốt với một sản phẩm của Milne Associates."
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.orvalenaturalhistorymuseum.org/upcomingevents\nTrang chủ | Triển lãm | Sự kiện sắp diễn ra | Liên hệ\n\nChuỗi bài giảng hằng tháng của Bảo tàng Lịch sử Tự nhiên Orvale sẽ tiếp tục vào ngày 18 tháng 10 với bài giảng của Tiến sĩ Maria Fiallo, nhà khảo cổ học của bảo tàng. Bài giảng mang tên “Di vật gốm đất nung từ vùng Thảo nguyên Trung tâm” sẽ diễn ra lúc 7 giờ tối tại Phòng Cộng đồng Chovey, gần lối vào phía bắc của bảo tàng. Tiến sĩ Fiallo sẽ nói về việc khai quật được một số mảnh gốm ở vùng Thảo nguyên Trung tâm vào tháng trước, đánh dấu phát hiện đầu tiên thuộc loại này tại khu vực. “Thật bất ngờ,” Tiến sĩ Fiallo cho biết, “địa điểm này được một người nông dân đào giếng trên đất của mình tình cờ phát hiện ra. May mắn là ông ấy đã báo ngay cho nhóm nghiên cứu của bảo tàng chúng tôi khi nhìn thấy các mảnh gốm.”\n\nTại sự kiện, khán giả sẽ được tận mắt xem một số đồ gốm đất nung cùng với các loại đồ vật thường ngày khác. Tuy nhiên, nhiều hiện vật sẽ chỉ được giới thiệu qua ảnh chụp vì chúng quá dễ vỡ để di chuyển. Tiến sĩ Fiallo cho biết bà rất mong được chia sẻ phát hiện mới nhất này. “Những phát hiện này cho chúng ta thấy thoáng qua cách con người sinh hoạt hằng ngày cách đây hơn 800 năm,” bà nói.\n\nBài giảng miễn phí và mở cửa cho công chúng."
+    },
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Richard Choi\nTừ: Deborah Voll\nNgày: 11 tháng 10\nTiêu đề: Chuỗi bài giảng\n\nChào Richard,\nTôi vừa được Giáo sư Allen Whitford của khoa khảo cổ học, Đại học Orvale liên hệ. Ông ấy muốn đưa hai lớp của mình đến dự bài giảng của Tiến sĩ Fiallo vào ngày 18 tháng 10. Cả hai lớp đều đang học cách nhận diện và phân tích hiện vật lịch sử, nên ông ấy rất hài lòng với chủ đề bài giảng tháng này của chúng ta. Hơn nữa, Giáo sư Whitford từng là đồng nghiệp nghiên cứu của Tiến sĩ Fiallo. Tôi muốn đồng ý, nhưng chỉ muốn chắc chắn rằng chúng ta có thể đáp ứng chỗ cho khoảng 30 sinh viên mà ông ấy định đưa đến--tất nhiên là ngoài những người dân muốn tham dự.\nChúng ta sẽ cần hơn 75 chỗ ngồi, vậy hãy bàn về việc chuyển bài giảng sang một địa điểm khác trong bảo tàng. Chúng ta có vài không gian khác có thể dùng thay thế, đúng không? Tôi muốn trả lời Giáo sư Whitford càng sớm càng tốt.\nCảm ơn anh!\nDeb"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Maria Fiallo <mfiallo@orvalenaturalhistorymuseum.org>\nTừ: Allen Whitford <awhitford@orvaleuniversity.edu>\nNgày: 19 tháng 10\nTiêu đề: Bài giảng\n\nKính gửi Tiến sĩ Fiallo,\nCảm ơn bà rất nhiều vì bài giảng bổ ích tối hôm qua. Sinh viên của tôi rất hào hứng khi được tận mắt xem một số đồ gốm trên bàn trưng bày. Các em đặc biệt ấn tượng với những công cụ bằng đá nằm trong số các hiện vật. Việc những hiện vật này suốt thời gian qua vẫn nằm ở rất gần là điều thật sự đáng kinh ngạc để sinh viên của tôi suy ngẫm. Tôi rất vui vì các hiện vật đang được bảo quản an toàn tại Bảo tàng Lịch sử Tự nhiên Orvale, nơi tôi biết là luôn gìn giữ tốt những báu vật như vậy.\nTôi hy vọng bà sẽ cân nhắc lời mời hợp tác cùng tôi và nhóm của tôi tại Đại học Orvale trong một số dự án nghiên cứu thú vị mà chúng tôi đã lên kế hoạch. Nếu bà quan tâm, xin cho tôi biết, tôi sẽ gửi thông tin chi tiết.\nTrân trọng,\nAllen Whitford"
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Theo trang web, ai đã có một phát hiện gần đây?",
+     "opts": [
+      "Một người nông dân",
+      "Một nhà khảo cổ học",
+      "Một nhà sử học",
+      "Một nhiếp ảnh gia"
+     ]
+    },
+    "187": {
+     "q": "Tại sao một số hiện vật không thể được xem trực tiếp trong buổi bài giảng?",
+     "opts": [
+      "Chúng đang được làm sạch.",
+      "Chúng quá dễ vỡ.",
+      "Chúng quá lớn.",
+      "Chúng đang ở một địa điểm khác."
+     ]
+    },
+    "188": {
+     "q": "Điều gì được gợi ý về Phòng Cộng đồng Chovey?",
+     "opts": [
+      "Phòng mở cửa lúc 7 giờ tối hằng ngày.",
+      "Phải có thẻ ra vào đặc biệt mới được vào phòng.",
+      "Phòng có sức chứa không quá 75 người.",
+      "Phòng nằm gần lối vào phía nam của bảo tàng."
+     ]
+    },
+    "189": {
+     "q": "Theo thư điện tử thứ hai, Giáo sư Whitford muốn Tiến sĩ Fiallo làm gì?",
+     "opts": [
+      "Sắp xếp một cuộc gặp với ông tại bảo tàng",
+      "Mang một số hiện vật đến lớp học của ông",
+      "Trình bày lại bài giảng của bà tại một trường đại học",
+      "Hợp tác trong các dự án nghiên cứu"
+     ]
+    },
+    "190": {
+     "q": "Điều gì được gợi ý về những công cụ mà sinh viên của Giáo sư Whitford đã xem?",
+     "opts": [
+      "Chúng sẽ được tặng cho trường đại học để phục vụ nghiên cứu.",
+      "Chúng được đặt dưới lớp kính trong tủ trưng bày.",
+      "Chúng có niên đại hơn 800 năm.",
+      "Chúng vẫn đang được sử dụng."
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Lịch làm việc",
+     "text": "THÁNG SÁU\n | Thứ Hai 7 | Thứ Ba 8 | Thứ Tư 9 | Thứ Năm 10 | Thứ Sáu 11\n9:00 sáng | Vắng mặt (đang trên đường về từ hội thảo kính mắt ở Boston) | (trống) | Đào tạo bảo mật dữ liệu | Vắng mặt (việc cá nhân) | Lập kế hoạch và rà soát hằng tuần\n10:00 sáng | Vắng mặt | Họp ngân sách | Xem xét và dọn dẹp e-mail | Vắng mặt (việc cá nhân) | Lập kế hoạch và rà soát hằng tuần\n11:00 sáng | Vắng mặt | (trống) | (trống) | Vắng mặt (việc cá nhân) | Lập kế hoạch và rà soát hằng tuần\n12:00 trưa | Vắng mặt | (trống) | (trống) | Vắng mặt (việc cá nhân) | Lập kế hoạch và rà soát hằng tuần\n1:00 chiều | Vắng mặt | Phỏng vấn ứng viên | Họp phòng nhân sự | Họp đánh giá doanh số | (trống)\n2:00 chiều | Vắng mặt | (trống) | (trống) | (trống) | Cập nhật công nghệ\n3:00 chiều | Vắng mặt | (trống) | (trống) | (trống) | (trống)"
+    },
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Cindy Weaver\nTừ: Sarah Moreland\nNgày: 7 tháng 6, 6:31 sáng\nTiêu đề: Về muộn\n\nChào Cindy,\nChuyến bay về của tôi vừa bị hủy, và chuyến sớm nhất còn chỗ là vào sáng mai. Tôi dự kiến sẽ về đến văn phòng vừa kịp buổi đào tạo bảo mật dữ liệu, nhưng tôi cần chị giúp sắp xếp lại lịch làm việc.\n• Cuộc họp ngân sách cần được tổ chức trong tuần này, vì vậy chị vui lòng liên hệ với nhóm để hẹn thời gian khác. Chị có thể dùng khung giờ lập kế hoạch sáng thứ Sáu của tôi, nhưng không được dùng thời gian việc cá nhân của tôi vào sáng thứ Năm.\n• Tôi muốn phỏng vấn các ứng viên đã được chọn vào cuối tuần này, có thể là chiều thứ Sáu nếu các ứng viên đồng ý; chị vui lòng gọi điện cho họ để hỏi. Liên quan đến việc này, tôi chỉ cần họp với nhân viên phòng nhân sự sau khi tất cả các buổi phỏng vấn kết thúc; chị vui lòng dời cuộc họp đó sang khoảng đầu tuần sau.\n• Tôi có một số tin quan trọng cho nhóm tiếp thị về dòng kính mắt mới được quảng bá tại hội thảo. Chị có thể xem họ có thể họp vào chiều thứ Tư không?\nCảm ơn chị rất nhiều,\nSarah Moreland"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Sarah Moreland\nTừ: Cindy Weaver\nNgày: 7 tháng 6, 2:31 chiều\nTiêu đề: Trả lời: Về muộn\n\nChào buổi chiều bà Moreland,\nTôi đã sắp xếp lịch làm việc của bà theo yêu cầu. Tôi đã dời cuộc họp ngân sách của bà sang 10 giờ sáng thứ Sáu. Eric Kim cho biết anh ấy không có thông tin mới nào quan trọng cần chia sẻ với bà trong cuộc họp lúc 2 giờ chiều thứ Sáu với bà, nên tôi có thể hoãn cuộc họp đó.\nThật may là tất cả các ứng viên đều đã đồng ý phỏng vấn vào chiều thứ Sáu, và tôi đã chuyển cuộc họp với phòng nhân sự của bà sang 9 giờ sáng thứ Hai tuần sau.\nTôi vẫn chưa liên lạc được với tất cả thành viên nhóm tiếp thị để sắp xếp cuộc họp bàn về dòng kính mắt mới. Tôi sẽ tiếp tục thử liên lạc.\nTrân trọng,\nCindy"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Khi nào bà Moreland sẽ trở lại văn phòng?",
+     "opts": [
+      "Vào thứ Ba",
+      "Vào thứ Tư",
+      "Vào thứ Năm",
+      "Vào thứ Sáu"
+     ]
+    },
+    "192": {
+     "q": "Cô Weaver nhiều khả năng là ai?",
+     "opts": [
+      "Một nhân viên đại lý du lịch",
+      "Một nhân viên bán kính mắt",
+      "Một kế toán viên",
+      "Một trợ lý giám đốc"
+     ]
+    },
+    "193": {
+     "q": "Theo thư điện tử thứ nhất, điều gì nhiều khả năng sẽ được thảo luận trong cuộc họp với phòng nhân sự?",
+     "opts": [
+      "Kết quả của một số buổi phỏng vấn",
+      "Các điều chỉnh đối với ngân sách",
+      "Nhu cầu về phần mềm lên lịch mới",
+      "Các mẫu kính mắt mới"
+     ]
+    },
+    "194": {
+     "q": "Chủ đề cuộc họp của bà Moreland với ông Kim là gì?",
+     "opts": [
+      "Chính sách nhân sự",
+      "Cập nhật công nghệ",
+      "Lập kế hoạch hằng tuần",
+      "Chiến lược tiếp thị"
+     ]
+    },
+    "195": {
+     "q": "Cô Weaver cho biết cô sẽ làm gì?",
+     "opts": [
+      "Đặt thêm một đêm ở khách sạn",
+      "Cố gắng liên lạc với một số thành viên nhóm tiếp thị",
+      "Đặt một đơn hàng kính mắt mới",
+      "Kiểm tra xem văn phòng của bà Moreland đã được dọn dẹp chưa"
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Trang web 1",
+     "text": "https://www.musiclinkplus.ie/home\nTrang chủ | Tin tuyển dụng | Hồ sơ nhạc sĩ | Tài nguyên\n\nMusic Link Plus (MLP) hỗ trợ người tìm việc và nhà tuyển dụng trong ngành âm nhạc.\nDành cho người tìm việc: Hãy bắt đầu bằng việc tạo một hồ sơ MLP miễn phí. Sau đó, bạn sẽ được truy cập đầy đủ các cơ hội việc làm trên trang Tin tuyển dụng của chúng tôi. Trang Tài nguyên cung cấp bản nhạc và các bản thu âm của ca sĩ để giúp bạn chuẩn bị cho buổi thử giọng. Trang này cũng có hướng dẫn đầy đủ về cách quay và tải video lên trang web của chúng tôi nếu nhà tuyển dụng yêu cầu bạn gửi video mẫu.\nDành cho nhà tuyển dụng: Hãy bắt đầu bằng việc mở tài khoản với khoản phí ban đầu €300, sau đó bạn sẽ bị tính phí €150 mỗi năm. Tài khoản cho phép bạn đăng tin tuyển dụng không giới hạn. Bạn cũng có thể chọn những tác phẩm muốn ứng viên trình diễn từ một danh mục phong phú do chúng tôi cung cấp. Ứng viên có thể tải video thử giọng của họ lên ngay trên trang web này."
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Janice Trapani, Chỉ huy dàn hợp xướng\nTừ: Kevin Ellis, Tổng quản lý\nNgày: 7 tháng 7\nTiêu đề: Lên kế hoạch cho mùa thu\n\nChào Janice,\nTôi cần cập nhật cho chị một vài vấn đề ảnh hưởng đến lịch diễn mùa thu của chúng ta.\n• Ủy ban nghệ thuật đã đề nghị Dàn hợp xướng Thành phố Gradey của chúng ta trình diễn lần đầu một tác phẩm âm nhạc đặc biệt vào tháng 11, đó là bản oratorio By the Meadow của Jeffrey Stolartz, người con của chính Thành phố Gradey. Thật vinh dự khi được chọn biểu diễn tác phẩm này! Tiết mục bổ sung này sẽ hoàn tất chương trình biểu diễn mùa thu của chúng ta.\n• Không may là cuối tuần trước tôi mới biết hai ca sĩ cần được thay thế trước khi các buổi tập bắt đầu vào tháng 8. Vì tháng 7 đã trôi qua một tuần, sáng nay tôi đã mở tài khoản với Music Link Plus (MLP) để đẩy nhanh việc tìm người. Ngày mai, tôi dự định đăng tin tuyển dụng các vị trí của chúng ta trên trang Tin tuyển dụng của họ. Sử dụng trang web này sẽ giúp chúng ta tiếp cận vô số ứng viên tiềm năng. Ngoài ra, MLP cho phép chúng ta lựa chọn để ứng viên thử giọng bằng cách gửi video. Do thời gian gấp rút, chúng ta nên cân nhắc tổ chức thử giọng theo cách này. Tuy nhiên, nếu chị thấy cần thử giọng trực tiếp, vui lòng báo cho tôi trước khi hết ngày hôm nay.\nKevin"
+    },
+    {
+     "title": "Trang web 2",
+     "text": "https://www.musiclinkplus.ie/joblistings\nTrang chủ | Tin tuyển dụng | Hồ sơ nhạc sĩ | Tài nguyên\n\nVị trí ca sĩ (Dàn hợp xướng Thành phố Gradey)\nNgày đăng: 8 tháng 7\nHạn nộp hồ sơ: 21 tháng 7\n\nDàn hợp xướng Thành phố Gradey đang tìm hai ca sĩ cho mùa diễn mùa thu: một giọng alto (nữ trầm) và một giọng tenor (nam cao). Các ứng viên trúng tuyển sẽ gia nhập dàn hợp xướng năng động của chúng tôi dưới sự chỉ huy của Janice Trapani và sẽ phải có mặt tại Thính phòng Neufried vào ngày 11 tháng 8 để tập luyện cho các buổi biểu diễn mùa thu.\n\nỨng viên phải gửi video thử giọng. Chỉ cần làm theo hướng dẫn trên trang Tài nguyên. Chúng tôi đã chọn một đoạn trong tác phẩm Still Waters Cantata của Franka Berman để ứng viên hát. Thông báo về quyết định tuyển dụng sẽ được gửi đến địa chỉ e-mail cá nhân của bạn vào ngày 4 tháng 8."
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Điều gì được nêu về ông Stolartz?",
+     "opts": [
+      "Ông là người gốc Thành phố Gradey.",
+      "Ông sẽ chỉ huy các buổi biểu diễn của dàn hợp xướng.",
+      "Ông từng hát trong Dàn hợp xướng Thành phố Gradey.",
+      "Ông từng là chỉ huy dàn hợp xướng."
+     ]
+    },
+    "197": {
+     "q": "Theo thư điện tử, ông Ellis lo ngại về điều gì?",
+     "opts": [
+      "Quảng bá các buổi biểu diễn mùa thu",
+      "Tuyển ca sĩ trong thời gian gấp",
+      "Học các phần của tác phẩm By the Meadow",
+      "Đào tạo một chỉ huy dàn hợp xướng mới"
+     ]
+    },
+    "198": {
+     "q": "Một việc ông Ellis đã làm vào ngày 7 tháng 7 là gì?",
+     "opts": [
+      "Ông đề nghị MLP giảm giá.",
+      "Ông đã lên lịch hai buổi thử giọng.",
+      "Ông đã trả cho MLP khoản phí €300.",
+      "Ông đã liên hệ với ông Stolartz."
+     ]
+    },
+    "199": {
+     "q": "Khi nào các buổi tập cho những buổi biểu diễn mùa thu bắt đầu?",
+     "opts": [
+      "Vào ngày 8 tháng 7",
+      "Vào ngày 21 tháng 7",
+      "Vào ngày 4 tháng 8",
+      "Vào ngày 11 tháng 8"
+     ]
+    },
+    "200": {
+     "q": "Ứng viên cần làm gì để thử giọng vào Dàn hợp xướng Thành phố Gradey?",
+     "opts": [
+      "Hát một tiết mục cùng một thành viên của Dàn hợp xướng Thành phố Gradey",
+      "Yêu cầu một cuộc hẹn phỏng vấn",
+      "Chọn một bản nhạc mà họ muốn trình diễn",
+      "Truy cập trang Tài nguyên để tải lên một video"
+     ]
+    }
+   }
+  }
+ }
+}

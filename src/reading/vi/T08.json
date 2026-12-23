@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Tuần lễ Thời trang Sydney đã thu hút hàng nghìn du khách háo hức đến thành phố vào tuần trước.",
+   "opts": [
+    "kích thích, làm phấn khích (v)",
+    "háo hức, phấn khích (adj, chỉ cảm xúc của người)",
+    "kích thích (v, ngôi 3 số ít)",
+    "sự phấn khích (n)"
+   ]
+  },
+  "102": {
+   "q": "Cô Choi rất vui khi biết rằng cô ấy là một trong những người lọt vào vòng chung kết của cuộc thi công nghệ.",
+   "opts": [
+    "cô ấy (đại từ chủ ngữ)",
+    "cô ấy / của cô ấy (tân ngữ / tính từ sở hữu)",
+    "của cô ấy (đại từ sở hữu)",
+    "chính cô ấy (đại từ phản thân)"
+   ]
+  },
+  "103": {
+   "q": "Tất cả khách tham quan nhà máy nên sử dụng lối vào ở phía bắc của tòa nhà.",
+   "opts": [
+    "đi vào (v)",
+    "lối vào (n)",
+    "đang đi vào (V-ing)",
+    "đã đi vào (quá khứ / V3)"
+   ]
+  },
+  "104": {
+   "q": "Rất tiếc, chúng tôi không thể đưa ra thời gian chính xác cho việc giao những chiếc máy tính xách tay mới.",
+   "opts": [
+    "chính xác (adj)",
+    "rõ ràng, hiển nhiên (adj)",
+    "vắng mặt (adj)",
+    "truyền cảm hứng (adj)"
+   ]
+  },
+  "105": {
+   "q": "Du khách đến tham quan Đảo Star được yêu cầu tôn trọng sự riêng tư của cư dân.",
+   "opts": [
+    "tôn trọng (v, ngôi 3 số ít)",
+    "đã tôn trọng (hiện tại hoàn thành)",
+    "để tôn trọng (to-V)",
+    "sẽ tôn trọng (tương lai đơn)"
+   ]
+  },
+  "106": {
+   "q": "Công ty Rivlyn đã tái chế gần 11 triệu ki-lô-gam giấy thải trong thập kỷ qua.",
+   "opts": [
+    "chắc chắn, vững vàng (adv)",
+    "gần, gần như (adv)",
+    "chặt chẽ, sát sao (adv)",
+    "tự do (adv)"
+   ]
+  },
+  "107": {
+   "q": "Máy tập thể dục Dorvale 500 mới nặng hơn và chắc chắn hơn đáng kể so với mẫu trước.",
+   "opts": [
+    "thời gian, lần",
+    "mẫu, kiểu (sản phẩm)",
+    "trọng lượng",
+    "hạng, lớp"
+   ]
+  },
+  "108": {
+   "q": "Beachside Inn là nơi hoàn hảo để tổ chức một sự kiện cho các khách hàng doanh nghiệp của bạn.",
+   "opts": [
+    "tiếp đãi, giải trí",
+    "tập hợp, thu thập",
+    "tổ chức (sự kiện), đăng cai",
+    "ở lại, lưu trú"
+   ]
+  },
+  "109": {
+   "q": "Những tiến bộ trong điện toán đám mây đã làm thay đổi ngành công nghiệp trò chơi theo nhiều cách.",
+   "opts": [
+    "tiến lên (v) / sự tiến bộ (n)",
+    "đang tiến lên (V-ing)",
+    "sự tiến bộ (n, số ít)",
+    "những tiến bộ (n, số nhiều)"
+   ]
+  },
+  "110": {
+   "q": "Để gửi phản hồi về buổi khám nha khoa gần đây của bạn, vui lòng trả lời bản khảo sát ngắn này.",
+   "opts": [
+    "về (giới từ)",
+    "bên dưới (giới từ)",
+    "gần (giới từ)",
+    "lên trên (giới từ)"
+   ]
+  },
+  "111": {
+   "q": "Nếu máy tính công ty của bạn không hoạt động hoàn toàn bình thường, vui lòng gọi cho Phòng Công nghệ Thông tin theo số máy lẻ 12.",
+   "opts": [
+    "hoàn thành (v) / hoàn chỉnh (adj)",
+    "đã hoàn thành (quá khứ / V3)",
+    "hoàn toàn (adv)",
+    "đang hoàn thành (V-ing)"
+   ]
+  },
+  "112": {
+   "q": "Việc bổ sung xe buýt điện vào đội xe hiện tại của chúng tôi đã khiến việc đi lại dễ chịu hơn nhiều.",
+   "opts": [
+    "sự thay thế",
+    "sự bổ sung, thêm vào",
+    "sự thay thế (người/vật thay)",
+    "tòa nhà / việc xây dựng"
+   ]
+  },
+  "113": {
+   "q": "Zwick Air Wave tạo ra luồng gió mạnh để làm mát không gian làm việc của bạn một cách nhanh chóng.",
+   "opts": [
+    "sự nhanh chóng (n)",
+    "đẩy nhanh (v)",
+    "đẩy nhanh (v, ngôi 3 số ít)",
+    "nhanh chóng (adv)"
+   ]
+  },
+  "114": {
+   "q": "Bảo tàng Nghệ thuật Oak Hill có một số khu trưng bày cố định và một loạt các cuộc triển lãm có thời hạn.",
+   "opts": [
+    "trước đó (adj)",
+    "cố định, lâu dài (adj)",
+    "không thể tránh khỏi (adj)",
+    "toàn bộ (adj)"
+   ]
+  },
+  "115": {
+   "q": "Bất kỳ nhân viên làm việc từ xa nào muốn có thêm một màn hình máy tính nên thông báo cho cô Suzuki.",
+   "opts": [
+    "tham gia",
+    "kích hoạt",
+    "triệu tập, họp",
+    "thông báo"
+   ]
+  },
+  "116": {
+   "q": "Các chương trình khách hàng thân thiết mang lại lợi nhuận cho nhiều doanh nghiệp bán lẻ.",
+   "opts": [
+    "đã thu lợi (quá khứ / V3)",
+    "có lợi nhuận (adj)",
+    "một cách có lợi (adv)",
+    "khả năng sinh lời (n)"
+   ]
+  },
+  "117": {
+   "q": "Việc nộp phiếu thanh toán công tác kịp thời cho phòng kế toán sẽ giúp đẩy nhanh việc hoàn tiền.",
+   "opts": [
+    "cho, đến (giới từ)",
+    "như, với tư cách (giới từ / liên từ)",
+    "trên, vào (giới từ)",
+    "lên (giới từ / trạng từ)"
+   ]
+  },
+  "118": {
+   "q": "Sau khi xem xét kỹ lưỡng các chính sách tuyển dụng của chúng tôi, chuyên gia tư vấn đã đề xuất một quy trình đơn giản hơn.",
+   "opts": [
+    "đang xem xét (be + V-ing)",
+    "đã xem xét (quá khứ / V3)",
+    "việc xem xét (V-ing / danh động từ)",
+    "xem xét (v, ngôi 3 số ít)"
+   ]
+  },
+  "119": {
+   "q": "Dưới sự chỉ đạo của cô Kenu, buổi gây quỹ của hội lịch sử năm nay đã diễn ra rất tốt đẹp.",
+   "opts": [
+    "bìa, sự che phủ",
+    "lĩnh vực, cánh đồng",
+    "sự chỉ đạo, điều hành",
+    "bản tóm tắt"
+   ]
+  },
+  "120": {
+   "q": "Công ty quyết định tiến hành một cách thận trọng các kế hoạch mở rộng sang những khu vực bán hàng mới.",
+   "opts": [
+    "sự thận trọng (n) / cảnh báo (v)",
+    "mang tính cảnh báo (adj)",
+    "thận trọng (adj)",
+    "một cách thận trọng (adv)"
+   ]
+  },
+  "121": {
+   "q": "Để vào tòa nhà, hãy nhập mã được ghi trên danh bạ người thuê.",
+   "opts": [
+    "để, nhằm (+ động từ nguyên mẫu)",
+    "ví dụ",
+    "do, bởi vì (+ danh từ)",
+    "do kết quả của (+ danh từ)"
+   ]
+  },
+  "122": {
+   "q": "Ông Davis từ phòng tiếp thị sẽ tham dự cuộc họp với khách hàng vào thứ Hai.",
+   "opts": [
+    "khi (liên từ)",
+    "vào trong (giới từ)",
+    "vì vậy (liên từ)",
+    "từ, thuộc (giới từ)"
+   ]
+  },
+  "123": {
+   "q": "Nhiều bài đánh giá xuất sắc đã giúp cuốn tiểu thuyết đầu tay trở thành sách bán chạy.",
+   "opts": [
+    "đang chờ xử lý (adj)",
+    "đã được giải quyết (adj)",
+    "xuất sắc, nổi bật (adj)",
+    "tương đương (adj)"
+   ]
+  },
+  "124": {
+   "q": "Xin mời quý vị cùng chúng tôi chào đón Tiến sĩ Sito, người mang đến cho vị trí mới của mình mười năm kinh nghiệm trong ngành hàng không vũ trụ.",
+   "opts": [
+    "tham gia, cùng (v, nguyên mẫu)",
+    "tham gia (v, ngôi 3 số ít)",
+    "đang tham gia (V-ing)",
+    "đã tham gia (quá khứ / V3)"
+   ]
+  },
+  "125": {
+   "q": "Một cuộc khảo sát những người mua ô tô mới đã yêu cầu họ xếp hạng các tính năng theo thứ tự từ quan trọng nhất đến ít quan trọng nhất.",
+   "opts": [
+    "chọn (opt for)",
+    "xoay, rẽ",
+    "xếp hạng",
+    "hướng dẫn, dẫn dắt"
+   ]
+  },
+  "126": {
+   "q": "Với tư cách là người đứng đầu Bảo tàng Poels, ông Ahuja đã giám sát việc mua lại một số tác phẩm nghệ thuật quan trọng.",
+   "opts": [
+    "mua lại, giành được (v, ngôi 3 số ít)",
+    "đã mua lại (quá khứ / V3)",
+    "sự mua lại, thu nhận (n)",
+    "thuộc về việc thu nhận (adj)"
+   ]
+  },
+  "127": {
+   "q": "Cuối ngày hôm nay, chúng tôi sẽ tổ chức một cuộc họp để thảo luận về những thay đổi đối với các quy trình trước khi chúng có hiệu lực vào tháng tới.",
+   "opts": [
+    "thay vì",
+    "cũng như",
+    "mặc dù (giới từ)",
+    "trước khi (liên từ / giới từ)"
+   ]
+  },
+  "128": {
+   "q": "Có thể liên hệ với nhân viên chăm sóc khách hàng bằng cách gọi số 800-555-0121 từ 8 giờ sáng đến 4 giờ chiều.",
+   "opts": [
+    "bằng cách (giới từ, + V-ing)",
+    "bởi vì (liên từ)",
+    "từng, bao giờ (adv)",
+    "tại, lúc (giới từ)"
+   ]
+  },
+  "129": {
+   "q": "Sự hợp tác giữa nhiều cơ quan thường đầy thách thức, nhưng dịch vụ tư vấn theo dự án của chúng tôi có thể đơn giản hóa quy trình cho bạn.",
+   "opts": [
+    "tốt, kỹ (adv)",
+    "thường, thường xuyên (adv)",
+    "một cách cố ý (adv)",
+    "cuối cùng (adv)"
+   ]
+  },
+  "130": {
+   "q": "Những món tráng miệng chúng tôi ăn ở Giovanni's Bistro không ngon bằng những món chúng tôi đã thưởng thức ở Monteverdi's Taverna.",
+   "opts": [
+    "của người mà / của cái mà (đại từ quan hệ sở hữu)",
+    "những cái đó, những món đó (đại từ chỉ định, số nhiều)",
+    "cái mà (đại từ quan hệ)",
+    "chúng, họ (đại từ tân ngữ)"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Hướng dẫn đường đi",
+   "text": "Hướng dẫn đường đến Phòng thí nghiệm Carrill\nHãy đi vào qua cửa chính tại số 3017 Bowman Street và đăng ký với [131] nhân viên bảo vệ. Đi thang máy lên tầng hai. [132] Hoặc bạn cũng có thể (OCR mất đoạn này), để lên tầng hai, hãy rẽ trái [133] ngay lập tức (OCR lẫn dòng), sau đó tiếp tục đi thẳng cho đến khi bạn tới cửa đôi. [134] Phòng thí nghiệm là cánh cửa tiếp theo bên tay phải.",
+   "qs": {
+    "131": {
+     "opts": [
+      "an toàn (adj) / bảo vệ (v)",
+      "an ninh, bảo vệ (n)",
+      "một cách an toàn (adv)",
+      "đang bảo đảm (V-ing)"
+     ]
+    },
+    "132": {
+     "opts": [
+      "Hoặc là, theo cách khác (trạng từ liên kết)",
+      "Do đó, vì vậy (trạng từ liên kết)",
+      "Hơn nữa (trạng từ liên kết)",
+      "Tuy nhiên, dù vậy (trạng từ liên kết)"
+     ]
+    },
+    "133": {
+     "opts": [
+      "tạm thời (adv)",
+      "một cách có trách nhiệm (adv)",
+      "một cách kiên nhẫn (adv)",
+      "ngay lập tức (adv)"
+     ]
+    },
+    "134": {
+     "opts": [
+      "Phòng thí nghiệm là cánh cửa tiếp theo bên tay phải.",
+      "Khu đỗ xe dành cho khách thường kín chỗ vào các ngày trong tuần.",
+      "Chuỗi buổi diễn thuyết của phòng thí nghiệm mở cửa cho công chúng.",
+      "Năm nay đánh dấu kỷ niệm 35 năm thành lập phòng thí nghiệm."
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Thông báo",
+   "text": "Đại học Mapleglen\nThạc sĩ Quản trị Kinh doanh\nTại Đại học Mapleglen, chúng tôi hiểu rằng tháng Mười Hai là khoảng thời gian [135] bận rộn trong năm đối với sinh viên đại học. Đó là lý do chúng tôi dành thêm thời gian để bạn nộp hồ sơ ứng tuyển vào chương trình Thạc sĩ Quản trị Kinh doanh (MBA) của chúng tôi. Chúng tôi đã gia hạn hạn chót ban đầu đến ngày 31 tháng 12. [136] Để được xét tuyển vào học kỳ tháng Ba, vui lòng đảm bảo rằng chúng tôi nhận được bảng điểm đại học chính thức của bạn trước cùng ngày đó. Vui lòng liên hệ với bộ phận tuyển sinh của chúng tôi qua địa chỉ apply@mapleglen.edu nếu bạn có bất kỳ câu hỏi nào [137] liên quan đến các yêu cầu của chương trình MBA. [138] Chúng tôi rất mong được đọc hồ sơ ứng tuyển của bạn.",
+   "qs": {
+    "135": {
+     "opts": [
+      "lạnh (adj)",
+      "dài (adj)",
+      "bận rộn (adj)",
+      "chắc chắn (adj)"
+     ]
+    },
+    "136": {
+     "opts": [
+      "Đang được xem xét (V-ing bị động)",
+      "Để được xét tuyển (to be + V3, chỉ mục đích)",
+      "Đã được xem xét (phân từ hoàn thành bị động)",
+      "Xem xét, cân nhắc (V-ing chủ động)"
+     ]
+    },
+    "137": {
+     "opts": [
+      "giữa (giới từ)",
+      "sau (giới từ)",
+      "ngoại trừ (giới từ)",
+      "liên quan đến, về (giới từ)"
+     ]
+    },
+    "138": {
+     "opts": [
+      "Chúng tôi rất mong được đọc hồ sơ ứng tuyển của bạn.",
+      "Các chương trình đại học thường yêu cầu bài luận cá nhân.",
+      "Chúng tôi đã bổ sung một khóa học về y tế công cộng.",
+      "Một số lượng kỷ lục sinh viên tiềm năng đã nộp hồ sơ."
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Thư điện tử",
+   "text": "Đến: Ban điều hành cấp cao\nTừ: Seok Kang\nNgày: 15 tháng 9\nTiêu đề: Cập nhật ứng dụng\nTệp đính kèm: App_specs; Press_release\n\nNhư mọi người đều biết, để trùng với thời điểm ra mắt thực đơn mới sắp tới của nhà hàng, chúng ta đã thực hiện một số thay đổi đối với ứng dụng di động. [139] Quan trọng nhất là (OCR mất), tôi rất vui mừng thông báo rằng các thành viên nhóm khảo sát đã chấm điểm phiên bản mới cao hơn nhiều so với phiên bản trước. [140] Trong số những vấn đề này có tình trạng màn hình hay bị treo. [141] Họ đã nhận xét rằng việc sử dụng các tính năng khác nhau rất đơn giản. Tôi đã đính kèm thông số kỹ thuật của ứng dụng và bản nháp thông cáo báo chí vào thư này. Ngày ra mắt chính thức của ứng dụng và thực đơn [142] sẽ được công bố vào thứ Năm, ngày 25 tháng 9.",
+   "qs": {
+    "139": {
+     "opts": [
+      "Rốt cuộc, suy cho cùng",
+      "Dù sao đi nữa",
+      "Ngược lại",
+      "Quan trọng nhất là"
+     ]
+    },
+    "140": {
+     "opts": [
+      "Tôi hy vọng sớm có thông tin cập nhật về địa điểm mới.",
+      "Trong số những vấn đề này có tình trạng màn hình hay bị treo.",
+      "Nhiều ứng dụng nhà hàng hiện nay có tính năng đặt món trực tuyến.",
+      "Các món mới sẽ được thêm vào thực đơn vào tháng tới."
+     ]
+    },
+    "141": {
+     "opts": [
+      "chúng tôi (đại từ chủ ngữ)",
+      "bạn (đại từ chủ ngữ)",
+      "họ (đại từ chủ ngữ)",
+      "không ai (đại từ phủ định)"
+     ]
+    },
+    "142": {
+     "opts": [
+      "đã được công bố (hiện tại hoàn thành, bị động)",
+      "sẽ được công bố (tương lai đơn, bị động)",
+      "đang công bố (V-ing)",
+      "công bố (hiện tại đơn, ngôi 3 số ít)"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Bài đánh giá sản phẩm",
+   "text": "Tôi xin nói rõ ngay từ đầu rằng tôi đã được tặng miễn phí một chiếc máy ảnh kỹ thuật số Tipti Px200 để đổi lấy bài viết này. [143] Tuy nhiên, tôi không bao giờ ngần ngại chia sẻ ý kiến thẳng thắn của mình, ngay cả khi tôi nhận được máy ảnh và thiết bị miễn phí. [144] Tôi luôn trung thực khi đánh giá một sản phẩm. Tipti Px200 được thiết kế dành cho những người làm video blog và người sáng tạo nội dung trực tuyến, nhưng [145] sự khác biệt (OCR mất vị trí chính xác) Nếu bạn đang tìm một chiếc máy ảnh nhỏ gọn giúp việc đăng video ngắn lên mạng trở nên [146] dễ dàng, thì đây là một lựa chọn tuyệt vời so với mức giá.\n-Sonja Stanberry",
+   "qs": {
+    "143": {
+     "opts": [
+      "Thực tế là",
+      "Tuy nhiên",
+      "Vì vậy",
+      "Ngược lại"
+     ]
+    },
+    "144": {
+     "opts": [
+      "Tôi luôn trung thực khi đánh giá một sản phẩm.",
+      "Tôi tò mò về những chiếc máy ảnh khác có kích thước tương tự.",
+      "Nhiều người chụp ảnh bằng điện thoại của họ.",
+      "Các nhà xuất bản cũng thường xuyên tặng sách miễn phí cho người viết đánh giá."
+     ]
+    },
+    "145": {
+     "opts": [
+      "sự kiện (n)",
+      "chính sách (n)",
+      "chứng chỉ, bằng cấp (n)",
+      "sự khác biệt, điểm nổi bật (n)"
+     ]
+    },
+    "146": {
+     "opts": [
+      "dễ dàng (adj)",
+      "sự dễ dàng (n) / làm dịu (v)",
+      "đang làm dịu (V-ing)",
+      "để làm dịu (to-V)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Toàn thể nhân viên\nTừ: Karina Rybak, Phòng Tiếp thị\nNgày: 2 tháng 2\nTiêu đề: Thông tin\n\nNhư một số bạn đã biết, Sun-Yi Pak sắp chuyển sang làm việc tại văn phòng Seoul của chúng ta. Tiệc chia tay cô ấy sẽ diễn ra lúc 3 giờ chiều ngày 21 tháng 2 tại phòng hội nghị tầng hai. Vui lòng trả lời thư này trước ngày 16 tháng 2 để cho tôi biết bạn có định tham dự hay không. Công ty sẽ chuẩn bị pizza và bánh ngọt, và chúng tôi muốn đảm bảo có đủ đồ ăn cho mọi người. Tôi mong được gặp các bạn ở đó để cùng chúc mừng Sun-Yi!"
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Mục đích của thư điện tử là gì?",
+     "opts": [
+      "Nhờ giúp đỡ lên kế hoạch cho một hội nghị",
+      "Giới thiệu một nhân viên mới",
+      "Mời nhân viên tham dự một sự kiện giao lưu",
+      "Thông báo việc khai trương văn phòng Seoul"
+     ]
+    },
+    "148": {
+     "q": "Theo thư điện tử, nhân viên nên làm gì trước ngày 16 tháng 2?",
+     "opts": [
+      "Gửi yêu cầu thuyên chuyển",
+      "Gửi thư điện tử cho cô Rybak",
+      "Ký tên vào một tấm thiệp",
+      "Nộp đơn đặt đồ ăn"
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "Tờ rơi",
+     "text": "Johan's Power Washing\nPhục vụ cộng đồng Meadowbrook hơn 25 năm qua!\nRửa áp lực cao giúp ngôi nhà của bạn đẹp hơn và giúp duy trì độ bền vững của công trình!\nCác dịch vụ chúng tôi cung cấp bao gồm:\n- Rửa áp lực cao cho tường ốp, hiên nhà, sàn gỗ ngoài trời và nhiều hơn nữa\n- Vệ sinh và làm sáng máng xối\n- Chà rửa và phủ lớp bảo vệ bề mặt bê tông\n- Lau rửa cửa sổ\nJohan G. Matey\n506-555-0193\nwww.johanspowerwashing.ca\nHãy gọi ngay để được báo giá miễn phí hoặc đặt lịch vệ sinh."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Mục đích của tờ rơi là gì?",
+     "opts": [
+      "Quảng cáo cho một doanh nghiệp địa phương",
+      "Thông báo về một cuộc họp cộng đồng",
+      "Đề nghị phản hồi về dịch vụ của một công ty",
+      "Thông báo cho cư dân về các quy định bảo trì nhà ở"
+     ]
+    },
+    "150": {
+     "q": "Thông tin nào KHÔNG có trong tờ rơi?",
+     "opts": [
+      "Một địa chỉ trang web",
+      "Danh sách các dịch vụ",
+      "Một số điện thoại",
+      "Một địa chỉ gửi thư"
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Mei Kim (10:02 sáng): Chào Stan. Trưa nay cậu có kế hoạch ăn trưa chưa?\nStan Snyder (10:05 sáng): Mình định mua tạm cái bánh mì kẹp ở quán cà phê của công ty rồi ăn tại bàn làm việc. Sao thế?\nMei Kim (10:06 sáng): Đi ăn cùng mình ở nhà hàng Sunny Owl nhé? Mình muốn nói chuyện với cậu về dự án McMillan trước khi gặp khách hàng chiều nay.\nStan Snyder (10:09 sáng): Ý hay đấy. Mình cũng có vài câu hỏi về ngân sách của dự án. Hay mình rủ Maria Trujillo đi cùng luôn nhỉ?\nMei Kim (10:10 sáng): Để mình lo. Mình gặp nhau ở sảnh lúc 11:45 nhé?\nStan Snyder (10:11 sáng): Tuyệt. Hẹn gặp cậu lúc đó."
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Điều gì nhiều khả năng đúng về cô Trujillo?",
+     "opts": [
+      "Cô ấy là cấp trên của anh Snyder và cô Kim.",
+      "Cô ấy thường xuyên ăn trưa ở quán cà phê của công ty.",
+      "Cô ấy có thông tin về ngân sách của một dự án.",
+      "Cô ấy không thể gặp khách hàng vào buổi chiều."
+     ]
+    },
+    "152": {
+     "q": "Lúc 10:10 sáng, khi cô Kim viết “Để mình lo”, nhiều khả năng cô ấy có ý gì?",
+     "opts": [
+      "Cô ấy đang trên đường đến văn phòng của khách hàng.",
+      "Cô ấy sẽ mời một đồng nghiệp đi ăn trưa.",
+      "Cô ấy sẽ đề nghị nhà hàng Sunny Owl giao đồ ăn.",
+      "Cô ấy nhớ ra một thứ cần mang đến buổi gặp khách hàng."
+     ]
+    }
+   }
+  },
+  "153-154": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Chào mừng quý khách đến với Vườn thú Westover!\n- Tất cả khách tham quan, kể cả trẻ sơ sinh, đều phải có vé vào cổng. Vé có thể được in ra hoặc xuất trình dưới dạng điện tử.\n- Vé của quý khách chỉ có giá trị vào ngày ghi trên vé. Quý khách có thể yêu cầu đổi vé chậm nhất 24 giờ trước ngày ghi trên vé. Để đổi vé và biết thêm thông tin khác, hãy truy cập trang web của chúng tôi, westoverzoo.org.\n- Bãi đỗ xe của chúng tôi miễn phí nhưng nhanh hết chỗ. Chúng tôi khuyến khích khách tham quan sử dụng phương tiện giao thông công cộng. Xe buýt của cả tuyến cam và tuyến xanh dương đều dừng tại cổng vườn thú. Trong những tháng hè, các tuyến này có thêm xe buýt chạy để phục vụ khách tham quan."
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Điều gì KHÔNG được nêu về Vườn thú Westover?",
+     "opts": [
+      "Trẻ em đến tham quan vườn thú phải có vé.",
+      "Vườn thú chỉ mở cửa vào những tháng hè.",
+      "Vườn thú có trang web.",
+      "Khách tham quan có thể dùng vé giấy hoặc vé điện tử."
+     ]
+    },
+    "154": {
+     "q": "Thông báo đề cập điều gì về việc đi lại?",
+     "opts": [
+      "Khách tham quan phải trả thêm phí để đỗ xe tại vườn thú.",
+      "Khách tham quan có thể đi xe buýt công cộng miễn phí.",
+      "Chỗ đỗ xe dành cho khách tham quan có hạn.",
+      "Có điểm đón taxi cho khách tham quan ở cổng vườn thú."
+     ]
+    }
+   }
+  },
+  "155-157": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Các dự án xây dựng được lên kế hoạch\nHILLSDALE (ngày 7 tháng 7) - Để đáp ứng dân số ngày càng tăng của Hillsdale, hội đồng thị trấn đã thông báo vào thứ Năm rằng hai dự án xây dựng lớn đang được lên kế hoạch.\nDự án thứ nhất là xây dựng một khu thương mại mới ở phía nam thị trấn, vì khu thương mại trung tâm không còn chỗ để mở rộng. [1] Một phần của khu vực này sẽ chỉ dành riêng cho các nhà hàng và cửa hàng nhỏ, trong khi phần còn lại sẽ dành cho không gian văn phòng. [2]\nDự án thứ hai sẽ xây dựng khu nhà ở trên một khu đất trống rộng lớn ở phía nam. [3] Khu dân cư mới và khu thương mại mới sẽ được nối với nhau bằng một công viên có lối đi lát nền.\nCác nhà quy hoạch thành phố hy vọng cả hai dự án sẽ khởi công trong vòng một tháng tới, và các doanh nghiệp cùng cư dân sẽ chuyển đến vào cuối năm sau. [4]"
+    }
+   ],
+   "qs": {
+    "155": {
+     "q": "Điều gì được ngụ ý về thị trấn Hillsdale?",
+     "opts": [
+      "Thị trấn không có nhà hàng nào ở khu trung tâm.",
+      "Phía nam thị trấn giáp với một công viên lớn.",
+      "Thị trấn cần thêm nhà ở.",
+      "Thị trấn đã trải qua nhiều đợt xây dựng trong những năm gần đây."
+     ]
+    },
+    "156": {
+     "q": "Điều gì được nêu về khu thương mại được đề xuất?",
+     "opts": [
+      "Khu này sẽ nằm trong khoảng cách đi bộ từ các khu nhà mới.",
+      "Chi phí xây dựng khu này sẽ thấp hơn khu dân cư mới.",
+      "Khu này sẽ được xây sau khi khu nhà ở mới hoàn thành.",
+      "Khu này sẽ được xây trên khu đất hiện đang là công viên."
+     ]
+    },
+    "157": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? “Khu vực này sẽ bao gồm các căn hộ chung cư cũng như nhà riêng cho một gia đình.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Thông tin",
+     "text": "Mirei Hair Care\ncông ty con tại Nhật Bản của Khalinde Global Cosmetics, Inc.\nCác phương án đầu tư cho Mirei Hair Care\nPhương án | Chi phí ước tính | Lợi ích chính\n1. Xây dựng cơ sở sản xuất lớn hơn | ¥418 triệu | Năng lực sản xuất lớn hơn\n2. Tăng ngân sách quảng cáo | ¥210 triệu | Nâng cao mức độ nhận diện thương hiệu\n3. Mua lại đối thủ cạnh tranh hàng đầu | ¥180 triệu | Giảm cạnh tranh\n4. Mở rộng phân phối | ¥148 triệu | Tăng doanh số\n5. Thiết kế lại bao bì | ¥129 triệu | Giảm chi phí trên mỗi sản phẩm"
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Thông tin này nhiều khả năng dành cho ai?",
+     "opts": [
+      "Những cá nhân đầu tư vào ngành chăm sóc tóc",
+      "Những nhà nghiên cứu phát triển sản phẩm mỹ phẩm",
+      "Các giám đốc điều hành của một công ty quốc tế",
+      "Những khách hàng mua sản phẩm của Mirei Hair Care"
+     ]
+    },
+    "159": {
+     "q": "Chiến lược nào được đề xuất để giúp công ty được công chúng biết đến rộng rãi hơn?",
+     "opts": [
+      "Phương án 2",
+      "Phương án 3",
+      "Phương án 4",
+      "Phương án 5"
+     ]
+    },
+    "160": {
+     "q": "Điều gì KHÔNG được liệt kê là lợi ích tiềm năng?",
+     "opts": [
+      "Tăng năng lực sản xuất",
+      "Ít vị trí tuyển dụng còn trống hơn",
+      "Chi phí thấp hơn",
+      "Doanh số cao hơn"
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "Chính sách",
+     "text": "https://www.barbadosairlines.com/baggage\nChính sách hành lý của Barbados Airlines\nTất cả hành khách của Barbados Airlines được mang theo một vật dụng cá nhân (ví dụ: túi xách hoặc túi đựng máy tính xách tay) vào khoang hành khách. [1] Vật dụng cá nhân phải vừa dưới ghế ngồi; do đó, chúng không được lớn hơn 45 x 35 x 20 cm. Ghế an toàn cho trẻ em không được tính vào định mức vật dụng cá nhân của hành khách. [2]\nVới mức phí €20, hành khách có thể mang lên máy bay một kiện hành lý xách tay như vali hoặc túi trống. Để vừa với ngăn chứa đồ phía trên đầu, hành lý xách tay không được vượt quá 56 x 36 x 23 cm, bao gồm cả tay cầm, quai đeo và bánh xe. Bất kỳ hành lý xách tay nào lớn hơn kích thước này sẽ được chuyển xuống khoang hành lý ký gửi và phải chịu phí €50.\n[3] Khi được cho phép đặc biệt, các vật dụng quá khổ như dụng cụ thể thao và nhạc cụ có thể được mang vào khoang hành khách dưới dạng hành lý xách tay. [4]"
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Theo chính sách, vật gì được coi là vật dụng cá nhân?",
+     "opts": [
+      "Một chiếc túi xách",
+      "Một cây đàn ghi-ta",
+      "Một chiếc vali lớn",
+      "Một chiếc ghế ngồi cho trẻ em"
+     ]
+    },
+    "162": {
+     "q": "Điều gì được nêu về hành lý xách tay?",
+     "opts": [
+      "Hành lý xách tay miễn phí cho mọi hành khách.",
+      "Hành lý xách tay có kích thước tối đa cho phép.",
+      "Hành lý xách tay không được có bánh xe.",
+      "Hành lý xách tay không bao gồm dụng cụ thể thao."
+     ]
+    },
+    "163": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? “Trước khi mang những vật dụng lớn như thế này lên máy bay, vui lòng liên hệ với nhân viên chăm sóc khách hàng.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Thư mời",
+     "text": "Sự kiện trực tuyến dành cho nhân viên Madson Industrial Supply\nNgày 11 tháng 4, từ 7 giờ đến 10 giờ tối\n\nXin mời toàn thể nhân viên Madson Industrial Supply! Buổi họp mặt nhân viên năm nay có một điểm mới lạ: cuộc thi đố vui trực tuyến để kiểm tra kiến thức của bạn về văn hóa đại chúng, thể thao và giải trí. Để thúc đẩy sự hợp tác trong toàn công ty, nhân viên làm việc tại các văn phòng London và Glasgow sẽ đăng nhập vào phòng Z-Hype từ nhà và được ghép thành các đội trực tuyến cho cuộc thi giao hữu này.\n\nĐêm đố vui trực tuyến của chúng ta sẽ kéo dài khoảng hai tiếng. Đội chiến thắng sẽ được trao vé vào cửa trọn ngày tại công viên giải trí Good Stuff Theme Park ở Manchester. Sau khi cuộc thi đố vui kết thúc, chúng tôi sẽ để phòng Z-Hype mở thêm một tiếng nữa để nhân viên có thể giao lưu.\n\nNgoài cuộc thi đố vui, chúng tôi rất hào hứng giới thiệu hai cuộc thi quen thuộc được yêu thích: giải thưởng cho nhân viên có trang phục lễ hội đẹp nhất và giải thưởng cho hình nền ảo Z-Hype sáng tạo nhất. Chúng ta đã thấy nhiều người làm việc từ một bãi biển ảo, nhưng sao không thử làm việc từ một di sản thế giới nổi tiếng hay một vũ trụ ngoài Trái Đất? Bạn còn nhớ năm ngoái Gerard Baxter diện bộ tuxedo trắng khi gọi vào từ các vành đai của Sao Thổ chứ? Hãy vận dụng trí tưởng tượng để nghĩ ra điều gì đó bất ngờ! Mỗi người đoạt giải sẽ nhận được một thẻ quà tặng cho một bữa ăn tại Sondra's Grill.\n\nNếu bạn định tham gia cuộc vui, vui lòng hoàn thành bảng câu hỏi trên trang web của công ty trước ngày 28 tháng 3. Bạn bè và người thân đều được chào đón tham gia. Chúng tôi rất mong được gặp bạn ở đó!"
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Điều gì được nêu về sự kiện dành cho nhân viên?",
+     "opts": [
+      "Sự kiện sẽ kéo dài một tiếng.",
+      "Sự kiện sẽ được tổ chức tại văn phòng London.",
+      "Sự kiện chỉ dành cho nhân viên.",
+      "Sự kiện sẽ diễn ra vào ngày 11 tháng 4."
+     ]
+    },
+    "165": {
+     "q": "Ba cuộc thi của sự kiện có điểm gì chung?",
+     "opts": [
+      "Người tham gia đều phải gia nhập một đội.",
+      "Người chiến thắng đều được trao giải thưởng.",
+      "Đều phải trả lời các câu hỏi đố vui.",
+      "Đều đã từng có mặt trong các sự kiện nhân viên trước đây."
+     ]
+    },
+    "166": {
+     "q": "Tại sao thư mời lại nhắc đến anh Baxter?",
+     "opts": [
+      "Để giới thiệu một người lãnh đạo mới",
+      "Để giải đáp mối lo ngại của một người tham dự",
+      "Để đưa ra ví dụ về cách mọi người đã tham gia trong quá khứ",
+      "Để thông báo việc thăng chức của một nhân viên lâu năm"
+     ]
+    },
+    "167": {
+     "q": "Z-Hype nhiều khả năng là gì?",
+     "opts": [
+      "Một nền tảng hội nghị trực tuyến qua video",
+      "Một công viên giải trí",
+      "Một dịch vụ thư điện tử",
+      "Một công ty khảo sát trực tuyến"
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Hợp đồng",
+     "text": "Grotel Corporation\nTHỎA THUẬN VỚI DIỄN GIẢ SỰ KIỆN\nThỏa thuận này được lập giữa Grotel Corporation và Jack Kolman (Diễn giả sự kiện). Các bên đồng ý rằng Diễn giả sự kiện sẽ trình bày một bài phát biểu dài 60 phút cho sự kiện sau:\nTên sự kiện: Lễ Tôn vinh và Khen thưởng Nhân viên Thường niên\nNgày và giờ: ngày 12 tháng 9, 7 giờ - 8 giờ tối\nĐịa điểm: Hội trường Millar\n\n1. Thù lao và chi phí. Khi hoàn thành thỏa thuận, Grotel Corporation đồng ý trả cho Diễn giả sự kiện khoản thù lao $1,250. Grotel Corporation sẽ hoàn trả cho Diễn giả sự kiện chi phí lưu trú và đi lại tối đa $500, với điều kiện nộp hóa đơn gốc.\n2. Thiết bị. Grotel Corporation sẽ cung cấp cho Diễn giả sự kiện các thiết bị sau: máy chiếu, màn hình lớn, kết nối Internet, micrô. (Vui lòng xem tài liệu đi kèm để biết thông tin cụ thể.)\n3. Hủy bỏ. Bất kỳ bên nào cũng có thể hủy thỏa thuận mà không có nghĩa vụ đối với bên kia, miễn là thông báo bằng văn bản về ý định hủy được gửi ít nhất 30 ngày trước ngày diễn ra sự kiện.\n\nChữ ký của Diễn giả sự kiện: Jack Kolman | Đại diện Grotel Corporation: Ezra Tan\nNgày: 2 tháng 6 | Ngày: 4 tháng 6"
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Ông Kolman nhiều khả năng được thuê cho loại sự kiện nào?",
+     "opts": [
+      "Một hội nghị học thuật",
+      "Một triển lãm thương mại của ngành",
+      "Một lễ trao giải",
+      "Một buổi hội thảo đào tạo của công ty"
+     ]
+    },
+    "169": {
+     "q": "Điều gì được nêu về khoản thanh toán mà ông Kolman sẽ nhận được?",
+     "opts": [
+      "Khoản tiền sẽ được chuyển thẳng vào tài khoản ngân hàng của ông ấy.",
+      "Khoản tiền sẽ được trả trước cho ông ấy.",
+      "Khoản tiền có thể được tăng lên nếu sự kiện kéo dài hơn một tiếng.",
+      "Khoản tiền có thể bao gồm chi phí đi lại."
+     ]
+    },
+    "170": {
+     "q": "Thông tin nào được gửi kèm theo hợp đồng?",
+     "opts": [
+      "Thông tin chi tiết về thiết bị sẽ được cung cấp",
+      "Hướng dẫn nộp hóa đơn gốc",
+      "Chỉ dẫn đường lái xe đến địa điểm tổ chức",
+      "Chương trình nghị sự của sự kiện"
+     ]
+    },
+    "171": {
+     "q": "Điều gì được nêu về việc hủy sự kiện?",
+     "opts": [
+      "Việc hủy có thể phải chịu phí hành chính.",
+      "Việc hủy có thể được thông báo qua điện thoại.",
+      "Việc hủy sẽ không được chấp nhận trừ khi có lý do chính đáng.",
+      "Việc hủy sẽ không được phép nếu chỉ còn hai tuần nữa là đến sự kiện."
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Trò chuyện trực tuyến",
+     "text": "Brett Tennison (8:16 sáng): Chào Lianne và Shruthi. Hai bạn đã nhận được thư điện tử tôi gửi hôm qua chưa?\nLianne Gammon (8:17 sáng): Về video giới thiệu công ty mà anh muốn làm à?\nBrett Tennison (8:18 sáng): Đúng vậy. Mọi người muốn cảm thấy có sự gắn kết cá nhân với những công ty mà họ hợp tác. Một video có thể giúp khách hàng tiềm năng cảm thấy gần gũi hơn với đội ngũ của chúng ta và mang lại thêm cơ hội kinh doanh.\nShruthi Mehta (8:19 sáng): Tôi đã soạn một thư trả lời nhưng chưa gửi. Tôi muốn suy nghĩ kỹ lại trước khi chia sẻ.\nLianne Gammon (8:20 sáng): Tôi thích ý tưởng này. Nhưng chúng ta sẽ phải sáng tạo để thu hút sự quan tâm của mọi người.\nShruthi Mehta (8:21 sáng): Tôi không chắc một video về chúng ta là ý hay. Tôi chỉ ngồi làm việc với máy tính cả ngày. Ai lại muốn xem cái đó chứ?\nBrett Tennison (8:22 sáng): Đó là lý do tôi xin ý kiến mọi người. Chúng ta sẽ muốn video thể hiện được cá tính của chúng ta cũng như công việc chúng ta làm. Chúng ta có thể thuê người chuyên nghiệp để biên tập. Nhưng trước hết hãy quyết định xem chúng ta muốn video có bố cục thế nào rồi tự quay.\nLianne Gammon (8:23 sáng): Sao chúng ta không làm vài video để có thể tiếp cận các nhóm người xem khác nhau? Một video ngắn để dùng làm quảng cáo trả phí và một video dài hơn để đăng trên trang web của chúng ta thì sao?"
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Tại sao anh Tennison muốn làm một video?",
+     "opts": [
+      "Để tạo thêm cơ hội kinh doanh mới",
+      "Để làm nổi bật một sản phẩm sáng tạo",
+      "Để đào tạo nhân viên về một quy trình mới",
+      "Để thông báo về sự thay đổi lãnh đạo"
+     ]
+    },
+    "173": {
+     "q": "Tại sao cô Mehta chưa trả lời một thư điện tử?",
+     "opts": [
+      "Cô ấy cần thêm thời gian để suy nghĩ.",
+      "Cô ấy quá bận với những công việc khác.",
+      "Cô ấy cho rằng ý kiến của mình không cần thiết.",
+      "Cô ấy đã hiểu nhầm nội dung của thư."
+     ]
+    },
+    "174": {
+     "q": "Lúc 8:21 sáng, khi cô Mehta viết “Tôi chỉ ngồi làm việc với máy tính cả ngày”, cô ấy ngụ ý điều gì?",
+     "opts": [
+      "Cô ấy không hài lòng với công việc của mình.",
+      "Cô ấy không đủ năng lực để hỗ trợ khách hàng tiềm năng.",
+      "Cô ấy có rất ít trách nhiệm công việc.",
+      "Cô ấy nghĩ một video về công việc của mình sẽ nhàm chán."
+     ]
+    },
+    "175": {
+     "q": "Cô Gammon đề nghị những người tham gia trò chuyện làm gì với video?",
+     "opts": [
+      "Biên tập video tại văn phòng",
+      "Thêm nhạc tự sáng tác vào video",
+      "Làm nhiều phiên bản của video",
+      "Đưa lịch sử công ty vào video"
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Sắp ra mắt từ Nhà xuất bản Meridian Press!\nA Life in the Spotlight: Câu chuyện có thật về Ibra Maalim\ncủa tác giả Helena Mackay\n\nA Life in the Spotlight là cuốn tiểu sử đầu tiên về Ibra Maalim, người đã tạo nên một số nhân vật đáng nhớ nhất trên màn ảnh rộng. Là con trai của một chính trị gia và một phóng viên báo chí, ông Maalim ban đầu dự định trở thành nhà khảo cổ học. Khi còn là sinh viên đại học, ông tình cờ gặp đạo diễn Nina Chen, người đã giao cho ông Maalim một vai nhỏ trong bộ phim The Winds of Sorrento của bà. Ông nhanh chóng trở nên nổi tiếng. Trong 30 năm sau đó, ông Maalim trở thành cái tên quen thuộc với mọi nhà, thường xuyên xuất hiện trong các bộ phim điện ảnh ở Anh và Mỹ.\n\nBà Mackay nổi tiếng với những góc nhìn cân bằng, khách quan về rất nhiều nhân vật mà bà viết tiểu sử, và A Life in the Spotlight cũng không phải ngoại lệ. Bà làm sáng tỏ những chi tiết chưa từng được biết đến về cuộc đời ông Maalim, được thu thập từ những cuộc phỏng vấn sâu với người đại diện lâu năm của ông. Được viết bằng văn phong giản dị, dễ hiểu bởi một tác giả từng đoạt giải thưởng, cuốn sách khám phá cuộc đời ông Maalim, bắt đầu từ thời thơ ấu của ông ở Ấn Độ. Cuốn sách chắc chắn sẽ mang lại thông tin bổ ích và sự thú vị cho tất cả người hâm mộ ông."
+    },
+    {
+     "title": "Bài đánh giá",
+     "text": "Cuốn sách không thể bỏ qua đối với người hâm mộ Maalim! (4 sao)\nLà một người hâm mộ lâu năm của Ibra Maalim, tôi đã rất mong được đọc A Life in the Spotlight. Tôi đã không thất vọng. Mackay đã khắc họa một bức chân dung hấp dẫn về nhân vật bí ẩn này. Có hàng chục giai thoại thú vị về cuộc sống của ông trong và ngoài phim trường, phần lớn trong số đó được kể cho Mackay qua các cuộc phỏng vấn với Alidia Lugo, người hiểu rõ Maalim. Mackay cho thấy cả điểm mạnh lẫn khuyết điểm của Maalim, khiến cuốn sách đáng tin cậy hơn.\n\nTôi chỉ có hai điều phàn nàn. Cuốn sách gần như không nói gì về những năm tháng tuổi thơ của ông hay mối quan hệ của ông với các bạn học ở Đại học Leeds. Tôi cũng ước gì cuốn sách có nhiều hơn hai bức ảnh, nhất là khi xét đến việc danh tiếng của Maalim dựa rất nhiều vào vẻ ngoài ăn ảnh của ông.\n-Salvador Guerrero"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Ông Maalim nổi tiếng nhất với việc làm gì?",
+     "opts": [
+      "Có những phát hiện khảo cổ học",
+      "Viết sách hư cấu",
+      "Làm chính trị gia",
+      "Đóng phim"
+     ]
+    },
+    "177": {
+     "q": "Quảng cáo cho biết điều gì về bà Mackay?",
+     "opts": [
+      "Bà đã phỏng vấn ông Maalim nhiều lần.",
+      "Bà đã viết nhiều cuốn tiểu sử.",
+      "Bà từng làm phóng viên báo chí.",
+      "Bà đã hợp tác trong các dự án với bà Chen."
+     ]
+    },
+    "178": {
+     "q": "Trong quảng cáo, từ “accessible” ở đoạn 2, dòng 4, có nghĩa gần nhất với",
+     "opts": [
+      "dễ hiểu",
+      "mở, cởi mở",
+      "phổ biến, được ưa chuộng",
+      "hợp thời trang"
+     ]
+    },
+    "179": {
+     "q": "Bà Lugo nhiều khả năng quen biết ông Maalim như thế nào?",
+     "opts": [
+      "Bà là bạn học đại học của ông.",
+      "Bà là bạn thời thơ ấu của ông.",
+      "Bà là người đại diện của ông.",
+      "Bà là đạo diễn mà ông yêu thích nhất."
+     ]
+    },
+    "180": {
+     "q": "Theo bài đánh giá, một vấn đề của cuốn A Life in the Spotlight là gì?",
+     "opts": [
+      "Sách không có đủ ảnh.",
+      "Sách chưa đoạt giải thưởng nào.",
+      "Sách quá đắt.",
+      "Sách lặp lại quá nhiều giai thoại đã quen thuộc."
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Big Strike Lanes\n20 Fortune Way, Glasgow, G41 4LM\n(0141) 496 0184\nSự sôi động bao quanh bạn tại Big Strike Lanes! Hãy đưa gia đình và bạn bè đến chơi bowling, chơi trò chơi điện tử, trải nghiệm khu thực tế ảo độc đáo của chúng tôi và thưởng thức những bữa ăn ngon tại nhà hàng riêng của chúng tôi. Với 18 đường bowling, máy chơi game hiện đại nhất và đồ ăn từng đoạt giải thưởng, Big Strike Lanes có điều gì đó dành cho tất cả mọi người.\nHãy ghé thăm chúng tôi để nhận một trong các ưu đãi ngay hôm nay; các ưu đãi sẽ không còn sau ngày 31 tháng 5!\nGói Vàng (Gold Deal): Tận hưởng một giờ chơi bowling và £25 tín dụng chơi game. Trị giá £40 chỉ với £30!\nGói Bạch Kim (Platinum Deal): Tận hưởng hai giờ chơi bowling và hai lượt trải nghiệm thực tế ảo. Trị giá £50 chỉ với £40!"
+    },
+    {
+     "title": "Bài đánh giá",
+     "text": "Big Strike Lanes: Rất nhiều điều để tận hưởng\nNgày 16 tháng 5\nTôi đã rất buồn khi Freeside Bowling đóng cửa vào năm ngoái. Mộc mạc, cổ kính và được cùng một gia đình điều hành qua ba thế hệ, nơi đó có một nét quyến rũ mà chỉ một cơ sở lâu đời mới có được. Tôi có nhiều kỷ niệm vui vẻ về những khoảng thời gian tuyệt vời ở đó.\n\nRồi Big Strike Lanes khai trương cách đây vài tháng, và tôi tự hỏi nơi này sẽ so sánh ra sao. Tôi và vài người bạn đã quyết định đến chơi và tận dụng một chương trình khuyến mãi, và tôi vui mừng nói rằng trải nghiệm của chúng tôi tốt hơn mong đợi. Chơi bowling rất tuyệt, và tôi thực sự thích phần thực tế ảo, thứ mà trước đây tôi chưa từng thử.\n\nỞ nhà hàng, nhân viên phục vụ thân thiện và đồ ăn rất ngon. Điều duy nhất tôi chê ở nơi này là vị trí. Big Strike Lanes nằm trong một trung tâm mua sắm lớn cạnh một đường cao tốc đông đúc, nên khung cảnh xung quanh không hẳn là hấp dẫn.\n-Sophie Shaw"
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Khách hàng có thể làm gì tại Big Strike Lanes?",
+     "opts": [
+      "Mua phim",
+      "Ăn uống tại chỗ",
+      "Học chơi bowling",
+      "Đặt địa điểm để tổ chức tiệc"
+     ]
+    },
+    "182": {
+     "q": "Theo quảng cáo, điều gì sẽ xảy ra vào ngày 31 tháng 5?",
+     "opts": [
+      "Một chương trình giảm giá sẽ kết thúc.",
+      "Một bài đánh giá sẽ được đăng trên mạng.",
+      "Một thực đơn đặc biệt sẽ được áp dụng.",
+      "Một khu trò chơi điện tử sẽ khai trương."
+     ]
+    },
+    "183": {
+     "q": "Cô Shaw ngụ ý điều gì trong bài đánh giá của mình?",
+     "opts": [
+      "Cô ấy đã từng trải nghiệm thực tế ảo trước đây.",
+      "Cô ấy thích các tòa nhà hiện đại hơn các tòa nhà cũ.",
+      "Cô ấy tiếc nuối vì một cơ sở giải trí đã đóng cửa.",
+      "Cô ấy từng làm nhân viên phục vụ trong một nhà hàng."
+     ]
+    },
+    "184": {
+     "q": "Cô Shaw đã trả bao nhiêu tiền cho các hoạt động giải trí?",
+     "opts": [
+      "£25",
+      "£30",
+      "£40",
+      "£50"
+     ]
+    },
+    "185": {
+     "q": "Trong bài đánh giá, từ “situated” ở đoạn 3, dòng 2, có nghĩa gần nhất với",
+     "opts": [
+      "được thành lập",
+      "được sắp xếp",
+      "được đỗ (xe)",
+      "được đặt, nằm ở (vị trí)"
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Biên bản cuộc họp",
+     "text": "Biên bản Phiên họp Đặc biệt của Hội đồng Thành phố Arlford\nNgày 14 tháng 1\n1. Khai mạc\nThị trưởng Tremblay khai mạc cuộc họp lúc 6 giờ 30 tối. Tất cả các thành viên đều có mặt.\n2. Biểu quyết Nghị quyết số 2023-167B\nHội đồng đã thông qua nghị quyết dành riêng 1,5 triệu đô la ($1.5 million) cho các chi phí liên quan đến việc thiết lập dịch vụ của hãng Winglite Airlines tại Sân bay Khu vực Arlford. Nghị quyết, cho phép điều chỉnh Quỹ Vận hành Sân bay, đã được thông qua với tỷ lệ phiếu 7-0.\nWinglite Airlines và thành phố sẽ chia đều một số chi phí. Các chi phí được chia sẻ bao gồm việc tuyển dụng và đào tạo thêm nhân viên an ninh và nhân viên dịch vụ khẩn cấp. Các khoản chi khác sẽ do thành phố Arlford chi trả 100 phần trăm. Đứng đầu trong số đó là việc xây dựng thêm một làn đường trên Đại lộ Aviation để đáp ứng lưu lượng giao thông đến sân bay dự kiến sẽ tăng. Công việc trên đại lộ sẽ bắt đầu ngay lập tức để hoàn thành trước khi hãng hàng không bắt đầu khai thác dịch vụ.\n3. Bế mạc\nCuộc họp kết thúc lúc 7 giờ 25 tối."
+    },
+    {
+     "title": "Bài báo",
+     "text": "Winglite Airlines sẽ bắt đầu khai thác dịch vụ từ Sân bay Khu vực Arlford\nARLFORD (ngày 18 tháng 3) - Hãng hàng không Winglite Airlines có trụ sở tại Darwin đã công bố kế hoạch bắt đầu các chuyến bay thẳng hằng ngày giữa Sân bay Khu vực Arlford và Cranton. Winglite Airlines là một trong số những hãng hàng không mới thành lập gần đây chuyên bay đến các thị trường nhỏ hơn ở Úc mà các hãng hàng không lớn không phục vụ. “Chúng tôi mong muốn mang đến cho cư dân trong vùng dịch vụ bay đến Cranton với giá cả phải chăng và thuận tiện,” bà Savita Grewal, giám đốc quan hệ công chúng của Winglite Airlines, cho biết.\nTheo bà Grewal, hãng đã lên lịch chuyến bay đầu tiên từ Sân bay Khu vực Arlford vào ngày 1 tháng 8. Ban đầu, Winglite sẽ khai thác hai chuyến bay mỗi ngày đến Cranton. Các điểm đến khác đang được cân nhắc cho tương lai, bao gồm Eider Bay và West Linport. Quyết định về việc bổ sung các đường bay dự kiến sẽ được đưa ra trước ngày 31 tháng 12."
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: oliverp01@roommateroundup.com\nTừ: sgirard@emailcloud.com\nNgày: 15 tháng 7\nTiêu đề: Phòng ở trung tâm Arlford\n\nChào Oliver,\nTôi muốn ở ghép căn hộ mà bạn đã đăng trên trang web Roommate Roundup. Tôi đang tìm một chỗ ở đầy đủ nội thất có phòng tắm riêng, và tôi thấy căn hộ của bạn có tất cả những điều đó, lại còn có thêm chỗ đỗ xe riêng. Với giá $850 mỗi tháng đã bao gồm các chi phí điện nước, tiền thuê vừa đúng trong khả năng tài chính của tôi. Tôi đồng ý đưa trước cho bạn khoản tiền đặt cọc theo yêu cầu bằng một tháng tiền thuê.\n\nTôi là người trầm tính, dễ chịu và khá ngăn nắp. Tôi làm tiếp viên hàng không cho hãng Winglite Airlines. Tôi được phân công làm việc trên đường bay mới của hãng xuất phát từ Arlford, bắt đầu từ tháng sau. Tôi sẽ chỉ ở Arlford một nửa thời gian và sẽ ở khách sạn gần sân bay điểm đến trong thời gian còn lại của tuần. Điều đó có nghĩa là phần lớn thời gian bạn sẽ được ở căn hộ một mình.\n\nHiện tôi đang ở Eider Bay nhưng tuần sau sẽ quay về. Chúng ta có thể hẹn một thời gian để tôi gặp bạn và xem căn hộ được không?\n\nCảm ơn bạn rất nhiều,\nStuart Girard"
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Winglite Airlines và thành phố Arlford sẽ chia sẻ chi phí cho hoạt động nào?",
+     "opts": [
+      "Kéo dài đường băng",
+      "Thu thập dữ liệu về việc sử dụng sân bay",
+      "Cải tạo các con đường gần sân bay",
+      "Chi trả cho việc tăng thêm nhân viên an ninh"
+     ]
+    },
+    "187": {
+     "q": "Bài báo cho biết điều gì về Winglite Airlines?",
+     "opts": [
+      "Hãng do bà Grewal đứng đầu.",
+      "Hãng bay đến những sân bay ít phổ biến hơn.",
+      "Hãng đã hoạt động trong nhiều thập kỷ.",
+      "Hãng hiện đang khai thác các chuyến bay từ Arlford đến nhiều điểm đến."
+     ]
+    },
+    "188": {
+     "q": "Dự án Đại lộ Aviation cần được hoàn thành khi nào?",
+     "opts": [
+      "Trước ngày 14 tháng 1",
+      "Trước ngày 18 tháng 3",
+      "Trước ngày 1 tháng 8",
+      "Trước ngày 31 tháng 12"
+     ]
+    },
+    "189": {
+     "q": "Theo thư điện tử, ông Girard sẽ làm gì nếu chuyển đến căn hộ?",
+     "opts": [
+      "Đỗ xe ô tô của mình trên đường phố",
+      "Tự trang bị đồ nội thất",
+      "Trả khoản tiền đặt cọc $850",
+      "Dùng chung phòng tắm"
+     ]
+    },
+    "190": {
+     "q": "Ông Girard thường sẽ ở đâu khi không ở Arlford?",
+     "opts": [
+      "Ở Darwin",
+      "Ở Cranton",
+      "Ở Eider Bay",
+      "Ở West Linport"
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Trang web 1",
+     "text": "https://forklifttrainingacademy.com/certification\nGiới thiệu | Chứng nhận | Đăng ký | Liên hệ | Đăng nhập học viên\nĐào tạo và cấp chứng nhận vận hành xe nâng\nCác khóa học một ngày của Học viện Đào tạo Xe nâng (Forklift Training Academy) đáp ứng mọi yêu cầu để được cấp chứng nhận tại Canada và Hoa Kỳ. Chúng tôi có các khóa học dành cho người mới cần được cấp chứng nhận lần đầu và cho những người vận hành có kinh nghiệm cần được cấp lại chứng nhận. Học viên phải đạt điểm đỗ trong bài thi cuối khóa để được cấp chứng nhận. Chứng nhận có giá trị trong ba năm.\nGần đây chúng tôi đã chuyển từ học trực tiếp sang chỉ học trực tuyến, có thể học trên điện thoại di động, máy tính bảng hoặc máy tính.\nHãy truy cập trang đăng ký của chúng tôi để biết thêm thông tin hoặc để đăng ký. Mọi lượt đặt chỗ phải được đặt và thanh toán ít nhất ba ngày trước ngày học đã chọn."
+    },
+    {
+     "title": "Trang web 2",
+     "text": "https://forklifttrainingacademy.com/registration\nGiới thiệu | Chứng nhận | Đăng ký | Liên hệ | Đăng nhập học viên\nBiểu mẫu đăng ký\nHọ tên: Philippe Durand\nThư điện tử: philippe.durand@silkmail.com\nChọn ngày học bạn muốn:\n- Cấp chứng nhận - Giảng viên: ông Harris / ngày 4 tháng 4, 8 giờ sáng - 4 giờ chiều\n- Cấp lại chứng nhận - Giảng viên: bà Gogh / ngày 7 tháng 4, 8 giờ 30 sáng - 2 giờ 30 chiều\n- Cấp chứng nhận - Giảng viên: bà Baldwin / ngày 10 tháng 4, 8 giờ sáng - 4 giờ chiều\n- Cấp lại chứng nhận - Giảng viên: bà Baldwin / ngày 14 tháng 4, 8 giờ 30 sáng - 2 giờ 30 chiều\n- Cấp chứng nhận - Giảng viên: ông Minors / ngày 21 tháng 4, 8 giờ sáng - 4 giờ chiều"
+    },
+    {
+     "title": "Bài đánh giá trực tuyến",
+     "text": "Đánh giá: Các lớp đào tạo vận hành xe nâng\nTác giả: Julie Dye\nNgày 18 tháng 5\n4 sao\nTháng trước tôi đã tham gia lớp đào tạo vận hành xe nâng để được cấp lại chứng nhận cho công việc của tôi tại Able Industries. Tôi đã lo lắng về việc học trực tuyến; tuy nhiên, khóa học đã bao quát toàn bộ nội dung của khóa đào tạo trực tiếp mà tôi từng học khi được cấp chứng nhận lần đầu, và còn nhiều hơn thế. Thật tuyệt khi tôi không phải di chuyển để tham gia khóa học và tôi đã nhận được chứng nhận cấp lại ngay trong ngày hôm đó! Giảng viên, bà Gogh, rất xuất sắc. Bà đã trả lời mọi câu hỏi của tôi và rất thấu hiểu những khó khăn mà người vận hành xe nâng gặp phải. Đề xuất duy nhất của tôi dành cho Forklift Training Academy là họ nên có nhiều lựa chọn hơn về ngày và giờ học."
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Điều gì được nêu về các khóa học của Forklift Training Academy?",
+     "opts": [
+      "Các khóa học được tổ chức trực tuyến.",
+      "Các khóa học kéo dài hơn một ngày.",
+      "Các khóa học yêu cầu thi trực tiếp.",
+      "Các khóa học rất khó để thi đỗ."
+     ]
+    },
+    "192": {
+     "q": "Điều gì được ngụ ý về ông Durand?",
+     "opts": [
+      "Ông ấy tham gia khóa học để được thăng chức.",
+      "Ông ấy đã thanh toán khóa học trước ít nhất ba ngày.",
+      "Điểm thi của ông ấy đã được đăng lên mạng.",
+      "Chứng nhận của ông ấy sắp hết hạn."
+     ]
+    },
+    "193": {
+     "q": "Ai đã dạy khóa học vào ngày 14 tháng 4?",
+     "opts": [
+      "Ông Harris",
+      "Bà Gogh",
+      "Bà Baldwin",
+      "Ông Minors"
+     ]
+    },
+    "194": {
+     "q": "Cô Dye đã tham gia khóa học vào ngày nào?",
+     "opts": [
+      "Ngày 4 tháng 4",
+      "Ngày 7 tháng 4",
+      "Ngày 10 tháng 4",
+      "Ngày 21 tháng 4"
+     ]
+    },
+    "195": {
+     "q": "Có thể kết luận điều gì về cô Dye?",
+     "opts": [
+      "Cô ấy không hài lòng với khóa đào tạo.",
+      "Cô ấy đã dạy một khóa học trực tuyến.",
+      "Cô ấy viết bài đánh giá để kiếm sống.",
+      "Cô ấy là một người vận hành xe nâng có kinh nghiệm."
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Janice Bledstone <jbledstone@nickbeatsband.com>\nTừ: Michael Cheung <mcheung@stickersbeyours.com>\nNgày: 13 tháng 6\nTiêu đề: Nhãn dán quảng bá cho Nick Beats\n\nKính gửi bà Bledstone,\nXin chúc mừng bà về thành công đáng nể trong việc quản lý ban nhạc Nick Beats. Tôi có một đề xuất dành cho bà. Tại sao không cho in logo của nhóm thành nhãn dán xe hơi, nhãn dán dạng cuộn, nhãn dán giấy hoặc nhãn dán nhựa vinyl?\n\nNhãn dán, hay còn gọi là đề can, là một cách tuyệt vời để quảng bá ban nhạc của bà. Đây là một sản phẩm có giá rất phải chăng mà bà có thể bán cho khán giả. Bà cũng có thể tặng chúng sau buổi biểu diễn. Dù bà muốn dùng nhãn dán làm quà tặng hay để kiếm thêm tiền, Stickers Be Yours đều có thể đáp ứng. Nhãn dán của chúng tôi chống nước và không bị phai màu. Chúng bền lâu và có thể dính trên mọi bề mặt. Bà có thể chọn từ hàng trăm mẫu thiết kế có sẵn hoặc tải lên tác phẩm của riêng mình. Để biết thêm thông tin, vui lòng gọi cho tôi theo số 863-555-0128 hoặc truy cập trang web của chúng tôi tại stickersbeyours.com.\n\nNhân tiện, cá nhân tôi là một người hâm mộ Matt Grimm. Thực tế, bản thân tôi cũng chơi trong một ban nhạc, và tôi cố gắng học theo phong cách chơi nhạc của anh ấy. Xin gửi lời hỏi thăm của tôi tới anh ấy, dù chúng ta có hợp tác kinh doanh hay không.\n\nTrân trọng,\nMichael Cheung"
+    },
+    {
+     "title": "Bảng",
+     "text": "Nhãn dán vinyl của Nick Beats\nMã sản phẩm | Tên nhãn dán | Mô tả | Giá bán lẻ\n1022 | Signed Drum Set (Bộ trống có chữ ký) | Bộ trống và chữ ký của Matt Grimm | $1.99\n1028 | Portrait Shots (Ảnh chân dung) | Ảnh ghép cả năm nhạc sĩ | $2.25\n1035 | Tour Bus (Xe buýt lưu diễn) | Chiếc xe buýt kẻ sọc nổi tiếng của nhóm | $2.99\n1042 | Album Cover (Bìa album) | Ảnh bìa của album Laurel in Love | $3.45\n1056 | Nick Beats Band (Ban nhạc Nick Beats) | Logo và tên của nhóm với màu sắc rực lửa | $4.99"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Michael Cheung <mcheung@stickersbeyours.com>\nTừ: Janice Bledstone <jbledstone@nickbeatsband.com>\nNgày: 4 tháng 8\nTiêu đề: Đặt hàng lại\n\nKính gửi ông Cheung,\nMột lần nữa xin cảm ơn ông vì công việc xuất sắc mà ông đã làm cho Nick Beats. Matt Grimm và các thành viên khác của ban nhạc rất thích những chiếc nhãn dán, và chúng đang bán rất chạy. Mẫu ảnh ghép của nhóm nhận được nhiều bình luận nhất. Mẫu đó thực sự rất đẹp, và chúng tôi cảm ơn sự giúp đỡ của ông. Lorraine Farina, người chụp những bức ảnh gốc, cho rằng ông có thể theo đuổi sự nghiệp thứ hai trong lĩnh vực đồ họa!\n\nChúng tôi vẫn còn nhiều nhãn dán từ đơn hàng đầu tiên, nhưng tôi cần thêm 500 chiếc mã 1056.\n\nVới lòng biết ơn,\nJanice Bledstone"
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Thư điện tử thứ nhất ngụ ý điều gì về các sản phẩm của Stickers Be Yours?",
+     "opts": [
+      "Chúng chủ yếu thu hút trẻ em.",
+      "Chúng không thể dán lên bề mặt gạch hoặc bê tông.",
+      "Chúng chỉ dùng cho mục đích quảng cáo.",
+      "Chúng vẫn dính tốt ngay cả khi trời ẩm ướt."
+     ]
+    },
+    "197": {
+     "q": "Điều gì nhiều khả năng đúng về ông Cheung?",
+     "opts": [
+      "Ông ấy chơi trống.",
+      "Ông ấy quản lý một ban nhạc.",
+      "Ông ấy và anh Grimm từng học cùng trường.",
+      "Ông ấy đã gặp bà Bledstone tại một buổi biểu diễn của Nick Beats."
+     ]
+    },
+    "198": {
+     "q": "Một chiếc nhãn dán có hình phương tiện giao thông có giá bao nhiêu?",
+     "opts": [
+      "$2.25",
+      "$2.99",
+      "$3.45",
+      "$4.99"
+     ]
+    },
+    "199": {
+     "q": "Có thể kết luận điều gì về chiếc nhãn dán được ưa chuộng nhất của Nick Beats?",
+     "opts": [
+      "Nó được tặng miễn phí cho khán giả tại các buổi hòa nhạc của Nick Beats.",
+      "Nó sẽ được chỉnh sửa để phóng to ảnh chân dung của anh Grimm.",
+      "Nó được thiết kế với sự giúp đỡ của ông Cheung.",
+      "Nó có chữ ký của cô Farina."
+     ]
+    },
+    "200": {
+     "q": "Điều gì được nêu về chiếc nhãn dán mà bà Bledstone đặt mua?",
+     "opts": [
+      "Nó nhỏ hơn các nhãn dán khác.",
+      "Nó được làm dựa trên một bìa album.",
+      "Nó đã từng được đặt lại trước đây.",
+      "Nó là nhãn dán đắt nhất được bán."
+     ]
+    }
+   }
+  }
+ }
+}

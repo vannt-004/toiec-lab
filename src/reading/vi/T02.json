@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Mẫu sedan thể thao Amore hoàn toàn mới được thiết kế để đạt độ tin cậy và hiệu quả tiết kiệm nhiên liệu tối đa.",
+   "opts": [
+    "vì vậy (liên từ chỉ kết quả)",
+    "nhưng (liên từ chỉ đối lập)",
+    "và (liên từ nối)",
+    "cũng không (dùng với neither)"
+   ]
+  },
+  "102": {
+   "q": "Nhân viên rất biết ơn về những thông tin mà ông Schuller đã phát tại cuộc họp.",
+   "opts": [
+    "thông tin (n)",
+    "am hiểu, được thông báo (adj / V3)",
+    "thông báo (v, ngôi 3 số ít)",
+    "thông báo (v, nguyên mẫu)"
+   ]
+  },
+  "103": {
+   "q": "Cuộc họp tiếp theo của ủy ban kế hoạch sẽ được tổ chức đúng 2 giờ chiều.",
+   "opts": [
+    "hầu như không (adv)",
+    "chặt chẽ, sát sao (adv)",
+    "đều đặn, đồng đều (adv)",
+    "đúng giờ, ngay lập tức (adv)"
+   ]
+  },
+  "104": {
+   "q": "Khoản hoàn trả chi phí đi lại sẽ được tính vào phiếu lương ngày 1 tháng 10 của bạn.",
+   "opts": [
+    "bạn (đại từ nhân xưng)",
+    "của bạn (tính từ sở hữu)",
+    "của bạn (đại từ sở hữu)",
+    "chính bạn (đại từ phản thân)"
+   ]
+  },
+  "105": {
+   "q": "Kỹ sư thiết kế chính của dự án máy ảnh gắn trên drone là Iseul Bae.",
+   "opts": [
+    "chính, dẫn đầu (adj)",
+    "mỗi (từ hạn định)",
+    "phía trước (adj / n)",
+    "nhất, hầu hết (từ hạn định)"
+   ]
+  },
+  "106": {
+   "q": "Sau khi đọc một vài bài đánh giá, ông Kim đã có thể quyết định nên mua máy in nào cho văn phòng.",
+   "opts": [
+    "mua (V-ing)",
+    "đã mua (quá khứ hoàn thành)",
+    "mua (v, nguyên mẫu)",
+    "để mua / nên mua (to V)"
+   ]
+  },
+  "107": {
+   "q": "Vui lòng dọn những chiếc hộp để lại trong phòng nghỉ nhân viên trước 5 giờ chiều.",
+   "opts": [
+    "của (giới từ)",
+    "đến, tới (giới từ)",
+    "như, với tư cách (giới từ)",
+    "trước, chậm nhất là (giới từ chỉ hạn chót)"
+   ]
+  },
+  "108": {
+   "q": "Nhà máy sản xuất Southport dự kiến sẽ bắt đầu hoạt động sản xuất trong ba ngày nữa.",
+   "opts": [
+    "sản xuất (v / n)",
+    "được sản xuất (V3 / adj)",
+    "(thuộc) sản xuất (n dùng như adj / V-ing)",
+    "sản xuất (v, ngôi 3 số ít)"
+   ]
+  },
+  "109": {
+   "q": "Sau khi nhận lời mời làm việc, ứng viên phải hoàn thành tất cả các nhiệm vụ hội nhập trước ngày bắt đầu làm việc.",
+   "opts": [
+    "hoàn thành (v)",
+    "tiến hành, tiếp tục (nội động từ)",
+    "phục hồi, lấy lại (v)",
+    "tuyển mộ, tranh thủ (v)"
+   ]
+  },
+  "110": {
+   "q": "Mặc dù khóa đào tạo của cô ấy chỉ mới bắt đầu, cô Yu đã thành thạo phần mềm kế toán độc quyền của công ty.",
+   "opts": [
+    "của cô ấy (tính từ sở hữu)",
+    "cô ấy (đại từ chủ ngữ)",
+    "của cô ấy (đại từ sở hữu)",
+    "chính cô ấy (đại từ phản thân)"
+   ]
+  },
+  "111": {
+   "q": "Cô Clayton cảm thấy nhẹ nhõm khi thấy không có tập tin nào của mình bị mất trong lúc mất điện.",
+   "opts": [
+    "dễ dàng (adj)",
+    "thú vị, dễ chịu (adj, chỉ vật)",
+    "nhẹ nhõm, yên tâm (adj, chỉ cảm xúc)",
+    "tuyệt đối, hoàn toàn (adj)"
+   ]
+  },
+  "112": {
+   "q": "Trong nhiệm kỳ của ông Nagahori với tư cách là Giám đốc điều hành tại Unten Properties, công ty đã phát triển đáng kể.",
+   "opts": [
+    "biểu thị, có nghĩa là (v)",
+    "tầm quan trọng, ý nghĩa (n)",
+    "đáng kể, quan trọng (adj)",
+    "một cách đáng kể (adv)"
+   ]
+  },
+  "113": {
+   "q": "An toàn phải luôn là ưu tiên hàng đầu trong mỗi bước của quy trình thổi thủy tinh.",
+   "opts": [
+    "bề mặt (n)",
+    "vật liệu (n)",
+    "ưu tiên (n)",
+    "vị trí, chức vụ (n)"
+   ]
+  },
+  "114": {
+   "q": "Bảo tàng Khoa học Trung tâm tổ chức các buổi hội thảo trực tuyến do các chuyên gia trình bày về những chủ đề liên quan đến công nghệ thông tin.",
+   "opts": [
+    "được đề cập, được bao phủ (bị động)",
+    "đề cập (V-ing)",
+    "để đề cập (to V)",
+    "đề cập, trình bày (v, hiện tại đơn)"
+   ]
+  },
+  "115": {
+   "q": "Tuần trước, Conradia Computers đã đột ngột thay đổi định hướng chiến lược tiếp thị của mình.",
+   "opts": [
+    "dày đặc (adv)",
+    "đột ngột (adv)",
+    "trước đây (adv)",
+    "thường xuyên (adv)"
+   ]
+  },
+  "116": {
+   "q": "Do có quá nhiều ứng viên đủ năng lực, Xaniper Industries có thể mất nhiều thời gian hơn dự kiến để bổ nhiệm Giám đốc điều hành mới.",
+   "opts": [
+    "đủ điều kiện (v, nguyên mẫu)",
+    "vòng loại, người đủ tiêu chuẩn (n)",
+    "đủ năng lực, đủ tiêu chuẩn (adj)",
+    "đủ điều kiện (v, ngôi 3 số ít)"
+   ]
+  },
+  "117": {
+   "q": "Tất cả máy tính bảng của chúng tôi đều đi kèm chế độ bảo hành một năm, bao gồm việc sửa chữa và thay thế phần cứng.",
+   "opts": [
+    "mà, cái mà (đại từ quan hệ chỉ vật)",
+    "người mà (đại từ quan hệ chỉ người)",
+    "cái gì, điều mà (từ để hỏi / đại từ)",
+    "nó (đại từ nhân xưng)"
+   ]
+  },
+  "118": {
+   "q": "Hội đồng quản trị của Quỹ Exprite gồm chín thành viên được công chúng bầu ra hằng năm.",
+   "opts": [
+    "được kỳ vọng (V3)",
+    "được mô tả (V3)",
+    "gồm, được cấu thành (be composed of)",
+    "được công bố (V3)"
+   ]
+  },
+  "119": {
+   "q": "Các nhà môi giới thế chấp thường muốn xem xét tất cả giấy tờ tài chính trước khi gặp một khách hàng mới.",
+   "opts": [
+    "về phía, hướng tới (giới từ)",
+    "xa hơn, thêm nữa (adv / adj)",
+    "gần đây (adv)",
+    "trước khi (giới từ / liên từ)"
+   ]
+  },
+  "120": {
+   "q": "Ban quản lý sẽ xác định các ứng viên được thăng chức trước cuối tháng.",
+   "opts": [
+    "xác định (v, nguyên mẫu)",
+    "xác định (V-ing)",
+    "sẽ xác định (tương lai đơn)",
+    "để xác định (to V)"
+   ]
+  },
+  "121": {
+   "q": "Mặc dù chúng tôi thường thu phí 25 đô la cho các cuộc hẹn bị lỡ, chúng tôi hiểu rằng có thể phát sinh những tình huống bất ngờ.",
+   "opts": [
+    "bất ngờ, không lường trước (adj)",
+    "quá mức (adj)",
+    "xấp xỉ (adj)",
+    "được ca ngợi (adj)"
+   ]
+  },
+  "122": {
+   "q": "Tại Blu Hedge, khách hàng được hưởng lãi suất 1%, không phải trả phí tài khoản và có thể chuyển khoản không giới hạn.",
+   "opts": [
+    "sự chuyển khoản (n số ít) / chuyển (v)",
+    "các lần chuyển khoản (n số nhiều)",
+    "đã chuyển (quá khứ / V3)",
+    "chuyển (V-ing)"
+   ]
+  },
+  "123": {
+   "q": "Tiệm bánh Farist, chuyên cung cấp dịch vụ tiệc tráng miệng, nằm gần Khu hội nghị Liverpool.",
+   "opts": [
+    "gần (giới từ)",
+    "không có (giới từ)",
+    "kể từ (giới từ / liên từ)",
+    "sau, tiếp theo (giới từ)"
+   ]
+  },
+  "124": {
+   "q": "Các bài thuyết trình ngắn gọn hơn chúng tôi dự kiến, vì vậy còn dư nhiều thời gian cho phần hỏi đáp.",
+   "opts": [
+    "ngắn gọn (adj)",
+    "một cách ngắn gọn (adv)",
+    "ngắn gọn hơn (adj, so sánh hơn)",
+    "ngắn gọn nhất (adj, so sánh nhất)"
+   ]
+  },
+  "125": {
+   "q": "Theo cam kết của chúng tôi, đơn hàng của bạn sẽ được giao trong ba ngày, nếu không chúng tôi sẽ hoàn lại 50% chi phí.",
+   "opts": [
+    "sự phân phối (n)",
+    "sự bảo đảm, cam kết (n)",
+    "ngoại lệ (n)",
+    "giảm giá (n)"
+   ]
+  },
+  "126": {
+   "q": "Một số công ty có trụ sở tại Seoul đã thiết kế lại nơi làm việc của họ một cách đáng chú ý để trở nên nhiều màu sắc và thoải mái hơn.",
+   "opts": [
+    "ghi chú (n) / ghi nhận (v)",
+    "nổi tiếng (adj) / đã ghi nhận (V3)",
+    "đáng chú ý (adj)",
+    "một cách đáng chú ý, đặc biệt (adv)"
+   ]
+  },
+  "127": {
+   "q": "Buổi dã ngoại của nhân viên sẽ được hoãn đến thứ Sáu tuần sau do nhiệt độ tuần này lạnh bất thường so với mùa.",
+   "opts": [
+    "một cách dễ gây nhầm lẫn (adv)",
+    "một cách không cần thiết (adv)",
+    "một cách vô trách nhiệm (adv)",
+    "bất thường so với mùa (adv)"
+   ]
+  },
+  "128": {
+   "q": "Phòng kế toán đang dẫn đầu trong cuộc thi gây quỹ của văn phòng, khi chỉ còn hai ngày nữa.",
+   "opts": [
+    "chống lại (giới từ)",
+    "cụ thể là (adv)",
+    "với, khi còn (giới từ)",
+    "khác, nữa (adv)"
+   ]
+  },
+  "129": {
+   "q": "Pink Geranium Coffee đã gặp khó khăn trong việc tạo sự khác biệt cho dòng espresso đóng chai mới của mình so với những đồ uống tương tự trên thị trường.",
+   "opts": [
+    "tham gia (v)",
+    "phân biệt, làm nổi bật (v)",
+    "lật đổ, đảo ngược (v)",
+    "thu hồi, hủy bỏ (v)"
+   ]
+  },
+  "130": {
+   "q": "Mặc dù đôi khi bất tiện, ông Ohtani vẫn yêu cầu tất cả thành viên trong nhóm tham dự cuộc họp hằng tuần của ông.",
+   "opts": [
+    "mặc dù (liên từ)",
+    "ngay khi (liên từ)",
+    "bởi vì (liên từ)",
+    "khi (liên từ)"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Quảng cáo (Bánh muffin Muffin Lady)",
+   "text": "Bánh muffin Muffin Lady\n\nMột ngày cách đây gần 160 năm, Arianna Sweeney đã mang một ít bánh muffin tự làm ra quảng trường thị trấn để tặng bạn bè. Ai cũng mê mẩn! [131] Chẳng bao lâu sau, cô Sweeney bắt đầu chia sẻ bánh muffin với bất kỳ ai muốn thưởng thức. [132] Mỗi tuần, cô lại nướng một loại bánh mới để mang đến cho những người háo hức đón nhận. Sau vài tháng, cô được cả thị trấn biết đến với cái tên Muffin Lady (Quý cô bánh muffin).\n\nNgày nay, bánh muffin Muffin Lady vẫn được làm thủ công [133] theo đúng những công thức nguyên bản do Arianna Sweeney sáng tạo ra. Chúng tôi cam kết nướng bánh muffin Muffin Lady theo đúng cách truyền thống, chỉ với những nguyên liệu tốt nhất. Chúng tôi hy vọng bạn sẽ thích những [134] sản phẩm thơm ngon của chúng tôi.",
+   "qs": {
+    "131": {
+     "opts": [
+      "Giờ đây khi mà, vì (liên từ)",
+      "Rốt cuộc, suy cho cùng (trạng từ liên kết)",
+      "Nếu không thì (trạng từ liên kết)",
+      "Chẳng bao lâu sau (cụm trạng từ)"
+     ]
+    },
+    "132": {
+     "opts": [
+      "Với nhiều lựa chọn vị mặn, bánh muffin giờ đây không chỉ dành cho bữa sáng nữa.",
+      "Mỗi tuần, cô lại nướng một loại bánh mới để mang đến cho những người háo hức đón nhận.",
+      "Cô thường đi dạo hằng ngày cùng bạn bè.",
+      "Đáng tiếc là phải mất gần ba tiếng để làm một mẻ bánh."
+     ]
+    },
+    "133": {
+     "opts": [
+      "sử dụng, theo (V-ing)",
+      "đã dùng / được dùng (quá khứ / V3)",
+      "sử dụng (v, nguyên mẫu)",
+      "để sử dụng (to V)"
+     ]
+    },
+    "134": {
+     "opts": [
+      "tạo ra (v, ngôi 3 số ít)",
+      "đã tạo ra (quá khứ / V3)",
+      "một cách sáng tạo (adv)",
+      "những sản phẩm, tác phẩm (n số nhiều)"
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Mô tả sản phẩm (Teksheen Supply - Xà phòng rửa tay tự nhiên)",
+   "text": "Teksheen Supply >> Sản phẩm >> Xà phòng rửa tay tự nhiên\n\nNhiều nhãn hiệu xà phòng rửa tay chứa các hóa chất không cần thiết. Đối với những ai [135] ưa chuộng một loại xà phòng không thêm chất nhân tạo, xà phòng rửa tay tự nhiên của Teksheen Supply là lựa chọn lý tưởng. [136] Công thức đã được cấp bằng sáng chế của sản phẩm được thiết kế để làm sạch hiệu quả mà vẫn dịu nhẹ. [137] Tất cả các thành phần đều được lấy từ những loài thực vật mọc hoang dã. Bạn sở hữu một doanh nghiệp và muốn có loại xà phòng rửa tay an toàn, hiệu quả, được sản xuất theo quy trình bền vững? Nếu vậy, bạn có thể mua [138] mặt hàng này với số lượng lớn với giá ưu đãi. Hãy truy cập trang Đặt hàng của chúng tôi để biết thêm chi tiết.",
+   "qs": {
+    "135": {
+     "opts": [
+      "thích, ưa chuộng (v, hiện tại đơn)",
+      "thích (V-ing)",
+      "đáng ưa chuộng hơn (adj)",
+      "sự ưa thích (n)"
+     ]
+    },
+    "136": {
+     "opts": [
+      "Của nó (tính từ sở hữu)",
+      "Như vậy, như thế (từ hạn định)",
+      "Một vài (từ hạn định)",
+      "Không cái nào (đại từ)"
+     ]
+    },
+    "137": {
+     "opts": [
+      "Nhiều loại xà phòng có mùi hương quá nồng đối với khách hàng.",
+      "Rửa tay là điều thiết yếu đối với người lao động trong ngành thực phẩm.",
+      "Có một số yếu tố có thể ảnh hưởng đến giá của các sản phẩm xà phòng.",
+      "Tất cả các thành phần đều được lấy từ những loài thực vật mọc hoang dã."
+     ]
+    },
+    "138": {
+     "opts": [
+      "thiết bị (n)",
+      "vải (n)",
+      "vấn đề; số báo (n)",
+      "mặt hàng, sản phẩm (n)"
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Bài báo (Nhà hàng Moortap Bistro dự định đóng cửa)",
+   "text": "Nhà hàng Moortap Bistro dự định đóng cửa\n\nKhi Rowena Ellison mở nhà hàng Moortap Bistro tại một ngôi làng hẻo lánh ở vùng Downland Moors, bà muốn thu hút khách hàng từ những thị trấn lớn hơn. Bà [139] đã đưa ra một thực đơn độc đáo gồm các món ăn địa phương được chế biến từ những nguyên liệu ít quen thuộc hơn, tất cả trong một khung cảnh tuyệt đẹp. Kế hoạch của bà đã thành công. [140] Quán ăn này trở thành một trong những địa điểm thành công nhất trong vùng và đến nay vẫn vậy. Tuy nhiên, giờ đây Ellison cho biết bà đã sẵn sàng đóng cửa nhà hàng và nghỉ hưu.\n\n“Tôi đã yêu từng phút giây của cuộc phiêu lưu này,” Ellison chia sẻ. “Tôi đã làm trong ngành nhà hàng gần 50 năm. [141] Nhưng đã đến lúc dành cho một điều gì đó mới mẻ. Đó là một môi trường [142] có nhịp độ rất nhanh.”\n\nEllison dự định dành nhiều thời gian hơn cho khu vườn của mình. Bà đang tìm người mua lại nhà hàng.",
+   "qs": {
+    "139": {
+     "opts": [
+      "đưa ra (v, hiện tại đơn, ngôi 3 số ít)",
+      "đã đưa ra (quá khứ đơn)",
+      "sẽ đưa ra (tương lai đơn)",
+      "đang đưa ra (hiện tại tiếp diễn)"
+     ]
+    },
+    "140": {
+     "opts": [
+      "cánh đồng, lĩnh vực (n)",
+      "phòng khám (n)",
+      "quán ăn, nhà hàng (n)",
+      "nhà hát, rạp (n)"
+     ]
+    },
+    "141": {
+     "opts": [
+      "Tôi cập nhật thực đơn mỗi quý dựa trên ý kiến phản hồi của thực khách.",
+      "Dù vậy, việc kinh doanh gần đây không được tốt.",
+      "Bố mẹ tôi đã quản lý nhà hàng này từ trước khi tôi ra đời.",
+      "Nhưng đã đến lúc dành cho một điều gì đó mới mẻ."
+     ]
+    },
+    "142": {
+     "opts": [
+      "có nhịp độ nhanh (adj)",
+      "dễ chịu, an ủi (adj)",
+      "phổ biến, lan rộng (adj)",
+      "hướng đến gia đình (adj)"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thư điện tử (Carlton Ames Paving gửi cô Sanchez)",
+   "text": "Đến: Amelia Sanchez\nTừ: Brooks Hunley\nNgày: 10 tháng 10\nTiêu đề: Trao đổi tiếp sau buổi gặp gần đây\n\nKính gửi cô Sanchez,\n\nCảm ơn cô đã dành thời gian gặp tôi để trao đổi về lối đi xe vào nhà của cô.\n\nNhư đã nêu trong buổi khảo sát, lối đi xe hiện tại có một số chỗ trũng nơi nước đọng lại khi mưa lớn. Chúng tôi có thể xử lý vấn đề thoát nước này theo [143] một vài cách. Cách thứ nhất là trám các chỗ trũng bằng vật liệu độn. [144] Ngoài ra, chúng tôi có thể thay lớp bề mặt bằng một loại vật liệu xốp, thấm nước như sỏi nghiền. [145] Đây là phương án mà chúng tôi khuyến nghị. Lớp nền sỏi cho phép nước mưa thấm xuống lớp đất bên dưới và được đất hấp thụ lại.\n\nVui lòng gọi điện cho tôi [146] bất cứ khi nào thuận tiện để chúng ta có thể bàn về các bước tiếp theo.\n\nBrooks Hunley\nCarlton Ames Paving",
+   "qs": {
+    "143": {
+     "opts": [
+      "bất kỳ (từ hạn định)",
+      "một vài, một số (từ hạn định, + n đếm được số nhiều)",
+      "nhiều (từ hạn định, + n không đếm được)",
+      "đủ (từ hạn định)"
+     ]
+    },
+    "144": {
+     "opts": [
+      "Tương tự như vậy (trạng từ liên kết)",
+      "Vì vậy (trạng từ liên kết)",
+      "Bất kể, dù sao (trạng từ)",
+      "Ngoài ra, mặt khác (trạng từ liên kết, nêu phương án khác)"
+     ]
+    },
+    "145": {
+     "opts": [
+      "Chúng tôi thường xuyên sửa chữa cả lối đi xe thương mại lẫn tư nhân.",
+      "Đây là phương án mà chúng tôi khuyến nghị.",
+      "Xin vui lòng cân nhắc đăng bài đánh giá trên trang web của chúng tôi.",
+      "Chúng tôi sẽ cung cấp cho cô biên lai ghi chi tiết từng hạng mục."
+     ]
+    },
+    "146": {
+     "opts": [
+      "nhưng, chưa (liên từ / adv)",
+      "bất cứ khi nào (liên từ)",
+      "cho đến khi (liên từ)",
+      "ngoài ra, bên cạnh (giới từ / adv)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Thông tin / Biểu mẫu",
+     "text": "Thưởng thức Radial Tunes miễn phí – chúng tôi mời bạn!\nChúc mừng bạn đã mua Gregerson ProPhone 13. Như một món quà đặc biệt, chúng tôi tặng bạn gói đăng ký Radial Tunes miễn phí trong ba tháng – một thư viện âm nhạc kỹ thuật số phong phú. Là người đăng ký Radial Tunes, bạn có thể truy cập hàng trăm bài hát, video ca nhạc và danh sách phát do những người dùng khác tuyển chọn đặc biệt. Để đăng ký, bạn chỉ cần điền vào biểu mẫu dưới đây. Bạn sẽ nhận được mã phiếu qua e-mail. Để sử dụng mã, hãy truy cập www.radialtunes.com/signup và nhập mã. Mã chỉ có giá trị sử dụng một lần và hết hạn sau 24 giờ kể từ khi được gửi.\nHọ tên: Terrence Furuta\nE-mail: tfuruta@silkmail.com\nBạn đã mua sản phẩm Gregerson ở đâu? PNE Retailers, Winnipeg, Canada"
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Điều gì KHÔNG được cung cấp cho người đăng ký Radial Tunes?",
+     "opts": [
+      "Quyền truy cập vào một thư viện bài hát lớn",
+      "Danh sách phát nhạc do người đăng ký đăng tải",
+      "Video ca nhạc",
+      "Các bài phỏng vấn dạng âm thanh với những nhạc sĩ nổi tiếng"
+     ]
+    },
+    "148": {
+     "q": "Điều gì được nêu về ông Furuta?",
+     "opts": [
+      "Ông ấy vừa chuyển đến Canada.",
+      "Ông ấy không thể kích hoạt một dịch vụ đặc biệt.",
+      "Ông ấy vừa mua một chiếc Gregerson ProPhone 13.",
+      "Ông ấy làm việc cho PNE Retailers."
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "Bản ghi nhớ",
+     "text": "BẢN GHI NHỚ\nĐến: Toàn thể nhân viên\nTừ: Jun Heo, Phó Giám đốc, Phòng Nhân sự\nNgày: 31 tháng 3\nV/v: Danh thiếp mới\n\nDo việc sáp nhập với Tập đoàn Frantum, danh thiếp in của toàn bộ nhân viên Ketola Enterprises sẽ được thay mới. Tất cả nhân viên sẽ nhận được danh thiếp mới trước ngày 1 tháng 5. Vui lòng ngừng phát danh thiếp cũ khi danh thiếp mới được giao. Danh thiếp mới sẽ in tên công ty mới (sẽ được công bố sau) cùng logo mới đầy ấn tượng của chúng ta. Theo đề nghị của nhiều người trong số các bạn, danh thiếp mới sẽ được in trên loại giấy chất lượng cao hơn.\nNếu danh thiếp mới chưa được giao đến bàn làm việc của bạn trước ngày 1 tháng 5, vui lòng liên hệ trực tiếp với tôi qua số máy lẻ 2933."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Điều gì dẫn đến việc cần ra bản ghi nhớ này?",
+     "opts": [
+      "Sự gia tăng gần đây của hình thức làm việc từ xa",
+      "Việc thay đổi tên của một công ty",
+      "Một loạt lỗi in ấn",
+      "Một lời phàn nàn về chất lượng giấy"
+     ]
+    },
+    "150": {
+     "q": "Điều gì được ngụ ý về danh thiếp mới?",
+     "opts": [
+      "Chúng sẽ chỉ được phát cho nhân viên toàn thời gian.",
+      "Chúng sẽ được gửi qua bưu điện đến nhà nhân viên.",
+      "Chúng sẽ được in trong tháng 4.",
+      "Chúng sẽ có logo gốc của Tập đoàn Frantum."
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Trò chuyện trực tuyến",
+     "text": "Priya Begani (9:02 sáng): Chào Jared. Anh cho tôi biết ngày tổ chức buổi hội thảo về kỹ năng quản lý mà anh phụ trách được không?\nJared Oxley (9:03 sáng): Thứ Năm, ngày 4 tháng 9. Buổi đó sẽ kéo dài gần như cả ngày. Chị vẫn định tham dự chứ?\nPriya Begani (9:05 sáng): Tôi nhất định không bỏ lỡ đâu! Tôi hỏi chỉ vì đang cân nhắc nên xếp lịch họp phòng kế toán vào lúc nào trong tuần đó, mà tôi chỉ có mặt ở văn phòng vào các ngày 2, 3 và 4 tháng 9 thôi. Sau đó, phải đến ngày 15 tháng 9 tôi mới quay lại, như thế thì quá muộn.\nJared Oxley (9:06 sáng): Chị đừng quên là văn phòng sẽ đóng cửa vào sáng ngày 2 tháng 9 để bảo trì nhé. Đội thợ dự kiến xong trước buổi trưa, nhưng ai mà biết được.\nPriya Begani (9:07 sáng): À, đúng rồi. Lần bảo trì trước, rốt cuộc văn phòng phải đóng cửa cả ngày. Vậy thì chỉ còn một ngày chắc chắn cho cuộc họp kế toán thôi. Cảm ơn anh đã nhắc nhé.\nJared Oxley (9:08 sáng): Không có gì. À mà này, chiều nay sau giờ làm vài người bọn tôi sẽ tụ tập ở Ayala's Bistro. Chị có muốn đi cùng không?\nPriya Begani (9:09 sáng): Tôi không đi được rồi – sau giờ làm tôi có hẹn khám bác sĩ. Để lần sau nhé!"
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Lúc 9:05 sáng, cô Begani ngụ ý điều gì khi viết “I wouldn't miss it” (Tôi nhất định không bỏ lỡ đâu)?",
+     "opts": [
+      "Cô ấy sẽ có mặt tại một buổi hội thảo sắp tới.",
+      "Cuộc họp kế toán cực kỳ quan trọng.",
+      "Một buổi giao lưu sau giờ làm hứa hẹn sẽ rất vui.",
+      "Cô ấy không mong ông Oxley trả lại tài liệu mà ông đã mượn."
+     ]
+    },
+    "152": {
+     "q": "Nhiều khả năng cô Begani sẽ họp với phòng kế toán vào khi nào?",
+     "opts": [
+      "Vào ngày 2 tháng 9",
+      "Vào ngày 3 tháng 9",
+      "Vào ngày 4 tháng 9",
+      "Vào ngày 15 tháng 9"
+     ]
+    }
+   }
+  },
+  "153-155": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Kele Tso <k.tso@faeberelectric.com>\nTừ: Connie Watkins <c.watkins@faeberelectric.com>\nNgày: 13 tháng 5\nTiêu đề: RE: Sổ tay nhân viên\n\nThư điện tử này được gửi đến tất cả nhân viên chưa ký trang xác nhận chấp thuận Sổ tay nhân viên của Faeber Electric. Tất cả nhân viên đều bắt buộc phải chấp thuận các điều khoản, và điều này đã được yêu cầu trong e-mail tôi gửi ngày 1 tháng 5. Việc không ký biểu mẫu có thể khiến lương bị chậm chi trả.\nSổ tay nhân viên của Faeber Electric và trang ký xác nhận có tại faeberelectric.com/handbook. Trên trang web đó cũng có một bảng tóm tắt những điểm chính trong sổ tay.\nNếu có bất kỳ câu hỏi nào, vui lòng liên hệ với quản lý của bạn hoặc liên hệ trực tiếp với tôi.\nTrân trọng,\nConnie Watkins\nCán bộ Nhân sự"
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Mục đích của thư điện tử là gì?",
+     "opts": [
+      "Để thông báo cho ông Tso về việc thay đổi địa chỉ trang web",
+      "Để giải thích cách truy cập hệ thống trả lương của nhân viên",
+      "Để nhắc ông Tso về yêu cầu phải ký một biểu mẫu",
+      "Để thông báo cho ông Tso về việc thay đổi lịch làm việc của ông"
+     ]
+    },
+    "154": {
+     "q": "Thư điện tử cho biết điều gì về cô Watkins?",
+     "opts": [
+      "Cô ấy là nhân viên mới tại Faeber Electric.",
+      "Cô ấy đã viết Sổ tay nhân viên của Faeber Electric.",
+      "Cô ấy đã gửi e-mail cho nhân viên vào ngày 1 tháng 5.",
+      "Cô ấy là quản lý của ông Tso."
+     ]
+    },
+    "155": {
+     "q": "Từ “points” ở đoạn 2, dòng 2, gần nghĩa nhất với",
+     "opts": [
+      "chi tiết, nội dung",
+      "địa điểm",
+      "ý kiến",
+      "giai đoạn"
+     ]
+    }
+   }
+  },
+  "156-157": {
+   "docs": [
+    {
+     "title": "Trang web - Giới thiệu về tạp chí của chúng tôi",
+     "text": "Giới thiệu về tạp chí của chúng tôi\nCVT Direct là tạp chí chuyên ngành của Úc do Lorne Transportation – tập đoàn xe vận tải hàng hóa lớn nhất nước – phát hành. Tạp chí được gửi miễn phí theo yêu cầu cho các nhà quản lý cấp trung và cấp cao của những đại lý sở hữu đội xe từ 25 chiếc trở lên dùng để vận chuyển hàng hóa trên toàn quốc.\nĐể đăng ký nhận CVT Direct, hãy gửi địa chỉ bưu chính, e-mail và số điện thoại của công ty bạn đến cvtsubscription@lornetransportation.com.au. Mọi thông tin nhận dạng cá nhân sẽ được bảo mật theo tuyên bố về quyền riêng tư của Lorne, có tại lornetransportation.com.au. Thông tin nhận dạng cá nhân của bạn có thể được sử dụng để gửi đến bạn thêm thông tin về các sản phẩm và dịch vụ của Lorne."
+    }
+   ],
+   "qs": {
+    "156": {
+     "q": "Lãnh đạo trong ngành nào có nhiều khả năng đọc tạp chí CVT Direct nhất?",
+     "opts": [
+      "Sửa chữa ô tô",
+      "Vận tải hàng hóa bằng xe tải",
+      "Kỹ thuật cơ khí",
+      "Xây dựng nhà kho"
+     ]
+    },
+    "157": {
+     "q": "Trang web đề cập đến một chủ đề nào?",
+     "opts": [
+      "Những thay đổi gần đây trong chiến lược phân phối",
+      "Cách sử dụng thông tin của người đăng ký",
+      "Các yêu cầu khi đặt mua sản phẩm",
+      "Lý do nhu cầu đối với một ấn phẩm tăng lên"
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Tờ rơi",
+     "text": "Hãy tin tưởng giao dự án cải tạo nhà tiếp theo của bạn cho Gernack Home!\nTrong 30 năm qua, Gernack Home tự hào cung cấp các giải pháp cải tạo nhà ở theo yêu cầu riêng tại khu vực Nashville. Chúng tôi hợp tác với khách hàng trong mọi loại dự án, dù lớn hay nhỏ. Thế mạnh của chúng tôi là cải tạo nhà bếp và phòng tắm, chuyển đổi tầng hầm và nhà để xe thành phòng giải trí hoặc văn phòng tại nhà, và xây dựng phần nhà cơi nới.\nChúng tôi cam đoan rằng Gernack Home chỉ lắp đặt những sản phẩm có chất lượng cao nhất. Chắc chắn bạn sẽ gia nhập danh sách khách hàng hài lòng của chúng tôi khi được tận mắt thấy thành quả của đội ngũ thợ lắp đặt chuyên nghiệp.\nHãy gọi (615) 555-0118 để đặt lịch hẹn tư vấn miễn phí. Hoặc ghé thăm phòng trưng bày trên trang web www.gernackhome.com của chúng tôi. Khi truy cập, hãy tận dụng tính năng mới nhất của chúng tôi: trợ lý cải tạo nhà ảo. Các trợ lý trực tuyến của chúng tôi có thể giúp bạn dựng một căn phòng ảo để bạn có thể chiêm ngưỡng trước công trình cải tạo trong mơ của mình."
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Dịch vụ nào KHÔNG được nêu là do Gernack Home cung cấp?",
+     "opts": [
+      "Cải tạo nhà bếp",
+      "Tạo văn phòng tại nhà",
+      "Lắp đặt hiên sân (patio)",
+      "Xây dựng phần nhà cơi nới"
+     ]
+    },
+    "159": {
+     "q": "Từ “assure” ở đoạn 2, dòng 1, gần nghĩa nhất với",
+     "opts": [
+      "khuyên",
+      "hứa, cam kết",
+      "an ủi",
+      "hỗ trợ"
+     ]
+    },
+    "160": {
+     "q": "Gernack Home cung cấp dịch vụ mới nào?",
+     "opts": [
+      "Một phòng trưng bày trực tuyến",
+      "Một công cụ mô phỏng trực quan",
+      "Một trang chia sẻ ảnh",
+      "Một ứng dụng di động để đặt lịch hẹn"
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Lauri Woods <lauriwoods@coralmail.com>\nTừ: Bộ phận Chăm sóc khách hàng <customerservice@honeycanyonapparel.com>\nNgày: 4 tháng 10\nTiêu đề: Lời cảm ơn\n\nKính gửi cô Woods,\nCảm ơn cô đã mua hàng gần đây! Chúng tôi hy vọng cô hài lòng với các sản phẩm đã mua. [1] Nhân dịp này, chúng tôi muốn gợi ý một số sản phẩm khác mà có thể cô sẽ thích. [2] Vui lòng truy cập honeycanyonapparel.com/wardrobe và nhập mã RN49X để xem danh sách gợi ý được tuyển chọn riêng cho cô. [3] Trong số các lựa chọn, chúng tôi đã đánh dấu một vài mẫu áo len sẽ rất đẹp khi phối với chiếc chân váy cô đã mua. Ngoài ra, để cảm ơn cô đã là khách hàng của Honey Canyon trong suốt nhiều năm qua, chúng tôi xin tặng cô ưu đãi giảm 20% cho đơn hàng tiếp theo. [4] Cô chỉ cần đặt hàng trong vòng một tháng để được hưởng ưu đãi.\nChúng tôi rất mong được giúp cô làm đầy tủ quần áo bằng những mẫu thời trang mới nhất của chúng tôi!\nTrân trọng,\nBộ phận Chăm sóc khách hàng, Honey Canyon Apparel"
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Một mục đích của thư điện tử là gì?",
+     "opts": [
+      "Để thông báo rằng hàng đã được nhập lại",
+      "Để xử lý một món hàng bị trả lại",
+      "Để giới thiệu một dòng trang phục công sở mới",
+      "Để chia sẻ các gợi ý quần áo dành riêng cho khách hàng"
+     ]
+    },
+    "162": {
+     "q": "Điều gì được nêu về cô Woods?",
+     "opts": [
+      "Cô ấy đang ứng tuyển vào một vị trí tại Honey Canyon Apparel.",
+      "Cô ấy đã từng mua sắm tại Honey Canyon Apparel trước đây.",
+      "Cô ấy thích mặc trang phục thường ngày hơn.",
+      "Cô ấy làm nhà thiết kế thời trang."
+     ]
+    },
+    "163": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? “Ưu đãi này sẽ được tự động áp dụng vào giỏ hàng của cô khi thanh toán.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Xe thể thao đa dụng (SUV) Nibora XC-35\nDù bạn muốn đi đâu, từ bãi biển cho đến vùng rừng núi hoang sơ, Nibora XC-35 đều có thể đưa bạn tới đó! Động cơ mạnh mẽ của XC-35 cho công suất lên đến 275 mã lực, trong khi thân xe được thiết kế lại mang đến cho chiếc SUV này vẻ ngoài bóng bẩy, thể thao. Với khoảng sáng gầm xe lớn và hệ thống ổn định vững chắc giúp giảm xóc, Nibora XC-35 mang lại cảm giác lái êm ái ngay cả trên những địa hình gồ ghề nhất và giúp bạn tự tin chinh phục mọi chuyến phiêu lưu nơi hoang dã.\nNibora XC-35 có phiên bản chạy xăng hoặc hybrid. Khách hàng cũng có thể lựa chọn giữa hộp số sàn và hộp số tự động. Tất cả các xe đều được trang bị tiêu chuẩn hệ dẫn động bốn bánh toàn thời gian và hệ thống định vị có kết nối điện thoại.\nCác tùy chọn dành cho XC-35 gồm cửa sổ trời, hệ thống âm thanh Sonic Boom, hệ thống kiểm soát hành trình, giá nóc và nhiều hơn nữa. Để tiết kiệm khi mua những tùy chọn bạn yêu thích, hãy ghé đại lý Nibora gần nhất để xem họ có những gói ưu đãi nào.\nVà trước khi đến đại lý, hãy truy cập www.nibora.com/build để tùy chỉnh diện mạo chiếc Nibora XC-35 mới của bạn bằng cách chọn màu sơn ngoại thất, kiểu bọc ghế và đề can trang trí.\nHãy mua chiếc Nibora XC-35 mới của bạn ngay hôm nay!"
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Điều gì được ngụ ý về XC-35?",
+     "opts": [
+      "Đây là mẫu xe bán chạy nhất của Nibora.",
+      "Nó thích hợp để đỗ ở những chỗ chật hẹp.",
+      "Nó nhận được nhiều đánh giá tích cực hơn các mẫu SUV khác.",
+      "Nó thích hợp để lái trên nhiều loại địa hình."
+     ]
+    },
+    "165": {
+     "q": "Tính năng nào đi kèm với tất cả các xe SUV XC-35?",
+     "opts": [
+      "Động cơ hybrid",
+      "Hệ dẫn động bốn bánh toàn thời gian",
+      "Cửa sổ trời",
+      "Hệ thống kiểm soát hành trình"
+     ]
+    },
+    "166": {
+     "q": "Quảng cáo đề cập điều gì về các tùy chọn dành cho XC-35?",
+     "opts": [
+      "Chúng có thể được giảm giá nếu mua theo gói.",
+      "Chúng không có sẵn tại một số đại lý.",
+      "Một số tùy chọn sẽ sớm bị ngừng cung cấp.",
+      "Một số tùy chọn chỉ có khi mua theo gói."
+     ]
+    },
+    "167": {
+     "q": "Theo quảng cáo, khách hàng có thể chọn diện mạo cho chiếc XC-35 của mình bằng cách nào?",
+     "opts": [
+      "Bằng cách gọi điện thoại",
+      "Bằng cách truy cập một trang web",
+      "Bằng cách gửi e-mail",
+      "Bằng cách xem các tạp chí ô tô"
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Koloa Music Education Collective\nKhông bao giờ là quá muộn để học chơi một nhạc cụ. Là đơn vị hàng đầu về dạy nhạc cho trẻ em trong hơn 15 năm qua, Koloa Music Education Collective vui mừng giới thiệu chương trình dạy nhạc kèm riêng dành cho người lớn. [1] Bắt đầu từ ngày 28 tháng 8, chúng tôi sẽ mở các lớp dạy guitar và violin cho người mới bắt đầu.\nTất cả giáo viên của chúng tôi đều có ít nhất bằng cử nhân âm nhạc và có kinh nghiệm biểu diễn trong các dàn nhạc hoặc ban nhạc. Giáo viên của chúng tôi cũng có thành tích giảng dạy âm nhạc thành công. Việc giảng dạy có nhiều hình thức. Chúng tôi có thể sắp xếp dạy trực tiếp tại văn phòng của chúng tôi hoặc tại nhà bạn. [2]\nHọc viên phải tự chuẩn bị nhạc cụ. [3] Để tìm hiểu thêm và xem danh sách các cửa hàng nhạc cụ được đề xuất, vui lòng truy cập trang web của chúng tôi tại www.koloamusiceducationcollective.com.\nNếu bạn muốn đặt lịch sử dụng dịch vụ của chúng tôi, vui lòng điền vào biểu mẫu thông tin trực tuyến trên trang web. Bạn có thể yêu cầu giáo viên mà mình chọn, hoặc chúng tôi có thể ghép bạn với một giáo viên phù hợp. [4] Giáo viên sẽ liên hệ với bạn trong vòng 48 giờ. Chúng tôi rất hào hứng được giúp bạn trở thành người chơi nhạc mà bạn hằng mong muốn!"
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Đối tượng mà quảng cáo hướng đến nhiều khả năng là ai?",
+     "opts": [
+      "Điều phối viên các chương trình âm nhạc ngoại khóa",
+      "Nhạc công chuyên nghiệp",
+      "Những người chưa có kinh nghiệm về âm nhạc",
+      "Chủ cửa hàng âm nhạc"
+     ]
+    },
+    "169": {
+     "q": "Điều gì được nêu về Koloa Music Education Collective?",
+     "opts": [
+      "Nơi này có các lớp học nhóm cho người lớn.",
+      "Nơi này tuyển dụng các nhạc công có bằng đại học.",
+      "Nơi này vận hành một phòng thu âm.",
+      "Nơi này tặng kèm một nhạc cụ miễn phí."
+     ]
+    },
+    "170": {
+     "q": "Ai từ Koloa Music Education Collective sẽ là người đầu tiên liên hệ với khách hàng quan tâm?",
+     "opts": [
+      "Một quản lý",
+      "Một nhân viên bán hàng",
+      "Một nhân viên hành chính văn phòng",
+      "Một giáo viên"
+     ]
+    },
+    "171": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? “Ngoài ra, chúng tôi có thể dạy trực tuyến để phù hợp với lịch trình của bạn.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Trò chuyện trực tuyến",
+     "text": "Lynette Walter (4:45 chiều): Ngày mai ba chúng ta có thể ăn trưa cùng nhau trước cuộc họp kinh doanh được không?\nTripp Hines (4:46 chiều): Được chứ, Lynette. Chị có muốn bàn về chuyện gì cụ thể không?\nLynette Walter (4:47 chiều): Tôi chỉ muốn chắc chắn rằng chúng ta đều thống nhất về chiến dịch tiếp thị mới.\nTripp Hines (4:48 chiều): Chiến dịch cho dòng giày mùa hè phải không?\nLynette Walter (4:49 chiều): Đúng vậy. Tôi cần nắm lại những gì mình đã bỏ lỡ trong thời gian đi Boston, cả phần nội dung lẫn phần đồ họa đang được phát triển.\nApril Au (4:50 chiều): Xin lỗi, cuộc họp kinh doanh diễn ra khi nào và ở đâu vậy? Tôi đã xem lịch nhưng không thấy cuộc họp đó.\nTripp Hines (4:51 chiều): Cuộc họp bắt đầu lúc 3:00 tại phòng họp hội đồng. Chị không cần tham dự đâu. Cuộc họp chỉ dành cho những người phụ trách phần đồ họa thôi.\nApril Au (4:52 chiều): Thật nhẹ cả người! Và vâng, tôi có thể đi ăn trưa với chị, Lynette, và cập nhật về phần câu chữ đang được cân nhắc.\nLynette Walter (4:53 chiều): Tuyệt quá. Hẹn gặp hai người lúc 1:30 ngày mai ở sảnh. Khi đó chúng ta sẽ quyết định ăn ở đâu."
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Tại sao cô Walter muốn ăn trưa với ông Hines và cô Au?",
+     "opts": [
+      "Để chia sẻ trải nghiệm về một chuyến đi gần đây",
+      "Để tranh luận về giá cho một dòng giày dép",
+      "Để thảo luận về chiến dịch tiếp thị cho một sản phẩm",
+      "Để lên kế hoạch cho một chuyến nghỉ dưỡng mùa hè của nhóm kinh doanh"
+     ]
+    },
+    "173": {
+     "q": "Ai được dự kiến sẽ tham dự cuộc họp lúc 3:00 chiều?",
+     "opts": [
+      "Các nhà thiết kế đồ họa",
+      "Các biên tập viên nội dung",
+      "Chỉ các quản lý kinh doanh",
+      "Chỉ nhân viên văn phòng Boston"
+     ]
+    },
+    "174": {
+     "q": "Lúc 4:52 chiều, nhiều khả năng cô Au có ý gì khi viết “What a relief” (Thật nhẹ cả người)?",
+     "opts": [
+      "Cô ấy vui vì cô Walter đồng ý với mình.",
+      "Cô ấy biết ơn vì được mời tham dự một sự kiện.",
+      "Cô ấy vui vì lịch của mình không bị sai.",
+      "Cô ấy vui khi được gặp bạn bè."
+     ]
+    },
+    "175": {
+     "q": "Ngày mai cô Au, ông Hines và cô Walter sẽ gặp nhau ở đâu?",
+     "opts": [
+      "Tại phòng họp hội đồng",
+      "Tại sảnh",
+      "Tại văn phòng của cô Walter",
+      "Tại phòng nghỉ"
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Hóa đơn",
+     "text": "Greatford Curtains\n137 Chapel Way, Birmingham B8 3HU\n0121 496 0608\nCảm ơn quý khách đã đặt hàng và ủng hộ doanh nghiệp nhỏ của gia đình chúng tôi. Để bày tỏ lòng biết ơn, chúng tôi xin tặng quý khách ưu đãi giảm 10% cho đơn hàng tiếp theo trị giá từ £200 trở lên. Hãy sử dụng mã giảm giá NEWCURTAINS.\nThông tin khách hàng\nNicolla Grant\n17 Durst Place\nWhitstable CT5 1AH\nNgày: 23 tháng 7\nSố đơn hàng: 19842\nMẫu vải | Số lượng | Giá\nCambridge | x1 | £8.00\nManchester | x1 | £8.00\nOxford | x1 | £8.00\nWindsor | x1 | £8.00\nPhí vận chuyển | | £4.25\nTạm tính | | £36.25\nThuế VAT | | £7.25\nTổng cộng | | £43.50"
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Greatford Curtains <customerservice@greatfordcurtains.co.uk>\nTừ: Nicolla Grant <ngrant@sapphiremail.co.uk>\nNgày: 27 tháng 7\nTiêu đề: Đơn hàng số 19842\n\nChào buổi chiều,\nHôm nay tôi đã nhận được các mẫu vải, và chúng thật đẹp! Tôi muốn nhận báo giá cho bộ rèm may theo yêu cầu dành cho phòng ăn của tôi, sử dụng vải Manchester. Tôi cần bốn tấm rèm, mỗi tấm kích thước 117 cm x 228 cm, may theo kiểu xếp ly hộp của cửa hàng. Vui lòng cho tôi biết chi phí là bao nhiêu và khi nào tôi có thể nhận được rèm. Xin nhắc lại là tôi có mã giảm giá 10%.\nTôi cũng muốn mua rèm cho phòng khách, nhưng các tông màu xanh dương trong tất cả những mẫu tôi nhận được không hợp với không gian đó. Cửa hàng có thể gửi cho tôi mẫu vải Edinburgh và Norwich được không? Tôi được biết chúng có các tông màu xanh lá. Cửa hàng cứ trừ tiền vào thẻ tín dụng mà tôi đã lưu trong hồ sơ trực tuyến khi đặt đơn hàng trước vào ngày 23 tháng 7.\nXin cảm ơn,\nNicolla Grant"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Điều gì được nêu về Greatford Curtains?",
+     "opts": [
+      "Đây là một doanh nghiệp do gia đình sở hữu.",
+      "Cửa hàng đang có đợt bán hàng thanh lý.",
+      "Cửa hàng nằm tại 17 Durst Place.",
+      "Cửa hàng miễn phí vận chuyển."
+     ]
+    },
+    "177": {
+     "q": "Cô Grant yêu cầu điều gì?",
+     "opts": [
+      "Hoàn lại khoản tiền đã trả thừa",
+      "Đổi một món hàng bị quá nhỏ",
+      "Báo giá cho một sản phẩm làm theo yêu cầu",
+      "Giao hàng nhanh cho một đơn hàng"
+     ]
+    },
+    "178": {
+     "q": "Điều gì nhiều khả năng đúng về mẫu vải Cambridge được liệt kê trong hóa đơn?",
+     "opts": [
+      "Nó có màu xanh dương.",
+      "Nó có giá 43.50.",
+      "Nó sẽ được dùng cho một đơn hàng làm theo yêu cầu.",
+      "Nó sẽ được dùng trong phòng ăn của cô Grant."
+     ]
+    },
+    "179": {
+     "q": "Điều gì được ngụ ý về đơn hàng số 19842?",
+     "opts": [
+      "Đơn hàng đến muộn hơn dự kiến.",
+      "Đơn hàng bị thiếu một vài món.",
+      "Đơn hàng có kèm một mẫu vải Norwich.",
+      "Đơn hàng được đặt trực tuyến."
+     ]
+    },
+    "180": {
+     "q": "Trong thư điện tử, từ “last” ở đoạn 2, dòng 4, gần nghĩa nhất với",
+     "opts": [
+      "cuối cùng",
+      "trước đó, lần trước",
+      "còn lại",
+      "riêng biệt"
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Mời bạn tham dự Tiệc tối và Gây quỹ thường niên\nlần thứ mười bốn của Portland Friends of the Wild\nThứ Bảy, ngày 13 tháng 8, từ 5 giờ đến 9 giờ tối\nTại Golden Owl Hall, 926 Hope Street, Portland, OR 97035\nChúng tôi đã lên kế hoạch cho một buổi tối tuyệt vời với ẩm thực và giải trí nhằm ủng hộ Portland Friends of the Wild, một tổ chức môi trường phi lợi nhuận hoạt động để bảo tồn các công viên và không gian xanh của thành phố chúng ta kể từ năm 1981.\nBuổi tối sẽ gồm bữa tối chay ba món do Green Earth Provisions chuẩn bị và phiên đấu giá các tác phẩm của nghệ sĩ địa phương, sau đó là phần khiêu vũ theo những giai điệu của DJ Shay Silverman.\nVé tham dự sự kiện có giá 100 đô la mỗi người và được bán đến hết ngày 10 tháng 8 tại www.portlandfriendsofthewild.org/fund-raiser. Nếu bạn có thắc mắc về sự kiện hoặc muốn quyên tặng vật phẩm cho phiên đấu giá, vui lòng liên hệ Minna Nguyen theo địa chỉ mnguyen@portlandfriendsofthewild.org."
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Daniella Atkins <datkins@silkmail.com>\nTừ: Minna Nguyen <mnguyen@portlandfriendsofthewild.org>\nNgày: 17 tháng 6\nTiêu đề: Sự kiện của Portland Friends of the Wild\n\nKính gửi bà Atkins,\nTôi hy vọng bà vẫn khỏe. Tôi là Minna Nguyen, trưởng bộ phận gây quỹ mới của Portland Friends of the Wild. Tôi được biết bà đã làm việc với Stefano Cleary, người giữ vị trí trưởng bộ phận gây quỹ khi bà quyên tặng một trong những tác phẩm điêu khắc tuyệt đẹp của mình vào năm ngoái. Stefano luôn hết lời khen ngợi bà!\nNhân tiện đây, liệu bà có sẵn lòng quyên tặng thêm một tác phẩm điêu khắc cho buổi gây quỹ năm nay, sẽ diễn ra vào tháng 8 tới không? Chúng tôi sẽ rất vui mừng nếu lại được giới thiệu tác phẩm của bà. Và để bày tỏ lòng biết ơn, chúng tôi xin gửi tặng bà hai vé tham dự sự kiện miễn phí. Năm nay chúng tôi hợp tác với một công ty cung cấp dịch vụ ăn uống mới, và đồ ăn hẳn sẽ rất ngon.\nVui lòng cho tôi biết ý kiến của bà trước ngày 15 tháng 7. Bà có thể liên hệ với tôi qua số (503) 555-0145.\nTrân trọng,\nMinna Nguyen"
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Điều gì được nêu về Portland Friends of the Wild?",
+     "opts": [
+      "Tổ chức có văn phòng trên đường Hope Street.",
+      "Tổ chức do ông Silverman thành lập.",
+      "Tổ chức tổ chức sự kiện gây quỹ hai năm một lần.",
+      "Tổ chức tập trung vào việc bảo vệ môi trường."
+     ]
+    },
+    "182": {
+     "q": "Sự kiện của Portland Friends of the Wild sẽ được tổ chức ở đâu?",
+     "opts": [
+      "Trong một công viên",
+      "Trong một hội trường tiệc",
+      "Trong xưởng vẽ của một nghệ sĩ",
+      "Tại nhà của cô Nguyen"
+     ]
+    },
+    "183": {
+     "q": "Một mục đích của thư điện tử là gì?",
+     "opts": [
+      "Để yêu cầu thanh toán",
+      "Để xác nhận một giao dịch mua",
+      "Để đề nghị một sự đóng góp",
+      "Để xác nhận đã nhận được vé"
+     ]
+    },
+    "184": {
+     "q": "Có thể kết luận điều gì về Green Earth Provisions?",
+     "opts": [
+      "Công ty đã hoạt động kinh doanh từ năm 1981.",
+      "Công ty sẽ chuẩn bị một món gà cho buổi gây quỹ.",
+      "Công ty có một số địa điểm ở trung tâm Portland.",
+      "Đây là lần đầu tiên công ty cung cấp đồ ăn cho buổi gây quỹ."
+     ]
+    },
+    "185": {
+     "q": "Điều gì đúng về ông Cleary?",
+     "opts": [
+      "Trước đây ông ấy từng giữ vị trí mà cô Nguyen hiện đang đảm nhiệm.",
+      "Ông ấy đã được mời nhận vé miễn phí tham dự buổi gây quỹ.",
+      "Ông ấy sở hữu một trong những tác phẩm điêu khắc của bà Atkins.",
+      "Ông ấy là một nhà điêu khắc tài năng."
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.deltacityartmuseum.org/exhibits\nCác triển lãm hiện tại của Bảo tàng Nghệ thuật Delta City\nTrường phái Ấn tượng, từ ngày 1 tháng 5 đến ngày 30 tháng 6, Phòng trưng bày chính (Main Gallery)\nTriển lãm trưng bày các bức tranh thuộc trào lưu nghệ thuật nổi tiếng thế kỷ 19 này, bao gồm tác phẩm của cả những họa sĩ nổi tiếng lẫn những họa sĩ ít được biết đến hơn.\nGốm của người Mỹ bản địa, từ ngày 15 tháng 5 đến ngày 16 tháng 7, Phòng trưng bày Tưởng niệm Shawe (Shawe Memorial Gallery)\nKhách tham quan triển lãm này sẽ tìm hiểu về nhiều kỹ thuật làm gốm đa dạng do các dân tộc bản địa trên khắp Bắc Mỹ phát triển và sử dụng.\nHy Lạp cổ điển và hơn thế nữa, từ ngày 22 tháng 5 đến ngày 21 tháng 8, Phòng trưng bày Techtmann (Techtmann Gallery)\nTriển lãm này giới thiệu các bức tượng người từ thời Hy Lạp cổ điển, cùng với những tác phẩm hiện đại chịu ảnh hưởng của phong cách cổ điển.\nCác nghệ sĩ của Delta City, Triển lãm thường trực, Sảnh Zhang (Zhang Atrium)\nTriển lãm được yêu thích này giới thiệu các tác phẩm đương đại của nghệ sĩ địa phương với nhiều chất liệu khác nhau, bao gồm tranh sơn dầu và màu nước, ảnh chụp, nghệ thuật sợi và các tác phẩm đa chất liệu. Mặc dù triển lãm diễn ra thường xuyên, từng tác phẩm được trưng bày luân phiên và chỉ được trưng bày trong một thời gian giới hạn."
+    },
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Bảo tàng Nghệ thuật Delta City <info@deltacityartmuseum.org>\nTừ: Lorelei Desnoyers <lorelei.desnoyers@klarsenuniversity.edu>\nNgày: 2 tháng 5\nTiêu đề: Yêu cầu thông tin\n\nChào buổi sáng,\nTôi là giảng viên mỹ thuật mới tại Đại học Klarsen. Một đồng nghiệp cho tôi biết Bảo tàng Nghệ thuật Delta City có tổ chức các chuyến tham quan dành cho sinh viên mỹ thuật địa phương. Tôi muốn đưa lớp Art 103 của mình đến xem và ký họa một số tác phẩm đang được trưng bày tại bảo tàng. Vì môn Art 103 tập trung vào việc nghiên cứu và vẽ hình thể con người, nên các bức tượng sẽ là đối tượng chúng tôi chú ý nhiều nhất. Tuy nhiên, tôi hy vọng chúng tôi có thể tham quan nhanh toàn bộ bảo tàng trước khi bắt đầu làm bài. Vui lòng cho tôi biết liệu có thể sắp xếp được không.\nXin cảm ơn trước sự hỗ trợ của quý bảo tàng!\nLorelei Desnoyers\nKhoa Mỹ thuật & Thiết kế\nĐại học Klarsen\n504-555-0177"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Lorelei Desnoyers <lorelei.desnoyers@klarsenuniversity.edu>\nTừ: Jocelyn Grady <jgrady@deltacityartmuseum.org>\nNgày: 3 tháng 5\nTiêu đề: RE: Yêu cầu thông tin\n\nKính gửi cô Desnoyers,\nCảm ơn cô đã gửi thư. Đồng nghiệp của cô nói đúng: bảo tàng quả thật có cung cấp dịch vụ đó. Chúng tôi có thể sẽ xếp lịch cho lớp của cô vào một ngày thứ Ba, vì đó thường là ngày vắng khách nhất. Tôi đã chuyển thư của cô đến văn phòng chương trình công chúng của chúng tôi. Một nhân viên sẽ gọi điện cho cô để cung cấp thêm chi tiết.\nXin lưu ý rằng việc sử dụng các loại sơn màu, kể cả màu nước, đều bị cấm trong tất cả các phòng trưng bày của bảo tàng. Được phép dùng bút chì và than vẽ, tuy nhiên khách tham quan cần cẩn thận để không làm lem vết bẩn lên các bề mặt trong bảo tàng. Chúng tôi cũng cho phép chụp ảnh và quay video, miễn là khách tôn trọng những người tham quan khác.\nChúng tôi rất cảm kích sự quan tâm của cô dành cho Bảo tàng Nghệ thuật Delta City và mong được đón tiếp lớp học của cô.\nJocelyn Grady\nBộ phận Thông tin và Kết nối cộng đồng\nBảo tàng Nghệ thuật Delta City"
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Trang web cho biết điều gì về triển lãm Các nghệ sĩ của Delta City (Artists of Delta City)?",
+     "opts": [
+      "Triển lãm có các tác phẩm gốm của nghệ nhân người Mỹ bản địa.",
+      "Triển lãm sẽ đóng cửa từ tháng 5 đến tháng 8.",
+      "Các tác phẩm nghệ thuật được trưng bày thường xuyên được thay đổi.",
+      "Những bức tranh được trưng bày đều được sáng tác vào thế kỷ 19."
+     ]
+    },
+    "187": {
+     "q": "Lớp học của cô Desnoyers nhiều khả năng sẽ ký họa ở đâu?",
+     "opts": [
+      "Tại Phòng trưng bày chính (Main Gallery)",
+      "Tại Phòng trưng bày Tưởng niệm Shawe",
+      "Tại Phòng trưng bày Techtmann",
+      "Tại Sảnh Zhang"
+     ]
+    },
+    "188": {
+     "q": "Theo cô Grady, đồng nghiệp của cô Desnoyers đã nói đúng điều gì?",
+     "opts": [
+      "Rằng bảo tàng có tổ chức tham quan cho các lớp học",
+      "Rằng bảo tàng có dạy vẽ",
+      "Rằng bảo tàng có giảm giá cho đoàn",
+      "Rằng bảo tàng cho phép tổ chức sự kiện riêng"
+     ]
+    },
+    "189": {
+     "q": "Sau khi nhận thư điện tử thứ hai, nhiều khả năng cô Desnoyers sẽ làm gì?",
+     "opts": [
+      "Cô ấy sẽ chuyển tiếp thư điện tử.",
+      "Cô ấy sẽ đến một văn phòng của bảo tàng.",
+      "Cô ấy sẽ tham khảo một trang web.",
+      "Cô ấy sẽ chờ một cuộc điện thoại."
+     ]
+    },
+    "190": {
+     "q": "Theo cô Grady, hoạt động nào bị cấm trong các phòng trưng bày của bảo tàng?",
+     "opts": [
+      "Chụp ảnh",
+      "Quay video",
+      "Vẽ bằng than",
+      "Vẽ bằng màu nước"
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "BOSTON (ngày 3 tháng 1) – Theo một cuộc khảo sát gần đây của Hội đồng Kem đánh răng Quốc gia (National Dentifrice Council), thị trường bao bì kem đánh răng tại Hoa Kỳ dự kiến sẽ tăng trưởng hơn 3% trong thập kỷ tới.\nTuýp kem đánh răng dạng bóp vẫn tiếp tục dẫn đầu thị trường nói chung, nhưng vì được cấu tạo từ nhiều lớp nên chúng gần như không thể tái chế. Loại bao bì này đang bắt đầu mất một phần nhỏ thị phần vào tay các dạng bao bì có thể tái chế, bao gồm hũ, chai và bình bơm có thể nạp lại."
+    },
+    {
+     "title": "Thư",
+     "text": "Green Globe\n550 Industrial Parkway\nSilver Hills, KY 40502\nNgày 7 tháng 3\n\nRohit Patel\nGiám đốc Vận hành\nMacker Drugstores\n536 Herald Street, Suite 202\nColumbus, OH 43004\n\nKính gửi ông Patel,\nCảm ơn ông đã cho phép tôi được trao đổi với ông và đội ngũ của ông về Kem đánh răng hoàn toàn tự nhiên Green Globe.\nNhư tôi đã trình bày trong buổi gặp, tôi thành lập Green Globe cách đây mười năm nhằm mang đến một giải pháp thay thế cho loại bao bì không thể tái chế mà gần như mọi nhãn hiệu kem đánh răng khác đang sử dụng. Kem đánh răng của chúng tôi được đóng trong hũ thủy tinh 100 mi-li-lít. Sản phẩm hiện đang được bán tại các cửa hàng trên khắp Hoa Kỳ và Canada. Tôi hy vọng người mua sắm sẽ sớm có thể mua sản phẩm tại tất cả các cửa hàng trong chuỗi Macker Drugstores.\nTôi hiểu rằng ban đầu ông muốn mua hai thùng để thử nghiệm doanh số tại một cửa hàng. Tôi xin nhấn mạnh rằng ngay khi ông sẵn sàng, chúng tôi có thể lập tức gửi hàng đến tất cả các cửa hàng Macker Drugstores – và tất nhiên, chúng tôi sẽ dành cho ông mức chiết khấu đáng kể cho mọi đơn hàng trên mười thùng.\nMột lần nữa, cảm ơn ông đã dành thời gian gặp tôi. Tôi rất mong được hợp tác với ông.\nTrân trọng,\nVerna Brown"
+    },
+    {
+     "title": "Hóa đơn",
+     "text": "HÓA ĐƠN\nGreen Globe - 550 Industrial Parkway - Silver Hills, KY 40502\nĐơn hàng 673348\nNgày 15 tháng 3\nGiao đến:\nTrung tâm phân phối Macker Drugstores\n4000 Highway 36\nLogan, OH 43138\nMặt hàng | Số lượng | Đơn giá | Thành tiền\nKem đánh răng hoàn toàn tự nhiên Green Globe | 2 thùng | $145.00 | $290.00\nPhí vận chuyển | | | $26.00\nTạm tính | | | $316.00\nThuế | | | $19.00\nChiết khấu | | | $0.00\nTỔNG CỘNG | | | $335.00"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Bài báo nói gì về tuýp kem đánh răng dạng bóp?",
+     "opts": [
+      "Chúng khó tái chế.",
+      "Chúng không được ưa chuộng lắm.",
+      "Chúng được phát minh tại Hoa Kỳ.",
+      "Chúng không được đưa vào một cuộc khảo sát."
+     ]
+    },
+    "192": {
+     "q": "Nhiều khả năng cô Brown gửi thư này vì sao?",
+     "opts": [
+      "Để đề nghị một cuộc gặp",
+      "Để giới thiệu một ứng viên",
+      "Để tiếp nối sau một buổi giới thiệu bán hàng",
+      "Để đặt mua một sản phẩm"
+     ]
+    },
+    "193": {
+     "q": "Điều gì được nêu về các sản phẩm được bán trong loại bao bì mà Green Globe sử dụng?",
+     "opts": [
+      "Chúng được Hội đồng Kem đánh răng Quốc gia khuyên dùng.",
+      "Chúng chỉ có thể được mua tại Macker Drugstores.",
+      "Chi phí sản xuất của chúng cao hơn mức trung bình.",
+      "Thị phần của chúng đang tăng lên."
+     ]
+    },
+    "194": {
+     "q": "Cô Brown cho biết điều gì về kem đánh răng Green Globe?",
+     "opts": [
+      "Ban đầu sản phẩm được đóng trong tuýp.",
+      "Sản phẩm do một nha sĩ tạo ra.",
+      "Sản phẩm được bán ở hai quốc gia.",
+      "Sản phẩm có nhiều hương vị."
+     ]
+    },
+    "195": {
+     "q": "Điều gì nhiều khả năng đúng về đơn hàng do Macker Drugstores đặt?",
+     "opts": [
+      "Đơn hàng giống vậy sẽ được giao hằng tháng.",
+      "Hàng hóa sẽ được dùng để thử nghiệm thị trường.",
+      "Giá đã được chiết khấu đáng kể.",
+      "Phí vận chuyển đã được Green Globe hoàn lại."
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Sleepy Time Hotel <information@sleepytimehotel.com>\nTừ: Jongwoo Cho <jongwoo.cho@onyxmail.com>\nNgày: 15 tháng 8\nTiêu đề: Kỳ lưu trú của tôi tại khách sạn\n\nXin chào!\nTôi đã đặt phòng trực tuyến để ở hai đêm tại khách sạn của quý vị, bắt đầu từ thứ Sáu tới, ngày 19 tháng 8, nhưng tôi không biết làm cách nào để đến khách sạn sau khi tới Charlesville. Tôi đã tải ứng dụng City Link Line theo gợi ý trên trang web của quý vị, nhưng thấy rất khó sử dụng. Ứng dụng không hiện ra lựa chọn nào cho ga tàu điện nhẹ Dalton – ga mà quý vị nêu rõ là nơi khách lưu trú nên xuống tàu. Quý vị có thể chỉ rõ cách tốt nhất để đến khách sạn được không? Nhìn những bức ảnh trên trang web, khách sạn có vẻ là một nơi lưu trú tuyệt đẹp. Tôi rất mong được nghỉ vài đêm ngay sát bãi biển.\nXin cảm ơn,\nJongwoo Cho"
+    },
+    {
+     "title": "Lịch trình",
+     "text": "City Link Line\nLịch chạy từ thứ Hai đến thứ Sáu - Johnstown đi Charlesville\nKhởi hành từ Johnstown | Đến Charlesville\n7:00 sáng | 8:36 sáng\n10:05 sáng | 11:41 sáng\n1:00 chiều | 2:36 chiều\n4:05 chiều | 5:41 chiều\n7:00 tối | 8:36 tối"
+    },
+    {
+     "title": "Bài đánh giá",
+     "text": "https://www.sleepytimehotel.com/reviews\nKỳ lưu trú của tôi tại Sleepy Time Hotel thật tuyệt vời. Lúc đầu, tôi lo rằng mình không thể dễ dàng đến khách sạn từ Johnstown, nơi tôi vừa kết thúc một hội nghị chuyên môn ba ngày đầy hứng khởi. Trang web của khách sạn không nói thật rõ ràng về các phương án đi lại. Vì không quen thuộc với vùng này của đất nước, tôi đã gửi e-mail cho khách sạn và được phản hồi ngay lập tức. Cuối cùng, việc đến Charlesville hóa ra rất dễ dàng. Đầu tiên, tôi đi chuyến tàu 4:05 chiều rời Johnstown. Khi đến Ga Trung tâm Charlesville, tôi đi thang máy xuống tầng hầm, nơi có các sân ga tàu điện nhẹ. Sau đó tôi lên một chuyến tàu điện nhẹ và đi đến ga nằm ngay bên kia đường đối diện khách sạn. Có vẻ như hệ thống tàu điện nhẹ của Charlesville còn khá mới. Xin lưu ý là gần khách sạn không có nhà hàng nào, nhưng có một cửa hàng tạp hóa nhỏ ngay góc phố. Vì vậy tôi đã có thể mua chút đồ ăn và đi picnic trên bãi biển. Nhìn chung, khách sạn nhỏ với những căn phòng xinh xắn, sáng sủa này là nơi trốn khỏi nhịp sống thành thị hoàn hảo. Tôi cảm thấy vô cùng thư thái khi cuối cùng trở về văn phòng và bắt tay lại vào công việc.\nJongwoo Cho, đăng ngày 26 tháng 8"
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Mục đích của thư điện tử là gì?",
+     "opts": [
+      "Để hủy đặt phòng khách sạn",
+      "Để được chỉ đường rõ ràng đến một khách sạn",
+      "Để yêu cầu hướng dẫn tải một ứng dụng",
+      "Để tìm hiểu thêm về tài khoản mạng xã hội của một khách sạn"
+     ]
+    },
+    "197": {
+     "q": "Thư điện tử ngụ ý điều gì về Sleepy Time Hotel?",
+     "opts": [
+      "Khách sạn nằm gần biển (một vùng nước).",
+      "Khách sạn từng có một nhà hàng.",
+      "Khách sạn thuộc một chuỗi khách sạn lớn.",
+      "Khách sạn chủ yếu phục vụ khách đi công tác."
+     ]
+    },
+    "198": {
+     "q": "Điều gì nhiều khả năng đúng về ga tàu điện nhẹ Dalton?",
+     "opts": [
+      "Ga có bãi đỗ xe rộng.",
+      "Ga được nối với một trung tâm hội nghị.",
+      "Ga nằm bên kia đường, đối diện Sleepy Time Hotel.",
+      "Ga đang được cải tạo."
+     ]
+    },
+    "199": {
+     "q": "Nhiều khả năng chuyến tàu của ông Cho đến Charlesville lúc mấy giờ?",
+     "opts": [
+      "Lúc 11:41 sáng",
+      "Lúc 2:36 chiều",
+      "Lúc 5:41 chiều",
+      "Lúc 8:36 tối"
+     ]
+    },
+    "200": {
+     "q": "Ông Cho đề cập điều gì trong bài đánh giá?",
+     "opts": [
+      "Ông ấy đã ăn tại một nhà hàng ở Charlesville.",
+      "Ông ấy thường xuyên đi Johnstown.",
+      "Ông ấy đã ghé một cửa hàng tạp hóa vào ngày 26 tháng 8.",
+      "Ông ấy vừa hoàn thành một chuyến công tác."
+     ]
+    }
+   }
+  }
+ }
+}

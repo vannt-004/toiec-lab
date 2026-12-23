@@ -1,0 +1,1094 @@
+{
+ "p5": {
+  "101": {
+   "q": "Bà Chiu gần đây đã thông báo rằng bà ấy dự định nghỉ hưu vào tháng 9.",
+   "opts": [
+    "cô ấy (tân ngữ) / của cô ấy (tính từ sở hữu)",
+    "của cô ấy (đại từ sở hữu)",
+    "chính cô ấy (đại từ phản thân)",
+    "cô ấy (đại từ chủ ngữ)"
+   ]
+  },
+  "102": {
+   "q": "Ông Kashnitz sẽ phỏng vấn các ứng viên trước kỳ nghỉ lễ.",
+   "opts": [
+    "ở trên (giới từ)",
+    "trước (giới từ)",
+    "giữa, trong số (giới từ)",
+    "dọc theo (giới từ)"
+   ]
+  },
+  "103": {
+   "q": "Nhân viên môi giới bất động sản có thể cung cấp cho người mua bản phân tích về khu dân cư khi được yêu cầu.",
+   "opts": [
+    "cung cấp (V-ing)",
+    "cung cấp (V nguyên mẫu)",
+    "đã cung cấp (quá khứ / V3)",
+    "cung cấp (v, ngôi 3 số ít)"
+   ]
+  },
+  "104": {
+   "q": "Ủy ban phát triển của thành phố đang tìm một địa điểm để làm một khu vườn cộng đồng.",
+   "opts": [
+    "bông hoa (n)",
+    "chủ đề (n)",
+    "địa điểm, vị trí (n)",
+    "buổi trình diễn (n)"
+   ]
+  },
+  "105": {
+   "q": "Chúng tôi hy vọng đội ngũ chăm sóc khách hàng của chúng tôi đã trả lời các câu hỏi của quý khách một cách thỏa đáng.",
+   "opts": [
+    "làm hài lòng (v)",
+    "thỏa đáng, đạt yêu cầu (adj)",
+    "sự hài lòng (n)",
+    "một cách thỏa đáng (adv)"
+   ]
+  },
+  "106": {
+   "q": "Ông Hanley bày tỏ sự quan tâm đến vị trí trước đây do bà Akello đảm nhiệm.",
+   "opts": [
+    "trước đây (adv)",
+    "một cách chậm rãi (adv)",
+    "một cách rộng rãi (adv)",
+    "một cách lỏng lẻo (adv)"
+   ]
+  },
+  "107": {
+   "q": "Khi bà Jeong nhận được hợp đồng, bà ấy sẽ ký và gửi lại cho Allory Pharmaceuticals.",
+   "opts": [
+    "để nhận (to V)",
+    "nhận (v, ngôi 3 số ít)",
+    "đã được nhận (bị động, quá khứ)",
+    "nhận (V-ing)"
+   ]
+  },
+  "108": {
+   "q": "Mười thành viên hội đồng quản trị dự định tham dự, như vậy là vừa đủ để thông qua đề xuất.",
+   "opts": [
+    "đủ (adv / adj)",
+    "một vài",
+    "hầu hết; nhiều nhất",
+    "những cái / người đó"
+   ]
+  },
+  "109": {
+   "q": "Ông Aziz thường ở một mình trong cửa hàng khi người cộng sự của ông ra ngoài giao hàng.",
+   "opts": [
+    "giao (v)",
+    "việc giao hàng (n)",
+    "đã giao (quá khứ / V3)",
+    "đang giao (V-ing)"
+   ]
+  },
+  "110": {
+   "q": "Cuộc chạy Pacific Coast Sunset Run đã được dời sang ngày 31 tháng 8 do thời tiết xấu.",
+   "opts": [
+    "bị hủy",
+    "được kết hợp",
+    "được dời lịch",
+    "được quản lý, điều hành"
+   ]
+  },
+  "111": {
+   "q": "Thực phẩm bổ sung hỗ trợ mọc tóc và móng Graber có cả dạng viên và dạng lỏng.",
+   "opts": [
+    "những cái này",
+    "cả hai (both … and …)",
+    "gần như (adv)",
+    "có khả năng (adj / adv)"
+   ]
+  },
+  "112": {
+   "q": "Các áp phích phải được hoàn thành sớm để có thể treo lên trước buổi dạ tiệc.",
+   "opts": [
+    "để, để mà (liên từ)",
+    "mặc dù (giới từ)",
+    "bất cứ khi nào (liên từ)",
+    "như thể (liên từ)"
+   ]
+  },
+  "113": {
+   "q": "Ông Olivero đã khen ngợi bộ phim trong bài đánh giá của mình, mặc dù cá nhân ông không thích phong cách thẩm mỹ của nó.",
+   "opts": [
+    "thuộc về cá nhân (adj)",
+    "về mặt cá nhân (adv)",
+    "mục rao vặt cá nhân (n, số nhiều)",
+    "người (n)"
+   ]
+  },
+  "114": {
+   "q": "Sau nhiều tuần mưa kỷ lục, cuối tuần này bầu trời sẽ hoàn toàn trong xanh.",
+   "opts": [
+    "sau (giới từ)",
+    "ngoài ra, bên cạnh (giới từ)",
+    "đối diện (giới từ)",
+    "bên cạnh, cùng với (giới từ)"
+   ]
+  },
+  "115": {
+   "q": "Bàn ăn Serenica đi kèm chân chỉnh cân bằng để đảm bảo độ vững chắc trên các bề mặt không bằng phẳng.",
+   "opts": [
+    "đảm bảo (V nguyên mẫu)",
+    "đảm bảo (v, ngôi 3 số ít)",
+    "để đảm bảo (to V)",
+    "để được đảm bảo (to V bị động)"
+   ]
+  },
+  "116": {
+   "q": "Ứng viên cho bất kỳ vị trí đang tuyển nào tại Allcrest Engineering có thể nhận được phản hồi trong vòng ba ngày làm việc.",
+   "opts": [
+    "bằng cấp; mức độ (n)",
+    "sự tăng lương (n)",
+    "sự thay đổi (n)",
+    "sự phản hồi (n)"
+   ]
+  },
+  "117": {
+   "q": "Bất kỳ ai chuẩn bị hồ sơ bệnh án của bệnh nhân đều phải giữ bí mật thông tin.",
+   "opts": [
+    "bất kỳ ai (đại từ)",
+    "ai (đại từ nghi vấn / quan hệ)",
+    "của ai (từ sở hữu quan hệ)",
+    "cái gì (đại từ)"
+   ]
+  },
+  "118": {
+   "q": "Do nhu cầu cao đối với các dịch vụ của chúng tôi, văn phòng của chúng tôi đã được mở rộng đáng kể vào năm ngoái.",
+   "opts": [
+    "một cách đáng kể (adv)",
+    "một cách chặt chẽ (adv)",
+    "từ xa (adv)",
+    "giống hệt nhau (adv)"
+   ]
+  },
+  "119": {
+   "q": "Giải thưởng Terry Hoig dành cho kiến trúc bền vững đã được trao cho bà Helblon vào thứ Ba.",
+   "opts": [
+    "duy trì (v)",
+    "bền vững (adj)",
+    "người / vật duy trì (n)",
+    "duy trì (v, ngôi 3 số ít)"
+   ]
+  },
+  "120": {
+   "q": "Chúng tôi đang gặp sự cố với bộ điều nhiệt ở khu phía tây của nhà kho.",
+   "opts": [
+    "gặp phải, trải qua",
+    "liên quan đến",
+    "chuyển đổi mục đích sử dụng",
+    "thiết lập, thành lập"
+   ]
+  },
+  "121": {
+   "q": "Hai sinh viên Đại học Wrisley đã cùng nhau cộng tác thiết kế thư viện mới ở Lorth Park.",
+   "opts": [
+    "cộng tác (v)",
+    "mang tính hợp tác (adj)",
+    "một cách cộng tác (adv)",
+    "đã cộng tác (quá khứ / V3)"
+   ]
+  },
+  "122": {
+   "q": "Những hình ảnh hiển thị trên trang web của phòng tranh chúng tôi có thể không thể hiện được màu sắc chính xác của các tác phẩm đang được bán.",
+   "opts": [
+    "trung thành",
+    "thông minh",
+    "gần, sát",
+    "chính xác"
+   ]
+  },
+  "123": {
+   "q": "Tại Beautyvale Cosmetics, nhân viên của chúng tôi trả lời các câu hỏi của khách hàng trong vòng 24 giờ kể từ khi nhận được.",
+   "opts": [
+    "những người hỏi (n, số nhiều)",
+    "đã hỏi (quá khứ / V3)",
+    "để hỏi (to V)",
+    "các câu hỏi, yêu cầu (n, số nhiều)"
+   ]
+  },
+  "124": {
+   "q": "Chúng tôi rất muốn tham dự chuyến nghỉ dưỡng tập thể, nhưng rất tiếc là chúng tôi bận vào ngày đó.",
+   "opts": [
+    "đáng tiếc là (adv)",
+    "hầu như không (adv)",
+    "đặc biệt, khác thường (adv)",
+    "hằng năm (adv)"
+   ]
+  },
+  "125": {
+   "q": "Để chúc mừng bà Tseng được thăng chức, trà và bánh quy sẽ được phục vụ sau cuộc họp.",
+   "opts": [
+    "sau đó (adv)",
+    "ngay khi (liên từ)",
+    "sau (giới từ)",
+    "trong trường hợp (giới từ)"
+   ]
+  },
+  "126": {
+   "q": "Bắt đầu từ tháng sau, tất cả nhân viên tại Sartson Analytics sẽ có lựa chọn làm việc tại nhà hai ngày mỗi tuần.",
+   "opts": [
+    "nơi chốn",
+    "sự kết hợp",
+    "phạm vi, dải",
+    "sự lựa chọn"
+   ]
+  },
+  "127": {
+   "q": "Chính sách mới của phòng kế toán nêu rõ quy trình được ưu tiên cho việc mua sắm thiết bị văn phòng.",
+   "opts": [
+    "ưa thích hơn (V-ing)",
+    "tốt hơn là (adv)",
+    "được ưu tiên (adj / V3)",
+    "tính đáng ưu tiên (n)"
+   ]
+  },
+  "128": {
+   "q": "Mọi tài liệu liên quan đến việc sáp nhập công ty sẽ được công bố cho công chúng trong vòng một năm.",
+   "opts": [
+    "phân công, chỉ định",
+    "tạo điều kiện thuận lợi",
+    "liên quan (pertaining to)",
+    "bắt tay vào (embarking on)"
+   ]
+  },
+  "129": {
+   "q": "Bệnh viện Granta đã bổ sung một số y tá nhi khoa vào đội ngũ nhân viên trong khuôn khổ mối liên kết mới với Trường Điều dưỡng Friel.",
+   "opts": [
+    "sự liên kết (n)",
+    "được liên kết (adj / V3)",
+    "liên kết (V-ing)",
+    "các đơn vị liên kết (n) / liên kết (v, ngôi 3 số ít)"
+   ]
+  },
+  "130": {
+   "q": "Khi thanh toán, nhân viên thu ngân phải quét chính xác các mặt hàng được mua cũng như trả lời được các câu hỏi của khách hàng.",
+   "opts": [
+    "nhưng (liên từ)",
+    "ví dụ (trạng từ)",
+    "mặc dù (liên từ)",
+    "cũng như (liên từ)"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Bài báo",
+   "text": "Nhà hàng Việt Nam mới khai trương\nĐầu bếp Hoang [131] đã khai trương nhà hàng đầu tiên của mình, Ngon Mieng. Nhà hàng mở cửa vào tuần trước tại khu North Beach. Ngon Mieng phục vụ các món ăn Việt Nam chính thống cùng một số món ăn sáng tạo do Đầu bếp Hoang phát triển. Nhà hàng tiếp quản mặt bằng trước đây của nhà hàng Plantains, [132] vốn đã đóng cửa vào năm ngoái.\nHai năm trước, Đầu bếp Hoang đã giành giải nhất trong chương trình truyền hình thực tế Best Chefs in the U.S. [133] Anh ấy đã vô cùng phấn khởi khi chiến thắng cuộc thi đó. “... để mang những sáng tạo ẩm thực của tôi đến khu North Beach.”\nTại buổi khai trương, thực khách cũng chung niềm hào hứng với Đầu bếp Hoang về [134] đồ ăn. “Không còn nghi ngờ gì nữa, đó là một trong những món ngon nhất mà tôi từng ăn,” khách hàng Judy Blackburn cho biết.",
+   "qs": {
+    "131": {
+     "opts": [
+      "sẽ khai trương (tương lai đơn)",
+      "có thể khai trương (could + V)",
+      "đã khai trương (hiện tại hoàn thành)",
+      "đang khai trương (quá khứ tiếp diễn)"
+     ]
+    },
+    "132": {
+     "opts": [
+      "họ, chúng (đại từ chủ ngữ)",
+      "cái này (đại từ chỉ định)",
+      "nơi mà (trạng từ quan hệ)",
+      "cái mà (đại từ quan hệ, chỉ vật)"
+     ]
+    },
+    "133": {
+     "opts": [
+      "San Francisco có nhiều nhà hàng Việt Nam được ưa chuộng.",
+      "Nhà hàng có thể mở rộng sang các thành phố khác của California vào năm tới.",
+      "Chương trình đang bước sang mùa thứ năm.",
+      "Anh ấy đã vô cùng phấn khởi khi chiến thắng cuộc thi đó."
+     ]
+    },
+    "134": {
+     "opts": [
+      "đồ ăn, món ăn (n)",
+      "sự kiện (n)",
+      "khu vực (n)",
+      "màn trình diễn (n)"
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Thông báo",
+   "text": "Bãi đỗ xe Connelly's\nPhí đỗ xe là $10 mỗi giờ trừ khi quý khách được xác nhận vé đỗ xe tại một cửa hàng [135] có tham gia chương trình. Các cửa hàng có thể xác nhận vé đỗ xe gồm Raymond's Department Store, Lola's Fine Dining, Monique's Boutique và Gretsch Chocolatiers. Quý khách chỉ cần mang vé vào cổng đến [136] bất kỳ cơ sở nào trong số này. [137] Nhân viên thu ngân sẽ vui lòng đóng dấu xác nhận cho quý khách. [138] Khi đó, phí đỗ xe chỉ còn $5 mỗi giờ.",
+   "qs": {
+    "135": {
+     "opts": [
+      "tham gia (v, ngôi 3 số ít)",
+      "đã tham gia (quá khứ / V3)",
+      "có tham gia (V-ing dùng như tính từ)",
+      "sự tham gia (n)"
+     ]
+    },
+    "136": {
+     "opts": [
+      "bất kỳ (cái nào)",
+      "tất cả",
+      "mỗi, từng (cái)",
+      "một trong hai; cả hai"
+     ]
+    },
+    "137": {
+     "opts": [
+      "Chỉ đỗ xe ở những vị trí được quy định.",
+      "Hãy nhớ khóa xe của quý khách.",
+      "Hiện tại chúng tôi không thể nhận tiền mặt.",
+      "Nhân viên thu ngân sẽ vui lòng đóng dấu xác nhận cho quý khách."
+     ]
+    },
+    "138": {
+     "opts": [
+      "Nếu không thì",
+      "Khi đó, sau đó",
+      "Trong trường hợp đó",
+      "Tuy nhiên"
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Thông báo",
+   "text": "Nhà hát Lost Ocean vô cùng hân hạnh thông báo về một chương trình độc đáo sẽ có mặt tại địa điểm của nhà hát ở trung tâm thành phố vào tuần tới. Nghệ sĩ hài tài năng Maddy Chang [139] sẽ trình diễn một chương trình độc diễn dựa trên các [140] nhân vật của cô, ... được tái hiện sống động qua màn trình diễn này. Người hâm mộ sẽ được tận mắt thưởng thức tài năng xuất chúng của Chang, còn những người lần đầu biết đến tác phẩm của cô sẽ có một màn làm quen [141] thú vị với thế giới giải trí của cô.\nSuất diễn từ thứ Năm đến Chủ nhật lúc 7 giờ tối, có thêm một suất diễn ban ngày vào thứ Bảy lúc 1 giờ chiều. [142] Hãy gọi cho nhà hát theo số 704-555-0138 để đặt vé. Thông tin chi tiết có tại www.lostoceantheater.com.",
+   "qs": {
+    "139": {
+     "opts": [
+      "sẽ trình diễn (tương lai đơn)",
+      "để trình diễn (to V)",
+      "đã trình diễn (quá khứ / V3)",
+      "trình diễn (V-ing)"
+     ]
+    },
+    "140": {
+     "opts": [
+      "lý do (n)",
+      "cấu trúc, công trình (n)",
+      "nhân vật (n)",
+      "biển hiệu, dấu hiệu (n)"
+     ]
+    },
+    "141": {
+     "opts": [
+      "niềm vui thích (n) / làm vui thích (v)",
+      "làm vui thích (v, ngôi 3 số ít) / niềm vui (n, số nhiều)",
+      "vui mừng, hài lòng (adj, chỉ cảm xúc)",
+      "thú vị, đem lại niềm vui (adj)"
+     ]
+    },
+    "142": {
+     "opts": [
+      "Nhà hát sẽ đóng cửa để cải tạo.",
+      "Hãy gọi cho nhà hát theo số 704-555-0138 để đặt vé.",
+      "Cuốn hồi ký của Chang được bán trực tuyến và tại các nhà sách địa phương.",
+      "Chang lớn lên ở Nam California và học đại học ở Minnesota."
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thư điện tử",
+   "text": "Đến: tvargas@sandelleinn.com\nTừ: moira@petalsaplenty.com\nNgày: 2 tháng 11\nTiêu đề: Lẵng hoa trang trí\n\nKính gửi bà Vargas,\nHôm nay tôi đã gửi lại một lẵng hoa tặng bà cho nhân viên lễ tân, và cô ấy đã gợi ý tôi liên hệ trực tiếp với bà. Tôi chuyên về thiết kế cắm hoa. Tôi đã làm bó hoa này dành tặng bà, sử dụng những gam màu nổi bật hợp với sảnh của nhà nghỉ, để bà hình dung được cách tôi [143] tiếp cận công việc của mình. [144] Dẫu vậy, tôi nghĩ chúng ta có thể hợp tác theo cách nào đó. Tôi thấy bà có tổ chức các sự kiện nhỏ, và trang web của bà có đường dẫn đến các DJ, đơn vị cung cấp đồ ăn và những nhà cung cấp dịch vụ khác tại địa phương mà bà giới thiệu. Bà có thể cân nhắc đưa công ty của tôi, Petals Aplenty, vào danh sách [145] các đơn vị được giới thiệu của bà không? Tôi rất sẵn lòng đáp lại bằng cách quảng bá nhà nghỉ của bà trên trang web của tôi. [146] Tôi tin rằng sự hợp tác này có thể mang lại lợi ích cho cả hai chúng ta.\nTôi mong nhận được hồi âm của bà.\nMoira Voss, Chủ cửa hàng, Petals Aplenty",
+   "qs": {
+    "143": {
+     "opts": [
+      "ghi chép, lưu hồ sơ (v)",
+      "tiếp cận, xử lý (v)",
+      "lên lịch (v)",
+      "xác minh (v)"
+     ]
+    },
+    "144": {
+     "opts": [
+      "Dẫu vậy, dù sao đi nữa",
+      "Ví dụ",
+      "Ngược lại",
+      "Như bà đã đề nghị"
+     ]
+    },
+    "145": {
+     "opts": [
+      "giới thiệu, chuyển đến (v, ngôi 3 số ít)",
+      "đã giới thiệu (quá khứ / V3)",
+      "những người / đơn vị được giới thiệu (n, số nhiều)",
+      "có thể tham chiếu (adj)"
+     ]
+    },
+    "146": {
+     "opts": [
+      "Tôi muốn cảm ơn bà một lần nữa vì đã đề cử tôi.",
+      "Tôi chắc chắn có thể thấy được sự giống nhau.",
+      "Tôi nghĩ tất cả chỉ là một sự hiểu lầm.",
+      "Tôi tin rằng sự hợp tác này có thể mang lại lợi ích cho cả hai chúng ta."
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Tin tuyển dụng",
+     "text": "Cần tuyển\nZestful Cuisine đang tìm một nhân viên phục vụ gia nhập đội ngũ nhà hàng của chúng tôi! Chúng tôi chuyên về các món ăn Pháp và Tây Ban Nha.\nĐây là vị trí toàn thời gian hoặc bán thời gian. Có cả ca ngày và ca tối.\nỨng viên phải có thái độ tích cực, kỹ năng chăm sóc khách hàng xuất sắc và khả năng xử lý nhiều việc cùng lúc trong môi trường làm việc có nhịp độ nhanh.\nZestful Cuisine trả mức lương cạnh tranh dựa trên kinh nghiệm làm việc. Tất cả nhân viên phục vụ được nhận một bữa ăn trong mỗi ca làm. Chúng tôi mang đến lộ trình phát triển nghề nghiệp với cơ hội thăng tiến và tăng lương.\nMẫu đơn ứng tuyển có trên trang web của chúng tôi, www.zestfulcuisine.com."
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Có thể suy ra điều gì về Zestful Cuisine?",
+     "opts": [
+      "Nhà hàng cho nhân viên linh hoạt về ca làm việc.",
+      "Nhà hàng trả cùng một mức lương cơ bản cho tất cả nhân viên.",
+      "Nhà hàng xét thăng chức sau sáu tháng.",
+      "Nhà hàng yêu cầu nhân viên tham dự một buổi đào tạo."
+     ]
+    },
+    "148": {
+     "q": "Theo tin tuyển dụng, đâu là phẩm chất thiết yếu của ứng viên?",
+     "opts": [
+      "Hiểu biết về các quy định an toàn thực phẩm",
+      "Thông thạo nhiều ngôn ngữ",
+      "Có kinh nghiệm làm việc tại nhà hàng trước đây",
+      "Khả năng giao tiếp với khách hàng"
+     ]
+    }
+   }
+  },
+  "149-151": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "WINNIPEG (ngày 10 tháng 5) — Alita Technology, nhà sản xuất vệ tinh có trụ sở tại Manitoba, vừa được trao khoản tài trợ 9 triệu đô la để phát triển một thiết bị cảm biến đặt trên máy bay, dùng để thu thập dữ liệu khí hậu. Thiết bị sẽ được thiết kế để tính toán mật độ và độ dày của lớp tuyết phủ trên khắp Canada.\nAlita Technology đang hợp tác với Phòng thí nghiệm Kỹ thuật Vi sóng thuộc Đại học Southam trong dự án này.\nTiến sĩ Hugh Jaris, giám đốc Bộ phận Viễn thám của phòng thí nghiệm, sẽ chỉ đạo việc thử nghiệm một hoặc nhiều nguyên mẫu bằng cách thu thập và phân tích dữ liệu vào mùa đông tới.\nDữ liệu về lớp tuyết phủ được dùng để đo lường xu hướng và sự biến động của tuyết qua từng năm, cũng như giúp xác định lượng nước từ tuyết tan sẽ có sẵn ở những khu vực trọng yếu của đất nước."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Theo bài báo, ai chịu trách nhiệm thiết kế chế tạo thiết bị?",
+     "opts": [
+      "Tiến sĩ Jaris",
+      "Alita Technology",
+      "Phòng thí nghiệm Kỹ thuật Vi sóng của Đại học Southam",
+      "Chính quyền Winnipeg"
+     ]
+    },
+    "150": {
+     "q": "Từ “initiative” ở đoạn 2, dòng 3 gần nghĩa nhất với",
+     "opts": [
+      "động lực (motivation)",
+      "kỹ thuật (technique)",
+      "lợi thế (advantage)",
+      "dự án (project)"
+     ]
+    },
+    "151": {
+     "q": "Điều gì được nêu về Tiến sĩ Jaris?",
+     "opts": [
+      "Ông làm việc cho một phòng thí nghiệm của trường đại học.",
+      "Ông đã xuất bản một cuốn sách về thiết kế và phát triển thiết bị.",
+      "Ông lắp ráp các nguyên mẫu thiết bị cảm biến.",
+      "Ông làm kỹ sư tại Alita Technology."
+     ]
+    }
+   }
+  },
+  "152-153": {
+   "docs": [
+    {
+     "title": "Biên lai",
+     "text": "StubMaster - Nguồn vé của bạn cho các buổi hòa nhạc, sự kiện thể thao và kịch nghệ\nXin chào ông Sato,\nCảm ơn ông đã mua vé! Vé điện tử trên điện thoại của ông đã sẵn sàng trong tài khoản Stub Master mà ông đã tạo trực tuyến. Mọi vé của Stub Master đều có một mã vạch riêng để truy cập vé, giúp vé được quét điện tử khi vào cửa sự kiện.\nMã xác nhận: | 9035768\nNgày: | Thứ Bảy, ngày 25 tháng 6\nGiờ: | 7 giờ tối\nSự kiện: | Monterrey Medallions làm khách của Mayville Dodgers\nĐịa điểm: | Sân vận động Alonso Reyes\nĐơn hàng: | 1 vé; khán đài ghế băng - không có mái che; bóng chày mùa giải chính thức\nTổng cộng: | $25 (giá đã bao gồm phí cơ sở vật chất $3)\nGhi chú: | Tham gia tiệc buffet bánh burger và xúc xích (hot dog) với giá $15, thanh toán tại chỗ.\nĐể mua vé cho doanh nghiệp, vui lòng liên hệ service@stubmaster.com."
+    }
+   ],
+   "qs": {
+    "152": {
+     "q": "Điều gì được đề cập về vé của StubMaster?",
+     "opts": [
+      "Vé được gửi qua đường bưu điện cho khách hàng.",
+      "Giá vé đã bao gồm phí đỗ xe.",
+      "Vé được giảm giá khi doanh nghiệp mua.",
+      "Vé được lưu dưới dạng điện tử."
+     ]
+    },
+    "153": {
+     "q": "Điều gì đúng về sự kiện mà ông Sato sẽ tham dự?",
+     "opts": [
+      "Sự kiện sẽ diễn ra vào ngày 7 tháng 6.",
+      "Đó là một trận bóng chày.",
+      "Sự kiện sẽ diễn ra trong nhà.",
+      "Sự kiện có tiệc buffet miễn phí."
+     ]
+    }
+   }
+  },
+  "154-156": {
+   "docs": [
+    {
+     "title": "Thông cáo báo chí",
+     "text": "THÔNG CÁO PHÁT HÀNH NGAY\nLiên hệ: Nadia Khumalo, nadia_khumalo@gulfbrookcreations.co.za\nCAPE TOWN (ngày 20 tháng 8) — Hôm nay, Gulfbrook Creations đã công bố việc bổ nhiệm bà Candace Masondo làm giám đốc thiết kế (CDO) của công ty, có hiệu lực từ ngày 1 tháng 9. [1] Gần đây nhất, bà Masondo đứng đầu bộ phận phát triển vật liệu tại Deavora Dynamix, công ty có trụ sở ở Durban. [2] Bà là động lực chính đằng sau sứ mệnh của công ty đó trong việc phát triển các sản phẩm hỗ trợ tiếp cận nhằm nâng cao khả năng sống độc lập tại thị trường nội địa Nam Phi.\nÔng Jonathan Ngobeni, chủ tịch của Gulfbrook, ghi nhận kỹ năng và sự tháo vát của bà Masondo. “Trong sự nghiệp thiết kế kéo dài ba thập kỷ, bà Masondo đã thiết kế rất nhiều sản phẩm thể hiện tính hòa nhập và khả năng tự lập. Trong suốt những năm đó, bà luôn nhấn mạnh và chứng minh tầm quan trọng của sự hợp tác giữa kỹ sư, nhà thiết kế và người tiêu dùng. Bà đã giành được một số giải thưởng danh giá cho công việc của mình. Những thành tựu của bà cho thấy sự tận tâm đối với đồng nghiệp và người sử dụng sản phẩm. Chúng tôi rất vui mừng khi bà sẽ gia nhập đội ngũ của chúng tôi.” [3]\n“Được bổ nhiệm làm CDO của Gulfbrook là một vinh dự và đặc ân to lớn,” bà Masondo cho biết. “Tôi sẽ cố gắng hết sức để thúc đẩy sứ mệnh của công ty và củng cố vị thế của công ty trong ngành.” [4]\nGulfbrook Creations có trụ sở chính tại Johannesburg. Suốt 45 năm qua, công ty đã sản xuất các thiết bị hỗ trợ cuộc sống độc lập, bao gồm đồ nội thất công thái học, thiết bị hỗ trợ thính giác và thị giác, và các phương tiện hỗ trợ di chuyển có động cơ. Sản phẩm của công ty chủ yếu được bán tại châu Phi."
+    }
+   ],
+   "qs": {
+    "154": {
+     "q": "Điều gì được đề cập về bà Masondo?",
+     "opts": [
+      "Bà đã nhận một số giải thưởng vào tháng 8.",
+      "Bà thường xuyên gặp gỡ người tiêu dùng.",
+      "Bà thường xuyên đi công tác nước ngoài.",
+      "Bà đã làm nhà thiết kế sản phẩm được 30 năm."
+     ]
+    },
+    "155": {
+     "q": "Gulfbrook Creations và Deavora Dynamix có điểm chung gì?",
+     "opts": [
+      "Thị trường xuất khẩu",
+      "Loại sản phẩm",
+      "Số năm hoạt động",
+      "Địa điểm trụ sở chính"
+     ]
+    },
+    "156": {
+     "q": "“Bà đã giữ cương vị đó trong mười năm, sau khi gia nhập Deavora Dynamix hai năm kể từ khi công ty này bắt đầu hoạt động.” Câu trên phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]?",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "157-158": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Priya Gao (7:52 sáng): Chào Luis. Hôm nay bạn có lên văn phòng làm việc không?\nLuis Fuentes (7:53 sáng): Mình đang ra khỏi nhà đây.\nPriya Gao (7:54 sáng): Tuyệt quá! Mình đang định nhờ bạn một việc quan trọng.\nLuis Fuentes (7:55 sáng): Được chứ! Bạn cần gì nào?\nPriya Gao (7:56 sáng): Hôm nay mình làm việc ở nhà và có cuộc gọi với các quản lý khu vực lúc 9 giờ sáng. Nhưng ghi chú mình cần cho cuộc gọi lại để trên bàn làm việc. Chúng nằm trong một bìa hồ sơ màu đỏ cạnh máy tính của mình. Vì bạn thường đến văn phòng sớm nên mình mong bạn có thể quét rồi gửi email cho mình.\nLuis Fuentes (7:58 sáng): Chắc khoảng 8:30 là mình tới nơi. Mình sẽ làm việc đó đầu tiên.\nPriya Gao (7:59 sáng): Cảm ơn bạn nhiều lắm! Lần tới khi cả hai cùng lên văn phòng, mình sẽ mời bạn ăn trưa."
+    }
+   ],
+   "qs": {
+    "157": {
+     "q": "Vào lúc 7:53 sáng, ông Fuentes có ý gì khi viết “I'm leaving the house now” (Mình đang ra khỏi nhà đây)?",
+     "opts": [
+      "Ông ấy đi làm muộn.",
+      "Ông ấy sẽ về nhà kịp giờ ăn trưa.",
+      "Ông ấy đang trên đường đến văn phòng.",
+      "Ông ấy đã quét xong một tài liệu."
+     ]
+    },
+    "158": {
+     "q": "Bà Gao gặp vấn đề gì?",
+     "opts": [
+      "Bà dán nhãn sai cho một bìa hồ sơ.",
+      "Bà để quên thông tin quan trọng ở văn phòng.",
+      "Bà cần người giúp sửa máy tính.",
+      "Bà quên số điện thoại của một cuộc gọi hội nghị."
+     ]
+    }
+   }
+  },
+  "159-161": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.morrisville.gov.za/cityplanning/buildingpermits\nXin cấp giấy phép xây dựng\nCó thể cần có giấy phép xây dựng do thành phố cấp trước khi bắt đầu thi công trong địa giới thành phố Morrisville. Không cần giấy phép của thành phố đối với công việc trên các hệ thống bên trong tòa nhà, chẳng hạn như hệ thống ống nước, điện, hoặc sưởi ấm và làm mát. Cần có giấy phép khi xây thêm hoặc mở rộng diện tích tòa nhà, khi thay đổi diện mạo bên ngoài của tòa nhà, hoặc đối với bất kỳ dự án xây mới hoàn toàn nào.\nDưới đây là các bước để xin giấy phép và để đảm bảo tuân thủ đầy đủ các chính sách của thành phố.\n1. Kiểm tra xem tòa nhà đã được đăng ký đúng quy định hay chưa. Xem trang Đăng ký và Sử dụng đất để biết thêm thông tin.\n2. Nộp đơn xin giấy phép xây dựng. Vui lòng liên hệ ông Ronald Abioye tại Văn phòng Quy hoạch Thành phố nếu quý vị cần hỗ trợ điền đơn này.\n3. Quý vị sẽ nhận được một lá thư, và nếu đơn được chấp thuận, giấy phép xây dựng chính thức sẽ được gửi kèm theo. Có thể bắt đầu thi công sau khi nhận được giấy phép và niêm yết giấy phép ở vị trí dễ nhìn thấy tại lối vào chính của công trường."
+    }
+   ],
+   "qs": {
+    "159": {
+     "q": "Loại dự án nào cần có giấy phép?",
+     "opts": [
+      "Cải thiện hệ thống ống nước của một tòa nhà",
+      "Lắp đặt hệ thống điều hòa không khí",
+      "Nâng cấp hệ thống dây điện trong một ngôi nhà",
+      "Mở rộng một tòa nhà văn phòng"
+     ]
+    },
+    "160": {
+     "q": "Theo trang web, tại sao một người nên liên hệ với ông Abioye?",
+     "opts": [
+      "Để thay đổi một bản kế hoạch",
+      "Để lên lịch bảo trì tòa nhà",
+      "Để được giúp đỡ khi điền một biểu mẫu",
+      "Để kiểm tra tình trạng của một hồ sơ xin cấp phép"
+     ]
+    },
+    "161": {
+     "q": "Trang web cho biết điều gì là một bước trong quy trình trước khi thi công?",
+     "opts": [
+      "Một giấy tờ được niêm yết công khai.",
+      "Công trường được kiểm tra.",
+      "Một bản kế hoạch được kỹ sư ký duyệt.",
+      "Chủ tòa nhà nhận được một email."
+     ]
+    }
+   }
+  },
+  "162-163": {
+   "docs": [
+    {
+     "title": "Lịch trình",
+     "text": "Lễ hội Mùa hè Millsberg\nLễ hội Mùa hè thường niên của Millsberg sẽ trở lại vào tháng 6 này, đánh dấu năm thứ sáu mươi!\nDiễu hành Khai mạc | Ngày 20 tháng 6, 10 giờ sáng\nĐây là sự kiện lâu đời và nổi tiếng nhất của Lễ hội Mùa hè. Cuộc diễu hành đánh dấu sự khởi đầu chính thức của lễ hội, với những chiếc xe hoa được trang trí công phu và các ban nhạc diễu hành.\nHội chợ Vui chơi Thiếu nhi | Ngày 20–26 tháng 6, 12 giờ trưa – 8 giờ tối\nCác trò chơi cảm giác và tiết mục giải trí tại Công viên Millsberg\nChuỗi Hòa nhạc Ngoài trời | Tháng 6 năm 2026, 7 giờ tối\nNhạc sống, gồm nhạc dân gian, nhạc jazz và nhạc cổ điển, tại Công viên Greenrow\nCó bán pizza nướng lò củi và các món ăn nhẹ khác.\nXưởng Nghệ thuật Ngoài trời | Ngày 26 tháng 6, 3 giờ chiều – 9 giờ tối\nVào ngày cuối cùng của lễ hội, các họa sĩ, nhiếp ảnh gia và thợ gốm địa phương chào đón công chúng đến xem tác phẩm của họ tại công viên phía trước Khu phức hợp Nghệ thuật Riverside."
+    }
+   ],
+   "qs": {
+    "162": {
+     "q": "Điều gì được nêu về lễ hội?",
+     "opts": [
+      "Lễ hội diễn ra nhiều lần trong năm.",
+      "Lễ hội có các hoạt động dành cho mọi lứa tuổi.",
+      "Các sự kiện của lễ hội được tổ chức trong nhà.",
+      "Các sự kiện của lễ hội được tổ chức tại một địa điểm duy nhất."
+     ]
+    },
+    "163": {
+     "q": "Du khách có thể mua đồ ăn tại sự kiện nào?",
+     "opts": [
+      "Diễu hành Khai mạc (Opening Parade)",
+      "Hội chợ Vui chơi Thiếu nhi (Children's Fun Fair)",
+      "Chuỗi Hòa nhạc Ngoài trời (Outdoor Concert Series)",
+      "Xưởng Nghệ thuật Ngoài trời (Open-Air Art Studio)"
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Thông tin",
+     "text": "Xem môn thể thao bạn yêu thích với mức giá hợp lý!\nHãy đăng ký một Gói TBC để xem trực tuyến những nội dung hấp dẫn, sâu sắc từ kênh Total Basketball Channel (TBC) trên điện thoại thông minh, máy tính bảng hoặc TV thông minh của bạn! Tải ứng dụng TBC hoặc truy cập www.totalbasketballchannel.com để đăng ký một trong các gói thuê bao sau.\nGói TBC Platinum: Tất cả các trận đấu trực tiếp, không quảng cáo\n- Xem trực tuyến tất cả các trận đấu và phần bình luận\n- Xem trên tối đa ba thiết bị\n- Bao gồm các trận đấu được truyền hình toàn quốc\n- $29/tháng hoặc $149/năm\nGói TBC Gold: Hầu hết các trận đấu trực tiếp, không quảng cáo\n- Xem trực tuyến các trận đấu của bất kỳ đội nào\n- Xem trên tối đa ba thiết bị\n- Không bao gồm các trận đấu được truyền hình toàn quốc\n- $19/tháng hoặc $99/năm\nGói TBC Silver: Hầu hết các trận đấu trực tiếp của một đội do bạn chọn\n- Xem trực tuyến các trận đấu của đội TBC mà bạn yêu thích\n- Xem trên tối đa hai thiết bị\n- Có quảng cáo\n- Không bao gồm các trận đấu được truyền hình toàn quốc\n- $9/tháng hoặc $49/năm\nGói TBC Copper: Các pha bóng nổi bật của TBC\n- Phát lại các pha bóng nổi bật hằng tuần\n- Xem hoặc tải xuống các chương trình bình luận\n- Có quảng cáo\n- Xem trên một thiết bị\n- $5/tháng hoặc $29/năm"
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Thông tin này nhiều khả năng được tìm thấy ở đâu nhất?",
+     "opts": [
+      "Trong một tạp chí chuyên ngành dành cho các nhà tâm lý học thể thao",
+      "Trong một cuốn sách hướng dẫn luật bóng rổ",
+      "Trong một tạp chí thể thao",
+      "Trong tiểu sử của một cầu thủ bóng rổ"
+     ]
+    },
+    "165": {
+     "q": "Điểm gì chỉ riêng Gói TBC Platinum mới có?",
+     "opts": [
+      "Gói này không có quảng cáo.",
+      "Gói này không có lựa chọn thanh toán theo tháng.",
+      "Gói này cho phép xem trực tuyến trên tối đa ba thiết bị.",
+      "Gói này bao gồm các trận đấu được truyền hình toàn quốc."
+     ]
+    },
+    "166": {
+     "q": "Gói nào được thiết kế cho người đăng ký chỉ quan tâm đến một đội duy nhất?",
+     "opts": [
+      "Gói TBC Platinum",
+      "Gói TBC Gold",
+      "Gói TBC Silver",
+      "Gói TBC Copper"
+     ]
+    },
+    "167": {
+     "q": "Gói TBC Gold có giá bao nhiêu?",
+     "opts": [
+      "$9 mỗi tháng",
+      "$19 mỗi tháng",
+      "$29 mỗi năm",
+      "$49 mỗi năm"
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Bài đăng blog",
+     "text": "Blog Thế giới Nghệ thuật của Regina\nNhư những độc giả thường xuyên của blog đã biết, trong vài tuần qua, tôi tập trung viết về dự án hồi sinh khu bờ sông Brentler Heights của nhà phát triển bất động sản, đồng thời là cựu kiến trúc sư David Greeley. [1] Cho đến nay, kết quả ấn tượng nhất của chương trình này là việc cải tạo một tòa nhà công nghiệp cũ trên phố Paxton. Tầng một của tòa nhà hiện có một quán cà phê kiêm hiệu sách được nhiều người yêu thích, và khu vườn được thiết kế cảnh quan tuyệt đẹp có những tác phẩm điêu khắc kim loại đầy sáng tạo. [2] Tôi vui mừng thông báo rằng tầng hai sẽ là nơi đặt Phòng trưng bày Brentler Heights.\nPhòng trưng bày sẽ do Francine Skandar điều hành, một nghệ sĩ ở Brentler Heights mà tôi quen nhiều năm trước tại một buổi hội thảo về chế tác đồ trang sức. Tôi luôn ngưỡng mộ tác phẩm của bà ấy, và tôi đã nhập nhiều sản phẩm của bà về bán tại cửa hàng của mình. Tôi rất vui khi biết bà sẽ quản lý phòng trưng bày danh tiếng này. Trong một chuyến tham quan dành cho giới truyền thông, bà Skandar nhấn mạnh việc ông Greeley đã giữ lại gần như toàn bộ các đặc điểm nguyên bản của tòa nhà trên phố Paxton để tạo cho nó nét cổ điển. [3] Điều này khiến nơi đây trở thành phông nền lý tưởng cho mọi loại hình nghệ thuật.\nTriển lãm đầu tiên của phòng trưng bày sẽ giới thiệu các tác phẩm của bà Skandar. [4] Lễ khai trương sẽ diễn ra vào ngày 8 và 9 tháng 6, từ 2 giờ chiều đến 7 giờ tối. Để biết thêm thông tin, hãy truy cập www.brentlerheightsgallery.org.\nRegina Nguyen, ngày 2 tháng 5"
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Bài đăng blog đưa tin về chủ đề gì?",
+     "opts": [
+      "Sự chuyển mình của một khu vực trong thành phố",
+      "Ấn phẩm mới do một kiến trúc sư địa phương phát hành",
+      "Một lớp học nghệ thuật được tổ chức tại Phòng trưng bày Brentler Heights",
+      "Một khoản tài trợ được trao cho các nghệ sĩ Brentler Heights"
+     ]
+    },
+    "169": {
+     "q": "Điều gì được nêu về bà Skandar?",
+     "opts": [
+      "Bà dạy các lớp chế tác đồ trang sức tại một trường đại học.",
+      "Bà từng là nhà cung cấp hàng cho cửa hàng của bà Nguyen.",
+      "Bà đã sống ở Brentler Heights gần như cả đời.",
+      "Bà tạo ra những tác phẩm điêu khắc kim loại cỡ lớn cho các khu vườn."
+     ]
+    },
+    "170": {
+     "q": "Điều gì đúng về Phòng trưng bày Brentler Heights?",
+     "opts": [
+      "Phòng trưng bày đã khai trương năm năm trước ở một địa điểm khác.",
+      "Phòng trưng bày nằm trong một không gian cũ đã được tân trang.",
+      "Phòng trưng bày chiếm hai tầng của một tòa nhà.",
+      "Phòng trưng bày sẽ do ông Greeley quản lý."
+     ]
+    },
+    "171": {
+     "q": "“Trong tương lai, bà Skandar dự định trưng bày các bộ sưu tập của những nghệ sĩ địa phương khác.” Câu trên phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]?",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Trò chuyện trực tuyến",
+     "text": "Liz Yuen (8:58 sáng): Chào mọi người. Cảm ơn mọi người đã nhanh chóng góp ý về nội dung trang web mà tôi gửi trong email nhóm. Mọi người đều đồng ý rằng các bức ảnh và nội dung đi kèm có vẻ chưa quảng bá các mẫu lịch đủ mạnh.\nHelen Black (8:59 sáng): Đúng vậy. Nhưng để chắc là chúng ta đang xem cùng một tài liệu — có mấy bức ảnh chụp mẫu lịch để bàn của chúng ta, mỗi ảnh đều kèm chú thích “Lời hứa về một năm mới cùng cuốn lịch từ Stenmex Stationery.”\nLiz Yuen (9:01 sáng): Đúng rồi. Nhưng vấn đề chính là các bức ảnh và nội dung đi kèm cần hấp dẫn và có tính tương tác hơn.\nJeff Spina (9:02 sáng): Tôi đồng ý. Hay là mình đề nghị khách hàng gửi cho chúng ta nhận xét bằng văn bản về cách họ dùng lịch của chúng ta để sắp xếp văn phòng tại nhà? Họ cũng có thể gửi ảnh văn phòng tại nhà của họ có cuốn lịch của chúng ta trong ảnh.\nHelen Black (9:04 sáng): Tôi rất sẵn lòng chia sẻ ảnh góc làm việc của chính mình — vào một trong những ngày tôi làm việc ở nhà. Và tôi có thể viết một đoạn giải thích việc dùng lịch giúp tôi theo dõi công việc như thế nào. Chúng ta có thể dùng nó làm ví dụ để khách hàng làm theo.\nLiz Yuen (9:05 sáng): Ý hay đấy. Còn những vấn đề về chức năng của trang web thì sao?\nJeff Spina (9:06 sáng): Vậy thì tuyệt quá, Helen.\nHelen Black (9:07 sáng): Tôi có thấy mấy lỗi đó rồi.\nJeff Spina (9:08 sáng): Tôi sẽ trao đổi với Ryeo Jee về chuyện đó. Nhóm của cô ấy chắc sẽ sớm làm cho cửa sổ bật lên và các đường dẫn mạng xã hội hoạt động lại.\nLiz Yuen (9:09 sáng): Cảm ơn Jeff. Khi trang web hoạt động bình thường và chúng ta đã chốt xong nội dung, nhóm của cô ấy có thể cập nhật trang chủ theo những gì chúng ta đã thống nhất."
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Những người tham gia cuộc trò chuyện đang thảo luận về điều gì?",
+     "opts": [
+      "Những thay đổi đối với một trang web",
+      "Ý kiến phản hồi từ khách hàng",
+      "Cách đặt mua văn phòng phẩm mới",
+      "Nên chọn công ty tiếp thị nào"
+     ]
+    },
+    "173": {
+     "q": "Điều gì được nêu về bà Black?",
+     "opts": [
+      "Bà là nhiếp ảnh gia tự do.",
+      "Bà thỉnh thoảng làm việc tại nhà.",
+      "Bà đã thiết kế một mẫu lịch văn phòng được ưa chuộng.",
+      "Gần đây bà đã mua đồ nội thất văn phòng mới."
+     ]
+    },
+    "174": {
+     "q": "Vào lúc 9:07 sáng, bà Black có ý gì khi viết “I saw those” (Tôi có thấy mấy lỗi đó rồi)?",
+     "opts": [
+      "Bà đã chọn được một số bức ảnh.",
+      "Bà đã chấp nhận yêu cầu họp của bà Yuen.",
+      "Bà đã nhận được vài email từ ông Spina.",
+      "Bà biết rằng một trang web đang không hoạt động đúng."
+     ]
+    },
+    "175": {
+     "q": "Bà Yuen cảm ơn ông Spina về điều gì?",
+     "opts": [
+      "Đề nghị liên hệ với một đồng nghiệp",
+      "Hoàn tất hợp đồng của một nhân viên",
+      "Đánh giá hiệu quả công việc của bà Jee",
+      "Chụp ảnh một không gian làm việc"
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Hillside House sẵn sàng đón khách\nAUCKLAND (ngày 2 tháng 4) — Hillside House, địa điểm tổ chức sự kiện mới nhất và ngoạn mục nhất của Auckland, nay đã mở cửa. Địa điểm độc đáo này là một chốn yên bình tách biệt, chỉ cách trung tâm thành phố vài phút. Những bức tường kính mang đến cho khách tầm nhìn đầy mê hoặc ra những khu vườn xanh mướt và những bông hoa rực rỡ, trong khi nhiều ô cửa sổ trên trần biến bầu trời thành một phần của nội thất.\nHillside House là không gian lý tưởng cho tiệc cưới và các buổi họp mặt khác, cũng như các sự kiện của doanh nghiệp. Nhà bếp do Đầu bếp Bashu Malik phụ trách, người hai lần đoạt giải của Quỹ Franklin Heard. Đầu bếp Malik giám sát thực đơn của Hillside House, dù người tổ chức sự kiện chọn các món ăn nhỏ đa phong cách, bữa tối kiểu gia đình hay tiệc buffet bữa sáng muộn (brunch).\n“Chọn đúng địa điểm là chìa khóa của thành công,” ông Russell Isley, Giám đốc điều hành Hillside House cho biết. “Chúng tôi cung cấp mọi thứ — một khung cảnh tuyệt đẹp, đội ngũ nhân viên giàu kinh nghiệm và đồ ăn tuyệt hảo. Điều phối viên sự kiện của chúng tôi sẽ làm việc cùng quý vị để biến tiệc cưới hay sự kiện doanh nghiệp của quý vị thành một dịp đáng nhớ.”"
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Hayley Colling <hcolling@kitchendesigns.co.nz>\nTừ: Reka Taimona <rtaimona@hillsidehouse.co.nz>\nNgày: 10 tháng 5\nTiêu đề: Thông tin\nTệp đính kèm: Các lựa chọn của Hillside House\nKính gửi bà Colling,\nCảm ơn bà đã liên hệ với Hillside House về buổi ra mắt sản phẩm sắp tới! Vâng, ngày 16 tháng 6 vẫn còn trống; buổi tiệc của công ty Kitchen Designs giờ đã có trong lịch của chúng tôi.\nĐể chuẩn bị cho sự kiện, xin bà lưu ý rằng chúng tôi có một số hình thức quảng bá thương hiệu độc đáo. Ví dụ, chúng tôi có thể trưng logo công ty bà bằng đèn neon và treo băng rôn. Đầu bếp Malik và đội ngũ của ông cũng có thể phối hợp với bà để đưa logo lên các món ăn hoặc bánh kem. Tôi xin gửi kèm thông tin về các lựa chọn thực đơn và bảng giá. Chúng tôi có hệ thống âm thanh và thiết bị nghe nhìn hiện đại phục vụ các bài phát biểu và thuyết trình. Nếu bà muốn có tiết mục giải trí cho sự kiện, tôi cũng có thể gửi bà danh sách các ban nhạc và nhạc công.\nXin vui lòng cho tôi biết nếu bà có bất kỳ câu hỏi nào khác. Chúng tôi tại Hillside House rất mong được tổ chức sự kiện của bà.\nTrân trọng,\nReka Taimona, Điều phối viên sự kiện\nHillside House"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Bài báo cho biết điều gì về Hillside House?",
+     "opts": [
+      "Nơi này ở xa trung tâm Auckland.",
+      "Nơi này nằm trong một tòa nhà mới được cải tạo.",
+      "Nơi này có tầm nhìn ra khung cảnh ngoài trời.",
+      "Nơi này sẽ được ông Isley mua lại."
+     ]
+    },
+    "177": {
+     "q": "Trong bài báo, từ “function” ở đoạn 3, dòng 7 gần nghĩa nhất với",
+     "opts": [
+      "nghề nghiệp (occupation)",
+      "công dụng (use)",
+      "tổ chức (organization)",
+      "buổi họp mặt, sự kiện (gathering)"
+     ]
+    },
+    "178": {
+     "q": "Một mục đích của email là gì?",
+     "opts": [
+      "Để đề nghị giảm giá một dịch vụ",
+      "Để xin ý kiến phản hồi về thực đơn",
+      "Để nhắc nhở về một hạn chót",
+      "Để xác nhận việc đặt chỗ cho một bữa tiệc"
+     ]
+    },
+    "179": {
+     "q": "Bà Taimona đã gửi kèm gì theo email?",
+     "opts": [
+      "Hình ảnh đồ trang trí",
+      "Danh sách nhạc công",
+      "Thông tin chi tiết về đồ ăn và chi phí",
+      "Các mẫu thiết kế logo công ty"
+     ]
+    },
+    "180": {
+     "q": "Có thể kết luận gì về sự kiện công ty của bà Colling?",
+     "opts": [
+      "Sự kiện sẽ có đồ ăn do một đầu bếp từng đoạt giải chế biến.",
+      "Sự kiện sẽ có hơn 100 người tham dự.",
+      "Sự kiện sẽ kết thúc bằng lễ trao giải cho nhân viên Kitchen Designs.",
+      "Sự kiện sẽ có nhạc do một ban nhạc biểu diễn trực tiếp."
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Bộ phận Chăm sóc Khách hàng <customerservice@takembootcompany.com>\nTừ: Bella Meyers <b.meyers@leadmail.com>\nNgày: 15 tháng 8\nTiêu đề: Đơn hàng 13783\nXin chào,\nGần đây tôi đã đặt mua một đôi bốt cao bồi (Western boots) của quý công ty, mẫu Erin, cỡ 40, màu sô-cô-la. Đôi bốt đã được giao đến hôm qua, nhưng tiếc là màu thực tế khác với màu trong ảnh trên trang web của quý công ty. Tôi đã định mang đôi bốt này đến một sự kiện đặc biệt vào tháng tới, nhưng chúng sẫm màu hơn nhiều so với tôi nghĩ và không hợp với bộ trang phục tôi đã chọn.\nTôi muốn đổi đôi bốt này lấy một đôi khác cùng mẫu, cùng cỡ nhưng màu đất nung (terracotta). Xin vui lòng cho tôi biết cách thực hiện. Trước đây tôi đã mua nhiều đôi bốt của quý công ty và luôn hài lòng với độ bền và sự thoải mái của chúng.\nBella Meyers"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Bella Meyers <b.meyers@leadmail.com>\nTừ: Bộ phận Chăm sóc Khách hàng <customerservice@takembootcompany.com>\nNgày: 16 tháng 8\nTiêu đề: RE: Đơn hàng 13783\nKính gửi bà Meyers,\nCảm ơn bà đã gửi email. Tôi rất tiếc vì bà không hài lòng với đơn hàng của mình. Chúng tôi sẵn lòng sắp xếp đổi hàng, miễn là đôi bốt bà muốn trả lại chưa qua sử dụng.\nHiện tại, bốt có cỡ, mẫu và màu bà yêu cầu đã hết hàng. Vì là một công ty nhỏ nên không phải lúc nào chúng tôi cũng có đủ hàng trong kho. Ngoài màu bà đã mua, hiện chúng tôi còn bốt Erin cỡ của bà với các màu sau: màu cát (sand) và xanh rừng (forest). Vì bà thích màu nhạt hơn, tôi đề xuất màu cát. Đây là một tông màu ấm và rất dễ phối đồ. Ngoài ra, chúng tôi còn có những mẫu khác với màu bà ưa thích, trong đó có bốt Viola, mẫu được ưa chuộng nhất của chúng tôi.\nXin vui lòng cho tôi biết nếu bà muốn đổi đôi bốt lấy bất kỳ lựa chọn nào ở trên. Nếu vậy, tôi có thể gửi cho bà qua email một nhãn gửi trả hàng đã trả trước bưu phí để bà in tại nhà.\nCảm ơn bà đã tin dùng sản phẩm của chúng tôi. Nếu bà chưa đăng ký nhận bản tin của chúng tôi, tôi khuyên bà nên đăng ký. Chúng tôi có giảm giá cho các mẫu đã ngừng sản xuất.\nTrân trọng,\nBrendan Stephens, Nhân viên Chăm sóc Khách hàng\nTakem Boot Company"
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Email thứ nhất giải thích vấn đề gì?",
+     "opts": [
+      "Đơn hàng được nhận muộn hơn dự kiến.",
+      "Màu của một sản phẩm trên trang web không chính xác.",
+      "Một số đôi bốt không thoải mái như những đôi trước.",
+      "Một món hàng vô tình bị đặt nhầm cỡ."
+     ]
+    },
+    "182": {
+     "q": "Bà Meyers cho biết điều gì?",
+     "opts": [
+      "Bà là khách hàng thường xuyên của Takem Boot Company.",
+      "Bà vẫn cần mua trang phục cho một sự kiện.",
+      "Bà gặp khó khăn khi sử dụng một trang web.",
+      "Bà thích bốt màu tối."
+     ]
+    },
+    "183": {
+     "q": "Màu nào hiện KHÔNG có sẵn cho bốt mẫu Erin?",
+     "opts": [
+      "Màu cát (Sand)",
+      "Màu xanh rừng (Forest)",
+      "Màu sô-cô-la (Chocolate)",
+      "Màu đất nung (Terracotta)"
+     ]
+    },
+    "184": {
+     "q": "Email thứ hai gợi ý điều gì về Takem Boot Company?",
+     "opts": [
+      "Công ty có cửa hàng ở nhiều địa điểm.",
+      "Công ty tính phí vận chuyển đối với hàng trả lại.",
+      "Công ty bán được nhiều bốt Viola.",
+      "Đây là công ty bốt được ưa chuộng nhất trong khu vực."
+     ]
+    },
+    "185": {
+     "q": "Ông Stephens đề nghị làm gì?",
+     "opts": [
+      "In một tài liệu",
+      "Gửi nhãn vận chuyển qua email",
+      "Gửi danh mục sản phẩm",
+      "Giảm giá cho bốt mẫu mới"
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Jessica Marpone <jmarpone@halecityca.gov>\nTừ: Greg Tanner <gtanner@halecitynews.com>\nNgày: 1 tháng 7\nTiêu đề: Ý kiến của cộng đồng\nKính gửi bà Marpone,\nBài báo gần đây nhất của tôi về Công viên East Core đã nhận được khá nhiều bình luận trên mạng. Các bình luận đến từ những cư dân phàn nàn về cỏ dại mọc um tùm và cành cây gãy đổ trên Đường mòn Xanh lam (Blue Trail). Họ nói rằng Đường mòn Đỏ (Red Trail) vẫn trong tình trạng tốt, nhưng các vấn đề về bảo trì trên Đường mòn Xanh lam đã kéo dài khá lâu rồi.\nLà thành viên mới nhất của hội đồng thành phố, có lẽ bà chưa nghe nhiều lời phàn nàn. Tuy nhiên, nếu bà được báo cáo về tình hình này, tôi sẽ rất biết ơn nếu bà chia sẻ cho tôi bất kỳ thông tin cập nhật nào. Tôi đã liên hệ với ông Oscar Lunes, ủy viên phụ trách công viên, để xin ý kiến về việc này, nhưng ông ấy chưa phản hồi. Có người nói rằng có lẽ ông ấy đang bận chuẩn bị nghỉ hưu.\nTrân trọng,\nGreg Tanner\nHale City News"
+    },
+    {
+     "title": "Bài báo",
+     "text": "Hale City News\nSở Công viên Thành phố khởi động chương trình tình nguyện\nBài viết của Greg Tanner\nHale City (ngày 12 tháng 7) — Trước những lo ngại của cư dân về tình trạng các lối đi bộ đường dài tại Công viên East Core, Sở Công viên Hale City đã đưa ra lời giải thích và trình bày sơ lược kế hoạch bảo trì đường mòn.\n“Việc bảo trì đường mòn đang được chuyển từ chỗ do nhân viên thành phố thực hiện sang mô hình hoàn toàn do tình nguyện viên đảm nhận,” bà Helen Yancey, ủy viên phụ trách công viên mới được bổ nhiệm, cho biết. “Trước khi người tiền nhiệm của tôi thôi giữ chức sau hai mươi năm phục vụ thành phố, ông ấy đã bắt đầu sự chuyển đổi này. Hệ quả là việc bảo trì Đường mòn Xanh lam bị tạm ngừng.”\nBà Yancey nói thêm rằng mô hình tình nguyện sẽ giúp tiết kiệm chi phí và cho phép cư dân tham gia nhiều hơn vào hệ thống công viên. Theo đó, Sở Công viên Hale City đã lên lịch cho sự kiện dọn dẹp tình nguyện đầu tiên, Ngày Dọn dẹp Đường mòn, vào ngày 12 tháng 8, từ 9 giờ sáng đến 2 giờ chiều. Những ai muốn tham gia tình nguyện có thể đăng ký trực tuyến tại www.halecityparks.org/events."
+    },
+    {
+     "title": "Trang web",
+     "text": "Sở Công viên Hale City\nThông báo tháng 8\nNgày Dọn dẹp Đường mòn đầu tiên của Sở Công viên Hale City, được tổ chức vào ngày 8 tháng 8, đã thành công tốt đẹp. Một nhóm tình nguyện viên nhiệt tình đã dọn sạch rác và cỏ dại trên Đường mòn Xanh lam tại Công viên East Core, giúp lối đi sạch sẽ và sử dụng được ngay trước buổi trưa của một ngày nắng đẹp và ấm áp.\nXin gửi lời cảm ơn đặc biệt đến những người tham gia sau đây.\n• Amy Harris, vì đã điều phối hoạt động của các tình nguyện viên và mang đồ uống đến\n• Jason Skoda, cư dân khu East Heights lân cận, vì đã cho đội tình nguyện viên mượn máy tỉa cây chạy điện, kéo tỉa cành và cào\nChúng tôi khuyến khích cư dân thường xuyên truy cập trang này để biết về các sự kiện tình nguyện sắp tới."
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Tại sao ông Tanner viết email?",
+     "opts": [
+      "Để báo cho cấp trên về một sự kiện sắp diễn ra",
+      "Để hỏi thông tin về việc bảo trì đường mòn",
+      "Để thảo luận về việc mở rộng một công viên thành phố",
+      "Để chúc mừng một thành viên mới của hội đồng thành phố"
+     ]
+    },
+    "187": {
+     "q": "Có thể suy ra điều gì về bà Yancey?",
+     "opts": [
+      "Bà là người thay thế ông Lunes.",
+      "Bà sống gần Công viên East Core.",
+      "Bà đào tạo các tình nguyện viên mới của công viên.",
+      "Bà là chuyên gia gây quỹ."
+     ]
+    },
+    "188": {
+     "q": "Điều gì đã làm gián đoạn việc bảo trì Đường mòn Xanh lam?",
+     "opts": [
+      "Việc mở rộng Đường mòn Đỏ",
+      "Một thay đổi chính sách của sở",
+      "Một buổi tụ họp đông người tại công viên",
+      "Một đợt thời tiết mưa ẩm kéo dài"
+     ]
+    },
+    "189": {
+     "q": "Điều gì nhiều khả năng đúng về Ngày Dọn dẹp Đường mòn?",
+     "opts": [
+      "Ông Tanner là người lên kế hoạch ban đầu cho sự kiện.",
+      "Công việc mất hai ngày mới hoàn thành.",
+      "Các tình nguyện viên đã tham dự một buổi đào tạo trước sự kiện.",
+      "Ngày dọn dẹp đường mòn đã bị thay đổi."
+     ]
+    },
+    "190": {
+     "q": "Theo trang web, một cư dân sống gần đó đã cung cấp gì cho các tình nguyện viên?",
+     "opts": [
+      "Đồ ăn sáng",
+      "Lời khuyên về đi bộ đường dài để rèn luyện sức khỏe",
+      "Dụng cụ làm vườn, chăm sóc cảnh quan",
+      "Phương tiện đưa đón đến công viên"
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Thư điện tử 1 kèm bảng",
+     "text": "Thư điện tử\nĐến: Toàn thể nhân viên\nTừ: Miranda Noonan\nNgày: 26 tháng 6\nTiêu đề: Buổi đấu giá tác phẩm nghệ thuật\nTệp đính kèm: Các tác phẩm quyên tặng\nThân gửi toàn thể nhân viên,\nCông ty Luật Ogunsanya and Bolden sắp tổ chức buổi đấu giá tác phẩm nghệ thuật thường niên, với toàn bộ số tiền thu được dùng để xây dựng một khu vườn cộng đồng. Nhiều nghệ sĩ địa phương dự định quyên tặng tác phẩm cho buổi đấu giá của chúng ta, và như mọi năm, chúng tôi khuyến khích tất cả những nghệ sĩ nghiệp dư trong công ty cũng quyên tặng tác phẩm. Hãy lấy cọ vẽ và bút chì ra và thỏa sức sáng tạo. Được thấy tác phẩm của đồng nghiệp treo cạnh tác phẩm của các nghệ sĩ chuyên nghiệp luôn là một niềm vui!\nBuổi đấu giá năm nay sẽ diễn ra tại Khách sạn và Nhà hàng Seven Gates vào thứ Sáu, ngày 27 tháng 7, lúc 7 giờ tối. Sự kiện sẽ được tổ chức tại nhà hàng của khách sạn, nơi có hệ thống ánh sáng rất phù hợp với mục đích của chúng ta.\nTôi đã đính kèm một bảng liệt kê các tác phẩm của nghệ sĩ chuyên nghiệp đã được quyên tặng cho đến nay. Nếu bạn muốn đóng góp trong năm nay, vui lòng gửi email cho tôi thông tin chi tiết về tác phẩm của bạn. Xin lưu ý rằng ảnh chụp, tranh vẽ màu và tranh vẽ phác họa là những loại hình được ưa chuộng nhất. Tuy nhiên, một nghệ sĩ địa phương đã quyên tặng một tác phẩm điêu khắc lớn, và tác phẩm này sẽ là tâm điểm của buổi đấu giá. Ngoài tác phẩm đó, chúng tôi chỉ nhận các tác phẩm điêu khắc cao dưới 50 cm.\nTrân trọng,\nMiranda Noonan, Trưởng ban tổ chức đấu giá\n\nĐấu giá Nghệ thuật Ogunsanya and Bolden: Tác phẩm quyên tặng của các nghệ sĩ địa phương\nTên | Tên tác phẩm và chất liệu | Kích thước\nBrian Healey | Surface of the Moon – “Bề mặt Mặt Trăng” (ảnh chụp) | 45 cm x 76 cm\nMichaela Green | Streetlight – “Đèn đường” (tác phẩm điêu khắc) | 90 cm\nShinji Hasegawa | Shuki—Artist's Dog – “Shuki, chú chó của nghệ sĩ” (tranh vẽ phác họa) | 30 cm x 45 cm\nKim Cheung | Cornfield Sunrise – “Bình minh trên cánh đồng ngô” (tranh vẽ màu) | 40 cm x 70 cm"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Thư điện tử\nĐến: Miranda Noonan\nTừ: Omonuwa Orou\nNgày: 29 tháng 6\nTiêu đề: Re: Buổi đấu giá tác phẩm nghệ thuật\nChào bà Noonan,\nNăm nay tôi lại dự định đóng góp một tác phẩm nghệ thuật, nhưng tôi nhận thấy chủ đề của nó rất giống với chủ đề của một tác phẩm khác được liệt kê trong tệp đính kèm email của bà. Tôi đã vẽ một vườn cây ăn quả gần nhà bố mẹ tôi vào đúng lúc mặt trời vừa nhô lên phía trên khu vườn. Tôi có thể đề nghị đặt bức tranh của tôi cách xa tác phẩm tương tự kia được không?\nCảm ơn bà,\nOmonuwa Orou"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Mục đích của email thứ nhất là gì?",
+     "opts": [
+      "Để đặt làm một tác phẩm nghệ thuật",
+      "Để nhấn mạnh tầm quan trọng của các khu vườn cộng đồng",
+      "Để thông báo cho nhân viên về một sự kiện sắp diễn ra",
+      "Để chia sẻ thông tin về các nghệ sĩ địa phương"
+     ]
+    },
+    "192": {
+     "q": "Tại sao bà Noonan nhận xét về địa điểm tổ chức sự kiện?",
+     "opts": [
+      "Để trấn an nhân viên rằng không gian sẽ không quá đông đúc",
+      "Để giải thích lý do địa điểm này phù hợp với sự kiện",
+      "Để đảm bảo khách mời ăn mặc phù hợp",
+      "Để giải thích lý do công ty quyên góp tiền"
+     ]
+    },
+    "193": {
+     "q": "Nghệ sĩ nào đã quyên tặng tác phẩm tâm điểm của buổi đấu giá?",
+     "opts": [
+      "Brian Healey",
+      "Michaela Green",
+      "Shinji Hasegawa",
+      "Kim Cheung"
+     ]
+    },
+    "194": {
+     "q": "Điều gì được nêu về ông Orou?",
+     "opts": [
+      "Ông đã từng quyên tặng tác phẩm nghệ thuật trước đây.",
+      "Ông muốn tác phẩm của mình được treo gần lối vào.",
+      "Ông thường vẽ tranh vào mỗi buổi sáng.",
+      "Ông đã mời bố mẹ đến dự sự kiện."
+     ]
+    },
+    "195": {
+     "q": "Tác phẩm nào có chủ đề giống với bức tranh của ông Orou?",
+     "opts": [
+      "Surface of the Moon (Bề mặt Mặt Trăng)",
+      "Streetlight (Đèn đường)",
+      "Shuki—Artist's Dog (Shuki, chú chó của nghệ sĩ)",
+      "Cornfield Sunrise (Bình minh trên cánh đồng ngô)"
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Haruka Maeda <hmaeda@frantaexports.co.uk>\nTừ: Jerome Lennox <j.lennox@silkmail.co.uk>\nNgày: 7 tháng 5\nTiêu đề: Vị trí tuyển dụng 3723\nTệp đính kèm: lennox_resume\nKính gửi bà Maeda,\nTôi viết thư này liên quan đến vị trí quản lý văn phòng đang tuyển (mã 3723) tại Franta Exports ở Liverpool, quê nhà của tôi. Với tám năm kinh nghiệm trong lĩnh vực quản lý văn phòng và hành chính, tôi tin rằng mình có đủ kỹ năng và chuyên môn cần thiết để làm tốt vai trò này. Ở vị trí hiện tại là quản lý văn phòng tại Wyler International, tôi chịu trách nhiệm quản lý mọi mặt hoạt động của văn phòng, bao gồm lập ngân sách, sắp xếp lịch làm việc và quản lý nhân sự. Tôi xin gửi kèm sơ yếu lý lịch của mình.\nTôi rất hào hứng với khả năng được đem kỹ năng và kinh nghiệm của mình đóng góp cho Franta Exports. Tôi mong sớm nhận được hồi âm của bà.\nTrân trọng,\nJerome Lennox"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Jerome Lennox <j.lennox@silkmail.co.uk>\nTừ: Haruka Maeda <hmaeda@frantaexports.co.uk>\nNgày: 23 tháng 5\nTiêu đề: Buổi phỏng vấn sắp tới\nKính gửi ông Lennox,\nVui lòng trả lời email này để xác nhận ông sẽ tham gia buổi phỏng vấn qua điện thoại với Franta Exports. Ông được xếp lịch phỏng vấn với bà Alisha Scott lúc 11 giờ sáng ngày 28 tháng 5 cho vị trí quản lý văn phòng.\nBuổi phỏng vấn đầu tiên của ông được sắp xếp dưới hình thức cuộc gọi trực tuyến. Ông có thể gọi từ điện thoại thông minh hoặc máy tính. Tuy nhiên, vui lòng đảm bảo rằng ông có kết nối Internet ổn định. Chúng tôi sẽ gửi cho ông một tin nhắn 30 phút trước giờ phỏng vấn kèm hướng dẫn chi tiết.\nTrong vòng hai ngày sau buổi phỏng vấn trực tuyến, chúng tôi sẽ thông báo cho ông biết liệu chúng tôi có muốn sắp xếp một buổi gặp trực tiếp tiếp theo tại trụ sở chính ở Portsmouth hay không.\nTrân trọng,\nHaruka Maeda, Chuyên viên Nhân sự"
+    },
+    {
+     "title": "Biển thông báo",
+     "text": "Chào mừng quý khách đến với Văn phòng Liverpool của Franta Exports!\nGiờ làm việc: Thứ Hai đến thứ Bảy, từ 8 giờ sáng đến 4 giờ chiều\nQuản lý văn phòng: Jerome Lennox\nFranta Exports có mười tám văn phòng trên toàn thế giới, trong đó có năm văn phòng tại Vương quốc Anh ở các địa điểm thuận tiện sau.\n• 732 Park Avenue, Portsmouth PO5 3QQ (Trụ sở chính tại Vương quốc Anh)\n• 10 Donegal Lane, Belfast BT1 3JF\n• 660 Richmond Avenue, Cardiff CF24 2PX\n• 42 Church Road, Edinburgh EH4 6DU\n• 9233 Victoria Street, Liverpool CH44 6PX"
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Mục đích của email thứ nhất là gì?",
+     "opts": [
+      "Để bày tỏ sự quan tâm đến một vị trí đang tuyển",
+      "Để trả lời câu hỏi về một công việc văn phòng",
+      "Để thông báo về một cuộc họp đã được lên kế hoạch",
+      "Để xin chuyển sang một văn phòng khác"
+     ]
+    },
+    "197": {
+     "q": "Trong email thứ hai, bà Maeda yêu cầu ông Lennox làm gì?",
+     "opts": [
+      "Đến văn phòng của bà Scott",
+      "Dời lịch một cuộc gọi hội nghị qua điện thoại",
+      "Hoàn thành một khảo sát trực tuyến",
+      "Xác nhận lịch hẹn phỏng vấn"
+     ]
+    },
+    "198": {
+     "q": "Tấm biển cho biết điều gì?",
+     "opts": [
+      "Văn phòng Liverpool của Franta Exports mở cửa vào Chủ nhật đến 4 giờ chiều.",
+      "Franta Exports hiện đang tuyển quản lý văn phòng.",
+      "Franta Exports có văn phòng ở nhiều quốc gia.",
+      "Franta Exports có mười tám văn phòng tại Vương quốc Anh."
+     ]
+    },
+    "199": {
+     "q": "Có thể kết luận gì về ông Lennox?",
+     "opts": [
+      "Ông đã phỏng vấn cho một vị trí quản lý ở Cardiff.",
+      "Ông đã được tuyển vào làm việc tại một văn phòng ở quê nhà.",
+      "Ông phải đi công tác khắp Vương quốc Anh.",
+      "Ông làm việc cùng địa điểm với bà Scott."
+     ]
+    },
+    "200": {
+     "q": "Buổi gặp tiếp theo của ông Lennox được tổ chức ở đâu?",
+     "opts": [
+      "Tại 732 Park Avenue",
+      "Tại 10 Donegal Lane",
+      "Tại 660 Richmond Avenue",
+      "Tại 42 Church Road"
+     ]
+    }
+   }
+  }
+ }
+}

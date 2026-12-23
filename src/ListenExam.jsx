@@ -1,8 +1,9 @@
 // Làm đề nghe: phát liên tục audio của cả đề (hoặc các Part đã chọn) như phòng thi, tô phiếu trả lời,
-// nộp bài → điểm theo Part, điểm quy đổi ước tính (full test) và danh sách câu sai để xem lại.
+// nộp bài → điểm theo Part, điểm quy đổi ước tính (full test) và phần chữa đề: bài nghe + bản dịch,
+// từng đáp án kèm bản dịch, đáp án đúng / đã chọn và giải thích.
 // File audio ETS đã gồm lời dẫn, câu hỏi và khoảng dừng sau mỗi câu → chỉ cần nối các file với một quãng nghỉ ngắn.
-import React, { useEffect, useMemo, useRef, useState } from "react";
-import { Play, Pause, RotateCcw, ChevronLeft, ChevronRight, Send, Timer, Headphones, CheckCircle2, XCircle, MinusCircle, ArrowLeft, Trophy, ListChecks, Image as ImageIcon, Volume2, Flag } from "lucide-react";
+import React, { Fragment, useEffect, useMemo, useRef, useState } from "react";
+import { Play, Pause, RotateCcw, ChevronLeft, ChevronRight, ChevronDown, Send, Timer, Headphones, CheckCircle2, XCircle, MinusCircle, ArrowLeft, Trophy, ListChecks, Image as ImageIcon, Volume2, Flag, Languages, Lightbulb, ChevronsUpDown, ExternalLink } from "lucide-react";
 import { results as logResults } from "./study-log.js";
 import { celebrate } from "./sound.js";
 import "./listen-exam.css";
@@ -40,7 +41,7 @@ export function ListenExam({ data, test, parts: partsParam, mode: modeParam, sto
 
   if (phase === "setup")
     return <Setup t={t} data={data} items={items} qs={qs} parts={parts} setParts={setParts} mode={mode} setMode={setMode} store={store} onStart={() => setPhase("run")} />;
-  if (phase === "result" && result) return <Result t={t} res={result} onAgain={() => (setResult(null), setPhase("setup"))} />;
+  if (phase === "result" && result) return <Result t={t} items={items} res={result} onAgain={() => (setResult(null), setPhase("setup"))} />;
   return (
     <Run
       t={t}
@@ -172,7 +173,7 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
   const [i, setI] = useState(0),
     [ans, setAns] = useState({}),
     [paused, setPaused] = useState(false),
-    [ended, setEnded] = useState(false),
+    [endedAt, setEndedAt] = useState(-1), // chỉ số câu vừa phát hết audio
     [time, setTime] = useState(0),
     [dur, setDur] = useState(0),
     [err, setErr] = useState(""),
@@ -182,9 +183,15 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
   const el = useRef(null),
     pre = useRef(null),
     timer = useRef(0),
-    pausedRef = useRef(false);
+    pausedRef = useRef(false),
+    iRef = useRef(0);
   if (!el.current) el.current = new Audio();
   pausedRef.current = paused;
+  iRef.current = i;
+  // "hết audio" gắn với đúng câu đã phát xong: sang câu mới thì tự thành false ngay trong
+  // lần render đó, không còn sót trạng thái của câu trước (lỗi cũ: sang câu cuối là đếm
+  // ngược tự nộp chạy luôn trong khi audio câu cuối mới bắt đầu)
+  const ended = endedAt === i;
   const it = items[i];
   const last = i === items.length - 1;
   const free = mode === "free";
@@ -196,7 +203,7 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
     const a = el.current;
     a.preload = "auto";
     const on = {
-      ended: () => setEnded(true),
+      ended: () => setEndedAt(iRef.current),
       timeupdate: () => setTime(a.currentTime),
       loadedmetadata: () => setDur(a.duration),
       error: () => setErr("Không phát được audio của câu này."),
@@ -215,7 +222,7 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
   useEffect(() => {
     const a = el.current;
     clearTimeout(timer.current);
-    setEnded(false);
+    setEndedAt(-1);
     setTime(0);
     setDur(0);
     setErr("");
@@ -261,12 +268,14 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
   const goto = (k) => {
     if (k < 0 || k >= items.length) return;
     setOver(null);
+    setEndedAt(-1);
     setI(k);
   };
   const replay = () => {
     const a = el.current;
     a.currentTime = 0;
-    setEnded(false);
+    setEndedAt(-1);
+    setOver(null); // nghe lại câu cuối thì dừng đếm ngược, hết audio sẽ đếm lại từ đầu
     setPaused(false);
     a.play().catch(() => setNeedTap(true));
   };
@@ -485,9 +494,7 @@ function save(update, res, items, qs, ans) {
 }
 
 /* ---------------- kết quả ---------------- */
-function Result({ t, res, onAgain }) {
-  const [all, setAll] = useState(false);
-  const rows = all ? res.rows : res.rows.filter((r) => r.pick !== r.answer);
+function Result({ t, items, res, onAgain }) {
   const pct = Math.round((res.ok / res.total) * 100);
   const tone = pct >= 85 ? "good" : pct >= 60 ? "mid" : "bad";
   return (
@@ -534,39 +541,7 @@ function Result({ t, res, onAgain }) {
         </ul>
       </section>
 
-      <section className="lx-card">
-        <div className="lx-review-h">
-          <h2>{all ? "Tất cả câu" : `Câu sai và bỏ trống (${res.rows.filter((r) => r.pick !== r.answer).length})`}</h2>
-          <button type="button" onClick={() => setAll(!all)}>
-            {all ? "Chỉ câu sai" : "Xem tất cả"}
-          </button>
-        </div>
-        {rows.length ? (
-          <ul className="lx-review">
-            {rows.map((r) => {
-              const st = !r.pick ? "skip" : r.pick === r.answer ? "ok" : "no";
-              const Icon = st === "ok" ? CheckCircle2 : st === "no" ? XCircle : MinusCircle;
-              return (
-                <li key={r.q} className={st}>
-                  <Icon size={16} />
-                  <b>Câu {r.q}</b>
-                  <span className="lx-rv-q">{r.question || PART_INFO[r.part][1]}</span>
-                  <span className="lx-rv-a">
-                    {r.pick ? <>Bạn: <em>{r.pick}</em></> : "Bỏ trống"} · Đáp án: <em>{r.answer}</em>
-                  </span>
-                  <a href={`#/listening?id=${r.id}&tab=script`}>
-                    <Volume2 size={13} /> Nghe lại
-                  </a>
-                </li>
-              );
-            })}
-          </ul>
-        ) : (
-          <p className="lx-perfect">
-            <CheckCircle2 size={16} /> Không sai câu nào. Xuất sắc!
-          </p>
-        )}
-      </section>
+      <Review items={items} res={res} />
 
       <div className="lx-end">
         <button type="button" className="lx-primary" onClick={onAgain}>
@@ -574,6 +549,266 @@ function Result({ t, res, onAgain }) {
         </button>
         <a href={`#/listening?t=${t.test}`}>Về trang Luyện nghe</a>
       </div>
+    </div>
+  );
+}
+
+/* ---------------- chữa đề: bài nghe + bản dịch + từng đáp án ---------------- */
+// Bản dịch tiếng Việt & giải thích: mỗi đề một file src/listen/vi/T01.json…, chỉ tải khi cần.
+const VI_FILES = import.meta.glob("./listen/vi/T*.json", { import: "default" });
+const viCache = {};
+function useViTest(prefix) {
+  const path = `./listen/vi/${prefix}.json`;
+  const [vi, setVi] = useState(() => viCache[path] || null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    if (viCache[path]) return setVi(viCache[path]);
+    if (!VI_FILES[path]) return setFailed(true);
+    let alive = true;
+    VI_FILES[path]().then(
+      (d) => {
+        viCache[path] = d;
+        if (alive) setVi(d);
+      },
+      () => alive && setFailed(true),
+    );
+    return () => {
+      alive = false;
+    };
+  }, [path]);
+  return { vi, loading: !vi && !failed };
+}
+
+// Giải thích: trích dẫn tiếng Anh “…” in nghiêng, nhãn (A)…(D) in đậm.
+const richWhy = (s) =>
+  s.split(/(“[^”]*”|\([A-D]\))/).map((p, i) =>
+    p.startsWith("“") ? (
+      <i key={i} lang="en">
+        {p}
+      </i>
+    ) : /^\([A-D]\)$/.test(p) ? (
+      <b key={i}>{p}</b>
+    ) : (
+      <Fragment key={i}>{p}</Fragment>
+    ),
+  );
+
+const VI_PREF = "ets-lx-vi";
+const qRange = (it) => (it.group ? `Câu ${it.group.replace("-", "–")}` : `Câu ${it.q}`);
+const stOf = (pick, answer) => (!pick ? "skip" : pick === answer ? "ok" : "no");
+
+function Review({ items, res }) {
+  const picks = useMemo(() => Object.fromEntries(res.rows.map((r) => [r.q, r.pick])), [res]);
+  const isWrong = (q) => picks[q.q] !== q.answer;
+  const nWrong = res.rows.filter((r) => r.pick !== r.answer).length;
+  const [filter, setFilter] = useState(nWrong ? "wrong" : "all");
+  const [part, setPart] = useState(0);
+  const [showVi, setShowVi] = useState(() => localStorage.getItem(VI_PREF) !== "0");
+  const [expand, setExpand] = useState(null); // null: mặc định (mở sẵn vài bài đầu), true/false: mở/thu gọn hết
+  const { vi, loading } = useViTest(items[0]?.id.slice(0, 3) || "");
+  const audio = useRef(null);
+  const [playing, setPlaying] = useState("");
+  useEffect(() => () => audio.current?.pause(), []);
+
+  const toggleVi = () => {
+    const v = !showVi;
+    setShowVi(v);
+    try {
+      localStorage.setItem(VI_PREF, v ? "1" : "0");
+    } catch {}
+  };
+  const play = (it) => {
+    const a = (audio.current ||= new Audio());
+    if (playing === it.id) {
+      a.pause();
+      return setPlaying("");
+    }
+    a.src = MEDIA + "audio/" + it.audio;
+    a.onended = () => setPlaying("");
+    a.play().then(
+      () => setPlaying(it.id),
+      () => setPlaying(""),
+    );
+  };
+
+  const partsIn = [...new Set(items.map((x) => x.part))];
+  const list = items.filter((x) => (!part || x.part === part) && (filter === "all" || questionsOf(x).some(isWrong)));
+  const OPEN_FIRST = 3;
+  return (
+    <section className="lx-card lx-rev">
+      <div className="lx-rev-head">
+        <h2>Chữa đề</h2>
+        <p>Bài nghe kèm bản dịch, từng đáp án kèm nghĩa tiếng Việt, đáp án đúng và giải thích.</p>
+      </div>
+      <div className="lx-rev-tools">
+        <div className="lx-seg" role="group" aria-label="Lọc câu">
+          <button type="button" className={filter === "wrong" ? "on" : ""} aria-pressed={filter === "wrong"} onClick={() => (setFilter("wrong"), setExpand(null))}>
+            Câu sai & bỏ trống <b>{nWrong}</b>
+          </button>
+          <button type="button" className={filter === "all" ? "on" : ""} aria-pressed={filter === "all"} onClick={() => (setFilter("all"), setExpand(null))}>
+            Tất cả <b>{res.rows.length}</b>
+          </button>
+        </div>
+        {partsIn.length > 1 && (
+          <div className="lx-seg" role="group" aria-label="Lọc theo Part">
+            <button type="button" className={!part ? "on" : ""} aria-pressed={!part} onClick={() => setPart(0)}>
+              Mọi Part
+            </button>
+            {partsIn.map((p) => (
+              <button key={p} type="button" className={part === p ? "on" : ""} aria-pressed={part === p} onClick={() => setPart(p)}>
+                P{p}
+              </button>
+            ))}
+          </div>
+        )}
+        <span className="lx-sp" />
+        <button type="button" className={"lx-chip" + (showVi ? " on" : "")} aria-pressed={showVi} onClick={toggleVi}>
+          <Languages size={14} /> Bản dịch
+        </button>
+        <button type="button" className="lx-chip" onClick={() => setExpand(expand !== true)}>
+          <ChevronsUpDown size={14} /> {expand === true ? "Thu gọn hết" : "Mở hết"}
+        </button>
+      </div>
+      {loading && showVi && <p className="lx-rev-note">Đang tải bản dịch…</p>}
+      {list.length ? (
+        <div className="lx-rev-list" key={`${filter}-${part}-${expand}`}>
+          {list.map((it, i) => (
+            <ReviewItem key={it.id} it={it} v={vi?.[it.id]} picks={picks} showVi={showVi} open={expand ?? i < OPEN_FIRST} playing={playing === it.id} onPlay={() => play(it)} />
+          ))}
+        </div>
+      ) : (
+        <p className="lx-perfect">
+          <CheckCircle2 size={16} /> {filter === "wrong" ? "Không sai câu nào. Xuất sắc!" : "Không có câu nào."}
+        </p>
+      )}
+    </section>
+  );
+}
+
+function ReviewItem({ it, v, picks, showVi, open, playing, onPlay }) {
+  const qs = questionsOf(it);
+  const solo = (it.speakers || []).length < 2;
+  return (
+    <details className={"lx-rc p" + it.part} open={open}>
+      <summary>
+        <span className="lx-rc-part">P{it.part}</span>
+        <b className="lx-rc-n">{qRange(it)}</b>
+        <span className="lx-rc-sub">{it.part === 2 ? it.question : PART_INFO[it.part][1]}</span>
+        <span className="lx-pills">
+          {qs.map((q) => {
+            const st = stOf(picks[q.q], q.answer);
+            const Icon = st === "ok" ? CheckCircle2 : st === "no" ? XCircle : MinusCircle;
+            return (
+              <span key={q.q} className={"lx-pill " + st} title={st === "ok" ? "Đúng" : st === "no" ? `Chọn ${picks[q.q]}, đáp án ${q.answer}` : `Bỏ trống, đáp án ${q.answer}`}>
+                <Icon size={12} />
+                {qs.length > 1 && q.q}
+                {st !== "ok" && (
+                  <>
+                    {qs.length > 1 && " · "}
+                    {st === "no" ? `${picks[q.q]}→${q.answer}` : `→${q.answer}`}
+                  </>
+                )}
+              </span>
+            );
+          })}
+        </span>
+        <ChevronDown size={16} className="lx-rc-chev" aria-hidden="true" />
+      </summary>
+      <div className="lx-rc-body">
+        <div className="lx-rc-tools">
+          <button type="button" className={"lx-chip" + (playing ? " on" : "")} onClick={onPlay}>
+            {playing ? <Pause size={14} /> : <Volume2 size={14} />} {playing ? "Dừng" : "Nghe lại"}
+          </button>
+          <a className="lx-rc-link" href={`#/listening?id=${it.id}&tab=dict`}>
+            Luyện chép chính tả bài này <ExternalLink size={12} />
+          </a>
+        </div>
+        {it.image ? (
+          <div className="lx-rc-p1">
+            <img className="lx-rc-photo" src={MEDIA + "img/" + it.image} alt={`Tranh câu ${it.q}`} loading="lazy" />
+            {qs.map((q) => (
+              <QReview key={q.q} it={it} q={q} pick={picks[q.q]} vq={v?.qs?.[q.q]} showVi={showVi} />
+            ))}
+          </div>
+        ) : null}
+        {it.graphic && (
+          <figure className="lx-graphic">
+            <img src={MEDIA + "img/" + it.graphic} alt="Hình đi kèm" loading="lazy" />
+          </figure>
+        )}
+        {it.turns?.length > 0 && (
+          <div className="lx-script">
+            <h4>{it.part === 3 ? "Hội thoại" : "Bài nói"}</h4>
+            {it.turns.map((tn, k) => (
+              <p key={k} className={"lx-line" + (solo ? " solo" : "")}>
+                {!solo && <span className={"lx-spk " + String(tn.s || "")[0]}>{tn.s}</span>}
+                <span>
+                  <span lang="en">{tn.t}</span>
+                  {showVi && v?.turns?.[k] && <span className="lx-vi">{v.turns[k]}</span>}
+                </span>
+              </p>
+            ))}
+          </div>
+        )}
+        {!it.image &&
+          qs.map((q) => (
+            <QReview key={q.q} it={it} q={q} pick={picks[q.q]} vq={v?.qs?.[q.q]} showVi={showVi} />
+          ))}
+      </div>
+    </details>
+  );
+}
+
+function QReview({ it, q, pick, vq, showVi }) {
+  const st = stOf(pick, q.answer);
+  return (
+    <div className={"lx-rq " + st}>
+      <p className="lx-rq-q">
+        <b>{q.q}.</b>{" "}
+        {it.part === 1 ? (
+          "Chọn câu mô tả đúng bức tranh"
+        ) : (
+          <span>
+            <span lang="en">{q.question}</span>
+            {showVi && vq?.question && <span className="lx-vi">{vq.question}</span>}
+          </span>
+        )}
+      </p>
+      <ul className="lx-ropts">
+        {Object.keys(q.options).map((k) => {
+          const ok = k === q.answer,
+            mine = k === pick;
+          return (
+            <li key={k} className={ok ? "ok" : mine ? "no" : ""}>
+              <span className="lx-bub">{k}</span>
+              <span className="lx-ro-t">
+                <span lang="en">{q.options[k]}</span>
+                {showVi && vq?.options?.[k] && <span className="lx-vi">{vq.options[k]}</span>}
+              </span>
+              {(ok || mine) && (
+                <span className="lx-tags">
+                  {ok && <em className="lx-tag ok">Đáp án</em>}
+                  {mine && <em className={"lx-tag " + (ok ? "ok" : "no")}>Bạn chọn</em>}
+                </span>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+      {st === "skip" && <p className="lx-rq-skip">Bạn bỏ trống câu này.</p>}
+      {vq?.why && (
+        <details className="lx-why" open={st !== "ok"}>
+          <summary>
+            <Lightbulb size={13} /> Giải thích
+          </summary>
+          {vq.why
+            .split("\n")
+            .filter((l) => l.trim())
+            .map((l, i) => (
+              <p key={i}>{richWhy(l)}</p>
+            ))}
+        </details>
+      )}
     </div>
   );
 }

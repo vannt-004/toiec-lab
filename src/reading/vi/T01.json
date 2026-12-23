@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Bài giảng sẽ diễn ra lúc 6 giờ tối, sau đó người tham dự có thể đặt câu hỏi.",
+   "opts": [
+    "băng qua, khắp (giới từ)",
+    "sau, sau khi (giới từ)",
+    "bên trong (giới từ)",
+    "giữa, trong số (giới từ)"
+   ]
+  },
+  "102": {
+   "q": "Cửa hàng đồ cổ cuối cùng ở Pepper Valley sẽ đóng cửa vào tháng tới.",
+   "opts": [
+    "cuối cùng (adj)",
+    "kéo dài (v, ngôi 3 số ít)",
+    "đã kéo dài (quá khứ / V3)",
+    "lâu bền (adj) / đang kéo dài (V-ing)"
+   ]
+  },
+  "103": {
+   "q": "Cư dân Merryville sẽ nhận được thông tin cập nhật tình hình trực tuyến về dự án xây cầu đang được triển khai.",
+   "opts": [
+    "bản cập nhật (n)",
+    "sự thay đổi (n)",
+    "khoản thanh toán (n)",
+    "lời yêu cầu (n)"
+   ]
+  },
+  "104": {
+   "q": "Nhờ nhiều năm lãnh đạo các tổ chức truyền thông, bà Ayo đã được chọn để nhận Giải thưởng Báo chí Dowel.",
+   "opts": [
+    "cô ấy (đại từ chủ ngữ)",
+    "của cô ấy (tính từ sở hữu) / cô ấy (tân ngữ)",
+    "cái của cô ấy (đại từ sở hữu)",
+    "chính cô ấy (đại từ phản thân)"
+   ]
+  },
+  "105": {
+   "q": "Để ngăn chặn sự lây lan của vi-rút máy tính, đừng mở những thư điện tử đáng ngờ.",
+   "opts": [
+    "sự gián đoạn, chỗ vỡ (n)",
+    "sự lan truyền, lây lan (n)",
+    "sự cân bằng (n)",
+    "bề mặt (n)"
+   ]
+  },
+  "106": {
+   "q": "Người quản lý tuyển dụng đã xem xét cẩn thận sơ yếu lý lịch và trình độ của từng ứng viên.",
+   "opts": [
+    "chu đáo, biết quan tâm (adj)",
+    "cẩn thận (adj)",
+    "một cách cẩn thận (adv)",
+    "sự cẩn thận (n)"
+   ]
+  },
+  "107": {
+   "q": "Vào tháng 10, ông Sakamoto sẽ sang New Zealand và ông sẽ giám sát việc khai trương chi nhánh mới tại Auckland.",
+   "opts": [
+    "bởi vì (liên từ)",
+    "ngoài ra (trạng từ nối)",
+    "và (liên từ)",
+    "trước khi, trước (giới từ)"
+   ]
+  },
+  "108": {
+   "q": "Tarateer Pharmaceuticals đang đa dạng hóa dòng sản phẩm của mình để bổ sung cả các loại thuốc không kê đơn.",
+   "opts": [
+    "để lót / xếp thành hàng (to + V)",
+    "lớp lót (n) / đang lót (V-ing)",
+    "được lót, có kẻ dòng (V3 / adj)",
+    "dòng (sản phẩm) (n)"
+   ]
+  },
+  "109": {
+   "q": "Dynart, Inc. liên tục tìm kiếm những cách mới để giảm lượng nhựa sử dụng.",
+   "opts": [
+    "tìm kiếm (v, ngôi 3 số ít)",
+    "người tìm kiếm (n)",
+    "để tìm kiếm (to + V)",
+    "đang tìm kiếm (V-ing)"
+   ]
+  },
+  "110": {
+   "q": "Các máy tính tiền tại Pirkle Books tự động tính toán lượng hàng tồn kho còn lại … số sách hiện có.",
+   "opts": [
+    "tính toán (v, nguyên mẫu)",
+    "máy tính (n)",
+    "đang tính toán (V-ing)",
+    "phép tính, sự tính toán (n)"
+   ]
+  },
+  "111": {
+   "q": "Nhóm sản phẩm đang thiết kế phần mềm lập bản đồ có thể định vị chính xác các khoáng sản dưới lòng đất.",
+   "opts": [
+    "vô hạn (adv)",
+    "chân thành (adv)",
+    "một cách chính xác (adv)",
+    "rất nhiều, đáng kể (adv)"
+   ]
+  },
+  "112": {
+   "q": "Theo Giám đốc điều hành Mayu Yamada, việc mở rộng nhà kho vào thời điểm này sẽ là thiếu trách nhiệm về mặt tài chính.",
+   "opts": [
+    "tài chính (n) / cấp vốn (v)",
+    "số liệu tài chính (n, số nhiều)",
+    "về mặt tài chính (adv)",
+    "nguồn vốn (n) / đang cấp vốn (V-ing)"
+   ]
+  },
+  "113": {
+   "q": "Các nhà phân tích không thể nói chắc chắn nhu cầu về xe tải điện trong khu vực sẽ như thế nào.",
+   "opts": [
+    "sự chắc chắn (n)",
+    "công lý, sự công bằng (n)",
+    "sự xuất sắc (n)",
+    "sự phủ nhận (n)"
+   ]
+  },
+  "114": {
+   "q": "Trong khuôn khổ chiến dịch tiếp thị, Elegancia Dishware đang tích cực thu thập ý kiến phản hồi từ khách hàng.",
+   "opts": [
+    "nhẹ nhàng (adv)",
+    "trung thành (adv)",
+    "tích cực, chủ động (adv)",
+    "sạch sẽ, gọn gàng (adv)"
+   ]
+  },
+  "115": {
+   "q": "Vườn mưa được thiết kế để hấp thụ nước nhằm ngăn tình trạng ngập lụt trên các tuyến đường địa phương.",
+   "opts": [
+    "thu hút, tham gia (v)",
+    "trải qua (v)",
+    "hấp thụ (v)",
+    "áp đảo, làm choáng ngợp (v)"
+   ]
+  },
+  "116": {
+   "q": "Chương trình đào tạo của Theta Industries nhằm nâng cao năng suất của các hệ thống sản xuất của công ty.",
+   "opts": [
+    "nhà sản xuất (n, chỉ người / công ty)",
+    "được sản xuất (V2 / V3)",
+    "năng suất, hiệu quả (adj)",
+    "năng suất (n)"
+   ]
+  },
+  "117": {
+   "q": "Hội đồng quản trị đã biểu quyết thưởng cho ông Mitrakos một khoản tiền vì vai trò của ông trong việc giành được hợp đồng quốc tế.",
+   "opts": [
+    "trong (giới từ)",
+    "tại, ở (giới từ)",
+    "ngoại trừ (giới từ)",
+    "tách rời, riêng ra (adv)"
+   ]
+  },
+  "118": {
+   "q": "Giám đốc tài chính đã phê duyệt để dự án có thể được tiến hành.",
+   "opts": [
+    "dọc theo (giới từ / adv)",
+    "hơn nữa (trạng từ nối)",
+    "một cách thận trọng (adv)",
+    "để, nhằm (liên từ)"
+   ]
+  },
+  "119": {
+   "q": "Bài báo mô tả những cách giúp người tìm việc bù đắp cho việc có ít kinh nghiệm làm việc.",
+   "opts": [
+    "trả lời (v)",
+    "bắt giữ, nắm bắt (v)",
+    "bù đắp (v, đi với for)",
+    "tích lũy (v)"
+   ]
+  },
+  "120": {
+   "q": "Ông Ellis và bà Barnes đều có trình độ rất cao, nhưng không ai trong hai người được nhận vào làm.",
+   "opts": [
+    "chính tôi (đại từ phản thân)",
+    "không ai (trong hai) (đại từ)",
+    "bất kỳ ai (đại từ)",
+    "bất cứ ai mà (đại từ quan hệ)"
+   ]
+  },
+  "121": {
+   "q": "Ennis Photography đã mua toàn bộ thiết bị chiếu sáng mới bất chấp chi phí cao.",
+   "opts": [
+    "mặc dù (liên từ)",
+    "tuy nhiên (trạng từ nối)",
+    "cho đến khi (liên từ / giới từ)",
+    "mặc dù, bất chấp (giới từ)"
+   ]
+  },
+  "122": {
+   "q": "Những cư dân Marburton muốn bán nhà nên liên hệ với đội ngũ từng đoạt giải thưởng tại Kwan Real Estate.",
+   "opts": [
+    "người bán (n)",
+    "đã bán (V2 / V3)",
+    "bán (v, nguyên mẫu)",
+    "việc bán (V-ing)"
+   ]
+  },
+  "123": {
+   "q": "Maswa Bistro đã bắt đầu một thỏa thuận hợp tác với nông dân địa phương để mua một lượng nông sản cố định mỗi tuần.",
+   "opts": [
+    "gây gián đoạn (adj)",
+    "hợp tác (adj)",
+    "biết ơn (adj)",
+    "lo ngại, quan tâm (adj)"
+   ]
+  },
+  "124": {
+   "q": "Các quy định hạn chế đỗ xe mới ở khu trung tâm của Thành phố Doyle đã vấp phải sự phản đối của cư dân và du khách.",
+   "opts": [
+    "hạn chế (v, ngôi 3 số ít)",
+    "bị hạn chế (V2 / V3, adj)",
+    "các quy định hạn chế (n, số nhiều)",
+    "đang hạn chế (V-ing)"
+   ]
+  },
+  "125": {
+   "q": "Vị trí thợ sửa ống nước đòi hỏi phải qua đào tạo kỹ lưỡng, ngay cả với những người đã học hành chăm chỉ ở trường kỹ thuật.",
+   "opts": [
+    "chăm chỉ, siêng năng (adv)",
+    "một cách khoa học (adv)",
+    "một cách khách quan (adv)",
+    "rõ ràng, dứt khoát (adv)"
+   ]
+  },
+  "126": {
+   "q": "Với cam kết giá cố định, Omega Cellular bảo đảm không tăng hóa đơn điện thoại trong ba năm.",
+   "opts": [
+    "sự bảo đảm, cam kết (n)",
+    "chắc chắn (adv)",
+    "làm yên lòng (adj / V-ing)",
+    "bảo đảm (v, ngôi 3 số ít)"
+   ]
+  },
+  "127": {
+   "q": "Trên cương vị giám đốc phân tích dữ liệu, ông Ko đã làm việc tại Lochston Ltd. với sự tận tâm lớn trong hơn hai mươi năm.",
+   "opts": [
+    "sự khấu trừ, suy luận (n)",
+    "sự sao chép, trùng lặp (n)",
+    "lời tuyên bố (n)",
+    "sự tận tụy, cống hiến (n)"
+   ]
+  },
+  "128": {
+   "q": "Căng tin của Bệnh viện Milltown phục vụ bữa trưa bảy ngày một tuần thay vì chỉ vào các ngày trong tuần.",
+   "opts": [
+    "lên đến, tối đa",
+    "như thể (liên từ)",
+    "mỗi lần, mỗi khi (liên từ)",
+    "thay vì"
+   ]
+  },
+  "129": {
+   "q": "Toàn bộ lượng gỗ xẻ tồn kho của cửa hàng đều đến từ một nhà cung cấp thương mại gần đó.",
+   "opts": [
+    "thuộc tài chính (adj)",
+    "mang tính khuyến mãi (adj)",
+    "thuộc hóa học (adj)",
+    "thương mại (adj)"
+   ]
+  },
+  "130": {
+   "q": "Với khoản phí chẩn đoán $95, các thợ máy của chúng tôi sẽ xác định những hạng mục cần sửa chữa.",
+   "opts": [
+    "được chẩn đoán (V2 / V3)",
+    "chẩn đoán (adj)",
+    "có thể chẩn đoán được (adj)",
+    "chẩn đoán (v, nguyên mẫu)"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Tờ rơi",
+   "text": "Hãy tìm đến Riessler Landscaping cho mọi nhu cầu về khu vườn của bạn\nRiessler Landscaping có mọi thứ bạn cần để tạo nên khu vườn mơ ước. Chúng tôi sẽ lắng nghe ý tưởng của bạn và đưa ra những gợi ý phù hợp với mong muốn làm vườn của bạn. [131] Mục tiêu của Riessler Landscaping là biến hình dung của bạn thành hiện thực. Riessler Landscaping có các loại cây thuộc nhiều chủng loại và kích cỡ, rực rỡ sắc màu bắt mắt quanh năm. Chắc chắn bạn sẽ tìm được thứ gì đó giúp tăng thêm [132] vẻ đẹp cho khu vườn của mình. Chúng tôi [133] cũng có đủ khả năng xây dựng ao nhỏ hoặc các tiểu cảnh nước khác. Và đúng như tên gọi, chúng tôi có thể đảm nhận cả những dự án cảnh quan quy mô lớn hơn — bất cứ điều gì bạn cần! Với hơn 40 năm hoạt động trong lĩnh vực thiết kế cảnh quan, chuyên môn [134] của chúng tôi là không ai sánh bằng.",
+   "qs": {
+    "131": {
+     "opts": [
+      "Các nhân viên của chúng tôi đã từng viết bài cho tờ báo địa phương.",
+      "Việc lắp đặt đèn có thể làm tăng hiệu ứng của một khu vườn được thiết kế đẹp.",
+      "Các đối thủ cạnh tranh trong vùng không thể đánh bại mức giá chúng tôi đưa ra.",
+      "Mục tiêu của Riessler Landscaping là biến hình dung của bạn thành hiện thực."
+     ]
+    },
+    "132": {
+     "opts": [
+      "năm (n, số nhiều)",
+      "không gian (n)",
+      "vẻ đẹp (n)",
+      "độ ẩm (n)"
+     ]
+    },
+    "133": {
+     "opts": [
+      "cũng (adv)",
+      "hiếm khi (adv)",
+      "bằng cách nào đó (adv)",
+      "tuy nhiên, dù vậy (trạng từ nối)"
+     ]
+    },
+    "134": {
+     "opts": [
+      "của nó (tính từ sở hữu)",
+      "của chúng tôi (tính từ sở hữu)",
+      "những người / cái khác (đại từ)",
+      "của họ (tính từ sở hữu)"
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Thư",
+   "text": "Ngày 10 tháng 1\nCindy Mulligan\n88 Manchester Road\nHARROGATE HG8 2MJ\nKính gửi bà Mulligan,\nChúng tôi rất vui mừng được kỷ niệm 30 năm bà gắn bó với Brandrix Distribution Centre. [135] Bà là một thành viên quý giá của đội ngũ chúng tôi. Sự tận tụy, lòng trung thành và sự chăm chỉ của bà đã đóng góp rất lớn vào thành công của chúng tôi trong suốt những năm qua. Chúng tôi trân trọng tinh thần luôn theo đuổi sự xuất sắc của bà. Trong những năm qua, bà [136] đã thể hiện tinh thần chủ động và năng lực lãnh đạo.\nBà sẽ [137] sớm nhận được một tấm biển kỷ niệm qua đường bưu điện. Chúng tôi hy vọng món quà nhỏ thể hiện lòng biết ơn này sẽ nhắc bà nhớ rằng bà có ý nghĩa to lớn như thế nào đối với chúng tôi. Chúc mừng bà đã đạt được [138] cột mốc này. Cảm ơn bà đã là một phần của đại gia đình Brandrix.\nTrân trọng,\nLance Powar, Phó Chủ tịch phụ trách Nhân sự\nBrandrix Distribution Centre",
+   "qs": {
+    "135": {
+     "opts": [
+      "Chúng tôi đặc biệt trân trọng những khách hàng lâu năm.",
+      "Xin mời bà tham dự buổi tiệc mừng ngày lễ của chúng tôi.",
+      "Báo cáo thường niên của chúng tôi sẽ sớm được công bố.",
+      "Bà là một thành viên quý giá của đội ngũ chúng tôi."
+     ]
+    },
+    "136": {
+     "opts": [
+      "sẽ thể hiện (tương lai đơn)",
+      "phải thể hiện (động từ khuyết thiếu)",
+      "đã thể hiện (hiện tại hoàn thành)",
+      "đang thể hiện (hiện tại tiếp diễn)"
+     ]
+    },
+    "137": {
+     "opts": [
+      "sau đó, khi đó (adv)",
+      "sớm, chẳng bao lâu nữa (adv)",
+      "thay vào đó (adv)",
+      "tương tự như vậy (adv)"
+     ]
+    },
+    "138": {
+     "opts": [
+      "cột mốc (n)",
+      "sự đồng thuận (n)",
+      "điểm đến (n)",
+      "sự hiểu biết, thấu hiểu (n)"
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Thư điện tử",
+   "text": "Đến: Kay Berman <kberman@xmail.com>\nTừ: Ali Chaleby <achaleby@ralenciadesign.com>\nNgày: 21 tháng 8\nTiêu đề: Kế hoạch thiết kế phòng khách\nĐính kèm: Mẫu\nKính gửi bà Berman,\nNhóm thiết kế của tôi đang trong quá trình [139] hoàn thiện kế hoạch cho phòng khách của bà. Dựa trên cuộc trao đổi gần nhất của chúng ta, tôi đã chọn các loại sơn khác cho tường và đường viền. Bà vui lòng xem tệp đính kèm và quyết định xem bà có thích những [140] màu sắc mới đó hay không. Nếu không, vẫn chưa quá muộn để thay đổi. [141] Phải hai tuần nữa chúng tôi mới dự định bắt đầu thi công. Ý kiến của bà sẽ giúp chúng tôi chỉnh sửa thiết kế cho hoàn thiện trước khi bắt đầu.\nNếu bà có bất kỳ câu hỏi nào, xin vui lòng cho [142] tôi biết. Tôi mong sớm nhận được phản hồi của bà.\nTrân trọng,\nAli Chaleby, Ralencia Design",
+   "qs": {
+    "139": {
+     "opts": [
+      "hoàn thiện (V-ing / danh động từ)",
+      "hoàn thiện (v, nguyên mẫu)",
+      "đã được hoàn thiện (V2 / V3)",
+      "hoàn thiện (v, ngôi 3 số ít)"
+     ]
+    },
+    "140": {
+     "opts": [
+      "tổ chức (n, số nhiều)",
+      "lịch trình (n, số nhiều)",
+      "màu sắc (n, số nhiều)",
+      "thời gian, lần (n, số nhiều)"
+     ]
+    },
+    "141": {
+     "opts": [
+      "Tôi đã bắt đầu lên bản vẽ cho nhà bếp của bà.",
+      "Phải hai tuần nữa chúng tôi mới dự định bắt đầu thi công.",
+      "Phòng khách của bà đặc biệt rộng rãi và thoáng đãng.",
+      "Chúng tôi vẫn chưa nhận được khoản thanh toán hiện tại của bà."
+     ]
+    },
+    "142": {
+     "opts": [
+      "họ, chúng (đại từ tân ngữ)",
+      "cái của chúng tôi (đại từ sở hữu)",
+      "của anh ấy (tính từ / đại từ sở hữu)",
+      "tôi (đại từ tân ngữ)"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thư điện tử",
+   "text": "Đến: Marsha Zalen <mzalen@mansfield.com>\nTừ: Kaymar PCP <info@kaymarpcp.com>\nNgày: 8 tháng 9\nTiêu đề: Lần khám gần đây của bà\nKính gửi bà Zalen,\nCảm ơn bà đã đến khám gần đây tại Kaymar Primary Care Practice. Chúng tôi hy vọng bà thấy dịch vụ của chúng tôi [143] thỏa đáng, và chúng tôi luôn hoan nghênh các góp ý để cải thiện. Chúng tôi đã đăng [144] bản tóm tắt lần khám của bà lên cổng thông tin bệnh nhân. Bà vui lòng xem lại và cho chúng tôi biết nếu có bất kỳ câu hỏi nào.\nXin nhắc lại, bà có thể đăng nhập vào cổng thông tin để thực hiện nhiều việc khác nhau. [145] Chẳng hạn, bà có thể đặt lịch hẹn và thanh toán, xem tiền sử bệnh, xem kết quả xét nghiệm và yêu cầu cấp thêm thuốc theo đơn cũ. [146] Chúng tôi hy vọng bà sẽ sử dụng công cụ này để quản lý các nhu cầu chăm sóc sức khỏe của mình. Xin bà yên tâm rằng thông tin cá nhân của bà luôn được bảo mật an toàn.\nChúng tôi cảm ơn bà đã tin dùng dịch vụ và mong được tiếp tục phục vụ bà.\nKaymar Primary Care Practice",
+   "qs": {
+    "143": {
+     "opts": [
+      "hài lòng (adj, chỉ cảm xúc của người)",
+      "sự hài lòng (n)",
+      "thỏa đáng, đạt yêu cầu (adj)",
+      "một cách thỏa đáng (adv)"
+     ]
+    },
+    "144": {
+     "opts": [
+      "bức ảnh (n)",
+      "bức tranh, hình ảnh (n)",
+      "bản tóm tắt (n)",
+      "lịch trình (n)"
+     ]
+    },
+    "145": {
+     "opts": [
+      "Nhắc lại (cụm trạng từ nối)",
+      "Ví dụ, chẳng hạn (cụm trạng từ nối)",
+      "Nếu không thì (trạng từ nối)",
+      "Do đó, vì vậy (trạng từ nối)"
+     ]
+    },
+    "146": {
+     "opts": [
+      "Chúng tôi hy vọng bà sẽ sử dụng công cụ này để quản lý các nhu cầu chăm sóc sức khỏe của mình.",
+      "Nhân viên sẽ đóng cửa văn phòng sớm vào các chiều thứ Sáu.",
+      "Vui lòng nhớ đến văn phòng của chúng tôi sớm mười lăm phút.",
+      "Chúng tôi xin lỗi vì mọi nhầm lẫn về giờ hẹn của bà."
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Kính gửi Quý cư dân High View Apartments,\nRiverside Paving Company sẽ đến High View Apartments vào ngày 3 và 4 tháng 5 để trải lại mặt bãi đỗ xe. Tất cả phương tiện phải được di chuyển ra khỏi bãi trước 8 giờ sáng ngày 3 tháng 5 để công việc có thể bắt đầu. Cư dân có thể sử dụng lại bãi đỗ xe kể từ 8 giờ sáng ngày 5 tháng 5. Chúng tôi hiểu rằng việc phải tìm chỗ đỗ xe khác là bất tiện, nhưng điều này là cần thiết để công việc được hoàn thành trong hai ngày theo kế hoạch. Xin lưu ý rằng tất cả các chỗ đỗ xe sẽ được nới rộng, và một số chỗ có thể bị dời đi trong quá trình thi công. Quý vị sẽ nhận được thư điện tử thông báo nếu chỗ đỗ xe của mình bị dời xa hơn 20 mét so với chỗ cũ.\nCảm ơn sự hợp tác của quý vị,\nJudith Alvarez, Quản lý Tòa nhà"
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Mục đích của thông báo là gì?",
+     "opts": [
+      "Mời cư dân tham dự một cuộc họp vào ngày 3 tháng 5",
+      "Đề nghị góp ý về cơ sở vật chất của bãi đỗ xe",
+      "Thông báo cho cư dân về một dự án sắp diễn ra",
+      "Thông báo việc tăng phí đỗ xe"
+     ]
+    },
+    "148": {
+     "q": "Có thể suy ra điều gì về High View Apartments?",
+     "opts": [
+      "Khu căn hộ thu phí bảo trì hằng tháng của cư dân.",
+      "Khu căn hộ vừa tuyển một quản lý tòa nhà mới.",
+      "Khu căn hộ cho trải lại bãi đỗ xe mỗi năm.",
+      "Khu căn hộ phân cho người thuê những chỗ đỗ xe cố định."
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Carol Barger (10:45 sáng): Chào chị Seang.\nLeakhena Seang (10:55 sáng): Chào buổi sáng!\nCarol Barger (11:15 sáng): Có mười lăm học viên đã đăng ký lớp thực hành tranh khảm của chị vào ngày mai đấy. Nhiều hơn mùa hè năm ngoái năm người. Lớp của chị năm nào cũng đông hơn! Chị có sẵn đủ vật liệu cho chừng ấy học viên không?\nLeakhena Seang (11:23 sáng): Tôi có thừa để chia cho tất cả mọi người. Chúng ta sẽ làm các mẫu tranh khảm bằng những mảnh thủy tinh biển tôi nhặt được trong kỳ nghỉ hè năm ngoái. Đó là những mảnh chai màu nâu, xanh lá và xanh dương bị sóng đánh dạt vào bãi biển. Cát đã mài nhẵn hết các cạnh sắc, nên mọi người dùng hoàn toàn an toàn.\nCarol Barger (11:30 sáng): Nghe hay quá. Hẹn gặp chị ở bữa sáng ngày mai nhé."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Công việc của bà Seang nhiều khả năng là gì?",
+     "opts": [
+      "Thợ làm thủy tinh",
+      "Giảng viên mỹ thuật",
+      "Nhân viên cứu hộ bãi biển",
+      "Người quản lý chương trình"
+     ]
+    },
+    "150": {
+     "q": "Vào lúc 11:23 sáng, bà Seang ngụ ý điều gì khi viết: “Tôi có thừa để chia cho tất cả mọi người”?",
+     "opts": [
+      "Bà định làm một bức tranh khảm cực lớn.",
+      "Bà đã sưu tầm thủy tinh biển trong nhiều năm.",
+      "Bà có thể chia thủy tinh biển của mình cho tất cả học viên của lớp.",
+      "Bà không nghĩ mình sẽ dùng nhiều thủy tinh biển."
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Nhóm Kinh doanh\nTừ: Laura Correa\nNgày: 5 tháng 10\nTiêu đề: Thông tin cập nhật\n\nGửi cả nhóm,\nNhư đã thông báo trong bản tin tháng 9 của Brighter Sails, kết quả hoạt động của chúng ta trong năm nay liên tục ở mức cao. Đây là thành tích mà tất cả chúng ta đều có thể tự hào. Mọi người hãy dành chút thời gian để chúc mừng nhau nhé. Chúng ta sẽ tiếp tục nghĩ ra những kế hoạch mới mẻ và thú vị cho tương lai!\nỞ một tin khác, Jasen Norton sẽ chuyển đến trụ sở chính của chúng ta tại Kingston vào tháng tới. Chúng ta rất tiếc khi phải chia tay ông Norton, nhưng xin trân trọng ghi nhận những đóng góp xuất sắc của ông và chúc ông tiếp tục thành công ở vai trò mới.\nSẽ có một buổi tiệc trưa chia tay ông Norton vào lúc 1 giờ chiều ngày 28 tháng 10 tại phòng họp tầng hai. Mọi người hãy mang theo tinh thần vui vẻ và có thể là một câu chuyện để chia sẻ. Công ty sẽ chuẩn bị bữa trưa, bánh kem và đồ trang trí. Vui lòng cho tôi biết trước ngày 12 tháng 10 liệu bạn có thể tham dự hay không.\nTrân trọng,\nLaura Correa, Trưởng phòng Kinh doanh\nBrighter Sails Ltd."
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Điều gì được đề cập về ông Norton?",
+     "opts": [
+      "Ông sẽ tham dự một hội nghị về bán hàng.",
+      "Ông đã gửi cho bà Correa một yêu cầu về văn phòng phẩm.",
+      "Ông đã viết một bài trong bản tin tháng 9.",
+      "Ông sẽ chuyển đến một địa điểm khác của công ty."
+     ]
+    },
+    "152": {
+     "q": "Bà Correa yêu cầu các thành viên nhóm kinh doanh làm gì?",
+     "opts": [
+      "Gửi cho bà các câu chuyện để đăng bản tin",
+      "Cho bà biết tên những người có thể được tuyển dụng mới",
+      "Báo cho bà biết họ có định tham dự một sự kiện hay không",
+      "Giúp bà trang trí văn phòng"
+     ]
+    }
+   }
+  },
+  "153-154": {
+   "docs": [
+    {
+     "title": "Bài báo: Rạp chiếu phim được tân trang tiếp thêm sức sống cho thị trấn",
+     "text": "Rạp chiếu phim được tân trang tiếp thêm sức sống cho thị trấn\nBEACHVILLE (ngày 24 tháng 2) — Người dân và du khách ở Beachville có lý do chính đáng để ăn mừng. Rạp Crown Coastal Theater đã 40 năm tuổi dự kiến sẽ mở cửa trở lại vào tháng 6. Nhiều người đã rất buồn khi các chủ cũ quyết định đóng cửa rạp cách đây hơn một năm, với lý do chi phí cho những hạng mục cải tạo cần thiết. May mắn thay, rạp đã có chủ mới, và họ đã dành cả năm qua để nâng cấp nội thất cũng như hệ thống máy chiếu.\nChristine Lafferty cho biết bà và người bạn thời thơ ấu Morgan Flanagan đã dành rất nhiều thời gian ở rạp này khi còn nhỏ. “Đi xem phim là điều nên làm vào một ngày mưa ở thị trấn ven biển. Chúng tôi đã rất tiếc khi thấy rạp đóng cửa.” Hai người bạn, vốn cũng là chủ của nhà hàng Blue Bay Bistro nổi tiếng, đã quyết định mua lại rạp và tiến hành những sửa chữa cần thiết để rạp tiếp tục kinh doanh phát đạt. Để biết thêm thông tin về rạp và các sự kiện sắp tới, hãy truy cập www.crowncoastaltheater.com."
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Mục đích của bài báo là gì?",
+     "opts": [
+      "Đưa tin về tình trạng bãi biển",
+      "Thông báo việc một cơ sở kinh doanh mở cửa trở lại",
+      "Quảng bá buổi công chiếu một bộ phim",
+      "Quảng cáo một nhà hàng mới"
+     ]
+    },
+    "154": {
+     "q": "Bà Flanagan là ai?",
+     "opts": [
+      "Một thành viên hội đồng thị trấn",
+      "Một điều phối viên sự kiện",
+      "Đối tác kinh doanh của bà Lafferty",
+      "Tác giả của bài báo"
+     ]
+    }
+   }
+  },
+  "155-157": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Randi Longfellow <rlongfellow@sapphiremail.com.au>\nTừ: Deon Welman <deonwelman@skyviewscopes.com.au>\nNgày: 27 tháng 3\nTiêu đề: Mẫu Makatasi METX-33948\n\nKính gửi bà Longfellow,\nCảm ơn bà đã đặt mua Kính thiên văn khúc xạ Makatasi ETX-Triple, mẫu METX-33948. Rất tiếc, sản phẩm bà yêu cầu hiện đang hết hàng và đang chờ nhập thêm. [1] Nếu bà không muốn chờ, chúng tôi có một chiếc kính thiên văn tương tự của một nhà sản xuất khác là Belter Telescopes. Giống như mẫu Makatasi bà đã đặt, Belter BTR-1483 có khẩu độ 120 mm và loa che ống kính có thể thu gọn. [2] Ngoài ra, tất cả kính thiên văn Belter đều kèm theo túi đựng có lót đệm. Belter BTR-1483 rẻ hơn Makatasi METX-33948 $200.\nNếu bà muốn thay đổi đơn hàng, chỉ cần trả lời thư này trong vòng 48 giờ hoặc truy cập trang web của chúng tôi tại http://www.skyviewscopes.com.au để trò chuyện với nhân viên tư vấn. Khi đó, chúng tôi sẽ thay đổi đơn hàng, hoàn lại $200 vào thẻ tín dụng của bà và gửi chiếc kính thiên văn mới bằng dịch vụ giao hàng qua đêm mà không tính thêm phí. [3] Nếu không, chúng tôi sẽ báo cho bà khi mẫu Makatasi METX-33948 có hàng trở lại và cung cấp thông tin giao hàng vào thời điểm đó. [4]\nTrân trọng,\nDeon Welman\nNhân viên Kinh doanh, Skyview Scopes"
+    }
+   ],
+   "qs": {
+    "155": {
+     "q": "Mục đích của thư điện tử là gì?",
+     "opts": [
+      "Yêu cầu thanh toán",
+      "Cung cấp hướng dẫn sử dụng",
+      "Quảng cáo một sản phẩm mới",
+      "Đề xuất một sản phẩm thay thế"
+     ]
+    },
+    "156": {
+     "q": "Điều gì được đề cập về kính thiên văn Belter BTR-1483?",
+     "opts": [
+      "Nó chỉ có thể được đặt mua trực tuyến.",
+      "Nó sẽ được gửi trực tiếp từ nhà sản xuất.",
+      "Nó có kèm theo túi đựng bảo vệ.",
+      "Đây là chiếc kính thiên văn đắt nhất trong cùng loại."
+     ]
+    },
+    "157": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]?\n“Bà có thể xem danh sách đầy đủ các thông số kỹ thuật trên trang web của chúng tôi.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Sun-Hi Myo <shmyo@sunmail.co.nz>\nTừ: Jan Delpit <jdelpit@hamerkoptech.co.nz>\nNgày: 8 tháng 3\nTiêu đề: RE: Hỏi về vị trí đang tuyển dụng\n\nXin chào,\nCảm ơn bạn đã gửi thư. Hiện tôi đang trong kỳ nghỉ và sẽ trở lại văn phòng vào ngày 15 tháng 3. Tôi sẽ trả lời thư của bạn sớm nhất có thể sau khi quay lại.\nNếu bạn cần hỗ trợ chung trong thời gian tôi vắng mặt hoặc có câu hỏi về vị trí đang tuyển, vui lòng liên hệ Sanjay Viswan theo địa chỉ sviswan@hamerkoptech.co.nz. Với các câu hỏi về những sản phẩm phần mềm cụ thể của Hamerkoptech, vui lòng liên hệ bộ phận chăm sóc khách hàng theo địa chỉ customerservice@hamerkoptech.co.nz.\nNgoài ra, tôi vui mừng thông báo rằng chương trình phần mềm thiết kế đồ họa mới của chúng tôi sẽ được phát hành vào ngày 2 tháng 4. Bạn có thể tìm hiểu thêm về chương trình này trên trang web vừa được thiết kế lại của Hamerkoptech, www.hamerkoptech.co.nz. Tại đó, bạn cũng có thể đăng ký nhận bản tin hằng tuần của chúng tôi bằng cách làm theo hướng dẫn trên trang chủ.\nTrân trọng,\nJan Delpit"
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Một mục đích của thư điện tử là gì?",
+     "opts": [
+      "Giải thích cách sử dụng một chương trình phần mềm",
+      "Đề nghị bà Myo hỗ trợ một dự án",
+      "Giới thiệu một nhân viên mới",
+      "Cho biết ông Delpit hiện không có mặt ở văn phòng"
+     ]
+    },
+    "159": {
+     "q": "Điều gì sẽ diễn ra vào ngày 2 tháng 4?",
+     "opts": [
+      "Một vị trí tuyển dụng sẽ có người đảm nhận.",
+      "Một sản phẩm sẽ được ra mắt.",
+      "Một cuộc họp với khách hàng sẽ diễn ra.",
+      "Việc thiết kế lại một trang web sẽ bắt đầu."
+     ]
+    },
+    "160": {
+     "q": "Mọi người có thể đăng ký nhận bản tin bằng cách nào?",
+     "opts": [
+      "Gọi điện cho bà Viswan",
+      "Trả lời thư điện tử của ông Delpit",
+      "Truy cập trang web của Hamerkoptech",
+      "Liên hệ bộ phận chăm sóc khách hàng"
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "Bài báo: Vimalo Brands bước vào kỷ nguyên mới",
+     "text": "Vimalo Brands bước vào kỷ nguyên mới\nTác giả: Yvette Maurer\nVANCOUVER (ngày 2 tháng 8) — Vimalo Brands, công ty hàng tiêu dùng lớn chuyên kinh doanh các sản phẩm hỗ trợ dinh dưỡng và chăm sóc cá nhân được ưa chuộng, trong đó có đồ uống bữa sáng Powerburst cùng xà phòng và kem dưỡng Honeysoft, sắp mang đến cho khách hàng một thứ mới: thực phẩm đông lạnh. “Dòng sản phẩm Nutridinna mới của chúng tôi không chỉ đơn thuần là sự tiện lợi”, Giám đốc điều hành Danitza Martens phát biểu tại buổi họp báo diễn ra trước đó trong ngày hôm nay. “Thực phẩm đông lạnh không phải là khái niệm mới, nhưng phương pháp cấp đông nhanh rau quả tươi và thịt của chúng tôi bảo đảm sản phẩm giữ được kết cấu và hương vị cũng như các vitamin và khoáng chất tốt cho sức khỏe. Giờ đây khách hàng có thể tận hưởng sự tiện lợi của thực phẩm đông lạnh mà không phải đánh đổi chất lượng.”\nVimalo Brands đã hợp tác với các trang trại trong khu vực Vancouver để có nguồn rau quả và thịt cho dòng Nutridinna. “Nhờ duy trì hoạt động tại địa phương, chúng tôi tránh được tình trạng chậm trễ vận chuyển và có thể cấp đông nhanh rau củ vừa thu hoạch đúng lúc chín ngon nhất”, bà Martens cho biết. “Khách hàng của chúng tôi còn được lợi thêm, vì sản phẩm có thể bảo quản trong ngăn đá đến sáu tháng.” Thực phẩm Nutridinna sẽ có mặt tại các siêu thị từ tháng 11. Cá đông lạnh và các loại hải sản khác sẽ được bổ sung vào đầu năm sau."
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Một mục đích của bài báo là gì?",
+     "opts": [
+      "Bàn về một kỹ thuật nấu ăn",
+      "Đưa tin về một vụ sáp nhập doanh nghiệp",
+      "Thông báo một dòng sản phẩm mới",
+      "Giới thiệu một giám đốc mới được tuyển dụng"
+     ]
+    },
+    "162": {
+     "q": "Từ “just” ở đoạn 1, dòng 8, gần nghĩa nhất với",
+     "opts": [
+      "recently (gần đây)",
+      "exactly (chính xác)",
+      "slightly (hơi, một chút)",
+      "only (chỉ)"
+     ]
+    },
+    "163": {
+     "q": "Bà Martens ngụ ý điều gì về thực phẩm cấp đông nhanh?",
+     "opts": [
+      "Nó rẻ hơn thực phẩm tươi.",
+      "Nó bổ dưỡng ngang với thực phẩm tươi.",
+      "Nó dễ vận chuyển như thực phẩm tươi.",
+      "Nó kém ngon hơn thực phẩm tươi."
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Bạn đã sẵn sàng làm việc chăm chỉ trong một đội ngũ gồm những người cùng chí hướng chưa? Bạn có sẵn lòng phát huy tối đa học vấn, kinh nghiệm và trí tưởng tượng của mình không? Nếu có, chúng tôi có công việc dành cho bạn. Karning Creative Designs đang mở rộng, và thành công của chúng tôi chính là cơ hội của bạn.\nKarning Creative Designs khởi đầu cách đây mười năm với quy mô hai người, đặt tại nhà của Giám đốc điều hành kiêm nhà sáng lập hiện nay là Shirin Navani. Hiện tọa lạc trong một căn gác xép tuyệt đẹp ở trung tâm Hollinson, công ty chúng tôi đang có 25 nhân viên toàn thời gian. Tại Karning, chúng tôi thiết kế tài liệu giới thiệu, catalog, quảng cáo và áp phích in trên giấy cho khách hàng. Chúng tôi hiện đang tìm kiếm các nhà thiết kế và họa sĩ có năng lực, những người sẽ tỏa sáng trong một môi trường làm việc nhịp độ nhanh và đề cao tinh thần hợp tác.\nỨng viên lý tưởng\n- Có bằng cấp về thiết kế, quảng cáo hoặc nghệ thuật đồ họa, tuy nhiên vài năm kinh nghiệm thực tế có thể thay thế cho bằng cấp\n- Thể hiện khả năng phối hợp chặt chẽ với đồng nghiệp\n- Luôn có con mắt tinh tường đối với chi tiết và độ chính xác\n- Luôn hoàn thành đúng thời hạn và có thể làm việc tốt dưới áp lực\nKinh nghiệm về thiết kế đồ họa hoặc lĩnh vực liên quan là một lợi thế nhưng không hoàn toàn bắt buộc.\nNếu bạn đã sẵn sàng gia nhập đội ngũ của chúng tôi, chúng tôi rất muốn gặp bạn! Hãy liên hệ Salvador Tomassin theo số 608-555-0144 để biết thêm chi tiết. Tất cả hồ sơ ứng tuyển phải được gửi đến chậm nhất vào ngày 31 tháng 3."
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Theo quảng cáo, bà Navani nhiều khả năng là ai?",
+     "opts": [
+      "Một khách hàng của Karning Creative Designs",
+      "Một chủ doanh nghiệp",
+      "Một nhiếp ảnh gia",
+      "Một nhân viên môi giới bất động sản"
+     ]
+    },
+    "165": {
+     "q": "Điều gì được nêu về Karning Creative Designs?",
+     "opts": [
+      "Lĩnh vực trọng tâm của công ty là thiết kế web.",
+      "Ban đầu công ty có hai người làm việc.",
+      "Công ty do ông Tomassin thành lập.",
+      "Nhân viên của công ty được phép làm việc tại nhà."
+     ]
+    },
+    "166": {
+     "q": "Ứng viên được yêu cầu điều gì?",
+     "opts": [
+      "Kỹ năng làm việc với người khác",
+      "Kinh nghiệm thiết kế trước đây",
+      "Sẵn lòng làm việc vào cuối tuần",
+      "Khả năng sử dụng một số phần mềm ứng dụng nhất định"
+     ]
+    },
+    "167": {
+     "q": "Điều gì sẽ diễn ra vào ngày 31 tháng 3?",
+     "opts": [
+      "Một dự án sẽ bắt đầu.",
+      "Một thời hạn chót sẽ đến.",
+      "Một nhà thiết kế đồ họa sẽ chuyển đi nơi khác.",
+      "Một mẫu đơn ứng tuyển sẽ được phát hành."
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "NEW HAVEN (ngày 1 tháng 6) — Marco's Italian Restaurant trên đường Frontage Road sẽ mở cửa trở lại vào cuối tháng 6. Nhà hàng đã đóng cửa cách đây ba tháng sau khi một sự cố rò rỉ nước gây hư hại nghiêm trọng cho khu bếp. Cần thực hiện rất nhiều hạng mục sửa chữa ở khu bếp và khu vực phòng ăn. [1] Khi mở cửa trở lại, nhà hàng sẽ có thể phục vụ các nhóm khách đông hơn.\nTrong ba tháng qua, nhiều nhân viên của nhà hàng đã có thể làm việc tại Marco's Italian Market, nằm ở phía bên kia đường. [2] “Sự cố rò rỉ xảy ra ngay trước khi mùa cao điểm của cửa hàng bắt đầu”, ông Tom Marco, chủ của cả hai cơ sở, cho biết. “Chúng tôi cần bổ sung nhân viên tạm thời ở đó, và tôi rất vui vì vẫn giữ được việc làm cho đội ngũ nhân viên nhà hàng của mình.” Hầu hết những nhân viên đó nay đã quay lại làm việc tại nhà hàng. [3]\nÔng Marco đã lên kế hoạch tổ chức lễ khai trương lại hoành tráng vào ngày 25 tháng 6. Thực khách sẽ được thưởng thức nhạc sống và thực đơn nếm thử mới. [4] Cần đặt chỗ trước cho ngày lễ, và có thể đặt chỗ bằng cách gọi đến số 203-555-0124. “Chúng tôi rất háo hức khi lại được chế biến những món ăn truyền thống của mình và một lần nữa chào đón cộng đồng quay trở lại”, ông Marco chia sẻ."
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Bài báo đề cập điều gì về Marco's Italian Restaurant?",
+     "opts": [
+      "Đây là nhà hàng lâu đời nhất ở New Haven.",
+      "Nhà hàng đang tìm một đầu bếp biết nấu các món truyền thống.",
+      "Nhà hàng cần được cải tạo lớn.",
+      "Nhà hàng đã khai trương ở một địa điểm mới."
+     ]
+    },
+    "169": {
+     "q": "Điều gì được nêu về Marco's Italian Market?",
+     "opts": [
+      "Cửa hàng cung cấp nguyên liệu cho Marco's Italian Restaurant.",
+      "Cửa hàng đôi khi thuê nhân viên tạm thời.",
+      "Cửa hàng dự kiến sẽ đóng cửa sau ba tháng nữa.",
+      "Cửa hàng nằm ngay cạnh Marco's Italian Restaurant."
+     ]
+    },
+    "170": {
+     "q": "Điều gì sẽ diễn ra trong sự kiện ngày 25 tháng 6?",
+     "opts": [
+      "Nhà hàng sẽ giảm giá các món trong thực đơn.",
+      "Nhà hàng sẽ phục vụ những món đặc biệt trong thực đơn.",
+      "Ông Marco sẽ tổ chức mừng việc nghỉ hưu của mình.",
+      "Cộng đồng doanh nghiệp New Haven sẽ vinh danh ông Marco."
+     ]
+    },
+    "171": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]?\n“Trong quá trình sửa chữa, nhà hàng đã được mở rộng thêm không gian phục vụ ăn uống.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Trò chuyện trực tuyến",
+     "text": "Marlys Barry (10:17 sáng): Tôi là Barry ở phòng Phân tích Dữ liệu. Tôi đã thêm đồng nghiệp của tôi là chị Choi vào cuộc trò chuyện. Chúng tôi liên hệ với anh về yêu cầu dữ liệu của anh, cụ thể là địa chỉ thư điện tử của tất cả chủ tài khoản, được sắp xếp theo độ tuổi.\nAlexander Kubelski (10:17 sáng): Vâng, bao lâu thì các chị có thể hoàn thành yêu cầu này?\nMarlys Barry (10:18 sáng): Trước hết tôi có một câu hỏi cho anh. Anh có thực sự cần địa chỉ thư điện tử của tất cả chủ tài khoản không? Đó sẽ là một tệp rất lớn. Hay anh chỉ cần địa chỉ thư điện tử của những chủ tài khoản thuộc một nhóm tuổi nhất định?\nAlexander Kubelski (10:19 sáng): Tôi hiểu ý chị rồi. Tôi muốn gửi thư điện tử cho các chủ tài khoản từ 55 đến 65 tuổi để mời họ gặp một chuyên gia hoạch định hưu trí. Tôi có phải nộp mẫu yêu cầu dự án mới không?\nBora Choi (10:21 sáng): Không cần đâu, anh Kubelski. Chúng tôi có thể cập nhật mẫu yêu cầu hiện tại giúp anh. Anh sẽ không muốn mất vị trí của mình trong hàng chờ đâu.\nAlexander Kubelski (10:21 sáng): Tuyệt quá, cảm ơn chị! Các chị có thể gửi ngay danh sách đó cho tôi được không?\nMarlys Barry (10:22 sáng): Có vài dự án đang xếp trước dự án của anh.\nAlexander Kubelski (10:23 sáng): Tôi đã mong là có thể gửi thư mời qua thư điện tử vào ngày mai.\nMarlys Barry (10:24 sáng): Chúng tôi sẽ xử lý sớm nhất có thể."
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Tại sao bà Barry bắt đầu cuộc trò chuyện trực tuyến với ông Kubelski?",
+     "opts": [
+      "Để giới thiệu ông sang một bộ phận khác",
+      "Để từ chối một lời mời",
+      "Để gửi lời xin lỗi",
+      "Để đề nghị làm rõ một yêu cầu"
+     ]
+    },
+    "173": {
+     "q": "Ai sẽ nhận được thư điện tử từ ông Kubelski?",
+     "opts": [
+      "Các chủ tài khoản thuộc một nhóm tuổi",
+      "Các thành viên nhóm phân tích dữ liệu",
+      "Các chuyên viên hoạch định tài chính",
+      "Tất cả khách hàng của ông Kubelski"
+     ]
+    },
+    "174": {
+     "q": "Bà Choi đề nghị làm gì?",
+     "opts": [
+      "Viết một thư điện tử",
+      "Thay đổi một biểu mẫu",
+      "Mở một tài khoản",
+      "Sửa đổi một chính sách"
+     ]
+    },
+    "175": {
+     "q": "Vào lúc 10:22 sáng, bà Barry nhiều khả năng có ý gì khi viết: “Có vài dự án đang xếp trước dự án của anh”?",
+     "opts": [
+      "Bà Barry sẽ chuyển yêu cầu của ông Kubelski xuống cuối hàng chờ.",
+      "Bà Barry sẽ không thể gửi thư mời giúp ông Kubelski.",
+      "Yêu cầu của ông Kubelski sẽ không phải là công việc đầu tiên bà Barry hoàn thành.",
+      "Ông Kubelski sẽ phải hỗ trợ các dự án khác trước."
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Mẹo thiết kế trang web cho cơ sở kinh doanh xe bán đồ ăn lưu động\nChủ xe bán đồ ăn lưu động di chuyển từ nơi này sang nơi khác, trong cùng một thành phố lẫn giữa các thành phố, khi kinh doanh, vì vậy họ thường dựa vào truyền miệng hoặc mạng xã hội để thu hút khách hàng. Do đó, họ có thể không xây dựng trang web riêng. Nhưng trên thực tế, chính vì bản chất công việc kinh doanh của mình, việc chủ xe đồ ăn có một địa điểm cố định để công chúng tìm hiểu về họ, đặt món, liên hệ với họ, v.v. là vô cùng quan trọng. Hơn nữa, nghiên cứu thị trường cho thấy một trang web có thể giúp xây dựng lượng khách hàng trung thành. Vì vậy, dưới đây là một số mẹo để phát triển một trang web tuyệt vời cho xe đồ ăn của bạn.\nTrang chủ (Home) nên có đồ họa nổi bật kèm tên xe đồ ăn của bạn. Phần chữ phải hiển thị nổi bật các thông tin chính, chẳng hạn như địa điểm và giờ hoạt động của xe. Các biểu mẫu trực tuyến có ô cần điền, chẳng hạn như yêu cầu đặt chỗ cho sự kiện hoặc dịch vụ đặc biệt, sẽ khiến khách truy cập mới bị ngợp vì quá nhiều thông tin hình ảnh. Tốt hơn nên đưa chúng vào dưới dạng đường liên kết hoặc cửa sổ bật lên.\nTrang Thực đơn (Food Menu) cần có hình ảnh độ nét cao, hấp dẫn cùng phần chữ sinh động và chính xác mô tả chi tiết từng món. Hãy nhớ rằng ảnh của bạn phải đủ lớn để trông hấp dẫn trên những màn hình máy tính cỡ lớn.\nTrang Giới thiệu (About Us) nên có đoạn văn giải thích chủ đề và ý tưởng của xe đồ ăn, cùng một số thông tin tiểu sử nêu chi tiết quá trình làm việc của bạn trong ngành thực phẩm.\nTrang Tin tức (News) có thể đăng nội dung thông báo cho khách truy cập về các món ăn theo mùa và các chương trình khuyến mãi sắp tới hoặc các sự kiện đặc biệt như lễ hội ẩm thực."
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Doug Abruzzo <dabruzzo@dzacreative.com>\nTừ: Ed Vale <evale@saffronmail.com>\nNgày: 29 tháng 3\nTiêu đề: Phản hồi\n\nKính gửi ông Abruzzo,\nMột lần nữa cảm ơn ông đã tạo trang web mẫu cho cơ sở kinh doanh xe đồ ăn của tôi. Tôi chỉ muốn nhắc lại rằng trang web đã nhận được phản hồi tích cực từ những khách hàng đã dùng thử. Tôi rất vui vì chúng ta đã làm theo lời khuyên trong bài báo về thiết kế trang web cho xe đồ ăn mà ông gửi cho tôi!\nNhư chúng ta đã trao đổi qua điện thoại hôm qua, chúng tôi sẽ tiếp tục với trang web mẫu này và ra mắt nó làm trang web chính thức vào ngày 5 tháng 4. Tuy nhiên, tôi vẫn chưa thấy thông tin tôi đã gửi về chương trình khuyến mãi mới của chúng tôi sẽ bắt đầu vào giữa tháng 4: tặng miễn phí một món tráng miệng khi mua bất kỳ chiếc bánh mì kẹp nào. Ông vui lòng nhớ bổ sung thông tin quan trọng này trước khi chúng ta ra mắt trang web.\nTrân trọng,\nEd"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Theo bài báo, một cách mà chủ xe đồ ăn lưu động thường dùng để thu hút khách hàng là gì?",
+     "opts": [
+      "Qua truyền miệng",
+      "Qua các biển quảng cáo trên đường cao tốc",
+      "Qua quảng cáo trên báo",
+      "Qua các biển hiệu tại lễ hội ẩm thực"
+     ]
+    },
+    "177": {
+     "q": "Theo bài báo, thông tin nào không cần xuất hiện trên Trang chủ?",
+     "opts": [
+      "Địa điểm của xe",
+      "Giờ hoạt động",
+      "Tên công ty",
+      "Các món ăn theo mùa"
+     ]
+    },
+    "178": {
+     "q": "Ông Abruzzo nhiều khả năng làm việc trong lĩnh vực nào?",
+     "opts": [
+      "Nghiên cứu thị trường",
+      "Cung cấp dịch vụ ăn uống",
+      "Thiết kế web",
+      "Giao nhận bưu kiện"
+     ]
+    },
+    "179": {
+     "q": "Thông tin nhiều khả năng sẽ được bổ sung vào mục nào của trang web?",
+     "opts": [
+      "Trang chủ (Home)",
+      "Trang Thực đơn (Food Menu)",
+      "Trang Giới thiệu (About Us)",
+      "Trang Tin tức (News)"
+     ]
+    },
+    "180": {
+     "q": "Theo thư điện tử, khi nào trang web sẽ ra mắt?",
+     "opts": [
+      "Vào ngày 28 tháng 3",
+      "Vào ngày 29 tháng 3",
+      "Vào ngày 5 tháng 4",
+      "Vào ngày 15 tháng 4"
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Manny Green <mgreen@rhba.com>\nTừ: John LaRose <jlarose@rilamore.edu>\nNgày: 18 tháng 5\nTiêu đề: Thông báo về việc khoan\n\nKính gửi ông Green,\nVới tinh thần thiện chí, tôi viết thư gửi ông tại Hiệp hội Doanh nghiệp Red Hills để nhờ ông giúp phổ biến thông tin đến các hội viên của hiệp hội. Tờ Daily Gazette tháng trước đã đưa tin rằng Đại học Rilamore đang xúc tiến Sáng kiến Net Zero. Trong vòng ba năm, chúng tôi dự kiến sẽ lắp đặt và đưa vào vận hành các giếng địa nhiệt để sưởi ấm và làm mát toàn bộ khuôn viên trường. Hạn chế sự phụ thuộc của nhà trường vào nhiên liệu hóa thạch từ lâu đã là một mục tiêu, và hệ thống mới là một bước tiến quan trọng để đạt được mục tiêu đó.\nTrong tháng tới, chúng tôi sẽ tiến hành khoan thử nghiệm tại một số địa điểm trong khuôn viên trường. Nếu mọi việc diễn ra đúng kế hoạch, đội khoan sẽ khoan ở khu vực tiếp giáp Khu Thương mại Red Hills và Oak Street Apartments bắt đầu từ thứ Tư, ngày 5 tháng 6. Chúng tôi muốn báo để các chủ doanh nghiệp và cư dân gần khuôn viên trường biết trước rằng sẽ có tiếng ồn lớn hơn bình thường trong khoảng hai tuần mà chúng tôi ước tính cần để hoàn thành công việc. Giờ làm việc của đội khoan là từ 10 giờ sáng đến 3 giờ chiều mỗi ngày, từ thứ Hai đến thứ Sáu.\nChúng tôi xin lỗi trước vì sự bất tiện mà việc này có thể gây ra cho những người hàng xóm của trường. Mọi câu hỏi hoặc thắc mắc xin vui lòng gửi đến tôi theo số 813-555-0123.\nJohn LaRose\nPhụ trách Quan hệ Cộng đồng, Văn phòng Truyền thông Đại học Rilamore"
+    },
+    {
+     "title": "Thông cáo báo chí",
+     "text": "PHÁT HÀNH NGAY\nLiên hệ: Manny Green, mgreen@rhba.com\nRED HILLS (ngày 25 tháng 5) — Hiệp hội Doanh nghiệp Red Hills sẽ dời lịch chuỗi chương trình Hòa nhạc Giờ trưa (Lunch Hour Concert Series) rất được mong đợi của mình. Thông thường được tổ chức vào mỗi thứ Năm của tháng 6, lần này bốn buổi hòa nhạc miễn phí sẽ chuyển sang diễn ra vào mỗi thứ Năm của tháng 7. Danh sách nghệ sĩ biểu diễn vẫn giữ nguyên: Jaystone Jazz Trio sẽ mở màn chuỗi chương trình vào ngày 4 tháng 7, tiếp theo vào các thứ Năm kế tiếp lần lượt là Joss and the Jaybirds, Ray Starform và Barklay Bass Quintet.\nNhư thường lệ, cả ba dãy phố của Oak Street sẽ bị cấm xe lưu thông, các nhà hàng sẽ phục vụ bữa trưa tại bàn ngoài trời, và những người bán đồ thủ công mỹ nghệ địa phương sẽ trưng bày tác phẩm của mình trên bãi cỏ của Trung tâm Văn hóa. Đây là một lễ hội tuyệt đẹp ngay giữa lòng một khu phố được yêu thích của Red Hills. Chúng tôi mong được gặp bạn ở đó!"
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Điều gì được nêu về Sáng kiến Net Zero?",
+     "opts": [
+      "Sáng kiến này được Hiệp hội Doanh nghiệp Red Hills tài trợ.",
+      "Sáng kiến này được lấy cảm hứng từ các sáng kiến tương tự ở những thành phố khác.",
+      "Sáng kiến này sẽ sử dụng năng lượng địa nhiệt để cung cấp điện cho một thành phố.",
+      "Sáng kiến này sẽ thay đổi cách một cơ sở sưởi ấm các tòa nhà của mình."
+     ]
+    },
+    "182": {
+     "q": "Trong thư điện tử, từ “conduct” ở đoạn 2, dòng 1, gần nghĩa nhất với",
+     "opts": [
+      "behave (cư xử)",
+      "accompany (đi cùng)",
+      "transmit (truyền, dẫn)",
+      "carry out (tiến hành, thực hiện)"
+     ]
+    },
+    "183": {
+     "q": "Có thể kết luận điều gì về Khu Thương mại Red Hills?",
+     "opts": [
+      "Khu này nằm gần khuôn viên một trường đại học.",
+      "Khu này tổ chức một lễ hội nghệ thuật vào tháng 7 hằng năm.",
+      "Khu này bao gồm cả Oak Street Apartments.",
+      "Khu này là nơi đặt văn phòng của tờ Daily Gazette."
+     ]
+    },
+    "184": {
+     "q": "Nhiều khả năng vì sao Hiệp hội Doanh nghiệp Red Hills đã thay đổi lịch của chuỗi hòa nhạc?",
+     "opts": [
+      "Để tận dụng một nguồn năng lượng mới",
+      "Để phù hợp với lịch học của sinh viên",
+      "Để tránh tiếng ồn từ hoạt động thi công gần đó",
+      "Để tránh trùng với một sự kiện tương tự"
+     ]
+    },
+    "185": {
+     "q": "Thông cáo báo chí đề cập điều gì về Trung tâm Văn hóa?",
+     "opts": [
+      "Trung tâm sẽ cung cấp bữa trưa cho các nhạc công.",
+      "Trong khuôn viên của trung tâm sẽ có các tác phẩm nghệ thuật được bày bán.",
+      "Trung tâm sẽ tổ chức các lớp thực hành thủ công mỹ nghệ.",
+      "Trung tâm sẽ cung cấp sân khấu cho người biểu diễn."
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Lawal Home Service: Phục vụ khu vực Nam California hơn 40 năm\nLawal Home Service cung cấp các giải pháp về mái nhà và năng lượng mặt trời cho cư dân Nam California ở Inglewood và các khu vực lân cận. Ngoài dịch vụ thay mái, chúng tôi còn cung cấp nhiều dịch vụ khác, từ cách nhiệt gác mái và phục hồi máng xối đến sửa chỗ dột và lắp đặt tấm pin mặt trời.\nLawal Home Service tự hào về sự minh bạch trong giao tiếp và sự chú trọng đến từng chi tiết. Các giám sát viên dự án của chúng tôi luôn có mặt tại công trình để giải đáp thắc mắc của khách hàng, cập nhật tiến độ và bảo đảm công trường an toàn, sạch sẽ. Để yêu cầu kiểm tra tình trạng mái nhà miễn phí, hãy truy cập www.lawalhomeservice.com hoặc gọi cho nhân viên đặt lịch của chúng tôi theo số 310-555-0108."
+    },
+    {
+     "title": "Biểu mẫu",
+     "text": "Biểu mẫu liên hệ của Lawal Home Service\nHãy tin tưởng giao cho các chuyên gia của Lawal Home Service việc chẩn đoán nhu cầu về mái nhà của bạn một cách nhanh chóng và chuyên nghiệp. Vui lòng dành vài phút để điền vào biểu mẫu càng chi tiết càng tốt. Xin lưu ý, tất cả mái nhà do Lawal lắp đặt đều được bảo hành 25 năm.\nHọ tên | Drew Gerson\nNgày | 12 tháng 12\nThư điện tử | dgerson95@onyxmail.com\nĐiện thoại | 310-555-0192\nĐịa chỉ | 820 North Acacia Street, Inglewood, CA 90301\nChúng tôi có thể giúp gì cho bạn? | Trong trận gió bão tuần trước, một số tấm lợp mái đã bị gió làm bật ra và cần được thay. Tôi đang cân nhắc thay toàn bộ mái vì mái đã hơn 30 năm tuổi, và nước đã bắt đầu nhỏ giọt qua phần mái phía trên hiên. Tôi rất mong được trao đổi với người có thể cho tôi biết các phương án và đưa ra báo giá ước tính."
+    },
+    {
+     "title": "Bài đánh giá",
+     "text": "Đánh giá từ khu dân cư: Lawal Home Service\n5 sao\n“Tôi rất hài lòng với sự kỹ lưỡng trong công việc của họ.”\nTôi đã để lại mô tả về vấn đề của mình cho Lawal Home Service, và một nhân viên định giá của công ty đã đến kiểm tra mái nhà của tôi ngay ngày hôm sau. Sau khi tôi quyết định thay mái, đội thợ của Lawal Home Service đã có thể bắt tay vào làm ngay tuần kế tiếp. Diana Perez có mặt tại công trình trong suốt quá trình thi công như đã hứa và giải đáp mọi thắc mắc của tôi. Công việc bắt đầu vào ngày 19 tháng 12 và hoàn tất vào ngày 20 tháng 12. Khi lợp mái xong, đội thợ đã dọn dẹp rất sạch sẽ. Họ dùng hai thiết bị nam châm trông giống máy cắt cỏ và quét khắp bãi cỏ nhà tôi để tìm những chiếc đinh lợp mái bị rơi. Tôi chưa từng thấy thứ gì như thế! Tôi rất hài lòng với sự kỹ lưỡng trong công việc của họ.\n- Drew Gerson, Inglewood, CA"
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Theo quảng cáo, một loại công việc mà Lawal Home Service thực hiện là gì?",
+     "opts": [
+      "Trồng cây",
+      "Sửa chữa máng xối",
+      "Xây phần nhà cơi nới",
+      "Thay hệ thống sưởi"
+     ]
+    },
+    "187": {
+     "q": "Trên biểu mẫu, ông Gerson cho biết điều gì về mái nhà của mình?",
+     "opts": [
+      "Mái nhà đã bị dột.",
+      "Mái nhà vừa mới được thay.",
+      "Chi phí lắp đặt mái nhà không đắt.",
+      "Mái nhà được bảo hành 30 năm."
+     ]
+    },
+    "188": {
+     "q": "Lawal Home Service đã kiểm tra mái nhà của ông Gerson vào ngày nào?",
+     "opts": [
+      "Ngày 12 tháng 12",
+      "Ngày 13 tháng 12",
+      "Ngày 19 tháng 12",
+      "Ngày 20 tháng 12"
+     ]
+    },
+    "189": {
+     "q": "Bà Perez nhiều khả năng là ai?",
+     "opts": [
+      "Một giám sát viên dự án",
+      "Một nhân viên định giá mái nhà",
+      "Một nhà trang trí nội thất",
+      "Một nhân viên đặt lịch"
+     ]
+    },
+    "190": {
+     "q": "Theo bài đánh giá, điều gì ở đội thợ của Lawal Home Service khiến ông Gerson ngạc nhiên?",
+     "opts": [
+      "Mức giá họ tính",
+      "Chế độ bảo hành họ đưa ra",
+      "Chất lượng vật liệu của họ",
+      "Dụng cụ họ dùng cho công việc"
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Omar Balaji <obalaji@darbourycompany.com>\nTừ: Juanita Pereira <jpereira@bunbunbooks.com>\nNgày: 10 tháng 5\nTiêu đề: Hỏi về sổ tay\n\nKính gửi ông Balaji,\nChúng tôi đang mở rộng khu văn phòng phẩm tại Bun Bun Books và muốn bày bán một số mẫu sổ tay trống có trang kẻ dòng. Chúng tôi mong ông giúp tạo các mẫu thiết kế bìa sau đây.\nTên mẫu bìa | Hình ảnh chính | Màu nền\nGreat Thoughts | Biểu tượng bóng đèn, tia sét và ngôi sao | Xanh dương\nWorld Suitcase | Va li dán các nhãn du lịch có tên các quốc gia | Đen\nLavender Bouquet | Một bó hoa oải hương lớn trên những cành cao màu xanh lá nhạt | Vàng\nSail Away | Mặt trời lặn trên bầu trời phía trên một chiếc thuyền buồm trên hồ | Trắng\nChúng tôi cần có sẵn sổ tay trong kho kịp cho đợt giảm giá thường niên bắt đầu từ ngày 1 tháng 8. Sau khi duyệt các mẫu bìa, khi nào chúng tôi cần đặt hàng?\nCảm ơn ông,\nJuanita Pereira"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Juanita Pereira <jpereira@bunbunbooks.com>\nTừ: Omar Balaji <obalaji@darbourycompany.com>\nNgày: 25 tháng 5\nTiêu đề: Re: Hỏi về sổ tay\n\nChào bà Pereira,\nTôi đã gửi một số mẫu bìa sổ tay để bà xem xét. Rất tiếc, tôi chưa thể gửi kèm một trong các mẫu thiết kế để bà duyệt vì mẫu này cần thay đổi màu nền ở giai đoạn cuối. Hình các nhãn dán không nổi rõ trên nền đen ban đầu. Chúng tôi đang thử nghiệm màu be nhạt và sẽ gửi mẫu bìa cập nhật cho bà sau khi mẫu được duyệt nội bộ.\nTôi sẽ gửi mẫu cuối cùng đến bà trước cuối tuần này. Miễn là bà gửi xác nhận duyệt tất cả các mẫu bìa chậm nhất vào ngày 11 tháng 6, chúng tôi sẽ có thể giao toàn bộ đơn hàng sổ tay đã đóng gáy của bà trước ngày 20 tháng 7. Bà sẽ có đầy đủ hàng trước đợt giảm giá bắt đầu từ ngày 1 tháng 8. Vui lòng liên hệ với tôi nếu bà có bất kỳ câu hỏi nào.\nTrân trọng,\nOmar Balaji, Darboury Company"
+    },
+    {
+     "title": "Phiếu đặt hàng",
+     "text": "Darboury Company\nPhiếu đặt hàng\nKhách hàng: Bun Bun Books\nHạn gửi hàng: 15 tháng 7\nPhương thức vận chuyển: Tiêu chuẩn\nNgày giao hàng yêu cầu: 20 tháng 7\nMã hàng | Mô tả sản phẩm | Mẫu bìa | Số lượng\nN3-GT | Sổ tay gáy lò xo cỡ tiêu chuẩn | Great Thoughts | 200\nN3-WS | Sổ tay gáy lò xo cỡ tiêu chuẩn | World Suitcase | 200\nH3-LB | Sổ nhật ký bìa cứng cỡ nhỏ | Lavender Bouquet | 150\nH3-SA | Sổ nhật ký bìa cứng cỡ nhỏ | Sail Away | 150\nD1 | Giá trưng bày bằng kim loại cỡ lớn (dùng cho sổ tay gáy lò xo cỡ tiêu chuẩn) | - | 1"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Darboury Company nhiều khả năng cung cấp dịch vụ nào?",
+     "opts": [
+      "Đặt dịch vụ du lịch",
+      "Xuất bản sách giáo khoa",
+      "Giao hoa",
+      "Thiết kế đồ họa"
+     ]
+    },
+    "192": {
+     "q": "Mẫu nào bị chậm trễ?",
+     "opts": [
+      "Great Thoughts",
+      "World Suitcase",
+      "Lavender Bouquet",
+      "Sail Away"
+     ]
+    },
+    "193": {
+     "q": "Hạn chót để bà Pereira duyệt các mẫu là khi nào?",
+     "opts": [
+      "Ngày 25 tháng 5",
+      "Ngày 11 tháng 6",
+      "Ngày 20 tháng 7",
+      "Ngày 1 tháng 8"
+     ]
+    },
+    "194": {
+     "q": "Phiếu đặt hàng cho biết điều gì về đơn hàng của Bun Bun Books?",
+     "opts": [
+      "Đơn hàng sẽ bao gồm một giá trưng bày.",
+      "Đơn hàng sẽ được giao qua đêm.",
+      "Đơn hàng sẽ được thanh toán khi nhận hàng.",
+      "Đơn hàng sẽ đến muộn."
+     ]
+    },
+    "195": {
+     "q": "Màu nền trên bìa của mặt hàng N3-GT là màu gì?",
+     "opts": [
+      "Xanh dương",
+      "Đen",
+      "Vàng",
+      "Trắng"
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Các quản lý\nTừ: Charlotte Black\nNgày: 16 tháng 8\nTiêu đề: Nhân viên của tháng\n\nKính gửi các quản lý,\nĐã đến lúc bỏ phiếu bầu Nhân viên của tháng 9 của Wilson Autos. Dưới đây là các ứng viên được đề cử.\nErica Boyd mới làm việc với chúng ta được vài tháng nhưng đã thể hiện rất nhiều triển vọng và luôn hăng hái học hỏi những điều mới.\nLauren Almahdi rất chủ động. Nếu có việc gì cần làm, cô ấy sẽ chỉ ra cho quản lý và xung phong tự mình đảm nhận.\nNick Salehi đã phát hiện một lỗi trong hệ thống máy tính và giúp chúng ta tránh đặt nhầm hàng tồn kho không cần thiết (nhờ đó tiết kiệm được tiền).\nMax Rhodes đặc biệt hữu ích trong việc đào tạo nhân viên mới. Anh ấy điềm tĩnh, kiên nhẫn và giải thích các quy trình của chúng ta rất rõ ràng.\nVui lòng trả lời thư này kèm phiếu bầu của bạn trước thứ Sáu. Người chiến thắng phải nhận được ít nhất ba phiếu. Tên người chiến thắng sẽ được niêm yết tại quầy lễ tân và trên trang web của chúng ta vào thứ Hai tuần sau.\nCảm ơn,\nCharlotte Black\nTổng Giám đốc, Wilson Autos"
+    },
+    {
+     "title": "Bài đánh giá",
+     "text": "https://www.westchesterreviews.com\nWilson Autos (Westchester)\n5 sao\nVợ chồng tôi vừa mua một chiếc xe bán tải Excelera mới tại chi nhánh Wilson Autos Westchester với sự giúp đỡ của Erica Boyd. Dù mới vào làm, cô ấy rất am hiểu về tất cả các mẫu xe bán tải trong bãi mà chúng tôi muốn lái thử. Vài câu hỏi cô ấy chưa trả lời được đều nhanh chóng được người hướng dẫn của cô là Max giải đáp. Chúng tôi rất hài lòng với dịch vụ khách hàng và càng vui hơn khi tổng giám đốc đồng ý bán cho chúng tôi chiếc Excelera với đúng mức giá mà một đại lý cạnh tranh đang quảng cáo. Tôi rất khuyên mọi người chọn Wilson Autos nếu đang có ý định mua xe mới!\nHenry Riggs, ngày 22 tháng 8"
+    },
+    {
+     "title": "Thông báo",
+     "text": "Nhân viên của tháng 9 là ERICA BOYD!\nTrong ba tháng làm việc tại Wilson Autos, Erica đã tiếp thu kỹ năng mới rất nhanh và luôn cố gắng học hỏi thêm. Cô đã trở nên rất am hiểu về các mẫu xe hiện có của chúng ta và có thể chia sẻ kiến thức đó với khách hàng để chốt được giao dịch. Cô cũng đóng vai trò quan trọng trong việc khuyến khích những khách hàng hài lòng đăng bình luận trên các trang mạng xã hội của chúng ta. Trong tháng vừa qua, chúng ta nhận được nhiều đánh giá tốt hơn cả bốn tháng trước đó cộng lại!\nErica đã nhận được một thẻ quà tặng trị giá $50 tại Alonzo's Restaurant như lời cảm ơn cho những đóng góp xuất sắc của cô. Chúc mừng Erica!"
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Mục đích của thư điện tử là gì?",
+     "opts": [
+      "Chia sẻ danh sách ứng viên xin việc",
+      "Xin ý kiến của các quản lý",
+      "Tóm tắt một cuộc họp của các quản lý",
+      "Đề cử một quản lý cho một giải thưởng"
+     ]
+    },
+    "197": {
+     "q": "Theo thư điện tử, ai đã phát hiện ra một sự cố kỹ thuật?",
+     "opts": [
+      "Ông Salehi",
+      "Bà Almahdi",
+      "Ông Rhodes",
+      "Bà Black"
+     ]
+    },
+    "198": {
+     "q": "Có thể kết luận điều gì về ông Riggs?",
+     "opts": [
+      "Chiếc xe trước đây của ông là một chiếc xe bán tải Excelera.",
+      "Ông là hàng xóm của bà Boyd.",
+      "Ông từng mua xe của Wilson Autos trước đây.",
+      "Ông đã thương lượng với bà Black để có giá thấp hơn."
+     ]
+    },
+    "199": {
+     "q": "Thông báo cho biết điều gì về bà Boyd?",
+     "opts": [
+      "Bà thường xuyên ăn ở Alonzo's Restaurant.",
+      "Bà quản lý các trang mạng xã hội của Wilson Autos.",
+      "Bà là người giúp tăng lượng phản hồi từ khách hàng.",
+      "Bà vừa hoàn thành một khóa đào tạo bán hàng."
+     ]
+    },
+    "200": {
+     "q": "Điều gì nhiều khả năng đúng về bà Boyd?",
+     "opts": [
+      "Bà đã nhận được phiếu bầu từ ít nhất ba quản lý.",
+      "Bà là nhân viên bán hàng xuất sắc nhất trong tháng 8.",
+      "Bà có nhiều năm kinh nghiệm trong ngành ô tô.",
+      "Bà được Wilson Autos tuyển dụng vào tháng 4."
+     ]
+    }
+   }
+  }
+ }
+}

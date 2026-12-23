@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Sau khi bà Takido kết thúc bài thuyết trình của mình, khán giả sẽ được phép đặt câu hỏi.",
+   "opts": [
+    "của cô ấy (tính từ sở hữu) / cô ấy (tân ngữ)",
+    "cô ấy (đại từ chủ ngữ)",
+    "của cô ấy (đại từ sở hữu)",
+    "chính cô ấy (đại từ phản thân)"
+   ]
+  },
+  "102": {
+   "q": "Mike's Cafe tặng miễn phí một đồ uống kèm mỗi bữa ăn vào các ngày thứ Ba, từ 11 giờ sáng đến 7 giờ tối.",
+   "opts": [
+    "cái bàn",
+    "đồ uống",
+    "giá cả",
+    "thực đơn"
+   ]
+  },
+  "103": {
+   "q": "Ông Ozawa thường thích đi làm bằng tàu hỏa hơn là bằng ô tô.",
+   "opts": [
+    "đi lại, đi làm (V nguyên mẫu)",
+    "đi lại, đi làm (to + V)",
+    "đã đi lại (phân từ hoàn thành)",
+    "đang đi lại (hiện tại tiếp diễn)"
+   ]
+  },
+  "104": {
+   "q": "Vì văn phòng chi nhánh mới thiếu nhân sự nên công ty đã tuyển thêm nhân viên.",
+   "opts": [
+    "bởi vì (liên từ)",
+    "có, đã có (V-ing / phân từ)",
+    "thường thường (adv)",
+    "sau, tiếp theo (giới từ)"
+   ]
+  },
+  "105": {
+   "q": "Tạ tay, còn gọi là tạ tự do, rất hữu ích cho việc giữ dáng tại nhà.",
+   "opts": [
+    "sử dụng (v) / sự sử dụng (n)",
+    "đang sử dụng (V-ing)",
+    "để sử dụng (to + V)",
+    "hữu ích (adj)"
+   ]
+  },
+  "106": {
+   "q": "Ngày hoàn thành theo kế hoạch là ngày 4 tháng 9, nhưng trên thực tế công việc đã xong sớm hơn kế hoạch hai tuần.",
+   "opts": [
+    "thêm vào đó, ngoài ra (adv)",
+    "hiếm khi (adv)",
+    "cực kỳ (adv)",
+    "thực ra, trên thực tế (adv)"
+   ]
+  },
+  "107": {
+   "q": "Vui lòng nhấp vào đường liên kết bên dưới để đăng ký nhận bản tin hằng tháng của chúng tôi.",
+   "opts": [
+    "đường liên kết (n)",
+    "bộ liên kết, trình liên kết (n)",
+    "việc liên kết (V-ing)",
+    "sự liên kết, mối liên hệ (n)"
+   ]
+  },
+  "108": {
+   "q": "Ứng viên cho vị trí tiếp thị cấp cơ sở cần có hiểu biết cơ bản về hành vi người tiêu dùng.",
+   "opts": [
+    "tự hào",
+    "cơ bản",
+    "ngắn",
+    "chu đáo, ân cần"
+   ]
+  },
+  "109": {
+   "q": "Bà Persson đã có thể trả lời trực tiếp các lãnh đạo chính phủ về những lo ngại của họ đối với kế hoạch cấp vốn.",
+   "opts": [
+    "một cách trực tiếp (adv)",
+    "trực tiếp (adj) / chỉ đạo (v)",
+    "phương hướng, chỉ dẫn (n, số nhiều)",
+    "đã chỉ đạo (quá khứ / V3)"
+   ]
+  },
+  "110": {
+   "q": "Leigh Ainsley, nghệ sĩ độc tấu chính trong buổi biểu diễn tối nay, bắt đầu học violin từ năm lên năm tuổi.",
+   "opts": [
+    "trên, vào (giới từ)",
+    "ở, lúc (giới từ)",
+    "với (giới từ)",
+    "dọc theo (giới từ)"
+   ]
+  },
+  "111": {
+   "q": "Trong số bảy ứng viên cho vị trí quản lý, hội đồng tuyển dụng chỉ được chọn một người.",
+   "opts": [
+    "một (người / cái)",
+    "một trong hai",
+    "như vậy, như thế",
+    "khác"
+   ]
+  },
+  "112": {
+   "q": "GT International Foods bán những sản phẩm độc đáo khó tìm thấy ở nơi khác.",
+   "opts": [
+    "sang một bên (adv)",
+    "thay vào đó (adv)",
+    "tương tự, cũng vậy (adv)",
+    "ở nơi khác (adv)"
+   ]
+  },
+  "113": {
+   "q": "Hãy liên hệ văn phòng chính của khách sạn nếu quý khách muốn được thay khăn và ga trải giường hằng ngày.",
+   "opts": [
+    "hơn nữa (trạng từ liên kết)",
+    "ngoài ra (adv) / ngoài… ra (giới từ)",
+    "nếu (liên từ)",
+    "cũng (adv)"
+   ]
+  },
+  "114": {
+   "q": "Vui lòng tìm hiểu kỹ chính sách hoàn trả học phí của công ty trước khi đăng ký bất kỳ lớp học nào.",
+   "opts": [
+    "sắp xếp, tổ chức",
+    "nhận diện, xác định",
+    "cân nhắc, xem xét",
+    "làm quen, tìm hiểu kỹ (familiarize oneself with)"
+   ]
+  },
+  "115": {
+   "q": "Thỏa thuận mua bán được đề xuất đang được các cán bộ của Corlan Tech tích cực xem xét đánh giá.",
+   "opts": [
+    "tích cực, năng động (adj)",
+    "một cách tích cực (adv)",
+    "hoạt động (n)",
+    "kích hoạt (v)"
+   ]
+  },
+  "116": {
+   "q": "Sẽ có thêm một lựa chọn thuận tiện khác để đến sân bay khi ga tàu điện ngầm tại nhà ga quốc tế được hoàn thành.",
+   "opts": [
+    "thuận tiện",
+    "dễ tiếp thu, cởi mở",
+    "may mắn",
+    "truyền thống"
+   ]
+  },
+  "117": {
+   "q": "Do dự báo trời sẽ mưa vào thứ Bảy, buổi lễ sẽ được tổ chức trong nhà tại Raheen Gallery.",
+   "opts": [
+    "được tổ chức (bị động, hiện tại đơn)",
+    "đã được tổ chức (bị động, quá khứ đơn)",
+    "sẽ được tổ chức (bị động, tương lai đơn)",
+    "đã được tổ chức (bị động, quá khứ hoàn thành)"
+   ]
+  },
+  "118": {
+   "q": "Theo yêu cầu của ông Rzayev, các tấm pallet gỗ dư đã được xếp chồng phía sau nhà kho cũ.",
+   "opts": [
+    "ở giữa (giới từ)",
+    "băng qua, ở bên kia (giới từ)",
+    "bên trên (giới từ)",
+    "phía sau (giới từ)"
+   ]
+  },
+  "119": {
+   "q": "Giáo sư McNamara đã xuất bản sách về nhiều chủ đề đa dạng.",
+   "opts": [
+    "sự chuyển hướng, trò giải trí (n)",
+    "một cách đa dạng (adv)",
+    "đa dạng (adj)",
+    "đa dạng hóa (v)"
+   ]
+  },
+  "120": {
+   "q": "Việc thiếu các mốc tiến độ được xác định rõ ràng có lẽ là lý do khiến dự án phát triển phần mềm thất bại.",
+   "opts": [
+    "sự đồng ý, chấp thuận (n)",
+    "sự gián đoạn, giờ nghỉ (n)",
+    "sự thiếu hụt (n)",
+    "khu phức hợp (n) / phức tạp (adj)"
+   ]
+  },
+  "121": {
+   "q": "Nhân viên của Rosemont Department Store được cho là rất am hiểu, dễ mến và nhanh nhạy trong việc phản hồi.",
+   "opts": [
+    "người (n)",
+    "một cách dễ mến (adv)",
+    "nhân cách hóa, là hiện thân của (v)",
+    "dễ mến, dễ gần (adj)"
+   ]
+  },
+  "122": {
+   "q": "Nhân viên bảo vệ ở cổng trước sẽ hướng dẫn tài xế giao hàng về nơi để lại kiện hàng.",
+   "opts": [
+    "mời",
+    "hướng dẫn, chỉ dẫn",
+    "cung cấp",
+    "trình bày, trao tặng"
+   ]
+  },
+  "123": {
+   "q": "Mặc dù vẫn còn một số vé xem buổi hòa nhạc, nhưng tất cả những chỗ ngồi đẹp nhất đều đã được đặt hết.",
+   "opts": [
+    "mặc dù (liên từ)",
+    "ngoại trừ (giới từ)",
+    "thông báo (n) / chú ý (v)",
+    "sau khi (liên từ / giới từ)"
+   ]
+  },
+  "124": {
+   "q": "Khách phải đỗ xe tại khu vực đỗ xe được chỉ định, nếu không sẽ có nguy cơ bị kéo xe đi.",
+   "opts": [
+    "hoặc, nếu không thì (liên từ)",
+    "nhưng (liên từ)",
+    "vậy mà, tuy nhiên (liên từ)",
+    "và (liên từ)"
+   ]
+  },
+  "125": {
+   "q": "Khi bà Liu được tuyển dụng, dự định là sẽ đào tạo bà ấy làm việc trong phòng thí nghiệm hóa học.",
+   "opts": [
+    "dự định (v)",
+    "ý định, dự định (n)",
+    "đã dự định (quá khứ / V3) / được dự kiến (adj)",
+    "có chủ ý (adj)"
+   ]
+  },
+  "126": {
+   "q": "Một tác động tích cực của việc du lịch phát triển ở thành phố chúng ta là số lượng việc làm liên quan đến ngành nhà hàng – khách sạn tăng nhanh.",
+   "opts": [
+    "tạm thời, chưa chắc chắn",
+    "có thể thương lượng",
+    "thuận lợi, tích cực",
+    "nhạy bén, sâu sắc"
+   ]
+  },
+  "127": {
+   "q": "Hệ thống tính lương mới sẽ gửi thư điện tử cho nhân viên mỗi khi quản lý chỉnh sửa bảng chấm công của họ.",
+   "opts": [
+    "vì giờ đây, bởi vì (liên từ)",
+    "nếu không thì (liên từ)",
+    "mặc dù (giới từ)",
+    "bất cứ khi nào (liên từ)"
+   ]
+  },
+  "128": {
+   "q": "Thứ tự các diễn giả đã được thay đổi phòng khi ông Chen đến muộn.",
+   "opts": [
+    "vì vậy, để (liên từ)",
+    "kể từ, tính đến (giới từ)",
+    "trong suốt (giới từ)",
+    "phòng khi, trong trường hợp (liên từ)"
+   ]
+  },
+  "129": {
+   "q": "Mặc dù bình nhiên liệu có thể chứa tối đa mười lít, nhà sản xuất khuyến nghị chỉ nên đổ chín lít.",
+   "opts": [
+    "mức tối đa (n)",
+    "tiềm năng (n)",
+    "sự vĩ đại (n)",
+    "bộ sưu tập (n)"
+   ]
+  },
+  "130": {
+   "q": "Kể từ khi Unicycle Cafe khai trương vào tháng 5 năm ngoái, quán vẫn luôn tổ chức các buổi biểu diễn nhạc sống hằng tuần.",
+   "opts": [
+    "đã tổ chức (to + V hoàn thành)",
+    "đã và đang tổ chức (hiện tại hoàn thành tiếp diễn)",
+    "đã được tổ chức (bị động, quá khứ đơn)",
+    "sẽ đang tổ chức (tương lai tiếp diễn)"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Quảng cáo",
+   "text": "Bạn có thích chơi trò chơi cùng bạn bè không? Bạn có mê trà ngon và đồ ăn nhẹ không? Nếu có, bạn sẽ không muốn bỏ lỡ Đêm Trò chơi tại Chez Tournoi. Vào mỗi thứ Sáu, từ 6 đến 10 giờ tối, Chez Tournoi chào đón bạn đến cơ sở tại 44 Broad Avenue, Kingston, để cùng vui chơi và tận hưởng [131] tiếng cười. Hãy chọn trò chơi từ bộ sưu tập trò chơi cờ bàn, trò chơi bài, trò chơi đố vui và nhiều trò khác của chúng tôi. [132] Hoặc bạn có thể mang theo trò chơi của riêng mình nếu muốn. Trong lúc chơi, bạn có thể thưởng thức trà, cà phê và sô-cô-la nóng mới pha [133] cũng như những chiếc bánh ngọt hấp dẫn của chúng tôi. Đây là một nơi tuyệt vời [134] để thư giãn và giao lưu. Hãy đặt chỗ bằng cách gọi số 01555-672212 hoặc truy cập www.cheztournoi.co.uk/gamenight.",
+   "qs": {
+    "131": {
+     "opts": [
+      "tiền mặt (n)",
+      "bài tập, sự tập luyện (n)",
+      "tiếng cười (n)",
+      "bài học (n)"
+     ]
+    },
+    "132": {
+     "opts": [
+      "Hoặc bạn có thể mang theo trò chơi của riêng mình nếu muốn.",
+      "Hãy bình chọn cho diễn viên hài mà bạn yêu thích.",
+      "Đồ uống được ưa chuộng nhất là caramel latte của chúng tôi.",
+      "Chúng tôi cũng đang tuyển một số vị trí nhân viên phục vụ."
+     ]
+    },
+    "133": {
+     "opts": [
+      "trái ngược với (giới từ)",
+      "hơn nữa (trạng từ liên kết)",
+      "để mà (liên từ)",
+      "cũng như, cùng với (liên từ / giới từ)"
+     ]
+    },
+    "134": {
+     "opts": [
+      "đang thư giãn (hiện tại tiếp diễn)",
+      "để thư giãn (to + V)",
+      "thư giãn (v, ngôi 3 số ít)",
+      "sự thư giãn (n)"
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Thư điện tử",
+   "text": "Đến: Patton Henry\nTừ: Joanna Kanarak\nNgày: 29 tháng 12\nTiêu đề: Gia hạn hợp đồng thuê nhà\n\nKính gửi ông Henry,\nTheo hồ sơ của tôi, hợp đồng thuê nhà của ông sẽ hết hạn vào ngày 31 tháng 3. Nếu ông muốn gia hạn [135] hợp đồng, vui lòng báo cho tôi trước ngày 31 tháng 1. Nếu ông không trả lời thư này, [136] tôi sẽ hiểu rằng ông không muốn tiếp tục sống tại bất động sản số 22 Fister Road. [137] Trong trường hợp đó, ông sẽ cần dọn đi trước ngày 31 tháng 3. Nếu ông quan tâm đến một căn hộ rộng hơn hoặc nhỏ hơn căn hiện tại, chỉ cần cho tôi biết. [138] Kanarak Realty luôn sẵn lòng hỗ trợ ông bằng mọi cách có thể.\nTrân trọng,\nJoanna Kanarak, Kanarak Realty",
+   "qs": {
+    "135": {
+     "opts": [
+      "giấy phép (n)",
+      "hợp đồng (n)",
+      "sự đăng ký dài hạn, thuê bao (n)",
+      "tư cách hội viên (n)"
+     ]
+    },
+    "136": {
+     "opts": [
+      "tôi (đại từ chủ ngữ)",
+      "họ (đại từ chủ ngữ)",
+      "một số người",
+      "mọi người"
+     ]
+    },
+    "137": {
+     "opts": [
+      "dù sao đi nữa",
+      "đúng như dự đoán",
+      "trong trường hợp đó",
+      "ví dụ như"
+     ]
+    },
+    "138": {
+     "opts": [
+      "Doanh nghiệp này được thành lập cách đây 22 năm.",
+      "Kanarak Realty luôn sẵn lòng hỗ trợ ông bằng mọi cách có thể.",
+      "Ông đã sống tại bất động sản hiện tại được gần hai năm.",
+      "Căn hộ của ông có ba phòng ngủ và hai phòng tắm."
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Tờ gấp giới thiệu",
+   "text": "Lưu trú ở đâu tại Devegas\nBán đảo Devegas có rất nhiều lựa chọn [139] chỗ ở. Hơn hai mươi khách sạn sang trọng [140] có thể được tìm thấy dọc theo Devegas Beach, cùng với một số khách sạn giá vừa phải ở khu Devegas Park. [142] Những du khách có ngân sách hạn hẹp cũng có nhiều lựa chọn. Có một số khu cắm trại và nhà nghỉ thanh niên giá rẻ ở khắp khu vực. [141] Ngoài ra, hầu hết đều mở cửa quanh năm. Để xem danh sách chi tiết các cơ sở cho thuê nghỉ dưỡng và khách sạn trên bán đảo, vui lòng xem bìa sau của tập gấp này.",
+   "qs": {
+    "139": {
+     "opts": [
+      "ăn uống (n)",
+      "đầu tư (n)",
+      "giải trí (n)",
+      "chỗ ở, lưu trú (n)"
+     ]
+    },
+    "140": {
+     "opts": [
+      "đã là / đã được (quá khứ đơn, số nhiều)",
+      "có thể được (động từ khuyết thiếu)",
+      "sẽ được (giả định)",
+      "đã được (hiện tại hoàn thành)"
+     ]
+    },
+    "141": {
+     "opts": [
+      "rốt cuộc, suy cho cùng",
+      "ngoài ra, thêm vào đó",
+      "may mắn thay",
+      "tuy nhiên, dù vậy"
+     ]
+    },
+    "142": {
+     "opts": [
+      "Du khách đổ xô đến bán đảo trong những tháng mùa hè.",
+      "Hãy lên kế hoạch cho kỳ nghỉ khi vẫn còn chỗ.",
+      "Những du khách có ngân sách hạn hẹp cũng có nhiều lựa chọn.",
+      "Bán đảo Devegas dài hơn mười ki-lô-mét."
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thông báo",
+   "text": "Nelsign\nChữ ký của bạn đã được ghi nhận. Tài liệu đang chờ thêm bốn chữ ký nữa. Khi tất cả các bên đã ký tài liệu Nelsign, bạn sẽ [143] được thông báo qua thư điện tử. Khi đó, người gửi cũng sẽ nhận được thông báo rằng hợp đồng đã có đủ mọi chữ ký cần thiết. Khi [144] hoàn tất, hợp đồng và mọi tài liệu khác mà trước đây bạn đã ký điện tử qua Nelsign sẽ được lưu trong hồ sơ của bạn. [145] Đối với những ai cần tạo tài khoản, chỉ cần truy cập trang web của chúng tôi. Mọi thắc mắc [146] liên quan đến quy trình ký, vui lòng liên hệ trung tâm hỗ trợ khách hàng của chúng tôi tại inquiries@nelsign.com.",
+   "qs": {
+    "143": {
+     "opts": [
+      "thông báo (V nguyên mẫu, chủ động)",
+      "được thông báo (bị động)",
+      "đang thông báo (V-ing)",
+      "đã thông báo (hoàn thành, chủ động)"
+     ]
+    },
+    "144": {
+     "opts": [
+      "hoàn thành (v) / đầy đủ (adj)",
+      "đã hoàn thành (quá khứ / V3)",
+      "hoàn toàn (adv)",
+      "sự hoàn tất (n)"
+     ]
+    },
+    "145": {
+     "opts": [
+      "Đối với những ai cần tạo tài khoản, chỉ cần truy cập trang web của chúng tôi.",
+      "Ngày hợp đồng có hiệu lực được ghi ở đầu tài liệu.",
+      "Các điều khoản về quyền riêng tư được đính kèm theo hợp đồng.",
+      "Công ty chúng tôi đặt tại Utah."
+     ]
+    },
+    "146": {
+     "opts": [
+      "xung quanh (giới từ)",
+      "qua, thông qua (giới từ)",
+      "liên quan đến, về (giới từ)",
+      "giả sử (liên từ) / cho rằng (V-ing)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Phiếu giảm giá",
+     "text": "PHIẾU GIẢM GIÁ\nNếu bạn yêu thích món phô mai và bánh quy giòn thơm ngon được phục vụ tại Truli Cafés, giờ đây bạn có thể thưởng thức món ăn nhẹ được ưa chuộng này ngay tại nhà! Bánh quy giòn và phô mai Truli hiện đã có mặt tại các siêu thị lớn.\nTiết kiệm $2.00 khi mua MỘT hộp bánh quy giòn Truli (cỡ bất kỳ) khi bạn mua HAI gói phô mai Truli bất kỳ.\nMỗi khách hàng chỉ được dùng một phiếu. Không áp dụng phiếu này cùng các ưu đãi đặc biệt khác. Hết hạn ngày 31 tháng 7."
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Điều gì được nêu về các hộp bánh quy giòn Truli?",
+     "opts": [
+      "Chúng có nhiều kích cỡ khác nhau.",
+      "Chúng có nhiều hương vị.",
+      "Chúng chỉ được bán tại Truli Cafés.",
+      "Chúng đắt hơn một gói phô mai Truli $2.00."
+     ]
+    },
+    "148": {
+     "q": "Điều gì được nêu về phiếu giảm giá?",
+     "opts": [
+      "Phiếu có thể được sử dụng nhiều lần.",
+      "Phiếu yêu cầu phải mua kèm một sản phẩm khác.",
+      "Phiếu có thể dùng để mua đồ uống nóng.",
+      "Phiếu phải được sử dụng trước ngày 1 tháng 7."
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "Tin nhắn",
+     "text": "Brice's Ice Creamery\nNgày 29 tháng 6, 2:02 chiều\nCảm ơn Nathan Thielen đã tham gia chương trình khách hàng thân thiết của Brice's Ice Creamery. Bạn đã nhận được những điểm thưởng đầu tiên chỉ nhờ đăng ký tham gia chương trình.\nCứ mỗi $1.00 bạn chi tiêu tại một trong các cửa hàng kem của chúng tôi, bạn sẽ nhận được 1 điểm. Cứ mỗi 100 điểm tích lũy có thể đổi lấy khoản giảm $5.00 khi mua kem hoặc hàng hóa của cửa hàng, bao gồm áo phông và túi vải. Bạn thậm chí còn được tặng miễn phí một viên kem tại bất kỳ cửa hàng Brice's Ice Creamery nào vào ngày sinh nhật của mình.\nSố điểm bạn đã tích lũy: 20 điểm. Bạn còn thiếu 80 điểm nữa để nhận phần thưởng tiếp theo."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Tin nhắn cho biết điều gì về Brice's Ice Creamery?",
+     "opts": [
+      "Cửa hàng có nhiều hơn một địa điểm.",
+      "Cửa hàng cho thuê không gian tổ chức tiệc sinh nhật.",
+      "Cửa hàng bán kem ốc quế với giá $5.00 mỗi chiếc.",
+      "Cửa hàng tặng thưởng cho khách hàng giới thiệu bạn bè."
+     ]
+    },
+    "150": {
+     "q": "Ông Thielen đã nhận được gì khi đăng ký chương trình khách hàng thân thiết?",
+     "opts": [
+      "1 điểm",
+      "20 điểm",
+      "80 điểm",
+      "100 điểm"
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Charlie Tran <Charlie.Tran@mailcrate.com>\nTừ: Grace Drance <GDrance@hoppersmedicalcenter.org>\nNgày: 10 tháng 1\nTiêu đề: Lỡ lịch hẹn\n\nKính gửi ông Tran,\nTôi liên hệ với ông vì hôm nay ông đã không đến buổi hẹn lúc 1 giờ chiều để khám sức khỏe định kỳ hằng năm tại Hopper's Medical Center (HMC). Như ông đã biết, theo chính sách của chúng tôi, bệnh nhân lỡ hẹn sẽ bị tính toàn bộ phí khám, trừ khi đã báo cho chúng tôi ít nhất 24 giờ trước buổi khám đã đặt.\nTuy nhiên, chúng tôi sẽ miễn khoản phí này vì đây là lần đầu tiên ông lỡ hẹn trong suốt mười lăm năm là bệnh nhân của trung tâm. Vui lòng liên hệ văn phòng càng sớm càng tốt để đặt lại lịch hẹn. Bác sĩ phụ trách của ông, bác sĩ Ramanathan, đã mở thêm các khung giờ khám trong tháng này vì ông ấy sẽ đi nghỉ vào tháng 2.\nTrân trọng,\nGrace Drance, Trợ lý Sắp xếp Lịch hẹn"
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Một mục đích của thư điện tử là gì?",
+     "opts": [
+      "Nhắc bệnh nhân về một cuộc hẹn sắp tới",
+      "Đề nghị đặt lại lịch cho một cuộc hẹn",
+      "Thông báo cho bệnh nhân rằng một khoản phí đã bị tính",
+      "Cung cấp cho bệnh nhân kết quả của lần khám sức khỏe gần đây"
+     ]
+    },
+    "152": {
+     "q": "Điều gì được nêu về bác sĩ Ramanathan?",
+     "opts": [
+      "Ông ấy sắp nghỉ phép một thời gian.",
+      "Ông ấy là bạn lâu năm của ông Tran.",
+      "Ông ấy nhận bằng y khoa cách đây 24 năm.",
+      "Ông ấy sẽ chuyển phòng khám vào tháng 2."
+     ]
+    }
+   }
+  },
+  "153-154": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Kanae Ikeda (5:46 chiều): Chào Anders. Không biết anh còn ở văn phòng không nhỉ?\nAnders Lorck (5:48 chiều): Tôi đang thu dọn đồ để về đây.\nKanae Ikeda (5:50 chiều): May quá! Anh giúp tôi một việc nhé, trước khi về anh chỉnh nhiệt độ trên máy điều nhiệt của văn phòng xuống 20° giúp tôi được không? Hôm nay nhân viên tạp vụ nghỉ, mà lẽ ra tôi phải làm việc đó. Tiếc là giờ tôi đang trên tàu đi Melbourne nghỉ cuối tuần rồi.\nAnders Lorck (5:51 chiều): Tôi sẽ làm ngay đây. Chúc chị đi Melbourne vui vẻ!\nKanae Ikeda (5:52 chiều): Cảm ơn anh. Chắc chắn rồi."
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Lúc 5:48 chiều, khi ông Lorck viết “Tôi đang thu dọn đồ để về đây” (“I was just packing up”), ý ông ấy là gì?",
+     "opts": [
+      "Ông ấy đang chuẩn bị cho một chuyến đi.",
+      "Ông ấy vẫn chưa rời văn phòng.",
+      "Ông ấy phải trả lại một số tài liệu quan trọng.",
+      "Ông ấy định làm việc muộn tối nay."
+     ]
+    },
+    "154": {
+     "q": "Điều gì nhiều khả năng đúng về bà Ikeda?",
+     "opts": [
+      "Bà ấy đã quên thực hiện một việc.",
+      "Bà ấy thường làm việc tại nhà.",
+      "Bà ấy thường xuyên đến Melbourne.",
+      "Bà ấy cho rằng văn phòng quá lạnh."
+     ]
+    }
+   }
+  },
+  "155-157": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.qualitekkresearch.com/aboutus\nTrang chủ | Giới thiệu | Đăng ký | Cảm nhận khách hàng\n\nHàng nghìn công ty lớn sử dụng khảo sát để đo lường mức độ hài lòng của khách hàng nhằm cải thiện hoạt động kinh doanh. Qualitekk Research phục vụ các công ty khách hàng bằng cách phân tích kết quả khảo sát và lập các báo cáo chi tiết chứa những nhận định sâu sắc về sở thích của khách hàng. [1] Qua hơn mười hai năm hoạt động, Qualitekk Research đã xây dựng được uy tín vững chắc nhờ cung cấp dữ liệu phản hồi có giá trị về hàng trăm sản phẩm khác nhau. [2] Chúng tôi kết nối người tiêu dùng với các khảo sát về những sản phẩm mà họ có thể quan tâm. Người tham gia gửi bài khảo sát do chúng tôi điều phối sẽ nhận được điểm thưởng từ chúng tôi. Chỉ sau năm bài khảo sát, điểm đã có thể được đổi lấy thẻ quà tặng dùng được tại nhiều cửa hàng. [3]\nNếu bạn muốn tham gia, hãy truy cập trang Đăng ký và hoàn thành bảng câu hỏi hồ sơ thành viên. Thông tin này sẽ giúp chúng tôi xác định những khảo sát phù hợp với sở thích của bạn. Sau đó, chúng tôi sẽ gửi cho bạn đường liên kết đến các khảo sát đó để bạn hoàn thành vào lúc rảnh. Nếu sở thích của bạn thay đổi, chỉ cần cập nhật hồ sơ. [4] Mọi câu trả lời trong các khảo sát của Qualitekk Research đều được bảo mật, và bạn sẽ không bao giờ bị nhận dạng cá nhân qua dữ liệu khảo sát."
+    }
+   ],
+   "qs": {
+    "155": {
+     "q": "Điều gì được nêu về Qualitekk Research?",
+     "opts": [
+      "Công ty gần đây đã chỉnh sửa trang web của mình.",
+      "Công ty đã giành giải thưởng nhờ các dịch vụ của mình.",
+      "Công ty lập báo cáo cho các doanh nghiệp.",
+      "Công ty đã hoạt động được hai mươi năm."
+     ]
+    },
+    "156": {
+     "q": "Người tham gia của Qualitekk Research được khuyến khích làm gì?",
+     "opts": [
+      "Tự viết câu hỏi khảo sát",
+      "Thuyết phục bạn bè đăng ký",
+      "Gửi ảnh các sản phẩm ưa thích",
+      "Cập nhật hồ sơ thành viên khi cần thiết"
+     ]
+    },
+    "157": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]?\n“Những con số này tiếp tục tăng lên khi thương mại trực tuyến phát triển.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Bản ghi nhớ",
+     "text": "BẢN GHI NHỚ\nĐến: Nhân viên Swansea Spotlight Theatre\nTừ: Rhian Griffud, Giám đốc điều hành\nNgày: 7 tháng 9\nTiêu đề: Những gì đang diễn ra\n\nGửi toàn thể nhân viên:\nTôi rất phấn khởi khi nhà hát của chúng ta sắp mở cửa trở lại, và tôi hy vọng các bạn cũng vậy. Đây là một quá trình dài, và khán giả chắc chắn sẽ đánh giá cao tất cả các hạng mục cải tạo, bao gồm ghế ngồi mới được bọc lại và hệ thống sưởi và điều hòa không khí được nâng cấp. Tôi tin rằng tất cả chúng ta, những người làm việc tại nhà hát, cũng sẽ thích những thay đổi này. Tôi biết các bạn hẳn đang rất háo hức được tập diễn trong tòa nhà vừa được tân trang vào tuần tới.\nMột trong những thay đổi dễ nhận thấy hơn cả của không gian là Swansea Spotlight Bistro, một nhà hàng mới có khu vực chỗ ngồi rộng, thay thế cho quầy bán đồ ăn nhẹ trước đây của chúng ta. Nhà hàng quay mặt ra đường và sẽ mở cửa cho công chúng ngay cả khi không có buổi diễn nào. Thực đơn sẽ có nhiều lựa chọn đồ uống, đồ ăn nhẹ và bữa ăn, đồng thời sẽ thay đổi theo mùa để làm nổi bật các sản phẩm sẵn có tại địa phương.\nVào ngày 2 tháng 10, chúng ta sẽ kỷ niệm sự kiện nhà hát mở cửa trở lại bằng một đêm biểu diễn âm nhạc duy nhất với sự góp mặt của một số diễn viên và ca sĩ xuất sắc nhất xứ Wales. Một tuần sau đó, chúng ta sẽ bắt đầu loạt diễn vở Blake's River. Tôi trân trọng tất cả sự chăm chỉ và kiên nhẫn của các bạn khi chúng ta bắt đầu chương mới này trong lịch sử của Swansea Spotlight Theatre, và tôi mong chờ một tương lai đầy hứng khởi cùng các bạn."
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Mục đích của bản ghi nhớ là gì?",
+     "opts": [
+      "Thông báo về việc hợp tác với một đoàn kịch khác",
+      "Cập nhật cho nhân viên về việc hoàn thành một dự án",
+      "Lên lịch sử dụng một số không gian tập diễn",
+      "Báo cáo về các sự cố của hệ thống sưởi và làm mát"
+     ]
+    },
+    "159": {
+     "q": "Điều gì được nêu về Swansea Spotlight Bistro?",
+     "opts": [
+      "Nhà hàng sẽ có thực đơn cố định.",
+      "Nhà hàng sẽ chỉ mở cửa trong thời gian có buổi diễn.",
+      "Nhà hàng thay thế một quầy bán đồ ăn nhẹ.",
+      "Nhà hàng cần thêm bàn ghế."
+     ]
+    },
+    "160": {
+     "q": "Điều gì được đề cập về ngày 2 tháng 10?",
+     "opts": [
+      "Một buổi diễn duy nhất của một chương trình sẽ diễn ra.",
+      "Các quan chức thị trấn sẽ tham dự một sự kiện.",
+      "Vở Blake's River sẽ bắt đầu loạt diễn.",
+      "Trang phục mới sẽ được giao cho một vở kịch sắp diễn."
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "Trang web công ty",
+     "text": "Gia nhập Đội Building Blocks\nBuilding Blocks là nhóm tình nguyện do nhân viên tự điều hành mới nhất tại Milos Tek Corporation. Khác với những nhóm khác trong công ty chuyên tổ chức các hoạt động gây quỹ từ thiện hay dọn dẹp công viên địa phương, Building Blocks đề nghị các thành viên chia sẻ chuyên môn nghề nghiệp của mình với người khác. Chúng tôi tổ chức các buổi hội thảo miễn phí về quản lý, quan hệ công chúng, viết hồ sơ xin tài trợ và nhiều loại phần mềm ứng dụng khác nhau cho các tổ chức phi lợi nhuận ở Lalortown. Các tổ chức này bao gồm các câu lạc bộ thanh thiếu niên, các giải thể thao cộng đồng, Lalortown Nature Center và đài phát thanh công cộng của Lalortown!\nTham gia Building Blocks thường đòi hỏi nhiều thời gian hơn mức được khuyến khích ở các nhóm tình nguyện khác tại Milos Tek. Mặc dù mỗi buổi hội thảo thường chỉ kéo dài một giờ, việc lên kế hoạch và chuẩn bị cũng là một phần trong hoạt động của chúng tôi. Những ai chọn làm tình nguyện cùng chúng tôi nên dự tính dành khoảng hai giờ mỗi tuần cho công việc này.\nChúng tôi sẽ tổ chức một buổi giới thiệu thông tin kéo dài 30 phút vào thứ Sáu, ngày 3 tháng 5, lúc 12:30 chiều tại phòng họp B-2. Trong thời gian chờ đợi, nếu bạn có thắc mắc, vui lòng liên hệ Min-Gyu Byun qua địa chỉ byun003@milostek.com."
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Thông tin này nhiều khả năng dành cho ai?",
+     "opts": [
+      "Cư dân Lalortown làm việc cho các tổ chức phi lợi nhuận",
+      "Cư dân Lalortown đang chuyển đổi nghề nghiệp",
+      "Nhân viên Milos Tek muốn giúp đỡ cộng đồng địa phương",
+      "Nhân viên Milos Tek muốn kèm cặp nhân viên mới được tuyển"
+     ]
+    },
+    "162": {
+     "q": "Hoạt động chính mà Building Blocks thực hiện là gì?",
+     "opts": [
+      "Xây dựng chương trình phát thanh",
+      "Lên kế hoạch cho các hoạt động gây quỹ",
+      "Tổ chức các buổi chia sẻ thông tin, kiến thức",
+      "Tổ chức hội chợ việc làm"
+     ]
+    },
+    "163": {
+     "q": "Thành viên Building Blocks được yêu cầu điều gì?",
+     "opts": [
+      "Họ phải là cư dân của Lalortown.",
+      "Họ phải dành ra một lượng thời gian khá lớn.",
+      "Họ phải có bằng cấp học thuật cao.",
+      "Họ phải tham dự một buổi hội thảo kéo dài cả ngày mỗi tháng."
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Mehan Motors bổ nhiệm Tổng Giám đốc điều hành mới\nBài viết của Jonas Schulz\nDETROIT (ngày 2 tháng 1) — Năm nay sẽ là một năm của nhiều “lần đầu tiên” tại Mehan Motors. Lần đầu tiên trong lịch sử 35 năm của mình, công ty thay đổi vị trí lãnh đạo cao nhất; Mehan sẽ sớm chào đón người Mỹ đầu tiên và người phụ nữ đầu tiên giữ chức Tổng Giám đốc điều hành (CEO). [1]\nDana Loeb sẽ bắt đầu nhiệm kỳ tại Mehan Motors vào ngày 1 tháng 2, công ty thông báo hôm qua. Bà Loeb tốt nghiệp loại xuất sắc tại Clover University of Technology ở Boston, nơi bà hoàn thành bằng kỹ sư điện. [2] Sau đó, bà dần thăng tiến lên vị trí lãnh đạo bộ phận xe điện (EV) tại Tafts Motors ở Detroit. Trong vòng hai năm, công ty đã thăng chức bà lên vị trí giám đốc vận hành.\nVề sau, bà Loeb rời vị trí tại Tafts Motors để trở thành CEO của hãng xe Anh Norana, nơi bà dẫn dắt việc ra mắt mẫu xe điện cỡ nhỏ được ưa chuộng của hãng, chiếc Radar. Trong phân khúc của mình, chiếc xe này đạt quãng đường đi được sau một lần sạc cao hơn tới 20% so với đối thủ xe điện gần nhất — một con số đáng kinh ngạc. [3]\nBà Loeb đã tóm tắt tầm nhìn của mình đối với Mehan Motors trong một cuộc phỏng vấn gần đây. [4] “Tôi mong muốn tận dụng nguồn nhân tài dồi dào của công ty để chế tạo những chiếc xe điện có giá cả phải chăng cho thị trường đại chúng. Những chiếc xe này phải được bán với mức giá hợp lý đối với người tiêu dùng bình thường.”"
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Mục đích của bài báo là gì?",
+     "opts": [
+      "Mô tả tương lai của xe điện",
+      "Giới thiệu chân dung người lãnh đạo sắp nhậm chức của một công ty",
+      "Phân tích xu hướng giá bán ô tô",
+      "Giải thích một quyết định của công ty đã được đưa ra như thế nào"
+     ]
+    },
+    "165": {
+     "q": "Bà Loeb có kinh nghiệm làm việc với xe điện lần đầu tiên ở đâu?",
+     "opts": [
+      "Tại Mehan Motors",
+      "Tại Clover University of Technology",
+      "Tại Norana",
+      "Tại Tafts Motors"
+     ]
+    },
+    "166": {
+     "q": "Điều gì đặc biệt ở chiếc Radar?",
+     "opts": [
+      "Kích thước lớn",
+      "Thiết kế thân xe hấp dẫn",
+      "Thời lượng pin dài",
+      "Giá thấp"
+     ]
+    },
+    "167": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]?\n“Bà cũng đã nhận được chứng chỉ về quản trị doanh nghiệp.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Dan's Specialty Bicycles\n60 Everett Way, London, SW11 1AH\nGiờ mở cửa: Thứ Hai–Chủ Nhật, 10 giờ sáng–6 giờ chiều\nĐợt bán xe đạp đã qua sử dụng thường niên lần thứ mười!\nChúng tôi nổi tiếng với nguồn hàng xe đạp đua cao cấp, nhưng mỗi năm, trong một thời gian giới hạn, chúng tôi lại mang đến nhiều lựa chọn xe đạp địa hình, xe đạp đường trường và xe đạp hybrid đã qua sử dụng dành cho mọi lứa tuổi và trình độ. Mỗi chiếc xe đều đã được một kỹ thuật viên có chứng nhận tân trang lại để đảm bảo đi êm và an toàn. Giá từ £15 đến £50.\nĐợt bán hàng diễn ra từ ngày 9 tháng 5 đến ngày 22 tháng 5. Hãy xuất trình hoặc nhắc đến quảng cáo này để được giảm mười phần trăm giá của bất kỳ chiếc xe đạp đã qua sử dụng hoặc xe mới nào. Để biết thêm thông tin, hãy truy cập www.dansspecialtybicycles.co.uk."
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Mục đích chính của quảng cáo là gì?",
+     "opts": [
+      "Thông báo lễ khai trương của một cửa hàng",
+      "Khuyến khích người đi xe đạp tham gia một cuộc đua",
+      "Thu hút sự quan tâm đến một sự kiện thường niên",
+      "Mời mọi người tham dự một buổi hướng dẫn sửa xe đạp"
+     ]
+    },
+    "169": {
+     "q": "Điều gì được nêu về Dan's Specialty Bicycles?",
+     "opts": [
+      "Cửa hàng sẽ tăng giá hầu hết xe đạp thêm mười phần trăm vào năm tới.",
+      "Cửa hàng có một số chi nhánh ở London.",
+      "Cửa hàng mở cửa bảy ngày một tuần.",
+      "Cửa hàng sẽ tổ chức một bữa tiệc vào tháng 5."
+     ]
+    },
+    "170": {
+     "q": "Điều gì được ngụ ý về những chiếc xe đạp đã qua sử dụng?",
+     "opts": [
+      "Chúng sẽ được bán quanh năm.",
+      "Mỗi chiếc đều kèm theo một mũ bảo hiểm xe đạp.",
+      "Một số chiếc được thiết kế cho trẻ em.",
+      "Một số chiếc cần được sửa chữa."
+     ]
+    },
+    "171": {
+     "q": "Thông tin nào KHÔNG có trong quảng cáo?",
+     "opts": [
+      "Loại xe đạp thường được bán tại Dan's Specialty Bicycles",
+      "Trình độ chuyên môn của những người đã bảo dưỡng một số xe đạp",
+      "Cách tiết kiệm tiền khi mua hàng tại Dan's Specialty Bicycles",
+      "Nơi tìm các cung đường đạp xe ở khu vực London"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Trò chuyện trực tuyến",
+     "text": "Morton Talbert (7:32 tối): Có ai từng dùng thiết bị Internet Bam Booster chưa?\nChaya Leven (7:37 tối): Trước đây tôi từng dùng các hãng khác, nhưng giờ tôi có Bam Booster 10 và tôi rất thích nó.\nLaria Jones (7:38 tối): Kết nối Internet ở tầng hầm nhà tôi rất kém. Tôi đã thử vài bộ tăng cường sóng Internet nhưng chẳng cái nào giúp được gì cả. Chúng thật sự không đáng tiền.\nMorton Talbert (7:40 tối): Tôi đang tìm một bộ tăng cường sóng đáng tin cậy và dễ cài đặt.\nChaya Leven (7:41 tối): Cái đó là tốt nhất đấy.\nLeonard Keff (7:48 tối): Tôi có Bam Booster 7. Nó chạy tốt và dễ cài đặt, nhưng tôi nghe nói mẫu Bam Booster 10 mới hơn của họ còn tốt hơn.\nDanyelle Walken (7:52 tối): Tôi dùng Zeertox Signal Booster, nó hơi to và trông không đẹp mắt. Được cái là giá rẻ và dùng được.\nChaya Leven (7:58 tối): Bam Booster 10 nhỏ hơn nhiều. Tuy vậy, nó đắt hơn các hãng khác.\nMorton Talbert (8:02 tối): Tôi không biết là Bam Booster có nhiều hơn một mẫu. Cảm ơn mọi người! Giờ tôi biết nên mua gì rồi."
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Tại sao ông Talbert bắt đầu cuộc trò chuyện trực tuyến?",
+     "opts": [
+      "Để xin lời khuyên về việc mua một sản phẩm",
+      "Để đưa ra đánh giá về một thiết bị",
+      "Để rao bán một dụng cụ chuyên dụng",
+      "Để hỏi cách lắp đặt thiết bị trong tầng hầm"
+     ]
+    },
+    "173": {
+     "q": "Ai đã kể về trải nghiệm không tốt với nhiều sản phẩm?",
+     "opts": [
+      "Ông Talbert",
+      "Bà Jones",
+      "Ông Keff",
+      "Bà Walken"
+     ]
+    },
+    "174": {
+     "q": "Lúc 7:41 tối, khi bà Leven viết “Cái đó là tốt nhất đấy” (“That one is the best”), ý bà ấy là gì?",
+     "opts": [
+      "Bà ấy đánh giá cao một cuộc trò chuyện trực tuyến trước đó.",
+      "Bà ấy đã rất háo hức muốn dùng thử một sản phẩm mới.",
+      "Bà ấy thấy câu hỏi của ông Talbert hữu ích.",
+      "Bà ấy hài lòng với thiết bị mình đang dùng."
+     ]
+    },
+    "175": {
+     "q": "Điều gì được nêu về Zeertox Signal Booster?",
+     "opts": [
+      "Nó quá đắt.",
+      "Nó không đáng tin cậy.",
+      "Nó tốt hơn phiên bản cũ.",
+      "Nó tương đối to so với các sản phẩm khác."
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Mark Schroeder\nTừ: Ashley Nguyen\nNgày: 5 tháng 5\nTiêu đề: Tuyển dụng theo mùa\n\nChào Mark,\nTôi mong anh có thể phụ trách việc tuyển dụng cho mùa hè năm nay. Năm ngoái, Nancy Adams đã đăng quảng cáo trên tờ Shoreline Observer, và chúng ta có ứng viên ngay lập tức. Tôi đề nghị dùng lại tờ báo đó. Chúng ta nên tuyển số lượng nhân viên như năm ngoái, nhưng lần này cả bốn người đều phải làm toàn thời gian. Anh hãy soạn một mẫu quảng cáo mới, và tuần sau chúng ta có thể cùng xem lại trước khi gửi đăng.\nNhân tiện, cảm ơn anh đã nỗ lực chuẩn bị cho cửa hàng Gravel Road sẵn sàng khai trương. Tôi biết anh sẽ là một quản lý cửa hàng tuyệt vời khi cửa hàng đi vào hoạt động vào tháng sau. Một trong những trách nhiệm đầu tiên của anh sẽ là xây dựng một đội ngũ nhân viên thật xuất sắc.\nThân mến,\nAshley Nguyen, Tổng Quản lý"
+    },
+    {
+     "title": "Quảng cáo",
+     "text": "Surf Bird Beachwear\nSurf Bird Beachwear đang tuyển dụng cho mùa hè!\nSurf Bird Beachwear, cửa hàng quần áo thường ngày và đồ dùng đi biển tốt nhất ở Jaxon Shore, đang cần tuyển bốn nhân viên toàn thời gian. Các vị trí theo mùa này kéo dài từ đầu tháng 6 đến cuối tháng 8. Công việc bao gồm bán hàng, xếp hàng lên kệ, hỗ trợ khách hàng và bày biện trưng bày sản phẩm. Yêu cầu làm một số ca sáng sớm và cuối tuần. Chúng tôi trả mức lương cạnh tranh và có điều kiện làm việc tuyệt vời.\nSurf Bird Beachwear có hai địa điểm tại Jaxon Shore: cửa hàng đầu tiên ở Pelican Inlet và cửa hàng mới ở Gravel Road sẽ khai trương vào tháng 6. Tất cả các cuộc phỏng vấn sẽ được tiến hành tại cửa hàng Gravel Road. Hãy truy cập www.surfbirdbeachwear.com/jobs để ứng tuyển."
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Tại sao bà Nguyen viết thư điện tử này?",
+     "opts": [
+      "Để mời một ứng viên nhận việc",
+      "Để giao nhiệm vụ cho một nhân viên",
+      "Để thông báo giờ mở cửa của một cửa hàng",
+      "Để đặt câu hỏi về việc đăng quảng cáo trên báo"
+     ]
+    },
+    "177": {
+     "q": "Điều gì được ngụ ý về những nhân viên được tuyển năm ngoái?",
+     "opts": [
+      "Họ sẽ được tuyển lại vào năm nay.",
+      "Họ sẽ bắt đầu làm việc vào tháng 5.",
+      "Họ sống gần Jaxon Shore.",
+      "Không phải tất cả họ đều làm việc toàn thời gian."
+     ]
+    },
+    "178": {
+     "q": "Điều gì KHÔNG được nhắc đến như một nhiệm vụ công việc trong quảng cáo?",
+     "opts": [
+      "Xếp hàng hóa lên kệ",
+      "Trưng bày hàng hóa",
+      "Dỡ hàng được giao đến",
+      "Giúp đỡ khách mua hàng"
+     ]
+    },
+    "179": {
+     "q": "Điều gì nhiều khả năng đúng về các cuộc phỏng vấn xin việc?",
+     "opts": [
+      "Chúng sẽ diễn ra vào tháng 7.",
+      "Chúng sẽ được tổ chức tại cửa hàng Pelican Inlet.",
+      "Chúng sẽ do ông Schroeder chủ trì.",
+      "Chúng sẽ được thực hiện trực tuyến."
+     ]
+    },
+    "180": {
+     "q": "Trong quảng cáo, từ “original” ở đoạn 2, dòng 1 gần nghĩa nhất với",
+     "opts": [
+      "first (đầu tiên)",
+      "unique (độc nhất)",
+      "imaginative (giàu trí tưởng tượng)",
+      "best (tốt nhất)"
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Ban Điều hành\nTừ: Kota Adachi\nNgày: 11 tháng 10\nTiêu đề: Máy bay phản lực Trak-4\n\nKính gửi Ban Điều hành:\nVào cuối tháng 12, chúng ta sẽ nhận bàn giao sáu chiếc đầu tiên trong số mười hai máy bay phản lực Trak-4 mà chúng ta đã đặt hàng năm ngoái. Số máy bay còn lại sẽ được giao dần trong suốt năm tới. Tôi tin rằng những chiếc máy bay thân hẹp này đại diện cho tương lai của hãng hàng không chúng ta. Ngoài việc là dòng máy bay phản lực êm nhất trên thị trường hiện nay, chúng còn tiết kiệm nhiên liệu hơn 20% so với những chiếc DB90 mà chúng ta đang khai thác. Chúng cũng có sức chứa hành khách nhỏ hơn, chỉ 76 ghế, nên rất phù hợp với các thị trường khu vực chưa được phục vụ đầy đủ.\nĐể chuẩn bị cho đợt giao máy bay sắp tới, chúng ta phải quyết định sẽ khai thác máy bay mới trên những đường bay nào. Có lẽ chúng ta cần xem xét lại toàn bộ hệ thống trung tâm trung chuyển (hub) của mình. Hiện tại, chúng ta có bảy trung tâm trung chuyển ở các đô thị khu vực, nơi các chuyến bay của chúng ta nối chuyến với nhau. Hành khách bay giữa các thành phố nhỏ hơn phải đổi máy bay tại một trong các trung tâm này. Phí hạ cánh tại những sân bay lớn này thường rất cao. Chúng ta có thể giảm mạnh chi phí vận hành bằng cách cho máy bay thân hẹp bay thẳng đến và đi từ các sân bay nằm xa những trung tâm đô thị lớn này.\nTôi sẽ sắp xếp một cuộc họp vào đúng một tuần kể từ hôm nay để thảo luận về vấn đề này. Chúng ta sẽ phân tích khả năng sinh lời của từng đường bay hiện tại để đưa ra quyết định có cơ sở.\nKota Adachi\nTổng Giám đốc điều hành, Ventana Airlines"
+    },
+    {
+     "title": "Bài đăng blog",
+     "text": "Travelaider: Blog về đi đâu, tại sao và đi như thế nào\nBài viết của Ken Ogawa\nSpringfield (ngày 20 tháng 1) — Gần đây tôi đã bay thẳng từ Silver City đến Centerville với Ventana Airlines. Đúng vậy, tôi đã nói là “bay thẳng”. Ventana hiện có các chuyến bay trực tiếp giữa hai thành phố nhỏ này mà hành khách không cần đổi máy bay tại Midwest National Airport, trung tâm trung chuyển khu vực duy nhất của chúng ta. Chắc chắn tôi sẽ không nhớ cảnh phải hối hả chạy giữa các nhà ga ở Midwest, len lỏi qua biển người đông đúc.\nVề bản thân chuyến bay, những chiếc máy bay phản lực mới của Ventana là một bước cải tiến vượt bậc so với những chiếc cũ. Nỗi lo phải ngồi kẹt ở ghế giữa không còn nữa. Máy bay mới chỉ có hai ghế ở mỗi bên lối đi, nên ai cũng được ngồi ghế cạnh lối đi hoặc cạnh cửa sổ. Ghế cũng thoải mái hơn hầu hết các ghế máy bay khác. Chỗ để chân hơi chật một chút với người có vóc dáng như tôi, nhưng người có chiều cao trung bình chắc chắn sẽ có đủ chỗ để duỗi chân thoải mái."
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Theo thư điện tử, điều gì sẽ xảy ra trong mười hai tháng tới?",
+     "opts": [
+      "Việc đi lại đến các thành phố nhỏ hơn sẽ giảm.",
+      "Phí hạ cánh tại các sân bay sẽ tăng.",
+      "Ventana Airlines sẽ nhận máy bay mới.",
+      "Ventana Airlines sẽ tuyển thêm 76 nhân viên."
+     ]
+    },
+    "182": {
+     "q": "Máy bay phản lực Trak-4 so với máy bay DB90 như thế nào?",
+     "opts": [
+      "Nó có nhiều chỗ để chân hơn.",
+      "Nó có cửa sổ lớn hơn.",
+      "Nó có thể chở nhiều hành khách hơn mỗi chuyến.",
+      "Khoang hành khách của nó không có ghế giữa."
+     ]
+    },
+    "183": {
+     "q": "Có thể kết luận điều gì về ban điều hành của Ventana Airlines?",
+     "opts": [
+      "Ban điều hành không còn quan tâm đến việc sử dụng máy bay Trak-4.",
+      "Cuộc họp tiếp theo của ban sẽ diễn ra vào ngày 20 tháng 1.",
+      "Ban đã quyết định bổ sung các đường bay không đi qua các trung tâm trung chuyển ở đô thị.",
+      "Ban đã nhận giải thưởng vì đạt được các mục tiêu lợi nhuận."
+     ]
+    },
+    "184": {
+     "q": "Ông Ogawa không thích điều gì khi nối chuyến tại một trung tâm trung chuyển?",
+     "opts": [
+      "Xếp hàng chờ tại các điểm kiểm tra an ninh",
+      "Hối hả chạy từ nhà ga này sang nhà ga khác",
+      "Phải ăn vội ở sân bay",
+      "Lên và xuống máy bay"
+     ]
+    },
+    "185": {
+     "q": "Điều gì nhiều khả năng đúng về ông Ogawa?",
+     "opts": [
+      "Ông ấy tương đối cao.",
+      "Ông ấy là phi công thương mại.",
+      "Ông ấy sống ở Centerville.",
+      "Ông ấy thích ngồi ghế cạnh cửa sổ hơn."
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Lưu ý dành cho Quý khách tham quan Oxton Science Museum\nKhu Gartner Wing của bảo tàng hiện đang đóng cửa. Chúng tôi xin lỗi vì sự bất tiện này.\nXin Quý khách vui lòng kiên nhẫn trong thời gian chúng tôi chuẩn bị không gian cho cuộc triển lãm tiếp theo, The Power of Light (Sức mạnh của Ánh sáng). Do giám tuyển Sachiko Morishita thiết kế, triển lãm khám phá những đổi mới sẽ ảnh hưởng đến tương lai, đặc biệt trong lĩnh vực laser và quang học. Triển lãm sẽ mở cửa cho hội viên và các đoàn tham quan riêng từ ngày 15 tháng 8, và cho công chúng từ ngày 2 tháng 9."
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Thực tập sinh mùa hè <interns@renmarksolutions.com>\nTừ: Tae-Ho Mun <thmun@renmarksolutions.com>\nNgày: 7 tháng 7\nTiêu đề: Chuyến đi tháng 8\n\nChào buổi sáng cả nhóm,\nCác thực tập sinh và người hướng dẫn của mình được mời tham gia chuyến đi đến Oxton Science Museum vào thứ Sáu, ngày 19 tháng 8. Nhiều bạn đã từng tham gia các chuyến đi trước đây của Renmark Solutions, nên các bạn biết rằng những chuyến đi này luôn bổ ích và thú vị. Người tham gia sẽ được tìm hiểu về khoa học và công nghệ đang thúc đẩy hoạt động của công ty cũng như khách hàng của chúng ta.\nChúng ta sẽ xem triển lãm The Power of Light trong chuyến tham quan theo đoàn. Phiếu ăn trưa tại nhà hàng của bảo tàng sẽ được phát cho mọi người.\nLịch trình của chúng ta như sau.\n9:00 sáng | Tập trung tại sảnh công ty (Xe buýt khởi hành lúc 9:15 sáng)\n10:00 sáng đến 12:00 trưa | Tham quan riêng theo đoàn\n12:00 trưa đến 1:00 chiều | Ăn trưa tại nhà hàng của bảo tàng\n1:45 đến 2:00 chiều | Tập trung tại phòng 203\n3:15 chiều | Xe buýt khởi hành quay về văn phòng Renmark Solutions\nTrân trọng,\nTae-Ho Mun\nTrưởng phòng Nghiên cứu và Phát triển"
+    },
+    {
+     "title": "Lịch trình",
+     "text": "Oxton Science Museum\nLịch phòng chiếu (Phòng 203) — ngày 19 tháng 8\nThời gian | Tên sự kiện | Mô tả sự kiện\n9:45 sáng | “Hệ thống quang học và quan sát ứng dụng” | Bài giảng của Giáo sư Kaori Okada, Oxton University\n10:30 sáng | “Quang học lượng tử” | Bài thuyết trình của giám tuyển Oxton Science Museum Wallace McCabe\n1:00 chiều | “Mở rộng việc sử dụng laser” | Bài thuyết trình của Jee-Min Hahm, Solfis University\n1:45 chiều | Gương, thấu kính và lăng kính | Phim ngắn của FK Institute of Technology\n2:45 chiều | “Nền tảng mới, sản phẩm mới” | Trình diễn sản phẩm của Bigham Industries"
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Một mục đích của thông báo là gì?",
+     "opts": [
+      "Hướng dẫn mọi người đến một lối vào khác",
+      "Báo cho khách tham quan biết về việc tạm thời đóng cửa",
+      "Thông báo lễ khai trương của một cơ sở",
+      "Giải thích sự thay đổi về giờ hoạt động"
+     ]
+    },
+    "187": {
+     "q": "Điều gì được nêu về một số thực tập sinh của Renmark Solutions?",
+     "opts": [
+      "Họ đã từng làm tình nguyện tại Oxton Science Museum.",
+      "Họ đã lắp đặt một số thiết bị nghe nhìn cho ông Mun.",
+      "Họ đã từng tham gia các chuyến đi của Renmark Solutions trước đây.",
+      "Họ đã hỗ trợ dựng một khu trưng bày mang tính giáo dục."
+     ]
+    },
+    "188": {
+     "q": "Điều gì được ngụ ý về chuyến đi ngày 19 tháng 8?",
+     "opts": [
+      "Chuyến đi sẽ do ông Mun dẫn đầu.",
+      "Người tham gia sẽ di chuyển bằng tàu hỏa.",
+      "Chuyến đi bao gồm tham quan triển lãm của bà Morishita.",
+      "Người tham dự phải trả tiền trước cho chuyến đi."
+     ]
+    },
+    "189": {
+     "q": "Tại sao các thực tập sinh sẽ đến phòng 203?",
+     "opts": [
+      "Để dự bài giảng của bà Okada",
+      "Để xem bài thuyết trình của ông McCabe",
+      "Để xem bài thuyết trình của Solfis University",
+      "Để xem phim của FK Institute of Technology"
+     ]
+    },
+    "190": {
+     "q": "Theo lịch trình, khi nào một công ty sẽ thuyết trình về sản phẩm của mình?",
+     "opts": [
+      "Lúc 9:45 sáng",
+      "Lúc 10:30 sáng",
+      "Lúc 1:00 chiều",
+      "Lúc 2:45 chiều"
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Máy bọc ô Protecto Umbrella Wrapping\nKhách ra vào và đi lại trong tòa nhà với những chiếc ô ướt vô tình làm sàn nhà ướt và trơn trượt. Máy Protecto Umbrella Wrapping (máy PUW) mang đến một cách đơn giản và tiện lợi để giải quyết vấn đề này. Tốt nhất nên đặt máy ở lối vào tòa nhà của bạn. Khi bước vào, khách chỉ cần đưa chiếc ô ướt vào máy. Máy sẽ tự động bọc ô trong một túi nhựa trong suốt, sau đó khách có thể lấy ô ra. Khi rời đi, họ có thể bỏ túi đã dùng vào bất kỳ thùng rác nào gần đó.\nMáy PUW có loại một hoặc hai bộ phận bọc ô, với màu thép không gỉ hoặc màu đen. Máy bọc một chiếc ô trong 1.5 giây. Chân đế có thể di chuyển, nhờ vậy có thể đẩy máy đến nhiều vị trí khác nhau. Mua máy PUW trong suốt tháng 11 để nhận một chiếc ô nhẹ in logo công ty chúng tôi."
+    },
+    {
+     "title": "Bảng giá",
+     "text": "Bảng giá sản phẩm Protecto\nMã sản phẩm | Mô tả | Đơn giá\n143 | Máy PUW với hai bộ phận bọc ô. Giá đã bao gồm 2,000 túi. Lý tưởng cho các khu vực rộng, đông người qua lại. Có màu thép không gỉ hoặc màu đen. | $450\n144 | Máy PUW với một bộ phận bọc ô. Giá đã bao gồm 1,000 túi. Có màu thép không gỉ hoặc màu đen. | $350\n192 | Hộp 3,000 túi nhựa để nạp thêm cho bất kỳ máy nào của chúng tôi. Chỉ bán trực tuyến. | $100\n194 | Hộp 1,000 túi nhựa để nạp thêm cho bất kỳ máy nào của chúng tôi. Chỉ bán trực tuyến. | $35"
+    },
+    {
+     "title": "Bài đánh giá",
+     "text": "https://www.setterlyproductreviews.com/officeequipment\nĐánh giá thiết bị văn phòng: Máy bọc ô Protecto Umbrella Wrapping\nTôi rất thích chiếc máy PUW mới của chúng tôi! Là quản lý cơ sở vật chất của một tòa nhà văn phòng cỡ vừa, tôi thường phải xử lý sự bất tiện do sàn nhà ướt vì khách mang ô vào. Trước đây chúng tôi có một giá để ô lớn ở sảnh để khách gửi ô, nhưng chỉ có vài người sử dụng. Sau đó, chúng tôi thử một giá để ô có kèm túi nhựa dùng một lần để khách xé ra và cho ô vào. Tuy nhiên, cách này không hiệu quả vì túi khá mỏng manh, nên không ngăn được nước rỉ ra.\nVì vậy, vào tháng 11, chúng tôi quyết định dùng thử máy PUW. Vì có nhiều khách, chúng tôi đã mua loại máy PUW có hai bộ phận bọc ô và đặt màu thép không gỉ cho hợp với sảnh mang phong cách hiện đại của chúng tôi.\nKể từ đó, lối vào đã an toàn và sạch sẽ hơn. Khách rất thích vì máy hoạt động tự động, và ai cũng thấy biết ơn vì sảnh không còn ướt và trơn trượt do những chiếc ô nhỏ nước nữa!\nAndrew Barr"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Quảng cáo ngụ ý điều gì về máy PUW?",
+     "opts": [
+      "Chất liệu của máy giúp tiết kiệm chi phí.",
+      "Máy có thể bọc một chiếc ô trong chưa đến một giây.",
+      "Bánh xe giúp máy có thể được di chuyển khắp nơi.",
+      "Máy có ngăn chứa túi đã qua sử dụng."
+     ]
+    },
+    "192": {
+     "q": "Bảng giá cho biết điều gì về túi?",
+     "opts": [
+      "Có thể mua túi với số lượng khác nhau.",
+      "Túi vừa với mọi nhãn hiệu máy bọc ô.",
+      "Túi không được tính trong giá máy PUW.",
+      "Túi được bán tại các cửa hàng bán lẻ."
+     ]
+    },
+    "193": {
+     "q": "Điều gì được ngụ ý về ông Barr?",
+     "opts": [
+      "Ông ấy là khách hàng lâu năm của Protecto.",
+      "Ông ấy đã nhận được một chiếc ô kèm theo đơn hàng.",
+      "Ông ấy làm việc trong một tòa nhà văn phòng yên tĩnh.",
+      "Ông ấy mới chuyển việc gần đây."
+     ]
+    },
+    "194": {
+     "q": "Sản phẩm mà ông Barr đánh giá có giá bao nhiêu?",
+     "opts": [
+      "$35",
+      "$100",
+      "$350",
+      "$450"
+     ]
+    },
+    "195": {
+     "q": "Ông Barr mô tả vấn đề gì?",
+     "opts": [
+      "Các sản phẩm của Protecto trông không hiện đại.",
+      "Khách đã không sử dụng giá để ô.",
+      "Sảnh tòa nhà của ông ấy không sạch sẽ.",
+      "Một số túi bọc ô dùng một lần quá nhỏ."
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.croydonconstruction.co.nz/news\nTrang chủ | Tin tức | Việc làm | Liên hệ\n\nVào tháng 12, Croydon Construction sẽ kỷ niệm 25 năm hoạt động kinh doanh tại Đảo Nam của New Zealand. Chúng tôi rất tự hào về nhiều công trình mà chúng tôi đã xây dựng tại Christchurch, nơi đặt trụ sở chính của chúng tôi, cũng như tại những địa điểm khác dọc bờ biển phía đông của Đảo Nam.\nGần đây chúng tôi bận rộn với một số dự án thú vị. Tại Christchurch, chúng tôi đang xây dựng Willoughby Medical Clinic trên Grove Road, dự kiến khai trương vào ngày 1 tháng 11, đồng thời đang mở rộng Blakefield Community Centre trên Springdale Avenue. Tại Ashburton, chúng tôi đã gần hoàn thành một khu chung cư 107 căn hộ trên Passerine Way và vừa khởi công khu nhà mới của Dismus School trên Sixth Street. Steve Kogler là kỹ sư trưởng công trường mới của chúng tôi.\nBạn có quan tâm đến cơ hội làm việc tại Croydon Construction không? Chúng tôi đang tuyển dụng cả vị trí văn phòng lẫn vị trí tại công trường. Hãy truy cập trang Việc làm để xem các vị trí đang tuyển và nộp đơn ứng tuyển."
+    },
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Sanaa Rahija <srahija@wilmawindows.co.nz>\nTừ: Zack Makoare <zmakoare@croydonconstruction.co.nz>\nNgày: 15 tháng 8\nTiêu đề: Lô hàng giao trễ\n\nKính gửi bà Rahija:\nTôi viết thư này để hỏi về tình trạng đơn hàng 47992, lẽ ra phải đến nơi trước ngày 31 tháng 7 và hiện đã trễ hai tuần. Chúng tôi vô cùng lo lắng. Ngày hoàn thành tòa nhà không thể lùi lại. Xin vui lòng cho tôi biết khi nào chúng tôi có thể nhận được cửa sổ. Chúng tôi sẽ tạm giữ khoản thanh toán còn lại cho đến khi nhận được hàng. Wilma Windows đã là nhà cung cấp của chúng tôi trong nhiều năm, và đây là lần đầu tiên xảy ra sự cố như thế này.\nCảm ơn bà đã nhanh chóng quan tâm giải quyết vấn đề này.\nTrân trọng,\nZack Makoare\nQuản lý Xây dựng, Croydon Construction"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Zack Makoare <zmakoare@croydonconstruction.co.nz>\nTừ: Sanaa Rahija <srahija@wilmawindows.co.nz>\nNgày: 16 tháng 8\nTiêu đề: RE: Lô hàng giao trễ\n\nKính gửi ông Makoare:\nTôi thành thật xin lỗi vì đơn hàng 47992 bị giao trễ. Một chiếc máy trong nhà máy của chúng tôi bị trục trặc, gây ra lỗi trên kính cửa sổ. Chiếc máy đã được sửa chữa và nhà máy đã quay lại lịch sản xuất bình thường. Chúng tôi đang xúc tiến gấp đơn hàng của ông và sẽ giao hàng vào ngày mai. Hàng sẽ đến công trường xây dựng phòng khám của ông vào ngày 20 tháng 8. Để thể hiện thiện chí, chúng tôi sẽ hoàn lại toàn bộ phí vận chuyển cho ông.\nTrân trọng,\nSanaa Rahija"
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Trang web ngụ ý điều gì về Croydon Construction?",
+     "opts": [
+      "Công ty vừa mới tuyển ông Kogler.",
+      "Công ty mới hoạt động được một thời gian ngắn.",
+      "Công ty đang có kế hoạch chuyển trụ sở chính đến Christchurch.",
+      "Công ty thực hiện các dự án ở những quốc gia ngoài New Zealand."
+     ]
+    },
+    "197": {
+     "q": "Theo trang web, người xin việc nên làm gì?",
+     "opts": [
+      "Đến trực tiếp trụ sở chính của công ty",
+      "Tham dự một hội chợ việc làm",
+      "Liên hệ với người quản lý tuyển dụng qua thư điện tử",
+      "Nộp đơn ứng tuyển trực tuyến"
+     ]
+    },
+    "198": {
+     "q": "Trong thư điện tử thứ hai, bà Rahija mô tả vấn đề gì?",
+     "opts": [
+      "Sản phẩm bị sản xuất nhầm.",
+      "Nhà máy thiếu nhân lực.",
+      "Một số thiết bị không hoạt động đúng cách.",
+      "Một số mặt hàng trong đơn hàng bị vỡ trong quá trình vận chuyển."
+     ]
+    },
+    "199": {
+     "q": "Đơn hàng 47992 nhiều khả năng sẽ được giao đến đâu?",
+     "opts": [
+      "Đến Grove Road",
+      "Đến Springdale Avenue",
+      "Đến Passerine Way",
+      "Đến Sixth Street"
+     ]
+    },
+    "200": {
+     "q": "Có thể kết luận điều gì về ông Makoare?",
+     "opts": [
+      "Ông ấy dự định nghỉ hưu vào ngày 1 tháng 11.",
+      "Ông ấy muốn đổi đơn hàng sang loại kính cửa sổ tốt hơn.",
+      "Ông ấy có lẽ sẽ phải lùi ngày hoàn thành một tòa nhà.",
+      "Ông ấy sẽ sớm thanh toán đầy đủ cho nhà cung cấp."
+     ]
+    }
+   }
+  }
+ }
+}

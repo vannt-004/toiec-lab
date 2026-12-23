@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Vào thứ Bảy, Dàn nhạc Edbridge sẽ biểu diễn một tác phẩm mới của nhà soạn nhạc địa phương Nina Borstein.",
+   "opts": [
+    "làm, tạo ra (v)",
+    "vận hành (v)",
+    "biểu diễn, trình diễn (v)",
+    "hoàn thành, đáp ứng (v)"
+   ]
+  },
+  "102": {
+   "q": "Điều quan trọng là phải đặc biệt lịch sự khi ở cùng khách hàng mới.",
+   "opts": [
+    "lịch sự (adj)",
+    "một cách lịch sự (adv)",
+    "lịch sự nhất (adj, so sánh nhất)",
+    "sự lịch sự (n)"
+   ]
+  },
+  "103": {
+   "q": "Mặc dù bà Endou không được chọn để nhận giải thưởng, những thành tích của bà vẫn được khen ngợi.",
+   "opts": [
+    "cô ấy (đại từ chủ ngữ)",
+    "của cô ấy (tính từ sở hữu)",
+    "cái của cô ấy (đại từ sở hữu)",
+    "chính cô ấy (đại từ phản thân)"
+   ]
+  },
+  "104": {
+   "q": "Vào cuối năm, các tổ chức phải đối mặt với áp lực đạt được các mục tiêu tài chính của mình.",
+   "opts": [
+    "thủ tục, quy trình (n)",
+    "mục tiêu (n, số nhiều)",
+    "mùa (n)",
+    "hóa đơn (n, số nhiều)"
+   ]
+  },
+  "105": {
+   "q": "Có thể đặt hàng trực tuyến trên trang web của Naito Cafe.",
+   "opts": [
+    "được gọi là (V3)",
+    "được in (V3)",
+    "có khả năng (adj)",
+    "có sẵn, có thể sử dụng (adj)"
+   ]
+  },
+  "106": {
+   "q": "Thị trưởng Park dự định gặp gỡ đội ngũ vận động tranh cử của ông sau cuộc tranh luận được truyền hình trực tiếp.",
+   "opts": [
+    "sau, tiếp theo (giới từ)",
+    "bên cạnh (giới từ)",
+    "từ (giới từ)",
+    "bên dưới (giới từ)"
+   ]
+  },
+  "107": {
+   "q": "Ông Suh đã đề nghị mua một chiếc máy photocopy đáng tin cậy hơn cho phòng tài chính.",
+   "opts": [
+    "một cách đáng tin cậy (adv)",
+    "dựa vào (V-ing)",
+    "đã dựa vào (quá khứ / V3)",
+    "đáng tin cậy (adj)"
+   ]
+  },
+  "108": {
+   "q": "Bức ảnh tán lá mùa thu của ông Aponte sẽ được đăng trên trang bìa của Tạp chí Outward Expansion.",
+   "opts": [
+    "bìa (n) / che phủ (v)",
+    "sự đưa tin, phạm vi bao phủ (n)",
+    "được che phủ (V3)",
+    "có thể che phủ (adj)"
+   ]
+  },
+  "109": {
+   "q": "Các khay sắp xếp đồ dùng bàn làm việc mới của Handi Office Supplies đóng vai trò là những món đồ bổ sung vừa thiết thực vừa phong cách cho bất kỳ bàn làm việc văn phòng nào.",
+   "opts": [
+    "của (giới từ)",
+    "như, với vai trò là (giới từ)",
+    "ra ngoài (giới từ / trạng từ)",
+    "cho đến khi (giới từ / liên từ)"
+   ]
+  },
+  "110": {
+   "q": "Việc thiết kế lại nhà ga hàng không một cách hiệu quả đã giúp giảm số chuyến bay bị trễ.",
+   "opts": [
+    "thân thiện hơn (adj, so sánh hơn)",
+    "chính xác (adj)",
+    "trước đó (adj)",
+    "ít hơn (dùng với danh từ đếm được)"
+   ]
+  },
+  "111": {
+   "q": "Biên tập viên của ông Ogbu đánh giá cao khả năng tiếp cận chủ đề một cách khách quan của ông.",
+   "opts": [
+    "đồ vật (n, số nhiều) / phản đối (v, ngôi 3 số ít)",
+    "tính khách quan (n)",
+    "một cách khách quan (adv)",
+    "đã phản đối (quá khứ / V3)"
+   ]
+  },
+  "112": {
+   "q": "Ông Nakayama được vinh danh là Nhân viên của năm, mặc dù mới vào công ty.",
+   "opts": [
+    "mặc dù (giới từ)",
+    "trừ khi (liên từ)",
+    "trước khi (giới từ)",
+    "liệu, dù (liên từ)"
+   ]
+  },
+  "113": {
+   "q": "Để có bộ sưu tập sơn cao cấp và dụng cụ làm nghệ thuật phong phú nhất ở bất cứ đâu, hãy ghé cửa hàng PaintersBest gần nhất.",
+   "opts": [
+    "mở rộng (v)",
+    "sự mở rộng / đang mở rộng (V-ing)",
+    "rộng nhất, đa dạng nhất (adj, so sánh nhất)",
+    "một cách rộng rãi (adv)"
+   ]
+  },
+  "114": {
+   "q": "Cuộc khảo sát mới nhất của Tập đoàn Stallmain nhằm xác định mức độ hài lòng của nhân viên ở một số hạng mục chính.",
+   "opts": [
+    "vượt qua (v)",
+    "kéo dài (v)",
+    "xứng đáng (v)",
+    "xác định (v)"
+   ]
+  },
+  "115": {
+   "q": "Nhà hàng Garza's được trang trí công phu bằng các bức tranh và ảnh chụp về miền nam Mexico.",
+   "opts": [
+    "một cách công phu (adv)",
+    "trau chuốt, giải thích thêm (V-ing)",
+    "trau chuốt (v, ngôi 3 số ít)",
+    "sự trau chuốt (n)"
+   ]
+  },
+  "116": {
+   "q": "Nhiệm vụ đầu tiên của ông Brighton tại Glynn Engineering là ở nhóm kiểm định vật liệu.",
+   "opts": [
+    "giao, phân công (v)",
+    "đã giao (quá khứ / V3)",
+    "việc giao (V-ing)",
+    "nhiệm vụ, sự phân công (n)"
+   ]
+  },
+  "117": {
+   "q": "Việc lắp đặt ghế băng mới khắp Công viên Haverford sẽ tốn khoảng 5.000 đô la.",
+   "opts": [
+    "một cách ngắn gọn (adv)",
+    "khoảng, xấp xỉ (adv)",
+    "một cách chính xác (adv)",
+    "một cách hào phóng (adv)"
+   ]
+  },
+  "118": {
+   "q": "Bất kỳ ai không thể tham dự cuộc họp các bên liên quan hằng quý đều có thể cử người đại diện.",
+   "opts": [
+    "như vậy, như thế (từ hạn định)",
+    "bất cứ cái nào (đại từ)",
+    "bất kỳ ai (đại từ, số ít)",
+    "những người (đại từ, số nhiều)"
+   ]
+  },
+  "119": {
+   "q": "Ca sĩ Maria Stanley hôm nay đã tiết lộ rằng cô đang lên lịch cho một chuyến lưu diễn vòng quanh thế giới.",
+   "opts": [
+    "tiết lộ (v, nguyên mẫu)",
+    "đã tiết lộ (quá khứ)",
+    "để tiết lộ (to V)",
+    "đang tiết lộ (V-ing)"
+   ]
+  },
+  "120": {
+   "q": "Nhà viết tiểu sử Amber Bowen được công nhận nhờ phong cách viết độc đáo của mình.",
+   "opts": [
+    "không có phong cách (adj)",
+    "được tạo kiểu (V3)",
+    "hợp thời trang (adj)",
+    "phong cách (n)"
+   ]
+  },
+  "121": {
+   "q": "Văn phòng phẩm từng đoạt giải do các nghệ sĩ tại Paperi Designs tạo ra có chất lượng vượt trội.",
+   "opts": [
+    "thoải mái (adj)",
+    "xuất sắc, vượt trội (adj)",
+    "hiếu khách (adj)",
+    "đầy tham vọng (adj)"
+   ]
+  },
+  "122": {
+   "q": "Trong quý vừa qua, gần như toàn bộ doanh số của Renafy Technology đến từ một khu vực.",
+   "opts": [
+    "giữa (giới từ)",
+    "gần như (adv)",
+    "hơi, phần nào (adv)",
+    "bên cạnh (giới từ)"
+   ]
+  },
+  "123": {
+   "q": "Bảo hiểm tài sản thương mại chi trả các chi phí liên quan đến việc sửa chữa hoặc xây dựng lại tài sản kinh doanh sau một số sự cố nhất định.",
+   "opts": [
+    "chi phí (n, số nhiều)",
+    "triệu chứng (n, số nhiều)",
+    "thử thách (n, số nhiều)",
+    "cơ hội (n, số nhiều)"
+   ]
+  },
+  "124": {
+   "q": "Lớp sơ cứu thường nhanh chóng kín chỗ, vì vậy nên đăng ký sớm.",
+   "opts": [
+    "sự đăng ký (n)",
+    "sự phát hiện (n)",
+    "thông tin (n)",
+    "chứng nhận (n)"
+   ]
+  },
+  "125": {
+   "q": "Việc tự sản xuất toàn bộ sản phẩm trong nội bộ cho phép Long Bridge Steel Corp. kiểm soát mọi khía cạnh của quy trình sản xuất.",
+   "opts": [
+    "mong đợi (v)",
+    "gây ấn tượng (v)",
+    "vẫn, duy trì (v)",
+    "kiểm soát (v)"
+   ]
+  },
+  "126": {
+   "q": "Nhờ được sử dụng trên các chương trình nấu ăn tại gia, nhu cầu của người tiêu dùng đối với Dụng cụ nấu ăn Silvershine đã tăng gấp đôi.",
+   "opts": [
+    "hơn nữa (trạng từ liên kết)",
+    "ví dụ (cụm trạng từ)",
+    "mặc dù (liên từ)",
+    "vì, do (giới từ)"
+   ]
+  },
+  "127": {
+   "q": "Các nghệ sĩ tại Cavin Graphics làm việc cộng tác với khách hàng qua mọi giai đoạn của quy trình thiết kế để đảm bảo sự hài lòng.",
+   "opts": [
+    "mang tính hợp tác (adj)",
+    "một cách cộng tác (adv)",
+    "cộng tác (v, ngôi 3 số ít)",
+    "những người cộng tác (n, số nhiều)"
+   ]
+  },
+  "128": {
+   "q": "Hợp đồng của Brile Construction cho dự án phát triển trung tâm mua sắm cuối cùng đã được giám sát viên thành phố xác nhận.",
+   "opts": [
+    "đang xác minh (V-ing)",
+    "một cách có thể kiểm chứng (adv)",
+    "được xác minh, xác nhận (V3)",
+    "sự xác minh (n)"
+   ]
+  },
+  "129": {
+   "q": "Gần 4.000 hệ thống thu gom rác Urlvac đang được sử dụng ở khu vực phía đông.",
+   "opts": [
+    "luôn luôn (adv)",
+    "khá, hoàn toàn (adv)",
+    "gần, gần như (adv)",
+    "chặt chẽ, sát sao (adv)"
+   ]
+  },
+  "130": {
+   "q": "Lịch trình hội nghị sẽ được đăng trực tuyến thay vì gửi qua bưu điện cho người tham dự.",
+   "opts": [
+    "để mà (liên từ)",
+    "ngay khi (liên từ)",
+    "phòng khi (liên từ)",
+    "thay vì"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Thông báo - Chương trình Xe đạp trên Xe buýt",
+   "text": "Chương trình Xe đạp trên Xe buýt\nTất cả xe buýt của Travelbee hiện đã được trang bị giá để xe đạp gắn bên ngoài. [131] Thiết bị này được lắp đặt nhằm khuyến khích hành khách đưa việc đạp xe vào cuộc sống của mình để đi lại, rèn luyện sức khỏe và giải trí. [132] Mang theo xe đạp sẽ không bị tính thêm bất kỳ khoản phí nào. Tuy nhiên, xin lưu ý rằng xe đạp điện không [133] được phép mang theo. Để biết thêm thông tin về chương trình Xe đạp trên Xe buýt miễn phí của chúng tôi, vui lòng truy cập www.travelbee.com/bicyclesonbuses. Tại đó, quý khách cũng có thể tìm hiểu về những cung đường đạp xe tuyệt vời mà [134] có thể tiếp cận từ các tuyến xe buýt của chúng tôi.",
+   "qs": {
+    "131": {
+     "opts": [
+      "đồ nội thất (n)",
+      "cuộc triển lãm (n)",
+      "thiết bị (n)",
+      "ứng dụng, đơn xin (n)"
+     ]
+    },
+    "132": {
+     "opts": [
+      "Mang theo xe đạp sẽ không bị tính thêm bất kỳ khoản phí nào.",
+      "Hãy luôn đảm bảo xuống xe đúng trạm.",
+      "Hiện nay trên hầu hết các đường cao tốc đều có làn đường dành riêng cho xe đạp.",
+      "Một số hành khách đủ điều kiện được giảm giá vé xe buýt."
+     ]
+    },
+    "133": {
+     "opts": [
+      "hiệu quả (adj)",
+      "phổ biến, thông thường (adj)",
+      "linh hoạt (adj)",
+      "được cho phép (V3 / adj)"
+     ]
+    },
+    "134": {
+     "opts": [
+      "đã là, đã được (quá khứ, số nhiều)",
+      "có thể được (động từ khuyết thiếu + bị động)",
+      "đã phải được (quá khứ, bị động)",
+      "sẽ đã được (tương lai hoàn thành, bị động)"
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Bài báo - Tin tức Đào tạo Doanh nghiệp",
+   "text": "Tin tức Đào tạo Doanh nghiệp\nNhà sản xuất thiết bị gia dụng đa quốc gia Crystal Technologies gần đây đã [135] triển khai một chương trình đào tạo sáng tạo dành cho nhân viên. Chương trình sử dụng thứ được gọi là \"phòng thoát hiểm\" (escape room) để xây dựng tinh thần đồng đội và kỹ năng giải quyết vấn đề sáng tạo. Một cơ sở đặc biệt đã được xây dựng cho mục đích này bên trong trụ sở chính của công ty ở Inverness, Scotland. Cơ sở gồm bốn phòng, [136] mỗi phòng được thiết kế để tái hiện một khu vực địa lý khác nhau thuộc mạng lưới hoạt động toàn cầu của Crystal. Làm việc theo nhóm năm người, nhân viên phải giải quyết một vấn đề kinh doanh đặc thù của khu vực đó để có thể mở khóa cửa và vào phòng tiếp theo. [137] Toàn bộ thử thách phải được hoàn thành trong vòng nửa giờ. Crystal dự định lắp đặt các phòng thoát hiểm tại những cơ sở sản xuất chính bên ngoài châu Âu [138] nữa.",
+   "qs": {
+    "135": {
+     "opts": [
+      "đã xuất khẩu (quá khứ)",
+      "đã thay đổi (quá khứ)",
+      "đã cân nhắc (quá khứ)",
+      "đã triển khai, thực hiện (quá khứ)"
+     ]
+    },
+    "136": {
+     "opts": [
+      "mỗi (đại từ)",
+      "một trong hai (đại từ)",
+      "của họ (đại từ sở hữu)",
+      "một cái khác (đại từ)"
+     ]
+    },
+    "137": {
+     "opts": [
+      "Xây dựng một phòng thoát hiểm tốn kém đến bất ngờ.",
+      "Việc đào tạo kém có thể là một vấn đề trong hoạt động sản xuất.",
+      "Toàn bộ thử thách phải được hoàn thành trong vòng nửa giờ.",
+      "Công ty sản xuất đồ điện tử và các thiết bị gia dụng lớn."
+     ]
+    },
+    "138": {
+     "opts": [
+      "cũng, nữa (trạng từ)",
+      "lại, một lần nữa (trạng từ)",
+      "rốt cuộc, suy cho cùng (trạng từ)",
+      "vào lúc đó (cụm trạng từ)"
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Thư điện tử - Khu vực đỗ xe",
+   "text": "Đến: allclients@yardleyriverdentalgroup.com\nTừ: tliu@yardleyriverdentalgroup.com\nNgày: 7 tháng 1\nTiêu đề: Khu vực đỗ xe\n\nKính gửi Quý khách hàng,\nYardley River Dental Group sẽ đóng cửa khu vực đỗ xe dành cho khách hàng vào tuần tới để [139] tiến hành một số công việc sửa chữa cần thiết. [140] Khu vực này sẽ đóng cửa từ sáng thứ Ba đến hết thứ Sáu. Trong thời gian này, chúng tôi đề nghị quý khách đỗ xe tại khu vực đỗ xe của nhân viên, nằm ở bên trái khu vực quý khách vẫn thường đỗ. (Nhân viên sẽ đỗ xe tại một địa điểm bên ngoài được sắp xếp riêng trong thời gian sửa chữa.) Từ khu vực đỗ xe của nhân viên, quý khách sẽ thấy một lối đi bộ [141] dẫn vòng qua hông tòa nhà đến lối vào chính của chúng tôi. Chúng tôi xin lỗi vì sự [142] bất tiện này và cảm ơn sự kiên nhẫn của quý khách.\nTina Liu, Quản lý Văn phòng",
+   "qs": {
+    "139": {
+     "opts": [
+      "tiến hành, thực hiện (cụm động từ)",
+      "giao tiếp, truyền đạt (v)",
+      "nêu ra, đề cập (cụm động từ)",
+      "dán nhãn (v)"
+     ]
+    },
+    "140": {
+     "opts": [
+      "Khách hàng sẽ phàn nàn về mặt đường gồ ghề ở khu vực đỗ xe.",
+      "Chúng tôi nằm dọc tuyến xe buýt số 11 và số 27.",
+      "Khu vực này sẽ đóng cửa từ sáng thứ Ba đến hết thứ Sáu.",
+      "Nhóm gần đây đã chào đón một số nha sĩ và chuyên viên vệ sinh răng miệng mới."
+     ]
+    },
+    "141": {
+     "opts": [
+      "để dẫn (to V)",
+      "dẫn (v, ngôi 3 số ít)",
+      "người lãnh đạo (n)",
+      "đã đang dẫn (quá khứ tiếp diễn)"
+     ]
+    },
+    "142": {
+     "opts": [
+      "sự bất tiện (n)",
+      "sự bổ sung (n)",
+      "lỗi (n)",
+      "thiệt hại (n)"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thông báo - Chuyển phát thư",
+   "text": "Lưu ý: Gửi toàn thể nhân viên Randall-Humboldt\nKể từ ngày 7 tháng 10, thư sẽ không còn được chuyển đến tận bàn làm việc của nhân viên. [143] Do đó, các phòng ban sẽ chịu trách nhiệm tự nhận và phân phát thư của mình. Mỗi phòng ban [144] nên chỉ định một nhân viên phụ trách việc nhận thư. Trưởng phòng sẽ quyết định cách phân công trách nhiệm này sao cho hợp lý nhất. Thư sẽ sẵn sàng để nhận trước 10 giờ sáng mỗi ngày.\nChúng tôi đặc biệt khuyến nghị [145] rằng nhân viên liên hệ với người gửi thư không mong muốn hoặc thư rác và yêu cầu được xóa tên khỏi danh sách của họ. [146] Làm như vậy sẽ giúp việc phân phát thư được gọn nhẹ hơn. Việc này cũng sẽ có lợi cho môi trường nhờ giảm lãng phí.",
+   "qs": {
+    "143": {
+     "opts": [
+      "do đó, kết quả là (trạng từ liên kết)",
+      "thay vào đó (trạng từ liên kết)",
+      "tuy nhiên, dù vậy (trạng từ liên kết)",
+      "nếu vậy (cụm từ)"
+     ]
+    },
+    "144": {
+     "opts": [
+      "đã chỉ định (quá khứ)",
+      "lẽ ra đã chỉ định (điều kiện loại 3)",
+      "nên chỉ định (should + V)",
+      "phải chỉ định (quá khứ, was to + V)"
+     ]
+    },
+    "145": {
+     "opts": [
+      "vì, kể từ khi (liên từ)",
+      "rằng (liên từ)",
+      "chẳng hạn như (giới từ)",
+      "bất cứ ai (đại từ)"
+     ]
+    },
+    "146": {
+     "opts": [
+      "Làm như vậy sẽ giúp việc phân phát thư được gọn nhẹ hơn.",
+      "Thư đôi khi bị hư hỏng trong quá trình vận chuyển.",
+      "Phòng thư chỉ chứa được tối đa bốn nhân viên cùng lúc.",
+      "Tiếp thị qua thư trực tiếp có thể là một cách hiệu quả để bán sản phẩm."
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Bumbleberry Farm\n8715 71st Street NW, Stanfurt, Oregon 97074\n(971) 555-0144\nHãy tự tay hái việt quất!\nBumbleberry Farm nổi tiếng với những quả việt quất ngọt và mọng nước. Hãy đến và tận hưởng một buổi chiều tự tay hái quả trên những cánh đồng việt quất của chúng tôi. Chúng tôi hướng đến các gia đình, nhưng ai cũng được chào đón!\nHãy thưởng thức việt quất tươi như một món ăn vặt lành mạnh, hoặc dùng chúng để làm mứt tự làm và các loại bánh nướng. Việt quất cũng rất tuyệt khi thêm vào món ngũ cốc yêu thích của bạn vào buổi sáng.\nMùa hái quả năm nay dự kiến kéo dài từ ngày 1 tháng 7 đến ngày 15 tháng 9. Các cánh đồng của chúng tôi mở cửa từ thứ Ba đến Chủ nhật, từ 10 giờ sáng đến 3 giờ chiều.\nPhí vào cánh đồng là $2.00 mỗi người, và $2.50 cho mỗi nửa lít quả hái được. Chúng tôi chào đón các nhóm tối đa 8 người. Giới hạn 1 lít mỗi người.\nĐể biết thêm thông tin, hãy truy cập trang web của chúng tôi tại www.bumbleberryfarm.com."
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Điều gì được nêu về Bumbleberry Farm?",
+     "opts": [
+      "Trang trại mở cửa bảy ngày một tuần.",
+      "Trang trại thân thiện với gia đình.",
+      "Trang trại có kinh doanh một tiệm bánh.",
+      "Trang trại giảm giá cho khách đi theo nhóm."
+     ]
+    },
+    "148": {
+     "q": "Điều nào KHÔNG được đề cập như một cách thưởng thức việt quất?",
+     "opts": [
+      "Làm mứt",
+      "Làm bánh nướng",
+      "Ăn kèm ngũ cốc buổi sáng",
+      "Ăn kèm kem"
+     ]
+    }
+   }
+  },
+  "149-151": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Giá thiếc có thể sẽ hạ nhiệt\nLONDON (12 tháng 9) -- Giá thiếc đã tăng lên mức cao kỷ lục vào tháng 8. Lượng tồn kho quốc tế hiện đang thấp bất thường, và tình trạng khan hiếm nguồn cung vẫn tiếp diễn. Đà tăng giá là do nguồn cung giảm ở các quốc gia sản xuất kim loại này, cùng với nhu cầu và sản lượng đồ điện tử ngày càng tăng trên toàn thế giới – các linh kiện của những thiết bị này được gắn kết với nhau bằng hợp chất thiếc.\nChilean Smelting, Inc., một nhà sản xuất lớn, đã đầu tư vào thiết bị cải tiến và đặt mục tiêu tăng sản lượng. Do đó, các nhà kinh doanh thiếc dự đoán giá sẽ phần nào dịu bớt khi nguồn cung tăng lên."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Theo bài báo, điều gì đang góp phần làm tăng nhu cầu về thiếc?",
+     "opts": [
+      "Các quy định của chính phủ về sản xuất thiếc",
+      "Việc sản xuất hàng điện tử gia tăng",
+      "Những cải tiến trong công nghệ khai thác mỏ",
+      "Doanh số thực phẩm đóng hộp tăng trên toàn cầu"
+     ]
+    },
+    "150": {
+     "q": "Từ “driven” ở đoạn 1, dòng 5, có nghĩa gần nhất với",
+     "opts": [
+      "thúc giục",
+      "đuổi theo",
+      "vận chuyển",
+      "gây ra"
+     ]
+    },
+    "151": {
+     "q": "Điều gì được nêu về Chilean Smelting, Inc.?",
+     "opts": [
+      "Đây là một nhà cung cấp thiếc hàng đầu.",
+      "Công ty gần đây đã tuyển thêm công nhân.",
+      "Công ty đang tìm kiếm nhà đầu tư mới.",
+      "Công ty thường xuyên đưa ra mức giá chiết khấu."
+     ]
+    }
+   }
+  },
+  "152-153": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Langdale Exterior Solutions - 39 Alderson Road - Highfield, Sheffield S2 4UA\nNgày 17 tháng 9\nÔng Atharv Chatterjee\n7 Croft Road\nBrinsworth, Rotherham S60 5AP\nXin chào ông Chatterjee,\nChúc mừng ông đã mua được ngôi nhà mới! Tôi xin được giới thiệu về Langdale Exterior Solutions. Chúng tôi đã làm việc với khách hàng tại khu vực Sheffield hơn 30 năm. Đội ngũ chuyên gia giàu kinh nghiệm giúp chúng tôi trở thành công ty cảnh quan đáng tin cậy nhất trong khu vực.\nChúng tôi có thể hỗ trợ ông tìm ra những giải pháp tối ưu cho không gian ngoài trời với mức giá hợp lý. Chúng tôi cung cấp các dịch vụ từ chăm sóc bãi cỏ đến chăm sóc cây xanh và bụi cây. Nếu ông quan tâm đến các hạng mục cảnh quan cứng như lối đi lát gạch hay tường đá mộc mạc, chúng tôi sẽ tư vấn về vật liệu và phong cách phù hợp với sở thích của ông. Chúng tôi thậm chí sẽ mang mẫu đến tận nơi để giúp ông lựa chọn thiết kế.\nHãy gọi cho chúng tôi ngay hôm nay theo số 0114 496 0101 để đặt lịch buổi tư vấn đầu tiên miễn phí.\nTrân trọng,\nTabatha Meyers, Chủ sở hữu, Langdale Exterior Solutions"
+    }
+   ],
+   "qs": {
+    "152": {
+     "q": "Mục đích chính của bức thư là gì?",
+     "opts": [
+      "Chào mời dịch vụ mua bán bất động sản",
+      "Quảng bá một doanh nghiệp thiết kế cảnh quan",
+      "Quảng cáo một dòng sản phẩm làm vườn",
+      "Tư vấn về các quy định xây dựng của địa phương"
+     ]
+    },
+    "153": {
+     "q": "Điều gì KHÔNG được nêu về Langdale Exterior Solutions?",
+     "opts": [
+      "Họ mang mẫu sản phẩm đến nhà khách hàng.",
+      "Họ không tính phí cho buổi gặp đầu tiên.",
+      "Họ cùng khách hàng đưa ra các quyết định thiết kế.",
+      "Họ chuyên xây dựng nhà ở."
+     ]
+    }
+   }
+  },
+  "154-157": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Katsunori Sanu\n860 Cottonwood Avenue, Căn hộ 5A\nWalkerton, ON N0G 2V0\nNgày 3 tháng 1\nGisel Valdez\n3758 Fallon Drive\nOttawa, ON K1Z 7B5\nKính gửi bà Valdez,\nTheo hợp đồng thuê nhà của tôi, lá thư này là thông báo bằng văn bản rằng tôi sẽ chuyển khỏi căn hộ vào ngày 28 tháng 2, ngày hợp đồng thuê hết hạn. [1] Tôi đã nhận lời mời làm việc ở Toronto và sẽ chuyển đến đó. Xin vui lòng cho tôi biết khi nào tôi có thể nhận lại tiền đặt cọc.\n[2] Tôi rất thích ba năm sống ở đây. Tôi sẵn lòng giới thiệu Cottonwood Apartments cho bất kỳ ai đang tìm thuê nhà trong khu vực. Một điều tôi thực sự hài lòng là tôi chưa bao giờ phải chờ lâu để dùng máy giặt hay máy sấy trong phòng giặt vì có rất nhiều máy. [3] Tuy vậy, ấn tượng nhất là dịch vụ bảo trì của quý vị. Các nhân viên bảo trì đã nhanh chóng xử lý mọi vấn đề: thay thiết bị báo khói, thay bộ lọc lò sưởi và gia cố chống thời tiết cho cửa sổ trước khi mùa lạnh đến.\nTôi sẽ báo cho bà địa chỉ mới ngay khi có. [4] Bà luôn có thể liên lạc với tôi qua số điện thoại di động 613-555-0129.\nTrân trọng,\nKatsunori Sanu"
+    }
+   ],
+   "qs": {
+    "154": {
+     "q": "Bà Valdez nhiều khả năng là ai?",
+     "opts": [
+      "Luật sư của ông Sanu",
+      "Người sử dụng lao động của ông Sanu",
+      "Một cố vấn tài chính",
+      "Một người quản lý bất động sản cho thuê"
+     ]
+    },
+    "155": {
+     "q": "Bức thư cho biết điều gì về phòng giặt ở Cottonwood Apartments?",
+     "opts": [
+      "Phòng có nhiều máy giặt và máy sấy.",
+      "Phòng có một máy giặt cỡ lớn.",
+      "Phòng không sử dụng được vào buổi sáng.",
+      "Người không phải cư dân có thể sử dụng nếu trả phí."
+     ]
+    },
+    "156": {
+     "q": "Điều gì KHÔNG được đề cập về đội bảo trì?",
+     "opts": [
+      "Họ đã sửa chữa các thiết bị nhà bếp.",
+      "Họ đã lắp đặt thiết bị báo khói.",
+      "Họ đã thay bộ lọc sạch cho lò sưởi.",
+      "Họ đã thực hiện thêm các biện pháp để giữ ấm cho các căn hộ."
+     ]
+    },
+    "157": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]?\n“Tôi cũng đánh giá cao việc cảnh quan sân vườn luôn được chăm sóc chu đáo.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "158-159": {
+   "docs": [
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: Saral Malik <smalik@bristek.co.uk>\nTừ: Juna Schirmer <jschirmer@diedrichindustries.de>\nNgày: 11 tháng 5\nTiêu đề: RE: Cập nhật thông tin\nTệp đính kèm: Tài liệu giới thiệu sản phẩm\nKính gửi ông Malik,\nCảm ơn ông đã gửi thư. Tôi xin xác nhận rằng lô hàng của ông hiện đang trên đường vận chuyển. Tôi xin lỗi vì thời gian chờ đợi lâu hơn dự kiến. Gần đây chúng tôi bắt đầu hợp tác với một công ty cung cấp bao bì mới, và không may là đã có sự hiểu lầm trong trao đổi giữa hai bên. Công ty này đã cung cấp cho chúng tôi những chiếc hộp quá nhỏ, không đủ để đóng gói đơn hàng của ông.\nVì chúng tôi đã giải quyết xong vấn đề, ông sẽ nhận được hàng trong vòng năm ngày làm việc tới. Ngoài ra, tôi đã mạn phép đính kèm tài liệu giới thiệu các sản phẩm mới của chúng tôi cùng bảng giá chi tiết. Tôi nghĩ ông có thể sẽ quan tâm đến một số sản phẩm mới nhất của chúng tôi.\nTrân trọng,\nJuna Schirmer\nDiedrich Industries"
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Mục đích của thư điện tử là gì?",
+     "opts": [
+      "Giải thích nguyên nhân của sự chậm trễ",
+      "Đặt câu hỏi về một lần giao hàng",
+      "Xác nhận đã nhận được thanh toán",
+      "Yêu cầu thông tin về một sản phẩm"
+     ]
+    },
+    "159": {
+     "q": "Bà Schirmer đã gửi kèm gì theo thư điện tử?",
+     "opts": [
+      "Danh sách kiểm tra để đóng gói hàng đúng cách",
+      "Danh sách các mặt hàng mới có thể mua",
+      "Thông số kích thước hộp đã được điều chỉnh",
+      "Thông tin về một kho hàng vận chuyển"
+     ]
+    }
+   }
+  },
+  "160-161": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Ervin Porter (10:04 sáng): Chào Mindy. Mình đang chuẩn bị giấy tờ cho buổi mở cửa xem nhà ngày mai ở 431 Oakdale Lane. Còn gì khác mình cần chuẩn bị không?\nMindy Warner (10:06 sáng): Bạn mua giúp mình bánh ngọt để mời những người có ý định mua nhà được không? Mình đã mua mấy chai nước rồi, nhưng mai mình không kịp ghé tiệm bánh.\nErvin Porter (10:08 sáng): Cứ coi như xong rồi nhé.\nMindy Warner (10:09 sáng): Cảm ơn nhé! Mai gặp nhé."
+    }
+   ],
+   "qs": {
+    "160": {
+     "q": "Ông Porter và bà Warner nhiều khả năng làm việc trong ngành nào?",
+     "opts": [
+      "Tài chính",
+      "Bất động sản",
+      "An ninh nhà ở",
+      "Phân phối thực phẩm"
+     ]
+    },
+    "161": {
+     "q": "Lúc 10:08 sáng, khi ông Porter viết “Consider it done” (Cứ coi như xong rồi), nhiều khả năng ông ấy có ý gì?",
+     "opts": [
+      "Ông ấy đã gặp những người mua rồi.",
+      "Ông ấy đã giao các chai nước rồi.",
+      "Ông ấy sẽ mua một ít bánh nướng.",
+      "Ông ấy sẽ giúp hoàn tất một số giấy tờ."
+     ]
+    }
+   }
+  },
+  "162-164": {
+   "docs": [
+    {
+     "title": "Bài đăng blog",
+     "text": "Blog Games Now\nGần đây, một độc giả đã hỏi liệu có cải tiến nào trong công nghệ in 3D liên quan đến ngành công nghiệp trò chơi bàn cờ hay không. [1] Trong bài đăng tháng này, tôi vui mừng thông báo rằng một số tiến bộ mới nhất quả thực mở ra những khả năng thú vị cho việc sản xuất trò chơi bàn cờ.\nKhả năng tùy biến là một lợi ích then chốt. [2] Điều này cho phép các chi tiết có thiết kế phức tạp được điều chỉnh theo từng chủ đề cụ thể. Những cải tiến về vật liệu có thể nạp vào máy in 3D mang lại nhiều loại chất liệu bề mặt chưa từng có cho các quân cờ, nâng cao trải nghiệm xúc giác của người chơi. [3]\nMáy in 3D cũng ngày càng nhanh hơn. Điều này đặc biệt có ý nghĩa đối với việc sản xuất trò chơi bàn cờ theo lô nhỏ. [4] Sản xuất theo lô nhỏ rất lý tưởng cho các trò chơi phiên bản giới hạn và các phiên bản mới của những trò chơi đã có. Những công ty tận dụng được các tiến bộ này có thể tạo lợi thế cho mình trong một thị trường cạnh tranh khốc liệt.\nSalvador Torres, ngày 1 tháng 6"
+    }
+   ],
+   "qs": {
+    "162": {
+     "q": "Điều gì nhiều khả năng đúng về ông Torres?",
+     "opts": [
+      "Ông làm việc cho một công ty sản xuất máy in 3D.",
+      "Ông viết blog hằng tuần về công nghệ trò chơi điện tử.",
+      "Ông bắt đầu sự nghiệp với vai trò họa sĩ đồ họa.",
+      "Ông đã tìm hiểu để trả lời một câu hỏi về in 3D."
+     ]
+    },
+    "163": {
+     "q": "Điều gì được nêu về việc sản xuất trò chơi theo lô nhỏ?",
+     "opts": [
+      "Nó phổ biến hơn sản xuất hàng loạt.",
+      "Chi phí như nhau dù có dùng in 3D hay không.",
+      "Nó thường được dùng nhất để làm trò chơi cho trẻ em.",
+      "Nó hữu ích trong việc tạo ra nhiều phiên bản của một trò chơi."
+     ]
+    },
+    "164": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]?\n“Các công ty thậm chí có thể chọn những vật liệu có khả năng phân hủy sinh học.”",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "165-168": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Nghỉ chân thật phong cách!\nSân bay QRN trân trọng mời quý hành khách trải nghiệm Phòng chờ Repose mới của chúng tôi. Cũng như các Phòng chờ Repose tại những sân bay khác, phòng chờ mang đến một không gian yên tĩnh, thoải mái để quý khách thư giãn khi phải quá cảnh lâu giữa các chuyến bay, đến sớm trước giờ bay, hoặc gặp phải sự chậm trễ ngoài dự kiến. Phòng chờ Repose mở cửa hằng ngày từ 5 giờ sáng đến 8 giờ 30 tối và có các tiện ích sau.\n- Phòng hội nghị riêng cho các cuộc họp và cuộc gọi\n- Dịch vụ in ấn và sao chụp\n- Wi-Fi và trạm sạc\n- Đồ uống, bánh nướng và đồ ăn nhẹ\n- Tuyển chọn các tờ báo và tạp chí mới nhất\nThẻ vào Phòng chờ Repose có giá $180 và có giá trị trong một năm kể từ ngày mua. Để vào Phòng chờ Repose, khách phải xuất trình giấy tờ tùy thân có ảnh do cơ quan nhà nước cấp và thẻ lên máy bay của cùng ngày.\nĐể kỷ niệm lễ khai trương tại Sân bay QRN, chúng tôi bán thẻ vào Phòng chờ Repose với giá chỉ bằng một nửa từ ngày 15 đến ngày 30 tháng 3. Để mua thẻ hoặc đặt chỗ, hãy truy cập www.qrnairport.com/repose hoặc đến quầy dịch vụ ngay bên ngoài phòng chờ ở nhà ga B."
+    }
+   ],
+   "qs": {
+    "165": {
+     "q": "Từ “space” ở đoạn 1, dòng 2, có nghĩa gần nhất với",
+     "opts": [
+      "khoảng cách",
+      "khu vực",
+      "tình trạng, điều kiện",
+      "chỗ trống"
+     ]
+    },
+    "166": {
+     "q": "Điều gì được nêu về Phòng chờ Repose tại Sân bay QRN?",
+     "opts": [
+      "Phòng chờ mở cửa 24 giờ mỗi ngày.",
+      "Phòng chờ nằm trong một khách sạn sân bay.",
+      "Phòng chờ chỉ dành cho hành khách bay quốc tế.",
+      "Phòng chờ có sẵn máy in."
+     ]
+    },
+    "167": {
+     "q": "Khách đến Phòng chờ Repose được phục vụ gì?",
+     "opts": [
+      "Đồ ăn nhẹ và đồ uống",
+      "Sách",
+      "Phim",
+      "Máy tính"
+     ]
+    },
+    "168": {
+     "q": "Theo thông báo, điều gì sẽ diễn ra từ ngày 15 đến ngày 30 tháng 3?",
+     "opts": [
+      "Việc cải tạo sẽ hoàn tất.",
+      "Một nhân viên quầy dịch vụ sẽ được tuyển dụng.",
+      "Nhà ga B sẽ đóng cửa.",
+      "Sẽ có chương trình giảm giá."
+     ]
+    }
+   }
+  },
+  "169-171": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Nâng cao ý thức xanh tại Misford\nNgày 26 tháng 3 -- Làng Misford sẽ tổ chức Tuần lễ Nâng cao Ý thức Xanh thường niên vào tháng 4. Sự kiện do Ủy ban Trái đất Xanh của làng điều phối và là một phần trong nỗ lực lâu dài nhằm giữ cho Misford luôn xanh và sạch.\nCác hoạt động sẽ bắt đầu vào Chủ nhật, ngày 1 tháng 4, với việc dọn dẹp các con đường mòn dọc suối Misford. Hai đội tình nguyện viên sẽ làm việc ở hai bên bờ suối để nhặt rác và dọn cành cây gãy rơi trên lối đi.\nVào thứ Hai, cư dân được khuyến khích đi bộ dọc các con đường mòn và chụp ảnh. Ủy ban Trái đất Xanh sẽ nhận ảnh kỹ thuật số và chọn ra mười bức đẹp nhất để đăng lên trang web của làng.\nVào thứ Ba và thứ Tư, cư dân đến hội trường làng có thể nhận túi vải để thay thế túi nhựa mua sắm dùng một lần – loại túi sẽ bị cấm bán trong quận của chúng ta kể từ tháng sau.\nVào thứ Năm, Thư viện Misford sẽ tổ chức một buổi tọa đàm về các cách tiết kiệm năng lượng cũng như giảm thiểu và tái chế rác thải. Đây là những mục tiêu cơ bản của làng và Ủy ban Trái đất Xanh. Trẻ em được chào đón tham dự cùng người lớn.\nCuối cùng, vào thứ Bảy, 500 cây giống sẽ được tặng miễn phí cho cư dân. Đây là các loại cây bản địa của vùng và có thể được trồng trong vườn nhà riêng hoặc tại một số khu vực công cộng."
+    }
+   ],
+   "qs": {
+    "169": {
+     "q": "Điều gì sẽ được đăng lên trang web của Misford?",
+     "opts": [
+      "Một trang đăng ký sự kiện",
+      "Bản đồ các con đường mòn đi bộ của Misford",
+      "Ảnh chụp một khu vực cụ thể",
+      "Bộ tài liệu chào mừng cư dân mới"
+     ]
+    },
+    "170": {
+     "q": "Một mục tiêu của Ủy ban Trái đất Xanh là gì?",
+     "opts": [
+      "Giám sát trẻ em",
+      "Bãi bỏ các quy định",
+      "Khuyến khích giảm thiểu rác thải",
+      "Tư vấn cho các thành viên hội đồng làng"
+     ]
+    },
+    "171": {
+     "q": "Hoạt động nào KHÔNG được đề cập là hoạt động dự kiến trong Tuần lễ Nâng cao Ý thức Xanh?",
+     "opts": [
+      "Trồng cây bản địa",
+      "Đạp xe trên đường mòn",
+      "Tham gia hoạt động dọn dẹp",
+      "Phát túi vải"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Trò chuyện trực tuyến",
+     "text": "Catherine Radiss (9:12 sáng): Chào buổi sáng Gina và Jay. Hai bạn có rảnh một chút không?\nGina Karp (9:13 sáng): Có chứ.\nCatherine Radiss (9:14 sáng): Bản tin của phòng sẽ được gửi qua e-mail vào ngày mai. Các bạn có gì muốn bổ sung vào không? Tháng này chúng ta không có nhiều tin lắm.\nGina Karp (9:15 sáng): Bạn cần gấp đến mức nào?\nJay Nusaputra (9:16 sáng): Mình có một mục đây, Catherine. Đó là một lời nhắc ngắn tóm tắt quy trình xin nghỉ phép. Ngoài ra hiện chưa có gì khác.\nCatherine Radiss (9:17 sáng): Mình cần nhận mọi thứ các bạn có trước cuối ngày hôm nay.\nGina Karp (9:18 sáng): E là mình không thể gửi gì cho bạn nhanh như vậy được. Mình đang chuẩn bị cho cả một buổi chiều phỏng vấn. Mình chắc chắn sẽ chuẩn bị sẵn một báo cáo về các dự án hiện tại cho bản tin kỳ tới.\nJay Nusaputra (9:19 sáng): Mình chỉ cần khoảng một tiếng để hoàn thiện nó, vì sáng nay mình không có cuộc họp nào với khách hàng. Mình có thể gửi lời nhắc cho bạn trước giờ ăn trưa."
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Những người viết đang thảo luận về điều gì?",
+     "opts": [
+      "Một yêu cầu phỏng vấn",
+      "Một bản tin nội bộ",
+      "Một đợt đánh giá dự án",
+      "Một lịch trình kỳ nghỉ"
+     ]
+    },
+    "173": {
+     "q": "Lúc 9:16 sáng, khi ông Nusaputra viết “I do have something” (Mình có một mục đây), nhiều khả năng ông ấy có ý gì?",
+     "opts": [
+      "Ông ấy đã nhận được lời nhắc của một đồng nghiệp.",
+      "Ông ấy phải nghỉ làm một thời gian.",
+      "Ông ấy có thể đóng góp nội dung.",
+      "Ông ấy đã hoàn thành một nhiệm vụ."
+     ]
+    },
+    "174": {
+     "q": "Báo cáo của bà Karp nhiều khả năng sẽ được gửi cho nhân viên khi nào?",
+     "opts": [
+      "Trong một giờ nữa",
+      "Trong một ngày nữa",
+      "Trong một tuần nữa",
+      "Trong một tháng nữa"
+     ]
+    },
+    "175": {
+     "q": "Ông Nusaputra có thể sẽ làm gì tiếp theo?",
+     "opts": [
+      "Nghỉ ăn trưa",
+      "Gặp một khách hàng",
+      "Viết thư cho bà Karp",
+      "Hoàn tất bản nháp lời nhắc"
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Toàn thể nhân viên\nTừ: Liza Pacurar\nTiêu đề: Số đặc biệt\nNgày: 12 tháng 11\nGửi mọi người,\nMột lần nữa, tôi muốn bày tỏ lòng biết ơn đối với những nỗ lực to lớn của các bạn trong việc giúp chúng ta kịp hạn xuất bản số đặc biệt thường niên của tạp chí Best Design Insights. Sau đây là bản tóm tắt những điểm chính chúng ta đã thảo luận tại cuộc họp hôm nay.\n- Karine Xu cho biết các nhà quảng cáo tỏ ra đặc biệt quan tâm đến số tạp chí này, vì vậy hạn nộp quảng cáo sẽ được gia hạn thêm một tuần.\n- Đối với số này, chúng ta sẽ sử dụng dịch vụ in dự phòng của mình là Sklarr Press để kịp thời hạn giao hàng gấp rút.\n- Chúng ta đã được phê duyệt tăng ngân sách để nhóm của Mark Janskee có thể làm thêm giờ rà soát các trang có thành phần bố cục đặc biệt, cụ thể là nhiều bức ảnh được sắp xếp thành ảnh ghép (photomontage). Sau đó Mark sẽ gửi yêu cầu thiết kế riêng cho nhà in.\n- Bản nháp của số đặc biệt dài hơn mong muốn. Vì vậy, chúng ta đã giảm tổng số trang bằng cách rút gọn nội dung bài phỏng vấn với nghệ sĩ hoạt hình Bret Lusk.\nLiza Pacurar, Biên tập viên\nBest Design Publications"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Liza Pacurar\nTừ: Karine Xu\nTiêu đề: RE: Số đặc biệt\nNgày: 14 tháng 11\nChào Liza,\nTôi rất hài lòng với kế hoạch sử dụng Sklarr Press để in số đặc biệt của tạp chí chúng ta, giống như năm ngoái. Tôi tin rằng họ có thể đáp ứng thời hạn xuất bản của chúng ta. Yêu cầu thiết kế riêng của chúng ta có thể sẽ phát sinh thêm phí, nhưng mọi chi phí tăng thêm hẳn sẽ được bù đắp bởi khoản doanh thu quảng cáo dự kiến tăng.\nViệc tiếp theo trong kế hoạch của tôi là nhắc những người đặt mua dài hạn rằng họ sẽ có thêm số tạp chí này để mong chờ. Tôi sẽ thông báo cho họ qua e-mail.\nKarine Xu, Điều phối viên Tiếp thị\nBest Design Publications"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Mục đích của thư điện tử thứ nhất là gì?",
+     "opts": [
+      "Giới thiệu một nhân viên mới",
+      "Cung cấp bản tóm tắt một cuộc họp",
+      "Đề xuất hoãn một dự án",
+      "Yêu cầu một nghệ sĩ gửi mẫu tác phẩm"
+     ]
+    },
+    "177": {
+     "q": "Trong thư điện tử thứ nhất, điều gì được nêu về số đặc biệt của tạp chí?",
+     "opts": [
+      "Số này sẽ có bài phỏng vấn với một nghệ sĩ hoạt hình.",
+      "Số này sẽ chỉ phát hành trực tuyến.",
+      "Số này sẽ đăng lại các bài viết từ những số trước.",
+      "Số này sẽ có ít quảng cáo hơn dự kiến."
+     ]
+    },
+    "178": {
+     "q": "Trong thư điện tử thứ hai, điều gì được đề cập về Sklarr Press?",
+     "opts": [
+      "Công ty chuyên nhận các đơn hàng lớn.",
+      "Công ty từng thuộc sở hữu của bà Xu.",
+      "Công ty đã từng in các số tạp chí Best Design Insights trước đây.",
+      "Đây là dịch vụ in lâu đời nhất trong khu vực."
+     ]
+    },
+    "179": {
+     "q": "Điều gì nhiều khả năng sẽ làm tăng chi phí in số đặc biệt năm nay?",
+     "opts": [
+      "Thời hạn bị rút ngắn",
+      "Số lượng quảng cáo tăng",
+      "Số trang in nhiều",
+      "Việc sắp xếp ảnh trên các trang"
+     ]
+    },
+    "180": {
+     "q": "Bà Xu có thể sẽ làm gì tiếp theo?",
+     "opts": [
+      "Gửi lời nhắc cho người đặt mua dài hạn",
+      "Rút ngắn độ dài một số bài viết",
+      "Khảo sát nhân viên về ý thích đối với thiết kế trang bìa",
+      "Họp với một nhóm nhà thiết kế đồ họa"
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Shaan Iqbal\nTừ: Maggie Rosen\nNgày: 12 tháng 7\nTiêu đề: Tiệc mừng tại văn phòng\nShaan thân mến,\nNhư anh đã biết, chúng ta đã lên kế hoạch tổ chức một bữa tiệc tại văn phòng để vinh danh Walter Weber vào ngày 28 tháng 7. Tôi rất vui khi được trợ lý cho biết anh sẽ tham dự, và tôi muốn hỏi liệu anh có sẵn lòng phát biểu đôi lời về Walter trong buổi tiệc không. Ông ấy đã thành lập công ty này 25 năm trước và luôn là một phần không thể thiếu của công ty. Vì anh làm việc sát cánh với ông ấy ở phòng tài chính, tôi nghĩ anh là người phù hợp để nói về ông ấy với tư cách một người cố vấn, một người làm việc và một nhà lãnh đạo. Bữa tiệc sẽ bắt đầu lúc 6 giờ tối. Phần phát biểu sẽ bắt đầu lúc 7 giờ 30 tối và kéo dài khoảng một tiếng. Tôi chắc chắn rằng mọi người, chứ không riêng gì Walter, đều rất muốn được nghe anh chia sẻ! Vui lòng cho tôi biết sớm nhất có thể.\nCảm ơn anh rất nhiều,\nMaggie Rosen\nGiám đốc Nhân sự\nWeber Richter Associates"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Maggie Rosen\nTừ: Shaan Iqbal\nNgày: 12 tháng 7\nTiêu đề: Re: Tiệc mừng tại văn phòng\nChị Maggie thân mến,\nCảm ơn chị đã nghĩ đến tôi! Tôi thực sự rất mong chờ bữa tiệc của Walter, và được phát biểu về ông ấy sẽ là một vinh dự lớn đối với tôi. Thật ra chính Walter đã phỏng vấn tôi khi tôi lần đầu ứng tuyển vào công ty mười lăm năm trước. Sự chỉ dẫn của ông ấy trong suốt những năm qua là vô cùng quý giá.\nXin lưu ý rằng tôi có một cuộc họp với nhóm kinh doanh vào lúc 5 giờ chiều hôm đó, nên có lẽ tôi sẽ đến bữa tiệc đúng lúc phần phát biểu bắt đầu. Nếu chị xếp tôi phát biểu ở một trong những lượt sau thì sẽ không có vấn đề gì.\nTrân trọng,\nShaan Iqbal\nWeber Richter Associates"
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Tại sao bà Rosen gửi thư điện tử cho ông Iqbal?",
+     "opts": [
+      "Để mời ông ấy dự một buổi tiệc mừng",
+      "Để nhờ giúp tổ chức một bữa tiệc",
+      "Để thông báo cho ông ấy về thành tích của một đồng nghiệp",
+      "Để đề nghị ông ấy phát biểu tại một sự kiện"
+     ]
+    },
+    "182": {
+     "q": "Điều gì được nêu về ông Iqbal?",
+     "opts": [
+      "Ông ấy thường xuyên thuyết trình.",
+      "Ông ấy sẽ dời lịch họp với nhóm kinh doanh.",
+      "Ông ấy đã làm việc ở công ty được 25 năm.",
+      "Ông ấy làm việc ở phòng tài chính."
+     ]
+    },
+    "183": {
+     "q": "Điều gì được nêu về ông Weber?",
+     "opts": [
+      "Ông ấy gần đây đã mở một văn phòng chi nhánh mới.",
+      "Ông ấy đang dự định bán công ty.",
+      "Ông ấy đã trực tiếp tham gia vào việc tuyển dụng ông Iqbal.",
+      "Ông ấy sẽ đến muộn bữa tiệc ngày 28 tháng 7."
+     ]
+    },
+    "184": {
+     "q": "Trong thư điện tử thứ hai, từ “note” ở đoạn 2, dòng 1, có nghĩa gần nhất với",
+     "opts": [
+      "trải ra",
+      "lưu ý, nắm được",
+      "cho thấy",
+      "đề cập"
+     ]
+    },
+    "185": {
+     "q": "Ông Iqbal dự định đến bữa tiệc vào khoảng mấy giờ?",
+     "opts": [
+      "5 giờ chiều",
+      "6 giờ tối",
+      "7 giờ 30 tối",
+      "8 giờ 30 tối"
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Hội Thực vật học Alamito (Alamito Botanical Society)\nHãy đăng ký để khu vườn nhà bạn trở thành một trong những điểm dừng của chuyến tham quan Gorgeous Gardens Tour năm nay, dự kiến diễn ra vào ngày 3 tháng 7!\nChủ đề của chuyến tham quan năm nay là Thiên đường có cánh (Winged Paradise), tập trung vào các loài cây có hoa được chim và bướm trong vùng ưa thích, bao gồm chim sẻ vàng nhỏ (lesser goldfinch) và bướm ringlet. Toàn bộ số tiền thu được từ việc bán vé cho chuyến tham quan năm nay sẽ được dùng để trồng lại rừng cây dương (cottonwood) tại Công viên Quận Presidio.\nViệc đăng cai một khu vườn tham quan là miễn phí đối với thành viên của Hội Thực vật học Alamito. Bạn chỉ cần điền biểu mẫu tại www.alamitobotanicalsociety.org/gorgeousgardens và gửi kèm ảnh kỹ thuật số về khu vườn của mình trước ngày 20 tháng 5. Những khu vườn được chọn tham gia chuyến tham quan phải nằm trong Quận Presidio và chỉ gồm các loài cây bản địa của vùng. Nếu có thắc mắc về việc tham gia làm điểm dừng tham quan, vui lòng gửi e-mail đến info@alamitobotanicalsociety.org."
+    },
+    {
+     "title": "Thư điện tử",
+     "text": "Đến: info@alamitobotanicalsociety.org\nTừ: rebeccaolton@mailhost.com\nNgày: 1 tháng 5\nTiêu đề: Câu hỏi về chuyến tham quan vườn\nXin chào,\nTôi trở thành thành viên của Hội Thực vật học Alamito vào năm ngoái, ngay sau khi chuyển đến Quận Presidio. Trang web, các tài liệu và những buổi giảng giáo dục của hội đã rất hữu ích cho dự án đầy tham vọng của tôi: phủ kín năm mẫu Anh đất của mình bằng nhiều loại cây bản địa có thể thu hút chim và các loài động vật khác. Đến nay đã có khoảng một mẫu rưỡi đất được canh tác.\nTôi sẽ rất vinh dự được giới thiệu thành quả của mình với công chúng và được gặp gỡ thêm nhiều người cũng trân trọng những khu vườn như các thành viên trong hội chúng ta. Vì vậy, tôi viết thư này để hỏi liệu tôi có thể tham gia Gorgeous Gardens Tour không. Tôi phải thừa nhận rằng những bụi oải hương tuyệt đẹp vốn không phải cây bản địa của vùng đã mọc sẵn trên mảnh đất này trước khi tôi mua nó. Tuy nhiên, oải hương không nằm trong danh sách các loài xâm lấn, và tôi vẫn để chúng phát triển vì bướm, ong và các loài động vật hoang dã khác rất thích hoa của chúng.\nXin cảm ơn,\nRebecca Olton"
+    },
+    {
+     "title": "Trang web",
+     "text": "https://www.alamitobotanicalsociety.org/education/lectures\nBan lãnh đạo và các thành viên của Hội Thực vật học Alamito trân trọng kính mời công chúng tham dự các buổi giảng giáo dục của hội, được tổ chức tại khoa làm vườn của Cao đẳng Cộng đồng Marfa. Tất cả các buổi giảng đều diễn ra vào thứ Tư tuần thứ ba của tháng, lúc 7 giờ tối. Không cần đăng ký trước.\nTháng 2: Schedule Your Salad (Lên lịch cho món salad) - Nhận các mẹo lập thời gian biểu trồng trọt và chọn những loại rau ngon để trồng.\nTháng 3: Nourish the Neighbors (Nuôi dưỡng hàng xóm) - Tìm hiểu cách sử dụng các loài cây bản địa của vùng để tạo nên cảnh quan thu hút động vật hoang dã.\nTháng 4: Pest Deterrence (Xua đuổi sâu bệnh) - Học các kỹ thuật tự nhiên, không dùng thuốc trừ sâu, giúp ngăn côn trùng gây hại ăn trái cây và rau củ của bạn.\nTháng 5: Pollen Transportation (Vận chuyển phấn hoa) - Không có bướm hay ong ghé thăm khu vườn của bạn? Đừng lo. Con người có thể thụ phấn cho một số loài cây bằng những kỹ thuật đơn giản."
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Trong thông báo, điều gì được đề cập về Gorgeous Gardens Tour?",
+     "opts": [
+      "Chuyến tham quan sẽ tập trung vào những khu vườn có ao.",
+      "Lợi nhuận từ bán vé sẽ được dùng để trồng cây.",
+      "Một trong những điểm dừng nổi bật sẽ nằm trong một công viên của quận.",
+      "Chuyến tham quan sẽ diễn ra vào tháng 5."
+     ]
+    },
+    "187": {
+     "q": "Bà Olton đề cập điều gì trong thư điện tử của mình?",
+     "opts": [
+      "Bà muốn gia nhập Hội Thực vật học Alamito.",
+      "Bà dự định hiến phần đất cần thiết cho một khu vui chơi giải trí.",
+      "Bà muốn gặp gỡ những người có chung niềm yêu thích cây cối.",
+      "Bà biết một số người muốn mua vé tham quan."
+     ]
+    },
+    "188": {
+     "q": "Điều gì nhiều khả năng sẽ khiến khu vườn của bà Olton không được chọn làm điểm dừng tham quan?",
+     "opts": [
+      "Khu vườn có một loài cây có nguồn gốc từ vùng khác.",
+      "Khu vườn không đáp ứng yêu cầu về diện tích.",
+      "Khu vườn chủ yếu có cây thân gỗ thay vì hoa.",
+      "Khu vườn nằm ngoài khu vực tham quan."
+     ]
+    },
+    "189": {
+     "q": "Trên trang web, điều gì được ngụ ý về các buổi giảng?",
+     "opts": [
+      "Các buổi giảng chỉ dành cho thành viên Hội Thực vật học Alamito.",
+      "Cần có thư mời in sẵn để tham dự.",
+      "Các buổi giảng diễn ra hằng tháng.",
+      "Các buổi giảng được tổ chức ở nhiều địa điểm khác nhau."
+     ]
+    },
+    "190": {
+     "q": "Bà Olton nhiều khả năng sẽ quan tâm đến buổi giảng nào?",
+     "opts": [
+      "Schedule Your Salad (Lên lịch cho món salad)",
+      "Nourish the Neighbors (Nuôi dưỡng hàng xóm)",
+      "Pest Deterrence (Xua đuổi sâu bệnh)",
+      "Pollen Transportation (Vận chuyển phấn hoa)"
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Cơ hội dành cho chủ đất\nTerra Jaunts tổ chức các chuyến đi bộ khám phá thiên nhiên, kỳ nghỉ ở trang trại, chuyến cắm trại, cuộc thi thể thao và các hoạt động khác cho những chuyến dã ngoại gắn kết (retreat) của các công ty. Chúng tôi đang tìm kiếm nông dân, chủ trại chăn nuôi và các chủ đất khác có thể giúp chúng tôi mở rộng danh sách điểm đến. Terra Jaunts trả cho đối tác tới $300 mỗi ngày để sử dụng khu đất của họ vào ban ngày và cung cấp toàn bộ hoặc hầu hết thiết bị cần thiết.\nCác tiêu chí bắt buộc của chúng tôi như sau.\n1. Địa điểm nằm trong phạm vi 100 km tính từ một thành phố cỡ vừa đến lớn.\n2. Địa điểm có thể tổ chức một chuyến dã ngoại một hoặc hai ngày mỗi tháng.\n3. Địa điểm có đủ chỗ đỗ cho 50 ô tô hoặc hai xe buýt.\n4. Địa điểm có thể đón tiếp tối đa 75 người."
+    },
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Celia Newsom <cnewsom@pinkridgeranch.com>\nTừ: Oliver Jeong <ojeong@terrajaunts.com>\nNgày: 19 tháng 4\nTiêu đề: Đơn đăng ký của bà\nKính gửi bà Newsom,\nCảm ơn bà đã đăng ký làm đơn vị đón tiếp. Mặc dù chỗ đỗ xe của bà ít hơn mức chúng tôi thường yêu cầu, Pink Ridge Ranch có thể phù hợp với những sự kiện nhỏ hơn của chúng tôi, dưới 25 người. Chúng tôi đánh giá cao việc bà đã lập một danh sách có hình minh họa về tất cả các loài hoa và cây bản địa mọc tự nhiên trên khu đất của mình; không đơn vị đón tiếp nào khác của chúng tôi có thứ gì tương tự. Danh sách thực vật của bà sẽ là một tài sản thực sự quý giá cho các nhóm tham gia những hoạt động nhận diện các loài.\nTôi muốn sắp xếp một chuyến khảo sát thực địa cùng cộng sự của tôi là Peter Cumberland vào tuần này hoặc tuần sau. Thời gian thuận tiện nhất với chúng tôi là sau 1 giờ chiều thứ Năm hoặc thứ Sáu, nhưng chúng tôi sẽ cố gắng sắp xếp theo lịch của bà nếu bà muốn hẹn vào buổi sáng hoặc vào ngày khác.\nTrân trọng,\nOliver Jeong\nĐiều phối viên Địa điểm khu vực Montana"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Từ: Oliver Jeong <ojeong@terrajaunts.com>\nĐến: Celia Newsom <cnewsom@pinkridgeranch.com>\nNgày: 1 tháng 5\nTiêu đề: RE: Đơn đăng ký của bà\nKính gửi ông Jeong:\nCảm ơn ông đã đến tham quan trang trại của tôi vào thứ Năm. Tôi rất mừng vì ông đã có thể đi theo bản chỉ dẫn đường đi bằng văn bản khá phức tạp của tôi để đến và rời trang trại sau khi ứng dụng GPS của ông ngừng hoạt động. Thật tuyệt khi được gặp cả hai ông và có dịp dẫn hai ông đi tham quan một vòng.\nHôm qua tôi đã nhận được tin nhắn thoại tiếp theo của ông. Sau khi cân nhắc thêm, rốt cuộc tôi đã quyết định không theo đuổi cơ hội này. Như cộng sự của ông đã chỉ ra, các lối đi bộ trên khu đất của tôi bị cây cỏ mọc khá um tùm. Thật không may, tôi không có đủ thời gian hay nhân lực để đảm bảo mọi thứ luôn được dọn dẹp, chăm sóc chu đáo quanh năm. Nếu tình hình thay đổi, tôi sẽ đăng ký lại.\nTrân trọng,\nCelia Newsom, Chủ sở hữu, Pink Ridge Ranch"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Quảng cáo đề cập điều gì về Terra Jaunts?",
+     "opts": [
+      "Công ty có 75 nhân viên.",
+      "Công ty tổ chức các chuyến đi gắn kết đội nhóm cho khách hàng doanh nghiệp.",
+      "Công ty tổ chức các chuyến dã ngoại hằng tháng cho nhân viên của mình.",
+      "Công ty có hợp đồng dịch vụ với hai hãng xe buýt."
+     ]
+    },
+    "192": {
+     "q": "Có thể kết luận điều gì về Pink Ridge Ranch?",
+     "opts": [
+      "Trang trại có mạng không dây ổn định.",
+      "Trang trại có một số nhà kính lớn.",
+      "Trang trại đã kiếm được $300 nhờ đón một nhóm người đi bộ đường dài.",
+      "Trang trại nằm trong phạm vi 100 km tính từ một khu đô thị."
+     ]
+    },
+    "193": {
+     "q": "Theo ông Jeong, điều gì khiến bà Newsom khác biệt so với những chủ đất khác?",
+     "opts": [
+      "Thông tin bà cung cấp về các loài thực vật",
+      "Sự đa dạng của các loài hoa bà có thể trồng",
+      "Lịch làm việc linh hoạt của bà",
+      "Niềm yêu thích nghệ thuật của bà"
+     ]
+    },
+    "194": {
+     "q": "Điều gì được ngụ ý về Pink Ridge Ranch?",
+     "opts": [
+      "Cần có mã truy cập để vào.",
+      "Trang trại gần đây đã đổi chủ.",
+      "Trang trại có thể khó tìm.",
+      "Đây là một điểm đến đi bộ đường dài nổi tiếng."
+     ]
+    },
+    "195": {
+     "q": "Điều gì nhiều khả năng đúng về ông Cumberland?",
+     "opts": [
+      "Ông ấy không làm việc vào thứ Sáu.",
+      "Ông ấy đã bày tỏ lo ngại về một số con đường mòn.",
+      "Ông ấy sở hữu một trang trại hữu cơ ở Montana.",
+      "Ông ấy đã để lại tin nhắn thoại cho bà Newsom vào ngày 22 tháng 4."
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Thư điện tử 1",
+     "text": "Đến: Các trưởng phòng <managementteam@a-qualityelectronics.com>\nTừ: Eileen Wrenn <ewrenn@a-qualityelectronics.com>\nNgày: 7 tháng 10\nTiêu đề: Chuyến thăm sắp tới của Kenji Tanaka\nTệp đính kèm: Lịch trình dự thảo\nChào buổi sáng,\nÔng Harlington đã nhờ tôi thông báo đến tất cả các trưởng phòng rằng Kenji Tanaka, giám đốc vận hành của công ty con tại Nhật Bản là Kanazawa Electronics, sẽ đến thăm trụ sở chính của chúng ta vào tuần tới. Vui lòng cho tôi biết sớm nhất có thể liệu quý vị có thể tham dự cuộc họp buổi chiều và bữa tối vào ngày 14 tháng 10 hay không để tôi sắp xếp cho phù hợp.\nLịch trình dự thảo được đính kèm trong thư này. Ông Tanaka sẽ đảm nhận phần dành cho khách mời danh dự, phần mà ông Harlington đã lập ra vào quý trước nhằm tạo luồng sinh khí mới cho văn hóa doanh nghiệp của chúng ta.\nCác báo cáo của từng phòng ban sẽ bắt đầu đúng 3 giờ chiều, sau phần trình bày lần lượt của ông Harlington và ông Tanaka. Thông tin chi tiết về nội dung các trưởng phòng sẽ trình bày trong báo cáo tình hình sẽ sớm được thông báo.\nTrân trọng,\nEileen Wrenn, Trợ lý Điều hành"
+    },
+    {
+     "title": "Lịch trình dự thảo",
+     "text": "LỊCH TRÌNH DỰ THẢO\nCuộc họp hằng quý của A-Quality Electronics\nThứ Hai, ngày 14 tháng 10\n12:00-1:00 chiều | Toàn thể nhân viên | Bữa trưa đặt phục vụ sẵn\n1:00-2:00 chiều | Chủ tịch | Thảo luận về mục tiêu của công ty và các chỉ tiêu hoạt động; tình hình các dự án chung\n2:00-3:00 chiều | Khách mời danh dự | Cập nhật về Kanazawa Electronics: những thành công trong vận hành và thách thức mà công ty con gặp phải trong quý 3\n3:00-5:00 chiều | Các trưởng phòng | Báo cáo của các phòng ban: nội dung sẽ được xác định sau\n6:00-9:00 tối | Toàn thể nhân viên | Ăn tối tại Mapleton Grill, trung tâm Mapleton"
+    },
+    {
+     "title": "Thư điện tử 2",
+     "text": "Đến: Eileen Wrenn <ewrenn@a-qualityelectronics.com>\nTừ: Deborah Powell <dpowell@a-qualityelectronics.com>\nNgày: 7 tháng 10\nTiêu đề: Re: Chuyến thăm sắp tới của Kenji Tanaka\nChào Eileen,\nTôi xác nhận có thể tham dự cuộc họp với Kenji Tanaka. Tôi dự định cập nhật cho ban lãnh đạo về các hoạt động của nhóm tiếp thị trong quý 3.\nCâu hỏi: bạn có nghĩ ông Tanaka sẽ muốn đi xem một trận bóng chày sau bữa tối không? Ông ấy đã rất thích xem đội Mapleton Ospreys thi đấu sau khi dự cuộc họp quý 2 vào tháng 7.\nVấn đề duy nhất là tất cả các trận đấu trong tháng 10 đều bắt đầu lúc 8 giờ tối, nên chúng ta sẽ cần bắt đầu bữa tối vào khoảng 5 giờ chiều. Như vậy mới đủ thời gian để đến sân vận động trước khi trận đấu bắt đầu. Tôi biết đây là một yêu cầu không nhỏ, nhưng tôi nghĩ điều này đáng để cân nhắc, vì chúng ta biết vị khách danh dự của mình đã thích trận đấu của Ospreys đến mức nào và ông ấy quan trọng thế nào đối với công ty.\nHãy cho tôi biết ý kiến của bạn để tôi kịp đặt vé trước chuyến thăm của ông ấy. Cảm ơn bạn!\nDeborah Powell"
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Ông Harlington nhiều khả năng là ai?",
+     "opts": [
+      "Người sáng lập Kanazawa Electronics",
+      "Chủ tịch của A-Quality Electronics",
+      "Một trưởng phòng",
+      "Một trợ lý điều hành"
+     ]
+    },
+    "197": {
+     "q": "Theo thư điện tử thứ nhất, các trưởng phòng nên làm gì càng sớm càng tốt?",
+     "opts": [
+      "Góp ý về một lịch trình",
+      "Chuẩn bị bài thuyết trình cho một cuộc họp",
+      "Dành sẵn một ngày cho bữa trưa",
+      "Cho biết họ có thể tham dự cuộc họp hay không"
+     ]
+    },
+    "198": {
+     "q": "Theo lịch trình, điều gì đã xảy ra trong quý 3?",
+     "opts": [
+      "Các dự án mới đã mang lại lợi nhuận.",
+      "Các mục tiêu của công ty đã thay đổi.",
+      "Một công ty con đã gặp một số khó khăn.",
+      "Nhân viên vận hành mới đã được tuyển dụng."
+     ]
+    },
+    "199": {
+     "q": "Bà Powell nhiều khả năng sẽ làm gì vào ngày 14 tháng 10?",
+     "opts": [
+      "Bà sẽ cùng các trưởng phòng khác trình bày báo cáo.",
+      "Bà sẽ thảo luận về mục tiêu của phòng tiếp thị.",
+      "Bà sẽ mua một số vé xem bóng chày.",
+      "Bà sẽ mời ông Tanaka đi ăn trưa."
+     ]
+    },
+    "200": {
+     "q": "Bà Powell đề nghị điều gì?",
+     "opts": [
+      "Dời ngày họp",
+      "Đề nghị ông Tanaka phát biểu sau cùng",
+      "Đổi giờ một bữa ăn",
+      "Sắp xếp phương tiện đi đến sân vận động"
+     ]
+    }
+   }
+  }
+ }
+}

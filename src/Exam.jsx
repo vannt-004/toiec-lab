@@ -3,6 +3,7 @@
 // - Luyện tập: chọn Part / dạng câu / thời gian; vẫn chỉ chấm khi nộp.
 // - Bảng số câu: đã làm, đánh dấu (cờ), chuyển nhanh giữa các Part.
 // - Tự lưu bài đang làm; kết quả có điểm Reading ước tính, phân tích theo Part/dạng câu, xem lại có giải thích.
+// - Xem lại có bản dịch tiếng Việt (src/reading/vi/TXX.json): đoạn văn song ngữ từng dòng, dịch câu hỏi và từng đáp án.
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { results as logResults } from "./study-log.js";
 import {
@@ -78,6 +79,71 @@ const readHistory = () => readJSON(HKEY, []);
 const readDraft = () => readJSON(DKEY, null);
 
 /* ---------------- tiện ích hiển thị ---------------- */
+/* Bản dịch tiếng Việt khi xem lại: mỗi đề một file src/reading/vi/T01.json…, chỉ tải khi chữa bài. */
+const RVI = import.meta.glob("./reading/vi/T*.json", { import: "default" });
+const rviCache = {};
+const rviPath = (t) => `./reading/vi/T${pad(t)}.json`;
+const hasReadingVi = (tests) => tests.some((t) => RVI[rviPath(t)]);
+function useReadingVi(tests, on) {
+  const [, bump] = useState(0);
+  const key = tests.join(",");
+  useEffect(() => {
+    if (!on) return;
+    let alive = true;
+    for (const t of tests) {
+      const p = rviPath(t);
+      if (rviCache[p] || !RVI[p]) continue;
+      RVI[p]().then(
+        (d) => {
+          rviCache[p] = d;
+          if (alive) bump((n) => n + 1);
+        },
+        () => {},
+      );
+    }
+    return () => {
+      alive = false;
+    };
+  }, [key, on]); // eslint-disable-line react-hooks/exhaustive-deps
+  return (t) => rviCache[rviPath(t)] || null;
+}
+const sameText = (a, b) => String(a || "").replace(/\s+/g, " ").trim().toLowerCase() === String(b || "").replace(/\s+/g, " ").trim().toLowerCase();
+const p6Range = (q) => (q.sibs?.length ? `${q.sibs[0].n}-${q.sibs[q.sibs.length - 1].n}` : "");
+const VI_PREF = "ets-xm-vi";
+
+// Song ngữ từng dòng: bản dịch giữ đúng số dòng (không tính dòng trống) như bản gốc; lệch thì hiện bản dịch thành khối riêng.
+function BiText({ text, vi, marks }) {
+  if (!vi) return <Rich text={text} marks={marks} />;
+  const src = String(text || "").split("\n");
+  const tr = String(vi).split("\n").filter((l) => l.trim());
+  if (tr.length !== src.filter((l) => l.trim()).length)
+    return (
+      <>
+        <Rich text={text} marks={marks} />
+        <span className="xm-vi-block" lang="vi">
+          <Rich text={vi} marks={marks} />
+        </span>
+      </>
+    );
+  let k = 0;
+  return src.map((l, i) => {
+    if (!l.trim()) return <span key={i} className="xm-l gap" />;
+    const t = tr[k++];
+    return (
+      <span key={i} className="xm-l">
+        <span className="xm-l-en">
+          <Rich text={l} marks={marks} />
+        </span>
+        {/* tên riêng, số tiền… giống hệt bản gốc thì không lặp lại */}
+        {!sameText(l, t) && (
+          <span className="xm-l-vi" lang="vi">
+            <Rich text={t} marks={marks} />
+          </span>
+        )}
+      </span>
+    );
+  });
+}
 function Rich({ text, cur, marks }) {
   // Đoạn văn có chỗ trống dạng [131] hoặc [1]..[4]: thay bằng ô số.
   const parts = String(text || "").split(/\[(\d+)\]/);
@@ -436,6 +502,23 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
   const [part, setPart] = useState(() => (jumpTo ? QBY[jumpTo]?.part : null) ?? partList[0]);
   const [navOpen, setNavOpen] = useState(false);
   const [onlyWrong, setOnlyWrong] = useState(false);
+  const [showVi, setShowVi] = useState(() => localStorage.getItem(VI_PREF) !== "0");
+  const tests = useMemo(() => [...new Set(qs.map((q) => q.test))].sort((a, b) => a - b), [qs]);
+  const viOf = useReadingVi(tests, !!review);
+  const canVi = !!review && hasReadingVi(tests);
+  const viOn = canVi && showVi;
+  const vq = (q) => {
+    const v = viOn ? viOf(q.test) : null;
+    if (!v) return null;
+    return q.part === 5 ? v.p5?.[q.n] : q.part === 6 ? v.p6?.[p6Range(q)]?.qs?.[q.n] : v.p7?.[q.range]?.qs?.[q.n];
+  };
+  const toggleVi = () => {
+    const on = !showVi;
+    setShowVi(on);
+    try {
+      localStorage.setItem(VI_PREF, on ? "1" : "0");
+    } catch {}
+  };
   const pending = useRef(jumpTo || null);
   const paperRef = useRef();
   const groups = useMemo(() => {
@@ -495,6 +578,11 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
           </div>
         )}
         <span className="xm-spacer" />
+        {canVi && (
+          <button type="button" className={"xm-vi" + (showVi ? " on" : "")} aria-pressed={showVi} onClick={toggleVi} title="Hiện / ẩn bản dịch tiếng Việt">
+            <Languages size={15} /> <span>Bản dịch</span>
+          </button>
+        )}
         {review ? (
           <label className="xm-only" title="Chỉ xem câu sai / bỏ qua">
             <input type="checkbox" checked={onlyWrong} onChange={(e) => setOnlyWrong(e.target.checked)} />
@@ -526,20 +614,32 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
         <div className="xm-paper" ref={paperRef}>
           {groups.map((g) => {
             const f = g[0];
+            const v6 = viOn && f.part === 6 ? viOf(f.test)?.p6?.[p6Range(f)] : null;
+            const v7 = viOn && f.part === 7 ? viOf(f.test)?.p7?.[f.range] : null;
             const passage =
               f.part === 6 ? (
                 <div className="xm-doc">
-                  {f.ptitle && <h4>{f.ptitle}</h4>}
-                  <div className="xm-text">
-                    <Rich text={f.passage} marks={review ? Object.fromEntries(g.map((q) => [q.n, state(q)])) : null} />
+                  {f.ptitle && (
+                    <h4>
+                      {f.ptitle}
+                      {v6?.title && <small> · {v6.title}</small>}
+                    </h4>
+                  )}
+                  <div className={"xm-text" + (v6 ? " bi" : "")}>
+                    <BiText text={f.passage} vi={v6?.text} marks={review ? Object.fromEntries(g.map((q) => [q.n, state(q)])) : null} />
                   </div>
                 </div>
               ) : f.part === 7 ? (
                 f.docs.map((d, i) => (
                   <div className="xm-doc" key={i}>
-                    {d.title && <h4>{d.title}</h4>}
-                    <div className="xm-text">
-                      <Rich text={d.text} />
+                    {d.title && (
+                      <h4>
+                        {d.title}
+                        {v7?.docs?.[i]?.title && <small> · {v7.docs[i].title}</small>}
+                      </h4>
+                    )}
+                    <div className={"xm-text" + (v7 ? " bi" : "")}>
+                      <BiText text={d.text} vi={v7?.docs?.[i]?.text} />
                     </div>
                   </div>
                 ))
@@ -550,20 +650,13 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
                   <div className="xm-passage">
                     {f.part === 7 && <span className="xm-range">{f.range}</span>}
                     {passage}
-                    {review && f.translation && (
-                      <details className="xm-trans">
-                        <summary>
-                          <Languages size={14} /> Bản dịch
-                        </summary>
-                        <div>{f.translation}</div>
-                      </details>
-                    )}
                   </div>
                 )}
                 <div className="xm-qs">
                   {g.map((q) => {
                     const sel = answers[q.id];
                     const st = state(q);
+                    const v = vq(q);
                     return (
                       <article key={q.id} id={"q-" + q.id} className={"xm-q " + st}>
                         <div className="xm-q-head">
@@ -580,6 +673,11 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
                           {q.q ? q.part === 5 ? <Stem q={q} fill={review ? q.opts[L.indexOf(q.ans)] : null} /> : <p className="xm-stem">{q.q}</p> : null}
                           {review && <span className="xm-topic">{TOPIC[q.topic] || q.topic}</span>}
                         </div>
+                        {v?.q && (
+                          <p className="xm-q-vi" lang="vi">
+                            {v.q}
+                          </p>
+                        )}
                         <div className="xm-opts" role="radiogroup" aria-label={"Câu " + q.n}>
                           {q.opts.map((o, k) => {
                             const cls = review ? (L[k] === q.ans ? " ok" : k === sel ? " no" : "") : k === sel ? " sel" : "";
@@ -587,7 +685,14 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
                               <label key={k} className={"xm-opt" + cls}>
                                 <input type="radio" name={"q-" + q.id} checked={k === sel} disabled={!!review} onChange={() => onAnswer(q.id, k)} />
                                 <span className="xm-bub">{L[k]}</span>
-                                <span>{o}</span>
+                                <span className="xm-opt-t">
+                                  {o}
+                                  {v?.opts?.[k] && !sameText(v.opts[k], o) && (
+                                    <small className="xm-opt-vi" lang="vi">
+                                      {v.opts[k]}
+                                    </small>
+                                  )}
+                                </span>
                                 {review && L[k] === q.ans && <Check size={16} className="xm-mark" />}
                                 {review && k === sel && L[k] !== q.ans && <X size={16} className="xm-mark" />}
                               </label>
