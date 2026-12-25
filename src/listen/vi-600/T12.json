@@ -1,0 +1,118 @@
+{
+ "T12-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Ứng viên được gọi vào phỏng vấn.",
+     "B": "Chuyên gia đang mặc áo khoác vào.",
+     "C": "Con mèo ốm đang che giấu điểm yếu của nó.",
+     "D": "Căn phòng đã sẵn sàng cho bữa tiệc."
+    },
+    "why": "(A) mô tả đúng tình huống phỏng vấn xin việc: “applicant” = ứng viên, “be called in” = được gọi/mời đến. Lưu ý (B) “putting on” chỉ hành động đang mặc vào, khác với “wearing” (đang mặc sẵn trên người)."
+   }
+  }
+ },
+ "T12-02": {
+  "qs": {
+   "2": {
+    "question": "Tôi gửi đơn này qua đường bưu điện được không?",
+    "options": {
+     "A": "Được, địa chỉ ở trang cuối.",
+     "B": "Cái đó không áp dụng được.",
+     "C": "Điều đó không áp dụng ở đây."
+    },
+    "why": "(A) trả lời được câu hỏi Yes/No và chỉ luôn chỗ có địa chỉ để gửi. (B) “applicable” và (C) “apply” chỉ là từ cùng gốc với “application” (đơn xin) để gài bẫy."
+   }
+  }
+ },
+ "T12-03": {
+  "qs": {
+   "3": {
+    "question": "Bạn sẵn sàng cho bài thi viết chưa?",
+    "options": {
+     "A": "Bài thi được làm trên máy tính.",
+     "B": "Điểm của tôi đã được gửi qua bưu điện.",
+     "C": "Chưa hẳn, tôi không có bút chì."
+    },
+    "why": "(C) “Not quite” = chưa hẳn, kèm lý do là thiếu bút chì để làm bài viết. (A) lặp lại từ “test” nhưng nói về hình thức thi; (B) nói về điểm số, tức là chuyện sau khi thi."
+   }
+  }
+ },
+ "T12-04-06": {
+  "turns": [
+   "Anh còn nhớ lần đầu tôi đi xin việc không? Hồi đó tôi chẳng có chút tự tin nào vào bản thân.",
+   "Vậy mà nhìn cô bây giờ xem: một chuyên gia được nhiều người nể trọng trong lĩnh vực mạng máy tính.",
+   "Con người ta thay đổi và trưởng thành thật thú vị nhỉ. Tôi từng ngần ngại không muốn đi buổi phỏng vấn xin việc đầu tiên vì nghĩ mình không biết cách thể hiện bản thân. Tôi cứ đinh ninh sẽ chẳng ai nhận mình.",
+   "Còn bây giờ thì cô được mời phát biểu tại các hội nghị trên khắp cả nước. Thật ra, tôi muốn nhờ cô giúp tôi lên kế hoạch cho một buổi hội thảo mà tôi phải tổ chức vào tuần sau."
+  ],
+  "qs": {
+   "4": {
+    "question": "Bây giờ mọi người nghĩ gì về người phụ nữ?",
+    "options": {
+     "A": "Cô ấy không có sự tự tin.",
+     "B": "Cô ấy là một chuyên gia.",
+     "C": "Cô ấy là người mới trong lĩnh vực mạng.",
+     "D": "Kỹ năng máy tính của cô ấy yếu."
+    },
+    "why": "Chọn (B) “She is an expert”.\nDẫn chứng: “a widely respected expert in the field of computer networks” (một chuyên gia được nhiều người nể trọng trong lĩnh vực mạng máy tính)\n(A) là chuyện ngày trước (“I had absolutely no confidence in myself”), không phải bây giờ."
+   },
+   "5": {
+    "question": "Người phụ nữ từng ngần ngại làm gì?",
+    "options": {
+     "A": "Nộp đơn xin việc.",
+     "B": "Sử dụng máy tính.",
+     "C": "Thuyết trình.",
+     "D": "Đi phỏng vấn xin việc."
+    },
+    "why": "Chọn (D) “Go to a job interview”.\nDẫn chứng: “I was hesitant to go on my first job interview because I didn't think I could present myself well.” (Tôi từng ngần ngại không muốn đi buổi phỏng vấn xin việc đầu tiên vì nghĩ mình không biết cách thể hiện bản thân.)\nParaphrase: go on my first job interview (đi buổi phỏng vấn đầu tiên) = Go to a job interview (đi phỏng vấn xin việc). (C) gài bẫy từ “present myself” (thể hiện bản thân)."
+   },
+   "6": {
+    "question": "Người đàn ông muốn người phụ nữ làm gì?",
+    "options": {
+     "A": "Giúp anh ấy chuẩn bị một buổi hội thảo.",
+     "B": "Phát biểu tại một hội nghị.",
+     "C": "Đưa cho anh ấy ít tiền lẻ.",
+     "D": "Tuyển dụng anh ấy."
+    },
+    "why": "Chọn (A) “Help him with a workshop”.\nDẫn chứng: “I'd like to ask you to help me out with planning a workshop I have to give next week.” (Tôi muốn nhờ cô giúp tôi lên kế hoạch cho một buổi hội thảo mà tôi phải tổ chức vào tuần sau.)\nPhát biểu ở hội nghị (B) là việc cô ấy vốn đã được mời làm, không phải điều anh ấy nhờ."
+   }
+  }
+ },
+ "T12-07-09": {
+  "turns": [
+   "Cảm ơn quý vị đã gọi đến Đường dây việc làm của Phòng Nhân sự Salvo. Salvo hiện đang tìm tuyển những người có nền tảng về các ngôn ngữ châu Á cũng như thiết kế phần mềm. Để nghe về cơ hội đặc biệt này, hãy bấm phím một. Để nghe mô tả công việc của tất cả các vị trí đang tuyển, hãy bấm phím hai. Để yêu cầu mẫu đơn xin việc, hãy bấm phím ba. Để theo dõi tình trạng hồ sơ của quý vị, hãy bấm phím bốn. Để biết địa điểm buổi giới thiệu việc làm của Salvo tại một thành phố gần quý vị, hãy bấm phím năm. Vui lòng để sẵn giấy bút cạnh điện thoại và chuẩn bị ghi lại những thông tin cần thiết."
+  ],
+  "qs": {
+   "7": {
+    "question": "Ai sẽ gọi đến đường dây này?",
+    "options": {
+     "A": "Một chuyên gia về dòng sản phẩm của Salvo.",
+     "B": "Một nhà tuyển dụng.",
+     "C": "Một người thuyết trình về nhân sự.",
+     "D": "Một người đang tìm việc."
+    },
+    "why": "Chọn (D) “A job seeker”.\nDẫn chứng: “To listen to job descriptions for all of our current job openings, press two.” (Để nghe mô tả công việc của tất cả các vị trí đang tuyển, hãy bấm phím hai.)\nĐường dây cung cấp thông tin tuyển dụng, mẫu đơn và tình trạng hồ sơ, nên người gọi là người tìm việc (a job seeker)."
+   },
+   "8": {
+    "question": "Mục đích của đoạn ghi âm này là gì?",
+    "options": {
+     "A": "Giới thiệu cho người gọi về công ty Salvo.",
+     "B": "Giải thích cho người gọi những việc họ có thể làm.",
+     "C": "Trình bày triết lý của công ty.",
+     "D": "Cung cấp thông tin nền về một sự cố sản phẩm."
+    },
+    "why": "Chọn (B) “To explain to callers what they can do”.\nDẫn chứng: “To request an application, press three.” (Để yêu cầu mẫu đơn xin việc, hãy bấm phím ba.)\nCả đoạn là hướng dẫn bấm phím, tức là cho người gọi biết các lựa chọn của họ. (C) và (D) gài lại các từ “Presentation” và “background”."
+   },
+   "9": {
+    "question": "Salvo hiện đang tìm kiếm kiểu người nào?",
+    "options": {
+     "A": "Nhà thiết kế thời trang.",
+     "B": "Người nói được ngoại ngữ.",
+     "C": "Chuyên gia nhân sự.",
+     "D": "Người dùng phần mềm."
+    },
+    "why": "Chọn (B) “Foreign language speakers”.\nDẫn chứng: “Salvo is currently looking to hire people with a background in Asian Languages as well as software design.” (Salvo hiện đang tìm tuyển những người có nền tảng về các ngôn ngữ châu Á cũng như thiết kế phần mềm.)\nParaphrase: a background in Asian Languages (nền tảng về ngôn ngữ châu Á) = Foreign language speakers (người nói được ngoại ngữ). (A) và (D) gài bẫy từ “design” và “software”."
+   }
+  }
+ }
+}

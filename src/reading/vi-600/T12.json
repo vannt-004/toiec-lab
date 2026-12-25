@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Có quá nhiều người đủ năng lực ứng tuyển vào vị trí này nên phải vài tuần nữa chúng tôi mới có thể đưa ra quyết định.",
+   "opts": [
+    "(v) ứng tuyển, nộp đơn",
+    "(n) đơn xin việc",
+    "(n) ứng viên",
+    "(V-ed) đã ứng tuyển"
+   ]
+  },
+  "11": {
+   "q": "Khi cuộc phỏng vấn tiếp diễn, sự tự tin của ứng viên bắt đầu giảm dần.",
+   "opts": [
+    "(adv) một cách tự tin",
+    "(adj) tự tin",
+    "(n) sự tự tin",
+    "(adj) bí mật, bảo mật"
+   ]
+  },
+  "12": {
+   "q": "Chuyên môn độc đáo của ứng viên giúp cô ấy có thể nhận gần như bất kỳ công việc nào mình muốn.",
+   "opts": [
+    "(n) chuyên môn, sự tinh thông",
+    "(n, số nhiều) các chuyên gia",
+    "(adv) một cách thành thạo",
+    "(n, adj) chuyên gia; thành thạo"
+   ]
+  },
+  "13": {
+   "q": "Cô ấy nói không chút do dự, thể hiện sự tự tin và cho thấy mình nắm chắc thông tin.",
+   "opts": [
+    "(adj) do dự",
+    "(v) do dự",
+    "(adv) một cách do dự",
+    "(n) sự do dự"
+   ]
+  },
+  "14": {
+   "q": "Trong buổi phỏng vấn, điều quan trọng là trình bày các điểm yếu của bạn theo cách cho thấy bạn đang nỗ lực cải thiện chúng.",
+   "opts": [
+    "(n) bài thuyết trình, sự trình bày",
+    "(v) trình bày",
+    "(adj) chỉnh tề, coi được",
+    "(V-ing) đang trình bày"
+   ]
+  },
+  "15": {
+   "q": "Cái bắt tay của cô ấy lúc nào cũng hời hợt như một con cá chết, và điều đó bị xem là dấu hiệu của tính cách yếu đuối.",
+   "opts": [
+    "(adj) yếu, yếu đuối",
+    "(adv) một cách yếu ớt",
+    "(n) sự yếu kém, điểm yếu",
+    "(V-ing) đang suy yếu"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Khi đi phỏng vấn xin việc, điều quan trọng nhất cần nhớ là thể hiện bản thân thật tốt. Trước khi đi, hãy chuẩn bị bằng cách ăn mặc gọn gàng và chuyên nghiệp. Khi đến nơi, hãy bước vào phòng phỏng vấn [16] một cách tự tin. Nhìn vào mắt người phỏng vấn khi bắt tay. Khi nói về bản thân, đừng ngại nói về khả năng của mình. Bạn có mặt ở đó để chứng minh rằng mình có thể làm được việc. Hãy giải thích ngắn gọn về quá trình làm việc và học tập, đồng thời nói về những kỹ năng bạn đã phát triển qua kinh nghiệm. [17] Đừng ngần ngại chỉ ra những lĩnh vực mà bạn có chuyên môn. Điều tệ nhất bạn có thể làm là nói về kinh nghiệm của mình một cách yếu ớt. Hãy nhớ, nếu bạn tin vào bản thân, người khác cũng sẽ tin bạn. Đừng quên [18] tiếp nối buổi phỏng vấn bằng một lá thư cảm ơn trước khi một tuần trôi qua.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(adj) tự tin",
+      "(adv) một cách tự tin",
+      "(v) tâm sự, thổ lộ",
+      "(n) sự tự tin"
+     ]
+    },
+    "17": {
+     "opts": [
+      "Không có sự do dự",
+      "Không do dự (V-ing)",
+      "Đừng ngần ngại (mệnh lệnh)",
+      "Không do dự (ngôi thứ ba số ít)"
+     ]
+    },
+    "18": {
+     "opts": [
+      "gọi đến, triệu đến",
+      "nộp đơn đến, áp dụng cho",
+      "sẵn sàng cho",
+      "tiếp nối, theo dõi tiếp"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Matilda Moreno,\nGiám đốc Nhân sự\nMilestone Marketing, Inc.\n1476 Honeycutt Avenue\nRiverdale\n\nKính gửi bà Moreno,\n\nTôi viết thư này để phản hồi quảng cáo của quý công ty trên báo Chủ nhật vừa rồi. Tôi quan tâm đến việc ứng tuyển vị trí trợ lý nghiên cứu tiếp thị. Tôi có nền tảng và khả năng mà quý công ty đang tìm kiếm. Tôi vừa tốt nghiệp chương trình đại học bốn năm với tấm bằng ngành Tiếp thị. Kinh nghiệm làm việc của tôi bao gồm ba tháng thực tập tại một công ty tiếp thị địa phương, nên ngoài đào tạo ở đại học, tôi còn có kinh nghiệm tiếp thị thực tế. Trong hai năm qua, tôi cũng vừa học vừa làm quản lý văn phòng bán thời gian. Kinh nghiệm ở công việc này giúp tôi phát triển những kỹ năng quản lý và tổ chức quan trọng.\n\nHiện tôi sống ở Deerfield nhưng muốn chuyển đến Riverdale. Tôi sẽ đến Riverdale trong tuần đầu tiên của tháng sau và sẵn sàng đến phỏng vấn vào bất kỳ lúc nào trong tuần đó.\n\nTôi gửi kèm sơ yếu lý lịch và ba thư giới thiệu. Xin đừng ngần ngại liên hệ với tôi nếu bà có câu hỏi hoặc cần thêm thông tin. Tôi tin mình phù hợp với quý công ty và tự tin rằng mình có thể làm tốt công việc. Tôi rất mong nhận được hồi âm của bà.\n\nTrân trọng,\n\nSamuel Rutherford"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Ông Rutherford đang tìm công việc gì?",
+     "opts": [
+      "Quản lý văn phòng.",
+      "Giám đốc nhân sự.",
+      "Trợ lý nghiên cứu tiếp thị.",
+      "Phóng viên báo."
+     ]
+    },
+    "20": {
+     "q": "Ông muốn được phỏng vấn khi nào?",
+     "opts": [
+      "Chủ nhật.",
+      "Tuần sau.",
+      "Tháng sau.",
+      "Trong ba tháng nữa."
+     ]
+    },
+    "21": {
+     "q": "Ông gửi kèm gì với bức thư này?",
+     "opts": [
+      "Bản sao bằng đại học.",
+      "Ba cuốn sách tham khảo.",
+      "Bản mô tả công việc.",
+      "Sơ yếu lý lịch của ông."
+     ]
+    },
+    "22": {
+     "q": "Từ “background” gần nghĩa nhất với",
+     "opts": [
+      "kinh nghiệm",
+      "địa điểm",
+      "vị trí",
+      "tuổi tác"
+     ]
+    },
+    "23": {
+     "q": "Từ “confident” gần nghĩa nhất với",
+     "opts": [
+      "sợ hãi",
+      "may mắn",
+      "vui mừng",
+      "chắc chắn"
+     ]
+    }
+   }
+  }
+ }
+}

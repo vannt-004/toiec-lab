@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Tôi không muốn làm bạn phân tâm, nhưng có một cuộc điện thoại đang chờ bạn ở quầy lễ tân.",
+   "opts": [
+    "(adv) một cách lơ đãng",
+    "(adj) dễ bị phân tâm",
+    "(n) sự phân tâm",
+    "(v) làm phân tâm"
+   ]
+  },
+  "11": {
+   "q": "Nha sĩ của tôi luôn khuyến khích tôi dùng chỉ nha khoa đều đặn hơn.",
+   "opts": [
+    "(V-ing) khuyến khích",
+    "(n) sự khuyến khích",
+    "(v, ngôi thứ ba số ít) khuyến khích",
+    "(v, nguyên mẫu) khuyến khích"
+   ]
+  },
+  "12": {
+   "q": "Phim X-quang cho thấy rõ ràng là tôi cần điều trị răng.",
+   "opts": [
+    "(adj) rõ ràng, hiển nhiên",
+    "(adv) một cách rõ ràng",
+    "(n) bằng chứng",
+    "(adj) mang tính chứng cứ"
+   ]
+  },
+  "13": {
+   "q": "Biết tính ngăn nắp đã thành thói quen của David, tôi không ngạc nhiên khi hay tin anh ấy dùng chỉ nha khoa ba lần một ngày.",
+   "opts": [
+    "(n) thói quen",
+    "(adj) thành thói quen",
+    "(adv) theo thói quen",
+    "(n) tính quen thuộc, tính thường xuyên"
+   ]
+  },
+  "14": {
+   "q": "Một chỗ viêm rát ở đường viền nướu có thể không có gì nghiêm trọng, hoặc là triệu chứng của một vấn đề lớn hơn.",
+   "opts": [
+    "(v) gây kích ứng",
+    "(adj) dễ cáu; dễ bị kích ứng",
+    "(n) sự kích ứng, chỗ viêm rát",
+    "(n) tính dễ cáu"
+   ]
+  },
+  "15": {
+   "q": "Khám nha sĩ định kỳ là điều cần thiết để giữ răng miệng khoẻ mạnh.",
+   "opts": [
+    "(adv) một cách đều đặn",
+    "(adj) đều đặn, định kỳ",
+    "(v) điều chỉnh, quy định",
+    "(v, ngôi thứ ba số ít) điều chỉnh, quy định"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Theo Bác sĩ James Hibbard, chủ tịch Hiệp hội Nha sĩ Quốc gia, tình trạng sức khoẻ răng miệng ở nước ta đang là điều đáng lo ngại. Bác sĩ Hibbard bày tỏ mối lo ngại của mình trong một bài viết đăng tuần này trên tạp chí Our Dental Health, tạp chí được phát hành cho các nha sĩ và nhân viên y tế khác trên cả nước. “Hầu hết mọi người không có [16] thói quen chăm sóc răng tốt,” ông nói. Bác sĩ Hibbard cảnh báo rằng khi mọi người không cẩn thận giữ răng sạch sẽ, hậu quả là nướu [17] bị viêm, sâu răng và thậm chí mất răng. “Các nha sĩ nên cương quyết hơn trong việc [18] khuyến khích bệnh nhân giữ gìn sức khoẻ răng miệng. Nha sĩ cần hướng dẫn bệnh nhân nhiều hơn, còn bệnh nhân cần làm theo lời khuyên của nha sĩ,” Bác sĩ Hibbard khuyến nghị.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(n, số ít) thói quen",
+      "(n, số nhiều) thói quen",
+      "(adj) thành thói quen",
+      "(adv) theo thói quen"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(v) gây kích ứng",
+      "(n) chất gây kích ứng",
+      "(adj) bị kích ứng, bị viêm",
+      "(n) sự kích ứng"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v, nguyên mẫu) khuyến khích",
+      "(v, ngôi thứ ba số ít) khuyến khích",
+      "(V-ing) khuyến khích",
+      "(to V) để khuyến khích"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Các nha sĩ xin lưu ý!\n\nBạn biết rõ việc có thiết bị tốt nhất cho phòng khám quan trọng đến mức nào. Vậy tại sao lại chấp nhận thứ kém hơn? Bằng chứng cho thấy thiết bị lỗi thời, hoạt động kém có thể làm giảm hiệu suất của nha sĩ từ 50 phần trăm trở lên. Công ty Acme Dental Supply cung cấp thiết bị nha khoa hiện đại nhất với giá phải chăng.\n\n— Gương nha khoa có đèn đặc biệt của chúng tôi chiếu sáng mọi bề mặt răng tốt hơn bất kỳ loại đèn nào khác trên thị trường. Tuần này, gương được bán ưu đãi với giá chỉ $150 một bộ ba chiếc. Tức là giảm 25 phần trăm so với giá thông thường.\n\n— Ghế bệnh nhân tự động của chúng tôi tự điều chỉnh tư thế để bạn luôn có thể làm việc thoải mái, không bị mỏi lưng hay vai. Có nhiều mẫu và màu sắc.\n\n— Phần mềm máy tính Dental Office Systems của chúng tôi giúp việc lưu hồ sơ gọn nhẹ hơn, nhờ đó bạn sẽ không bao giờ bị chậm trễ giấy tờ. Bản đầy đủ có giá $500. Bản nâng cấp có giá $175.\n\n— Bộ CD Dental Office phiên bản đặc biệt của chúng tôi mang đến hàng giờ nhạc êm dịu giúp bệnh nhân của bạn luôn thư giãn. Bạn có thể tập trung vào công việc mà không bị phân tâm bởi sự lo lắng của bệnh nhân. Hãy chọn Tứ tấu đàn dây, Jazz đương đại hoặc Âm thanh thiên nhiên. $35 một hộp."
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: pdaly@dentaloffice.com\nTừ: drbarb@dentaloffice.com\nTiêu đề: thiết bị phòng khám\nĐính kèm: Acme Dental Supply\n\nPeter,\n\nAnh xem quảng cáo đính kèm nhé. Tôi nghĩ chúng ta nên đặt mua vài thứ. Tôi thích loại gương có đèn và có lẽ dùng được năm hoặc sáu bộ, nhưng có lẽ lúc này tốt hơn là không chi quá $300 cho món đó, để tôi xem chúng dùng tốt đến đâu đã. Có lẽ chúng ta cũng cần bản nâng cấp cho phần mềm lưu hồ sơ. Nó sẽ giúp anh theo kịp hồ sơ bệnh nhân. Nhưng tôi nghĩ chúng ta không cần mấy đĩa CD đó, anh thấy sao? Chúng ta dùng radio thì hơn. Nhân tiện anh cứ đặt luôn giấy, phong bì và bất cứ thứ gì khác anh cần cho khu vực lễ tân nhé.\n\nCảm ơn,\n\nBarbara\n\nBarbara Hendricks, Bác sĩ Nha khoa"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Peter Daly là ai?",
+     "opts": [
+      "Một nha sĩ.",
+      "Một nhân viên bán thiết bị nha khoa.",
+      "Một bệnh nhân nha khoa.",
+      "Quản lý văn phòng của một nha sĩ."
+     ]
+    },
+    "20": {
+     "q": "Bác sĩ Hendricks muốn đặt bao nhiêu bộ gương?",
+     "opts": [
+      "Hai.",
+      "Ba.",
+      "Năm.",
+      "Sáu."
+     ]
+    },
+    "21": {
+     "q": "Sản phẩm nào của Acme được bán để giúp bệnh nhân thư giãn?",
+     "opts": [
+      "Trò chơi máy tính.",
+      "Ghế tự động.",
+      "Đèn đặc biệt.",
+      "Bộ CD."
+     ]
+    },
+    "22": {
+     "q": "Từ “illuminate” trong quảng cáo gần nghĩa nhất với",
+     "opts": [
+      "làm nhẵn",
+      "chiếu sáng",
+      "làm sạch",
+      "sửa chữa"
+     ]
+    },
+    "23": {
+     "q": "Từ “distracted” trong quảng cáo gần nghĩa nhất với",
+     "opts": [
+      "quan tâm",
+      "được giải trí",
+      "bị làm phiền",
+      "được giới thiệu"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "T32-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Đầu bếp đang thêm nguyên liệu vào danh sách của mình.",
+     "B": "Người khách đang chờ được phục vụ.",
+     "C": "Người dự báo đang đưa ra một dự đoán.",
+     "D": "Thẩm phán đang hội ý với các luật sư."
+    },
+    "why": "(B) mô tả đúng cảnh ở nhà hàng: “patron” = khách hàng (quen), “be served” = được phục vụ. (A) có “chef” và “ingredients” cùng chủ đề nhưng sai hành động; (C) và (D) gài các từ “prediction” (dự đoán) và “judge” (thẩm phán / đánh giá)."
+   }
+  }
+ },
+ "T32-02": {
+  "qs": {
+   "2": {
+    "question": "Đầu bếp dùng những loại hương vị nào?",
+    "options": {
+     "A": "Tôi không thích loại món ăn này.",
+     "B": "Cô ấy dùng hỗn hợp các loại gia vị châu Á.",
+     "C": "Vâng, món ăn rất đậm đà."
+    },
+    "why": "“What kinds of flavors” cần nêu loại hương vị: (B) “a blend of Asian spices” (hỗn hợp gia vị châu Á). (A) lặp lại từ “kind”, (C) dùng từ cùng gốc “flavorful” và trả lời “Yes” cho câu hỏi What."
+   }
+  }
+ },
+ "T32-03": {
+  "qs": {
+   "3": {
+    "question": "Chỉ xem thực đơn thôi thì có đánh giá được một nhà hàng không?",
+    "options": {
+     "A": "Không, vị thẩm phán không thích nhà hàng đó.",
+     "B": "Không, tôi chưa xem thực đơn.",
+     "C": "Không, tôi nghĩ phải ăn ở đó trước đã."
+    },
+    "why": "(C) trả lời hợp lý: muốn đánh giá thì phải ăn thử trước. (A) gài “judge” theo nghĩa danh từ “thẩm phán”, (B) chỉ lặp lại “looked at the menu”."
+   }
+  }
+ },
+ "T32-04-06": {
+  "turns": [
+   "Nhà hàng này làm tôi nhớ đến nhà hàng mình ghé hồi đi nghỉ năm ngoái. Tôi nghĩ họ dùng nhiều nguyên liệu giống nhau trong các món ăn.",
+   "Anh nói đúng. Hương vị các món khá giống. Đồ ăn ở đây ngon thật đấy.",
+   "Tuyệt vời luôn. Mình phải nhớ chỗ nhà hàng này để còn quay lại thử thêm vài món nữa.",
+   "Tôi nghĩ chỗ này mới mở tuần trước thôi, nhưng đồ ăn ngon đến mức tôi đoán chẳng mấy chốc sẽ có rất nhiều khách."
+  ],
+  "qs": {
+   "4": {
+    "question": "Hai người nói đang bàn về điều gì?",
+    "options": {
+     "A": "Hương vị của món ăn.",
+     "B": "Kỳ nghỉ vừa rồi của họ.",
+     "C": "Cách trang trí nhà hàng.",
+     "D": "Các đĩa bày thức ăn."
+    },
+    "why": "Chọn (A) “The flavor of the food”.\nDẫn chứng: “The flavor of the dishes is similar. The food here is really quite tasty.” (Hương vị các món khá giống. Đồ ăn ở đây ngon thật đấy.)\nKỳ nghỉ (B) chỉ được nhắc để so sánh; (D) gài nghĩa khác của “dishes” (món ăn / đĩa)."
+   },
+   "5": {
+    "question": "Người đàn ông muốn làm gì?",
+    "options": {
+     "A": "Nghỉ ngơi.",
+     "B": "Quay lại nhà hàng.",
+     "C": "Quên nhà hàng này đi.",
+     "D": "Mua một bộ đĩa mới."
+    },
+    "why": "Chọn (B) “Return to the restaurant”.\nDẫn chứng: “Let's not forget where this restaurant is so we can come back again and try some more dishes.” (Mình phải nhớ chỗ nhà hàng này để còn quay lại thử thêm vài món nữa.)\nParaphrase: come back again (quay lại lần nữa) = Return to the restaurant (quay lại nhà hàng). (C) trái với “Let's not forget”."
+   },
+   "6": {
+    "question": "Người phụ nữ dự đoán điều gì?",
+    "options": {
+     "A": "Nhà hàng sẽ sớm đóng cửa.",
+     "B": "Hương vị món ăn sẽ ngon hơn.",
+     "C": "Người phục vụ sẽ rất kiên nhẫn.",
+     "D": "Nhà hàng sẽ trở nên đông khách."
+    },
+    "why": "Chọn (D) “The restaurant will become popular”.\nDẫn chứng: “I predict that it will have a lot of patrons very soon” (tôi đoán chẳng mấy chốc nó sẽ có rất nhiều khách)\nParaphrase: have a lot of patrons (có nhiều khách) = become popular (được ưa chuộng, đông khách). (C) gài từ gần âm “patient” – “patrons”."
+   }
+  }
+ },
+ "T32-07-09": {
+  "turns": [
+   "Tôi xin lỗi vì sự chậm trễ. Chắc quý khách tưởng tôi đã quên món quý khách gọi. Vấn đề là chúng tôi có một phụ bếp mới và cậu ấy làm mọi thứ trong bếp lộn xộn cả lên. Món của quý khách sẽ cần thêm một lúc nữa mới xong, nhưng chúng tôi muốn mọi thực khách đều hài lòng, nên tôi xin mang ra vài món khai vị miễn phí để quý khách dùng trong lúc chờ. Sẽ không lâu nữa đâu. Khoảng mười lăm phút nữa món ăn sẽ có trên bàn. Và tôi đoán rằng khi món ăn được dọn ra, quý khách sẽ thấy tài nấu nướng của đầu bếp chúng tôi rất đáng để chờ đợi."
+  ],
+  "qs": {
+   "7": {
+    "question": "Ai đang nói?",
+    "options": {
+     "A": "Phụ bếp.",
+     "B": "Bếp trưởng.",
+     "C": "Một thực khách.",
+     "D": "Một nữ phục vụ bàn."
+    },
+    "why": "Chọn (D) “A waitress”.\nDẫn chứng: “I'd be happy to bring you some free appetizers while you wait” (tôi xin mang ra vài món khai vị miễn phí để quý khách dùng trong lúc chờ)\nNgười nhận món khách gọi (“your order”) và mang đồ ăn ra bàn là người phục vụ. Phụ bếp và đầu bếp chỉ được nhắc đến như người khác."
+   },
+   "8": {
+    "question": "Người nói đề nghị làm gì?",
+    "options": {
+     "A": "Nấu bữa ăn.",
+     "B": "Ghi món khách gọi.",
+     "C": "Mang ra ít đồ ăn miễn phí.",
+     "D": "Phục vụ nước uống."
+    },
+    "why": "Chọn (C) “To bring some free food”.\nDẫn chứng: “I'd be happy to bring you some free appetizers while you wait” (tôi xin mang ra vài món khai vị miễn phí để quý khách dùng trong lúc chờ)\nParaphrase: free appetizers (món khai vị miễn phí) = some free food (đồ ăn miễn phí)."
+   },
+   "9": {
+    "question": "Khi nào món ăn sẽ xong?",
+    "options": {
+     "A": "Trong 2 phút nữa.",
+     "B": "Trong 8 phút nữa.",
+     "C": "Trong 15 phút nữa.",
+     "D": "Trong 50 phút nữa."
+    },
+    "why": "Chọn (C) “In 15 minutes”.\nDẫn chứng: “Your food should be on the table in about fifteen minutes or so.” (Khoảng mười lăm phút nữa món ăn sẽ có trên bàn.)\nChú ý trọng âm để phân biệt fifTEEN (15) với FIFty (50)."
+   }
+  }
+ }
+}

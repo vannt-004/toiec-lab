@@ -20,6 +20,7 @@ import {
   CalendarDays,
 } from "lucide-react";
 import { lookupWords, real, say, SharedWordBadge } from "./shared.jsx";
+import { names } from "./test-label.js";
 import { searchLibrary, lookupTerm, translateOnline } from "./lookup-model.js";
 import { bumpLookup } from "./watch.js";
 import {
@@ -455,7 +456,7 @@ export function WordLookup() {
                         </p>
                       )}
                       <small className="lk-meta">
-                        Test {word.tests.join(", ")} · Part {word.parts.join(", ")}
+                        {names.list(word.tests)} · Part {word.parts.join(", ")}
                         {word.elsewhere && " · Đã có trong kho ETS 2026"}
                       </small>
                     </>

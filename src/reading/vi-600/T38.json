@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Bạn có tấm bản đồ đầy đủ nào thể hiện tất cả các ga dừng ở phía tây sông Mississippi không?",
+   "opts": [
+    "(n) sự hiểu, sự lĩnh hội",
+    "(adv) một cách toàn diện",
+    "(adj) toàn diện, đầy đủ",
+    "(n) tính toàn diện"
+   ]
+  },
+  "11": {
+   "q": "Chúng tôi bị lạc trong ga và phải hỏi đường đến cổng nơi tàu của chúng tôi khởi hành.",
+   "opts": [
+    "(n, số nhiều) chỉ dẫn đường đi",
+    "(v-ed) đã chỉ đường; được hướng đến",
+    "(n) danh bạ",
+    "(v, ngôi thứ 3 số ít) chỉ đường, chỉ đạo"
+   ]
+  },
+  "12": {
+   "q": "Tàu đã dừng vì trục trặc, nhưng chúng tôi dự kiến nó sẽ hoạt động lại trong vài phút nữa.",
+   "opts": [
+    "(adj) hoạt động được, đang vận hành",
+    "(v) vận hành",
+    "(n) sự vận hành",
+    "(adv) về mặt vận hành"
+   ]
+  },
+  "13": {
+   "q": "John không bao giờ đến đúng giờ, nên tôi luôn lo lắng khi đi cùng anh ấy vì sợ lỡ tàu.",
+   "opts": [
+    "(n) tính đúng giờ (từ ít dùng)",
+    "(adv) một cách đúng giờ",
+    "(adj) đúng giờ",
+    "(n) sự đúng giờ"
+   ]
+  },
+  "14": {
+   "q": "Gia đình Sylvia ở lại ga với cô ấy cho đến khi cô sẵn sàng lên tàu.",
+   "opts": [
+    "(v, ngôi thứ 3 số ít) ở lại",
+    "(n) phần còn lại",
+    "(v-ed) đã ở lại",
+    "(V-ing, adj) ở lại; còn lại"
+   ]
+  },
+  "15": {
+   "q": "Với tình hình giao thông này, chúng ta không có lấy một cơ hội mong manh nào để đến ga đúng giờ.",
+   "opts": [
+    "(adv) từ xa; một chút",
+    "(adj) xa xôi; mong manh, rất nhỏ",
+    "(n) sự xa xôi",
+    "(adj, so sánh nhất) xa nhất; nhỏ nhất"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thư",
+   "text": "Henry thân mến,\n\nTôi đã đặt vé tàu cho bạn rồi. Vé được gửi kèm theo đây. Tàu của bạn khởi hành lúc 11 giờ 15 sáng Chủ nhật. Bạn nên đến ga đúng giờ vì các chuyến tàu đều khởi hành rất đúng giờ. Vé hạng nhất đã bán hết, nên tôi không lấy được chỗ sang trọng cho bạn. Vé hạng phổ thông tôi mua cho bạn rẻ hơn đáng kể so với vé hạng nhất, nên tôi hy vọng [16] giá vé thấp hơn sẽ bù lại nỗi thất vọng vì không được đi hạng nhất. Tôi nghĩ bạn sẽ không nhận ra sự khác biệt vì chuyến đi [17] tương đối ngắn. Tôi chắc bạn sẽ khá thoải mái trong [18] suốt thời gian của chuyến đi. Tôi sẽ đợi bạn ở ga khi bạn đến. Tôi rất mong được gặp bạn.\n\nEliza",
+   "qs": {
+    "16": {
+     "opts": [
+      "xa",
+      "công bằng; hội chợ",
+      "phía trước",
+      "giá vé (tàu, xe)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(adv) tương đối",
+      "(n) mối quan hệ",
+      "(adj, n) tương đối; họ hàng",
+      "(adj) có liên quan"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(n) khoảng thời gian",
+      "(prep) trong suốt",
+      "(v) chịu đựng",
+      "(n) sức chịu đựng"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Tờ giới thiệu",
+     "text": "Chuyến phiêu lưu bằng tàu hoả miền Tây\nGói du lịch trọn gói này bao gồm vé tàu khứ hồi có chỗ nằm trong toa giường ngủ, chỗ ở khách sạn cao cấp cùng các bữa ăn tại mọi điểm dừng qua đêm, và các tour có hướng dẫn viên ở một số thành phố chọn lọc dọc đường. Ngoài ra, vé tàu cho bạn quyền dùng ba bữa mỗi ngày ở toa ăn hoặc toa đồ ăn nhẹ trong thời gian trên tàu. Chúng ta sẽ đi qua một số vùng hẻo lánh có phong cảnh ngoạn mục. Mỗi sáng, một hướng dẫn viên chuyên nghiệp sẽ cung cấp thông tin về địa chất, lịch sử tự nhiên, cùng hệ thực vật và động vật bản địa của những vùng chúng ta đi qua. Bạn có thể dành phần còn lại của ngày để thư giãn tại chỗ ngồi, trò chuyện với các hành khách khác hoặc xem phim. Phim sẽ được chiếu hai lần mỗi ngày ở toa sinh hoạt chung, sau bữa trưa và bữa tối. Ở điểm cuối phía tây của hành trình sẽ có thêm chuyến tham quan tuỳ chọn bằng tàu thuỷ đến Đảo Victoria với một khoản phụ phí. Chuyến tham quan đặc biệt này kéo dài hai ngày và phải được đặt chỗ, thanh toán trước ngày khởi hành hai tuần. Có các ngày khởi hành sau:\n\nNgày 7 tháng 6\nNgày 28 tháng 6\nNgày 21 tháng 7\nNgày 8 tháng 8\n\nHãy gặp nhân viên du lịch của bạn để đặt chỗ, hoặc truy cập trang web của chúng tôi tại www.trainadventures.com."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Thông tin này dành cho ai?",
+     "opts": [
+      "Nhân viên đại lý du lịch.",
+      "Hướng dẫn viên du lịch.",
+      "Người đi nghỉ.",
+      "Người đi công tác."
+     ]
+    },
+    "20": {
+     "q": "Hành khách có thể xem phim ở đâu?",
+     "opts": [
+      "Ở toa ăn.",
+      "Ở toa sinh hoạt chung.",
+      "Ở toa giường ngủ.",
+      "Ở toa đồ ăn nhẹ."
+     ]
+    },
+    "21": {
+     "q": "Khoản nào không nằm trong giá của gói du lịch?",
+     "opts": [
+      "Chỗ ở khách sạn.",
+      "Các bữa ăn.",
+      "Các tour có hướng dẫn viên.",
+      "Chuyến đi ra một hòn đảo."
+     ]
+    },
+    "22": {
+     "q": "Từ “comprehensive” gần nghĩa nhất với từ nào?",
+     "opts": [
+      "trọn gói, bao gồm tất cả",
+      "được chọn lọc",
+      "đã đặt trước",
+      "được ưa chuộng"
+     ]
+    },
+    "23": {
+     "q": "Từ “entitles” gần nghĩa nhất với từ nào?",
+     "opts": [
+      "gợi ý",
+      "nhắc nhở",
+      "mong đợi",
+      "cho đủ điều kiện, cho quyền"
+     ]
+    }
+   }
+  }
+ }
+}

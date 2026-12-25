@@ -1,0 +1,118 @@
+{
+ "T46-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Ông ấy đang chẩn đoán cho một bệnh nhân.",
+     "B": "Ông ấy đang đặt lịch chơi gôn.",
+     "C": "Ông ấy đang giới thiệu một nhà hàng.",
+     "D": "Ông ấy đang chơi một nhạc cụ."
+    },
+    "why": "Câu (A) tả đúng bác sĩ đang khám và chẩn đoán cho bệnh nhân (diagnose = chẩn đoán). Các câu sai mượn từ hay gặp ở phòng khám nhưng đặt vào ngữ cảnh khác: appointment (cuộc hẹn) để chơi gôn, recommend (giới thiệu) nhà hàng, instrument (dụng cụ/nhạc cụ)."
+   }
+  }
+ },
+ "T46-02": {
+  "qs": {
+   "2": {
+    "question": "Cách phòng bệnh tim hiệu quả nhất là gì?",
+    "options": {
+     "A": "Vâng, tôi thấy thoải mái.",
+     "B": "Anh ấy bị khuyết tật tim bẩm sinh.",
+     "C": "Ăn uống điều độ và tập thể dục là cách tốt nhất."
+    },
+    "why": "“What is the most effective way” hỏi cách làm, và (C) nêu cách phòng bệnh: ăn uống điều độ và tập thể dục. (A) trả lời “Yes” cho câu hỏi “What” nên sai; (B) lặp từ “heart” nhưng nói về dị tật tim của một người."
+   }
+  }
+ },
+ "T46-03": {
+  "qs": {
+   "3": {
+    "question": "Dụng cụ đó dùng để làm gì?",
+    "options": {
+     "A": "Không, tôi chỉ dùng ba dụng cụ.",
+     "B": "Nó dùng để nghe tim của anh.",
+     "C": "Vâng, trước đây tôi đã dùng nó."
+    },
+    "why": "“What … for?” hỏi công dụng, (B) trả lời đúng: dùng để nghe tim. (A) và (C) mở đầu bằng “No/Yes” nên không hợp với câu hỏi “What”; (A) còn lặp từ “instrument” và dùng “three” không liên quan."
+   }
+  }
+ },
+ "T46-04-06": {
+  "turns": [
+   "Tôi khuyên anh nên đến gặp bác sĩ chuyên khoa ở bệnh viện đại học để làm thêm một xét nghiệm.",
+   "Nghe có vẻ nghiêm trọng. Tôi có sao không?",
+   "Đừng lo. Tôi vẫn thường giới thiệu bệnh nhân đến các bác sĩ chuyên khoa, những người có nhiều kinh nghiệm hơn tôi về các phương pháp chẩn đoán mới nhất. Nhưng anh nên đặt lịch hẹn sớm, trước cuối tháng này nếu được.",
+   "Tôi sẽ gọi ngay hôm nay. Bác sĩ sẽ đưa tôi một bản sao hồ sơ bệnh án để mang theo chứ ạ?"
+  ],
+  "qs": {
+   "4": {
+    "question": "Bác sĩ khuyên người đàn ông làm gì?",
+    "options": {
+     "A": "Tìm hiểu các phương pháp chẩn đoán.",
+     "B": "Thăm bệnh nhân.",
+     "C": "Gặp bác sĩ chuyên khoa.",
+     "D": "Nhập viện ở bệnh viện tốt nhất."
+    },
+    "why": "Chọn (C) “See a specialist”.\nDẫn chứng: “I'm recommending that you see a specialist at the university hospital for another test.” (Tôi khuyên anh nên đến gặp bác sĩ chuyên khoa ở bệnh viện đại học để làm thêm một xét nghiệm).\nParaphrase: (A) và (D) dùng lại các từ “diagnostic methods” và “hospital”, nhưng lời khuyên là see a specialist (gặp bác sĩ chuyên khoa)."
+   },
+   "5": {
+    "question": "Bác sĩ nói người đàn ông nên làm việc này khi nào?",
+    "options": {
+     "A": "Chiều nay.",
+     "B": "Trước 10 giờ.",
+     "C": "Trong tháng này.",
+     "D": "Mười tháng nữa."
+    },
+    "why": "Chọn (C) “This month”.\nDẫn chứng: “you should make your appointment soon, before the end of this month, if possible” (anh nên đặt lịch hẹn sớm, trước cuối tháng này nếu được).\nParaphrase: before the end of this month (trước cuối tháng này) = This month (trong tháng này)."
+   },
+   "6": {
+    "question": "Người đàn ông nhờ bác sĩ đưa cho mình cái gì?",
+    "options": {
+     "A": "Một lịch hẹn.",
+     "B": "Một chẩn đoán mới.",
+     "C": "Một phương pháp điều trị đặc biệt.",
+     "D": "Một bản sao hồ sơ của anh ấy."
+    },
+    "why": "Chọn (D) “A copy of his record”.\nDẫn chứng: “You'll give me a copy of my medical record to take with me, won't you, Doctor?” (Bác sĩ sẽ đưa tôi một bản sao hồ sơ bệnh án để mang theo chứ ạ?).\nParaphrase: a copy of my medical record (bản sao hồ sơ bệnh án của tôi) = A copy of his record (bản sao hồ sơ của anh ấy)."
+   }
+  }
+ },
+ "T46-07-09": {
+  "turns": [
+   "Phòng khám của bác sĩ Sato đang tuyển một quản lý văn phòng có kinh nghiệm. Công việc bao gồm theo dõi lịch hẹn của bác sĩ, quản lý hồ sơ bệnh án và bảo hiểm của bệnh nhân, và giám sát công việc của hai trợ lý văn phòng phụ trách nghe điện thoại và đặt lịch hẹn. Ứng viên phù hợp là người có khả năng tổ chức hiệu quả và thái độ nghiêm túc. Yêu cầu đã từng làm việc tại phòng khám. Quyền lợi gồm mức lương cạnh tranh và ba tuần nghỉ phép mỗi năm. Vui lòng gửi sơ yếu lý lịch và hai thư giới thiệu đến bác sĩ Sato trước ngày mùng một tháng sau."
+  ],
+  "qs": {
+   "7": {
+    "question": "Công việc nào đang được đăng tuyển?",
+    "options": {
+     "A": "Bác sĩ.",
+     "B": "Quản lý văn phòng.",
+     "C": "Giám đốc.",
+     "D": "Trợ lý văn phòng."
+    },
+    "why": "Chọn (B) “Office manager”.\nDẫn chứng: “Dr. Sato's office has an opening for an experienced office manager.” (Phòng khám của bác sĩ Sato đang tuyển một quản lý văn phòng có kinh nghiệm).\nParaphrase: has an opening for (đang có vị trí trống cho) = job being advertised (công việc được đăng tuyển). “Office assistants” là những người mà quản lý sẽ giám sát nên (D) là bẫy."
+   },
+   "8": {
+    "question": "Làm thế nào để ứng tuyển công việc này?",
+    "options": {
+     "A": "Gửi sơ yếu lý lịch.",
+     "B": "Đặt lịch hẹn.",
+     "C": "Gọi điện đến phòng khám.",
+     "D": "Nộp hồ sơ bệnh án."
+    },
+    "why": "Chọn (A) “Send in a résumé”.\nDẫn chứng: “Please send a résumé and two letters of recommendation to Dr. Sato before the first of next month.” (Vui lòng gửi sơ yếu lý lịch và hai thư giới thiệu đến bác sĩ Sato trước ngày mùng một tháng sau).\nParaphrase: send a résumé = Send in a résumé (gửi sơ yếu lý lịch)."
+   },
+   "9": {
+    "question": "Một quyền lợi của công việc này là gì?",
+    "options": {
+     "A": "Một buổi khám bác sĩ hằng năm.",
+     "B": "Ba tuần nghỉ phép mỗi năm.",
+     "C": "Tăng lương hằng năm.",
+     "D": "Bảo hiểm sức khoẻ."
+    },
+    "why": "Chọn (B) “Three weeks of vacation a year”.\nDẫn chứng: “Benefits include competitive salary and three weeks vacation annually.” (Quyền lợi gồm mức lương cạnh tranh và ba tuần nghỉ phép mỗi năm).\nParaphrase: annually (hằng năm) = a year (mỗi năm). Bài chỉ nói lương cạnh tranh, không nói tăng lương hằng năm, nên (C) sai."
+   }
+  }
+ }
+}

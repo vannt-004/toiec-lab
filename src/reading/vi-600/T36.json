@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Nhân viên quầy đã thông báo việc đổi số cổng ít nhất một tiếng trước.",
+   "opts": [
+    "(n) thông báo",
+    "(V-ing) thông báo",
+    "(n) phát thanh viên, người thông báo",
+    "(v-ed) đã thông báo"
+   ]
+  },
+  "11": {
+   "q": "Khi đến giờ lên máy bay, sẽ có thông báo.",
+   "opts": [
+    "(v-ed) đã lên (tàu, máy bay)",
+    "(V-ing) việc lên (tàu, máy bay)",
+    "(v) lên (tàu, máy bay)",
+    "(n) người ở trọ, học sinh nội trú"
+   ]
+  },
+  "12": {
+   "q": "Ngay khi nhận hành lý xong, John ra ngoài tìm taxi.",
+   "opts": [
+    "(v, n) nhận lại; yêu cầu",
+    "(v-ed) đã nhận lại",
+    "(n) người yêu cầu, nguyên đơn",
+    "(v, ngôi thứ 3 số ít; n số nhiều) nhận lại; yêu cầu"
+   ]
+  },
+  "13": {
+   "q": "Người đàn ông phải hoãn kế hoạch đi lại vì có việc khẩn cấp ở chỗ làm.",
+   "opts": [
+    "(v, n) hoãn; sự chậm trễ",
+    "(V-ing) hoãn",
+    "(v-ed) đã hoãn; bị hoãn",
+    "(v, ngôi thứ 3 số ít; n số nhiều) hoãn; sự chậm trễ"
+   ]
+  },
+  "14": {
+   "q": "Giờ khởi hành của tàu bị hoãn vì sự cố trên đường ray.",
+   "opts": [
+    "(v-ed) đã khởi hành",
+    "(n) sự khởi hành",
+    "(v, ngôi thứ 3 số ít) khởi hành",
+    "(v) khởi hành"
+   ]
+  },
+  "15": {
+   "q": "Sân bay áp dụng quy định chung rằng mọi hành khách phải có vé hợp lệ mới được vào khu vực chờ.",
+   "opts": [
+    "(adj) hợp lệ, có hiệu lực",
+    "(n) tính hợp lệ",
+    "(v) xác nhận, làm cho có hiệu lực",
+    "(n) sự xác nhận"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Thông tin dành cho hành khách\n* Chúng tôi cố gắng hết sức để khởi hành đúng giờ. Để tránh [16] chậm trễ, vui lòng thu xếp có mặt ít nhất một tiếng trước giờ khởi hành theo lịch. Điều này đặc biệt quan trọng vì mọi hành khách đều phải qua khu vực kiểm tra an ninh.\n* Kéo, đồ cắt móng tay và các vật sắc nhọn khác [17] bị cấm mang lên máy bay. Hãy để những vật này ở nhà hoặc giao nộp cho nhân viên an ninh phụ trách.\n* Mỗi hành khách được mang hai túi xách tay nhỏ. Hãy ký gửi phần hành lý vượt mức với nhân viên. Bạn có thể nhận lại khi kết thúc chuyến đi.\n* Chúng tôi đề nghị hành khách ở lại khu vực chờ cho đến khi nhân viên [18] thông báo giờ lên máy bay. Vui lòng không tìm cách lên trước giờ.\n* Sự thoải mái của bạn là ưu tiên của chúng tôi. Có phục vụ đồ ăn nhẹ trên chuyến đi. Vui lòng hỏi nhân viên nếu bạn cần gối và chăn.\nCảm ơn bạn đã đồng hành cùng chúng tôi. Chúc bạn một chuyến đi an toàn và vui vẻ.",
+   "qs": {
+    "16": {
+     "opts": [
+      "sự chậm trễ",
+      "niềm vui thích",
+      "các chuyến giao hàng",
+      "ảo tưởng"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(v, nguyên mẫu) cấm",
+      "(v, ngôi thứ 3 số ít) cấm",
+      "(bị động) bị cấm",
+      "(hiện tại tiếp diễn) đang cấm"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v, nguyên mẫu) thông báo",
+      "(v, ngôi thứ 3 số ít) thông báo",
+      "(tương lai) sẽ thông báo",
+      "(nhấn mạnh) có thông báo"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Lịch trình chuyến đi",
+     "text": "Breezeway Travel Agency\n\nLịch trình của: Edward Rochester\n\nNgày 15 tháng 4\nKhởi hành từ New York City — 10:30 sáng\n*Chuyến bay 133 của Solar Airlines\nĐến Seattle, WA — 12:15 chiều\nKhách sạn: Puget Inn, 1764 Capital Street, Seattle, WA\n\nNgày 18 tháng 4\nKhởi hành từ Seattle — 8:05 sáng\n**Tàu số 10\n***Đến Vancouver, Canada — 11:20 sáng\nKhách sạn: Gas Town Hotel, 375 Alaska Avenue, Vancouver, Canada\n\nNgày 20 tháng 4\nKhởi hành từ Vancouver — 11:30 tối\n*Chuyến bay 136 của Solar Airlines\n\nNgày 21 tháng 4\nĐến New York City — 5:10 sáng\n\n* Vui lòng đến sân bay ít nhất một tiếng trước giờ khởi hành theo lịch. Máy bay sẽ bắt đầu đón khách 20 phút trước giờ khởi hành theo lịch. Cấm mang súng, thiết bị nổ hoặc vật sắc nhọn lên bất kỳ chuyến bay nào của Solar Airlines. Không có phục vụ bữa ăn trên các chuyến bay của Solar Airlines. Có bán đồ uống.\n** Vui lòng đến ga tàu 30 phút trước giờ khởi hành theo lịch.\n*** Cần có hộ chiếu còn hiệu lực để nhập cảnh Canada."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Ông Rochester sẽ ở Puget Inn bao nhiêu đêm?",
+     "opts": [
+      "Một.",
+      "Hai.",
+      "Ba.",
+      "Bốn."
+     ]
+    },
+    "20": {
+     "q": "Ông ấy có thể lên chuyến bay về New York City lúc mấy giờ?",
+     "opts": [
+      "10:30.",
+      "11:10.",
+      "11:30.",
+      "5:10."
+     ]
+    },
+    "21": {
+     "q": "Ông ấy có thể mua gì trong chuyến bay?",
+     "opts": [
+      "Một bữa ăn.",
+      "Đồ uống.",
+      "Hộ chiếu.",
+      "Vé tàu."
+     ]
+    },
+    "22": {
+     "q": "Từ “itinerary” gần nghĩa nhất với từ nào?",
+     "opts": [
+      "hoá đơn",
+      "vé",
+      "lời khuyên",
+      "lịch trình"
+     ]
+    },
+    "23": {
+     "q": "Từ “prohibited” gần nghĩa nhất với từ nào?",
+     "opts": [
+      "không được khuyến khích",
+      "không phổ biến",
+      "được cho phép",
+      "không được phép"
+     ]
+    }
+   }
+  }
+ }
+}

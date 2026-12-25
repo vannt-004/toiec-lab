@@ -1,0 +1,118 @@
+{
+ "T36-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Hành khách đang chờ thông báo.",
+     "B": "Các nhân viên đại lý du lịch đang xuất vé.",
+     "C": "Các hành khách đang nhận lại hành lý.",
+     "D": "Phi hành đoàn đang lên máy bay."
+    },
+    "why": "Chọn (A): câu này tả hành khách đang chờ nghe thông báo (announcement). Các câu còn lại nêu người hoặc hành động khác: issue tickets = xuất vé, claim bags = nhận lại hành lý, board the plane = lên máy bay."
+   }
+  }
+ },
+ "T36-02": {
+  "qs": {
+   "2": {
+    "question": "Khi nào tàu khởi hành?",
+    "options": {
+     "A": "Mười lăm phút nữa.",
+     "B": "Từ cổng số mười lăm.",
+     "C": "Ở một khu khác của nhà ga."
+    },
+    "why": "Chọn (A): câu hỏi When cần mốc thời gian; “in fifteen minutes” = mười lăm phút nữa. (B) lặp số fifteen nhưng chỉ nơi chốn; (C) dùng part gần âm với depart và cũng trả lời cho Where."
+   }
+  }
+ },
+ "T36-03": {
+  "qs": {
+   "3": {
+    "question": "Trên chuyến bay có phục vụ bữa ăn không?",
+    "options": {
+     "A": "Có, tôi đã đặt chuyến bay cho anh/chị rồi.",
+     "B": "Không, chỉ có đồ uống và món ăn nhẹ thôi.",
+     "C": "Dịch vụ của họ cũng được."
+    },
+    "why": "Chọn (B): trả lời thẳng là không có bữa ăn, chỉ có đồ uống và đồ ăn nhẹ. (A) dùng reserved gần âm với served và lặp flight; (C) dùng service cùng gốc với served."
+   }
+  }
+ },
+ "T36-04-06": {
+  "turns": [
+   "Anh có muốn dùng thêm một ly nữa không ạ?",
+   "Còn kịp không cô? Theo lịch trình của tôi thì mình sắp hạ cánh rồi.",
+   "Chắc anh không nghe thấy thông báo. Chuyến bay bị trễ, một tiếng nữa mới hạ cánh ạ.",
+   "Một tiếng ư? Nhưng đáng lẽ ba giờ tôi phải có mặt để lên chuyến bay nối chuyến rồi. Tôi không thể nào đến kịp. Giờ tôi phải đổi lại toàn bộ lịch trình thôi."
+  ],
+  "qs": {
+   "4": {
+    "question": "Người đàn ông đang nói chuyện với ai?",
+    "options": {
+     "A": "Phi công.",
+     "B": "Nữ phục vụ bàn.",
+     "C": "Nhân viên đại lý du lịch.",
+     "D": "Tiếp viên hàng không."
+    },
+    "why": "Chọn (D) “A flight attendant”.\nDẫn chứng: “We've been delayed and won't be landing for another hour.” (Chuyến bay bị trễ, một tiếng nữa mới hạ cánh ạ.)\nParaphrase: Người phụ nữ vừa mời đồ uống vừa báo giờ hạ cánh nên là tiếp viên hàng không, không phải phục vụ bàn ở nhà hàng."
+   },
+   "5": {
+    "question": "Người phụ nữ mời người đàn ông thứ gì?",
+    "options": {
+     "A": "Đồ ăn.",
+     "B": "Thứ để đọc.",
+     "C": "Đồ uống.",
+     "D": "Thứ để nghe."
+    },
+    "why": "Chọn (C) “Something to drink”.\nDẫn chứng: “Would you care for another beverage?” (Anh có muốn dùng thêm một ly nữa không ạ?)\nParaphrase: beverage (đồ uống) = something to drink (thứ để uống)."
+   },
+   "6": {
+    "question": "Khi nào họ sẽ đến nơi?",
+    "options": {
+     "A": "Một tiếng nữa.",
+     "B": "Hai tiếng nữa.",
+     "C": "Ba tiếng nữa.",
+     "D": "Bốn tiếng nữa."
+    },
+    "why": "Chọn (A) “In one hour”.\nDẫn chứng: “won't be landing for another hour” (một tiếng nữa mới hạ cánh)\nParaphrase: for another hour = in one hour (một tiếng nữa). Bẫy (C): three o'clock là giờ lên chuyến bay nối chuyến."
+   }
+  }
+ },
+ "T36-07-09": {
+  "turns": [
+   "Chào mừng quý khách đến với chuyến bay một mười lăm. Chúng tôi sẽ bắt đầu cho hành khách lên máy bay sau năm phút nữa. Khi lên máy bay, xin quý khách chuẩn bị sẵn hộ chiếu còn hiệu lực và vé để xuất trình cho tiếp viên. Hành trình hôm nay có một chặng dừng ba mươi phút tại Chicago trước khi bay tiếp đến Los Angeles. Theo lịch, chúng ta sẽ cất cánh sau hai mươi phút nữa, và vì cơ trưởng cho biết chuyến bay dự kiến không bị chậm trễ nên chúng ta sẽ khởi hành đúng giờ. Xin lưu ý rằng khi đã lên máy bay, quý khách không được sử dụng điện thoại di động cho đến khi máy bay cất cánh xong. Chúng tôi sẽ bắt đầu phục vụ đồ uống ngay sau khi cất cánh, và bữa trưa sẽ được phục vụ sau đó. Chúc quý khách một chuyến bay vui vẻ."
+  ],
+  "qs": {
+   "7": {
+    "question": "Hành khách phải xuất trình gì cho tiếp viên?",
+    "options": {
+     "A": "Thẻ xuất cảnh/lên tàu bay.",
+     "B": "Hộ chiếu.",
+     "C": "Lịch trình chuyến đi.",
+     "D": "Thẻ lên máy bay."
+    },
+    "why": "Chọn (B) “A passport”.\nDẫn chứng: “Please have a valid passport and ticket ready to show the flight attendant as you board.” (Khi lên máy bay, xin quý khách chuẩn bị sẵn hộ chiếu còn hiệu lực và vé để xuất trình cho tiếp viên.)\nParaphrase: Bẫy (A), (C): embarkation và itinerary có trong bài nhưng không phải giấy tờ cần xuất trình."
+   },
+   "8": {
+    "question": "Khi nào chuyến bay khởi hành?",
+    "options": {
+     "A": "Lúc 1 giờ 15.",
+     "B": "Hai mươi phút nữa.",
+     "C": "Lúc chín giờ.",
+     "D": "Năm phút nữa."
+    },
+    "why": "Chọn (B) “In twenty minutes”.\nDẫn chứng: “We are scheduled for takeoff in twenty minutes” (Theo lịch, chúng ta sẽ cất cánh sau hai mươi phút nữa)\nParaphrase: takeoff (cất cánh) = leave (khởi hành). Bẫy: one fifteen là số hiệu chuyến bay, five minutes là lúc bắt đầu lên máy bay."
+   },
+   "9": {
+    "question": "Điều gì không được phép trước khi cất cánh?",
+    "options": {
+     "A": "Nói chuyện điện thoại.",
+     "B": "Bán hàng.",
+     "C": "Uống.",
+     "D": "Ăn."
+    },
+    "why": "Chọn (A) “Talking on the phone”.\nDẫn chứng: “use of cell phones is prohibited until after we have taken off” (quý khách không được sử dụng điện thoại di động cho đến khi máy bay cất cánh xong)\nParaphrase: prohibited (bị cấm) = not allowed (không được phép); use of cell phones (dùng điện thoại di động) = talking on the phone (nói chuyện điện thoại). Bẫy (B): cell (di động) đồng âm với sell (bán)."
+   }
+  }
+ }
+}

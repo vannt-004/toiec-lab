@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Bạn có nghĩ nam diễn viên này sẽ đạt đến đỉnh cao như người cha nổi tiếng của anh ấy không?",
+   "opts": [
+    "(v) đạt được",
+    "(V-ing) đạt được",
+    "(adj) có thể đạt được",
+    "(n) sự đạt được; thành tựu"
+   ]
+  },
+  "11": {
+   "q": "Phần tiếp theo là sự tiếp nối câu chuyện đã được mở ra ở một bộ phim trước.",
+   "opts": [
+    "(n) tính liên tục",
+    "(V-ing, adj) tiếp tục",
+    "(n) sự tiếp nối, phần tiếp theo",
+    "(v, ngôi thứ 3 số ít) tiếp tục"
+   ]
+  },
+  "12": {
+   "q": "Mỗi đạo diễn có một phong cách kể chuyện giàu tính miêu tả riêng biệt.",
+   "opts": [
+    "(adj) có tính miêu tả",
+    "(v) miêu tả",
+    "(n) sự miêu tả",
+    "(adv) một cách miêu tả"
+   ]
+  },
+  "13": {
+   "q": "Giải trí là một trong những lĩnh vực tăng trưởng nhanh nhất của nền kinh tế.",
+   "opts": [
+    "(v-ed) đã giải trí; được giải trí",
+    "(n) ngành giải trí, sự giải trí",
+    "(v) giải trí, làm cho vui",
+    "(adv) một cách thú vị"
+   ]
+  },
+  "14": {
+   "q": "Chúng tôi ấn tượng với cách đạo diễn thể hiện cuộc xung đột giữa thiện và ác.",
+   "opts": [
+    "(n, adj) người đại diện; tiêu biểu",
+    "(v-ed) đã thể hiện; được đại diện",
+    "(v, ngôi thứ 3 số ít) thể hiện, đại diện",
+    "(n) sự thể hiện, sự miêu tả"
+   ]
+  },
+  "15": {
+   "q": "Các diễn viên rời khách sạn riêng lẻ để tránh thu hút nhiều sự chú ý.",
+   "opts": [
+    "(adj, v) riêng biệt; tách ra",
+    "(adv) riêng lẻ",
+    "(n) sự chia tách",
+    "(V-ing) tách ra"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Silver Screen Movie House là một lựa chọn giải trí mới ở khu trung tâm. Silver Screen không phải là một rạp chiếu phim thông thường. Nơi này kết hợp rạp chiếu phim với quán cà phê, để khách có thể thư giãn với cà phê và đồ ăn nhẹ trong khi thưởng thức phim. Ngoài thực đơn bánh mì kẹp nhà làm ngon miệng và bánh ngọt hấp dẫn, Silver Screen còn có [16] nhiều thể loại phim hợp với mọi sở thích. Mọi thứ từ hài đến chính kịch và hành động đều có trong lịch chiếu. Giá cả phải chăng, và khách quen có thể tận dụng ưu đãi vé. Có bán tập năm vé với giá của bốn vé, hoặc có thể mua từng vé [17] riêng lẻ cho mỗi suất chiếu. Rạp thường đông kín vào suất tối, nhưng nếu thích yên tĩnh, bạn có thể ở lại muộn hơn. Đám đông [18] giải tán khi bộ phim cuối cùng kết thúc, nhưng quán cà phê vẫn mở đến 1 giờ sáng, nên những người thích thức khuya có thể thưởng thức một tách cà phê yên tĩnh đến tận lúc rạng sáng. Chúng tôi dự đoán Silver Screen sẽ sớm trở thành một trong những địa điểm giải trí được yêu thích nhất thành phố.",
+   "qs": {
+    "16": {
+     "opts": [
+      "sườn núi, gờ",
+      "cơn thịnh nộ",
+      "phấn má hồng",
+      "loạt, phạm vi đa dạng"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(adj, v) riêng biệt; tách ra",
+      "(n) dụng cụ tách, vật ngăn cách",
+      "(adv) riêng lẻ",
+      "(n) sự chia tách"
+     ]
+    },
+    "18": {
+     "opts": [
+      "ở lại",
+      "ổn định, lắng xuống",
+      "tụ lại",
+      "giải tán"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài đánh giá phim",
+     "text": "Bộ phim hài lãng mạn mới phát hành, West Wind, ra rạp tuần này tại State Street Cinema. Sự kết hợp giữa một kịch bản tuyệt vời và tài năng diễn xuất xuất sắc đã tạo nên một bộ phim mà bạn sẽ khó lòng quên được. Phim thú vị từ đầu đến cuối, và bạn vẫn sẽ còn cười khi rời rạp. Nếu gần đây bạn chán đến phát khóc vì phim ảnh, khoan hãy từ bỏ điện ảnh. Hãy thử xem West Wind. Bạn chắc chắn sẽ thích.\n\nWest Wind tiếp tục chiếu tại State Street Cinema đến hết tuần sau với các suất 5:15, 7:00 và 9:15 mỗi tối."
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Madeline Wrightwood\nTừ: Dan Green\nChủ đề: Đi xem phim nhé\n\nChào Maddy,\n\nBạn đã xem bài đánh giá phim West Wind trên báo hôm nay chưa? Mình nghĩ phim này đáng xem. Mình thường không thích phim tình cảm, nhưng bạn biết mình mê phim hài thế nào rồi đấy, và phần giới thiệu về phim này nghe rất hay. Rạp bên cạnh cũng đang chiếu một phim hành động, nhưng mình biết bạn không thích loại phim đó, và thật ra mình cũng vậy.\n\nMình không thể tan làm trước 5:15, nên chúng ta nên xem suất thứ hai. Mình muốn mời bạn đi ăn tối sau đó. Mình có thể đặt chỗ ở nhà hàng bạn thích lúc 9:00. Chắc chúng ta sẽ dễ dàng đến đó kịp giờ. Vì mỗi người đều đi thẳng từ chỗ làm, chúng ta sẽ phải đến rạp riêng. Nếu bạn đến trước, bạn mua vé giúp mình được không? Cảm ơn nhé. Hẹn gặp bạn tối nay.\n\nDan"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Người đánh giá có ý kiến gì về bộ phim?",
+     "opts": [
+      "Phim buồn.",
+      "Phim chán.",
+      "Phim hài hước.",
+      "Phim dễ quên."
+     ]
+    },
+    "20": {
+     "q": "Dan thích loại phim nào?",
+     "opts": [
+      "Hành động.",
+      "Hài.",
+      "Tình cảm.",
+      "Chính kịch."
+     ]
+    },
+    "21": {
+     "q": "Dan muốn đi xem phim lúc mấy giờ?",
+     "opts": [
+      "5:15.",
+      "7:00.",
+      "9:00.",
+      "9:15."
+     ]
+    },
+    "22": {
+     "q": "Từ “entertaining” trong bài đánh giá phim gần nghĩa nhất với từ nào?",
+     "opts": [
+      "thú vị, dễ thưởng thức",
+      "có tính giáo dục",
+      "dài dòng",
+      "miêu tả"
+     ]
+    },
+    "23": {
+     "q": "Từ “separately” trong e-mail gần nghĩa nhất với từ nào?",
+     "opts": [
+      "được kết nối",
+      "cùng nhau",
+      "chậm rãi",
+      "một mình"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -34,7 +34,8 @@ export function splitSentences(text) {
 // Mỗi đơn vị: { text, kind: "cue" | "line", speaker? }. "cue" là phần đọc của đề (số câu, chữ cái, câu hỏi)
 // chỉ dùng để căn thời gian; "line" là câu dùng để chép chính tả.
 const KIND_P34 = { 3: "conversation", 4: "talk" };
-export function buildUnits(item) {
+// asked = false: audio chỉ có hội thoại, không đọc lại câu hỏi (bộ 600 từ vựng)
+export function buildUnits(item, asked = true) {
   const u = [];
   const cue = (text) => u.push({ text, kind: "cue" });
   const line = (text, extra = {}) => u.push({ text, kind: "line", ...extra });
@@ -54,9 +55,9 @@ export function buildUnits(item) {
     }
   } else {
     const [a, b] = item.group.split("-");
-    cue(`Questions ${a} through ${b} refer to the following ${KIND_P34[item.part]}.`);
+    cue(`Questions ${+a} through ${+b} refer to the following ${KIND_P34[item.part]}.`);
     for (const t of item.turns) for (const s of splitSentences(t.t)) line(s, { speaker: t.s });
-    for (const q of item.questions) cue(`Number ${q.q}. ${q.question}`);
+    if (asked) for (const q of item.questions) cue(`Number ${q.q}. ${q.question}`);
   }
   return u;
 }

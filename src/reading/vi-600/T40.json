@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Việc sửa đường liên tục khiến việc lái xe qua thành phố trở nên rối rắm.",
+   "opts": [
+    "(v) làm bối rối",
+    "(v, ngôi thứ 3 số ít) làm bối rối",
+    "(n) sự bối rối, sự lộn xộn",
+    "(adj) gây bối rối, khó hiểu"
+   ]
+  },
+  "11": {
+   "q": "Tôi không nghĩ việc giá thuê xe ưu đãi đặc biệt hết hạn ngay trước kỳ nghỉ lễ cuối tuần là một sự trùng hợp.",
+   "opts": [
+    "(adj) trùng hợp, ngẫu nhiên",
+    "(adv) một cách trùng hợp",
+    "(n) sự trùng hợp",
+    "(v) trùng với"
+   ]
+  },
+  "12": {
+   "q": "Thật thất vọng khi biết công ty cho thuê xe chỉ còn xe cỡ nhỏ.",
+   "opts": [
+    "(adj) gây thất vọng",
+    "(adj) cảm thấy thất vọng",
+    "(n) sự thất vọng",
+    "(v, ngôi thứ 3 số ít) làm thất vọng"
+   ]
+  },
+  "13": {
+   "q": "Dự định của chúng tôi là thuê một chiếc xe thoải mái và dành vài tuần lái xe qua vùng núi.",
+   "opts": [
+    "(n, adj) ý định (văn phong pháp lý); chăm chú",
+    "(adv) một cách chăm chú",
+    "(n) ý định, dự định",
+    "(v) dự định"
+   ]
+  },
+  "14": {
+   "q": "Tito hồi hộp lái chiếc xe thuê qua bãi đỗ xe đông đúc, theo các biển chỉ dẫn đến nơi trả xe.",
+   "opts": [
+    "(n) dây thần kinh; sự gan dạ",
+    "(n) sự hồi hộp, lo lắng",
+    "(adj) hồi hộp, lo lắng",
+    "(adv) một cách hồi hộp, lo lắng"
+   ]
+  },
+  "15": {
+   "q": "Công ty cho thuê xe mới đã lôi kéo tôi dùng thử dịch vụ của họ bằng cách tặng phiếu giảm giá cho lần thuê tiếp theo.",
+   "opts": [
+    "(v-ed) đã lôi cuốn, đã khiến muốn",
+    "(adj, V-ing) hấp dẫn, lôi cuốn",
+    "(n) sự cám dỗ",
+    "(n) người đàn bà quyến rũ"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Bạn đang tìm một chiếc xe thuê đáng tin cậy? Không cần tìm đâu xa.\nRiverton Rent-a-Car có những chiếc xe cho thuê đáng tin cậy và tiết kiệm nhất thị trấn.\nBạn chắc chắn sẽ tìm được chiếc xe mình muốn tại Riverton Rent-a-Car. Chúng tôi có nhiều hạng xe, từ bình dân đến hạng sang. Giá của chúng tôi bắt đầu từ $19.99 mỗi ngày cho xe cỡ nhỏ, với nhiều [16] lựa chọn sẵn có, bao gồm sedan hai cửa, sedan bốn cửa và xe hatchback.\nBạn đã luôn muốn trải nghiệm [17] cảm giác phấn khích khi lái một chiếc xe thể thao hạng sang? Hãy sống với giấc mơ của mình bằng cách thuê một chiếc xe thể thao từ Riverton Rent-a-Car. Có giá thuê theo ngày và theo tuần. Hãy liên hệ với chúng tôi để biết thêm.\nHãy thuê xe từ Riverton Rent-a-Car. Bạn sẽ không [18] thất vọng.",
+   "qs": {
+    "16": {
+     "opts": [
+      "quang học",
+      "lựa chọn",
+      "người lạc quan",
+      "chuyên viên kính mắt"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(n) cảm giác hồi hộp, phấn khích",
+      "(n) truyện, phim giật gân",
+      "(adj) cảm thấy rất phấn khích",
+      "(adj) gây hồi hộp, phấn khích"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v, nguyên mẫu) làm thất vọng",
+      "(v-ed) đã làm thất vọng",
+      "(be + v3) bị thất vọng",
+      "(are + v3) bị thất vọng"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài viết",
+     "text": "Chuyến đi sắp tới của bạn có cần thuê xe không? Chỉ cần lên kế hoạch cẩn thận một chút, bạn có thể tránh được một số chuyện đau đầu thường gặp. Nếu kế hoạch đi lại của bạn trùng với một ngày lễ, bạn cần chuẩn bị từ rất sớm. Các công ty cho thuê xe rất bận vào những dịp như vậy, và bạn sẽ không được bảo đảm có xe trừ khi đặt trước từ sớm. Hãy liên hệ với công ty cho thuê xe và nêu rõ loại xe bạn muốn cùng những ngày bạn cần xe. Bạn nên gọi lại cho công ty ngay trước khi bắt đầu chuyến đi để xác nhận việc đặt xe. Đây là cách tốt nhất để tránh thất vọng.\n\nMột vấn đề thường gặp khác mà người thuê xe phải đối mặt là các khoản phụ phí. Một số công ty tính thêm phí cho các tuỳ chọn mà không cho người thuê biết. Đôi khi người thuê không hay biết điều này cho đến khi nhận được sao kê thẻ tín dụng. Hãy đọc kỹ hợp đồng trước khi ký để chắc chắn rằng bạn chỉ trả tiền cho những gì mình yêu cầu. Và đừng để bị lôi kéo trả tiền cho những thứ bạn không cần. Lái một chiếc xe lớn, sang trọng có thể rất thú vị, nhưng nếu bạn đi một mình và ngân sách hạn hẹp thì có lẽ không đáng bỏ tiền cho một chiếc xe như vậy."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Bài viết này dành cho ai?",
+     "opts": [
+      "Nhân viên cho thuê xe.",
+      "Nhân viên đại lý du lịch.",
+      "Người thuê xe.",
+      "Chủ xe."
+     ]
+    },
+    "20": {
+     "q": "Người đi du lịch dịp lễ gặp vấn đề gì?",
+     "opts": [
+      "Các cơ sở kinh doanh đóng cửa.",
+      "Các công ty cho thuê xe rất bận.",
+      "Giá thuê tăng.",
+      "Mọi người bị đau đầu."
+     ]
+    },
+    "21": {
+     "q": "Người thuê xe có thể tránh trả phụ phí bằng cách nào?",
+     "opts": [
+      "Đọc hợp đồng.",
+      "Xác nhận việc đặt xe.",
+      "Thanh toán bằng thẻ tín dụng.",
+      "Lập ngân sách."
+     ]
+    },
+    "22": {
+     "q": "Từ “disappointment” gần nghĩa nhất với từ nào?",
+     "opts": [
+      "chi phí",
+      "sự bất đồng",
+      "sự huỷ bỏ",
+      "sự không vui"
+     ]
+    },
+    "23": {
+     "q": "Từ “options” gần nghĩa nhất với từ nào?",
+     "opts": [
+      "tính năng",
+      "lựa chọn",
+      "đồ mua",
+      "khách hàng"
+     ]
+    }
+   }
+  }
+ }
+}

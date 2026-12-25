@@ -1,0 +1,118 @@
+{
+ "T44-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Người thư ký đang ghi lịch làm việc.",
+     "B": "Người hoạ sĩ đang thể hiện bản thân qua nét vẽ.",
+     "C": "Người thợ mộc đang làm việc thong thả.",
+     "D": "Nhà phê bình đang ngắm bộ sưu tập của mình."
+    },
+    "why": "Câu (B) tả đúng người hoạ sĩ đang vẽ: express oneself = thể hiện bản thân, drawing = việc vẽ. Các câu khác gán sai nghề nghiệp và hành động (secretary – thư ký, carpenter – thợ mộc, critic – nhà phê bình)."
+   }
+  }
+ },
+ "T44-02": {
+  "qs": {
+   "2": {
+    "question": "Anh ngưỡng mộ nghệ sĩ nào nhất?",
+    "options": {
+     "A": "Vẽ là việc khó làm nhất.",
+     "B": "Chúng tôi đã thuê một nhiếp ảnh gia.",
+     "C": "Tôi thích Picasso nhất."
+    },
+    "why": "Câu hỏi “Which artist” cần tên một nghệ sĩ, chỉ (C) nêu tên Picasso. (A) nhắc đến hội hoạ (painting) nhưng nói về độ khó; (B) nhắc nhiếp ảnh gia nhưng không cho biết ngưỡng mộ ai."
+   }
+  }
+ },
+ "T44-03": {
+  "qs": {
+   "3": {
+    "question": "Anh đã xem bộ sưu tập điêu khắc của bảo tàng chưa?",
+    "options": {
+     "A": "Rồi, áo khoác của các anh ở đằng kia.",
+     "B": "Được, tôi có thể chỉ đường cho anh đến bảo tàng.",
+     "C": "Rồi, họ có vài tác phẩm điêu khắc tuyệt vời."
+    },
+    "why": "(C) xác nhận đã xem và nhận xét về các tác phẩm điêu khắc nên khớp với câu hỏi. Cả ba câu đều mở đầu bằng “Yes”, nhưng (A) nói về áo khoác, còn (B) chỉ lặp từ “museum” để nói chuyện chỉ đường."
+   }
+  }
+ },
+ "T44-04-06": {
+  "turns": [
+   "Các nhà sử học nghệ thuật nói rằng bức tranh này là một đóng góp quan trọng cho nền hội hoạ. Cô có thích nó không?",
+   "Phải thú thật là lịch sử nghệ thuật chưa bao giờ là môn mạnh của tôi, nên không biết ý kiến của tôi có giá trị gì không. Tôi chỉ có thể nói là bức tranh này cuốn hút tôi, nhưng tôi chẳng bao giờ chắc mình hiểu được nghệ thuật trừu tượng muốn thể hiện điều gì.",
+   "Tôi cũng thế, nhưng tôi vẫn thấy đây là một bức tranh đẹp. Tôi rất thích cách dùng màu.",
+   "Vâng, đúng vậy. May là bộ sưu tập của bảo tàng trải rộng nhiều phong cách. Họ đã mua được một số tác phẩm rất thú vị. Đúng là đáng đồng tiền vé vào cửa."
+  ],
+  "qs": {
+   "4": {
+    "question": "Hai người đang nói về cái gì?",
+    "options": {
+     "A": "Một bức vẽ phác.",
+     "B": "Một tác phẩm điêu khắc.",
+     "C": "Một bức tranh.",
+     "D": "Một bức ảnh."
+    },
+    "why": "Chọn (C) “A painting”.\nDẫn chứng: “Art historians say that this painting is a significant contribution to the field.” (Các nhà sử học nghệ thuật nói rằng bức tranh này là một đóng góp quan trọng cho nền hội hoạ).\nParaphrase: “I'm drawn to the painting” có nghĩa “bị bức tranh cuốn hút”; “drawn” ở đây không liên quan đến “A drawing” (bức vẽ phác)."
+   },
+   "5": {
+    "question": "Người đàn ông thích điều gì ở nó?",
+    "options": {
+     "A": "Kích thước.",
+     "B": "Màu sắc.",
+     "C": "Phong cách.",
+     "D": "Chủ đề."
+    },
+    "why": "Chọn (B) “The color”.\nDẫn chứng: “I admire the use of color.” (Tôi rất thích cách dùng màu).\nParaphrase: the use of color (cách dùng màu) = The color (màu sắc)."
+   },
+   "6": {
+    "question": "Người phụ nữ nói gì về bảo tàng?",
+    "options": {
+     "A": "Vé vào cửa quá đắt.",
+     "B": "Họ nên mua thêm tác phẩm.",
+     "C": "Bảo tàng không thú vị lắm.",
+     "D": "Bộ sưu tập rất đa dạng."
+    },
+    "why": "Chọn (D) “The collection is varied”.\nDẫn chứng: “the museum's collection covers a wide spectrum of styles” (bộ sưu tập của bảo tàng trải rộng nhiều phong cách).\nParaphrase: covers a wide spectrum of styles (trải rộng nhiều phong cách) = varied (đa dạng). Cô ấy nói vé “worth the price” (đáng tiền) nên (A) sai."
+   }
+  }
+ },
+ "T44-07-09": {
+  "turns": [
+   "Cảm ơn quý khách đã gọi đến Bảo tàng Mỹ thuật Quốc gia. Bộ sưu tập tranh mới mua của chúng tôi được trưng bày trong tháng này tại phòng trưng bày chính. Cũng trong tháng này, chúng tôi khai mạc triển lãm đặc biệt các bản in với tên gọi “Thời trang trang phục đầu thế kỷ hai mươi”. Tháng tới, loạt bài giảng mùa đông của chúng tôi sẽ bắt đầu. Loạt bài giảng năm nay có sự tham gia của các chuyên gia về điêu khắc châu Phi, hội hoạ thế kỷ mười chín và một số nhà phê bình nghệ thuật nổi tiếng. Để nghe lịch các buổi giảng, hãy bấm phím một. Để nghe lịch các buổi tham quan có hướng dẫn, hãy bấm phím hai. Để nói chuyện với tổng đài viên, xin quý khách giữ máy."
+  ],
+  "qs": {
+   "7": {
+    "question": "Loạt bài giảng tại bảo tàng bắt đầu khi nào?",
+    "options": {
+     "A": "Tháng tới.",
+     "B": "Tuần tới.",
+     "C": "Tháng này.",
+     "D": "Tuần này."
+    },
+    "why": "Chọn (A) “Next month”.\nDẫn chứng: “Next month begins our winter lecture series.” (Tháng tới, loạt bài giảng mùa đông của chúng tôi sẽ bắt đầu).\nParaphrase: “This month” là thời gian của bộ sưu tập tranh và triển lãm bản in, không phải của loạt bài giảng, nên (C) là bẫy."
+   },
+   "8": {
+    "question": "Làm thế nào để biết lịch các buổi tham quan có hướng dẫn?",
+    "options": {
+     "A": "Đến phòng trưng bày chính.",
+     "B": "Bấm phím hai.",
+     "C": "Lên mạng.",
+     "D": "Nói chuyện với tổng đài viên."
+    },
+    "why": "Chọn (B) “Press two”.\nDẫn chứng: “To hear the schedule of guided tours, press two.” (Để nghe lịch các buổi tham quan có hướng dẫn, hãy bấm phím hai)."
+   },
+   "9": {
+    "question": "Chủ đề của triển lãm bản in là gì?",
+    "options": {
+     "A": "Thời trang.",
+     "B": "Điêu khắc.",
+     "C": "Nghệ thuật châu Phi.",
+     "D": "Nghệ thuật thế kỷ mười chín."
+    },
+    "why": "Chọn (A) “Fashion”.\nDẫn chứng: “a special exhibit of prints entitled \"Clothing Fashions of the Early Twentieth Century.\"” (triển lãm đặc biệt các bản in với tên gọi “Thời trang trang phục đầu thế kỷ hai mươi”).\nParaphrase: Clothing Fashions (thời trang trang phục) = Fashion (thời trang). (B), (C), (D) là chủ đề của các buổi giảng."
+   }
+  }
+ }
+}

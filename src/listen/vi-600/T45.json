@@ -1,0 +1,118 @@
+{
+ "T45-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Độc giả tạp chí đang đặt mua dài hạn một tờ tạp chí chuyên ngành.",
+     "B": "Nhà báo đang chọn một đề tài.",
+     "C": "Phóng viên truyền hình đang tác nghiệp.",
+     "D": "Người viết chuyên mục trực tuyến đang thêm một đường dẫn lên mạng."
+    },
+    "why": "Câu (C) tả đúng phóng viên truyền hình đang đưa tin: cover an assignment = thực hiện một nhiệm vụ đưa tin. Các câu khác cũng dùng từ về báo chí (subscribe – đặt mua dài hạn, journalist – nhà báo, link – đường dẫn) nhưng sai hành động."
+   }
+  }
+ },
+ "T45-02": {
+  "qs": {
+   "2": {
+    "question": "Sao anh lại đặt mua dài hạn tờ báo đó?",
+    "options": {
+     "A": "Tôi đã quyết định mua tờ báo đó.",
+     "B": "Vâng, tôi viết cho tờ báo đó.",
+     "C": "Vì đó là tờ báo hay nhất hiện nay."
+    },
+    "why": "“Why” hỏi lý do và (C) trả lời bằng “Because…”. (A) lặp từ “newspaper” nhưng không nêu lý do; (B) mở đầu bằng “Yes” nên không thể đáp câu hỏi “Why”."
+   }
+  }
+ },
+ "T45-03": {
+  "qs": {
+   "3": {
+    "question": "Anh đã giao bài đó cho ai?",
+    "options": {
+     "A": "Tôi đã giao việc đó cho ông Lee.",
+     "B": "Tôi đã ký các giấy tờ rồi.",
+     "C": "Tôi không nhìn thấy các biển báo."
+    },
+    "why": "“Who” hỏi người được giao bài và (A) nêu tên ông Lee; assign (giao việc) được nhắc lại bằng danh từ assignment. (B) “signed” và (C) “signs” là bẫy gần âm với “assign”."
+   }
+  }
+ },
+ "T45-04-06": {
+  "turns": [
+   "Cô có muốn làm việc cho truyền hình thay vì báo in không?",
+   "Không bao giờ! Báo in có thể đưa tin về một sự việc kỹ lưỡng hơn nhiều so với các chương trình thời sự truyền hình.",
+   "Đúng là một câu trả lời dứt khoát. Nhưng tôi nghĩ mười ba năm làm phóng viên điều tra cho báo in cho cô đủ thẩm quyền để trả lời câu hỏi này.",
+   "Vâng. Rõ ràng là báo in có thể đưa tin chuyên sâu theo những cách mà truyền hình không làm được. Là sinh viên báo chí, điều quan trọng là anh phải hiểu điều đó."
+  ],
+  "qs": {
+   "4": {
+    "question": "Theo người phụ nữ, vì sao báo in tốt hơn các chương trình thời sự truyền hình?",
+    "options": {
+     "A": "Biên tập viên báo in quyết đoán.",
+     "B": "Báo in đưa tin kỹ lưỡng hơn.",
+     "C": "Các bài báo in thú vị hơn.",
+     "D": "Báo in đưa những tin hay hơn."
+    },
+    "why": "Chọn (B) “Newspaper coverage is more thorough”.\nDẫn chứng: “Newspapers can cover a story much more thoroughly than television news shows can.” (Báo in có thể đưa tin về một sự việc kỹ lưỡng hơn nhiều so với các chương trình thời sự truyền hình).\nParaphrase: cover a story much more thoroughly (đưa tin kỹ lưỡng hơn nhiều) = coverage is more thorough (việc đưa tin kỹ lưỡng hơn). “Decisive” trong bài là để tả câu trả lời của cô ấy, không phải biên tập viên."
+   },
+   "5": {
+    "question": "Người phụ nữ đã làm phóng viên báo in bao lâu?",
+    "options": {
+     "A": "Bốn năm.",
+     "B": "Mười ba năm.",
+     "C": "Mười bốn năm.",
+     "D": "Ba mươi năm."
+    },
+    "why": "Chọn (B) “Thirteen years”.\nDẫn chứng: “your thirteen years as an investigative reporter for a newspaper” (mười ba năm cô làm phóng viên điều tra cho báo in).\nParaphrase: Chú ý phân biệt thirteen (13, nhấn âm cuối) với thirty (30, nhấn âm đầu)."
+   },
+   "6": {
+    "question": "Người đàn ông làm nghề gì?",
+    "options": {
+     "A": "Phóng viên điều tra.",
+     "B": "Người dẫn bản tin truyền hình.",
+     "C": "Giảng viên báo chí.",
+     "D": "Sinh viên báo chí."
+    },
+    "why": "Chọn (D) “Journalism student”.\nDẫn chứng: “It's important for you, as a journalism student, to understand that.” (Là sinh viên báo chí, điều quan trọng là anh phải hiểu điều đó).\nParaphrase: as a journalism student = Journalism student (sinh viên báo chí). “Investigative reporter” là nghề của người phụ nữ nên (A) là bẫy."
+   }
+  }
+ },
+ "T45-07-09": {
+  "turns": [
+   "Tiếp theo trong bản tin sáu giờ, chúng tôi sẽ đưa tin chuyên sâu về cuộc điều tra vụ gian lận được cho là do chủ tịch Công ty Công nghiệp Quốc gia thực hiện trong mười hai tháng qua. Chúng tôi sẽ có phần bình luận về việc liệu những hành vi bị cáo buộc của vị chủ tịch có cấu thành tội phạm cần đưa ra truy tố trước toà hay không, sau đó sẽ xem xét tác động mà vụ bê bối này có thể gây ra cho nền kinh tế quốc gia. Hãy nhớ, bạn nghe tin này đầu tiên trên Bản tin Sáu giờ của Kênh Năm, cầu nối của bạn với những gì đang diễn ra trên thế giới. Bản tin tối nay sẽ do James Smith trình bày, thay cho Mary Milo đang đi công tác đặc biệt."
+  ],
+  "qs": {
+   "7": {
+    "question": "Chủ đề của bản tin là gì?",
+    "options": {
+     "A": "Bài phát biểu của tổng thống.",
+     "B": "Tình hình nền kinh tế quốc gia.",
+     "C": "Vụ gian lận của chủ tịch một công ty.",
+     "D": "Một báo cáo về ngành công nghiệp."
+    },
+    "why": "Chọn (C) “Fraud committed by a company president”.\nDẫn chứng: “the investigation into the fraud allegedly committed by the president of the National Industrial Company” (cuộc điều tra vụ gian lận được cho là do chủ tịch Công ty Công nghiệp Quốc gia thực hiện).\nParaphrase: the president of the National Industrial Company = a company president (chủ tịch một công ty). “President” ở đây không phải tổng thống nên (A) là bẫy."
+   },
+   "8": {
+    "question": "Có thể nghe bản tin này lúc mấy giờ?",
+    "options": {
+     "A": "5:00.",
+     "B": "12:00.",
+     "C": "6:00.",
+     "D": "10:00."
+    },
+    "why": "Chọn (C) “6:00”.\nDẫn chứng: “Coming up next on the six o'clock news” (Tiếp theo trong bản tin sáu giờ).\nParaphrase: six o'clock (sáu giờ) = 6:00. “Channel Five” là số kênh và “twelve months” là khoảng thời gian, không phải giờ phát sóng."
+   },
+   "9": {
+    "question": "Vì sao tối nay Mary Milo không dẫn bản tin?",
+    "options": {
+     "A": "Cô ấy bị ốm.",
+     "B": "Cô ấy có việc làm mới.",
+     "C": "Cô ấy đang đi nghỉ.",
+     "D": "Cô ấy có nhiệm vụ khác."
+    },
+    "why": "Chọn (D) “She has another assignment”.\nDẫn chứng: “substituting for Mary Milo who is away on a special assignment” (thay cho Mary Milo đang đi công tác đặc biệt).\nParaphrase: away on a special assignment (đi công tác đặc biệt) = has another assignment (có nhiệm vụ khác). (C) dùng lại “away” nhưng cô ấy không đi nghỉ."
+   }
+  }
+ }
+}

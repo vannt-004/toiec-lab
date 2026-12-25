@@ -1,0 +1,118 @@
+{
+ "T47-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Những người hàng xóm đang cập nhật tin tức cho nhau.",
+     "B": "Kỹ thuật viên nha khoa đang làm trắng lại răng cho anh ấy.",
+     "C": "Thợ sửa ống nước kiểm tra đường ống thoát nước thường xuyên.",
+     "D": "Chuyên gia dinh dưỡng đang khuyến khích thói quen ăn uống tốt."
+    },
+    "why": "Câu (B) tả đúng cảnh chăm sóc răng: dental technician = kỹ thuật viên nha khoa, restore the whiteness = làm trắng trở lại. Các câu khác nói về hàng xóm, thợ ống nước và chuyên gia dinh dưỡng, không phải cảnh ở phòng nha."
+   }
+  }
+ },
+ "T47-02": {
+  "qs": {
+   "2": {
+    "question": "Bác sĩ có thể phục hồi chiếc răng gãy của tôi không?",
+    "options": {
+     "A": "Được, tôi sẽ nhổ bỏ nó.",
+     "B": "Có, cửa hàng mở cửa tối nay.",
+     "C": "Được, tôi có thể chữa nó."
+    },
+    "why": "“Restore” (phục hồi) đồng nghĩa với “fix” (sửa, chữa) nên (C) đúng. (A) “remove” (nhổ bỏ) trái với việc phục hồi; (B) “store” là bẫy gần âm với “restore”."
+   }
+  }
+ },
+ "T47-03": {
+  "qs": {
+   "3": {
+    "question": "Cô có thể chỉnh lại vị trí của ghế không?",
+    "options": {
+     "A": "Tôi có thể chỉnh lại nếu anh thấy không thoải mái.",
+     "B": "Cái ghế này là của tôi.",
+     "C": "Tôi thấy không khí vẫn ổn."
+    },
+    "why": "(A) nhận lời điều chỉnh ghế: change it = adjust the position (chỉnh vị trí). (B) lặp từ “chair” nhưng nói về chủ sở hữu; (C) dùng “air” gần âm với “chair”."
+   }
+  }
+ },
+ "T47-04-06": {
+  "turns": [
+   "Xem nhanh hồ sơ nha khoa của anh thì thấy có điều đáng lo. Anh cần đi khám răng đều đặn hơn nếu muốn có hàm răng khoẻ mạnh.",
+   "Tôi không quan tâm chuyện sâu răng. Tôi chỉ muốn bác sĩ làm răng tôi sáng bóng trở lại.",
+   "Vậy thì tôi khuyên anh nên bỏ thói quen hút thuốc và uống cà phê. Cả hai đều làm răng xỉn màu. Chúng ta cũng có thể đặt lịch làm sạch đặc biệt để làm trắng răng cho anh.",
+   "Ý hay đấy. Tôi muốn làm càng sớm càng tốt. Tuần sau làm được không?"
+  ],
+  "qs": {
+   "4": {
+    "question": "Nha sĩ khuyên bệnh nhân làm gì?",
+    "options": {
+     "A": "Đến phòng khám của cô ấy đều đặn hơn.",
+     "B": "Mua sắm ở một cửa hàng nhất định.",
+     "C": "Xem lại hồ sơ của mình.",
+     "D": "Nói về những lo lắng của mình."
+    },
+    "why": "Chọn (A) “Visit her office more regularly”.\nDẫn chứng: “You need to make more regular dental appointments if you want to have a healthy mouth.” (Anh cần đi khám răng đều đặn hơn nếu muốn có hàm răng khoẻ mạnh).\nParaphrase: make more regular dental appointments (đặt lịch khám răng đều đặn hơn) = Visit her office more regularly (đến phòng khám đều đặn hơn)."
+   },
+   "5": {
+    "question": "Bệnh nhân muốn gì?",
+    "options": {
+     "A": "Răng sáng bóng hơn.",
+     "B": "Một tách cà phê.",
+     "C": "Một bản sao hồ sơ của mình.",
+     "D": "Trám các răng sâu."
+    },
+    "why": "Chọn (A) “Shinier teeth”.\nDẫn chứng: “I just want you to restore the shine to my teeth.” (Tôi chỉ muốn bác sĩ làm răng tôi sáng bóng trở lại).\nParaphrase: restore the shine to my teeth (làm răng sáng bóng trở lại) = Shinier teeth (răng sáng bóng hơn). Anh ấy nói không quan tâm đến sâu răng nên (D) sai."
+   },
+   "6": {
+    "question": "Bệnh nhân muốn hẹn khi nào?",
+    "options": {
+     "A": "Chiều nay.",
+     "B": "Tối nay.",
+     "C": "Tuần sau.",
+     "D": "Tháng sau."
+    },
+    "why": "Chọn (C) “Next week”.\nDẫn chứng: “Can we do it next week?” (Tuần sau làm được không?)."
+   }
+  }
+ },
+ "T47-07-09": {
+  "turns": [
+   "Bạn có muốn nụ cười của mình làm bừng sáng cả căn phòng? Điều đó hoàn toàn có thể. Hầu hết mọi người không biết rằng làm trắng lại răng dễ dàng và ít tốn kém đến thế nào. Sản phẩm của chúng tôi có thể dùng tại nhà mà không cần đến nha sĩ. Chỉ cần bôi sản phẩm lên răng mỗi tối sau khi đánh răng như thường lệ. Đơn giản vậy thôi. Hãy duy trì thói quen vệ sinh răng miệng thường ngày, và chỉ sau vài ngày, răng bạn sẽ bắt đầu trắng hơn. Khác với các sản phẩm tương tự, sản phẩm của chúng tôi được bảo đảm không gây kích ứng nướu nhạy cảm. Còn chờ gì nữa? Hãy vào trang web www.whiterteeth.com và đặt mua ngay hôm nay. Bạn sẽ hiểu vì sao công ty chúng tôi có doanh số cao nhất trong tất cả các công ty sản phẩm nha khoa trên cả nước."
+  ],
+  "qs": {
+   "7": {
+    "question": "Sản phẩm nào được quảng cáo?",
+    "options": {
+     "A": "Răng giả.",
+     "B": "Sản phẩm làm trắng răng.",
+     "C": "Kẹo cao su.",
+     "D": "Bàn chải đánh răng."
+    },
+    "why": "Chọn (B) “A tooth whitener”.\nDẫn chứng: “Most people aren't aware of how easy and inexpensive it is to restore the whiteness to your teeth.” (Hầu hết mọi người không biết rằng làm trắng lại răng dễ dàng và ít tốn kém đến thế nào).\nParaphrase: restore the whiteness to your teeth (làm trắng lại răng) = A tooth whitener (sản phẩm làm trắng răng). “Gums” trong bài là nướu, không phải kẹo cao su (chewing gum)."
+   },
+   "8": {
+    "question": "Khách hàng được yêu cầu làm gì?",
+    "options": {
+     "A": "Chỉ dùng sản phẩm trong hai ngày.",
+     "B": "Thay đổi thói quen vệ sinh răng miệng.",
+     "C": "Dùng sản phẩm mỗi tối.",
+     "D": "Đến gặp nha sĩ."
+    },
+    "why": "Chọn (C) “Use the product every night”.\nDẫn chứng: “Just apply the product to your teeth every night after your regular tooth brushing.” (Chỉ cần bôi sản phẩm lên răng mỗi tối sau khi đánh răng như thường lệ).\nParaphrase: apply the product … every night (bôi sản phẩm mỗi tối) = Use the product every night (dùng sản phẩm mỗi tối). Bài bảo “Maintain” (duy trì) thói quen vệ sinh nên (B) ngược ý."
+   },
+   "9": {
+    "question": "Có thể mua sản phẩm ở đâu?",
+    "options": {
+     "A": "Tại cửa hàng.",
+     "B": "Tại phòng khám nha khoa.",
+     "C": "Từ nhân viên bán hàng.",
+     "D": "Trên mạng."
+    },
+    "why": "Chọn (D) “Online”.\nDẫn chứng: “Visit our web site at www.whiterteeth.com and order your supply today.” (Hãy vào trang web www.whiterteeth.com và đặt mua ngay hôm nay).\nParaphrase: Visit our web site … and order (vào trang web và đặt mua) = Online (trên mạng)."
+   }
+  }
+ }
+}

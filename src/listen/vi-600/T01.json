@@ -1,0 +1,118 @@
+{
+ "T01-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Những người ký kết đang dự một bữa tiệc.",
+     "B": "Những người đàn ông đang ký một bản thỏa thuận.",
+     "C": "Đồ dự trữ nằm trong tủ.",
+     "D": "Chuyến bay bị hủy đang ở trên đường băng."
+    },
+    "why": "(B) mô tả đúng hành động chính: “sign an agreement” = ký một bản thỏa thuận. Các câu còn lại dùng từ của chủ đề hợp đồng theo nghĩa khác để gài bẫy: “party” (bữa tiệc / bên ký hợp đồng), “provisions” (đồ dự trữ / điều khoản), “cancelled” (bị hủy)."
+   }
+  }
+ },
+ "T01-02": {
+  "qs": {
+   "2": {
+    "question": "Lúc mua xe thì bạn đã đính hôn rồi, đúng không?",
+    "options": {
+     "A": "Đúng, nó ở trong cái lồng cạnh chiếc xe đẩy.",
+     "B": "Không, hôn phu của tôi không biết lái xe.",
+     "C": "Chúng tôi mua chiếc xe đó hồi tháng Ba."
+    },
+    "why": "Đáp án in trong sách là (A), nhưng nhiều khả năng sách in nhầm: (A) chỉ dùng từ gần âm (“cage” – “engaged”, “cart” – “car”) và không trả lời câu hỏi. (C) hợp lý hơn vì cho biết thời điểm mua xe; (B) gài từ cùng chủ đề “fiancé” (hôn phu) nhưng lý do “không biết lái xe” không ăn nhập với câu hỏi."
+   }
+  }
+ },
+ "T01-03": {
+  "qs": {
+   "3": {
+    "question": "Bạn vẫn chưa giải quyết xong vấn đề đó à?",
+    "options": {
+     "A": "Chúng tôi đang xử lý đây.",
+     "B": "Chúng tôi có cả hai lá thư.",
+     "C": "Tôi xin cam đoan với bạn."
+    },
+    "why": "(A) cho biết vấn đề chưa xong nhưng đang được xử lý (“work on something” = đang giải quyết việc gì). (B) nói về thư từ, không liên quan; (C) là một lời cam đoan, không cho biết vấn đề đã xong hay chưa."
+   }
+  }
+ },
+ "T01-04-06": {
+  "turns": [
+   "Cô nghĩ liệu chúng ta có bao giờ giải quyết xong những rắc rối với công ty máy tính không? Họ cứ tính tiền chúng ta cho những dịch vụ phát sinh mà họ có cung cấp đâu.",
+   "Họ đã cam đoan với tôi mấy lần là sẽ sửa lại hóa đơn cho đúng, nhưng đến giờ vẫn chưa làm.",
+   "Tháng trước họ tính tiền dịch vụ sửa chữa mà chúng ta chưa hề đặt. Có lẽ chúng ta nên hủy dịch vụ của họ ngay và tìm nhà cung cấp khác.",
+   "Không, chúng ta ký thỏa thuận dùng dịch vụ của họ chỉ trong một năm thôi. Hợp đồng đó còn đúng hai tháng nữa là hết, lúc ấy chúng ta có thể ký với công ty khác."
+  ],
+  "qs": {
+   "4": {
+    "question": "Hai người nói gặp vấn đề gì với công ty máy tính?",
+    "options": {
+     "A": "Công ty đó không chịu gia hạn hợp đồng.",
+     "B": "Công ty đó không sửa được máy tính.",
+     "C": "Công ty đó gửi hóa đơn sai.",
+     "D": "Công ty đó tính tiền thêm phụ tùng thay thế."
+    },
+    "why": "Chọn (C) “It sends incorrect bills”.\nDẫn chứng: “They keep charging us for extra services that they haven't provided.” (Họ cứ tính tiền chúng ta cho những dịch vụ phát sinh mà họ không hề cung cấp.)\nParaphrase: charging us for extra services that they haven't provided (tính tiền dịch vụ không cung cấp) = sends incorrect bills (gửi hóa đơn sai). (D) sai vì họ tính tiền dịch vụ (services), không phải phụ tùng (spare parts)."
+   },
+   "5": {
+    "question": "Khi nào hợp đồng hết hạn?",
+    "options": {
+     "A": "Trong hai tháng nữa.",
+     "B": "Trong chín tháng nữa.",
+     "C": "Trong một năm nữa.",
+     "D": "Trong bốn năm nữa."
+    },
+    "why": "Chọn (A) “In two months”.\nDẫn chứng: “There's just two months left on that contract” (Hợp đồng đó chỉ còn đúng hai tháng nữa.)\nParaphrase: two months left (còn hai tháng) = In two months (trong hai tháng nữa). “A year” là thời hạn của cả hợp đồng, không phải thời gian còn lại."
+   },
+   "6": {
+    "question": "Người phụ nữ đề xuất làm gì?",
+    "options": {
+     "A": "Yêu cầu công ty soạn hợp đồng mới.",
+     "B": "Hủy hợp đồng.",
+     "C": "Gia hạn hợp đồng.",
+     "D": "Đợi đến khi hợp đồng hết hạn."
+    },
+    "why": "Chọn (D) “Waiting until the contract runs out”.\nDẫn chứng: “There's just two months left on that contract, then we can sign with a different company.” (Hợp đồng đó còn đúng hai tháng nữa là hết, lúc ấy chúng ta có thể ký với công ty khác.)\nHủy hợp đồng (B) là ý của người đàn ông; người phụ nữ đáp “No”, tức là muốn đợi hết hạn."
+   }
+  }
+ },
+ "T01-07-09": {
+  "turns": [
+   "Điều khoản cuối cùng trong hợp đồng quy định rằng nếu một trong hai bên thấy việc hủy hợp đồng là có lợi nhất cho mình thì bên đó có nghĩa vụ thông báo ngay ý định này cho bên kia. Nếu cả hai vị đồng ý, chúng ta có thể ghi rõ rằng bên hủy phải báo ý định của mình ít nhất ba mươi ngày trước khi hủy. Mọi phần còn lại có vẻ đều ổn. Tôi có thể nhờ trợ lý soạn bản thỏa thuận và chuẩn bị sẵn để hai vị ký vào cuối tuần."
+  ],
+  "qs": {
+   "7": {
+    "question": "Ai đang nói?",
+    "options": {
+     "A": "Một luật sư.",
+     "B": "Một người ký hợp đồng đang bực bội.",
+     "C": "Một thư ký.",
+     "D": "Một người đã hủy thỏa thuận của mình."
+    },
+    "why": "Chọn (A) “A lawyer”.\nDẫn chứng: “I can have my assistant write up the agreement and have it ready for the two of you to sign at the end of the week.” (Tôi có thể nhờ trợ lý soạn bản thỏa thuận và chuẩn bị sẵn để hai vị ký vào cuối tuần.)\nNgười nói giải thích điều khoản cho hai bên và có trợ lý soạn hợp đồng, nên nhiều khả năng là luật sư."
+   },
+   "8": {
+    "question": "Họ đang xem phần nào của hợp đồng?",
+    "options": {
+     "A": "Điều khoản hủy hợp đồng.",
+     "B": "Cam kết về chất lượng.",
+     "C": "Thỏa thuận về thanh toán.",
+     "D": "Điều khoản cho trường hợp phá sản."
+    },
+    "why": "Chọn (A) “A cancellation clause”.\nDẫn chứng: “if either party determines it is in his best interest to cancel the contract, he is obligated to inform the other immediately of his intention” (nếu một trong hai bên thấy việc hủy hợp đồng là có lợi nhất cho mình thì phải thông báo ngay ý định này cho bên kia)\nParaphrase: provision … to cancel the contract (điều khoản về việc hủy hợp đồng) = A cancellation clause (điều khoản hủy hợp đồng)."
+   },
+   "9": {
+    "question": "Khi nào các bên có thể ký hợp đồng?",
+    "options": {
+     "A": "Trong hai ngày nữa.",
+     "B": "Vào cuối tuần.",
+     "C": "Tuần sau.",
+     "D": "Trong ba mươi ngày nữa."
+    },
+    "why": "Chọn (B) “At the end of the week”.\nDẫn chứng: “have it ready for the two of you to sign at the end of the week” (chuẩn bị sẵn để hai vị ký vào cuối tuần)\n“Thirty days” là thời hạn báo trước khi hủy hợp đồng, không phải thời điểm ký."
+   }
+  }
+ }
+}

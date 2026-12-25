@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "George không muốn phụ trách việc đặt bữa trưa nữa vì anh ấy thấy việc đó quá phiền phức.",
+   "opts": [
+    "(n số nhiều, v) gánh nặng; đè nặng",
+    "(v-ed) bị đè nặng",
+    "(n, v) gánh nặng; đè nặng",
+    "(adj) nặng nhọc, phiền phức"
+   ]
+  },
+  "11": {
+   "q": "Chúng tôi thường gặp người giao hàng ở sảnh để nhận đồ đã đặt.",
+   "opts": [
+    "(adj) phổ biến, thông thường",
+    "(cụm từ) chung, giống nhau",
+    "(adv) thường, thông thường",
+    "(n) tính phổ biến"
+   ]
+  },
+  "12": {
+   "q": "Đồ giao từ nhà hàng đó luôn đến muộn.",
+   "opts": [
+    "(v, ngôi thứ 3 số ít) giao hàng",
+    "(n, số nhiều) các chuyến giao hàng",
+    "(v-ed) đã giao; được giao",
+    "(V-ing) giao hàng"
+   ]
+  },
+  "13": {
+   "q": "Dù được đựng trong hộp dùng một lần, bữa ăn vẫn có nét trang nhã.",
+   "opts": [
+    "(adj) trang nhã, thanh lịch",
+    "(n) sự trang nhã",
+    "(adv) một cách trang nhã",
+    "(n) sự trang nhã (từ ít dùng)"
+   ]
+  },
+  "14": {
+   "q": "Chánh văn phòng của chúng tôi ấn tượng với tốc độ giao hàng đến mức quyết định sẽ lại đặt đồ của họ.",
+   "opts": [
+    "(adj) gây ấn tượng",
+    "(adj, v-ed) cảm thấy ấn tượng",
+    "(n) ấn tượng",
+    "(adj) dễ bị ảnh hưởng"
+   ]
+  },
+  "15": {
+   "q": "Hãy đặt món riêng từng người để ai cũng có được món mình muốn cho bữa trưa.",
+   "opts": [
+    "(v) cá nhân hoá",
+    "(n) người theo chủ nghĩa cá nhân",
+    "(adv) riêng từng người",
+    "(adj, n) riêng lẻ; cá nhân"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thông báo nội bộ",
+   "text": "Thông báo nội bộ\nĐến: Toàn thể nhân viên phòng\nTừ: J. Holtzman, Trưởng phòng\nV/v: Đặt bữa trưa\n\nTừ lâu, phòng ta đã có thông lệ đặt bữa trưa để dùng trong các cuộc họp phòng. Dù đây là một tập quán mà tất cả chúng ta đều thích, nó đã trở thành [16] gánh nặng cho ngân sách của phòng. Vì vậy, tôi đã soạn các hướng dẫn sau đây cho việc đặt bữa trưa khi họp.\n\n• Chúng ta không đủ kinh phí để thường xuyên đặt những bữa trưa sang trọng. Vui lòng chỉ đặt những món trưa thông thường, hằng ngày như bánh mì kẹp và salad.\n• Trong khu vực có nhiều nhà hàng bán bữa trưa mang đi. Tôi sẽ [17] thu hẹp các lựa chọn xuống còn ba hoặc bốn nơi có giá phải chăng, rồi cho các bạn biết đó là những nơi nào. Vui lòng chỉ đặt từ các nhà hàng trong danh sách đã được duyệt.\n• Chúng ta sẽ không trả tiền giao hàng nữa. Mọi đơn đặt bữa trưa đều phải được [18] đến lấy trực tiếp.\n\nCảm ơn trước sự hợp tác của các bạn.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(n) gánh nặng",
+      "(n) kẻ trộm",
+      "(v) đánh bóng",
+      "(n) áo choàng có mũ trùm của người Ả Rập"
+     ]
+    },
+    "17": {
+     "opts": [
+      "chọn",
+      "cho phép",
+      "mở rộng",
+      "thu hẹp"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v3) đứng",
+      "(v3) cầm, mang đi",
+      "(v3) nhìn",
+      "(v3) đón, đến lấy (picked up)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Đã khai trương\n\nThe Broad Street Eatery\n1001 Broad Street\nđiện thoại: 298-0943\n\nPhục vụ bữa sáng và bữa trưa\nThứ Hai–thứ Bảy, 6 giờ 30 sáng – 2 giờ 30 chiều\n\nĐừng bằng lòng với những món trưa thông thường mà bạn có thể tìm thấy ở bất cứ đâu.\n\nTại Broad Street Eatery, chúng tôi có nhiều loại súp, bánh mì kẹp và salad hấp dẫn dành cho người sành ăn.\n\nChúng tôi chuyên phục vụ đồ mang đi. Hãy gọi điện trước để đến lấy.\n\nChúng tôi cũng giao hàng miễn phí cho mọi đơn trên $30.\n(Các đơn nhỏ hơn chịu phí giao hàng 10 phần trăm.)"
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Molly Anderson\nTừ: Jerry Pinsky\nChủ đề: Nhà hàng mới\n\nChào Molly,\n\nBạn đã nghe nói về Broad Street Eatery chưa? Đó là quán mới khai trương tháng trước ngay gần đây. Tôi nghĩ chúng ta nên đặt bữa trưa cho cuộc họp thứ Sáu này ở đó. Một số món trong thực đơn trông khá trang nhã và tôi chắc chắn sẽ gây ấn tượng với khách hàng của chúng ta. Hay nhất là giá cả khá phải chăng. Lát nữa tôi sẽ gửi cho bạn danh sách những món tôi muốn bạn đặt. Vì đơn hàng sẽ lớn, tôi nghĩ bạn nên gọi đặt vào ngày trước cuộc họp. Tôi chắc chúng ta sẽ đủ điều kiện được giao hàng miễn phí, nên bạn không phải lo việc đi lấy đồ. Như vậy cũng nhẹ gánh cho bạn phần nào. Cảm ơn bạn đã giúp việc này.\n\nJerry"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Molly nên đặt bữa trưa vào lúc nào?",
+     "opts": [
+      "Thứ Hai.",
+      "Thứ Năm.",
+      "Thứ Sáu.",
+      "Thứ Bảy."
+     ]
+    },
+    "20": {
+     "q": "Nếu đơn hàng trị giá $45 thì phí giao hàng là bao nhiêu?",
+     "opts": [
+      "$0.",
+      "$3.",
+      "$4.50.",
+      "$30."
+     ]
+    },
+    "21": {
+     "q": "Jerry có ý kiến gì về nhà hàng?",
+     "opts": [
+      "Nó ở quá xa.",
+      "Giá rất cao.",
+      "Nó nên mở cửa muộn hơn.",
+      "Đồ ăn trông ngon."
+     ]
+    },
+    "22": {
+     "q": "Từ “common” trong quảng cáo gần nghĩa nhất với từ nào?",
+     "opts": [
+      "thông thường",
+      "nhàm chán",
+      "ngon",
+      "khác biệt"
+     ]
+    },
+    "23": {
+     "q": "Từ “elegant” trong e-mail gần nghĩa nhất với từ nào?",
+     "opts": [
+      "bình thường",
+      "đắt tiền",
+      "đẹp mắt, dễ chịu",
+      "lớn"
+     ]
+    }
+   }
+  }
+ }
+}

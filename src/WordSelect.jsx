@@ -1,5 +1,6 @@
 import React, { useState, useRef, useCallback } from "react";
 import { PARTS } from "./shared.jsx";
+import { names } from "./test-label.js";
 import {
   Search,
   X,
@@ -75,10 +76,10 @@ export function SelectBar({ filter, setFilter, poses, tests }) {
       <label className={"realm-sub wl-select" + (filter.test ? " on" : "")} title="Nguồn đề">
         <FileText size={15} />
         <select aria-label="Nguồn đề" value={filter.test || ""} onChange={(e) => set("test", e.target.value)}>
-          <option value="">Test</option>
+          <option value="">{names.one}</option>
           {tests.map((t) => (
             <option key={t} value={t}>
-              Test {t}
+              {names.long(t)}
             </option>
           ))}
         </select>

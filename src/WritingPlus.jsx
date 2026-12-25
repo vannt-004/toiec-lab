@@ -3,6 +3,7 @@
 // - ExpressionMode "Viết với cụm từ": đặt câu với cụm từ, mẫu câu email/thông báo, cấu trúc ngữ pháp trong đề.
 // Cả hai dùng AI (Gemini) để chữa; không có AI vẫn luyện được (so với câu gốc / kiểm tra cục bộ).
 import { loadListen as loadListenData, viLoader } from "./listen/source.js";
+import { names, qRange } from "./test-label.js";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Volume2, Eye, EyeOff, ChevronLeft, ChevronRight, RefreshCw, Check, Languages, MessagesSquare, RotateCcw, Shuffle, Repeat2, BookOpenText, Headphones } from "lucide-react";
 import { TOPIC_LIB } from "./topic-library.js";
@@ -60,7 +61,7 @@ const loadListen = () =>
     data.flatMap((t) =>
       t.items
         .filter((it) => it.part === 3 && it.turns?.length >= 3)
-        .map((it) => ({ id: `l.${it.id}`, src: "listen", topic: it.topic || "other", title: `Test ${t.test} · Câu ${String(it.group || it.q).replace("-", "–")}`, item: it, lines: it.turns.map((x) => ({ s: x.s, en: x.t, vi: "" })) })),
+        .map((it) => ({ id: `l.${it.id}`, src: "listen", topic: it.topic || "other", title: `${names.label(t.test)} · Câu ${qRange(it)}`, item: it, lines: it.turns.map((x) => ({ s: x.s, en: x.t, vi: "" })) })),
     ),
   ));
 async function withVi(conv) {

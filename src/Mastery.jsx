@@ -5,13 +5,14 @@ import { useMastery } from "./use-mastery.js";
 import { Title } from "./shared.jsx";
 import { WordDetail } from "./Vocabulary.jsx";
 import { WatchPanel } from "./WatchPanel.jsx";
-import { availableTests } from "./SourceSwitcher.jsx";
+import { vocabTests } from "./SourceSwitcher.jsx";
+import { names } from "./test-label.js";
 
 const PAGE = 120;
 const SORTS = {
   score: ["Rank cao → thấp", (a, b) => b.m.score - a.m.score],
   exposure: ["Gặp nhiều trong đề", (a, b) => b.m.q - a.m.q || b.m.score - a.m.score],
-  freq: ["Có trong nhiều Test", (a, b) => b.w.tests.length - a.w.tests.length],
+  freq: [`Có trong nhiều ${names.one}`, (a, b) => b.w.tests.length - a.w.tests.length],
   alpha: ["A → Z", (a, b) => a.w.w.localeCompare(b.w.w)],
 };
 const rankIndex = (key) => LEVELS.findIndex((l) => l.key === key);
@@ -114,9 +115,9 @@ export function Mastery({ words, state, update, start }) {
           />
         </label>
         <select aria-label="Nguồn đề" value={test} onChange={(e) => reset(T)(e.target.value)}>
-          <option value="">Tất cả {availableTests.length} Test</option>
-          {availableTests.map((t) => (
-            <option key={t} value={t}>Test {t}</option>
+          <option value="">{names.all(vocabTests.length)}</option>
+          {vocabTests.map((t) => (
+            <option key={t} value={t}>{names.long(t)}</option>
           ))}
         </select>
         <select aria-label="Sắp xếp" value={sort} onChange={(e) => reset(S)(e.target.value)}>

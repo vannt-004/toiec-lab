@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Để tôi chỉ ra những đặc điểm trong dịch vụ giúp hãng bay của chúng tôi khác biệt so với các đối thủ.",
+   "opts": [
+    "(adv) một cách có thể phân biệt",
+    "(adj) có thể phân biệt được",
+    "(V-ing, adj) phân biệt; đặc trưng",
+    "(v) phân biệt, làm cho khác biệt"
+   ]
+  },
+  "11": {
+   "q": "Chúng ta hãy dò giá thêm cho đến khi tìm được vé máy bay tiết kiệm hơn.",
+   "opts": [
+    "(adj) tiết kiệm, kinh tế",
+    "(v) tiết kiệm",
+    "(n) nền kinh tế; sự tiết kiệm",
+    "(adv) một cách tiết kiệm; về mặt kinh tế"
+   ]
+  },
+  "12": {
+   "q": "Chúng tôi cần giữ chi phí ở mức thấp, nên anh/chị phải tìm cho chúng tôi giá vé máy bay tốt hơn.",
+   "opts": [
+    "(n) sự đắt đỏ",
+    "(adv) một cách đắt đỏ",
+    "(n, số nhiều) chi phí",
+    "(adj) đắt tiền"
+   ]
+  },
+  "13": {
+   "q": "Tôi quyết định không kéo dài chuyến đi vì tôi đã quá mệt khi họp công việc xong.",
+   "opts": [
+    "(v-ed, adj) đã kéo dài; được kéo dài",
+    "(n) phạm vi, mức độ",
+    "(adj) rộng rãi, bao quát",
+    "(v) kéo dài"
+   ]
+  },
+  "14": {
+   "q": "Nhân viên du lịch của tôi nói rằng có nhiều triển vọng tìm được vé máy bay giá phải chăng.",
+   "opts": [
+    "(adj) tiềm năng, tương lai",
+    "(adv) hướng về tương lai",
+    "(n, số nhiều) người thăm dò khoáng sản",
+    "(n, số nhiều) triển vọng, khả năng"
+   ]
+  },
+  "15": {
+   "q": "Trừ khi giá vé chênh nhau đáng kể, bạn nên đặt chỗ ở hãng mà bạn đang có dặm bay thường xuyên.",
+   "opts": [
+    "(n) chất; thực chất",
+    "(adv) đáng kể",
+    "(adj) đáng kể",
+    "(n) tính thực chất"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Sân bay Thành phố đã mở cửa trở lại sau khi nâng cấp\nNhững người hay đi máy bay sẽ vui khi biết việc cải tạo Sân bay Thành phố cuối cùng đã xong. Theo lịch, việc cải tạo sân bay phải hoàn thành vào cuối năm ngoái, nhưng đội thi công bị chậm tiến độ và [16] đã gia hạn hai lần. Giờ đây công việc đã hoàn tất, và hành khách không còn phải [17] chịu đựng tiếng ồn, bụi bặm và sự bất tiện của việc thi công. Hành khách có thể di chuyển trong sân bay dễ dàng và thoải mái hơn, và mọi thứ đều dễ tìm hơn. Một trong những cải tiến lớn nhất của sân bay sau cải tạo là các biển chỉ dẫn vị trí quầy làm thủ tục của các hãng bay. Các biển mới [18] dễ phân biệt hơn nhiều so với biển cũ, và hành khách dễ tìm được hãng bay mình cần hơn. Nhìn chung, giờ đây khi công việc ở sân bay cuối cùng đã xong, tình hình tại đó đã được cải thiện đáng kể.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v, nguyên mẫu) gia hạn",
+      "(v-ed) đã gia hạn",
+      "(hiện tại hoàn thành) đã gia hạn",
+      "(quá khứ hoàn thành) đã gia hạn trước đó"
+     ]
+    },
+    "17": {
+     "opts": [
+      "đến, tới",
+      "cho",
+      "với (deal with: đối phó với)",
+      "từ"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(adj) dễ phân biệt",
+      "(so sánh hơn) dễ phân biệt hơn",
+      "(so sánh nhất, thiếu the) dễ phân biệt nhất",
+      "(so sánh nhất) dễ phân biệt nhất"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "Đến: Belinda Tuttle\nTừ: Mark Wallaby\nChủ đề: Trả lời: Tour Amazon\n\nKính gửi bà Tuttle,\n\nTheo yêu cầu của bà về thông tin các tour có hướng dẫn viên ở vùng Amazon, tôi đã tìm được hai chuyến có thể bà sẽ quan tâm. Cả hai đều do những công ty uy tín dẫn dắt, nổi tiếng về việc tổ chức các chuyến đi thú vị, bổ ích với chi phí hợp lý. Một tour do Jungle Tours, Inc. dẫn, đi đến tất cả những điểm bà muốn tham quan và kéo dài hai tuần, đúng khoảng thời gian bà yêu cầu. Tuy nhiên, tour này khởi hành ngày 10 tháng 11, sớm hơn một tuần so với ngày bà đã nêu. Tôi không biết bà có thể đi sớm như vậy hay không. Có một tour khởi hành đúng ngày bà chọn, do Paradise Adventures tổ chức. Tuy vậy, tour này không đi đến tất cả những điểm bà quan tâm, và kéo dài ba tuần chứ không phải hai, nên đến ngày 8 tháng 12 bà mới về. Tôi không biết bà có thể kéo dài kỳ nghỉ hay không. Nếu bà quan tâm đến một trong hai phương án này, hãy cho tôi biết. Nếu không, tôi sẽ tiếp tục tìm một tour phù hợp với bà.\n\nMark Wallaby\nSouthern Travel"
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Mark Wallaby\nTừ: Belinda Tuttle\nChủ đề: Trả lời: Tour Amazon\n\nKính gửi ông Wallaby,\n\nCảm ơn ông đã gửi thông tin về các chuyến đi Amazon. Đáng tiếc là tôi không thể thay đổi ngày nghỉ vì hoàn cảnh công việc. Cuối năm là thời gian rất bận rộn của các kế toán viên, và tôi sẽ có rất nhiều việc phải giải quyết ngay khi đi về. Mặt khác, tôi không thật sự cần tiết kiệm, nên tôi linh hoạt về chi phí. Các điểm đến cụ thể cũng không thật sự quan trọng. Chỉ cần được đến thăm vùng đất đó là tôi vui rồi. Vì vậy, xin ông cứ tiếp tục tìm và cho tôi biết kết quả. Cảm ơn ông đã bỏ công sức.\n\nBelinda Tuttle"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Mark Wallaby làm nghề gì?",
+     "opts": [
+      "Hướng dẫn viên du lịch.",
+      "Nhà giáo dục.",
+      "Kế toán viên.",
+      "Nhân viên đại lý du lịch."
+     ]
+    },
+    "20": {
+     "q": "Bà Tuttle muốn bắt đầu kỳ nghỉ khi nào?",
+     "opts": [
+      "Ngày 10 tháng 11.",
+      "Ngày 17 tháng 11.",
+      "Ngày 1 tháng 12.",
+      "Ngày 8 tháng 12."
+     ]
+    },
+    "21": {
+     "q": "Vì sao bà Tuttle không thích các tour ông Wallaby gợi ý?",
+     "opts": [
+      "Chúng quá đắt.",
+      "Các công ty đó có tiếng xấu.",
+      "Chúng đi đến những điểm không đúng ý.",
+      "Ngày đi không khớp với thời gian nghỉ của bà."
+     ]
+    },
+    "22": {
+     "q": "Từ “prospects” trong e-mail thứ nhất gần nghĩa nhất với từ nào?",
+     "opts": [
+      "khả năng, phương án",
+      "doanh nghiệp",
+      "ý tưởng",
+      "kế hoạch"
+     ]
+    },
+    "23": {
+     "q": "Từ “situation” trong e-mail thứ hai gần nghĩa nhất với từ nào?",
+     "opts": [
+      "vị trí",
+      "yêu cầu",
+      "hoàn cảnh",
+      "trách nhiệm"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Các chuyên gia tiếp thị đã tiến hành nhiều nghiên cứu sâu rộng về điều gì thu hút khách hàng đến với một sản phẩm cụ thể.",
+   "opts": [
+    "(adj) hấp dẫn",
+    "(n) sự hấp dẫn, sức hút",
+    "(v, số ít) thu hút",
+    "(V-ing) đang thu hút"
+   ]
+  },
+  "11": {
+   "q": "Người mua sắm khôn ngoan sẽ so sánh các nhãn hiệu tương tự của một món hàng trước khi quyết định.",
+   "opts": [
+    "(v) so sánh",
+    "(n) sự so sánh",
+    "(adj) mang tính so sánh, tương đối",
+    "(adj) có thể so sánh, tương đương"
+   ]
+  },
+  "12": {
+   "q": "Nếu công việc của chúng tôi không làm bạn hài lòng, vui lòng báo cho chúng tôi trong vòng 60 ngày.",
+   "opts": [
+    "(v) làm hài lòng",
+    "(adj) thoả đáng, đạt yêu cầu",
+    "(n) sự hài lòng",
+    "(adj, V-ed) cảm thấy hài lòng"
+   ]
+  },
+  "13": {
+   "q": "Các nhà sản xuất muốn biết người tiêu dùng thấy những tính năng nào hữu ích.",
+   "opts": [
+    "(n, số nhiều) người tiêu dùng",
+    "(v) tiêu thụ, tiêu dùng",
+    "(n) sự tiêu thụ",
+    "(adj) có thể tiêu dùng, tiêu hao"
+   ]
+  },
+  "14": {
+   "q": "Nếu không có hoạt động tiếp thị tốt, sản phẩm tốt cũng có thể không bán được.",
+   "opts": [
+    "(n, v) thị trường; đưa ra thị trường",
+    "(adj) dễ bán, có thể bán được",
+    "(V-ed) được tiếp thị",
+    "(n) hoạt động tiếp thị"
+   ]
+  },
+  "15": {
+   "q": "Việc phân tích cẩn thận các sản phẩm cạnh tranh trên thị trường cho thấy sản phẩm của chúng ta thiếu tính đổi mới và các tính năng tuỳ chọn.",
+   "opts": [
+    "(v) cạnh tranh",
+    "(adj, V-ing) cạnh tranh",
+    "(V-ed) đã cạnh tranh",
+    "(n) sự cạnh tranh, cuộc thi"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thư",
+   "text": "Kính gửi quý khách hàng,\nNhững người tiêu dùng khôn ngoan như quý khách luôn quan tâm đến dinh dưỡng của gia đình mình. Sức khoẻ là ưu tiên hàng đầu, và giá trị đồng tiền cũng vậy. Quý khách muốn có thực phẩm chất lượng cao với giá cạnh tranh. Đó là lý do chúng tôi giới thiệu Farm Fresh, dòng bữa tối đông lạnh mới của chúng tôi, 100% tự nhiên và hữu cơ. Chúng tôi biết quý khách sẽ yêu thích hương vị tự nhiên tuyệt vời của các bữa tối Farm Fresh như Gà tây và gạo hoang, Cá hồi tự nhiên với rau xanh mùa xuân, và Gà đồng quê với rau củ. Các bữa tối Farm Fresh được đóng gói [16] đẹp mắt bằng vật liệu 100% có thể tái chế. Nhưng chúng tôi không cần dùng nhiều lời hoa mỹ để thuyết phục quý khách thưởng thức bữa tối đông lạnh Farm Fresh. Chúng tôi sẽ để hương vị tuyệt vời của chúng [17] thuyết phục quý khách tiếp tục quay lại mua thêm. Hãy dùng các phiếu giảm giá đính kèm để mua tối đa sáu phần ăn tối Farm Fresh tuỳ chọn với mức giảm 25% so với giá bán lẻ thông thường. Chúng tôi biết quý khách [18] sẽ hài lòng với hương vị tuyệt vời và mức giá tuyệt vời này.\n\nTrân trọng,\n\nRosa Martello\nNational Frozen Foods, Inc.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v) thu hút",
+      "(adj) hấp dẫn, đẹp mắt",
+      "(adv) một cách đẹp mắt",
+      "(n) sự hấp dẫn"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(V nguyên mẫu) thuyết phục",
+      "(v, số ít) thuyết phục",
+      "(to V) để thuyết phục",
+      "(will + V) sẽ thuyết phục"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v) làm hài lòng",
+      "(V-ed) đã làm hài lòng",
+      "(will + V) sẽ làm hài lòng",
+      "(bị động, tương lai) sẽ hài lòng"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Báo cáo",
+     "text": "Công ty Mỹ phẩm Catherine\nBáo cáo cuộc họp phòng Kinh doanh\nNgày 29 tháng 3 năm 20—\n\nChúng tôi đã xem xét số liệu bán hàng của quý vừa qua. Hiện doanh số các sản phẩm chăm sóc tóc của chúng ta đang sụt giảm đáng kể. Tình trạng này kéo dài từ đầu năm, khi chúng ta giới thiệu phiên bản cải tiến của dòng chăm sóc tóc bán chạy nhất, Catherine's Curls. Hoạt động quảng cáo của chúng ta chưa thuyết phục được thêm nhiều người tiêu dùng mua những sản phẩm này. Chúng ta biết là có thị trường cho những sản phẩm như vậy, được sản xuất từ 100% thành phần tự nhiên và không thử nghiệm trên động vật. Thực tế, các đối thủ của chúng ta đang làm khá tốt trong lĩnh vực này và đã như vậy suốt nhiều năm. Qua nghiên cứu, chúng ta biết rằng sự ưa chuộng mỹ phẩm hoàn toàn tự nhiên không chỉ là một mốt nhất thời, và đó là lý do chúng ta quyết định mở rộng sang lĩnh vực này. Chúng tôi đã so sánh cẩn thận sản phẩm của mình với sản phẩm của ba đối thủ lớn nhất. Chúng tôi đã xem xét thành phần sản phẩm, bao bì, người tiêu dùng mục tiêu, giá cả và chiến lược bán hàng. Sản phẩm của chúng ta tương đương, thậm chí tốt hơn, về mọi mặt trừ một điểm. Bao bì của chúng ta kém bắt mắt hơn hẳn so với đối thủ, và không truyền tải được đến người tiêu dùng những khía cạnh quan trọng của sản phẩm, đó là các sản phẩm này được làm hoàn toàn từ thành phần tự nhiên. Vì vậy, để thu hút thêm khách hàng, chúng tôi đề nghị thuê một nhà thiết kế mới để tạo ra bao bì đẹp hơn cho dòng sản phẩm Catherine's Curls."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Phòng kinh doanh đã họp khi nào?",
+     "opts": [
+      "Vào đầu năm.",
+      "Vào tháng 3.",
+      "Cách đây một quý.",
+      "Vào cuối năm ngoái."
+     ]
+    },
+    "20": {
+     "q": "Sản phẩm nào sau đây có thể thuộc dòng sản phẩm Catherine's Curls?",
+     "opts": [
+      "Dầu gội đầu.",
+      "Kem dưỡng da tay.",
+      "Sơn móng tay.",
+      "Son môi."
+     ]
+    },
+    "21": {
+     "q": "Theo báo cáo, vì sao ít người mua sản phẩm Catherine's Curls hơn?",
+     "opts": [
+      "Giá quá cao.",
+      "Thành phần không tự nhiên.",
+      "Bao bì không hấp dẫn.",
+      "Loại sản phẩm này không được ưa chuộng."
+     ]
+    },
+    "22": {
+     "q": "Từ “market” gần nghĩa nhất với",
+     "opts": [
+      "sản phẩm",
+      "nhà máy",
+      "việc mua hàng",
+      "nhu cầu"
+     ]
+    },
+    "23": {
+     "q": "Từ “fad” gần nghĩa nhất với",
+     "opts": [
+      "nhu cầu",
+      "mốt, thời trang",
+      "sự kiện",
+      "mong muốn"
+     ]
+    }
+   }
+  }
+ }
+}

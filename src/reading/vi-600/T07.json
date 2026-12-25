@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Khả năng chi trả vẫn là mối lo lớn đối với các trường học trong nội thành muốn lắp đặt máy tính.",
+   "opts": [
+    "(v) có đủ tiền, đủ khả năng",
+    "(V-ing) đang có đủ tiền",
+    "(adj) có giá phải chăng",
+    "(n) khả năng chi trả, mức giá phải chăng"
+   ]
+  },
+  "11": {
+   "q": "Hy vọng lặp lại thành công của sáng kiến bán hàng năm trước, phó chủ tịch đã tổ chức cuộc họp với tất cả các quản lý.",
+   "opts": [
+    "(V-ed) đã khởi xướng",
+    "(V-ing) đang khởi xướng",
+    "(n) sáng kiến, kế hoạch hành động",
+    "(n) sự khởi đầu, lễ kết nạp"
+   ]
+  },
+  "12": {
+   "q": "Vóc dáng phi thường của vận động viên đã khiến khách hàng xao lãng khỏi chính chiếc xe.",
+   "opts": [
+    "(n) vóc dáng, thể hình",
+    "(adj) thuộc về thể chất",
+    "(n) tính thể chất, sức mạnh cơ thể",
+    "(adv) về mặt thể chất"
+   ]
+  },
+  "13": {
+   "q": "Như đã hứa trong cuộc họp trước của chúng ta, hợp đồng này mang đến cho bạn mức giá tốt nhất.",
+   "opts": [
+    "(v) cung cấp",
+    "(v, số ít) cung cấp",
+    "(n) sự cung cấp; điều khoản",
+    "(n) nhà cung cấp"
+   ]
+  },
+  "14": {
+   "q": "Khi một vấn đề tái diễn thường xuyên, đã đến lúc xem xét lại quy trình.",
+   "opts": [
+    "(v) tái diễn",
+    "(n) sự tái diễn",
+    "(V-ing, adj) lặp đi lặp lại",
+    "(v, số ít) tái diễn"
+   ]
+  },
+  "15": {
+   "q": "Người nhân viên thà bị giảm lương còn hơn phải tiếp tục làm việc với chiếc máy tính lỗi thời của mình.",
+   "opts": [
+    "(V-ing) đang giảm",
+    "(n) sự cắt giảm",
+    "(v) giảm",
+    "(v, số ít) giảm"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Bản ghi nhớ",
+   "text": "Bản ghi nhớ\n\nGửi: Miriam Ketonen, Quản lý văn phòng\nTừ: Jason Roberts, Trợ lý quản lý văn phòng\nV/v: Máy photocopy\n\nMáy photocopy của văn phòng liên tục gặp sự cố, đặc biệt là bị kẹt giấy. Tôi cho rằng vấn đề nằm ở loại máy chúng ta đang có. Một chiếc máy cỡ này đơn giản là không đủ công suất để xử lý lượng bản sao mà chúng ta thường làm. Rõ ràng chúng ta không thể [16] giảm số bản sao mình cần. Tôi đề nghị đã đến lúc đặt mua một chiếc máy lớn hơn và [17] bền hơn. Tôi đã xem qua các danh mục và tìm được vài chiếc mà tôi nghĩ sẽ phù hợp với nhu cầu của chúng ta. Tôi đã chọn những chiếc [18] có giá phải chăng nhất, vì tôi biết chúng ta chỉ có một khoản tiền hạn chế để chi. Tôi đã đính kèm phần mô tả của chúng. Vì chị phụ trách những khoản mua sắm lớn như thế này, tôi sẽ cần chị phê duyệt trước khi tiến hành đặt hàng. Hãy cho tôi biết chị thấy chiếc máy nào tốt nhất, và tôi sẽ điền đơn đặt mua. Xin cảm ơn.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(V nguyên mẫu) giảm",
+      "(V-ing) đang giảm",
+      "(adj) có thể giảm",
+      "(n) sự cắt giảm"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(adj) bền",
+      "(n, số nhiều) hàng lâu bền",
+      "(so sánh hơn) bền hơn",
+      "(so sánh nhất) bền nhất"
+     ]
+    },
+    "18": {
+     "opts": [
+      "tốn kém",
+      "thuộc về thể chất",
+      "hấp dẫn",
+      "có giá phải chăng"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Business Kitchens, Inc.\nNgày 19 tháng 4 năm 20—\n\nKính gửi ông Conner,\n\nTôi viết thư này để tiếp nối cuộc trò chuyện của chúng ta hôm thứ Hai vừa rồi. Ông nói rằng ông đang tìm một nhà cung cấp mới về đồ dùng nhà bếp cho văn phòng, và nhu cầu cụ thể lúc này là một máy pha cà phê dung tích lớn. Tôi đã xem qua các máy pha cà phê chúng tôi hiện có và tin rằng đã tìm được chiếc phù hợp nhất với nhu cầu của ông. Ưu điểm chính của Máy pha cà phê văn phòng 300X là giảm bớt sự bừa bộn. Máy được đổ đầy nước hằng ngày. Sau đó, để pha một tách cà phê, người dùng chỉ cần cho một gói cà phê đã định lượng sẵn vào máy và nhấn nút \"on\". Cà phê sẽ sẵn sàng sau một phút. Không có bình nào phải rửa hay bộ lọc nào phải thay. Máy còn có thể pha trà và các đồ uống nóng khác. 300X cũng là chiếc máy bền nhất trên thị trường.\n\nTôi gửi kèm bản mô tả máy và thông tin giá cả. Chúng tôi cũng có thể giao cà phê và trà bổ sung cho ông hằng tuần hoặc hằng tháng. Ngoài ra, chúng tôi còn có sẵn các thiết bị nhà bếp khác như lò vi sóng và tủ lạnh cỡ văn phòng. Xin cho tôi biết nếu ông quan tâm đến việc mua những mặt hàng này.\n\nTrân trọng,\n\nLaura Baker\nQuản lý kinh doanh"
+    },
+    {
+     "title": "Thư",
+     "text": "Johnson Research Affiliates\nNgày 26 tháng 4 năm 20—\n\nKính gửi cô Baker,\n\nCảm ơn cô đã gửi thông tin về Máy pha cà phê văn phòng 300X. Tôi nghĩ máy sẽ đáp ứng nhu cầu của chúng tôi về máy pha cà phê dung tích lớn với giá phải chăng. Văn phòng chúng tôi rộng, nên tôi muốn đặt hai chiếc cùng lúc. Tôi nghĩ chúng tôi không cần giao cà phê và trà định kỳ. Nhu cầu của chúng tôi về những thứ này thay đổi nhiều theo từng tuần nên tốt hơn là đặt khi nào cần. Trợ lý của tôi rất giỏi theo dõi những việc này, nên chúng tôi không phải lo bị hết hàng. Hiện chúng tôi chưa cần lò vi sóng hay tủ lạnh, dù có thể sẽ cần trong tương lai gần. Tôi sẽ thông báo cho cô. Trong lúc này, chúng tôi sẽ gửi cho cô đơn đặt mua máy pha cà phê. Cảm ơn sự giúp đỡ của cô.\n\nTrân trọng,\n\nMatthew Conner\nQuản lý văn phòng"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Ông Conner sẽ mua gì bây giờ?",
+     "opts": [
+      "Máy pha cà phê.",
+      "Lò nướng, lò vi sóng.",
+      "Máy vi tính.",
+      "Tủ lạnh."
+     ]
+    },
+    "20": {
+     "q": "Ông nói mình thích điều gì ở sản phẩm đã chọn?",
+     "opts": [
+      "Nó giảm bớt sự bừa bộn.",
+      "Nó bền.",
+      "Nó có giá tốt.",
+      "Nó sẽ được giao định kỳ."
+     ]
+    },
+    "21": {
+     "q": "Ông sẽ đặt hàng bổ sung bao lâu một lần?",
+     "opts": [
+      "Mỗi ngày một lần.",
+      "Mỗi tuần một lần.",
+      "Mỗi tháng.",
+      "Khi nào ông cần."
+     ]
+    },
+    "22": {
+     "q": "Từ “provider” trong bức thư thứ nhất gần nghĩa nhất với",
+     "opts": [
+      "người tiêu dùng",
+      "nhà cung cấp",
+      "nhà chế tạo",
+      "nhà thiết kế"
+     ]
+    },
+    "23": {
+     "q": "Từ “stock” trong bức thư thứ nhất gần nghĩa nhất với",
+     "opts": [
+      "có sẵn",
+      "sửa chữa",
+      "mua",
+      "sử dụng"
+     ]
+    }
+   }
+  }
+ }
+}

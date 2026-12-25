@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Để bảo đảm đơn hàng của quý khách được thực hiện chính xác, đơn sẽ do một nhóm hai người kiểm tra.",
+   "opts": [
+    "(adv) một cách chính xác",
+    "(n) tính chính xác (ít dùng)",
+    "(adj) chính xác",
+    "(n) sự chính xác"
+   ]
+  },
+  "11": {
+   "q": "Các nhà cung cấp đã thực hiện đầy đủ các điều khoản trong thoả thuận và hiện là nhà cung cấp được chúng tôi ưu tiên lựa chọn.",
+   "opts": [
+    "(V-ing) đang thực hiện",
+    "(n) sự thực hiện, hoàn thành",
+    "(V-ed) đã thực hiện đầy đủ",
+    "(v) thực hiện, hoàn thành"
+   ]
+  },
+  "12": {
+   "q": "Quét mã số lô hàng là một phần không thể thiếu của việc theo dõi các công-ten-nơ này.",
+   "opts": [
+    "(adj) không thể thiếu",
+    "(v) tích hợp",
+    "(V-ing) việc tích hợp",
+    "(n) sự tích hợp"
+   ]
+  },
+  "13": {
+   "q": "Giữ số lời phàn nàn của khách hàng ở mức thấp nhất là nhiệm vụ của tất cả mọi người làm việc trong cửa hàng.",
+   "opts": [
+    "(n) mức tối thiểu",
+    "(adj) tối thiểu, rất nhỏ",
+    "(v) giảm tối đa",
+    "(adv) ở mức tối thiểu"
+   ]
+  },
+  "14": {
+   "q": "Để giữ chi phí phân phối ở mức thấp, chúng tôi chỉ chọn hai công ty vận chuyển cho khu vực này.",
+   "opts": [
+    "(n, v) tàu; vận chuyển",
+    "(n) lô hàng",
+    "(n) việc vận chuyển, giao hàng",
+    "(n) người gửi hàng"
+   ]
+  },
+  "15": {
+   "q": "Dựa trên kết quả kiểm tra tín dụng, có vẻ như họ có đủ tiền để chi trả cho đơn hàng này.",
+   "opts": [
+    "(v) đủ",
+    "(adj) đủ",
+    "(adv) một cách đầy đủ",
+    "(V-ed) đã đủ"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Hướng dẫn đóng gói\nĐể [16] giảm tối đa tình trạng hàng hoá bị vỡ và lô hàng bị thất lạc, đồng thời bảo đảm đơn hàng được thực hiện chính xác, vui lòng tuân thủ các hướng dẫn sau khi chuẩn bị kiện hàng để gửi đi:\n1) Kiểm tra kỹ phiếu đặt hàng để chắc chắn rằng mã số mặt hàng khớp với mã số và phần mô tả trong catalogue.\n2) Bảo đảm nhãn địa chỉ đã được điền [17] chính xác, đặc biệt là tên người nhận phải được viết đúng chính tả.\n3) Mỗi thùng phải được chèn [18] đủ vật liệu đóng gói để bảo vệ hàng bên trong khỏi hư hại.\n4) Các kiện hàng phải sẵn sàng để hãng vận chuyển đến lấy trước 3:30 chiều hằng ngày.\nViệc làm theo các hướng dẫn này là vô cùng quan trọng. Những lô hàng thất lạc và hư hỏng khiến công ty tốn thời gian và tiền bạc quý giá.",
+   "qs": {
+    "16": {
+     "opts": [
+      "mức tối thiểu (n)",
+      "giảm tối đa (v)",
+      "tối thiểu (adj)",
+      "ở mức tối thiểu (adv)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "một cách gay gắt, sâu sắc",
+      "một cách dễ tiếp cận",
+      "một cách tích cực, chủ động",
+      "một cách chính xác"
+     ]
+    },
+    "18": {
+     "opts": [
+      "một cách đầy đủ (adv)",
+      "đủ (adj)",
+      "đủ (v)",
+      "lan toả, tràn ngập (v)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Ngày 15 tháng 4\n\nPhòng Dịch vụ khách hàng\nFleetwood Fashions\n21986 North Featherstone Avenue\nHiawatha, MN\n\nKính gửi Phòng Dịch vụ khách hàng,\n\nTôi viết thư này về đơn hàng mà tôi đã đặt từ catalogue của Fleetwood Fashions hơn một tháng trước nhưng đến giờ vẫn chưa nhận được. Khi tôi gọi điện đặt hai chiếc ví mới và vài chiếc áo sơ mi mùa xuân, nhân viên dịch vụ khách hàng cam đoan với tôi rằng có đủ hàng trong kho để thực hiện đơn. Anh ấy bảo tôi rằng hàng sẽ được gửi đi trước cuối tuần và tôi sẽ nhận được trong vòng mười ngày. Sau 14 ngày vẫn chưa nhận được hàng, tôi đã gọi cho công ty. Nhân viên dịch vụ khách hàng kiểm tra thông tin đặt hàng trên máy tính, và chúng tôi phát hiện địa chỉ của tôi đã không được ghi chính xác. Anh ấy hứa sẽ gửi lại đơn hàng theo đúng địa chỉ của tôi và nói tôi sẽ nhận được trong vòng mười ngày. Đó là chuyện của hơn hai tuần trước, và tôi vẫn chưa nhận được hàng. Tôi không thể hiểu nổi chuyện này. Có lẽ hãng vận chuyển mà quý công ty sử dụng không đáng tin cậy. Dù sao đi nữa, tôi đã chán chờ đơn hàng này và muốn huỷ đơn. Tôi không chắc mình có còn đặt hàng của quý công ty nữa hay không. Điều này thật đáng tiếc vì đây là một trong số ít nơi có bán váy và giày đúng cỡ của tôi với giá phải chăng. Tuy nhiên, đây là lần thứ hai tôi gặp rắc rối với đơn hàng, và tôi không muốn chuyện này lặp lại. Vui lòng huỷ đơn hàng #20857631 của tôi. Xin cảm ơn.\n\nTrân trọng,\n\nLucinda Walker"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Lucinda Walker đã đặt hàng của Fleetwood Fashions khi nào?",
+     "opts": [
+      "Tuần trước.",
+      "Mười ngày trước.",
+      "Mười bốn ngày trước.",
+      "Tháng trước."
+     ]
+    },
+    "20": {
+     "q": "Cô ấy đã đặt mua gì?",
+     "opts": [
+      "Ví.",
+      "Chân váy.",
+      "Giày.",
+      "Váy liền."
+     ]
+    },
+    "21": {
+     "q": "Đơn hàng của cô ấy gặp vấn đề gì?",
+     "opts": [
+      "Giá không hợp lý.",
+      "Cỡ váy bị sai.",
+      "Cô ấy vẫn chưa nhận được hàng.",
+      "Trong đó có hàng bị giao nhầm."
+     ]
+    },
+    "22": {
+     "q": "Từ “fulfill” gần nghĩa nhất với",
+     "opts": [
+      "trả tiền cho",
+      "hoàn tất",
+      "gửi",
+      "nhận"
+     ]
+    },
+    "23": {
+     "q": "Từ “carrier” gần nghĩa nhất với",
+     "opts": [
+      "sự liên lạc",
+      "nhân viên",
+      "đơn vị vận chuyển",
+      "người vận hành"
+     ]
+    }
+   }
+  }
+ }
+}

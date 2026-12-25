@@ -1,0 +1,187 @@
+{
+ "p5": {
+  "1": {
+   "q": "Mùi thơm từ nhà hàng hấp dẫn đến mức các du khách không ngần ngại bước vào.",
+   "opts": [
+    "(v/n) hấp dẫn; sức hấp dẫn",
+    "(V-ed) đã hấp dẫn",
+    "(adj) hấp dẫn",
+    "(v, ngôi thứ ba số ít) hấp dẫn"
+   ]
+  },
+  "2": {
+   "q": "Vì thực đơn không được viết bằng tiếng mẹ đẻ của mình, vị khách đã nhờ người phục vụ hướng dẫn.",
+   "opts": [
+    "(n/v) người hướng dẫn; hướng dẫn",
+    "(V-ed) được hướng dẫn",
+    "(V-ing) hướng dẫn",
+    "(n) sự hướng dẫn"
+   ]
+  },
+  "3": {
+   "q": "Người phục vụ đoán rằng vị khách sẽ thích món vịt.",
+   "opts": [
+    "(v, nguyên mẫu) dự đoán",
+    "(V-ed) đã dự đoán",
+    "(V-ing) dự đoán",
+    "(n) sự dự đoán"
+   ]
+  },
+  "4": {
+   "q": "Các nhà phê bình ẩm thực cũng được trông đợi đánh giá cả dịch vụ và không khí của nhà hàng.",
+   "opts": [
+    "(v, nguyên mẫu) đánh giá",
+    "(v, ngôi thứ ba số ít) đánh giá",
+    "(V-ing) đánh giá",
+    "(n) sự đánh giá"
+   ]
+  },
+  "5": {
+   "q": "Chủ tiệc thường trả hoá đơn cho khách của mình.",
+   "opts": [
+    "lựa kỹ, bới tìm",
+    "bắt nạt, trêu chọc",
+    "nhắm từng cái một, hái",
+    "trả (hoá đơn); nhặt lên"
+   ]
+  },
+  "6": {
+   "q": "Đôi khi thực khách yêu cầu hoá đơn riêng, hay còn gọi là hoá đơn “tách”.",
+   "opts": [
+    "(n) cá tính",
+    "(adv) một cách riêng lẻ",
+    "(adj) riêng lẻ, cá nhân",
+    "(v) cá nhân hoá"
+   ]
+  },
+  "7": {
+   "q": "Những khách hàng khó tính nhất dường như lại là những người cho tiền boa ít nhất.",
+   "opts": [
+    "(v/n) đòi hỏi",
+    "(V-ed) đã đòi hỏi",
+    "(adj) khó tính, đòi hỏi cao",
+    "(adv) một cách khắt khe"
+   ]
+  },
+  "8": {
+   "q": "Chế biến món ăn không chỉ là chiên bánh hamburger; đó là một nghề được tôn trọng.",
+   "opts": [
+    "(v) tuyên bố, tự nhận",
+    "(V-ing) tuyên bố, tự nhận",
+    "(n) nghề nghiệp",
+    "(adj/n) chuyên nghiệp; chuyên gia"
+   ]
+  },
+  "9": {
+   "q": "Người tổ chức sự kiện phải điều phối toàn bộ sự kiện, chứ không chỉ chọn thực đơn.",
+   "opts": [
+    "(V-ed) đã điều phối",
+    "(V-ing) điều phối",
+    "(n) người điều phối",
+    "(v, nguyên mẫu) điều phối"
+   ]
+  },
+  "10": {
+   "q": "Người tổ chức cũng phải bảo đảm những người tham gia tuân theo mọi quy định của địa phương.",
+   "opts": [
+    "(V-ed) được quy định",
+    "(n, số nhiều) quy định",
+    "(V-ing) quy định",
+    "(v) quy định, điều chỉnh"
+   ]
+  }
+ },
+ "p6": {
+  "11-13": {
+   "title": "E-mail",
+   "text": "Đến: Robert Hughes\nTừ: Betsy Wyman\nTiêu đề: re: chỗ ăn uống\n\nChào Rob,\n\nMình đã nhận được tin nhắn của bạn hỏi về những chỗ có thể đưa khách hàng đi ăn tối. Mình có một [11] gợi ý tuyệt vời cho bạn. The Waterfall Room là một nhà hàng rất tuyệt vừa mở trên đại lộ Maple. Không khí dễ chịu và đồ ăn rất ngon. Nếu bạn [12] đến trước 6:30, bạn có thể dùng suất ăn tối đặc biệt—một bữa ba món đầy đủ kèm một ly rượu vang—chỉ với $30. Giá đó rất hời. Mình thực sự nghĩ đây là nơi tốt nhất trong thành phố để thưởng thức một bữa ăn [13] sang trọng với giá hợp lý. Cho mình biết bạn thấy thế nào nhé.\n\nBetsy",
+   "qs": {
+    "11": {
+     "opts": [
+      "(v) gợi ý",
+      "(V-ing) gợi ý",
+      "(n) lời gợi ý",
+      "(adj) dễ bị ảnh hưởng"
+     ]
+    },
+    "12": {
+     "opts": [
+      "đến nơi",
+      "đòi hỏi",
+      "hấp dẫn, kêu gọi",
+      "dự đoán"
+     ]
+    },
+    "13": {
+     "opts": [
+      "(adv) một cách sang trọng",
+      "(n) sự sang trọng",
+      "(n, số nhiều) khúc bi ca",
+      "(adj) sang trọng"
+     ]
+    }
+   }
+  },
+  "14-16": {
+   "title": "E-mail",
+   "text": "Đến: Sue Evans\nTừ: Ron Smith\nTiêu đề: bữa trưa ngày mai\n\nSue,\n\nGeorge sẽ vắng mặt ở văn phòng cả tuần, vì vậy việc đặt bữa trưa cho cuộc họp nhân viên ngày mai sẽ [14] thuộc trách nhiệm của cô. Chúng ta luôn đặt ở Sam's Deli. Chúng ta cần đủ cho 15 người. Hãy xem danh sách bánh mì kẹp của họ và đặt ba hoặc bốn loại khác nhau. [15] Đừng quên đặt cả nhiều món tráng miệng nữa. Mọi người luôn thích có món ngọt trong bữa ăn. Vui lòng bảo đảm đồ ăn [16] được giao trước trưa mai. Cảm ơn cô.\n\nRon",
+   "qs": {
+    "14": {
+     "opts": [
+      "nhặt lên, đón",
+      "thuộc trách nhiệm của",
+      "dựa vào",
+      "nhầm lẫn, trộn lẫn"
+     ]
+    },
+    "15": {
+     "opts": [
+      "No + forget (sai ngữ pháp)",
+      "Not + forget (thiếu “do”)",
+      "No + forgetting (sai cấu trúc)",
+      "đừng quên (mệnh lệnh phủ định)"
+     ]
+    },
+    "16": {
+     "opts": [
+      "(chủ động) giao",
+      "(bị động) được giao",
+      "(tiếp diễn) đang giao",
+      "(tương lai, chủ động) sẽ giao"
+     ]
+    }
+   }
+  },
+  "17-19": {
+   "title": "Đoạn văn",
+   "text": "Bạn có đủ tố chất để trở thành đầu bếp chuyên nghiệp không? Yêu cầu đầu tiên, dĩ nhiên, là niềm yêu thích nghệ thuật [17] nấu ăn. Trở thành đầu bếp chẳng có ý nghĩa gì nếu bạn không yêu món ngon. Bạn cũng cần sẵn sàng làm việc nhiều giờ vì đây là một nghề rất [18] đòi hỏi. Ngoài ra, bạn cần có tố chất lãnh đạo. Một đầu bếp đang hành nghề phải [19] điều phối công việc của mọi người trong bếp.",
+   "qs": {
+    "17": {
+     "opts": [
+      "mỹ (fine arts: mỹ thuật)",
+      "thị giác",
+      "thuộc về nấu ăn",
+      "biểu diễn"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v/n) đòi hỏi",
+      "(n) người đòi hỏi",
+      "(V-ed) đã đòi hỏi",
+      "(adj) đòi hỏi cao, vất vả"
+     ]
+    },
+    "19": {
+     "opts": [
+      "(to V) điều phối",
+      "(V-ing) điều phối",
+      "(v, ngôi thứ ba số ít) điều phối",
+      "(v, nguyên mẫu) điều phối"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {}
+}

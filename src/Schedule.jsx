@@ -1,4 +1,5 @@
-import { availableTests } from "./SourceSwitcher.jsx";
+import { vocabTests } from "./SourceSwitcher.jsx";
+import { names } from "./test-label.js";
 import React, { useState, useMemo } from "react";
 import {
   CalendarDays,
@@ -59,6 +60,11 @@ function HeatmapTooltip({ value }) {
     </div>
   );
 }
+// Các đề của nhóm từ trong ngày: "T1, T2" (bộ theo bài: "Bài 1–3")
+const sources = (words) => {
+  const tests = [...new Set(words.flatMap((w) => w.tests))];
+  return names.byLesson ? tests.length && names.list(tests) : tests.map((t) => "T" + t).join(", ");
+};
 export function StudyHeatmapView({ words, state, update, start, demo }) {
   const today = dateKey(),
     defaultStart = addDays(today, demo ? -29 : 0),
@@ -109,7 +115,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
     due = words.filter((w) => isDue(w, state, cutoff));
   const make = () => {
     try {
-      if (!pool.length) throw Error("Nhóm Test đã chọn chưa có từ vựng.");
+      if (!pool.length) throw Error(`Nhóm ${names.one} đã chọn chưa có từ vựng.`);
       const days = allocate(pool, begin, end, weekend);
       update((s) => ({
         ...s,
@@ -213,7 +219,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             <details>
               <summary>
                 {tests.length
-                  ? `Test ${[...tests].sort((a, b) => a - b).join(", ")}`
+                  ? names.list([...tests].sort((a, b) => a - b))
                   : `Tất cả ${words.length.toLocaleString("vi-VN")} từ`}
                 <ChevronRight size={13} />
               </summary>
@@ -224,9 +230,9 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                     checked={!tests.length}
                     onChange={() => T([])}
                   />{" "}
-                  Tất cả các Test
+                  Tất cả các {names.one === "Test" ? "Test" : names.many}
                 </label>
-                {availableTests.map((t) => (
+                {vocabTests.map((t) => (
                   <label key={t}>
                     <input
                       type="checkbox"
@@ -239,7 +245,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                         )
                       }
                     />{" "}
-                    Test {t}
+                    {names.long(t)}
                   </label>
                 ))}
               </div>
@@ -498,7 +504,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             [
               "01",
               "Từ mới",
-              `${assigned.length} từ · ${[...new Set(assigned.flatMap((w) => w.tests))].map((t) => "T" + t).join(", ") || "Nghỉ"}`,
+              `${assigned.length} từ · ${sources(assigned) || "Nghỉ"}`,
               selected < today && remaining.length
                 ? "Học bù"
                 : "Học",

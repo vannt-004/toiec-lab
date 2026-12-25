@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Số liệu tồn kho trên máy tính sẽ bị coi là không chính xác cho đến khi quản lý cửa hàng nhập dữ liệu kiểm đếm thực tế và điều chỉnh các con số.",
+   "opts": [
+    "(n) sự điều chỉnh",
+    "(v, ngôi thứ ba số ít) điều chỉnh",
+    "(adj) có thể điều chỉnh",
+    "(V-ed) đã điều chỉnh"
+   ]
+  },
+  "11": {
+   "q": "Việc kiểm soát hàng tồn kho không thể thực hiện tự động mà phải được làm bằng cách đếm hàng thực tế.",
+   "opts": [
+    "(adv) một cách tự động",
+    "(adj) tự động",
+    "(n) sự tự động hoá",
+    "(adj) được tự động hoá"
+   ]
+  },
+  "12": {
+   "q": "Đừng làm phiền nhân viên khi họ đang đếm hàng; họ cần tập trung.",
+   "opts": [
+    "(v) làm phiền",
+    "(n) sự quấy rầy",
+    "(adj, V-ing) gây lo ngại, làm phiền",
+    "(adv) một cách đáng lo ngại"
+   ]
+  },
+  "13": {
+   "q": "Việc có số liệu kiểm kê chính xác là một phản ánh tốt về năng lực của người quản lý cửa hàng.",
+   "opts": [
+    "(adv) một cách phản chiếu",
+    "(adj) có tính phản ánh",
+    "(v) phản ánh",
+    "(n) sự phản ánh"
+   ]
+  },
+  "14": {
+   "q": "Để quét mã vạch, bạn cần đưa mã vạch lướt qua ngay trước máy quét.",
+   "opts": [
+    "(n, v) lần quét; quét",
+    "(V-ed) đã quét",
+    "(V-ing) việc quét",
+    "(n) máy quét"
+   ]
+  },
+  "15": {
+   "q": "Nếu chúng ta trừ số hàng hư hỏng khỏi lượng tồn kho, số liệu của chúng ta sẽ phản ánh chính xác những gì hiện có.",
+   "opts": [
+    "(v) trừ đi",
+    "(V-ing) việc trừ đi",
+    "(V-ed) đã trừ đi",
+    "(n) phép trừ"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thông báo",
+   "text": "Thông báo\nCác máy tính tiền mới của chúng ta sẽ được lắp đặt vào cuối tuần để có thể bắt đầu sử dụng từ tuần sau. Lý do chính khiến chúng ta mua những máy mới này là chúng sẽ giúp theo dõi hàng tồn kho dễ dàng hơn. Khi bạn [16] quét món hàng khách mua vào máy, máy sẽ tự động ghi lại giao dịch đó trong hồ sơ tồn kho trên máy tính của chúng ta. Việc này sẽ giúp chúng ta theo dõi doanh số và đặt thêm hàng kịp thời. Nó sẽ giúp chúng ta khỏi phải làm công việc [17] tẻ nhạt là nhập dữ liệu vào máy tính bằng tay, đồng thời bảo đảm các con số được chính xác. Tất cả nhân viên phải tham dự một buổi tập huấn vào chiều thứ Sáu, trong đó các bạn sẽ học cách [18] vận hành các máy tính tiền mới. Hẹn gặp các bạn ở đó.",
+   "qs": {
+    "16": {
+     "opts": [
+      "quét (hiện tại đơn)",
+      "sẽ quét",
+      "đã quét",
+      "sắp quét (are going to)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "tẻ nhạt (adj)",
+      "sự tẻ nhạt (n)",
+      "sự kiên trì (n)",
+      "kiên trì (adj)"
+     ]
+    },
+    "18": {
+     "opts": [
+      "vận hành (V-ing)",
+      "vận hành (to V)",
+      "vận hành (ngôi thứ ba số ít)",
+      "vận hành (nguyên mẫu)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thông báo nội bộ",
+     "text": "Gửi: Toàn thể nhân viên cửa hàng\nTừ: Bill Jones, quản lý\nV/v: Tuần tới\n\nĐây là lời nhắc rằng chúng ta sẽ đóng cửa hàng hai ngày vào cuối tuần tới, thứ Sáu và thứ Bảy, để kiểm kê. Đây là công việc kéo dài và tẻ nhạt, và chúng tôi sẽ cần sự hỗ trợ của từng người trong các bạn để hoàn thành. Vì vậy, sẽ không có ngày nghỉ phép nào được duyệt trong thời gian đó. Trong quá trình kiểm kê, chúng ta sẽ xác minh các con số trong hồ sơ máy tính, làm rõ mọi chênh lệch có thể tìm thấy và điều chỉnh sổ sách khi cần. Chúng ta cần bảo đảm sổ sách phản ánh chính xác lượng hàng thực sự hiện có. Khi các bạn đến làm việc vào thứ Năm, người giám sát sẽ phân công nhiệm vụ cho các bạn. Một số bạn sẽ phải làm việc trong kho để đếm hàng thực tế, còn những người khác sẽ được yêu cầu làm việc trong văn phòng để nhập dữ liệu vào máy tính. Chúng ta sẽ không mở cửa lại cho đến thứ Ba tuần sau đó vì thứ Hai là ngày lễ toàn quốc. Tôi hy vọng điều đó sẽ cho các bạn cơ hội nghỉ ngơi đôi chút sau công việc lớn này. Xin cảm ơn trước sự hỗ trợ của các bạn trong công việc then chốt này."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Vì sao cửa hàng sẽ đóng cửa vào tuần tới?",
+     "opts": [
+      "Mọi người sẽ đi nghỉ.",
+      "Họ cần đếm hàng trong kho.",
+      "Nhân viên cần nghỉ ngơi.",
+      "Sẽ có một buổi tập huấn máy tính."
+     ]
+    },
+    "20": {
+     "q": "Ai sẽ phân công nhiệm vụ?",
+     "opts": [
+      "Người quản lý.",
+      "Các trợ lý.",
+      "Các giám sát viên.",
+      "Người lưu giữ sổ sách."
+     ]
+    },
+    "21": {
+     "q": "Khi nào cửa hàng mở cửa trở lại?",
+     "opts": [
+      "Thứ Hai.",
+      "Thứ Ba.",
+      "Thứ Năm.",
+      "Thứ Sáu."
+     ]
+    },
+    "22": {
+     "q": "Từ “adjust” gần nghĩa nhất với",
+     "opts": [
+      "nhập vào",
+      "viết",
+      "thay đổi",
+      "tạo ra"
+     ]
+    },
+    "23": {
+     "q": "Từ “crucial” gần nghĩa nhất với",
+     "opts": [
+      "quan trọng",
+      "nhàm chán",
+      "khó khăn",
+      "dài dòng"
+     ]
+    }
+   }
+  }
+ }
+}

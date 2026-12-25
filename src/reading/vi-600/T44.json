@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Bảo tàng may mắn được tặng một bộ sưu tập tác phẩm của một nghệ sĩ được ngưỡng mộ như vậy.",
+   "opts": [
+    "(n) sự ngưỡng mộ",
+    "(v) ngưỡng mộ",
+    "(adj, v-ed) được ngưỡng mộ",
+    "(v, ngôi thứ 3 số ít) ngưỡng mộ"
+   ]
+  },
+  "11": {
+   "q": "Khi Mimi bắt đầu sưu tầm đồ gốm, chồng cô ấy tặng cô các món gốm làm quà.",
+   "opts": [
+    "(n) bộ sưu tập",
+    "(adj, n) đáng sưu tầm; đồ sưu tầm",
+    "(V-ing) việc sưu tầm",
+    "(n) nhà sưu tầm"
+   ]
+  },
+  "12": {
+   "q": "Lời chỉ trích của giám tuyển về kế hoạch gây quỹ của bảo tàng có vẻ thiển cận.",
+   "opts": [
+    "(n) sự chỉ trích, phê bình",
+    "(n) nhà phê bình",
+    "(adj) hay chỉ trích; quan trọng",
+    "(v) chỉ trích"
+   ]
+  },
+  "13": {
+   "q": "Chúng tôi được yêu cầu phản hồi về đề xuất trước cuối tháng.",
+   "opts": [
+    "(adj) phản hồi nhanh, nhiệt tình",
+    "(n) sự phản hồi",
+    "(v) phản hồi",
+    "(V-ing) phản hồi"
+   ]
+  },
+  "14": {
+   "q": "Bảo tàng có lịch các tour tham quan có hướng dẫn viên.",
+   "opts": [
+    "(n số nhiều, v) các lịch trình; lên lịch",
+    "(v-ed) đã lên lịch; được lên lịch",
+    "(V-ing) việc lên lịch",
+    "(n, v) lịch trình; lên lịch"
+   ]
+  },
+  "15": {
+   "q": "Sau khi trở thành chuyên gia về hội hoạ lăng mộ Ai Cập, nhà sử học nghệ thuật ấy mất hứng thú với các loại hình nghệ thuật khác.",
+   "opts": [
+    "(v) chuyên về",
+    "(n) chuyên gia",
+    "(adv) đặc biệt, riêng",
+    "(adj) đặc biệt"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Cảm ơn quý khách đã đến thăm Bảo tàng Lịch sử. Tờ giới thiệu này được biên soạn để cung cấp thông tin giúp chuyến tham quan của quý khách thú vị hơn.\nTham quan các khu trưng bày\nCác khu trưng bày chính của chúng tôi nằm ở tầng một và tầng hai của bảo tàng. Chúng bao quát mọi khía cạnh của lịch sử địa phương cho đến ngày nay và được sắp xếp theo trình tự thời gian. Mời quý khách tham gia một trong các tour có hướng dẫn viên định kỳ của chúng tôi mà không phải trả thêm phí, hoặc quý khách có thể tự tham quan và xem các khu trưng bày một cách [16] thong thả.\n\nTour theo nhóm\nCác nhóm học sinh và những nhóm khác muốn tham quan bảo tàng có thể [17] đặt lịch các tour đặc biệt theo nhóm. Vui lòng liên hệ Văn phòng Tour của Bảo tàng để biết thêm thông tin.\n\nHiệu sách Bảo tàng\nHiệu sách Bảo tàng nằm ở tầng một, cạnh quán ăn tự phục vụ. Cửa hàng này chuyên về sách lịch sử địa phương. Tại đây cũng có bán quà lưu niệm. Để [18] đáp lại yêu cầu của nhiều khách tham quan, giờ mở cửa của hiệu sách đã được kéo dài. Hiện hiệu sách mở cửa hằng ngày từ 10 giờ sáng đến 6 giờ chiều.",
+   "qs": {
+    "16": {
+     "opts": [
+      "vết thương, tổn thương",
+      "quân đoàn; đông đảo",
+      "sổ cái",
+      "sự nhàn rỗi, thong thả (at your leisure)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(v, nguyên mẫu) đặt lịch",
+      "(V-ing) việc đặt lịch",
+      "(to V) để đặt lịch",
+      "(sai ngữ pháp) có lịch"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(adj) có trách nhiệm",
+      "(adj) phản hồi nhanh, nhiệt tình",
+      "(n) sự đáp lại (in response to)",
+      "(v) đáp lại"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Tờ giới thiệu",
+     "text": "Hầu hết du khách đến thành phố của chúng tôi đều dành thời gian tham quan một vài trong số nhiều bảo tàng đã làm nên tên tuổi của thành phố. Bảo tàng Nghệ thuật Thành phố, Bảo tàng Lịch sử, Bảo tàng Nghiên cứu Khoa học của Đại học Quốc gia và Sảnh Tổng thống là những điểm đến được khách tham quan bảo tàng ưa chuộng nhất. Bảo tàng Giao thông Quốc gia, hiện đang được cải tạo, dự kiến mở cửa trở lại vào năm sau với nhiều khu trưng bày hơn và giờ mở cửa kéo dài hơn.\n\nKhách đến Bảo tàng Nghệ thuật Thành phố có thể chiêm ngưỡng bộ sưu tập tranh của các hoạ sĩ địa phương cũng như những tác phẩm nghệ thuật nổi tiếng từ khắp nơi trên thế giới. Bộ sưu tập của bảo tàng bao quát nhiều nghệ sĩ và phong cách khác nhau, và giới phê bình đã gọi đây là một trong những bộ sưu tập quan trọng nhất thế giới. Các lớp học nghệ thuật của bảo tàng mang đến cho cả người học nghiêm túc lẫn người học cho vui cơ hội khám phá thế giới biểu đạt nghệ thuật. Bảo tàng Lịch sử có các triển lãm luân phiên tập trung vào nhiều khía cạnh lịch sử của đất nước, cùng một bộ sưu tập thường trực gồm chân dung các tổng thống. Triển lãm đặc biệt mùa hè này tập trung vào lịch sử thời trang. Bảo tàng Nghiên cứu Khoa học của Đại học Quốc gia chuyên trưng bày về các nghiên cứu được thực hiện tại trường. Nơi đây cũng có một khu trưng bày đặc biệt dành cho trẻ em, nơi các em được trực tiếp chạm vào và thử nghiệm.\n\nTất cả các bảo tàng đều có cùng giá vé vào cửa: $10 cho người lớn và $5 cho trẻ em. Vé tuần đặc biệt giá $35, có bán tại mọi bảo tàng, cho phép người giữ vé vào tất cả các bảo tàng của thành phố trong một tuần. Vé này đặc biệt phù hợp với du khách từ nơi khác đến vì nó cho họ cơ hội thong thả tham quan tất cả các bảo tàng."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Tờ giới thiệu này dành cho ai?",
+     "opts": [
+      "Nhân viên bảo tàng.",
+      "Nhà sử học.",
+      "Sinh viên.",
+      "Khách du lịch."
+     ]
+    },
+    "20": {
+     "q": "Có thể xem chân dung các tổng thống ở đâu?",
+     "opts": [
+      "Bảo tàng Nghệ thuật Thành phố.",
+      "Bảo tàng Lịch sử.",
+      "Bảo tàng của Đại học Quốc gia.",
+      "Sảnh Tổng thống."
+     ]
+    },
+    "21": {
+     "q": "Giá vé bảo tàng một ngày cho người lớn là bao nhiêu?",
+     "opts": [
+      "$3.50.",
+      "$5.",
+      "$10.",
+      "$35."
+     ]
+    },
+    "22": {
+     "q": "Từ “admire” gần nghĩa nhất với cụm nào?",
+     "opts": [
+      "ngắm nhìn",
+      "trông cậy vào",
+      "tra cứu",
+      "tìm kiếm"
+     ]
+    },
+    "23": {
+     "q": "Từ “significant” gần nghĩa nhất với từ nào?",
+     "opts": [
+      "lớn",
+      "đa dạng",
+      "thú vị",
+      "quan trọng"
+     ]
+    }
+   }
+  }
+ }
+}

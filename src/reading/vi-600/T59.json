@@ -1,0 +1,187 @@
+{
+ "p5": {
+  "1": {
+   "q": "Phim ảnh có lẽ là hình thức giải trí phổ biến nhất ở Hoa Kỳ.",
+   "opts": [
+    "(v) giải trí, làm vui",
+    "(V-ed) được giải trí",
+    "(V-ing / adj) giải trí; thú vị",
+    "(n) sự giải trí"
+   ]
+  },
+  "2": {
+   "q": "Truyền hình đã ảnh hưởng sâu sắc đến xã hội.",
+   "opts": [
+    "(v/n) ảnh hưởng",
+    "(V-ed/V3) đã ảnh hưởng",
+    "(V-ing) ảnh hưởng",
+    "(adj) có ảnh hưởng"
+   ]
+  },
+  "3": {
+   "q": "Diễn viên có thể dành quá nhiều cũng như quá ít thời gian để tập dượt.",
+   "opts": [
+    "(v, nguyên mẫu) tập dượt",
+    "(V-ed) đã tập dượt",
+    "(V-ing) tập dượt",
+    "(n) buổi tập dượt"
+   ]
+  },
+  "4": {
+   "q": "Ngay cả khi buổi diễn đã hết vé, đôi khi vẫn có thể vào xem.",
+   "opts": [
+    "(nguyên mẫu) bán hết",
+    "sell + on: bán lại",
+    "(V3) đã bán tống đi",
+    "(V3) đã bán hết vé"
+   ]
+  },
+  "5": {
+   "q": "Nhạc giao hưởng rất có lợi cho sự thư giãn.",
+   "opts": [
+    "(n) sự thư giãn",
+    "(adj) thư thái",
+    "(v, ngôi thứ ba số ít) thư giãn",
+    "(v, nguyên mẫu) thư giãn"
+   ]
+  },
+  "6": {
+   "q": "Không có âm nhạc hay hay dở, chỉ có loại nhạc hợp hoặc không hợp với gu của bạn.",
+   "opts": [
+    "(n, số ít) gu, sở thích",
+    "(n, số nhiều) gu, sở thích",
+    "(V-ed) đã nếm",
+    "(V-ing) nếm"
+   ]
+  },
+  "7": {
+   "q": "Các hiện vật mới mua về là một trong những khía cạnh thú vị nhất của công việc ở bảo tàng.",
+   "opts": [
+    "(v, nguyên mẫu) có được, mua được",
+    "(n, số nhiều) hiện vật mới mua về",
+    "(v, ngôi thứ ba số ít) có được",
+    "(adj) hám lợi, thích sở hữu"
+   ]
+  },
+  "8": {
+   "q": "Đôi khi tôi nhìn một bức tranh nổi tiếng và tự hỏi vì sao nó được coi là quan trọng hơn những bức ở hai bên.",
+   "opts": [
+    "(v) biểu thị",
+    "(V-ed) đã biểu thị",
+    "(adj) quan trọng, đáng kể",
+    "(adv) một cách đáng kể"
+   ]
+  },
+  "9": {
+   "q": "Internet phát tán thông tin nhanh hơn bất kỳ phương tiện nào khác.",
+   "opts": [
+    "(v, nguyên mẫu) phát tán",
+    "(v, ngôi thứ ba số ít) phát tán",
+    "(n) sự phát tán",
+    "(V-ing) phát tán"
+   ]
+  },
+  "10": {
+   "q": "Trong bất kỳ phương tiện truyền thông nào, tin tức chỉ là những gì biên tập viên quyết định là tin tức.",
+   "opts": [
+    "(v, nguyên mẫu) quyết định",
+    "(v, ngôi thứ ba số ít) quyết định",
+    "(n, số ít) quyết định",
+    "(n, số nhiều) quyết định"
+   ]
+  }
+ },
+ "p6": {
+  "11-13": {
+   "title": "Đoạn văn",
+   "text": "Nhờ đầu đĩa DVD và truyền hình cáp, người ta không còn phải ra khỏi nhà để tìm [11] trò giải trí. Các gia đình có thể xem phim thoải mái ngay trong phòng khách nhà mình. Tuy nhiên, đi xem phim ở rạp vẫn là một cách được ưa chuộng để tận hưởng buổi tối cuối tuần. Nhiều người thích đến rạp vì họ muốn xem phim mới ngay khi phim [12] được phát hành. Họ cũng có thể [13] thích dành buổi tối ở nơi đông người hơn là yên tĩnh ở nhà.",
+   "qs": {
+    "11": {
+     "opts": [
+      "(v) giải trí, làm vui",
+      "(V-ed) được giải trí",
+      "(V-ing / adj) giải trí; thú vị",
+      "(n) sự giải trí"
+     ]
+    },
+    "12": {
+     "opts": [
+      "(v, chủ động) phát hành",
+      "(V-ed) đã phát hành",
+      "(bị động, hiện tại) được phát hành",
+      "(bị động, tương lai) sẽ được phát hành"
+     ]
+    },
+    "13": {
+     "opts": [
+      "thích hơn",
+      "hoãn lại",
+      "tham khảo, giới thiệu",
+      "suy ra"
+     ]
+    }
+   }
+  },
+  "14-16": {
+   "title": "Đoạn văn",
+   "text": "Nếu bạn đang tìm một hoạt động mà cả gia đình đều có thể thích, hãy cân nhắc đến thăm một trong những bảo tàng tuyệt vời của thành phố chúng ta. Đó là cách hoàn hảo để [14] kết hợp niềm vui với việc học hỏi. Tuỳ theo sở thích của gia đình, bạn có thể [15] chọn đến bảo tàng khoa học, lịch sử hoặc nghệ thuật. Nếu con bạn đã lớn, các em sẽ muốn xem những khu trưng bày mình đặc biệt quan tâm và dành thời gian xem [16] kỹ từng khu. Trẻ nhỏ có khoảng thời gian tập trung ngắn hơn. Các bảo tàng có khu trưng bày tương tác là phù hợp nhất với các em.",
+   "qs": {
+    "14": {
+     "opts": [
+      "tách ra",
+      "kết hợp",
+      "tập dượt",
+      "đăng ký dài hạn"
+     ]
+    },
+    "15": {
+     "opts": [
+      "(quá khứ đơn) đã chọn",
+      "(n) sự lựa chọn",
+      "(v, nguyên mẫu) chọn",
+      "(adj) kén chọn"
+     ]
+    },
+    "16": {
+     "opts": [
+      "(adj) kỹ lưỡng",
+      "(prep) xuyên qua",
+      "(n/v) suy nghĩ; đã nghĩ",
+      "(conj) mặc dù"
+     ]
+    }
+   }
+  },
+  "17-19": {
+   "title": "Đoạn văn",
+   "text": "Vở kịch mới, Sunflower Sunset, đã ra mắt tại Nhà hát Westwood tối qua. Rất nhiều công sức đã được bỏ ra cho vở diễn này. Các diễn viên [17] đã tập dượt trong nhiều tháng, và một bối cảnh sân khấu công phu đã được dựng lên. Đáng tiếc, công sức đó không cứu được lời thoại tẻ nhạt. Dễ dàng nhận thấy [18] khán giả chán ngán—tiếng ngáy vang lên khắp nhà hát, và nhiều người bỏ về trước khi vở kịch kết thúc. Các diễn viên đã rất nỗ lực trong [19] phần trình diễn của mình, nhưng diễn xuất hay nhất thế giới cũng không cứu nổi một vở kịch có kịch bản kém.",
+   "qs": {
+    "17": {
+     "opts": [
+      "(v, hiện tại) tập dượt",
+      "(quá khứ đơn) đã tập dượt",
+      "(tương lai) sẽ tập dượt",
+      "(tiếp diễn) đang tập dượt"
+     ]
+    },
+    "18": {
+     "opts": [
+      "âm thanh",
+      "buổi thử vai",
+      "khán giả",
+      "sự táo bạo, sự cả gan"
+     ]
+    },
+    "19": {
+     "opts": [
+      "(v) trình diễn",
+      "(n) người trình diễn",
+      "(adj) có thể trình diễn",
+      "(n) phần trình diễn"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {}
+}

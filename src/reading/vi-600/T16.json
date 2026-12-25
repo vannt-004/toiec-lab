@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Khó mà biết đôi giày này có thoải mái hay không vì da quá cứng.",
+   "opts": [
+    "(n, v) sự thoải mái; an ủi",
+    "(adv) một cách thoải mái",
+    "(adj) thoải mái, dễ chịu",
+    "(adj) mang tính an ủi, vỗ về"
+   ]
+  },
+  "11": {
+   "q": "Nhờ cửa hàng làm ăn thành công, các chủ tiệm bắt đầu lên kế hoạch mở rộng sang một địa điểm lớn hơn.",
+   "opts": [
+    "(n) sự mở rộng",
+    "(v) mở rộng",
+    "(n) dải rộng, khoảng không bao la",
+    "(V-ed) đã mở rộng"
+   ]
+  },
+  "12": {
+   "q": "Tôi muốn xem xét kỹ vấn đề này với bạn, nhưng hôm nay tôi không có thời gian.",
+   "opts": [
+    "(adj) mang tính thăm dò",
+    "(n) sự thăm dò, khám phá",
+    "(n) nhà thám hiểm",
+    "(v) xem xét kỹ, khám phá"
+   ]
+  },
+  "13": {
+   "q": "Chính sách công ty chúng tôi từng bắt buộc nhân viên nam phải để tóc ngắn, nhưng chính sách đó bị coi là phân biệt giới tính.",
+   "opts": [
+    "(v, nguyên mẫu) bắt buộc, quy định",
+    "(v, ngôi thứ ba số ít) bắt buộc",
+    "(V-ed) đã bắt buộc",
+    "(adj) có tính bắt buộc"
+   ]
+  },
+  "14": {
+   "q": "Khi chọn hàng hoá cho các tủ trưng bày, bạn hãy nhớ đưa vào cả quà tặng và quần áo theo mùa.",
+   "opts": [
+    "(n) thương nhân",
+    "(n, số nhiều) các thương nhân",
+    "(n) hàng hoá",
+    "(n) việc trưng bày và xúc tiến bán hàng"
+   ]
+  },
+  "15": {
+   "q": "Chúng tôi tuân thủ nghiêm ngặt chính sách của cửa hàng là chỉ đặt hàng riêng những sản phẩm đã được thanh toán trước.",
+   "opts": [
+    "(n) sự nghiêm ngặt",
+    "(adj) nghiêm ngặt",
+    "(adv) một cách nghiêm ngặt",
+    "(adj, so sánh nhất) nghiêm ngặt nhất"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Các tín đồ săn hàng giảm giá chú ý!\nCửa hàng bách hoá Greene's đang có đợt giảm giá lớn nhất từ trước đến nay. Từng món hàng trong cửa hàng đều được bán với giá không thể tin nổi. Đúng vậy — tất cả hàng hoá, bao gồm quần áo, giày dép, đồ chơi, dụng cụ thể thao, đồ nội thất gia đình, đĩa nhạc và thiết bị âm nhạc, đều giảm từ 25 đến 75 phần trăm so với giá thường ngày.\n* Bạn luôn muốn [16] khám phá thế giới dưới nước? Chúng tôi có thiết bị lặn đang giảm giá 50 phần trăm.\n* Bạn có muốn ngủ trên một chiếc giường [17] thoải mái hơn không? Giá giường, nệm và nội thất phòng ngủ đã được giảm 35 phần trăm.\n* Bạn mơ ước [18] mở rộng bộ sưu tập CD của mình? Giờ đây bạn có thể làm điều đó với mức giá quá phải chăng. Tất cả đĩa CD, gồm nhạc cổ điển, jazz, rock và pop, đang được bán ba đĩa với giá một đĩa.\nHãy đến Greene's để mua được những món hời có một không hai trong đời. Đợt giảm giá kết thúc vào Chủ nhật.",
+   "qs": {
+    "16": {
+     "opts": [
+      "khám phá (nguyên mẫu)",
+      "khám phá (ngôi thứ ba số ít)",
+      "khám phá (to V)",
+      "khám phá (V-ing)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "sự thoải mái (n)",
+      "chăn bông (n)",
+      "thoải mái (adj)",
+      "một cách thoải mái (adv)"
+     ]
+    },
+    "18": {
+     "opts": [
+      "sẽ mở rộng",
+      "có thể mở rộng",
+      "sự mở rộng (n)",
+      "mở rộng (V-ing)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Thiết kế không gian bán lẻ đòi hỏi phải lên kế hoạch cẩn thận. Cần chú ý đến những gì nghiên cứu cho chúng ta biết về hành vi người tiêu dùng. Cửa hàng phải được thiết kế sao cho người mua sắm thấy thoải mái. Các lối đi nên đủ rộng để người mua sắm có thể đi lại dễ dàng. Hàng hoá nên được đặt ở chỗ người mua dễ nhìn thấy. Không nên đặt bất cứ thứ gì trên kệ cao ngoài tầm với. Ánh sáng và âm nhạc dễ chịu cũng góp phần tạo sự thoải mái và cảm giác dễ chịu cho người mua sắm. Những người mua sắm cảm thấy vui vẻ và thư giãn sẽ mua nhiều hơn.\n\nKhi sắp xếp hàng hoá trong cửa hàng, cần lưu ý đến xu hướng của từng mùa. Chẳng hạn, đồ dùng dã ngoại và đi biển nên được trưng bày ở vị trí nổi bật vào mùa hè, còn quần áo ấm nên được giới thiệu vào mùa đông. Khi đó, người mua sắm sẽ quay lại cửa hàng vì họ thấy đây là nơi cung cấp những thứ mình cần.\n\nCần có nhiều quầy tính tiền để tránh cảnh xếp hàng dài. Nhiều người không chịu nổi việc chờ đợi lâu, và những hàng dài ở quầy tính tiền khiến khách mua sắm ngại đến cửa hàng. Nhiều cửa hàng hiện đang dùng quầy tự tính tiền, mặc dù chúng vẫn chưa được người mua sắm hoàn toàn chấp nhận. Các quầy này thường khó hiểu khi sử dụng, và nhiều người thấy chúng thiếu tình người. Nhân viên thu ngân bằng xương bằng thịt theo kiểu truyền thống vẫn được ưa chuộng ở hầu hết các điểm bán lẻ. Vì vậy, việc cửa hàng có ít nhất vài quầy tính tiền đầy đủ dịch vụ do nhân viên thu ngân phụ trách vẫn được coi là bắt buộc.\n\nKhi cửa hàng được thiết kế hợp lý, người mua sắm có trải nghiệm dễ chịu và sẽ muốn quay lại. Điều này giúp ích cho kết quả kinh doanh của chủ cửa hàng, mà cụ thể dĩ nhiên là doanh số tăng."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Theo bài báo, những người mua sắm nào mua nhiều hơn?",
+     "opts": [
+      "Những người có nhiều tiền hơn.",
+      "Những người với tới được các kệ cao.",
+      "Những người cảm thấy thoải mái trong cửa hàng.",
+      "Những người mua sắm vào mùa hè."
+     ]
+    },
+    "20": {
+     "q": "Bài báo nói gì về quầy tự tính tiền?",
+     "opts": [
+      "Chúng được ưa chuộng ở khắp nơi.",
+      "Không phải lúc nào chúng cũng dễ sử dụng.",
+      "Chúng mang tính thân mật, gần gũi.",
+      "Chúng là bắt buộc."
+     ]
+    },
+    "21": {
+     "q": "Theo bài báo, điều gì quan trọng nhất đối với chủ cửa hàng?",
+     "opts": [
+      "Doanh số cao hơn.",
+      "Ánh sáng và âm nhạc.",
+      "Nhân viên thu ngân dễ mến.",
+      "Lối đi rộng."
+     ]
+    },
+    "22": {
+     "q": "Từ “behavior” gần nghĩa nhất với",
+     "opts": [
+      "câu hỏi",
+      "mong muốn",
+      "mối quan tâm",
+      "hành động"
+     ]
+    },
+    "23": {
+     "q": "Từ “bear” gần nghĩa nhất với",
+     "opts": [
+      "chịu đựng",
+      "hiểu",
+      "từ chối",
+      "giảm bớt"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Bạn có cần chúng tôi hỗ trợ về chi tiết nào của buổi tối nay không?",
+   "opts": [
+    "(v) hỗ trợ",
+    "(V-ing) hỗ trợ",
+    "(n) sự hỗ trợ",
+    "(n) trợ lý, người phụ tá"
+   ]
+  },
+  "11": {
+   "q": "Sự kiện diễn ra không suôn sẻ vì người điều phối tổ chức kém.",
+   "opts": [
+    "(n) người điều phối",
+    "(n) sự phối hợp, sự điều phối",
+    "(v-ed) đã điều phối; được phối hợp",
+    "(v, ngôi thứ 3 số ít) điều phối"
+   ]
+  },
+  "12": {
+   "q": "Nói chung, sự kiện được tổ chức kém.",
+   "opts": [
+    "(adj) chung, tổng quát",
+    "(adv) nói chung, nhìn chung",
+    "(n) tính tổng quát",
+    "(n, số nhiều) những điều khái quát"
+   ]
+  },
+  "13": {
+   "q": "Khi người tổ chức sự kiện nhìn thấy phòng khiêu vũ của khách sạn, bà biết kích thước không lý tưởng, nhưng giá thì hợp lý.",
+   "opts": [
+    "(adj) lý tưởng",
+    "(adv) một cách lý tưởng",
+    "(v) lý tưởng hoá",
+    "(n) người theo chủ nghĩa lý tưởng"
+   ]
+  },
+  "14": {
+   "q": "Joshua đã nghỉ việc và khởi nghiệp riêng với nghề tổ chức sự kiện.",
+   "opts": [
+    "(v-ed) đã lên kế hoạch; được lên kế hoạch",
+    "(n số nhiều, v) kế hoạch; lên kế hoạch",
+    "(n) người lên kế hoạch, người tổ chức",
+    "(n, V-ing) việc lên kế hoạch"
+   ]
+  },
+  "15": {
+   "q": "Giống như các nhà hàng, đơn vị cung cấp tiệc phải tuân theo các quy định về xử lý thực phẩm an toàn.",
+   "opts": [
+    "(v) quản lý, điều chỉnh",
+    "(n, số nhiều) quy định",
+    "(adj) thuộc về quản lý, quy định",
+    "(V-ing) quản lý, điều chỉnh"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Điều quan trọng nhất khi [16] lên kế hoạch cho một sự kiện thành công là dành cho mình thật nhiều thời gian chuẩn bị. Bạn không nên để những chi tiết quan trọng đến phút chót. Lý tưởng nhất là bạn nên dành vài tuần để lên kế hoạch cho sự kiện, hoặc vài tháng nếu đó là một sự kiện lớn. Bước đầu tiên là tìm một [17] địa điểm phù hợp cho sự kiện. Bạn cần một nơi dễ chịu và thuận tiện. Bạn cũng cần một nơi có kích thước phù hợp. Nếu bạn ước chừng được số khách có thể sẽ đến dự, việc tính [18] kích thước căn phòng cần dùng sẽ rất dễ. Nhiều nơi cho thuê phòng tổ chức sự kiện cũng có thể cung cấp đồ ăn và chương trình giải trí, và cũng có thể hỗ trợ bạn lên kế hoạch.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v, n) lên kế hoạch; kế hoạch",
+      "(v, ngôi thứ 3 số ít; n số nhiều) lên kế hoạch; các kế hoạch",
+      "(to V) để lên kế hoạch",
+      "(V-ing) việc lên kế hoạch"
+     ]
+    },
+    "17": {
+     "opts": [
+      "địa điểm",
+      "sân khấu; giai đoạn",
+      "trợ lý",
+      "quy định"
+     ]
+    },
+    "18": {
+     "opts": [
+      "vải dệt gân (dimity)",
+      "bộ điều chỉnh độ sáng đèn",
+      "kích thước",
+      "sự giảm bớt"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Hãy tổ chức sự kiện tiếp theo của bạn tại\nStarlight Hotel\nKhách sạn tráng lệ nhất Weston\n\nBạn đang lên kế hoạch cho một buổi liên hoan, yến tiệc, tiệc chiêu đãi hay hội nghị? Chúng tôi có địa điểm lý tưởng dành cho bạn. Chúng tôi có thể phục vụ các nhóm ở mọi quy mô. Hãy chọn một trong những phòng sự kiện trang nhã của chúng tôi:\n\nPhòng Garden View — chứa tối đa 100 người\nPhòng Starlight — chứa tối đa 200 người\nBanquet Hall — chứa tối đa 250 người\nStardust Ballroom — chứa tối đa 350 người\n\nChúng tôi sẵn sàng hỗ trợ bạn lên kế hoạch về đồ ăn, chương trình giải trí, thiệp mời và trang trí.\n\nChúng tôi có vị trí thuận tiện ngay giữa khu vui chơi giải trí ở trung tâm thành phố, gần các tuyến xe buýt và tàu điện ngầm chính.\n\nLiên hệ Prisca Haines, Điều phối viên Địa điểm\nđiện thoại: 953-9172\ne-mail: p_haines@starlight.com"
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Prisca Haines\nTừ: Peter Richards\nChủ đề: Phòng tổ chức sự kiện\nNgày: 22 tháng 9\n\nKính gửi bà Haines,\n\nTôi đã thấy quảng cáo về các phòng sự kiện tại Starlight Hotel trên tờ Weston Daily News ngày 20 tháng 9. Tôi đang điều phối buổi tiệc trao giải thường niên của công ty chúng tôi, sẽ được tổ chức vào ngày 18 tháng sau. Chúng tôi muốn tổ chức một buổi tiệc đơn giản nhưng trang nhã. Chúng tôi dự kiến không quá khoảng 75–85 khách. Chúng tôi muốn có một bữa tối, tiếp theo là các bài phát biểu và phần trao giải. Ngoài ra, chúng tôi không định có chương trình giải trí đặc biệt nào. Tôi muốn trao đổi với bà về thực đơn. Lý tưởng nhất là chúng tôi có thể cho khách chọn giữa một món chính có thịt và một món chính chay. Tôi muốn biết bếp của khách sạn có thể đáp ứng điều đó không, và cụ thể bà sẽ gợi ý những món nào.\n\nVui lòng gọi cho tôi trước cuối tuần để bàn về việc lên kế hoạch cho sự kiện này. Bà có thể liên lạc với tôi theo số 953-0955. Xin cảm ơn bà.\n\nPeter Richards"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Buổi tiệc của công ty sẽ diễn ra khi nào?",
+     "opts": [
+      "Cuối tuần này.",
+      "Ngày 20 tháng 9.",
+      "Ngày 22 tháng 9.",
+      "Ngày 18 tháng 10."
+     ]
+    },
+    "20": {
+     "q": "Bà Haines có lẽ sẽ gợi ý phòng nào cho buổi tiệc?",
+     "opts": [
+      "Phòng Garden View.",
+      "Phòng Starlight.",
+      "Banquet Hall.",
+      "Stardust Ballroom."
+     ]
+    },
+    "21": {
+     "q": "Ông Richards sẽ cần hỗ trợ về việc gì?",
+     "opts": [
+      "Chương trình giải trí.",
+      "Việc trang trí.",
+      "Thiệp mời.",
+      "Đồ ăn."
+     ]
+    },
+    "22": {
+     "q": "Từ “ideal” trong quảng cáo gần nghĩa nhất với từ nào?",
+     "opts": [
+      "rộng lớn",
+      "hoàn hảo",
+      "đẹp",
+      "thuận tiện"
+     ]
+    },
+    "23": {
+     "q": "Từ “coordinating” trong e-mail gần nghĩa nhất với từ nào?",
+     "opts": [
+      "đăng cai, chủ trì",
+      "trình bày",
+      "sắp xếp, tổ chức",
+      "thảo luận"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "T35-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Số khách chính xác là mười người.",
+     "B": "Địa điểm này rất lý tưởng để làm sân chơi.",
+     "C": "Quy định hạn chế đỗ xe vào ban đêm.",
+     "D": "Bữa tiệc được tổ chức trong phòng khiêu vũ."
+    },
+    "why": "Chọn (D): câu này tả một bữa tiệc lớn (banquet) được tổ chức (be staged) trong phòng khiêu vũ của khách sạn, nhà hàng (ballroom). (A) nêu số khách chính xác là mười, trong khi tiệc trong ảnh có rất đông khách; (B) và (C) nói về sân chơi và quy định đỗ xe, không liên quan.\nLưu ý: sách in đáp án (A) nhưng không khớp bài nghe hoặc ảnh nên đã được sửa."
+   }
+  }
+ },
+ "T35-02": {
+  "qs": {
+   "2": {
+    "question": "Anh/chị cho tôi biết đại khái số khách dự kiến được không?",
+    "options": {
+     "A": "Đó là con số lý tưởng.",
+     "B": "Khoảng 150 người sẽ tham dự.",
+     "C": "Nói chung tôi có kỳ vọng tốt."
+    },
+    "why": "Chọn (B): đưa ra con số ước chừng, đúng điều được hỏi (a general idea = ước lượng đại khái). (A) dùng ideal gần âm với idea và lặp number; (C) dùng generally, expectations cùng gốc với general, expect."
+   }
+  }
+ },
+ "T35-03": {
+  "qs": {
+   "3": {
+    "question": "Chúng ta cần chuẩn bị trước bao lâu?",
+    "options": {
+     "A": "Sự kiện chắc kéo dài khoảng ba, bốn tiếng.",
+     "B": "Lần trước tôi là trưởng nhóm.",
+     "C": "Phải đặt hội trường trước một tháng."
+    },
+    "why": "Chọn (C): lead time là khoảng thời gian cần để chuẩn bị trước, nên “trước một tháng” là câu trả lời đúng. (A) nói sự kiện kéo dài bao lâu; (B) dùng leader, time để đánh lừa vì giống lead time."
+   }
+  }
+ },
+ "T35-04-06": {
+  "turns": [
+   "Anh tìm được địa điểm lý tưởng cho tiệc cưới của mình rồi. Diện tích vừa đúng, và người quản lý sẽ giúp mình sắp xếp mọi chi tiết.",
+   "Nhưng anh chưa nói cho em biết chỗ đó ở đâu.",
+   "Ở câu lạc bộ Berkshire Country Club. Đúng y những gì mình muốn, lại có nhiều chỗ đỗ xe. Anh muốn em đến xem ngay vì mình phải ký hợp đồng trước cuối tuần này.",
+   "Chuyện đó không khó. Em rảnh cả ngày. Mình đi xem luôn đi."
+  ],
+  "qs": {
+   "4": {
+    "question": "Hai người đang bàn về điều gì?",
+    "options": {
+     "A": "Người điều phối đám cưới.",
+     "B": "Địa điểm tổ chức tiệc cưới.",
+     "C": "Đồ trang trí cho buổi tiệc.",
+     "D": "Ngày cưới."
+    },
+    "why": "Chọn (B) “The place for the wedding reception”.\nDẫn chứng: “I've found the ideal site for our wedding reception.” (Anh tìm được địa điểm lý tưởng cho tiệc cưới của mình rồi.)\nParaphrase: site (địa điểm) = place (nơi chốn)."
+   },
+   "5": {
+    "question": "Người đàn ông muốn tổ chức tiệc cưới ở đâu?",
+    "options": {
+     "A": "Ở một khách sạn.",
+     "B": "Trong một công viên.",
+     "C": "Ở một câu lạc bộ.",
+     "D": "Ở sân sau nhà anh ấy."
+    },
+    "why": "Chọn (C) “At a club”.\nDẫn chứng: “It's at the Berkshire Country Club.” (Ở câu lạc bộ Berkshire Country Club.)\nParaphrase: Bẫy (B): bài có parking (chỗ đỗ xe), không phải park (công viên)."
+   },
+   "6": {
+    "question": "Khi nào họ phải ký hợp đồng?",
+    "options": {
+     "A": "Ngay bây giờ.",
+     "B": "Lát nữa trong hôm nay.",
+     "C": "Trong tuần này.",
+     "D": "Bốn tuần nữa."
+    },
+    "why": "Chọn (C) “This week”.\nDẫn chứng: “we have to sign the contract before the end of the week” (mình phải ký hợp đồng trước cuối tuần này)\nParaphrase: before the end of the week (trước cuối tuần) = this week (trong tuần này). Bẫy (A): “ngay bây giờ” là lúc đi xem địa điểm."
+   }
+  }
+ },
+ "T35-07-09": {
+  "turns": [
+   "Tôi đang điều phối kế hoạch cho sự kiện lớn sắp tới của chúng ta: bữa tiệc cuối năm của văn phòng. Tom đang hỗ trợ tôi, và chúng tôi đã họp với nhau vài lần. Đến tháng sau sự kiện mới diễn ra nên chúng tôi có dư thời gian chuẩn bị. Hiện giờ chúng tôi đang tìm một địa điểm gần văn phòng và không quá nhỏ để tổ chức. Các bạn đều biết đây là buổi tiệc thân mật, sẽ không có nghi lễ hay diễn văn gì. Tuy vậy, chúng tôi không thể chỉ ước chừng số người tham dự. Chúng tôi cần con số chính xác trước cuối tuần này, nên nếu bạn định tham dự thì vui lòng báo sớm cho chúng tôi."
+  ],
+  "qs": {
+   "7": {
+    "question": "Sự kiện nào đang được lên kế hoạch?",
+    "options": {
+     "A": "Một cuộc họp.",
+     "B": "Một lễ trao giải.",
+     "C": "Một buổi khiêu vũ trang trọng.",
+     "D": "Một bữa tiệc của văn phòng."
+    },
+    "why": "Chọn (D) “An office party”.\nDẫn chứng: “our next big event, the year-end office party” (sự kiện lớn sắp tới của chúng ta: bữa tiệc cuối năm của văn phòng)\nParaphrase: Bẫy (B), (C): bài nói sự kiện là informal (thân mật) và không có ceremony (nghi lễ)."
+   },
+   "8": {
+    "question": "Khi nào sự kiện diễn ra?",
+    "options": {
+     "A": "Tuần sau.",
+     "B": "Tháng sau.",
+     "C": "Vào buổi chiều.",
+     "D": "Cuối tuần sau."
+    },
+    "why": "Chọn (B) “Next month”.\nDẫn chứng: “The event isn't until next month” (Đến tháng sau sự kiện mới diễn ra)"
+   },
+   "9": {
+    "question": "Họ đang tìm một địa điểm như thế nào?",
+    "options": {
+     "A": "Gần văn phòng.",
+     "B": "Nhỏ.",
+     "C": "Có sân khấu.",
+     "D": "Không đắt tiền."
+    },
+    "why": "Chọn (A) “One that is near the office”.\nDẫn chứng: “we're looking for a site that is in close proximity to the office” (chúng tôi đang tìm một địa điểm gần văn phòng)\nParaphrase: in close proximity to (ở rất gần) = near (gần). Bẫy (C): stage trong bài là động từ “tổ chức”, không phải “sân khấu”."
+   }
+  }
+ }
+}

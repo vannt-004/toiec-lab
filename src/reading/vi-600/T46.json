@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "May mắn là kết quả kiểm tra không cho thấy thiệt hại nào có thể đánh giá được từ vụ tai nạn.",
+   "opts": [
+    "(v) đánh giá",
+    "(n) sự đánh giá",
+    "(V-ing) đánh giá",
+    "(adj) có thể đánh giá được"
+   ]
+  },
+  "11": {
+   "q": "Đây không phải là một chẩn đoán dễ đưa ra nếu không có nhiều kết quả xét nghiệm hỗ trợ.",
+   "opts": [
+    "(n) sự chẩn đoán",
+    "(v) chẩn đoán",
+    "(adj) thuộc về chẩn đoán",
+    "(V-ed) đã chẩn đoán"
+   ]
+  },
+  "12": {
+   "q": "Cách hiệu quả nhất để chữa bệnh là ngăn không cho bệnh xảy ra ngay từ đầu.",
+   "opts": [
+    "(n) sự ngăn ngừa",
+    "(adj) có thể ngăn ngừa",
+    "(V-ing) ngăn ngừa",
+    "(v) ngăn ngừa"
+   ]
+  },
+  "13": {
+   "q": "Gabriela không làm theo các lời khuyên của bác sĩ một cách đều đặn, và tình trạng của cô không cải thiện.",
+   "opts": [
+    "(n, số nhiều) lời khuyên",
+    "(adj) đáng khuyên dùng",
+    "(V-ed) được khuyên",
+    "(V-ing) khuyên"
+   ]
+  },
+  "14": {
+   "q": "Bác sĩ của Jane yêu cầu cô ghi lại mọi thứ cô ăn trong một tuần.",
+   "opts": [
+    "(v, ngôi thứ ba số ít / n, số nhiều) ghi lại; hồ sơ",
+    "(v, nguyên mẫu) ghi lại",
+    "(V-ing) ghi lại",
+    "(V-ed) đã ghi lại"
+   ]
+  },
+  "15": {
+   "q": "Các quan chức y tế công cộng đến bây giờ mới nhận ra mức độ nghiêm trọng của căn bệnh này.",
+   "opts": [
+    "(n) mức độ nghiêm trọng",
+    "(adj) nghiêm trọng",
+    "(adv) một cách nghiêm trọng",
+    "(n) chuỗi, loạt"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Chào mừng quý vị đến với phòng khám của Bác sĩ Shaw. Phòng khám hiện áp dụng các quy định sau.\n• Vui lòng báo với nhân viên lễ tân khi quý vị đến. Nếu quý vị được giới thiệu đến đây, vui lòng cho nhân viên lễ tân biết tên bác sĩ đã [16] giới thiệu quý vị.\n• Chúng tôi hiểu rằng đôi khi quý vị buộc phải huỷ lịch hẹn. Quý vị phải báo huỷ trước 24 giờ, nếu không quý vị sẽ [17] bị tính phí lỡ hẹn.\n• Xin đừng gọi cho chúng tôi để hỏi kết quả các xét nghiệm [18] chẩn đoán. Chúng tôi sẽ gọi cho quý vị khi có kết quả.\n• Kể từ ngày 1 tháng 1, mọi hoá đơn phải được thanh toán đầy đủ ngay tại buổi khám. Chúng tôi chấp nhận tất cả các loại thẻ tín dụng phổ biến.",
+   "qs": {
+    "16": {
+     "opts": [
+      "sẽ giới thiệu",
+      "đã giới thiệu (dạng nhấn mạnh với did)",
+      "đã giới thiệu (quá khứ đơn)",
+      "giới thiệu (hiện tại đơn, ngôi thứ ba số ít)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(v) tính phí, đánh giá",
+      "(V-ed) đã tính phí",
+      "(bị động) bị tính phí",
+      "(tiếp diễn) đang tính phí"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(adv) về mặt chẩn đoán",
+      "(adj) để chẩn đoán",
+      "(V-ed) đã được chẩn đoán",
+      "(v) chẩn đoán"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Chăm sóc sức khoẻ của bạn\n\nSức khoẻ là một trong những tài sản quý giá nhất của bạn, vì vậy chăm sóc sức khoẻ đúng cách là điều rất quan trọng. Đi khám bác sĩ đều đặn có thể giúp ngăn các vấn đề sức khoẻ trở nên nghiêm trọng. Nếu sức khoẻ tốt, bạn nên đi khám mỗi năm một lần. Nếu bạn có một số bệnh lý nhất định hoặc được bác sĩ khuyên, bạn có thể cần đi khám thường xuyên hơn.\n\nĐiều quan trọng là có một bác sĩ mà bạn tin tưởng. Cách tốt nhất để tìm được bác sĩ như vậy là nhờ một người đáng tin cậy, chẳng hạn bạn bè hoặc người thân, giới thiệu. Hãy gọi điện đặt lịch hẹn trước vài tuần hoặc thậm chí một tháng. Khi gọi, bạn cũng có thể hỏi vài câu về lý lịch của bác sĩ, chẳng hạn bác sĩ tốt nghiệp trường đại học nào và đã hành nghề trong khu vực bao lâu. Bạn cũng nên tìm hiểu xem bác sĩ làm việc với bệnh viện nào. Khi đến khám, hãy nhớ mang theo một bản sao hồ sơ bệnh án của mình.\n\nKhi gặp bác sĩ, bạn nên hỏi về phương pháp điều trị và những công cụ chẩn đoán mà bác sĩ sử dụng. Nhờ đó, bạn có thể biết phần nào về tay nghề của bác sĩ, cũng như liệu đó có phải là người bạn có thể trò chuyện và cảm thấy thoải mái hay không. Ngoài ra, hãy quan sát xung quanh phòng khám. Phòng khám có thoải mái và ngăn nắp không? Các dụng cụ trông có sạch sẽ và được bảo quản tốt không?\n\nNếu buổi khám diễn ra tốt đẹp và bạn cảm thấy thoải mái với bác sĩ, đừng quên đặt lịch cho lần khám sức khoẻ tổng quát tiếp theo trước khi rời phòng khám. Nếu có bất kỳ nghi ngại nào, hãy tìm một bác sĩ khác. Có một bác sĩ giỏi là phần thiết yếu trong kế hoạch chăm sóc sức khoẻ của bạn."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Bài báo này dành cho ai?",
+     "opts": [
+      "Bệnh nhân.",
+      "Bác sĩ.",
+      "Nhân viên bệnh viện.",
+      "Nhân viên bán thiết bị y tế."
+     ]
+    },
+    "20": {
+     "q": "Một người khoẻ mạnh nên đi khám bác sĩ bao lâu một lần?",
+     "opts": [
+      "Mỗi tháng một lần.",
+      "Mỗi tháng hai lần.",
+      "Mỗi năm một lần.",
+      "Mỗi năm hai lần."
+     ]
+    },
+    "21": {
+     "q": "Cách tốt nhất để tìm một bác sĩ giỏi là gì?",
+     "opts": [
+      "Tra danh bạ điện thoại.",
+      "Gọi cho bệnh viện.",
+      "Đến một trường đại học.",
+      "Hỏi một người bạn."
+     ]
+    },
+    "22": {
+     "q": "Từ “records” gần nghĩa nhất với",
+     "opts": [
+      "kế hoạch",
+      "tài liệu, hồ sơ",
+      "sự mô tả",
+      "hướng dẫn"
+     ]
+    },
+    "23": {
+     "q": "Từ “instruments” gần nghĩa nhất với",
+     "opts": [
+      "thiết bị, dụng cụ",
+      "đồ nội thất",
+      "môi trường",
+      "quần áo"
+     ]
+    }
+   }
+  }
+ }
+}

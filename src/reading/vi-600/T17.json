@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Nhiều khách hàng thấy rằng sự đa dạng sản phẩm gây bối rối và dễ đánh lừa người mua.",
+   "opts": [
+    "(v) đa dạng hoá",
+    "(adj) đa dạng",
+    "(n) sự đa dạng",
+    "(V-ed) được đa dạng hoá"
+   ]
+  },
+  "11": {
+   "q": "Đối với một nhà thiết kế tháo vát, công việc này mang lại rất nhiều phần thưởng và cơ hội.",
+   "opts": [
+    "(n) doanh nghiệp; sự nghiệp lớn",
+    "(n) người khởi nghiệp",
+    "(adj) tháo vát, dám nghĩ dám làm",
+    "(từ không tồn tại) thiếu chí tiến thủ"
+   ]
+  },
+  "12": {
+   "q": "Sự tham gia đầy đủ của các bạn là điều thiết yếu để chúng ta hoàn thành dự án này đúng hạn.",
+   "opts": [
+    "(n) bản chất, cốt lõi",
+    "(n, số nhiều) tinh chất",
+    "(adj) thiết yếu",
+    "(adv) về cơ bản"
+   ]
+  },
+  "13": {
+   "q": "Chúng ta cần có một máy photocopy dự phòng vì chiếc duy nhất còn hoạt động cũng sắp hỏng đến nơi rồi.",
+   "opts": [
+    "(V-ed) đã hoạt động",
+    "(n, số nhiều; v) các chức năng; hoạt động",
+    "(adj) còn hoạt động được",
+    "(n, v) chức năng; hoạt động"
+   ]
+  },
+  "14": {
+   "q": "Để giữ vững vị trí dẫn đầu trên thị trường, chúng ta sẽ phải tìm một nguồn vật tư công nghiệp rẻ hơn.",
+   "opts": [
+    "(adj) có thể duy trì",
+    "(v) duy trì, giữ vững",
+    "(V-ing) việc duy trì",
+    "(n) khả năng bảo trì"
+   ]
+  },
+  "15": {
+   "q": "Cô ấy khéo léo chuyển đề tài câu chuyện, nhờ đó ngăn sự bất đồng giữa các đồng nghiệp biến thành một cuộc cãi vã.",
+   "opts": [
+    "(adv) một cách trơn tru, khéo léo",
+    "(cụm động từ) làm êm xuôi, giải quyết",
+    "(adj, v) trơn tru; làm phẳng",
+    "(V-ed) đã làm phẳng"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thông báo nội bộ",
+   "text": "Thông báo nội bộ\nGửi: Toàn thể nhân viên văn phòng\nTừ: Luis Mendez, Quản lý văn phòng\nV/v: Đặt mua văn phòng phẩm\n\nGần đây có nhiều nhầm lẫn liên quan đến việc đặt mua văn phòng phẩm. Để duy trì lượng dự trữ ổn định các vật dụng [16] thiết yếu, từ nay mọi đơn đặt vật dụng đều phải thông qua tôi. Trong văn phòng tôi có sẵn các mẫu đơn để bạn đặt những vật dụng mình cần. Tôi có thể [17] lấy vật dụng cho bạn trong vòng ba ngày kể từ khi nhận được đơn đặt hàng, nếu đơn được điền đúng cách. Khi làm theo quy trình này, văn phòng sẽ hoạt động [18] trơn tru hơn, và chúng ta có thể chắc chắn rằng luôn có sẵn vật dụng chất lượng khi cần. Chúng ta cũng sẽ tránh được tình trạng đặt mua những thứ đã có. Cảm ơn sự hợp tác của các bạn.",
+   "qs": {
+    "16": {
+     "opts": [
+      "bản chất (n)",
+      "thiết yếu (adj)",
+      "những thứ thiết yếu (n, số nhiều)",
+      "về cơ bản (adv)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "lấy được (V-ing)",
+      "lấy được (to V)",
+      "lấy được (ngôi thứ ba số ít)",
+      "lấy được (nguyên mẫu)"
+     ]
+    },
+    "18": {
+     "opts": [
+      "trơn tru (adj)",
+      "một cách trơn tru (adv)",
+      "trơn tru hơn (adj, so sánh hơn)",
+      "sự trơn tru (n)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Ngày 12 tháng 4\n\nKính gửi Quý chủ doanh nghiệp,\n\nThe Supply Closet, Inc., là một cửa hàng văn phòng phẩm mới trong khu phố của quý vị. Chúng tôi đã khai trương hồi tháng trước, ngay đối diện bưu điện bên kia đường. Chúng tôi là nguồn cung cấp văn phòng phẩm chất lượng tại địa phương, bao gồm giấy tờ văn phòng, vật liệu đóng gói, bìa hồ sơ, bút, sổ ghi chép và nhiều thứ khác. Chúng tôi cung cấp những vật dụng hằng ngày mà quý vị cần để công việc kinh doanh vận hành trơn tru. Để giới thiệu cửa hàng với quý vị, chúng tôi gửi kèm một phiếu giảm giá 20 phần trăm trên toàn bộ hoá đơn trong lần đầu tiên quý vị ghé Supply Closet. Mong quý vị sớm ghé thăm chúng tôi.\n\nTrân trọng,\n\nMartha và Bill Heywood\nChủ cửa hàng\n\nPhiếu giảm giá hết hạn ngày 30 tháng 6."
+    },
+    {
+     "title": "Thông báo nội bộ",
+     "text": "Thông báo nội bộ\n\nGửi: Gisela Freeman\nTừ: James Riley\nV/v: Cửa hàng văn phòng phẩm mới\n\nVui lòng xem lá thư đính kèm của Supply Closet, Inc. Tôi nghĩ chúng ta nên thử mua hàng của họ. Tôi biết chúng ta đang duy trì tài khoản với Riverdale Supply Company, nhưng tôi không hoàn toàn hài lòng với nguồn cung cấp này. Tôi muốn tìm một nhà cung cấp có hàng hoá đa dạng hơn. Tôi muốn bạn ghé Supply Closet vào một lúc nào đó trong tuần này và mua một ít giấy tờ văn phòng. Chúng ta cần gửi một đợt thư lớn vào đầu tháng 5, nên sẽ cần một số phong bì giấy manila và giấy viết thư. Bạn có thể dùng phiếu giảm giá gửi kèm theo thư. Hãy xem các mặt hàng họ bán và so sánh với Riverdale Supply Company. Nếu có vẻ họ là nguồn cung cấp tốt hơn, chúng ta có thể bắt đầu đặt hàng thường xuyên ở đó. Cảm ơn bạn."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Supply Closet khai trương khi nào?",
+     "opts": [
+      "Tháng 3.",
+      "Tháng 4.",
+      "Tháng 5.",
+      "Tháng 6."
+     ]
+    },
+    "20": {
+     "q": "Khách hàng có thể nhận được gì trong lần đầu ghé cửa hàng?",
+     "opts": [
+      "Một cây bút miễn phí.",
+      "Một lời giới thiệu.",
+      "Một khoản giảm giá.",
+      "Một con tem."
+     ]
+    },
+    "21": {
+     "q": "Vì sao James Riley không thích Riverdale Supply Company?",
+     "opts": [
+      "Nó quá gần bưu điện.",
+      "Nó không hoạt động trơn tru.",
+      "Nó nằm xa khu phố.",
+      "Nó không có hàng hoá đa dạng."
+     ]
+    },
+    "22": {
+     "q": "Từ “smoothly” trong lá thư gần nghĩa nhất với",
+     "opts": [
+      "một cách dễ dàng",
+      "một cách nhanh chóng",
+      "một cách có lãi",
+      "một cách cẩn thận"
+     ]
+    },
+    "23": {
+     "q": "Từ “maintain” trong thông báo nội bộ gần nghĩa nhất với",
+     "opts": [
+      "mở",
+      "trả tiền",
+      "nộp đơn, áp dụng",
+      "giữ"
+     ]
+    }
+   }
+  }
+ }
+}

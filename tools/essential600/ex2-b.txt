@@ -1,0 +1,300 @@
+26.1|adjacent to the building (liền kề tòa nhà)|Trưởng phòng hành chính thấy đặt máy photocopy sát phòng thư tín rất hiệu quả.
+26.2|in collaboration with (hợp tác với)|Chúng tôi tin rằng chính sự hợp tác đã giúp chúng ta đạt được kết quả tốt đẹp như vậy.
+26.3|concentrate on (tập trung vào)|Chúng ta nên tập trung nỗ lực vào quý cuối của năm.
+26.4|be conducive to productivity (có lợi cho năng suất)|Xếp ghế sao cho những người tham dự dễ nhìn thấy nhau sẽ thuận lợi cho việc trao đổi cởi mở.
+26.5|cause a disruption (gây gián đoạn)|Cuộc đình công đã làm gián đoạn hoạt động sản xuất tại nhà máy.
+26.6|hamper progress (cản trở tiến độ)|Việc thiếu vật tư đã cản trở chúng tôi hoàn thành đúng tiến độ.
+26.7|behave inconsiderately (cư xử thiếu ý tứ)|Ông Peterson thiếu ý tứ làm gián đoạn cuộc họp khi hỏi hàng loạt câu không liên quan.
+26.8|hotel lobby (sảnh khách sạn)|Khu lễ tân đã được chuyển từ sảnh tòa nhà lên tầng ba.
+26.9|move up the corporate ladder (thăng tiến trong công ty)|Để thăng tiến trong công ty, nhân viên phải chứng tỏ lòng trung thành của mình.
+26.10|be open to suggestions (sẵn sàng lắng nghe góp ý)|Vì vẫn đang trong thời gian thử việc, vị quản lý trẻ dễ bị soi xét và chỉ trích nhiều.
+26.11|opt for (chọn)|Nếu Mary chọn vào phòng ban đó, hai bạn sẽ làm việc cùng nhau.
+26.12|under close scrutiny (bị xem xét kỹ lưỡng)|Jim bỏ công việc cũ vì thấy khó làm việc dưới sự giám sát gắt gao của sếp.
+27.1|adhere to the rules (tuân thủ quy định)|Những thành viên ủy ban tốt nhất là người tuân thủ giới hạn thời gian và chỉ phát biểu khi có điều quan trọng cần bổ sung.
+27.2|on the agenda (trong chương trình họp)|Chương trình họp đã được gửi đi từ ba tuần trước để mọi người có thể chuẩn bị cho cuộc họp.
+27.3|bring up an issue (nêu ra một vấn đề)|Không ai đề cập đến việc giám đốc từ chức.
+27.4|conclude a meeting (kết thúc cuộc họp)|Sau nhiều cuộc thảo luận dài, hội đồng quản trị đã kết luận rằng dự án phải bị hủy.
+27.5|give the go-ahead (cho phép tiến hành)|Người quản lý chỉ còn chờ sếp đồng ý là gửi báo cáo đi.
+27.6|achieve a goal (đạt mục tiêu)|Giám đốc phải báo cáo với ủy ban rằng bộ phận của ông sẽ không đạt mục tiêu tăng trưởng 35 phần trăm.
+27.7|a lengthy process (quy trình kéo dài)|Báo cáo dài đến mức các thành viên phải mang về nhà đọc trong dịp cuối tuần.
+27.8|discuss the matter (thảo luận vấn đề)|Đây không phải là nơi để nêu chuyện cá nhân.
+27.9|periodically review (xem xét định kỳ)|Theo định kỳ, các thành viên mới được đề cử vào ủy ban.
+27.10|a top priority (ưu tiên hàng đầu)|Người quản lý làm việc kém hiệu quả vì không biết xác định thứ tự ưu tiên.
+27.11|make progress (đạt tiến triển)|Báo cáo thường niên đang tiến triển; chúng tôi dự kiến có bản hoàn chỉnh vào tuần sau.
+27.12|a waste of time (sự lãng phí thời gian)|Cuộc họp không phải là lãng phí thời gian, nhưng các thành viên đã hy vọng làm được nhiều hơn thế.
+28.1|a leading brand (thương hiệu hàng đầu)|Mọi nhãn hiệu aspirin đều như nhau.
+28.2|conform to safety standards (tuân theo tiêu chuẩn an toàn)|Tiêu chuẩn an toàn của chúng tôi phù hợp với tiêu chuẩn do chính phủ đặt ra.
+28.3|a manufacturing defect (lỗi sản xuất)|Một cách để bán sản phẩm có lỗi là ghi rõ như vậy trên nhãn và giảm giá.
+28.4|enhance the quality (nâng cao chất lượng)|Màu sắc thời thượng làm tăng sức hấp dẫn của chiếc xe.
+28.5|garment factory (nhà máy may mặc)|Công nhân may phải chịu trách nhiệm về các lỗi sản xuất.
+28.6|inspect the goods (kiểm tra hàng hóa)|Ghế ô tô cho trẻ em được kiểm tra kỹ và thử nghiệm độ an toàn trước khi đưa ra thị trường.
+28.7|a perceptive comment (nhận xét tinh tế)|Phải là người nhạy bén mới làm quản lý giỏi được.
+28.8|repel water (chống thấm nước)|Sản phẩm lỗi khiến khách hàng quen quay lưng.
+28.9|take back a product (trả lại sản phẩm)|Người kiểm tra chất lượng mang sản phẩm làm ẩu trở lại dây chuyền lắp ráp để chất vấn công nhân.
+28.10|throw out old files (vứt bỏ hồ sơ cũ)|Nhà máy quyết định vứt bỏ hàng trăm bóng đèn có thể đã bị hỏng, thay vì để mất khách hàng.
+28.11|uniformly high quality (chất lượng cao đồng đều)|Đồ ăn ở các chuỗi nhà hàng được chế biến đồng nhất để khách luôn nhận được cùng một chất lượng ở mọi nhà hàng.
+28.12|iron out the wrinkles (ủi phẳng nếp nhăn)|Sửa một vết nhăn trên lớp hoàn thiện trước khi bán sẽ đỡ tốn kém hơn là sau khi bán.
+29.1|be anxious about (lo lắng về)|Các nhà thiết kế đồ họa cố giữ bình tĩnh khi thuyết trình, nhưng có thể thấy họ lo bài trình bày sẽ không được đón nhận.
+29.2|ascertain the cause (xác định nguyên nhân)|Khảo sát khách hàng sẽ giúp xác định xem sản phẩm có thị trường hay không.
+29.3|assume responsibility for (đảm nhận trách nhiệm về)|Công ty không nên mặc định bất cứ điều gì về thị trường mà nên chú ý kỹ đến kết quả nghiên cứu.
+29.4|over the past decade (trong thập kỷ qua)|Dường như mỗi thập kỷ đều có những sản phẩm gây sốt nhất thời của riêng mình.
+29.5|examine closely (xem xét kỹ)|Nhà nghiên cứu giỏi phải xem xét mọi phương án có thể, kể cả những phương án có vẻ kỳ quặc.
+29.6|conduct an experiment (tiến hành thí nghiệm)|Sau khi thiết kế sản phẩm mới, các nhà nghiên cứu tiếp tục thử nghiệm để xác định xem nó có công dụng nào khác không.
+29.7|a logical conclusion (kết luận hợp lý)|Ngoài những người tư duy logic, một nhóm nghiên cứu và phát triển giỏi nên có vài người mơ mộng.
+29.8|market research (nghiên cứu thị trường)|Với các nhà sản xuất đồ chơi, nghiên cứu có thể hoàn toàn là niềm vui.
+29.9|take responsibility for (chịu trách nhiệm về)|Một trách nhiệm khác của bộ phận phát triển sản phẩm là bảo đảm sẽ có nhu cầu đối với sản phẩm.
+29.10|solve a problem (giải quyết vấn đề)|Một trong những vấn đề lớn nhất cần giải quyết là vì sao mọi người lại muốn sở hữu sản phẩm mới.
+29.11|immediate supervisor (cấp trên trực tiếp)|Người giám sát giỏi khiến cả nhóm làm việc cùng mình, chứ không chỉ làm việc cho mình.
+29.12|work systematically (làm việc có hệ thống)|Tư duy sáng tạo là cần thiết, nhưng phân tích vấn đề một cách có hệ thống mới là điều không thể thiếu.
+30.1|be apprehensive about (lo ngại về)|Bên cho vay thế chấp lo ngại về khả năng chi trả của công ty.
+30.2|under the circumstances (trong hoàn cảnh này)|Nếu tình hình thay đổi trong thời gian tới và chúng tôi có bất động sản mới, chúng tôi chắc chắn sẽ gọi cho quý vị.
+30.3|in good condition (trong tình trạng tốt)|Có một số điều kiện chỉ áp dụng riêng cho việc thuê bất động sản.
+30.4|due to bad weather (do thời tiết xấu)|Anh ấy không tin rằng giá thấp chỉ là do khu vực đó.
+30.5|prices fluctuate (giá cả biến động)|Các khu kinh doanh đắc địa biến động theo kinh tế địa phương, tỷ lệ tội phạm và chỉ số giá sinh hoạt.
+30.6|get out of a contract (thoát khỏi hợp đồng)|Công ty muốn rời khỏi khu vực này trước khi giá bất động sản giảm thêm nữa.
+30.7|economic indicator (chỉ báo kinh tế)|Kết quả bầu cử được xem là một dấu hiệu quan trọng về sự ổn định trong khu vực.
+30.8|sign a lease (ký hợp đồng thuê)|Họ quyết định thuê bất động sản đó thay vì mua.
+30.9|be locked into a contract (bị ràng buộc vào hợp đồng)|Trước khi tự ràng buộc mình vào điều gì, hãy xem xét mọi lựa chọn.
+30.10|occupy an office (sử dụng văn phòng)|Công ty chúng tôi đã sử dụng văn phòng này hơn năm năm.
+30.11|have no option but to (không còn lựa chọn nào ngoài)|Thị trường bất động sản hiện khan hiếm như vậy nên bạn không có nhiều lựa chọn đâu.
+30.12|subject to change (có thể thay đổi)|Việc tiến hành mua còn tùy thuộc vào sự phê duyệt của chủ tịch.
+31.1|have wide appeal (có sức hút rộng rãi)|Cách trang trí đẹp mắt và những người phục vụ thân thiện chính là điều làm nên sức hút của nhà hàng đó.
+31.2|arrive on time (đến đúng giờ)|Frank đến nhà hàng chỉ vài phút sau khi Claudia rời đi.
+31.3|reach a compromise (đạt được thỏa hiệp)|John không thích món ngọt nên tôi đã nhân nhượng, chỉ cho một chút đường.
+31.4|daringly original (độc đáo một cách táo bạo)|Bob đánh bạo xin xem thực đơn bằng tiếng Pháp.
+31.5|be familiar with (quen thuộc với, am hiểu)|Đầu bếp kết hợp những hương vị quen thuộc với những hương vị khác lạ.
+31.6|tour guide (hướng dẫn viên du lịch)|Tôi không biết nên đi đâu, hay là chúng ta xem sách hướng dẫn đi.
+31.7|the majority of (phần lớn, đa số)|Claude thuộc phe đa số nên anh rất hài lòng với quyết định đó.
+31.8|a mix of (sự kết hợp của)|Sự kết hợp các màu sắc tươi sáng trên đĩa trông rất đẹp mắt.
+31.9|rely on (dựa vào)|Tôi hiếm khi dựa vào các bài đánh giá nhà hàng trên báo khi chọn chỗ ăn.
+31.10|secure a contract (giành được hợp đồng)|Cô tiếp tân nhà hàng kiếm thêm cho chúng tôi một chiếc ghế để chúng tôi có thể ăn cùng nhau.
+31.11|a subjective opinion (ý kiến chủ quan)|Các bài đánh giá trong cuốn hướng dẫn này rất chủ quan nhưng đọc thú vị.
+31.12|make a suggestion (đưa ra gợi ý)|Chúng tôi làm theo gợi ý của người phục vụ và gọi một trong các món đặc biệt trong ngày.
+32.1|basic training (đào tạo cơ bản)|Quản lý nhà hàng đã đặt đủ vật tư cơ bản để dùng qua tháng đầu tiên.
+32.2|complete a form (điền biểu mẫu)|Một số nhà hàng muốn nghe ý kiến của khách và nhờ họ điền một phiếu đánh giá ngắn.
+32.3|be excited about (hào hứng về)|Nhà hàng châu Á mới đã khơi dậy sự quan tâm của nhiều người.
+32.4|a rich flavor (hương vị đậm đà)|Đầu bếp đã làm thay đổi hương vị món súp bằng một hỗn hợp thảo mộc độc đáo.
+32.5|forget to do something (quên làm việc gì)|Đừng quên kể với bạn bè rằng tối nay bạn đã có một bữa ăn tuyệt vời nhé.
+32.6|fresh ingredients (nguyên liệu tươi)|Tôi không quen với một số nguyên liệu trong món ăn.
+32.7|judge by (đánh giá dựa trên)|Bài phê bình nhà hàng đánh giá chất lượng phục vụ rất gay gắt.
+32.8|a scheduling mix-up (sự nhầm lẫn lịch hẹn)|Có sự nhầm lẫn về nguyên liệu nên món ăn đã bị hỏng.
+32.9|loyal patrons (khách quen trung thành)|Nhà hàng này có nhiều khách quen trung thành.
+32.10|predict the outcome (dự đoán kết quả)|Kona không thể đoán được mấy giờ Andy, người lúc nào cũng trễ, sẽ xuất hiện ở nhà hàng.
+32.11|randomly selected (được chọn ngẫu nhiên)|Đầu bếp đó chọn gia vị một cách ngẫu nhiên, nhưng món nào cũng rất ngon.
+32.12|remind someone to do something (nhắc ai làm việc gì)|Tôi đã nhắc khách hàng rằng ngày mai chúng tôi gặp nhau ăn tối.
+33.1|a financial burden (gánh nặng tài chính)|Người giao hàng đau lưng vì phải mang vác nặng.
+33.2|commonly used (thường được sử dụng)|Các nhà hàng ở khu này thường phục vụ dân văn phòng và chỉ mở cửa vào các ngày trong tuần.
+33.3|free delivery (giao hàng miễn phí)|Nhà hàng không muốn giao hàng tận nơi, nhưng ngoại lệ với văn phòng chúng tôi.
+33.4|timeless elegance (vẻ thanh lịch vượt thời gian)|Bánh mì kẹp có thể không sang trọng, nhưng là bữa trưa tiện lợi và rẻ tiền.
+33.5|the task falls to someone (nhiệm vụ thuộc về ai)|Thực đơn bằng tiếng Pháp nên việc gọi món cho cả nhóm thuộc về Monique, người biết tiếng Pháp.
+33.6|be impressed with (ấn tượng với)|Nếu muốn gây ấn tượng với nhân viên mới, hãy đặt cho cô ấy một bữa trưa ngon.
+33.7|individual needs (nhu cầu cá nhân)|Tiếng huýt sáo vui tươi của cô giao hàng là nét phong cách riêng của cô.
+33.8|make a list (lập danh sách)|Chúng tôi giữ một danh sách tất cả các nhà hàng trong khu vực có giao hàng.
+33.9|multiple copies (nhiều bản sao)|Phải qua nhiều bước mới vào được tòa nhà này, khiến toàn bộ nhân viên chúng tôi bực bội.
+33.10|narrow down the choices (thu hẹp các lựa chọn)|Nhà hàng này chỉ giao pizza và bánh mì kẹp, nên chắc chắn các lựa chọn được thu hẹp lại.
+33.11|pick up a package (đến lấy gói hàng)|Nếu bạn nhờ tôi tử tế, tôi sẽ ghé lấy đồ ăn trên đường về nhà.
+33.12|settle the bill (thanh toán hóa đơn)|Sau nhiều tranh luận, cuối cùng chúng tôi chọn quán ăn nhỏ ở góc phố.
+34.1|become accustomed to (trở nên quen với)|Tập cho mình quen với việc ăn những món mới lạ có thể rất khó.
+34.2|apprentice program (chương trình học việc)|Trường nấu ăn có chương trình học việc đưa học viên vào các nhà hàng để tích lũy kinh nghiệm làm việc.
+34.3|culinary arts (nghệ thuật ẩm thực)|Niềm yêu thích nghệ thuật ẩm thực đã đưa anh đến với một chương trình đào tạo về thực phẩm thương mại.
+34.4|demand attention (đòi hỏi sự chú ý)|Phong cách nấu ăn này đòi hỏi nhiều nguyên liệu lạ và rất nhiều thời gian chuẩn bị.
+34.5|draw a crowd (thu hút đám đông)|Matthew bị cuốn hút bởi nghề nấu ăn.
+34.6|incorporate feedback into (đưa góp ý vào)|Đây là rau xanh tươi để bạn cho vào món salad.
+34.7|an influx of tourists (dòng khách du lịch đổ về)|Do nghề nấu ăn ngày càng được ưa chuộng, các trường dạy nấu ăn cho biết đơn xin học đang đổ về ồ ạt.
+34.8|payment method (phương thức thanh toán)|Nhiều đầu bếp vay mượn phương pháp nấu ăn từ nhiều nền văn hóa và đưa chúng vào phong cách nấu nướng của mình.
+34.9|a creative outlet (nơi thể hiện sức sáng tạo)|Nhiều người thấy nấu ăn là cách tự tay thể hiện sức sáng tạo của mình.
+34.10|enter a profession (bước vào một nghề)|Lulu đã chọn nấu ăn làm nghề nghiệp và rất hài lòng với quyết định của mình.
+34.11|relinquish control (từ bỏ quyền kiểm soát)|Sau khi cưới Kiki, Claude phải từ bỏ quyền độc chiếm căn bếp và học cách chia sẻ niềm vui nấu nướng.
+34.12|the theme of the conference (chủ đề của hội nghị)|Đồ ăn và cách trang trí của nhà hàng thể hiện chủ đề miền Tây Nam nước Mỹ.
+35.1|assist with (hỗ trợ về việc)|Quản lý khách sạn đã giúp chúng tôi bằng vài lời khuyên vào phút chót.
+35.2|coordinate an event (điều phối sự kiện)|Màu hoa được đặt sao cho phối hợp hài hòa với màu trong logo công ty.
+35.3|the dimensions of the room (kích thước căn phòng)|Chúng tôi cần kích thước của các phòng họp thì mới xác định được mỗi phòng chứa bao nhiêu ghế.
+35.4|the exact amount (số tiền chính xác)|Chưa biết số đo chính xác của căn phòng, nhưng chúng ta có thể đoán.
+35.5|in general (nói chung)|Nhìn chung, khoảng một nửa số khách sẽ đưa vợ hoặc chồng đi cùng.
+35.6|ideally located (có vị trí lý tưởng)|Lucy giải thích rằng lý tưởng nhất là đám cưới của cô được tổ chức trên bãi biển, nhưng cô nhận ra điều đó có thể khó thu xếp.
+35.7|a short lead time (thời gian chuẩn bị ngắn)|Chúng ta cần cho bên phục vụ tiệc đủ thời gian chuẩn bị trước để cắt bánh.
+35.8|plan ahead (lên kế hoạch trước)|Việc lên kế hoạch cho đám cưới khiến đôi bạn trẻ căng thẳng.
+35.9|in close proximity to (rất gần với)|Một yếu tố quan trọng khi chọn địa điểm là nó nằm rất gần một nhà để xe.
+35.10|strictly regulated (được quản lý nghiêm ngặt)|Nhân viên tại địa điểm kiểm soát chặt chẽ số xe được phép vào khuôn viên.
+35.11|construction site (công trường xây dựng)|Người quản lý địa điểm đã giúp đỡ rất nhiệt tình.
+35.12|stage an event (tổ chức sự kiện)|Một ngôi nhà cổ có thể là địa điểm hoàn hảo để tổ chức một buổi tiệc chiêu đãi nhỏ.
+36.1|travel agent (nhân viên đại lý du lịch)|Bạn có thể mua vé từ nhân viên bán vé ở ga tàu ngay trước khi lên tàu.
+36.2|make an announcement (đưa ra thông báo)|Tôi nghĩ sắp có thông báo về tình trạng khẩn cấp do tuyết ở sân bay.
+36.3|alcoholic beverages (đồ uống có cồn)|Nhà hàng có nhiều loại thức uống trong thực đơn, gồm cả nước ngọt và nước ép.
+36.4|a blanket of snow (lớp tuyết phủ kín)|Tuyết phủ kín kính chắn gió khiến khó nhìn thấy đường.
+36.5|board a plane (lên máy bay)|Chúng ta sẽ lên tàu đi New York sau mười phút nữa.
+36.6|baggage claim (khu nhận hành lý)|Hành lý thất lạc có thể được nhận lại tại văn phòng hãng hàng không.
+36.7|be delayed by bad weather (bị trễ do thời tiết xấu)|Giao thông đông đúc khiến chúng tôi đến ga tàu muộn.
+36.8|depart from (khởi hành từ; làm khác với)|Chúng tôi sẽ làm khác với chính sách thông thường và cho phép bạn về sớm một ngày mỗi tuần.
+36.9|port of embarkation (cảng lên tàu)|Phi hành đoàn phải kiểm tra giấy tờ của hành khách trước khi lên máy bay.
+36.10|travel itinerary (lịch trình chuyến đi)|Tôi phải thay đổi lịch trình khi quyết định thêm hai nước nữa vào kỳ nghỉ.
+36.11|strictly prohibited (bị nghiêm cấm)|Quy định hàng không cấm hành khách để đồ uống mở nắp khi máy bay cất cánh và hạ cánh.
+36.12|a valid passport (hộ chiếu còn hiệu lực)|Lập luận của viên sĩ quan về việc tăng cường an ninh sân bay lúc đó có vẻ hợp lý.
+37.1|deal with complaints (xử lý khiếu nại)|Hành khách bị ốm, trẻ em sợ hãi và phi công thô lỗ chỉ là vài trong số những điều tiếp viên phải đối phó.
+37.2|tourist destination (điểm đến du lịch)|Khi quý khách đã xác định điểm đến mong muốn, chúng tôi có thể bắt đầu tìm giá vé máy bay tốt nhất.
+37.3|distinguish between (phân biệt giữa)|Nhân viên đại lý du lịch của tôi đã khẳng định mình là một trong những người giỏi nhất khu vực.
+37.4|economize on (tiết kiệm về)|Chúng tôi quyết định tiết kiệm năm nay và đi nghỉ vào mùa thấp điểm, khi giá rẻ hơn.
+37.5|be equivalent to (tương đương với)|Đồ ăn hãng hàng không phục vụ ở hạng phổ thông tương đương với đồ ăn ở hạng nhất.
+37.6|go on an excursion (đi tham quan)|Nhân viên phụ trách tài chính vui mừng tìm được một chuyến tham quan cho toàn bộ nhóm tư vấn.
+37.7|travel expenses (chi phí đi lại, công tác phí)|Nếu giữ chi phí ở mức thấp, chúng ta có thể có đủ tiền cho một chuyến đi dài hơn.
+37.8|extend the deadline (gia hạn thời hạn)|Nhân viên đại lý du lịch tuyệt vời của chúng tôi đã dành cho chúng tôi trọn bộ dịch vụ của công ty cô.
+37.9|prospective clients (khách hàng tiềm năng)|Tôi đã rút gọn danh sách các điểm có thể đến xuống còn ba lựa chọn hàng đầu.
+37.10|a difficult situation (tình huống khó khăn)|Việc có quá nhiều mức giá vé máy bay khác nhau khiến tình hình trở nên phức tạp.
+37.11|increase substantially (tăng đáng kể)|Giá vé của các hãng hàng không khác nhau không chênh lệch đáng kể.
+37.12|computer system (hệ thống máy tính)|Chúng ta cần một hệ thống tốt hơn để theo dõi mình đang chi bao nhiêu tiền cho kỳ nghỉ này.
+38.1|comprehensive insurance (bảo hiểm toàn diện)|Đại lý du lịch cung cấp cho chúng tôi một gói du lịch trọn gói, bao gồm cả thẻ đi tàu.
+38.2|a deluxe room (phòng cao cấp)|Ga tàu không gần khách sạn sang trọng nào nên chúng ta sẽ phải đi taxi.
+38.3|telephone directory (danh bạ điện thoại)|Nhờ gọi tổng đài hỗ trợ tra số, ông Scannel lấy được số điện thoại của ga tàu.
+38.4|for the duration of (trong suốt thời gian)|Dù có bất đồng cá nhân, tôi và bạn cùng phòng thống nhất sẽ cư xử dễ chịu nhất có thể trong suốt chuyến tàu.
+38.5|be entitled to a refund (có quyền được hoàn tiền)|Vì hãng tàu làm rối tung việc đặt buồng ngủ của Pedro, anh được quyền nâng hạng miễn phí lên buồng tốt hơn.
+38.6|bus fare (tiền vé xe buýt)|Hãy trả tiền vé tại phòng vé và bạn sẽ nhận được vé để lên tàu.
+38.7|offset the cost (bù lại chi phí)|Nhờ giảm chi phí đi lại sau khi đã đến Hoa Kỳ, bà Sato bù lại được chi phí để tới đất nước này.
+38.8|operate a business (điều hành doanh nghiệp)|Tàu chỉ hoạt động ở khu vực này vào cao điểm mùa du lịch.
+38.9|arrive punctually (đến đúng giờ)|Tàu thường đến đúng giờ; tôi không hiểu hôm nay điều gì khiến nó bị trễ.
+38.10|relatively low (tương đối thấp)|Ga tàu hôm nay khá đông so với một ngày trong tuần.
+38.11|the remainder of the year (phần còn lại của năm)|Chúng tôi sẽ chuyển quý khách sang phòng rẻ hơn và hoàn phần còn lại của số tiền đã trả vào thẻ của quý khách.
+38.12|a remote area (vùng xa xôi hẻo lánh)|Chúng tôi đi tàu ra khỏi thành phố và tìm được một khách sạn hẻo lánh ở vùng quê để nghỉ cuối tuần.
+39.1|advanced technology (công nghệ tiên tiến)|Pablo đã được thăng chức trợ lý quản lý và anh hài lòng với vị trí cao hơn của mình.
+39.2|hotel chain (chuỗi khách sạn)|Khách sạn đang xây ở Seoul là khách sạn mới nhất trong chuỗi.
+39.3|check in at the front desk (làm thủ tục tại quầy lễ tân)|Để biết khách dự hội nghị đã đến, chúng tôi yêu cầu họ báo có mặt tại bàn đăng ký.
+39.4|confirm a reservation (xác nhận đặt chỗ)|Chúng tôi tự động gửi bưu thiếp để báo cho quý khách biết ngày đi đã được xác nhận.
+39.5|as expected (như mong đợi)|Ông Kim cho rằng ga trải giường sẽ được thay hằng ngày.
+39.6|hotel housekeeper (nhân viên buồng phòng khách sạn)|Nhân viên lễ tân đang cử người dọn phòng mang thêm khăn tắm lên phòng quý khách.
+39.7|notify in advance (thông báo trước)|Lydia đã thông báo cho khách sạn bằng văn bản rằng cô hủy đặt phòng.
+39.8|preclude someone from doing something (khiến ai không thể làm gì)|Chi phí phòng ngoài dự kiến khiến các du khách không thể có một bữa tối sang trọng.
+39.9|a price quote (bản báo giá)|Hãy gọi trước để được báo giá cho kỳ lưu trú một tuần.
+39.10|interest rate (lãi suất)|Tấm bảng ở sảnh liệt kê mức giá theo mùa.
+39.11|make a reservation (đặt chỗ trước)|Đặt được phòng ở khách sạn này vào cao điểm mùa hè là rất khó, nếu không muốn nói là không thể.
+39.12|customer service (dịch vụ khách hàng)|Ông Rockmont gọi dịch vụ phòng để đặt một món ăn nhẹ lúc khuya.
+40.1|a busy schedule (lịch trình bận rộn)|Sân bay đông đúc, người thì vội ra máy bay, người thì đi đến các công ty cho thuê xe.
+40.2|coincide with (trùng với)|Sean hy vọng những ngày có ưu đãi thuê xe đặc biệt sẽ trùng với kỳ nghỉ của anh, nhưng không phải vậy.
+40.3|avoid confusion (tránh nhầm lẫn)|Để tránh nhầm lẫn khi thuê xe, Yolanda nhờ nhân viên đại lý du lịch thay mặt cô thu xếp.
+40.4|contact customer service (liên hệ bộ phận chăm sóc khách hàng)|Tối qua, nhân viên đại lý du lịch liên hệ với tôi và nói đã tìm được giá thuê xe tốt hơn.
+40.5|be disappointed with (thất vọng về)|Tôi không muốn làm bạn thất vọng, nhưng tôi không thể cho bạn thuê xe nếu bạn không có thẻ tín dụng thông dụng.
+40.6|intend to do something (dự định làm việc gì)|Quý khách định trả xe tại địa điểm này hay ở địa điểm khác?
+40.7|driver's license (bằng lái xe)|Bạn sẽ cần giấy phép để điều hành doanh nghiệp này.
+40.8|wait nervously (hồi hộp chờ đợi)|Tôi cứ lo lắng nhìn quanh suốt thời gian ở trong nhà để xe tối om.
+40.9|optional extras (tiện ích tùy chọn thêm)|Có bằng lái xe là điều bắt buộc.
+40.10|be tempted to do something (muốn làm việc gì vì bị lôi cuốn)|Gina đang xiêu lòng muốn thuê chiếc xe nhỏ hơn để tiết kiệm vài đô la.
+40.11|the thrill of (cảm giác phấn khích của)|Chỉ riêng việc được đi nghỉ đã đủ phấn khích rồi, dù chúng ta lái xe thay vì đi máy bay.
+40.12|the top tier (hạng cao nhất)|Nếu ngân sách của bạn hạn hẹp, tôi khuyên bạn nên cân nhắc thuê xe ở hạng thấp nhất của chúng tôi.
+41.1|educational attainment (trình độ học vấn đạt được)|Việc đạt được giải Oscar là sự khẳng định cho sự nghiệp của một diễn viên.
+41.2|combine work with pleasure (kết hợp công việc với giải trí)|Công ty sản xuất mới quy tụ tài năng của ba trong số những ê-kíp nổi tiếng nhất Hollywood.
+41.3|continue to grow (tiếp tục tăng trưởng)|Việc tìm kiếm một ngôi sao sẽ tiếp tục cho đến khi tìm được.
+41.4|job description (bản mô tả công việc)|Lời mô tả của nhà phê bình khiến bộ phim nghe rất hấp dẫn.
+41.5|the crowd dispersed (đám đông giải tán)|Đám đông bên ngoài buổi công chiếu phim không chịu giải tán cho đến khi được nhìn thấy các ngôi sao điện ảnh.
+41.6|live entertainment (chương trình giải trí trực tiếp)|Khách sạn không có hoạt động giải trí nào cho con của khách.
+41.7|influence a decision (ảnh hưởng đến quyết định)|Nhà sản xuất đã tác động được đến hội đồng thị trấn để họ cho phép bà quay phim trong công viên.
+41.8|a wide range of (nhiều loại, đa dạng)|Bạn sẵn sàng trả trong khoảng giá nào cho một tấm vé xem buổi công chiếu?
+41.9|release a new product (tung ra sản phẩm mới)|Các nhà sản xuất hy vọng phát hành bộ phim kịp dịp lễ.
+41.10|legal representation (sự đại diện pháp lý)|Cách bộ phim thể hiện nạn nghèo đói trên thế giới qua nhân vật đứa trẻ đói ăn thật xúc động.
+41.11|sold separately (bán riêng)|Rạp rất đông nên chúng tôi phải ngồi riêng.
+41.12|for three successive years (trong ba năm liên tiếp)|Không hiểu sao chuỗi hình ảnh liên tiếp bị gián đoạn và phải dựng lại.
+42.1|take action (hành động)|Diễn biến trên sân khấu thật mê hoặc.
+42.2|approach a problem (tiếp cận vấn đề)|Đạo diễn tiếp cận vở kịch từ một góc độ khác thường.
+42.3|target audience (đối tượng khán giả mục tiêu)|Nhà viết kịch mở rộng lượng khán giả của mình bằng cách viết cho cả điện ảnh lẫn sân khấu.
+42.4|creative ideas (ý tưởng sáng tạo)|Ngày nay có khá nhiều người sáng tạo viết kịch cho sân khấu.
+42.5|open a dialogue (mở ra đối thoại)|Lời thoại trên giấy có vẻ rất hay nhưng lại khó diễn.
+42.6|a key element (yếu tố then chốt)|Bằng cách kết hợp mọi yếu tố của sân khấu vào một vở kịch, ông đã khiến giới phê bình choáng ngợp.
+42.7|work experience (kinh nghiệm làm việc)|Thuở nhỏ, Claude không có trải nghiệm đi xem kịch.
+42.8|occur to someone (nảy ra trong đầu ai)|Tôi chưa bao giờ nghĩ rằng người vợ mà nhân vật nhắc đến chỉ là tưởng tượng.
+42.9|perform a task (thực hiện nhiệm vụ)|Juan đã diễn vai đó mà không quên câu thoại nào.
+42.10|rehearse a presentation (tập dượt bài thuyết trình)|Đạo diễn tập với các diễn viên mười tiếng mỗi ngày.
+42.11|performance review (đánh giá hiệu quả công việc)|Tờ báo cử một người hoàn toàn nghiệp dư đi viết bài phê bình vở kịch.
+42.12|tickets sold out (vé đã bán hết)|Chúng tôi dự đoán vở kịch này sẽ rất ăn khách và nhanh chóng bán hết vé.
+43.1|available for purchase (có bán, có thể mua)|Tôi đã kiểm tra danh sách đĩa CD hiện có trước khi đặt hàng.
+43.2|broaden your horizons (mở rộng tầm nhìn)|Bạn sẽ thưởng thức âm nhạc tốt hơn nếu mở rộng gu của mình và nghe nhiều thể loại.
+43.3|product category (danh mục sản phẩm)|Các tác phẩm của Mozart thuộc một đẳng cấp riêng.
+43.4|disparate groups (các nhóm hoàn toàn khác biệt)|Các bài hát tôn giáo có mặt trong nhiều thể loại âm nhạc hoàn toàn khác nhau.
+43.5|be divided into (được chia thành)|Chủ đề rộng lớn về âm nhạc có thể được chia thành những phần dễ xử lý, như chủ đề, phong cách hoặc thế kỷ.
+43.6|favor a proposal (ủng hộ một đề xuất)|Bất cứ lúc nào tôi cũng thích một buổi tối nghe hòa nhạc jazz hơn là một buổi tối xem opera.
+43.7|follow your instincts (làm theo trực giác)|Người yêu nhạc ấy làm theo trực giác và chỉ sưu tầm loại nhạc mình thích.
+43.8|prefer A to B (thích A hơn B)|Cô Lanet thích ngồi gần lối đi khi đi xem hòa nhạc.
+43.9|the reason for (lý do của)|Hoàn toàn có lý do để tin rằng Beethoven vẫn sẽ được yêu thích trong thế kỷ tới.
+43.10|rest and relaxation (nghỉ ngơi và thư giãn)|Anh ấy chơi piano để thư giãn và giải trí.
+43.11|have good taste (có gu thẩm mỹ tốt)|Loại nhạc này không hợp gu của tôi; nhưng tôi vốn là người cổ hủ.
+43.12|urge someone to do something (thúc giục ai làm gì)|Mặc dù tôi không mặn mà, bạn bè vẫn thuyết phục tôi đi xem opera.
+44.1|acquire a company (mua lại một công ty)|Nhà điêu khắc đã có được kỹ năng gia công kim loại sau nhiều luyện tập.
+44.2|admire someone for something (ngưỡng mộ ai vì điều gì)|Tôi khâm phục mọi công sức mà bảo tàng đã bỏ ra để tổ chức cuộc triển lãm tuyệt vời này.
+44.3|an art collection (bộ sưu tập nghệ thuật)|Bộ sưu tập của bảo tàng khiến hai giám tuyển toàn thời gian luôn bận rộn.
+44.4|constructive criticism (phê bình mang tính xây dựng)|Lời phê bình của người nghệ sĩ đáng kính về tác phẩm đặc biệt sâu sắc.
+44.5|express interest in (bày tỏ sự quan tâm đến)|Bức ảnh thể hiện nhiều cung bậc cảm xúc.
+44.6|go out of fashion (lỗi mốt)|Kiến trúc cổ điển của bảo tàng chưa bao giờ lỗi thời.
+44.7|leisure activities (hoạt động giải trí lúc rảnh)|Chúng ta có thể đến xem bộ sưu tập thường trực vào lúc nào rảnh rỗi.
+44.8|respond to an inquiry (trả lời yêu cầu thông tin)|Những khách tham quan xem các bức ảnh xúc động ấy đã có phản ứng đầy cảm xúc.
+44.9|schedule a meeting (lên lịch họp)|Bảo tàng đang lên lịch trưng bày một bộ sưu tập tác phẩm của các bậc thầy Nhật Bản.
+44.10|a significant increase (mức tăng đáng kể)|Hàng loạt tác phẩm mới mua về cho thấy một thay đổi quan trọng trong chính sách của bảo tàng.
+44.11|specialize in (chuyên về)|Cửa hàng của bảo tàng chuyên về bình gốm thời Minh.
+44.12|a broad spectrum of (nhiều loại, phạm vi rộng)|Toàn bộ các dạng thức biểu đạt nghệ thuật đều có mặt trong cuộc triển lãm.
+45.1|complete an assignment (hoàn thành nhiệm vụ)|Khi phóng viên đi tác nghiệp, tài liệu nghiên cứu chất đống trên bàn cô.
+45.2|choose between (chọn giữa)|Tôi đã không chọn ứng viên đó làm tổng biên tập tờ báo sinh viên của chúng tôi.
+45.3|constantly changing (liên tục thay đổi)|Mọi người liên tục theo dõi tin tức để cập nhật những gì đang diễn ra trên thế giới.
+45.4|constitute a violation (cấu thành vi phạm)|Đội ngũ tài năng, cơ sở in ấn đầy đủ và đủ điểm phân phối tạo nên một tờ báo thành công.
+45.5|make a decision (đưa ra quyết định)|Các biên tập viên báo thường phải quyết định nhanh nên đăng những bài nào.
+45.6|disseminate information (phổ biến thông tin)|Virus máy tính lây lan khắp tòa soạn do các phóng viên dùng chung máy.
+45.7|have an impact on (có tác động đến)|Tác động của việc đưa tin này vẫn chưa thể biết được.
+45.8|an in-depth analysis (bài phân tích chuyên sâu)|Bài viết chuyên sâu của Ivan về sự lây lan của căn bệnh được nhiều đồng nghiệp khen ngợi.
+45.9|investigate a complaint (điều tra khiếu nại)|Biên tập viên cử Michelle đến thủ đô để điều tra câu chuyện đằng sau vụ bê bối của chính phủ.
+45.10|a link between (mối liên hệ giữa)|Cặp phóng viên cha và con gái chỉ là một ví dụ trong nhiều mối quan hệ gia đình ở tờ báo này.
+45.11|subscribe to a newsletter (đăng ký nhận bản tin)|Đặt mua báo dài hạn rất tiện vì báo được giao tận nhà hằng ngày.
+45.12|a thorough inspection (cuộc kiểm tra kỹ lưỡng)|Bài báo là kết quả của quá trình nghiên cứu kỹ lưỡng.
+46.1|be held annually (được tổ chức hằng năm)|Hằng năm, gói bảo hiểm của tôi chi trả cho một số xét nghiệm.
+46.2|make an appointment (đặt lịch hẹn)|Bác sĩ tâm thần này vừa giữ chức vụ giảng dạy tại bệnh viện đại học vừa có phòng khám tư.
+46.3|assess the damage (đánh giá thiệt hại)|Mức phí bảo hiểm ấn định cho ông Victor đã tăng trong năm nay sau khi ông thừa nhận mình hút thuốc trở lại.
+46.4|be diagnosed with (được chẩn đoán mắc)|Cô xác định vấn đề là do không làm theo hướng dẫn dùng thuốc.
+46.5|effective immediately (có hiệu lực ngay)|Các chính sách mới, có hiệu lực từ đầu năm tài chính, thay đổi mức phí khám bác sĩ.
+46.6|surgical instruments (dụng cụ phẫu thuật)|Vị bác sĩ lâu năm mang dụng cụ của mình trong một chiếc túi da đen.
+46.7|manage a team (quản lý một nhóm)|Nhờ quản lý cẩn thận nguồn tiền hạn hẹp, hai vợ chồng đã có đủ tiền cho ca phẫu thuật không bắt buộc.
+46.8|prevent accidents (ngăn ngừa tai nạn)|Số ca bệnh đã kín khiến bác sĩ không thể nhận thêm bệnh nhân mới.
+46.9|letter of recommendation (thư giới thiệu)|Giáo sư viết thư giới thiệu cho sinh viên cũ của bà khi anh xin việc ở bệnh viện.
+46.10|keep a record of (lưu hồ sơ về)|Hồ sơ chính thức lưu tại kho lưu trữ thành phố cho thấy số trẻ sinh vào các tháng hè cao bất thường.
+46.11|refer to (nhắc đến; tham khảo)|Ngay khi Agnes nhắc đến lần điều trị thất bại, tâm trạng mọi người đều chùng xuống.
+46.12|a serious problem (vấn đề nghiêm trọng)|Trong luận án của mình, cô nghiên cứu nghiêm túc về nhu cầu chăm sóc sức khỏe của phụ nữ ở các nước đang phát triển.
+47.1|be aware of (biết, nhận thức về)|Nha sĩ cho tôi biết rằng tôi nên đi khám hai lần một năm.
+47.2|catch up on work (làm bù việc tồn đọng)|Trợ lý nha khoa tranh thủ giải quyết giấy tờ tồn đọng giữa các lượt bệnh nhân.
+47.3|without distraction (không bị phân tâm)|Nha sĩ của tôi chu đáo chuẩn bị những thứ giúp phân tán sự chú ý như tivi, để tôi không nghĩ đến ca điều trị.
+47.4|words of encouragement (lời động viên)|Để tôi động viên bạn đôi chút về hàm răng mọc lệch nhé.
+47.5|it is evident that (rõ ràng là)|Đáng tiếc là từ xa đã thấy rõ anh ấy vệ sinh răng miệng kém.
+47.6|get into the habit of (tập thói quen)|Bệnh nhân có thói quen nghiến răng khi ngủ.
+47.7|brightly illuminated (được chiếu sáng rực rỡ)|Để tôi bật thêm đèn soi rõ các răng phía trong.
+47.8|irritate the skin (gây kích ứng da)|Nướu của Hannah bị kích ứng khi ăn đồ quá lạnh hoặc quá nóng.
+47.9|provide an overview of (đưa ra cái nhìn tổng quan về)|Xem tổng quan hồ sơ nha khoa của bạn cho thấy bạn từng gặp nhiều vấn đề về răng.
+47.10|apply for a position (ứng tuyển vào một vị trí)|Vị trí của ghế có thể điều chỉnh ở nhiều độ cao khác nhau.
+47.11|exercise regularly (tập thể dục đều đặn)|Tôi phải thường xuyên nhắc con trai đánh răng.
+47.12|restore power (khôi phục nguồn điện)|Tôi sẽ hỏi nha sĩ xem cô ấy có biết thủ thuật nào phục hồi những phần răng tôi đã nghiến mòn không.
+48.1|allow someone to do something (cho phép ai làm gì)|Chương trình bảo hiểm y tế đã cho tôi ngoại lệ, được đến thẳng bác sĩ da liễu.
+48.2|an alternative solution (giải pháp thay thế)|Tôi muốn bàn về các phương pháp điều trị thay thế trước khi đồng ý bất cứ điều gì.
+48.3|every aspect of (mọi khía cạnh của)|Khía cạnh mà mọi người không thích nhất ở các tổ chức bảo hiểm y tế HMO là thiếu sự phục vụ dành riêng cho từng người.
+48.4|express concern about (bày tỏ lo ngại về)|Chi phí y tế gia tăng là mối lo ngại lớn đối với nhiều người.
+48.5|emphasize the importance of (nhấn mạnh tầm quan trọng của)|Gói bảo hiểm mới chú trọng việc giữ gìn sức khỏe bằng cách hoàn lại phí hội viên câu lạc bộ thể hình.
+48.6|incur a charge (phải chịu một khoản phí)|Dominic phải chịu khoản đồng chi trả mỗi lần đi khám bác sĩ.
+48.7|personnel department (phòng nhân sự)|Nhân viên đó đến gặp giám đốc nhân sự để xin nghỉ phép dài hạn.
+48.8|insurance policy (hợp đồng bảo hiểm)|Hợp đồng bảo hiểm của công ty không chi trả cho phẫu thuật thẩm mỹ.
+48.9|a large portion of (phần lớn)|Tôi đang ghi chép lại phần thu nhập mà tôi chi cho chăm sóc sức khỏe.
+48.10|regardless of (bất kể)|Tôi vẫn tiếp tục đến khám bác sĩ đó, bất kể việc cô ấy không coi trọng cơn đau của tôi.
+48.11|a competitive salary (mức lương cạnh tranh)|Kỹ thuật viên vui mừng vì được tăng lương chỉ sau sáu tháng làm việc.
+48.12|suit your needs (phù hợp với nhu cầu của bạn)|Cuối cùng tôi cũng tìm được gói bảo hiểm y tế phù hợp với nhu cầu của mình.
+49.1|be admitted to the hospital (được nhập viện)|Nhân viên từ chối cho bệnh nhân nhập viện cho đến khi anh ta có giấy tờ chứng minh bảo hiểm.
+49.2|authorize a payment (phê duyệt khoản thanh toán)|Chúng tôi không thể cho bạn biết kết quả xét nghiệm cho đến khi được bác sĩ của bạn cho phép.
+49.3|a designated area (khu vực được chỉ định)|Trong đơn nhập viện, bà tôi chỉ định dì Tessa là người quyết định chính thay bà.
+49.4|under police escort (có cảnh sát hộ tống)|Bạn không thể tự mình rời khoa; bạn phải chờ người đi kèm.
+49.5|identify the problem (xác định vấn đề)|Hồ sơ y tế của bạn đều được ghi mã số bệnh nhân để nhận dạng trong trường hợp bị lẫn.
+49.6|mission statement (tuyên bố sứ mệnh)|Y tá giải thích rằng sứ mệnh của mọi người trong khoa là bảo đảm bệnh nhân khỏe lại càng sớm càng tốt.
+49.7|be permitted to do something (được phép làm gì)|Bạn hỏi y tá giúp xem tôi có được phép ăn trước khi phẫu thuật không nhé?
+49.8|pertinent information (thông tin liên quan)|Hồ sơ sức khỏe của bệnh nhân có những thông tin liên quan như ngày của tất cả các lần tiêm chủng.
+49.9|follow the procedure (làm theo quy trình)|Hãy gọi cho bệnh viện để xếp lịch làm thủ thuật này vào ngày mai.
+49.10|as a result of (do, là kết quả của)|Các kết quả khoa học chứng minh rằng thủ thuật mới không an toàn hơn đáng kể so với thủ thuật truyền thống.
+49.11|bank statement (sao kê ngân hàng)|Hãy hỏi phòng khám của bác sĩ để lấy bảng kê gốc; chúng tôi không thể xử lý bản fax.
+49.12|as usual (như thường lệ)|Công ty bảo hiểm thường không chi trả cho các thủ thuật được coi là tự chọn hoặc không bắt buộc.
+50.1|consult a specialist (hỏi ý kiến chuyên gia)|Tôi có thể hỏi ý kiến anh về một ca tương tác thuốc mà tôi đang gặp không?
+50.2|control costs (kiểm soát chi phí)|Hãy uống thuốc mỗi ngày để kiểm soát chứng cao huyết áp của bạn.
+50.3|a convenient location (địa điểm thuận tiện)|Thật tiện khi có hiệu thuốc ngay đối diện phòng khám của bác sĩ tôi.
+50.4|detect an error (phát hiện lỗi)|Tôi phải theo dõi giấc ngủ của mình để phát hiện xem tôi thức dậy bao nhiêu lần trong đêm.
+50.5|a key factor (yếu tố then chốt)|Con mèo của tôi có thể là một yếu tố góp phần gây bệnh hen suyễn của tôi không?
+50.6|customer interaction (sự tương tác với khách hàng)|Sự tương tác giữa bệnh nhân và bác sĩ cho thấy mức độ tin tưởng cao.
+50.7|set a limit (đặt giới hạn)|Quy định phê duyệt của chương trình bảo hiểm y tế giới hạn những nơi khám chữa bệnh tôi có thể đến khi chưa được họ cho phép.
+50.8|monitor progress (theo dõi tiến triển)|Bệnh nhân có lịch hẹn hằng tuần để bác sĩ theo dõi tiến triển của cô.
+50.9|potential customers (khách hàng tiềm năng)|Vì việc hoàn tiền từ bảo hiểm y tế có thể bị chậm, sao hôm nay chúng ta không mua thuốc theo một đơn thôi?
+50.10|a free sample (mẫu thử miễn phí)|Một nhóm mẫu trong số những người dùng thuốc mới đã được khảo sát để xác định xem thuốc có gây tác dụng phụ không.
+50.11|a sense of responsibility (tinh thần trách nhiệm)|Tôi có cảm giác nên đi mua thuốc theo đơn ngay thì tốt hơn.
+50.12|volunteer to do something (tình nguyện làm gì)|Vì Tom cảm thấy rất mệt, con trai anh tình nguyện đến hiệu thuốc lấy thuốc theo đơn giúp anh.

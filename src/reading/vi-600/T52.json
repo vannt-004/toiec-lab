@@ -1,0 +1,187 @@
+{
+ "p5": {
+  "1": {
+   "q": "Ai phụ trách việc tuyển dụng?",
+   "opts": [
+    "in charge + by (sai giới từ)",
+    "in charge + on (sai giới từ)",
+    "phụ trách (in charge of)",
+    "in charge + for (sai giới từ)"
+   ]
+  },
+  "2": {
+   "q": "Phần lớn đồ nội thất văn phòng được mua dựa trên tiêu chí giá phải chăng hơn là sự thoải mái.",
+   "opts": [
+    "(v) có đủ tiền mua",
+    "(V-ing) có đủ tiền mua",
+    "(V-ed) đã có đủ tiền mua",
+    "(n) mức giá phải chăng"
+   ]
+  },
+  "3": {
+   "q": "Văn phòng đã trưng bày các mẫu sản phẩm của mình.",
+   "opts": [
+    "(v, nguyên mẫu) trưng bày",
+    "(V-ed) đã trưng bày",
+    "(V-ing) trưng bày",
+    "(adj) có thể trưng bày"
+   ]
+  },
+  "4": {
+   "q": "Nhân viên bày tỏ sự cảm kích đối với tài lãnh đạo của sếp.",
+   "opts": [
+    "(v) cảm kích",
+    "(V-ed) đã cảm kích",
+    "(V-ing) cảm kích",
+    "(n) sự cảm kích"
+   ]
+  },
+  "5": {
+   "q": "Bà Ming hài lòng vì nhân viên mới tỏ ra chủ động như vậy.",
+   "opts": [
+    "(v) khởi xướng",
+    "(n) sự chủ động, sáng kiến",
+    "(V-ed) đã khởi xướng",
+    "(V-ing) khởi xướng"
+   ]
+  },
+  "6": {
+   "q": "Trước khi gửi thư, bạn nên đọc soát để chắc chắn không có lỗi nào.",
+   "opts": [
+    "đọc soát lỗi",
+    "gấp",
+    "kiến nghị",
+    "xếp, lắp ráp"
+   ]
+  },
+  "7": {
+   "q": "Thư ký đã gửi một bản sao của hợp đồng đã sửa đổi bằng thư bảo đảm.",
+   "opts": [
+    "(v) đăng ký",
+    "(adj) được bảo đảm, đã đăng ký",
+    "(V-ing) đăng ký",
+    "(n) sự đăng ký"
+   ]
+  },
+  "8": {
+   "q": "Nhiều cửa hàng thiết bị văn phòng chuyên bán đồ nội thất vừa bền vừa có giá phải chăng.",
+   "opts": [
+    "(n) khoảng thời gian",
+    "(adj) bền",
+    "(n) độ bền",
+    "(n) tính bền"
+   ]
+  },
+  "9": {
+   "q": "Quản lý văn phòng cuối cùng đã tìm ra lý do phần mềm mới không hoạt động đúng cách.",
+   "opts": [
+    "đã tính vào, đưa vào",
+    "figured + for (không đúng nghĩa)",
+    "đã tìm ra, đã hiểu ra",
+    "figured + about (không đúng nghĩa)"
+   ]
+  },
+  "10": {
+   "q": "Thư của kế toán có nhắc rằng số tiền chi vặt của chúng ta gần bằng các khoản đã lập ngân sách.",
+   "opts": [
+    "(v, nguyên mẫu) nhắc đến",
+    "(V-ed) đã nhắc đến",
+    "(V-ing) nhắc đến",
+    "(adj) đáng nhắc đến"
+   ]
+  }
+ },
+ "p6": {
+  "11-13": {
+   "title": "Đoạn văn",
+   "text": "Việc sử dụng máy tính [11] đã thay đổi hẳn nơi làm việc. Ba mươi năm trước, nhiều người chưa từng chạm vào máy tính. Giờ đây hầu như ai cũng dùng máy tính để làm việc. Máy tính tạo thuận lợi cho công việc, nhờ đó công việc có thể được hoàn thành hiệu quả hơn. Tài liệu được sao chép và phân phát dễ dàng bằng máy tính. Internet đã giúp việc [12] tìm kiếm thông tin trở nên dễ dàng. Máy tính đã trở nên rất [13] phải chăng về giá. Ngay cả những doanh nghiệp nhỏ nhất cũng có thể mua được.",
+   "qs": {
+    "11": {
+     "opts": [
+      "(hiện tại, số nhiều / nguyên mẫu) thay đổi hẳn",
+      "(tương lai) sẽ thay đổi hẳn",
+      "(quá khứ hoàn thành) đã thay đổi hẳn",
+      "(hiện tại hoàn thành) đã thay đổi hẳn"
+     ]
+    },
+    "12": {
+     "opts": [
+      "(v, nguyên mẫu) tìm kiếm",
+      "(to V) tìm kiếm",
+      "(V-ing) tìm kiếm",
+      "có thể tìm kiếm"
+     ]
+    },
+    "13": {
+     "opts": [
+      "(v) có đủ tiền mua",
+      "(V-ing) có đủ tiền mua",
+      "(adv) với giá phải chăng",
+      "(adj) có giá phải chăng"
+     ]
+    }
+   }
+  },
+  "14-16": {
+   "title": "E-mail",
+   "text": "Đến: George Stanley\nTừ: Marya Obermeyer\nTiêu đề: Vấn đề về máy photocopy\n\nGeorge,\n\nChúng ta gần [14] hết giấy cho máy photocopy rồi. Trong tủ vật tư chỉ còn đúng một gói. Mong anh đặt một thùng mới ngay hôm nay. Từ nay về sau, anh hãy để ý sát những việc như thế này. Đáng lẽ việc đặt hàng phải được thực hiện sớm hơn nhiều.\n\nNgoài ra, chúng ta sẽ phải [15] thay máy photocopy trong thời gian tới. Chúng ta cần một chiếc mới không hay hỏng như vậy. Anh hãy bắt đầu tìm hiểu việc này và xem có tìm được chiếc nào giá phải chăng không. Tôi cũng muốn một chiếc không [16] phức tạp khi sử dụng.\n\nMarya",
+   "qs": {
+    "14": {
+     "opts": [
+      "của (out of: hết)",
+      "trên",
+      "tại",
+      "đến"
+     ]
+    },
+    "15": {
+     "opts": [
+      "báo cáo",
+      "bãi bỏ",
+      "thay thế",
+      "lặp lại"
+     ]
+    },
+    "16": {
+     "opts": [
+      "(v) làm phức tạp",
+      "(adj) phức tạp",
+      "(V-ing) làm phức tạp",
+      "(n) sự phức tạp, rắc rối"
+     ]
+    }
+   }
+  },
+  "17-19": {
+   "title": "Bản ghi nhớ",
+   "text": "Bản ghi nhớ\nĐến: Toàn thể nhân viên văn phòng\nTừ: Quản lý văn phòng\nVề việc: Máy photocopy mới\n\nCuối cùng chúng ta cũng đã mua một máy photocopy mới. [17] Về mặt kỹ thuật, nó là một bước cải tiến lớn so với chiếc cũ. Máy có thể [18] xếp tài liệu thành bộ để anh chị không phải tự xếp. Máy cũng gấp tài liệu để gửi thư. Tuy nhiên, máy không sửa lỗi trong bài viết của anh chị. Khi sao nhiều bản của một tài liệu, vui lòng [19] đọc soát trước và sửa mọi lỗi. Việc này sẽ giúp chúng ta tiết kiệm rất nhiều cả giấy lẫn thời gian. Vui lòng cho tôi biết nếu anh chị có câu hỏi nào về cách dùng máy mới.",
+   "qs": {
+    "17": {
+     "opts": [
+      "(adj) thuộc về kỹ thuật",
+      "(n) kỹ thuật viên",
+      "(n) chi tiết kỹ thuật, tiểu tiết",
+      "(adv) về mặt kỹ thuật"
+     ]
+    },
+    "18": {
+     "opts": [
+      "xếp thành bộ, tập hợp",
+      "giả định",
+      "làm dịu",
+      "khẳng định"
+     ]
+    },
+    "19": {
+     "opts": [
+      "thăm dò",
+      "đọc soát lỗi",
+      "chứng minh",
+      "nhắc, thúc giục"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {}
+}

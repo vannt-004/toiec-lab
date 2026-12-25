@@ -1,0 +1,118 @@
+{
+ "T28-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Cô ấy đang thử một bộ quần áo mới.",
+     "B": "Cô ấy đang mang hàng hỏng trả lại cửa hàng.",
+     "C": "Cô ấy đang kiểm tra sản phẩm xem có lỗi không.",
+     "D": "Cô ấy đang vứt bộ đồng phục của mình đi."
+    },
+    "why": "(C) mô tả đúng việc kiểm tra sản phẩm: “inspect … for defects” = kiểm tra để tìm lỗi. Các câu sai dùng từ vựng cùng chủ đề: “garment” (quần áo), “take back” (trả lại), “throw out” (vứt đi), “uniform” (đồng phục)."
+   }
+  }
+ },
+ "T28-02": {
+  "qs": {
+   "2": {
+    "question": "Nhãn hiệu nào tốt hơn?",
+    "options": {
+     "A": "Tôi thích nhạc mà ban nhạc đó chơi.",
+     "B": "Đa số khách hàng của chúng tôi thích loại này hơn.",
+     "C": "Không, tôi không hiểu lá thư này."
+    },
+    "why": "Câu hỏi “Which brand” cần một lựa chọn: (B) “prefer this one” chỉ ra nhãn hiệu được ưa chuộng hơn. (A) gài từ gần âm “band” – “brand”, (C) gài “letter” – “better” và không thể trả lời câu hỏi Which bằng “No”."
+   }
+  }
+ },
+ "T28-03": {
+  "qs": {
+   "3": {
+    "question": "Cái áo khoác này có chống thấm nước không?",
+    "options": {
+     "A": "Có, nước này có vị rất ngon.",
+     "B": "Có, nó sẽ giữ cho bạn khô ráo.",
+     "C": "Có, bạn có thể giặt nó bằng xà phòng và nước."
+    },
+    "why": "“Water repellent” = chống thấm nước, nên (B) “keep you very dry” là khớp. (A) và (C) chỉ lặp lại từ “water”."
+   }
+  }
+ },
+ "T28-04-06": {
+  "turns": [
+   "Công ty làm gì với những sản phẩm may mặc bị lỗi?",
+   "Nếu lỗi không quá nặng, chúng tôi đổi tên nhãn hiệu rồi bán ở các cửa hàng giảm giá. Anh có thể thấy chân váy của chúng tôi trên khắp cả nước dưới những cái tên khác nhau.",
+   "Như vậy chắc chắn có lời hơn là vứt đi. Có nhiều sản phẩm của công ty rơi vào trường hợp đó không?",
+   "Chúng tôi thấy khoảng mười lăm phần trăm bị lỗi. Chân váy của chúng tôi được bán ở tất cả các cửa hàng quần áo nữ cao cấp, nên chúng phải đạt tiêu chuẩn cao."
+  ],
+  "qs": {
+   "4": {
+    "question": "Công ty làm gì với những sản phẩm may mặc bị lỗi?",
+    "options": {
+     "A": "Đổi chúng lấy sản phẩm tốt hơn.",
+     "B": "Vứt chúng đi.",
+     "C": "Cất chúng trong kho nhà máy.",
+     "D": "Bán chúng với giá giảm."
+    },
+    "why": "Chọn (D) “It sells them at a discount”.\nDẫn chứng: “If the defects aren't too bad, we change the brand name and sell them in discount stores.” (Nếu lỗi không quá nặng, chúng tôi đổi tên nhãn hiệu rồi bán ở các cửa hàng giảm giá.)\nParaphrase: sell them in discount stores (bán ở cửa hàng giảm giá) = sells them at a discount (bán với giá giảm). (C) gài từ “store” (cửa hàng / cất giữ)."
+   },
+   "5": {
+    "question": "Bao nhiêu sản phẩm may mặc bị lỗi?",
+    "options": {
+     "A": "15 phần trăm.",
+     "B": "16 phần trăm.",
+     "C": "50 phần trăm.",
+     "D": "60 phần trăm."
+    },
+    "why": "Chọn (A) “15 percent”.\nDẫn chứng: “We find that about fifteen percent of them end up with defects.” (Chúng tôi thấy khoảng mười lăm phần trăm bị lỗi.)\nChú ý trọng âm để phân biệt fifTEEN (15) với FIFty (50)."
+   },
+   "6": {
+    "question": "Công ty sản xuất loại trang phục nào?",
+    "options": {
+     "A": "Áo sơ mi.",
+     "B": "Chân váy.",
+     "C": "Áo len.",
+     "D": "Đồng phục."
+    },
+    "why": "Chọn (B) “Skirts”.\nDẫn chứng: “We sell our skirts at all the better women's clothing stores” (Chân váy của chúng tôi được bán ở tất cả các cửa hàng quần áo nữ cao cấp)\nCẩn thận với cặp từ gần âm “skirts” (chân váy) – “shirts” (áo sơ mi)."
+   }
+  }
+ },
+ "T28-07-09": {
+  "turns": [
+   "Chúng tôi cam đoan với quý vị rằng mọi sản phẩm của chúng tôi đều qua khâu kiểm soát chất lượng nghiêm ngặt. Tất cả sản phẩm lỗi đều bị loại bỏ trước khi rời nhà máy. Quý vị có thể yên tâm rằng mọi sản phẩm đến được cửa hàng đều đã được kiểm tra kỹ lưỡng để đảm bảo đạt tiêu chuẩn chất lượng cao của chúng tôi. Tuy nhiên, nếu vì bất kỳ lý do gì quý vị nhận thấy một sản phẩm có lỗi hoặc không hoàn toàn hài lòng về sản phẩm, quý vị có thể mang trả lại cửa hàng và được hoàn tiền một trăm phần trăm mà không bị hỏi lý do."
+  ],
+  "qs": {
+   "7": {
+    "question": "Bài nói này hướng đến ai?",
+    "options": {
+     "A": "Nhân viên cửa hàng.",
+     "B": "Công nhân nhà máy.",
+     "C": "Người kiểm tra sản phẩm.",
+     "D": "Khách hàng."
+    },
+    "why": "Chọn (D) “Customers”.\nDẫn chứng: “you can take it back to the store for a one hundred percent refund” (quý vị có thể mang trả lại cửa hàng và được hoàn tiền một trăm phần trăm)\nNgười có quyền trả hàng và được hoàn tiền là khách hàng (customers)."
+   },
+   "8": {
+    "question": "Sản phẩm được kiểm tra khi nào?",
+    "options": {
+     "A": "Khi đến cửa hàng.",
+     "B": "Trước khi rời nhà máy.",
+     "C": "Trước khi khách hàng mang về nhà.",
+     "D": "Khi khách hàng trả lại."
+    },
+    "why": "Chọn (B) “Before it leaves the factory”.\nDẫn chứng: “All defective products are thrown out before they leave the factory.” (Tất cả sản phẩm lỗi đều bị loại bỏ trước khi rời nhà máy.)\nHàng lỗi bị loại trước khi rời nhà máy, nên việc kiểm tra cũng diễn ra trước lúc đó; hàng đến cửa hàng thì đã được kiểm tra rồi."
+   },
+   "9": {
+    "question": "Khách hàng có thể làm gì với sản phẩm bị lỗi?",
+    "options": {
+     "A": "Yêu cầu đổi lấy sản phẩm mới.",
+     "B": "Gửi trả về nhà máy.",
+     "C": "Đưa cho người kiểm tra xem.",
+     "D": "Trả lại cửa hàng."
+    },
+    "why": "Chọn (D) “Return it to the store”.\nDẫn chứng: “you can take it back to the store” (quý vị có thể mang trả lại cửa hàng)\nParaphrase: take it back (mang trả lại) = Return it (trả lại). Bài nói nhắc đến hoàn tiền (refund), không nhắc đến đổi hàng."
+   }
+  }
+ }
+}

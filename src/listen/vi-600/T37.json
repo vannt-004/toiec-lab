@@ -1,0 +1,118 @@
+{
+ "T37-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Hệ thống hàng không đang đình công.",
+     "B": "Các du khách đang tìm vé tham quan.",
+     "C": "Các hành khách đang đến điểm đến của mình.",
+     "D": "Khoang hạng thương gia đắt tiền không đông khách."
+    },
+    "why": "Chọn (D): câu này tả khoang hạng thương gia (business class section) còn vắng (not crowded). Từ cần nhớ: on strike = đang đình công, excursion = chuyến tham quan ngắn, destination = điểm đến."
+   }
+  }
+ },
+ "T37-02": {
+  "qs": {
+   "2": {
+    "question": "Làm sao chúng ta giữ chi phí ở mức thấp được?",
+    "options": {
+     "A": "Anh/chị nói đúng, giữ nó thì tốn kém quá.",
+     "B": "Chúng ta có thể dùng thang máy.",
+     "C": "Chúng ta có thể bay hạng phổ thông."
+    },
+    "why": "Chọn (C): bay hạng phổ thông (economy class) là một cách tiết kiệm chi phí. (A) lặp keep và dùng expensive cùng gốc với expenses; (B) gợi liên tưởng từ down (đi xuống) sang thang máy."
+   }
+  }
+ },
+ "T37-03": {
+  "qs": {
+   "3": {
+    "question": "Anh/chị có thể ở thêm bao lâu?",
+    "options": {
+     "A": "Chỗ đó cách đây xa lắm.",
+     "B": "Tôi không thể tiêu thêm tiền nữa.",
+     "C": "Tôi có thể ở thêm ba ngày nữa."
+    },
+    "why": "Chọn (C): extend your stay = kéo dài thời gian lưu trú, nên “ba ngày nữa” là câu trả lời đúng. (A) lặp long nhưng nói về khoảng cách; (B) dùng spend gần âm với extend."
+   }
+  }
+ },
+ "T37-04-06": {
+  "turns": [
+   "Vé máy bay đi Úc khá đắt, mà tôi biết chị cần tiết kiệm. Để tôi xem có cách nào tìm cho chị giá vé tốt hơn không.",
+   "Tôi thật sự cần được giảm giá đáng kể thì mới đi được chuyến này.",
+   "Tôi hiểu hoàn cảnh của chị. Nếu chị sẵn lòng đổi điểm đến và bay tới Melbourne thay vì Sydney thì sẽ tiết kiệm được một khoản. Còn nếu chị kéo dài chuyến đi thêm chỉ hai ngày thôi, tôi nghĩ tôi có thể tìm được giá vé rất tốt cho chị.",
+   "Được, được. Điều quan trọng duy nhất là tôi phải đến nơi trước Chủ nhật tới."
+  ],
+  "qs": {
+   "4": {
+    "question": "Hai người đang bàn về điều gì?",
+    "options": {
+     "A": "Độ dài của chuyến đi.",
+     "B": "Lịch bay của hãng hàng không.",
+     "C": "Giá vé.",
+     "D": "Chất lượng của hãng hàng không."
+    },
+    "why": "Chọn (C) “The cost of the ticket”.\nDẫn chứng: “Let me see what I can do to get you a better airfare.” (Để tôi xem có cách nào tìm cho chị giá vé tốt hơn không.)\nParaphrase: airfare (giá vé máy bay) = the cost of the ticket (giá vé)."
+   },
+   "5": {
+    "question": "Người phụ nữ có thể mua vé rẻ hơn bằng cách nào?",
+    "options": {
+     "A": "Chỉ ở lại hai ngày.",
+     "B": "Bay đến một thành phố khác.",
+     "C": "Tính vé vào công tác phí.",
+     "D": "Đổi ngày đến."
+    },
+    "why": "Chọn (B) “By flying to a different city”.\nDẫn chứng: “if you are willing to change your destination and fly into Melbourne rather than Sydney, that would save you some money” (Nếu chị sẵn lòng đổi điểm đến và bay tới Melbourne thay vì Sydney thì sẽ tiết kiệm được một khoản)\nParaphrase: change your destination (đổi điểm đến) = flying to a different city (bay đến một thành phố khác). Bẫy (A): bài nói kéo dài chuyến đi thêm hai ngày, không phải chỉ ở hai ngày."
+   },
+   "6": {
+    "question": "Người phụ nữ muốn đến nơi vào ngày nào?",
+    "options": {
+     "A": "Chủ nhật.",
+     "B": "Thứ Hai.",
+     "C": "Thứ Ba.",
+     "D": "Thứ Tư."
+    },
+    "why": "Chọn (A) “Sunday”.\nDẫn chứng: “I need to arrive by next Sunday” (tôi phải đến nơi trước Chủ nhật tới)"
+   }
+  }
+ },
+ "T37-07-09": {
+  "turns": [
+   "Cảm ơn quý khách đã gọi đến đại lý du lịch Travel Time, nơi bán vé máy bay giá tiết kiệm. Nếu điểm đến của quý khách ở trong nước, xin nhấn phím một. Nếu điểm đến ở nước khác, xin nhấn phím hai. Nếu quý khách muốn đặt phòng khách sạn hoặc thu xếp các dịch vụ du lịch khác ngoài mua vé máy bay, xin nhấn phím ba. Rất tiếc, hiện chúng tôi không có thông tin về giá tham quan đặc biệt vì hệ thống máy tính đang gặp sự cố. Xin quý khách gọi lại sau để biết tình hình có thay đổi hay không."
+  ],
+  "qs": {
+   "7": {
+    "question": "Khách hàng có thể tìm hiểu về vé đi nước khác bằng cách nào?",
+    "options": {
+     "A": "Gọi lại sau.",
+     "B": "Nhấn phím hai.",
+     "C": "Dùng máy tính.",
+     "D": "Nhấn phím một."
+    },
+    "why": "Chọn (B) “Press two”.\nDẫn chứng: “If your destination is in another country, press two.” (Nếu điểm đến ở nước khác, xin nhấn phím hai.)\nParaphrase: Bẫy (D): phím một dành cho điểm đến trong nước."
+   },
+   "8": {
+    "question": "Khách hàng có thể làm gì khi nhấn phím ba?",
+    "options": {
+     "A": "Đặt phòng khách sạn.",
+     "B": "Mua vé máy bay.",
+     "C": "Tìm hiểu giá tham quan.",
+     "D": "Kết nối với máy tính của đại lý."
+    },
+    "why": "Chọn (A) “Make hotel reservations”.\nDẫn chứng: “If you would like to make hotel reservations or travel arrangements other than purchasing airline tickets, press three.” (Nếu quý khách muốn đặt phòng khách sạn hoặc thu xếp các dịch vụ du lịch khác ngoài mua vé máy bay, xin nhấn phím ba.)\nParaphrase: Bẫy (B): other than = ngoài, trừ; phím ba không dùng để mua vé máy bay."
+   },
+   "9": {
+    "question": "Vì sao không có thông tin về các chuyến tham quan?",
+    "options": {
+     "A": "Không còn áp dụng giá tham quan nữa.",
+     "B": "Hệ thống máy tính không hoạt động.",
+     "C": "Tình hình đã thay đổi.",
+     "D": "Các chuyến tham quan đã được đặt hết."
+    },
+    "why": "Chọn (B) “The computer system is not working”.\nDẫn chứng: “information on special excursion rates is not currently available because our computer system is down” (hiện chúng tôi không có thông tin về giá tham quan đặc biệt vì hệ thống máy tính đang gặp sự cố)\nParaphrase: is down (gặp sự cố) = is not working (không hoạt động)."
+   }
+  }
+ }
+}

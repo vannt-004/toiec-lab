@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Trước khi bắt đầu, tôi nghĩ tất cả chúng ta nên tập trung vào kết quả mong muốn của nỗ lực này.",
+   "opts": [
+    "(n) tính đáng mong muốn (ít dùng)",
+    "(n, v) mong muốn",
+    "(adj) được mong muốn",
+    "(n) mức độ đáng mong muốn"
+   ]
+  },
+  "11": {
+   "q": "Kế toán viên có thể cùng bạn xem lại mọi chi tiết của báo cáo tài chính.",
+   "opts": [
+    "(adj) chi tiết, tỉ mỉ",
+    "(V-ing) việc trình bày chi tiết",
+    "(n, số nhiều) các chi tiết",
+    "(n, v) chi tiết; nêu chi tiết"
+   ]
+  },
+  "12": {
+   "q": "Phải đến một tuần sau ngày mai mới có số liệu dự kiến cho quý tới.",
+   "opts": [
+    "(n, v) dự án; dự kiến",
+    "(adj) được dự kiến",
+    "(n) sự dự báo",
+    "(n, số nhiều; v) các dự án; dự kiến"
+   ]
+  },
+  "13": {
+   "q": "Báo cáo tài chính dự kiến cho Susan thấy doanh nghiệp của cô có cơ hội thực tế để tăng lợi nhuận trong hai quý tới.",
+   "opts": [
+    "(adj) thực tế, khả thi",
+    "(n) người thực tế",
+    "(adv) một cách thực tế",
+    "(n) thực tại"
+   ]
+  },
+  "14": {
+   "q": "Để xây dựng chiến lược tài chính cho chúng tôi, chuyên gia tư vấn đã lấy kinh nghiệm của các doanh nghiệp tương tự và chuyển hoá những kết quả liên quan sao cho phù hợp với hoàn cảnh của chúng tôi.",
+   "opts": [
+    "(adj) có thể chuyển đổi, dịch được",
+    "(n) bản dịch, sự chuyển đổi",
+    "(n) biên dịch viên",
+    "(V-ed) đã chuyển đổi, dịch"
+   ]
+  },
+  "15": {
+   "q": "Doanh nghiệp của chúng tôi trải qua đợt sụt giảm lợi nhuận thường thấy trong quý ba của năm.",
+   "opts": [
+    "(adj) điển hình, thường thấy",
+    "(adv) thông thường",
+    "(n, v) loại; đánh máy",
+    "(V-ed) đã đánh máy"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thông báo nội bộ",
+   "text": "Thông báo nội bộ\nGửi: Các trưởng phòng\nTừ: Roy Jones, Quản lý\nV/v: Họp lập kế hoạch\n\nNhư các bạn đã biết, cuộc họp lập kế hoạch hằng quý của chúng ta sẽ diễn ra sau hai tuần nữa. Tôi muốn cho các bạn biết một số chủ đề sẽ được thảo luận để các bạn có dịp chuẩn bị.\n\nThứ nhất, tình hình kinh tế chung của cả nước trông rất khả quan cho năm tới. Các nhà kinh tế [16] dự báo chi tiêu của người tiêu dùng sẽ tăng, đặc biệt trong lĩnh vực của chúng ta. Do đó, chúng ta nên xem xét việc tăng sản lượng. Tôi tin rằng mức tăng 15 phần trăm trước cuối năm là một mục tiêu thực tế.\n\nThứ hai, vì công ty dự định tăng doanh số ở nước ngoài, chúng ta sẽ cần tuyển một số [17] biên dịch viên. Chúng ta sẽ cần bàn xem cần bao nhiêu người và nên ưu tiên những ngôn ngữ nào.\n\nĐây là những chủ đề quan trọng nhất của cuộc họp. Nếu ai [18] mong muốn đưa một nội dung riêng vào chương trình họp, vui lòng cho tôi biết trước đầu tuần sau.",
+   "qs": {
+    "16": {
+     "opts": [
+      "tịch thu tài sản thế chấp",
+      "báo điềm gở",
+      "từ bỏ",
+      "dự báo"
+     ]
+    },
+    "17": {
+     "opts": [
+      "các biên dịch viên",
+      "dịch (v, ngôi thứ ba số ít)",
+      "các bản dịch",
+      "các phương tiện vận chuyển"
+     ]
+    },
+    "18": {
+     "opts": [
+      "mong muốn (nguyên mẫu)",
+      "mong muốn (ngôi thứ ba số ít)",
+      "sẽ mong muốn",
+      "đã mong muốn (hiện tại hoàn thành)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Bạn có kế hoạch tài chính vững chắc cho doanh nghiệp nhỏ của mình không? Bạn nên có. Phần lớn doanh nghiệp nhỏ thất bại trong năm năm đầu, thường là vì họ không lập kế hoạch tài chính thực tế. Một chủ doanh nghiệp mới có thể khởi đầu với số vốn cần thiết, đội ngũ nhân viên có trình độ, văn phòng và trang thiết bị. Tuy nhiên, những thứ này có thể không cứu được doanh nghiệp khỏi thảm hoạ nếu người chủ chưa đặt ra các mục tiêu thực tế và lập kế hoạch để đạt được chúng. Bất cứ ai đang tính chuyện mở doanh nghiệp mới đều nên ngồi xuống và viết ra mọi chi tiết của một kế hoạch tài chính trước khi làm bất cứ việc gì khác."
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Shirley Haines\nTừ: Matthew Rockwell\nChủ đề: Lập kế hoạch tài chính\nĐính kèm: Kế hoạch tài chính cho doanh nghiệp nhỏ\n\nShirley,\n\nBạn đã xem bài báo đính kèm về lập kế hoạch tài chính chưa? Bài này đăng trong số tuần này của tạp chí Small Business Owner. Nó đã cho tôi một góc nhìn mới về mọi việc. Tôi không thể tin là chúng ta đã điều hành doanh nghiệp được sáu tháng rồi mà vẫn chưa ngồi lại với nhau để viết ra một kế hoạch tài chính. Nhìn chung, tôi tin doanh nghiệp của chúng ta đang làm ăn tốt, và chắc chắn chúng ta có đủ khách hàng. Nhưng giờ tôi hiểu rằng thành công trong tương lai phụ thuộc vào việc có một kế hoạch tài chính tốt. Chúng ta cần dự kiến thu nhập cho năm tới và đặt ra các mục tiêu tài chính. Chúng ta nên bắt tay vào việc này ngay. Chiều mai chúng ta gặp nhau được không? Ba giờ là tiện cho tôi. Hãy sớm cho tôi biết nhé.\n\nMatthew"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Theo bài báo, vì sao phần lớn doanh nghiệp nhỏ thất bại?",
+     "opts": [
+      "Thiếu kế hoạch tài chính.",
+      "Thiếu không gian văn phòng phù hợp.",
+      "Thiếu nhân viên có trình độ.",
+      "Thiếu vốn."
+     ]
+    },
+    "20": {
+     "q": "Vì sao Matthew viết e-mail?",
+     "opts": [
+      "Anh ấy muốn mở một doanh nghiệp nhỏ cùng Shirley.",
+      "Anh ấy đang viết một bài cho tạp chí.",
+      "Anh ấy muốn lập một kế hoạch tài chính.",
+      "Anh ấy đang tìm khách hàng mới."
+     ]
+    },
+    "21": {
+     "q": "Matthew muốn gặp Shirley khi nào?",
+     "opts": [
+      "Ngày mai.",
+      "Tuần sau.",
+      "Sáu tháng nữa.",
+      "Năm sau."
+     ]
+    },
+    "22": {
+     "q": "Từ “typically” trong bài báo gần nghĩa nhất với",
+     "opts": [
+      "thật không may",
+      "thường",
+      "thực sự",
+      "đáng buồn thay"
+     ]
+    },
+    "23": {
+     "q": "Từ “perspective” trong e-mail gần nghĩa nhất với",
+     "opts": [
+      "thông tin",
+      "lời khuyên",
+      "mục tiêu",
+      "góc nhìn"
+     ]
+    }
+   }
+  }
+ }
+}

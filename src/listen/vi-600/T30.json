@@ -1,0 +1,118 @@
+{
+ "T30-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Người phụ nữ lo ngại về việc ký hợp đồng thuê.",
+     "B": "Cặp đôi sắp đến bất cứ lúc nào.",
+     "C": "Người đàn ông đang cố ra khỏi tòa nhà.",
+     "D": "Sức chứa của căn phòng này là 450 người."
+    },
+    "why": "(A) phù hợp nhất với cảnh một người phụ nữ có vẻ e ngại trước khi ký giấy tờ: “apprehensive about” = lo ngại về, “lease” = hợp đồng thuê. Các câu sai dùng lại từ của bài: “due to” (dự kiến sẽ), “get out of” (ra khỏi / thoát khỏi), “occupancy” (sức chứa, việc sử dụng phòng)."
+   }
+  }
+ },
+ "T30-02": {
+  "qs": {
+   "2": {
+    "question": "Ai đang sử dụng tầng hai vậy?",
+    "options": {
+     "A": "Họ sẽ dọn vào tuần sau.",
+     "B": "Hai văn phòng luật sư.",
+     "C": "Không, chúng tôi chỉ sử dụng tầng một."
+    },
+    "why": "Câu hỏi “Who” cần biết bên nào đang dùng tầng hai: (B) nêu đúng hai văn phòng luật sư. (A) “occupancy” và (C) “occupy” là từ cùng gốc với “occupants” để gài bẫy; ngoài ra không thể trả lời câu hỏi Who bằng “No”."
+   }
+  }
+ },
+ "T30-03": {
+  "qs": {
+   "3": {
+    "question": "Tòa nhà có ở trong tình trạng tốt không?",
+    "options": {
+     "A": "Có, chủ nhà bảo trì nó rất tốt.",
+     "B": "Có, nó gần tất cả các tuyến xe buýt.",
+     "C": "Có, tất cả người thuê đều rất dễ mến."
+    },
+    "why": "“In good condition” = trong tình trạng tốt, khớp với (A) “keeps it in good repair” (giữ gìn, bảo trì tốt). (B) nói về vị trí, (C) nói về người thuê, đều không phải tình trạng tòa nhà."
+   }
+  }
+ },
+ "T30-04-06": {
+  "turns": [
+   "Tôi hiểu là chúng tôi có thể thoát được khỏi tình cảnh không may này.",
+   "Vâng, trong một số điều kiện nhất định, một điều khoản trong hợp đồng của anh có thể không có hiệu lực.",
+   "Tốn bao nhiêu tôi cũng trả, miễn là chúng tôi thoát khỏi chuyện này một cách hợp pháp. Tôi không muốn phải đối mặt với bất kỳ vụ kiện nào.",
+   "Anh không cần lo về chuyện đó. Vì điều khoản được soạn không chặt chẽ, anh có quyền chọn rút khỏi hợp đồng nếu quyết định làm vậy trước cuối tháng."
+  ],
+  "qs": {
+   "4": {
+    "question": "Người đàn ông muốn làm gì?",
+    "options": {
+     "A": "Xác thực chữ ký của mình.",
+     "B": "Ký một hợp đồng.",
+     "C": "Trở thành luật sư.",
+     "D": "Thoát khỏi một hợp đồng thuê."
+    },
+    "why": "Chọn (D) “Get out of a lease”.\nDẫn chứng: “I'll pay you whatever it takes to get us out of this legally.” (Tốn bao nhiêu tôi cũng trả, miễn là chúng tôi thoát khỏi chuyện này một cách hợp pháp.)\nParaphrase: get out of the contract (rút khỏi hợp đồng) = Get out of a lease (thoát khỏi hợp đồng thuê). (A) gài từ “valid” – “validate”."
+   },
+   "5": {
+    "question": "Anh ấy sợ điều gì?",
+    "options": {
+     "A": "Mặc nhầm bộ com lê.",
+     "B": "Trả quá nhiều tiền.",
+     "C": "Quyết định sai.",
+     "D": "Bị kiện."
+    },
+    "why": "Chọn (D) “Being sued”.\nDẫn chứng: “I don't want to be subjected to any lawsuit.” (Tôi không muốn phải đối mặt với bất kỳ vụ kiện nào.)\nParaphrase: be subjected to any lawsuit (phải chịu vụ kiện) = Being sued (bị kiện). (A) gài từ “suit” (bộ com lê) trong “lawsuit”."
+   },
+   "6": {
+    "question": "Khi nào anh ấy phải đưa ra quyết định?",
+    "options": {
+     "A": "Trước 10 giờ.",
+     "B": "Trước cuối tháng.",
+     "C": "Trong bốn tháng nữa.",
+     "D": "Trong mười tháng nữa."
+    },
+    "why": "Chọn (B) “Before the end of the month”.\nDẫn chứng: “you have the option to get out of the contract if you decide to do so by the end of the month” (anh có quyền chọn rút khỏi hợp đồng nếu quyết định làm vậy trước cuối tháng)\nParaphrase: by the end of the month = Before the end of the month (trước cuối tháng)."
+   }
+  }
+ },
+ "T30-07-09": {
+  "turns": [
+   "Trước khi ký hợp đồng thuê mặt bằng kinh doanh, hãy chắc chắn rằng bạn đã chọn được địa điểm tốt nhất. Hãy tìm những dấu hiệu cho thấy khu vực đó thuận lợi cho việc kinh doanh. Gần đó có những doanh nghiệp khác đang làm ăn phát đạt không? Có tiện đi lại bằng phương tiện công cộng không? Khu vực đó có thu hút khách hàng không? Nếu các điều kiện có vẻ không phù hợp với việc kinh doanh của bạn, hãy tìm hiểu những lựa chọn khác. Đừng tự trói mình vào một hợp đồng thuê dài hạn ở một mặt bằng không phù hợp. Khi đã tìm được mặt bằng tốt nhất, bạn có thể tính đến việc ký hợp đồng thuê dài hạn. Giá thuê thường biến động. Nếu ký hợp đồng thuê năm năm, bạn sẽ được đảm bảo một mức giá thuê mà mình có thể chi trả."
+  ],
+  "qs": {
+   "7": {
+    "question": "Bài nói này dành cho ai?",
+    "options": {
+     "A": "Khách hàng.",
+     "B": "Chủ nhà cho thuê.",
+     "C": "Luật sư.",
+     "D": "Người thuê."
+    },
+    "why": "Chọn (D) “Tenants”.\nDẫn chứng: “Before you sign a lease on a space for your business, make sure you have chosen the best location.” (Trước khi ký hợp đồng thuê mặt bằng kinh doanh, hãy chắc chắn rằng bạn đã chọn được địa điểm tốt nhất.)\nNgười ký hợp đồng để thuê mặt bằng là người thuê (tenants), không phải chủ nhà (landlords)."
+   },
+   "8": {
+    "question": "Chủ doanh nghiệp nên làm gì trước khi ký hợp đồng thuê?",
+    "options": {
+     "A": "Đảm bảo việc kinh doanh của mình thành công.",
+     "B": "Xem xét khu vực xung quanh.",
+     "C": "Thu hút thêm khách hàng.",
+     "D": "Dọn vào mặt bằng."
+    },
+    "why": "Chọn (B) “Look at the neighborhood”.\nDẫn chứng: “Look for the indicators of a neighborhood that is good for business.” (Hãy tìm những dấu hiệu cho thấy khu vực đó thuận lợi cho việc kinh doanh.)\nParaphrase: look for the indicators of a neighborhood (tìm các dấu hiệu của khu vực) = Look at the neighborhood (xem xét khu vực)."
+   },
+   "9": {
+    "question": "Người nói khuyên nên thuê trong thời hạn bao lâu?",
+    "options": {
+     "A": "Bốn năm.",
+     "B": "Năm năm.",
+     "C": "Chín năm.",
+     "D": "Mười năm."
+    },
+    "why": "Chọn (B) “Five years”.\nDẫn chứng: “If you sign a lease for five years, then you are guaranteed a rent you can afford.” (Nếu ký hợp đồng thuê năm năm, bạn sẽ được đảm bảo một mức giá thuê mà mình có thể chi trả.)"
+   }
+  }
+ }
+}

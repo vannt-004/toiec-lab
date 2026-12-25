@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Quy định của văn phòng không cho phép nhân viên rời văn phòng để đi khám bệnh.",
+   "opts": [
+    "(v) cho phép",
+    "(V-ing) cho phép",
+    "(adj) có thể cho phép",
+    "(n) khoản trợ cấp; sự cho phép"
+   ]
+  },
+  "11": {
+   "q": "Bạn nên tìm hiểu xem có giải pháp nào thay cho việc nằm viện tốn kém hay không.",
+   "opts": [
+    "(v/adj) luân phiên, xen kẽ",
+    "(adv) thay vào đó",
+    "(n, số nhiều) giải pháp thay thế",
+    "(V-ing) luân phiên"
+   ]
+  },
+  "12": {
+   "q": "Tôi lo ngại vì công ty chúng ta không sẵn lòng tìm giải pháp thay thế cho gói bảo hiểm y tế hiện tại.",
+   "opts": [
+    "(v, nguyên mẫu / n) làm lo lắng; mối lo",
+    "(V-ed) đã làm lo lắng; lo lắng",
+    "(v, ngôi thứ ba số ít) làm lo lắng",
+    "(V-ing / prep) làm lo lắng; liên quan đến"
+   ]
+  },
+  "13": {
+   "q": "Tôi thực sự hài lòng vì công ty bảo hiểm y tế chi trả phí hội viên phòng tập của tôi như một cách để nhấn mạnh sự quan tâm của họ đến sức khoẻ của tôi.",
+   "opts": [
+    "(n) sự nhấn mạnh",
+    "(v) nhấn mạnh",
+    "(adj) mạnh mẽ, dứt khoát",
+    "(V-ing) nhấn mạnh"
+   ]
+  },
+  "14": {
+   "q": "Tôi xem bảo hiểm y tế là một phúc lợi công việc không thể thiếu.",
+   "opts": [
+    "(adv) bất kể, dù sao đi nữa",
+    "(adj) quan tâm, lưu ý",
+    "(prep) về, liên quan đến",
+    "(v) xem là, coi là"
+   ]
+  },
+  "15": {
+   "q": "Mục tiêu của nhân viên này là tìm cho gia đình mình gói bảo hiểm y tế phù hợp.",
+   "opts": [
+    "(v) phù hợp với",
+    "(adj) phù hợp",
+    "(adv) một cách phù hợp",
+    "(n) sự phù hợp"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Bản ghi nhớ",
+   "text": "Bản ghi nhớ\nĐến: Toàn thể nhân viên\nTừ: Phòng Nhân sự\nVề việc: Bảo hiểm y tế\n\nNhiều anh chị đã bày tỏ sự quan tâm đến một số phương pháp chăm sóc sức khoẻ [16] thay thế như châm cứu và xoa bóp. Để đáp lại, chúng tôi đã đàm phán một [17] hợp đồng bảo hiểm y tế mới với công ty bảo hiểm, và quyền lợi nay bao gồm cả ưu đãi giảm giá khi đến khám ở chuyên gia châm cứu, chuyên viên xoa bóp trị liệu và chuyên gia liệu pháp tự nhiên. Để hưởng ưu đãi này, anh chị chỉ cần xuất trình thẻ bảo hiểm trong lần đầu đến gặp một nhà cung cấp dịch vụ được chấp thuận. Xin lưu ý rằng ưu đãi này chỉ [18] được áp dụng khi đến các nhà cung cấp có trong danh sách được chấp thuận. Vui lòng báo cho phòng chúng tôi nếu anh chị muốn có một bản danh sách các nhà cung cấp dịch vụ chăm sóc sức khoẻ thay thế đã được chấp thuận.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v) thay đổi, chỉnh sửa",
+      "(v/adj) luân phiên, xen kẽ",
+      "(adj) thay thế, khác với thông thường",
+      "(adv) thay vào đó"
+     ]
+    },
+    "17": {
+     "opts": [
+      "hợp đồng bảo hiểm; chính sách",
+      "cảnh sát",
+      "khôn ngoan, thận trọng",
+      "lịch sự"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v, nguyên mẫu) cho phép",
+      "(v, ngôi thứ ba số ít) cho phép",
+      "(bị động, số ít) được cho phép",
+      "(bị động, số nhiều) được cho phép"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Buổi hội thảo\n\nBạn có biết rằng mọi nhân viên công ty và gia đình đều có thể được hưởng bảo hiểm y tế toàn diện, bất kể chức vụ hay mức lương? Nếu bạn cần biết thêm, hãy tham dự buổi hội thảo sẽ được tổ chức tại Phòng họp 3 vào thứ Sáu tuần tới lúc 11:00. Mọi khía cạnh trong chính sách chăm sóc sức khoẻ của chúng ta sẽ được giải thích. Buổi hội thảo này sẽ đặc biệt hữu ích cho nhân viên mới, tuy nhiên tất cả mọi người đều được chào đón. Dù vậy, bạn phải đăng ký thì mới được tham dự. Vui lòng liên hệ Phòng Nhân sự trước 5:00 thứ Năm.\n\nChúng tôi sẽ điểm qua các gói bảo hiểm khác nhau mà nhân viên công ty có thể chọn và thảo luận những tiêu chí bạn cần cân nhắc khi chọn gói đáp ứng tốt nhất nhu cầu của mình. Chúng tôi sẽ giải thích chính xác những gì được và không được chi trả trong từng gói, và bạn phải tự trả phần nào trong chi phí của mỗi lần khám hoặc điều trị. Chúng tôi sẽ dành thời gian ở cuối buổi cho phần hỏi đáp để bảo đảm mọi băn khoăn của bạn đều được giải đáp. Buổi hội thảo này sẽ kéo dài hai tiếng."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Buổi hội thảo nói về điều gì?",
+     "opts": [
+      "Chọn bác sĩ.",
+      "Bảo hiểm y tế.",
+      "Y học thay thế.",
+      "Lên kế hoạch điều trị y tế."
+     ]
+    },
+    "20": {
+     "q": "Ai có thể tham dự buổi hội thảo?",
+     "opts": [
+      "Bất kỳ ai.",
+      "Chỉ nhân viên mới.",
+      "Nhân viên Phòng Nhân sự.",
+      "Chỉ những nhân viên có gia đình."
+     ]
+    },
+    "21": {
+     "q": "Buổi hội thảo sẽ kết thúc lúc mấy giờ?",
+     "opts": [
+      "11:00.",
+      "1:00.",
+      "2:00.",
+      "5:00."
+     ]
+    },
+    "22": {
+     "q": "Từ “suits” gần nghĩa nhất với",
+     "opts": [
+      "phụ thuộc",
+      "đáp ứng, làm thoả mãn",
+      "bày tỏ",
+      "nhấn mạnh"
+     ]
+    },
+    "23": {
+     "q": "Từ “concerns” gần nghĩa nhất với",
+     "opts": [
+      "nhiệm vụ được giao",
+      "câu trả lời",
+      "lợi ích",
+      "mối lo lắng"
+     ]
+    }
+   }
+  }
+ }
+}

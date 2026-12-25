@@ -1,0 +1,208 @@
+#35
+assist|B1|giúp đỡ, hỗ trợ|Bonnie thuê một thư ký để hỗ trợ cô lo nhiều chi tiết của sự kiện.
+coordinate|B2|điều phối, phối hợp|Benet cố gắng điều phối mọi phòng ban để sự kiện diễn ra suôn sẻ.
+dimension|B2|kích thước|Kích thước của phòng khiêu vũ là bao nhiêu?|/daɪˈmenʃn/
+exact|B1|chính xác|Chúng tôi cần con số khách chính xác trước trưa mai.|/ɪɡˈzækt/
+general|B1|chung, đại khái|Chúng tôi có hình dung chung về số khách sẽ dự.|/ˈdʒenrəl/
+ideally|B2|lý tưởng nhất là|Lý tưởng nhất là địa điểm hòa nhạc có nhiều chỗ đậu xe.
+lead time|C1|thời gian chuẩn bị trước|Thời gian đặt chỗ trước như vậy là không thực tế.|/ˈliːd taɪm/
+plan|A2|lên kế hoạch, dự định|Chúng tôi dự định gặp nhau ngày mai để bàn về thực đơn.
+proximity|C1|sự gần gũi (về khoảng cách)|Người hâm mộ lo lắng vì mây giông đang ở gần.
+regulate|C1|quản lý, điều tiết|Tiểu bang quản lý nghiêm ngặt việc chế biến thực phẩm bán cho công chúng.|/ˈreɡjuleɪt/
+site|B1|địa điểm|Vừa nhìn thấy địa điểm, chúng tôi biết nó sẽ rất hợp cho sự kiện.
+stage|C1|tổ chức, dàn dựng|Vọng lâu bên ngoài là nơi hoàn hảo để tổ chức lễ cắt bánh.
+#36
+agent|B1|đại lý, nhân viên đại diện|Nhân viên đại lý du lịch thường tìm được cho bạn giá vé và khách sạn tốt nhất.
+announcement|B1|thông báo|Bạn có nghe thông báo về giờ khởi hành mới của chúng ta không?
+beverage|B2|đồ uống|Tiếp viên mời tất cả hành khách một thức uống lạnh trong chuyến bay.
+blanket|B1|chăn, mền; phủ kín|Đêm nay sẽ lạnh nên tôi sẽ nhờ bộ phận buồng phòng mang thêm một chiếc chăn.|/ˈblæŋkɪt/
+board|B1|lên (tàu, xe, máy bay)|Vì lý do an ninh, khách không được vào khu vực hành khách lên máy bay.
+claim|B2|nhận lại; đòi, yêu cầu|Vui lòng đi thẳng đến khu nhận hành lý để lấy hành lý của bạn.
+delay|B1|trì hoãn, làm chậm|Xe buýt bị trễ do thời tiết xấu.
+depart|B1|khởi hành; làm khác đi (depart from)|Sau đám cưới, đôi vợ chồng lên đường đi hưởng tuần trăng mật ở Ma-rốc.
+embarkation|C1|sự lên tàu, lên máy bay|Hành khách du thuyền được phát thẻ lên tàu khi làm thủ tục tại bến.|/ˌembɑːrˈkeɪʃn/
+itinerary|B2|lịch trình chuyến đi|Anh ấy xem lại lịch trình mà đại lý du lịch đã fax trước khi mua vé.
+prohibit|B2|cấm|Chúng tôi bị cấm mặc trang phục thường ngày trong văn phòng.
+valid|B2|còn hiệu lực; hợp lý|Tôi cần chắc chắn hộ chiếu còn hiệu lực nếu chúng ta định ra nước ngoài tháng Mười Hai này.
+#37
+deal with|B1|giải quyết, xử lý; đối phó|Nhân viên bán vé phải cư xử lịch sự với những khách hàng đang tức giận.|/diːl wɪð/
+destination|B1|điểm đến|Rạn san hô Great Barrier là điểm đến du lịch được ưa chuộng năm nay.
+distinguish|B2|phân biệt; làm nổi bật|Suki phân biệt được các loại máy bay phản lực khác nhau trên đường băng.|/dɪˈstɪŋɡwɪʃ/
+economize|C1|tiết kiệm, chi tiêu dè sẻn|Người làm du lịch của tôi biết tôi thích tiết kiệm nên luôn tìm giá tốt nhất cho tôi.|/ɪˈkɑːnəmaɪz/
+equivalent|B2|tương đương|Carlos dùng Internet tìm các khách sạn có giá tương đương khách sạn được giới thiệu.|/ɪˈkwɪvələnt/
+excursion|B2|chuyến tham quan ngắn|Nhân lúc rảnh giữa các cuộc họp ở London, chủ tịch công ty đã tham quan Stonehenge.
+expense|B1|chi phí|Một kỳ nghỉ sang trọng tốn nhiều khoản chi phí.
+extend|B2|kéo dài; dành cho|Chúng tôi kéo dài kỳ nghỉ thêm một ngày.
+prospective|C1|tiềm năng, tương lai|Hãng hàng không tổ chức buổi tiếp đón để gây ấn tượng với các đại lý du lịch có thể là khách hàng tiềm năng.
+situation|B1|tình hình, hoàn cảnh|Hãng hàng không khuyên tôi hỏi Bộ Ngoại giao về tình hình chính trị ở nước tôi sắp đến.|/ˌsɪtʃuˈeɪʃn/
+substantially|B2|đáng kể|Hãng hàng không tôi làm việc có điểm hài lòng của khách cao hơn đáng kể so với đối thủ.|/səbˈstænʃəli/
+system|B1|hệ thống|Hệ thống của hãng hàng không có các chuyến bay phủ khắp thế giới.
+#38
+comprehensive|B2|toàn diện, bao quát|Người soát vé có kiến thức toàn diện về hệ thống đường sắt khắp thế giới.
+deluxe|B2|sang trọng, cao cấp|Bố mẹ tôi quyết định chi mạnh cho chỗ ở cao cấp trong chuyến đi.|/dəˈlʌks/
+directory|B2|danh bạ|Chúng tôi tra danh bạ để xem ga tàu nằm ở đâu.
+duration|B2|khoảng thời gian (diễn ra)|Mẹ cho tôi mượn áo khoác dự phòng trong suốt chuyến đi.
+entitle|B2|cho quyền được|Trong dịp lễ cao điểm, vé tàu cho hành khách quyền đi tàu nhưng không chắc có chỗ ngồi.
+fare|B1|tiền vé, giá vé|Giá vé tàu đã tăng so với lần cuối tôi đi.
+offset|C1|bù lại|Giá phòng khách sạn cao đã triệt tiêu khoản tiết kiệm được nhờ đi tàu thay vì máy bay.
+operate|B1|hoạt động, vận hành|Tàu chạy theo lịch đúng giờ.
+punctually|B2|đúng giờ|Xin hãy đến đúng giờ; tàu rời ga đúng 12 giờ trưa.|/ˈpʌŋktʃuəli/
+relatively|B2|tương đối, khá|Tàu khá vắng vào giờ này trong ngày.
+remainder|B2|phần còn lại|Vùng biên Alaska có tàu chạy vào mùa hè, nhưng phần còn lại của năm đường ray không đi được.|/rɪˈmeɪndər/
+remote|B1|xa xôi, hẻo lánh|Tôi ngạc nhiên khi có tàu đến một nơi hẻo lánh như vậy.
+#39
+advanced|B1|tiên tiến; cấp cao|Từ khi khách sạn lắp hệ thống máy tính tiên tiến, mọi hoạt động trở nên suôn sẻ hơn.
+chain|B1|chuỗi (cửa hàng, khách sạn)|Các chuỗi khách sạn giá rẻ đã tạo ảnh hưởng rất lớn trong ngành.
+check in|A2|làm thủ tục nhận phòng; báo có mặt|Khách làm thủ tục nhận phòng tại khách sạn ngay khi đến nơi.
+confirm|B1|xác nhận|Jorge gọi cho khách sạn để xác nhận anh đã đặt phòng.
+expect|B1|mong đợi, cho là sẽ|Bạn có thể trông đợi một căn phòng sạch sẽ khi nhận phòng khách sạn.
+housekeeper|B1|nhân viên buồng phòng, quản gia|Công việc đầu tiên của Eloise ở khách sạn là nhân viên buồng phòng, còn nay cô là quản lý.|/ˈhaʊskiːpər/
+notify|B2|thông báo|Họ báo với khách sạn rằng họ bị kẹt xe và sẽ đến muộn.
+preclude|C1|ngăn cản, làm cho không thể|Trận mưa bão khủng khiếp khiến chúng tôi không thể đi tiếp.|/prɪˈkluːd/
+quote|B2|báo giá; bản báo giá|Chúng tôi được báo giá 89 đô la cho phòng một đêm.
+rate|B1|mức giá, đơn giá|Giá phòng khách sạn quá cao so với số ít dịch vụ có tại chỗ.
+reservation|B1|sự đặt chỗ|Tôi biết mình đã đặt phòng cho tối nay, nhưng nhân viên khách sạn không thấy trong hệ thống.
+service|A2|dịch vụ|Khách sạn có nhiều dịch vụ cao cấp như phòng gym, xông hơi, hồ bơi và thẩm mỹ viện ngay tại chỗ.
+#40
+busy|A2|bận rộn; đông đúc|Alfred bận chuẩn bị cho kỳ nghỉ của mình.
+coincide|C1|trùng, xảy ra cùng lúc|Đám cưới anh họ tôi trùng cuối tuần nghỉ lễ nên rất hợp để thuê xe đi dạo.
+confusion|B2|sự nhầm lẫn, lộn xộn|Có sự nhầm lẫn về việc phiếu giảm giá nào dùng được cho công ty thuê xe nào.|/kənˈfjuːʒn/
+contact|A2|liên hệ|Manuel đã liên hệ ít nhất một chục công ty thuê xe để có giá tốt nhất.
+disappoint|B1|làm thất vọng|Leila thất vọng khi biết không còn xe thuê vào cuối tuần cô muốn đi.|/ˌdɪsəˈpɔɪnt/
+intend|B1|dự định|Tôi chưa từng định lái xe đến Los Angeles cho đến khi anh trai đề nghị đi cùng.
+license|B1|giấy phép, bằng lái|Trước tiên, tôi cần xem bằng lái và một thẻ tín dụng phổ biến của bạn.
+nervously|B1|một cách lo lắng, bồn chồn|Khi gần đến thành phố, Lonnie bắt đầu lái xe một cách căng thẳng nên tôi xin lái đoạn đó.|/ˈnɜːrvəsli/
+optional|B2|tùy chọn, không bắt buộc|Hãy đánh dấu ô này nếu bạn muốn mua bảo hiểm tùy chọn này.
+tempt|B2|cám dỗ, lôi cuốn|Tôi bị lôi cuốn bởi ý tưởng lái xe xuyên đất nước thay vì đi máy bay.|/tempt/
+thrill|B2|sự hồi hộp, phấn khích|Ý nghĩ thuê một chiếc xe thể thao làm John phấn khích.|/θrɪl/
+tier|C1|hạng, bậc|Công ty cho thuê xe có vài hạng xe, hạng sau đắt hơn hạng trước.|/tɪr/
+#41
+attainment|C1|thành tựu, sự đạt được|Nữ diễn viên được chú ý nhiều nhờ các thành tựu nghề nghiệp của mình.|/əˈteɪnmənt/
+combine|B1|kết hợp|Đạo diễn đã kết hợp hai kỹ thuật hình ảnh vốn tách biệt trước đây.
+continue|A2|tiếp tục|Bộ phim tiếp nối câu chuyện của một phim trước đó.|/kənˈtɪnjuː/
+description|A2|sự mô tả|Phần mô tả bộ phim không khớp với những gì chúng tôi thấy trên màn ảnh.
+disperse|C1|giải tán, phân tán|Các phóng viên giải tán sau khi người phụ trách báo chí hủy buổi phỏng vấn với đạo diễn.|/dɪˈspɜːrs/
+entertainment|B1|sự giải trí|Bộ phim được chiếu để giải trí cho chúng tôi.
+influence|B2|ảnh hưởng, tác động|Phong cách của người dựng phim này đã ảnh hưởng đến cả một thế hệ dựng phim.|/ˈɪnfluəns/
+range|B1|phạm vi, khoảng|Phạm vi tầm nhìn của đạo diễn thật ấn tượng.
+release|B2|phát hành|Bộ phim cuối cùng được phát hành ở rạp sau nhiều lần trì hoãn.
+representation|C1|sự thể hiện, sự đại diện|Cách nam diễn viên thể hiện nhân vật có vẻ không chân thực.|/ˌreprɪzenˈteɪʃn/
+separately|B1|riêng biệt|Mỗi cảnh của bộ phim được quay riêng với những cảnh khác.
+successive|C1|liên tiếp|Kịch bản đã trải qua nhiều lần viết lại liên tiếp.|/səkˈsesɪv/
+#42
+action|A2|diễn biến, hành động (trong truyện, kịch)|Đạo diễn thấy hồi hai cần nhiều diễn biến hơn và nhờ nhà viết kịch xem lại.|/ˈækʃn/
+approach|B2|tiến gần; tiếp cận|Màn trình diễn gần đạt đến sự hoàn hảo.
+audience|B1|khán giả|Khán giả reo hò cổ vũ các diễn viên khi họ rời sân khấu.
+creative|B1|sáng tạo|Cách nhà văn thể hiện đầy sáng tạo Bảy mối tội đầu thật đáng kinh ngạc.
+dialogue|B1|đoạn hội thoại, lời thoại|Các diễn viên diễn phần lời thoại mà không cần kịch bản.|/ˈdaɪəlɔːɡ/
+element|B2|yếu tố, thành phần|Khán giả là một yếu tố thiết yếu của sân khấu trực tiếp.|/ˈelɪmənt/
+experience|A2|trải nghiệm, kinh nghiệm|Trải nghiệm xem kịch trực tiếp rất hồi hộp.
+occur|B2|xảy ra; nảy ra (trong đầu)|Vụ án mạng trong vở kịch xảy ra ở hồi hai.|/əˈkɜːr/
+perform|B1|biểu diễn, thực hiện|Đoàn kịch đã biểu diễn một vở ba hồi.
+rehearse|B2|diễn tập, tập dượt|Các diễn viên chỉ tập ba tuần trước khi vở kịch công diễn.|/rɪˈhɜːrs/
+review|B1|bài phê bình, đánh giá; viết bài phê bình|Bài phê bình có sức ảnh hưởng của nhà phê bình tiêu cực đến mức khiến cả vở diễn thất bại.
+sell out|B2|bán hết vé|Buổi công diễn ở Broadway đã bán hết vé từ nhiều tháng trước.|/sel aʊt/
+#43
+available|A2|có sẵn; rảnh, sẵn lòng|Để hiểu hết lời của vở opera, Sue Lin luôn để sẵn một cuốn từ điển tiếng Ý.
+broaden|B2|mở rộng|Dominique muốn mở rộng kiến thức về lịch sử opera.
+category|B1|thể loại, hạng mục|Nhạc jazz là một trong nhiều thể loại âm nhạc.
+disparate|C1|hoàn toàn khác biệt|Trong bài hát, những giọng ca khác biệt hòa vào nhau thành dàn hợp xướng đầy ám ảnh.|/ˈdɪspərət/
+divide|B1|chia ra|Lớp nhạc chia đều giữa người thích nhạc đồng quê miền Tây và người không thích.
+favor|B2|ưa chuộng, thiên về|Sam thích tác phẩm của vài nhà soạn nhạc nhưng anh thiên về Mozart.|/ˈfeɪvər/
+instinct|B2|bản năng, trực giác|Khả năng chơi cello của cậu học trò tự nhiên đến mức như là bản năng.|/ˈɪnstɪŋkt/
+prefer|A2|thích hơn|Anh ấy thích nhạc đương đại hơn bất kỳ loại nào khác.
+reason|A2|lý do|Chúng ta sẽ không bao giờ hiểu lý do vì sao có loại nhạc được ưa chuộng còn loại khác thì không.|/ˈriːzn/
+relaxation|B1|sự thư giãn|Nghe nhạc êm dịu trước khi ngủ giúp thư giãn tốt.|/ˌriːlækˈseɪʃn/
+taste|B1|gu thẩm mỹ, thị hiếu|Ella có gu cần thiết để chọn chương trình nhạc cho các vị khách cấp cao đến thăm.|/teɪst/
+urge|B2|thúc giục, khuyên nhủ|Mẹ anh thúc giục anh học piano; phần còn lại đã đi vào lịch sử âm nhạc.
+#44
+acquire|B2|mua được, có được; tiếp thu|Bảo tàng đã mua được một bức Van Gogh sau cuộc đấu giá gay gắt.
+admire|B1|ngưỡng mộ, chiêm ngưỡng|Raisa đứng hàng giờ trước bức Mona Lisa, chiêm ngưỡng nụ cười nổi tiếng.|/ədˈmaɪər/
+collection|B1|bộ sưu tập|Bộ sưu tập của bảo tàng có nhiều tác phẩm do các nhà sưu tập nổi tiếng hiến tặng.
+criticism|B2|sự phê bình|Theo giới phê bình thời Victoria, bức tranh là kiệt tác; nay nó chỉ được coi là một tác phẩm thứ yếu.|/ˈkrɪtɪsɪzəm/
+express|B1|bày tỏ, thể hiện|Nhà điêu khắc thể hiện cảm xúc bằng đất sét tốt hơn bằng lời.
+fashion|B1|mốt, phong cách thịnh hành|Theo phong cách thịnh hành thời đó, tư thế uể oải của bức tượng là nghệ thuật cao cấp.|/ˈfæʃn/
+leisure|B1|thời gian rảnh rỗi|Người phụ nữ bắt đầu vẽ khi về hưu, lúc bà có nhiều thời gian rảnh hơn.|/ˈliːʒər/
+respond|B1|trả lời, phản hồi; phản ứng|Bạn nên phản hồi lời mời dự buổi dạ tiệc của bảo tàng.
+schedule|A2|lên lịch, xếp lịch|Chúng tôi đã không xếp đủ thời gian để xem hết các triển lãm mình quan tâm.
+significant|B2|có ý nghĩa; đáng kể|Việc dùng cừu non tượng trưng cho sự trong trắng rất có ý nghĩa trong nghệ thuật phương Tây.
+specialize|B2|chuyên về|Nhà sử học nghệ thuật chuyên về thảm Navajo.
+spectrum|C1|dải, phạm vi (từ … đến …)|Bức tranh trải khắp dải từ biểu tượng đến tả thực.|/ˈspektrəm/
+#45
+assignment|B1|nhiệm vụ, bài được giao|Bài được giao này phải nộp trước nửa đêm.
+choose|A2|chọn|Alan chọn đọc The New York Times thay vì Wall Street Journal.|/tʃuːz/
+constantly|B2|liên tục|Một ưu điểm của tin tức trên Internet là có thể được cập nhật liên tục.
+constitute|C1|cấu thành, tạo nên|Tất cả các nguồn tin khác nhau tạo nên ngành truyền thông.|/ˈkɑːnstɪtuːt/
+decision|A2|quyết định|Tòa án đã quyết định cho phép tờ báo đăng câu chuyện gây tranh cãi.
+disseminate|C1|phổ biến, truyền bá|Truyền thông truyền tin tức đi khắp thế giới.|/dɪˈsemɪneɪt/
+impact|B2|tác động, ảnh hưởng mạnh|Câu chuyện về bê bối của tổng thống có tác động rất lớn đến công chúng.
+in-depth|B2|chuyên sâu, kỹ lưỡng|Tờ báo đưa tin chuyên sâu về vụ đánh bom bi thảm.
+investigate|B2|điều tra|Phóng viên cần điều tra kỹ các sự việc trước khi đăng bài.
+link|B1|mối liên kết, đường liên kết|Các đường liên kết trên máy tính sẽ đưa bạn đến tin chính hôm nay.
+subscribe|B2|đăng ký dài hạn, đặt mua (báo)|Jill đặt mua một tạp chí làm vườn.|/səbˈskraɪb/
+thorough|B2|kỹ lưỡng, cặn kẽ|Các phóng viên đưa tin về sự kiện rất kỹ lưỡng.|/ˈθɜːroʊ/
+#46
+annually|B2|hằng năm|Mọi người nên khám sức khỏe tổng quát hằng năm.
+appointment|A2|cuộc hẹn; sự bổ nhiệm|Để buổi khám hiệu quả nhất, hãy ghi lại các triệu chứng và điều bạn lo lắng.
+assess|B2|đánh giá; ấn định (mức phí)|Chuyên viên vật lý trị liệu đánh giá mức độ vận động cô Crowl đã mất sau cơn đột quỵ.
+diagnose|B2|chẩn đoán|Sau khi xem các triệu chứng và kết quả xét nghiệm của bệnh nhân, bác sĩ chẩn đoán khối u là lành tính.|/ˌdaɪəɡˈnoʊs/
+effective|B1|hiệu quả; có hiệu lực|Howard vui vì chế độ ăn bác sĩ khuyên khá hiệu quả.
+instrument|B2|dụng cụ, công cụ|Bác sĩ nhi cố không làm bọn trẻ sợ những dụng cụ trông kỳ lạ của mình.|/ˈɪnstrəmənt/
+manage|B1|quản lý, xoay xở|Khả năng quản lý nhân viên qua giai đoạn khó khăn của y tá trưởng đã được lãnh đạo bệnh viện chú ý.
+prevent|B1|ngăn ngừa, ngăn cản|Bằng cách khuyên thanh thiếu niên không hút thuốc, các bác sĩ hy vọng ngăn ngừa nhiều ca ung thư.
+recommendation|B1|lời khuyên; thư giới thiệu|Muốn cải thiện sức khỏe, bạn cần làm theo lời khuyên của bác sĩ.
+record|B1|hồ sơ|Cô Han đánh máy đơn yêu cầu cấp hồ sơ y tế của mình.
+refer|B2|giới thiệu đến; nhắc đến|Tôi được y tá phòng khám gia đình giới thiệu đến chuyên gia này.
+serious|B1|nghiêm trọng, nghiêm túc|Tác động của tin nghiêm trọng hiện rõ trên gương mặt mọi người.|/ˈsɪriəs/
+#47
+aware|B1|biết, nhận thức được|Tôi không biết rằng dùng chỉ nha khoa có thể ngăn mảng bám tích tụ.
+catch up|B1|bắt kịp; cập nhật tình hình|Nha sĩ của tôi thích dành thời gian hỏi thăm tình hình trước khi khám.
+distraction|B2|sự xao lãng, điều làm phân tâm|Để Luisa không chú ý đến tiếng ồn, nha sĩ đưa cô một cặp tai nghe.|/dɪˈstrækʃn/
+encouragement|B2|sự khích lệ|Lần kiểm tra hoàn hảo hẳn là sự khích lệ để tôi tiếp tục giữ vệ sinh răng miệng tốt.|/ɪnˈkɜːrɪdʒmənt/
+evident|B2|rõ ràng, hiển nhiên|Mãi đến khi nha sĩ bắt đầu khám, chiếc răng khôn mới lộ rõ.|/ˈevɪdənt/
+habit|B1|thói quen|Bố của đứa bé nhấn mạnh tầm quan trọng của việc đánh răng với hy vọng tạo thói quen tốt.|/ˈhæbɪt/
+illuminate|C1|chiếu sáng, soi rõ|Những góc khuất trong miệng chỉ thấy rõ khi được đèn chiếu sáng.|/ɪˈluːmɪneɪt/
+irritate|B2|gây kích ứng; làm khó chịu|Chiếc răng gãy cọ vào lưỡi khiến lưỡi tôi bị kích ứng.|/ˈɪrɪteɪt/
+overview|B2|cái nhìn tổng quan|Tôi đã xem tổng quan răng của bạn và thấy chúng ở tình trạng tốt.
+position|B1|vị trí, tư thế|Để tôi nghiêng đầu bạn sang tư thế thoải mái hơn.
+regularly|B1|đều đặn, thường xuyên|Cô ấy đánh răng đều đặn sau mỗi bữa ăn.
+restore|B2|khôi phục, phục hồi|Việc làm sạch đã khôi phục độ trắng của răng tôi.
+#48
+allow|A2|cho phép|Bảo hiểm của tôi không cho phép tôi tự chọn bệnh viện.
+alternative|B2|thay thế, khác|Để giảm chi phí bảo hiểm y tế, công ty tôi chọn một phương thức bảo hiểm khác cho chúng tôi.
+aspect|B2|khía cạnh|Quyền tự chọn bác sĩ là khía cạnh quan trọng của bảo hiểm y tế đối với nhiều người.
+concern|B2|mối lo ngại, quan tâm|Mỗi khi lo ngại về sức khỏe, tôi gọi cho bác sĩ của mình.
+emphasize|B2|nhấn mạnh|Y tá nhấn mạnh tầm quan trọng của chế độ ăn cân bằng.
+incur|C1|gánh chịu, phát sinh (chi phí)|Tôi phải chịu những khoản chi lớn mà bảo hiểm y tế không chi trả.|/ɪnˈkɜːr/
+personnel|B2|nhân sự, nhân viên|Trưởng phòng hành chính khẳng định bà cần thêm nhân sự để hoàn thành dự án đúng hạn.
+policy|B1|chính sách; hợp đồng bảo hiểm|Chính sách công ty không trả tiền làm thêm giờ.
+portion|B2|phần|Một phần phúc lợi của tôi là bảo hiểm y tế.
+regardless|B2|bất kể (regardless of)|Bất kể chi phí thế nào, tất cả chúng ta đều cần bảo hiểm y tế.|/rɪˈɡɑːrdləs/
+salary|B1|tiền lương|Nhân viên lễ tân cho rằng mình làm việc quá vất vả so với mức lương ít ỏi như vậy.
+suit|B1|phù hợp, thích hợp|Gói bảo hiểm này không hợp với gia đình tôi vì không chi trả cho khám sức khỏe trẻ sơ sinh.
+#49
+admit|B2|cho vào, cho nhập viện|Bệnh nhân bị thương được nhận vào khoa thẳng từ phòng cấp cứu.
+authorize|B2|cho phép, ủy quyền|Bác sĩ khuyên cô hỏi công ty bảo hiểm để chắc chắn họ chấp thuận việc kéo dài thời gian nằm viện.
+designate|C1|chỉ định; cho biết|Nhãn trên các túi cho biết loại máu bên trong.|/ˈdezɪɡneɪt/
+escort|B2|người hộ tống, đi kèm|Hãy xem có ai đi kèm đưa bạn ra bãi đậu xe không.|/ˈeskɔːrt/
+identify|B2|nhận dạng, xác định|Những chiếc vòng tay nhỏ xíu giúp nhận dạng từng em bé trong phòng trẻ sơ sinh.
+mission|B2|sứ mệnh|Cha tuyên úy bệnh viện coi việc thăm mọi bệnh nhân nhập viện mỗi ngày là sứ mệnh của mình.
+permit|B2|cho phép|Không được phép hút thuốc ở bất cứ đâu trong bệnh viện.
+pertinent|C1|liên quan, thích đáng|Bạn nên nêu mọi vấn đề sức khỏe liên quan với nhân viên trước khi nhập viện phẫu thuật.|/ˈpɜːrtnənt/
+procedure|B2|thủ thuật, quy trình, thủ tục|Ca phẫu thuật này giờ chỉ mất nửa thời gian so với ngay cả năm năm trước.
+result|A2|kết quả|Phải vài giờ nữa mới có kết quả xét nghiệm của bạn.
+statement|B2|bảng kê, hóa đơn|Bảng kê viện phí đã được gửi cho công ty bảo hiểm tháng trước.
+usually|A2|thường, thông thường|Loại phẫu thuật đó thường được thực hiện ngoại trú.
+#50
+consult|B2|hỏi ý kiến, tham khảo|Bác sĩ đã hỏi ý kiến một chuyên gia trước khi kê đơn mới.
+control|B1|kiểm soát|Để kiểm soát chi phí của thuốc này, bạn có thể dùng loại thuốc generic (cùng hoạt chất, giá rẻ hơn).|/kənˈtroʊl/
+convenient|B1|thuận tiện|Địa điểm này có thuận tiện để bạn đến lấy thuốc không?
+detect|B2|phát hiện|Bác sĩ cho tôi làm vài xét nghiệm đơn giản để phát hiện xem tôi có bị hen suyễn không.|/dɪˈtekt/
+factor|B2|yếu tố|Uống thuốc theo chỉ dẫn là yếu tố quan trọng để khỏi bệnh.|/ˈfæktər/
+interaction|B2|sự tương tác|Dược sĩ lo ngại về sự tương tác giữa hai loại thuốc tôi được kê.|/ˌɪntərˈækʃn/
+limit|B1|giới hạn|Đơn thuốc của tôi có giới hạn ba lần mua thêm.
+monitor|B2|theo dõi, giám sát|Y tá theo dõi cẩn thận số thuốc các bệnh nhân của mình đang dùng.
+potential|B2|tiềm tàng, có thể xảy ra|Để tránh tác dụng phụ có thể xảy ra, hãy cho bác sĩ biết mọi loại thuốc bạn đang dùng.
+sample|B1|mẫu, mẫu thử|Dược sĩ đưa Myra vài mẫu thuốc dị ứng miễn phí.
+sense|B2|sự nhận định, cảm giác|Bác sĩ nhận định khá rõ vấn đề là gì nhưng muốn hỏi thêm ý kiến khác.|/sens/
+volunteer|B1|tình nguyện|Bác sĩ của tôi tình nguyện gọi cho hiệu thuốc để thuốc được chuẩn bị sẵn cho tôi.

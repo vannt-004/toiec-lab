@@ -1,6 +1,7 @@
 import { sharedWordIndex, wordIdentity } from "./collections-model.js";
 import { sayWord, sayWordUntilDone } from "./voice.js";
-import { availableTests, activeSource, progressKey } from "./SourceSwitcher.jsx";
+import { names } from "./test-label.js";
+import { vocabTests, activeSource, progressKey } from "./SourceSwitcher.jsx";
 import { KEEP_2026 } from "./vocab-keep-2026.js";
 import React, { useState, useEffect, useRef } from "react";
 import { Search, Volume2 } from "lucide-react";
@@ -16,7 +17,7 @@ import { listeningTests, listeningIndex } from "./listen/vocab-merge.js";
 import { audioSettings } from "./sound.js";
 export const today = dateKey();
 const sharedIndex = sharedWordIndex(window.ETS_SOURCES || []);
-// Phần nghe có ở bộ ETS 2026 và ETS 2027 (xem listen/source.js).
+// Phần nghe có ở bộ ETS 2026, ETS 2027 và 600 từ vựng (xem listen/source.js).
 export { hasListening };
 const listenIndex = hasListening ? listeningIndex(LISTEN_VOCAB) : new Map();
 export const PARTS = hasListening ? [1, 2, 3, 4, 5, 6, 7] : [5, 6, 7];
@@ -121,10 +122,10 @@ export function Filters({ filter, setFilter, extra = true }) {
         value={filter.test || ""}
         onChange={(e) => change("test", e.target.value)}
       >
-        <option value="">Tất cả {availableTests.length} Test</option>
-        {availableTests.map((test) => (
+        <option value="">{names.all(vocabTests.length)}</option>
+        {vocabTests.map((test) => (
           <option key={test} value={test}>
-            Test {test}
+            {names.long(test)}
           </option>
         ))}
       </select>

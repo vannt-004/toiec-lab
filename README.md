@@ -81,6 +81,15 @@ Chọn **ETS 2027** ở ô bộ nội dung cuối thanh bên. Bộ này có 10 �
 - **Audio** để nguyên trong `src/TOEIC 2027/…/t1…t10`. `vite.config.js` phục vụ tại `/listening/audio-2027/T01-32-34.mp3` và chép vào `dist` khi build (khoảng 390 MB). Thiếu thư mục này thì đề nghe vẫn mở được nhưng không có tiếng.
 - Part 1–2 không có giải thích vì sách không có. Mục "Mẫu câu" cũng trống ở bộ này.
 
+## Bộ 600 Essential Words
+
+Chọn **600 từ TOEIC** ở ô bộ nội dung. Bộ này gồm 50 bài theo chủ đề (mỗi bài 12 từ và 14 câu Part 5–7) và 10 bài ôn tập. 27 bài (1, 12, 26–50) có thêm 9 câu nghe Part 1–4; các bài khác không có audio trong tài liệu nguồn. Tiến độ lưu riêng (`ets-reading-essential-600-v1`, `ets-listening-600-v1`).
+
+- **Tạo lại dữ liệu**: `py -X utf8 tools/essential600/build.py` ghi `essential-600-data.js`. Nghĩa, phiên âm và bản dịch ví dụ sửa trong `tools/essential600/vocab1–3.txt` và `ex2-a/b.txt`; câu hỏi và giải thích sửa trong `reading.json`. Đừng sửa tay file sinh ra.
+- **Bản dịch**: phần đọc ở `src/reading/vi-600/`, phần nghe ở `src/listen/vi-600/`.
+- **Audio** đã cắt theo câu nằm ở `src/LISTENING/audio-600`, bản đọc từng từ ở `src/LISTENING/words-600` (thiếu bài 14 và 15, app dùng giọng đọc thường). Thư mục tài liệu gốc `src/600 Essential Words…` không cần khi chạy app.
+- **Đáp án in sai trong sách** đã được sửa và ghi rõ trong phần giải thích: bài 1 (câu nghe 2, sách in đáp án không hợp nghĩa nên chọn câu hợp lý nhất), bài 14 (câu 10, 11, 12, 14, 15), bài 19 (câu 13, 14, 15), bài 35 (câu nghe 1), bài 41 (câu nghe 6), bài 43 (câu nghe 9), bài 46 (câu 18), bài 48 (câu nghe 3).
+
 ## Hành vi học tập
 
 - Focus Mode ẩn nghĩa bằng blur; hover, bàn phím hoặc chạm hé lộ. Các thông tin từ, ví dụ, họ từ vẫn có trong chi tiết.

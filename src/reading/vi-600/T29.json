@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Nhóm phát triển sản phẩm lo rằng đối thủ sẽ làm ra một sản phẩm tương tự và đưa ra thị trường trước họ.",
+   "opts": [
+    "(adj) lo lắng",
+    "(adv) một cách lo lắng",
+    "(n) tính hay lo (ít dùng)",
+    "(n) sự lo lắng"
+   ]
+  },
+  "11": {
+   "q": "Nhà thiết kế cho rằng mọi người bị thu hút bởi những chiếc hộp có màu cơ bản.",
+   "opts": [
+    "(n) giả định",
+    "(V-ed) đã giả định",
+    "(V-ing) đang giả định",
+    "(v) giả định"
+   ]
+  },
+  "12": {
+   "q": "Mẫu thử nghiệm của chiếc xe mới thu hút sự chú ý ở bất cứ nơi nào nó được trưng bày.",
+   "opts": [
+    "(n, v) thí nghiệm; thử nghiệm",
+    "(n) sự thử nghiệm",
+    "(adj) mang tính thử nghiệm",
+    "(V-ing) đang thử nghiệm"
+   ]
+  },
+  "13": {
+   "q": "Nhóm của chúng tôi đã đưa ra giải pháp hợp lý nhất cho vấn đề.",
+   "opts": [
+    "(n) lô-gíc",
+    "(adj) hợp lý",
+    "(adv) một cách hợp lý",
+    "(n) nhà lô-gíc học"
+   ]
+  },
+  "14": {
+   "q": "Nhân viên mới nhận trách nhiệm vì đã không phát hiện ra một món đồ chơi đã đăng ký nhãn hiệu giống hệt sản phẩm của công ty mình.",
+   "opts": [
+    "(adj) có trách nhiệm",
+    "(n) trách nhiệm",
+    "(adv) một cách có trách nhiệm",
+    "(n) sự phản hồi"
+   ]
+  },
+  "15": {
+   "q": "Ông Oh đã không giám sát dự án đầy đủ, và sản phẩm không bao giờ ra được thị trường.",
+   "opts": [
+    "(n) người giám sát",
+    "(n) sự giám sát",
+    "(V-ed) đã giám sát",
+    "(v) giám sát"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Để duy trì sức cạnh tranh trên thị trường ngày nay, các công ty phải không ngừng nỗ lực phát triển sản phẩm mới. Thông qua nghiên cứu [16] có hệ thống, một công ty có thể xác định người tiêu dùng muốn mua gì. Sau đó, những sản phẩm phù hợp với các mối quan tâm ấy có thể được phát triển. Không nên [17] tự cho là đúng bất cứ điều gì về mối quan tâm của người tiêu dùng. Các nhà phát triển sản phẩm cần [18] xem xét mọi dữ liệu cẩn thận trước khi chi tiền cho một sản phẩm mới. Điều này hoàn toàn hợp lý. Người tiêu dùng sẽ mua những sản phẩm đáp ứng nhu cầu và mong muốn của họ. Tiền bạc và công sức bỏ ra cho nghiên cứu thị trường sẽ được đền đáp gấp nhiều lần nhờ một sản phẩm bán chạy.",
+   "qs": {
+    "16": {
+     "opts": [
+      "hệ thống (n)",
+      "hệ thống hoá (v)",
+      "có hệ thống (adj)",
+      "một cách có hệ thống (adv)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "giả định (nguyên mẫu)",
+      "giả định (ngôi thứ ba số ít)",
+      "đã giả định",
+      "được giả định (bị động)"
+     ]
+    },
+    "18": {
+     "opts": [
+      "xem xét (nguyên mẫu)",
+      "xem xét (to V)",
+      "xem xét (V-ing)",
+      "sẽ xem xét"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Ngày 12 tháng 2, 20—\n\nKathleen Hollinger\nPhòng Phát triển sản phẩm\nNew Age Systems, Inc.\n475 Cutter Avenue\nSellingham, WA 90876\n\nKính gửi bà Hollinger,\n\nTôi được biết công ty đang có một vị trí trống ở Phòng Phát triển sản phẩm. Tôi muốn ứng tuyển vào vị trí này. Tôi đã làm việc cho New Age Systems gần một thập kỷ. Hiện tôi là trợ lý nghiên cứu ở Phòng Tiếp thị. Trong thời gian ở New Age Systems, tôi đã làm việc tại nhiều phòng ban của công ty và có cơ hội học hỏi rất nhiều về công việc ở đây. Tôi cảm thấy giờ mình đã sẵn sàng đảm nhận trách nhiệm của một vị trí cao hơn. Tôi rất mong được trao đổi với bà về việc làm việc tại Phòng Phát triển sản phẩm. Cảm ơn bà đã quan tâm. Tôi mong nhận được hồi âm của bà.\n\nTrân trọng,\n\nDean Ayers"
+    },
+    {
+     "title": "Thư",
+     "text": "Ngày 16 tháng 2, 20—\n\nDean Ayers\nPhòng Tiếp thị\nNew Age Systems, Inc.\n475 Cutter Avenue\nSellingham, WA 90876\n\nKính gửi ông Ayers,\n\nCảm ơn ông đã gửi thư bày tỏ mong muốn ứng tuyển vào vị trí ở Phòng Phát triển sản phẩm. Rất tiếc, vị trí ông quan tâm đã có người đảm nhận. Tuy nhiên, tôi đã trao đổi với cấp trên của ông, và ông ấy đánh giá ông rất cao. Tôi cũng đã xem xét hồ sơ công tác của ông. Rõ ràng ông sẽ là một nhân tố quý giá cho phòng chúng tôi. Tôi dự kiến chúng tôi sẽ có một vị trí trống khác trước cuối năm nay. Ngay khi xác định chắc chắn vị trí đó còn trống, tôi sẽ liên lạc với ông. Tôi mong được gặp ông trong thời gian sắp tới.\n\nTrân trọng,\n\nKathleen Hollinger\nTrưởng phòng Phát triển sản phẩm"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Ông Ayers đã làm việc cho New Age Systems, Inc. bao lâu?",
+     "opts": [
+      "Gần mười năm.",
+      "Đúng mười năm.",
+      "Gần hai mươi năm.",
+      "Hơn hai mươi năm."
+     ]
+    },
+    "20": {
+     "q": "Hiện ông Ayers làm công việc gì?",
+     "opts": [
+      "Nhân viên phát triển sản phẩm.",
+      "Trưởng phòng.",
+      "Giám đốc tiếp thị.",
+      "Trợ lý nghiên cứu."
+     ]
+    },
+    "21": {
+     "q": "Bà Hollinger sẽ làm gì?",
+     "opts": [
+      "Tuyển ông Ayers ngay lập tức.",
+      "Yêu cầu ông Ayers giám sát một dự án.",
+      "Báo cho ông Ayers khi có vị trí trống.",
+      "Gửi cho ông Ayers một bản hồ sơ công tác của ông."
+     ]
+    },
+    "22": {
+     "q": "Từ “assume” trong lá thư thứ nhất gần nghĩa nhất với",
+     "opts": [
+      "dạy",
+      "nghiên cứu",
+      "quyết định",
+      "nhận lấy"
+     ]
+    },
+    "23": {
+     "q": "Từ “examined” trong lá thư thứ hai gần nghĩa nhất với",
+     "opts": [
+      "đã xem xét",
+      "đã nêu ra",
+      "đã lấy lại",
+      "đã từ bỏ"
+     ]
+    }
+   }
+  }
+ }
+}

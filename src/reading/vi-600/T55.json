@@ -1,0 +1,187 @@
+{
+ "p5": {
+  "1": {
+   "q": "Cơ quan Quản lý Doanh nghiệp Nhỏ sẽ giúp bạn thu xếp vay tiền để khởi nghiệp.",
+   "opts": [
+    "(v, nguyên mẫu) vay",
+    "(V-ed) đã vay",
+    "(V-ing) vay",
+    "(n) người vay"
+   ]
+  },
+  "2": {
+   "q": "Khi vay tiền, chúng tôi đã tìm được các điều khoản rất tốt.",
+   "opts": [
+    "(nguyên mẫu) vay",
+    "(quá khứ đơn) đã vay",
+    "(V3) đã vay",
+    "(V-ing) vay"
+   ]
+  },
+  "3": {
+   "q": "Hầu hết mọi người đều lo lắng khi có người đang kiểm toán sổ sách của mình.",
+   "opts": [
+    "(v, nguyên mẫu / n) kiểm toán",
+    "(v, ngôi thứ ba số ít) kiểm toán",
+    "(V-ed) được kiểm toán",
+    "(V-ing) đang kiểm toán"
+   ]
+  },
+  "4": {
+   "q": "Đôi khi rất khó rút khỏi những khoản đầu tư tồi.",
+   "opts": [
+    "dừng xe lại; kéo lên",
+    "rút khỏi",
+    "kéo mạnh, giật",
+    "kéo về phía"
+   ]
+  },
+  "5": {
+   "q": "Tôi thích đầu tư vào các quỹ có trách nhiệm xã hội hơn.",
+   "opts": [
+    "(v, nguyên mẫu) đầu tư",
+    "(n) khoản đầu tư",
+    "(V-ing) đầu tư",
+    "(n) nhà đầu tư"
+   ]
+  },
+  "6": {
+   "q": "Khi chỉ số Dow giảm, các nhà đầu tư cần phải tháo vát.",
+   "opts": [
+    "(n, số ít) nguồn lực",
+    "(n, số nhiều) nguồn lực",
+    "(adj) tháo vát",
+    "(n) sự tháo vát"
+   ]
+  },
+  "7": {
+   "q": "Đôi khi rất khó hiểu cách chính phủ tính nghĩa vụ thuế.",
+   "opts": [
+    "(V-ing) tính toán",
+    "(n, số nhiều) phép tính",
+    "(n, số nhiều) máy tính bỏ túi",
+    "(v, ngôi thứ ba số ít) tính toán"
+   ]
+  },
+  "8": {
+   "q": "Một quyết định khi khai thuế là có nên bỏ việc liệt kê từng khoản để chọn mức khấu trừ tiêu chuẩn hay không.",
+   "opts": [
+    "(nguyên mẫu) từ bỏ",
+    "(V-ing) từ bỏ",
+    "(quá khứ đơn) đã từ bỏ",
+    "(V3) đã từ bỏ"
+   ]
+  },
+  "9": {
+   "q": "Thu nhập dự kiến của công ty trong sáu tháng tới thật đáng phấn khởi.",
+   "opts": [
+    "(n/v) dự án; dự kiến",
+    "(n, số nhiều / v) các dự án; dự kiến",
+    "(n) sự dự đoán",
+    "(adj) được dự kiến"
+   ]
+  },
+  "10": {
+   "q": "Một số phần của luật thuế khó hiểu đến mức chúng cần được diễn giải.",
+   "opts": [
+    "(v, nguyên mẫu) dịch, diễn giải",
+    "(v, ngôi thứ ba số ít) dịch, diễn giải",
+    "(V-ed) được dịch, được diễn giải",
+    "(n) sự dịch, sự diễn giải"
+   ]
+  }
+ },
+ "p6": {
+  "11-13": {
+   "title": "Đoạn văn",
+   "text": "Tại Grover Investment Services, chúng tôi hiểu rằng bạn làm việc vất vả để kiếm tiền, và điều quan trọng là phải đầu tư số tiền đó [11] một cách khôn ngoan. Đó là lúc bạn cần đến chúng tôi. Chúng tôi cung cấp cho [12] khách hàng đầy đủ các dịch vụ đầu tư. Dù bạn là nhà đầu tư thận trọng hay mạo hiểm, chúng tôi đều có thể giúp bạn xây dựng một kế hoạch đầu tư phù hợp với nhu cầu. Tại Grover, chúng tôi [13] cam kết giúp bạn thu được lợi nhuận tốt nhất có thể từ số tiền của mình. Hãy gọi cho chúng tôi hôm nay.",
+   "qs": {
+    "11": {
+     "opts": [
+      "(adj) khôn ngoan",
+      "(adv) một cách khôn ngoan",
+      "(adj) nhăn nheo",
+      "(n) sự khôn ngoan"
+     ]
+    },
+    "12": {
+     "opts": [
+      "kế toán viên",
+      "viên chức, cán bộ",
+      "vợ/chồng",
+      "khách hàng"
+     ]
+    },
+    "13": {
+     "opts": [
+      "(v) cam kết",
+      "(n) uỷ ban",
+      "(V-ed / adj) cam kết, tận tâm",
+      "(n) sự cam kết"
+     ]
+    }
+   }
+  },
+  "14-16": {
+   "title": "Đoạn văn",
+   "text": "Người mua nhà lần đầu có thể cảm thấy choáng ngợp trước quy trình xin vay thế chấp. Tuy nhiên, quy trình [14] vay tiền mua nhà không quá phức tạp. Trước hết, bạn sẽ phải điền vào một mẫu đơn cung cấp thông tin về tình hình tài chính của mình. Bạn cần cho thấy mình có thu nhập tốt. Điều quan trọng nữa là không có nhiều [15] nợ. Nếu bạn đang nợ nhiều tiền, ngân hàng có thể ngần ngại cho bạn vay thêm. Sau đó, bạn sẽ phải trả một [16] khoản trả trước, thường khoảng 10 phần trăm tổng giá trị ngôi nhà. Ngân hàng cho bạn vay phần tiền còn lại để mua nhà.",
+   "qs": {
+    "14": {
+     "opts": [
+      "(v, nguyên mẫu) vay",
+      "(v, ngôi thứ ba số ít) vay",
+      "(V-ed) đã vay",
+      "(V-ing) vay"
+     ]
+    },
+    "15": {
+     "opts": [
+      "sự ra mắt",
+      "khoản nợ",
+      "sự nghi ngờ",
+      "được đặt biệt danh; được lồng tiếng"
+     ]
+    },
+    "16": {
+     "opts": [
+      "khoản hoàn tiền",
+      "mục tiêu",
+      "khoản trả trước",
+      "dự báo"
+     ]
+    }
+   }
+  },
+  "17-19": {
+   "title": "Đoạn văn",
+   "text": "Nhiều người dùng dịch vụ của kế toán viên để giúp họ [17] chuẩn bị tờ khai thuế. Họ thấy số tiền bỏ ra rất xứng đáng. Kế toán viên có thể giúp bạn tránh [18] tiền phạt do nộp thiếu thuế và, nói chung, bảo đảm tờ khai thuế của bạn được điền đúng. Nhưng hãy nhớ rằng kế toán viên cũng có hạn chót. Hãy nhớ đưa toàn bộ thông tin thuế cho kế toán viên sớm, khi đó bạn có thể chắc chắn hồ sơ thuế của mình sẽ sẵn sàng để [19] nộp đúng hạn. Không ai muốn nộp phạt vì gửi tờ khai thuế quá muộn.",
+   "qs": {
+    "17": {
+     "opts": [
+      "(v, nguyên mẫu) chuẩn bị",
+      "(n) người chuẩn bị",
+      "(n) sự chuẩn bị",
+      "(adj) mang tính chuẩn bị"
+     ]
+    },
+    "18": {
+     "opts": [
+      "cờ đuôi nheo",
+      "tiền phạt, hình phạt",
+      "người sám hối",
+      "mặt dây chuyền"
+     ]
+    },
+    "19": {
+     "opts": [
+      "nộp (hồ sơ)",
+      "cấp vốn",
+      "lập ngân sách",
+      "đầu tư"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {}
+}

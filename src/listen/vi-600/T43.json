@@ -1,0 +1,118 @@
+{
+ "T43-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Nhà phê bình đang nếm món ăn mới.",
+     "B": "Người hâm mộ đang cổ vũ đội giành chiến thắng.",
+     "C": "Y tá đang khuyên nên thư giãn.",
+     "D": "Dàn nhạc đang chơi bản nhạc yêu thích của nhạc trưởng."
+    },
+    "why": "Câu (D) tả đúng dàn nhạc đang biểu diễn: orchestra = dàn nhạc, conductor = nhạc trưởng. Ba câu kia nói về nhà phê bình ẩm thực, cổ động viên và y tá, không liên quan đến cảnh chơi nhạc."
+   }
+  }
+ },
+ "T43-02": {
+  "qs": {
+   "2": {
+    "question": "Có lý do gì khiến anh không thích opera không?",
+    "options": {
+     "A": "Có, tôi thấy nó rất chán.",
+     "B": "Mùa opera bắt đầu vào tháng Mười Hai.",
+     "C": "Không, tôi không thích."
+    },
+    "why": "Câu hỏi muốn biết lý do không thích opera; (A) đưa ra đúng lý do: thấy chán. (B) chỉ lặp lại từ “opera”; (C) “No, I don't” không khớp với “Is there…?” và không nêu lý do nào."
+   }
+  }
+ },
+ "T43-03": {
+  "qs": {
+   "3": {
+    "question": "Anh thích những thể loại nhạc nào?",
+    "options": {
+     "A": "Nhạc cụ ở phòng bên cạnh.",
+     "B": "Thư viện có bộ sưu tập tài liệu tham khảo tốt.",
+     "C": "Tôi thích nhạc jazz và nhạc cổ điển."
+    },
+    "why": "“Musical preferences” là sở thích âm nhạc, nên (C) nêu hai thể loại yêu thích là đúng. (A) lặp lại “musical”; (B) dùng “reference” gần âm với “preferences”."
+   }
+  }
+ },
+ "T43-04-06": {
+  "turns": [
+   "Tôi đã tìm loại nhạc mình thích ở cửa hàng nhưng họ hết hàng rồi. Những đĩa còn lại đều khá tẻ nhạt. Ngoài kia có biết bao nhiêu loại nhạc khác nhau, vậy mà không tin nổi là họ chỉ có mấy thứ cũ rích, chán ngắt đó.",
+   "Chắc là gu của anh không giống với số đông rồi. Hẳn vì thế mà anh chẳng bao giờ nghe đài.",
+   "Cô nói đúng. Nhưng mà này, tôi thật sự cần mua một đĩa CD trong hôm nay. Để làm quà sinh nhật cho một người bạn cùng lớp, mà bữa tiệc lại diễn ra tối nay.",
+   "Bình tĩnh nào. Tôi biết một cửa hàng băng đĩa khác ở trung tâm mà anh có thể đến. Ở đó có rất nhiều thể loại nhạc."
+  ],
+  "qs": {
+   "4": {
+    "question": "Người đàn ông nói gì về nhạc ở cửa hàng?",
+    "options": {
+     "A": "Nó hợp gu của anh ấy.",
+     "B": "Nó chán.",
+     "C": "Nó nghe hay.",
+     "D": "Nó thú vị."
+    },
+    "why": "Chọn (B) “It is boring”.\nDẫn chứng: “I can't believe that all they had was the same old boring stuff.” (không tin nổi là họ chỉ có mấy thứ cũ rích, chán ngắt đó).\nParaphrase: the same old boring stuff (mấy thứ cũ rích, chán ngắt) = It is boring (nó chán). (C) là bẫy: “pretty uninteresting” có nghĩa “khá tẻ nhạt”, “pretty” ở đây không phải “hay, đẹp”."
+   },
+   "5": {
+    "question": "Vì sao người đàn ông muốn mua một đĩa CD?",
+    "options": {
+     "A": "Để thư giãn.",
+     "B": "Để dùng cho việc học.",
+     "C": "Để làm quà.",
+     "D": "Để dùng cho tiệc khiêu vũ."
+    },
+    "why": "Chọn (C) “For a present”.\nDẫn chứng: “It's for a birthday present for a classmate and the party's tonight.” (Để làm quà sinh nhật cho một người bạn cùng lớp, mà bữa tiệc lại diễn ra tối nay).\nParaphrase: a birthday present (quà sinh nhật) = For a present (để làm quà). Đây là tiệc sinh nhật, không phải tiệc khiêu vũ nên (D) sai."
+   },
+   "6": {
+    "question": "Người phụ nữ gợi ý người đàn ông làm gì?",
+    "options": {
+     "A": "Đến một cửa hàng khác.",
+     "B": "Tham gia một lớp học nhạc.",
+     "C": "Nghe đài.",
+     "D": "Nâng cao gu âm nhạc."
+    },
+    "why": "Chọn (A) “Go to another store”.\nDẫn chứng: “I know another music store downtown that you can go to.” (Tôi biết một cửa hàng băng đĩa khác ở trung tâm mà anh có thể đến).\nParaphrase: another music store … that you can go to (một cửa hàng băng đĩa khác mà anh có thể đến) = Go to another store (đến một cửa hàng khác)."
+   }
+  }
+ },
+ "T43-07-09": {
+  "turns": [
+   "Chào mừng các bạn đến với lớp Cảm thụ Âm nhạc. Tôi biết các bạn đến đây để mở rộng gu âm nhạc và khám phá xem mình thích thể loại nào nhất. Chúng ta sẽ làm điều đó bằng cách tìm hiểu một số thể loại nhạc và phong cách rất khác nhau của các nhà soạn nhạc. Chúng ta cũng sẽ tìm hiểu sự phát triển của nhạc cụ qua các thời kỳ lịch sử. Giáo trình của lớp có bán tại hiệu sách của trường, và tôi khuyên các bạn nên mua rồi bắt đầu đọc ngay. Vào cuối học kỳ, chúng ta sẽ có cơ hội đi xem buổi hoà nhạc của Dàn nhạc Giao hưởng Thành phố. Tiếc là tôi không xin được vé miễn phí cho các bạn, nhưng tôi có thể mua vé với mức giảm hai mươi lăm phần trăm, nên mỗi bạn chỉ phải trả ba mươi đô la. Trước khi rời lớp hôm nay, hãy cho tôi biết bạn có muốn tham gia hay không."
+  ],
+  "qs": {
+   "7": {
+    "question": "Lớp học này về nội dung gì?",
+    "options": {
+     "A": "Lịch sử âm nhạc.",
+     "B": "Chơi nhạc cụ.",
+     "C": "Cảm thụ âm nhạc.",
+     "D": "Đọc bản nhạc."
+    },
+    "why": "Chọn (C) “Music appreciation”.\nDẫn chứng: “Welcome to the Music Appreciation class.” (Chào mừng các bạn đến với lớp Cảm thụ Âm nhạc).\nParaphrase: Bài nhắc tới lịch sử nhạc cụ nhưng đó chỉ là một phần nội dung; tên lớp là Music Appreciation (cảm thụ âm nhạc)."
+   },
+   "8": {
+    "question": "Người nói khuyên người nghe làm gì?",
+    "options": {
+     "A": "Mua giáo trình ngay.",
+     "B": "Thử chơi một nhạc cụ.",
+     "C": "Làm một bài kiểm tra.",
+     "D": "Bắt đầu nghe nhạc mỗi ngày."
+    },
+    "why": "Chọn (A) “Buy the text right away”.\nDẫn chứng: “I urge you to buy it and start reading it right away” (tôi khuyên các bạn nên mua giáo trình rồi bắt đầu đọc ngay).\nParaphrase: The textbook (giáo trình) = the text; buy it … right away = Buy the text right away (mua giáo trình ngay)."
+   },
+   "9": {
+    "question": "Sinh viên sẽ trả bao nhiêu tiền cho vé hoà nhạc?",
+    "options": {
+     "A": "3 đô la.",
+     "B": "13 đô la.",
+     "C": "25 đô la.",
+     "D": "30 đô la."
+    },
+    "why": "Chọn (D) “$30”.\nDẫn chứng: “I can get them at a twenty-five percent discount so you'll only have to pay thirty dollars each” (tôi có thể mua vé với mức giảm hai mươi lăm phần trăm, nên mỗi bạn chỉ phải trả ba mươi đô la).\nParaphrase: thirty dollars each (ba mươi đô la mỗi người) = $30. Số 25 trong bài là phần trăm giảm giá, không phải giá vé, nên (C) là bẫy.\nLưu ý: sách in đáp án (C) nhưng không khớp bài nghe hoặc ảnh nên đã được sửa."
+   }
+  }
+ }
+}

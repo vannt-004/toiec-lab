@@ -5,6 +5,7 @@
 import React, { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { Play, Pause, RotateCcw, ChevronLeft, ChevronRight, ChevronDown, Send, Timer, Headphones, CheckCircle2, XCircle, MinusCircle, ArrowLeft, Trophy, ListChecks, Image as ImageIcon, Volume2, Flag, Languages, Lightbulb, ChevronsUpDown, ExternalLink, FileText, Layers, SlidersHorizontal, ScrollText } from "lucide-react";
 import { results as logResults } from "./study-log.js";
+import { names, qRange } from "./test-label.js";
 import { celebrate } from "./sound.js";
 import { Seal } from "./Realm.jsx";
 import { AUDIO, IMG, viLoader } from "./listen/source.js";
@@ -19,12 +20,17 @@ export const PART_INFO = {
 // thời lượng trung bình một bài (giây) theo Part, để ước tính thời gian làm
 const AVG = { 1: 25, 2: 19, 3: 76, 4: 80 };
 const GAP = 1400; // nghỉ giữa hai file audio (ms)
+// Audio Part 3–4 của bộ theo bài (600 từ vựng) không đọc câu hỏi và không chừa thời gian trả lời: nghỉ 8 giây/câu như đề thật.
+const AVG_LESSON = { 1: 17, 2: 19, 3: 38, 4: 51 };
+const answerGap = (x) => (names.byLesson && x.group ? x.questions.length * 8000 : GAP);
 const questionsOf = (x) => (x.group ? x.questions : [{ q: x.q, question: x.question, options: x.options, answer: x.answer }]);
 const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
 // Điểm quy đổi ước tính (thang 5–495) từ số câu đúng / 100. Bảng thật của ETS đổi theo từng đề; đây chỉ để tham khảo.
 export const scaledListening = (raw) => (raw <= 6 ? 5 : Math.min(495, Math.round((5 * raw + 20) / 5) * 5));
-export const examMinutes = (items) => Math.round(items.reduce((s, x) => s + AVG[x.part] + GAP / 1000, 0) / 60);
+export const examMinutes = (items) => (names.byLesson ? Math.ceil : Math.round)(items.reduce((s, x) => s + (names.byLesson ? AVG_LESSON : AVG)[x.part] + answerGap(x) / 1000, 0) / 60);
+
+export const countQ = (items) => items.reduce((s, x) => s + questionsOf(x).length, 0);
 
 export function bestExam(store, test) {
   const list = (store.exams?.[test] || []).filter((e) => e.parts === "1234");
@@ -84,23 +90,23 @@ function Setup({ t, data, items, qs, parts, setParts, mode, setMode, store, onSt
         </span>
         <div>
           <small>Làm đề nghe</small>
-          <h1>Test {t.test}</h1>
+          <h1>{names.long(t.test)}</h1>
           <p>Audio phát liên tục như phòng thi, bạn tô đáp án trên phiếu. Nộp bài để xem điểm từng Part và câu sai.</p>
         </div>
       </header>
 
       <section className="realm-card rp-list">
         <h2>
-          <FileText size={21} /> Chọn đề
+          <FileText size={21} /> {names.byLesson ? "Chọn bài" : "Chọn đề"}
         </h2>
-        <div className="rp-cells lx-tests" role="radiogroup" aria-label="Chọn đề">
+        <div className={"rp-cells lx-tests" + (names.byLesson ? " many" : "")} role="radiogroup" aria-label="Chọn đề">
           {data.map((d) => {
             const b = bestExam(store, d.test), on = d.test === t.test;
             return (
-              <a key={d.test} role="radio" aria-checked={on} className={"rp-cell" + (on ? " on" : "")} href={`#/listening?exam=${d.test}&parts=${[...parts].sort().join("")}&mode=${mode}`}>
+              <a key={d.test} role="radio" aria-checked={on} title={names.byLesson ? names.long(d.test) : undefined} className={"rp-cell" + (on ? " on" : "")} href={`#/listening?exam=${d.test}&parts=${[...parts].sort().join("")}&mode=${mode}`}>
                 {on && <Seal el="thuy" />}
                 <b>{d.test}</b>
-                {b && <small>{b.ok}/100</small>}
+                {b && <small>{b.ok}/{b.total}</small>}
               </a>
             );
           })}
@@ -112,8 +118,8 @@ function Setup({ t, data, items, qs, parts, setParts, mode, setMode, store, onSt
         <div className="rp-cells wide lx-parts">
           <button type="button" className={"rp-cell" + (full ? " on" : "")} aria-pressed={full} onClick={() => setParts(new Set([1, 2, 3, 4]))}>
             {full && <Seal el="thuy" />}
-            Full test
-            <small>Part 1–4 · 100 câu</small>
+            {names.whole}
+            <small>Part 1–4 · {countQ(t.items)} câu</small>
           </button>
           {[1, 2, 3, 4].map((p) => {
             const n = t.items.filter((x) => x.part === p).reduce((s, x) => s + questionsOf(x).length, 0), on = !full && parts.has(p);
@@ -137,7 +143,7 @@ function Setup({ t, data, items, qs, parts, setParts, mode, setMode, store, onSt
             <Flag size={18} />
             <span>
               <b>Như thi thật</b>
-              <small>Audio tự chạy hết đề, không quay lại câu trước. Được tạm dừng khi cần.</small>
+              <small>Audio tự chạy hết {names.byLesson ? "bài" : "đề"}, không quay lại câu trước. Được tạm dừng khi cần.</small>
             </span>
           </button>
           <button type="button" role="radio" aria-checked={mode === "free"} className={"realm-sub" + (mode === "free" ? " on" : "")} onClick={() => setMode("free")}>
@@ -162,13 +168,13 @@ function Setup({ t, data, items, qs, parts, setParts, mode, setMode, store, onSt
       {hist.length > 0 && (
         <section className="realm-card rp-list">
           <h2>
-            <ScrollText size={21} /> Lần làm gần đây · Test {t.test}
+            <ScrollText size={21} /> Lần làm gần đây · {names.label(t.test)}
           </h2>
           <ul className="rp-rows lx-hist">
             {hist.map((e) => (
               <li key={e.at} className="rp-row">
                 <span>{new Date(e.at).toLocaleString("vi-VN", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}</span>
-                <span>{e.parts === "1234" ? "Full test" : "Part " + e.parts.split("").join(", ")}</span>
+                <span>{e.parts === "1234" ? names.whole : "Part " + e.parts.split("").join(", ")}</span>
                 <b>
                   {e.ok}/{e.total}
                 </b>
@@ -208,6 +214,8 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
   const ended = endedAt === i;
   const it = items[i];
   const last = i === items.length - 1;
+  const filled = questionsOf(it).every((q) => ans[q.q]);
+  const wait = filled ? GAP : answerGap(it); // tô đủ rồi thì sang câu tiếp luôn
   const free = mode === "free";
   const ansRef = useRef(ans);
   ansRef.current = ans;
@@ -252,10 +260,10 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
   // hết file → nghỉ ngắn rồi sang câu tiếp; hết đề → đếm ngược tự nộp
   useEffect(() => {
     if (!ended || paused) return;
-    if (!last) timer.current = setTimeout(() => setI((k) => Math.min(k + 1, items.length - 1)), GAP);
+    if (!last) timer.current = setTimeout(() => setI((k) => Math.min(k + 1, items.length - 1)), wait);
     else setOver((o) => (o == null ? 15 : o));
     return () => clearTimeout(timer.current);
-  }, [ended, paused, last]);
+  }, [ended, paused, last, wait]);
   useEffect(() => {
     if (over == null || paused) return;
     if (over <= 0) return onSubmit(ansRef.current, secs);
@@ -333,7 +341,7 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
         </button>
         <div className="lx-runbar-t">
           <b>
-            Test {t.test} · {PART_INFO[it.part][0]} <span>{PART_INFO[it.part][1]}</span>
+            {names.label(t.test)} · {PART_INFO[it.part][0]} <span>{PART_INFO[it.part][1]}</span>
           </b>
           <span className="lx-prog" aria-hidden="true">
             <i style={{ width: pct + "%" }} />
@@ -359,8 +367,8 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
               {paused || needTap ? <Play size={20} /> : <Pause size={20} />}
             </button>
             <div className="lx-audio-t">
-              <b>{it.group ? `Câu ${it.group.replace("-", "–")}` : `Câu ${it.q}`}</b>
-              <span>{needTap ? "Bấm phát để tiếp tục audio" : paused ? "Đang tạm dừng" : ended ? (last ? "Đã hết phần nghe" : "Chuẩn bị câu tiếp…") : PART_INFO[it.part][2]}</span>
+              <b>Câu {qRange(it)}</b>
+              <span>{needTap ? "Bấm phát để tiếp tục audio" : paused ? "Đang tạm dừng" : ended ? (last ? "Đã hết phần nghe" : wait > GAP ? "Chọn đáp án, tô đủ sẽ tự sang câu tiếp" : "Chuẩn bị câu tiếp…") : PART_INFO[it.part][2]}</span>
             </div>
             <span className="lx-eq" aria-hidden="true">
               <i />
@@ -524,7 +532,7 @@ function Result({ t, items, res, onAgain }) {
         <Trophy size={28} />
         <div className="lx-score-main">
           <small>
-            Test {t.test} · {res.parts === "1234" ? "Full test" : "Part " + res.parts.split("").join(", ")} · {fmt(res.secs)}
+            {names.long(t.test)} · {res.parts === "1234" ? names.whole : "Part " + res.parts.split("").join(", ")} · {fmt(res.secs)}
           </small>
           <b>
             {res.ok}
@@ -565,7 +573,7 @@ function Result({ t, items, res, onAgain }) {
 
       <div className="lx-end">
         <button type="button" className="lx-primary" onClick={onAgain}>
-          <RotateCcw size={15} /> Làm lại / đề khác
+          <RotateCcw size={15} /> Làm lại / {names.byLesson ? "bài" : "đề"} khác
         </button>
         <a href={`#/listening?t=${t.test}`}>Về trang Luyện nghe</a>
       </div>
@@ -613,7 +621,6 @@ const richWhy = (s) =>
   );
 
 const VI_PREF = "ets-lx-vi";
-const qRange = (it) => (it.group ? `Câu ${it.group.replace("-", "–")}` : `Câu ${it.q}`);
 const stOf = (pick, answer) => (!pick ? "skip" : pick === answer ? "ok" : "no");
 
 function Review({ items, res }) {
@@ -713,7 +720,7 @@ function ReviewItem({ it, v, picks, showVi, open, playing, onPlay }) {
     <details className={"realm-sub lx-rc p" + it.part} open={open}>
       <summary>
         <span className="lx-rc-part">P{it.part}</span>
-        <b className="lx-rc-n">{qRange(it)}</b>
+        <b className="lx-rc-n">Câu {qRange(it)}</b>
         <span className="lx-rc-sub">{it.part === 2 ? it.question : PART_INFO[it.part][1]}</span>
         <span className="lx-pills">
           {qs.map((q) => {

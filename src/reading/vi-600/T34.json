@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Susannah đang khó làm quen với giờ làm việc dài ở nhà hàng.",
+   "opts": [
+    "(n) phong tục, thói quen",
+    "(n, số nhiều) phong tục; hải quan",
+    "(v, ngôi thứ 3 số ít) làm cho quen với",
+    "(adj) quen với"
+   ]
+  },
+  "11": {
+   "q": "Người học viên đã nhận một kỳ học việc sáu tháng với một bếp trưởng nổi tiếng.",
+   "opts": [
+    "(n) người học việc",
+    "(v-ed) được cho đi học việc",
+    "(V-ing) cho đi học việc",
+    "(n) thời gian học việc, kỳ học nghề"
+   ]
+  },
+  "12": {
+   "q": "Khách của nhà hàng này thường khó tính, nhưng họ hay boa hậu hĩnh.",
+   "opts": [
+    "(n số nhiều, v) yêu cầu; đòi hỏi",
+    "(v-ed) đã đòi hỏi; được yêu cầu",
+    "(adj) khó tính, đòi hỏi cao",
+    "(n, v) yêu cầu; đòi hỏi"
+   ]
+  },
+  "13": {
+   "q": "Tôi rất thích phong cách nấu ăn của bếp trưởng này, vốn kết hợp rất nhiều hương vị khác nhau.",
+   "opts": [
+    "(n) sự kết hợp",
+    "(v, ngôi thứ 3 số ít) kết hợp",
+    "(V-ing) kết hợp",
+    "(n) người kết hợp, người sáp nhập"
+   ]
+  },
+  "14": {
+   "q": "Vị bếp trưởng giàu kinh nghiệm rất bài bản trong cách chế biến món ăn từng đoạt giải của mình.",
+   "opts": [
+    "(n) phương pháp",
+    "(adj) có phương pháp, bài bản",
+    "(adv) một cách bài bản",
+    "(n) phương pháp luận"
+   ]
+  },
+  "15": {
+   "q": "Thái độ chuyên nghiệp của nhân viên là một trong những chìa khoá thành công của một nhà hàng.",
+   "opts": [
+    "(adj) chuyên nghiệp",
+    "(n) tính chuyên nghiệp",
+    "(n) nghề nghiệp",
+    "(adv) một cách chuyên nghiệp"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Ngày càng có nhiều người chọn trở thành đầu bếp chuyên nghiệp. Số học viên theo học các trường dạy nấu ăn tăng lên mỗi năm. Người ta chọn nghề này vì nhiều lý do khác nhau. Một số người [16] bị thu hút đến với nghề nấu ăn vì tình yêu ẩm thực. Những người khác thấy rằng nấu ăn là [17] nơi thể hiện hoàn hảo cho sức sáng tạo của mình. Theo truyền thống, người ta nghĩ đến Paris như thành phố đào tạo các đầu bếp chuyên nghiệp. Tuy nhiên, có thể tìm thấy những trường dạy nấu ăn giỏi ở khắp nơi trên thế giới. [18] Những đòi hỏi của nghề nấu ăn rất lớn, nhưng cũng có nhiều phần thưởng xứng đáng.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v, nguyên mẫu) thu hút, kéo",
+      "(bị động) bị thu hút",
+      "(hiện tại hoàn thành) đã thu hút",
+      "(hiện tại tiếp diễn) đang thu hút"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(n) khoản chi",
+      "(n) sản lượng, đầu ra",
+      "(n) sự mất điện, sự gián đoạn",
+      "(n) nơi để thể hiện, lối thoát"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(n, số ít) sự đòi hỏi",
+      "(n, số nhiều) những đòi hỏi",
+      "(n, số nhiều) những người đòi hỏi",
+      "(adj) đòi hỏi cao"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài viết",
+     "text": "Chào mừng bạn đến với Học viện Nghệ thuật Ẩm thực Quốc gia. Bạn đã chọn bước vào một nghề mang lại rất nhiều giá trị. Người ta bị thu hút đến với nghề này vì nhiều lý do khác nhau, nhưng tất cả các bạn đều có một điểm chung — lòng yêu mến món ăn ngon. Tại học viện, bạn sẽ có cơ hội học với một số bếp trưởng tay nghề cao nhất thế giới. Để tận dụng tốt nhất cơ hội này, bạn cần đón nhận nó với một tinh thần cởi mở. Hãy sẵn sàng từ bỏ những quan niệm cũ của mình về nấu ăn và tiếp thu những ý tưởng mới về các phương pháp chế biến món ăn mang tính nghệ thuật nhất. Trong thời gian ở học viện, bạn sẽ quen với giờ giấc dài, công việc vất vả và cả những thành quả tuyệt vời. Đến lúc học xong các môn và sẵn sàng bắt đầu kỳ học việc, bạn sẽ cảm thấy mình đã đạt được nhiều hơn hẳn những gì từng mong đợi tại học viện. Vui lòng dành thời gian xem kỹ các trang tiếp theo vì chúng chứa mọi thông tin bạn cần về yêu cầu khoá học, sách giáo khoa, cơ hội học việc và các giảng viên của học viện."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Bài viết này dành cho ai?",
+     "opts": [
+      "Học viên.",
+      "Giảng viên.",
+      "Bếp trưởng đang hành nghề.",
+      "Khách của nhà hàng."
+     ]
+    },
+    "20": {
+     "q": "Học viện là loại nơi nào?",
+     "opts": [
+      "Một nhà hàng.",
+      "Một hiệu sách.",
+      "Một trường mỹ thuật.",
+      "Một trường dạy nấu ăn."
+     ]
+    },
+    "21": {
+     "q": "Người viết yêu cầu người đọc làm gì?",
+     "opts": [
+      "Bắt đầu nấu ăn.",
+      "Đăng ký thêm khoá học.",
+      "Đọc tiếp.",
+      "Thưởng thức món ngon."
+     ]
+    },
+    "22": {
+     "q": "Từ “relinquish” gần nghĩa nhất với từ nào?",
+     "opts": [
+      "từ bỏ, buông bỏ",
+      "thêm vào",
+      "chia sẻ",
+      "thảo luận"
+     ]
+    },
+    "23": {
+     "q": "Cụm từ “accustomed to” gần nghĩa nhất với cụm nào?",
+     "opts": [
+      "quan tâm đến",
+      "mệt vì",
+      "chán vì",
+      "quen với"
+     ]
+    }
+   }
+  }
+ }
+}

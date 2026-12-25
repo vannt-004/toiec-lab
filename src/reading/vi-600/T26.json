@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Nhân viên nhập liệu đã quá quen làm việc một mình nên tôi thực sự nghi ngờ khả năng cộng tác của cô ấy trong dự án này.",
+   "opts": [
+    "(V-ed) đã cộng tác",
+    "(V-ing) việc cộng tác",
+    "(n) người cộng tác",
+    "(v, ngôi thứ ba số ít) cộng tác"
+   ]
+  },
+  "11": {
+   "q": "Sue luôn tập trung vào công việc đến mức quên mất mình đang ở đâu.",
+   "opts": [
+    "(V-ed) đã tập trung",
+    "(v, ngôi thứ ba số ít) tập trung",
+    "(n) sự tập trung",
+    "(V-ing) đang tập trung"
+   ]
+  },
+  "12": {
+   "q": "Dòng người liên tục đi qua bàn của nhà nghiên cứu hoá ra gây gián đoạn rất nhiều.",
+   "opts": [
+    "(adj) gây gián đoạn",
+    "(v, ngôi thứ ba số ít) làm gián đoạn",
+    "(n) sự gián đoạn",
+    "(V-ed) bị gián đoạn"
+   ]
+  },
+  "13": {
+   "q": "Phòng nghỉ của nhân viên là để mọi người cùng tận hưởng, vì vậy xin đừng sử dụng thiếu ý thức.",
+   "opts": [
+    "(adj) thiếu ý thức, không nghĩ đến người khác",
+    "(n) tính thiếu ý thức",
+    "(adv) một cách thiếu ý thức",
+    "(n) sự thiếu quan tâm đến người khác"
+   ]
+  },
+  "14": {
+   "q": "Một số người luôn chọn cách dễ dàng để thoát khỏi khó khăn.",
+   "opts": [
+    "(v) chọn",
+    "(n) lựa chọn",
+    "(adj) không bắt buộc",
+    "(n, số nhiều) các lựa chọn"
+   ]
+  },
+  "15": {
+   "q": "Sau khi xem xét kỹ các phương án, ban quản lý đã chọn một công ty quảng cáo lo toàn bộ việc quảng bá cho chiến dịch mới.",
+   "opts": [
+    "(v) xem xét kỹ",
+    "(V-ing) việc xem xét kỹ",
+    "(n) sự xem xét kỹ lưỡng",
+    "(adj) có thể hiểu được khi xem xét"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thông báo",
+   "text": "Thông báo\n\nĐể duy trì một môi trường văn phòng chuyên nghiệp [16] thuận lợi cho công việc, tất cả nhân viên được yêu cầu tuân thủ các hướng dẫn sau.\n\n• Hãy [17] ý tứ với đồng nghiệp. Khi sử dụng khu vực làm việc mở, không nói to hoặc bật radio.\n• Khách hàng của chúng ta rất quan trọng. Đừng làm gián đoạn khi đồng nghiệp đang gặp khách hàng.\n• Hãy nhớ rằng sảnh là nơi đầu tiên khách hàng nhìn thấy khi bước vào văn phòng. Xin hãy [18] hợp tác bằng cách cố gắng hết sức giữ cho khu vực này sạch sẽ và gọn gàng.",
+   "qs": {
+    "16": {
+     "opts": [
+      "không bắt buộc",
+      "thuận lợi cho",
+      "khó hiểu, bí ẩn",
+      "mang tính cộng tác"
+     ]
+    },
+    "17": {
+     "opts": [
+      "sự quan tâm, cân nhắc (n)",
+      "một cách chu đáo (adv)",
+      "chu đáo, ý tứ (adj)",
+      "cân nhắc (v)"
+     ]
+    },
+    "18": {
+     "opts": [
+      "có thể hợp tác",
+      "hợp tác (to V)",
+      "hợp tác (V-ing)",
+      "hợp tác (nguyên mẫu)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thông báo nội bộ",
+     "text": "Thông báo nội bộ\n\nGửi: Toàn thể nhân viên văn phòng\nTừ: P. Windermere, Quản lý văn phòng\nV/v: Tình hình đậu xe\n\nNhư các bạn có thể đã biết, từ tuần sau, nhà để xe sẽ đóng cửa để sửa chữa tầng trên do hư hại từ những trận mưa lớn hồi tháng trước. Trong thời gian sửa chữa, không được đậu xe ở bất kỳ tầng nào của nhà để xe, vì xe đậu có thể cản trở công việc. Xe đậu trong nhà để xe sẽ bị kéo đi và chủ xe phải chịu chi phí. Trong thời gian nhà để xe đóng cửa, các bạn có thể chọn đậu xe trên đường hoặc trong bãi đậu liền kề toà nhà. Hãy nhớ rằng đó là bãi đậu tư nhân và có thu phí. Tôi biết các lựa chọn đậu xe sẽ bị hạn chế, và tôi sẵn sàng lắng nghe mọi đề xuất giải pháp của các bạn cho tình hình đậu xe này. Rất tiếc, việc sửa chữa sẽ kéo dài hơn vài tuần. Phải hai tháng nữa chúng ta mới có thể mong nhà để xe mở cửa trở lại. Trong thời gian này, xin cảm ơn sự hợp tác của các bạn."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Vì sao nhà để xe sẽ đóng cửa?",
+     "opts": [
+      "Nó cần được sửa chữa.",
+      "Phí quá cao.",
+      "Các lựa chọn đậu xe ở đó bị hạn chế.",
+      "Đậu xe trên đường tốt hơn."
+     ]
+    },
+    "20": {
+     "q": "Chuyện gì sẽ xảy ra với những xe đậu trong nhà để xe?",
+     "opts": [
+      "Chúng sẽ bị thu phí.",
+      "Chúng sẽ được sửa chữa.",
+      "Chúng sẽ bị kéo đi.",
+      "Chúng sẽ được dùng cho công việc."
+     ]
+    },
+    "21": {
+     "q": "Khi nào nhà để xe mở cửa trở lại?",
+     "opts": [
+      "Sau một tuần.",
+      "Chỉ sau vài tuần.",
+      "Sau một tháng.",
+      "Sau hai tháng."
+     ]
+    },
+    "22": {
+     "q": "Từ “hamper” gần nghĩa nhất với",
+     "opts": [
+      "cho phép",
+      "cản trở",
+      "khuyến khích",
+      "đóng góp"
+     ]
+    },
+    "23": {
+     "q": "Từ “adjacent” gần nghĩa nhất với",
+     "opts": [
+      "xa cách",
+      "bên dưới",
+      "bên cạnh",
+      "đối diện"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Vị chủ tịch lo ngại về việc mở rộng thêm diện tích nhà máy.",
+   "opts": [
+    "(v) bắt giữ; hiểu được",
+    "(adj) lo ngại",
+    "(n) sự lo ngại",
+    "(V-ed) bị bắt giữ"
+   ]
+  },
+  "11": {
+   "q": "Hoàn cảnh tài chính của doanh nghiệp không cho phép chúng tôi thuê một văn phòng có giá thuê hằng tháng cao như vậy.",
+   "opts": [
+    "(n, số nhiều) hoàn cảnh",
+    "(adj) gián tiếp, do hoàn cảnh",
+    "(adv) một cách gián tiếp",
+    "(adj) ở trong hoàn cảnh nào đó"
+   ]
+  },
+  "12": {
+   "q": "Người môi giới bất động sản không biết làm thế nào để hợp tác tốt nhất với một công ty đặt ra quá nhiều điều kiện cho mọi việc họ làm.",
+   "opts": [
+    "(adj) có điều kiện",
+    "(n) điều kiện",
+    "(V-ed) đã được điều chỉnh",
+    "(n, số nhiều) các điều kiện"
+   ]
+  },
+  "13": {
+   "q": "Người mua gật đầu ra hiệu rằng mình đang trả giá cho bất động sản đó.",
+   "opts": [
+    "(v, ngôi thứ ba số ít) chỉ ra, ra hiệu",
+    "(n) dấu hiệu",
+    "(V-ed) đã ra hiệu",
+    "(n) chỉ số, vật chỉ báo"
+   ]
+  },
+  "14": {
+   "q": "Thị trường của nước đó biến động như vậy, tôi không hiểu làm sao có ai lại có thể trông cậy vào nó để có một khoản đầu tư an toàn.",
+   "opts": [
+    "(V-ed) đã biến động",
+    "(V-ing) biến động",
+    "(n) sự biến động",
+    "(v) biến động"
+   ]
+  },
+  "15": {
+   "q": "Các luật sư đã ký giấy tờ và công ty bắt đầu sử dụng toà nhà mới.",
+   "opts": [
+    "(V-ed) đã chiếm giữ",
+    "(n, số nhiều) những người thuê, cư ngụ",
+    "(n) sự sử dụng, dọn vào ở",
+    "(V-ing) đang chiếm giữ"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Cho thuê\nVăn phòng rộng rãi, nhiều nắng, ở vị trí đắc địa tại trung tâm. Chúng tôi đang tìm người thuê tiếp nhận hợp đồng thuê từ người thuê hiện tại, người phải rời đi [16] do hoàn cảnh ngoài dự kiến. Người thuê mới sẽ tiếp nhận sáu tháng còn lại của hợp đồng và sẽ có [17] quyền chọn gia hạn thêm một năm. Văn phòng mới được sơn lại gần đây và đang ở trong [18] tình trạng rất tốt. Hãy gọi 567-0943 từ 10:00 đến 4:00, thứ Hai đến thứ Sáu, để hẹn xem văn phòng.",
+   "qs": {
+    "16": {
+     "opts": [
+      "do (due to: do, vì)",
+      "của",
+      "bởi",
+      "trên"
+     ]
+    },
+    "17": {
+     "opts": [
+      "một cách tuỳ chọn (adv)",
+      "không bắt buộc (adj)",
+      "quyền lựa chọn (n)",
+      "chọn (v)"
+     ]
+    },
+    "18": {
+     "opts": [
+      "sự biến động",
+      "dấu hiệu",
+      "sự lo ngại",
+      "tình trạng"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "Đến: Ted Van Dorn\nTừ: Bernadette Riley\nChủ đề: Mặt bằng văn phòng\nNgày: 10 tháng 4\n\nTed,\n\nTôi đã tìm ra giải pháp cho các vấn đề về văn phòng của chúng ta. Tôi biết anh muốn rời khỏi khu vực đặt văn phòng hiện nay, nhưng lại lo ngại về chi phí thuê ở một khu tốt hơn. Tôi đã tìm được một văn phòng ở trung tâm mà tôi chắc chúng ta đủ khả năng thuê. Nó nhỏ hơn chỗ hiện tại một chút, nhưng tôi nghĩ vẫn đủ rộng. Điều hay nhất là giá thuê bằng đúng mức chúng ta đang trả. Sở dĩ như vậy là vì văn phòng không ở trong tình trạng thật tốt. Tuy nhiên, tôi nghĩ chúng ta có thể dễ dàng sơn lại và sửa chữa vài chỗ nhỏ. Chỗ này sẽ sẵn sàng để dọn vào từ ngày mười lăm tháng sau. Chúng ta có thể chọn ký hợp đồng thuê một hoặc hai năm, nên sẽ không phải tự ràng buộc vào một hợp đồng dài hạn. Tuy nhiên, để được giá thuê thấp, chúng ta phải ký trước hoặc trong ngày ba mươi tháng này. Nếu anh quan tâm, tôi có thể sắp xếp cho anh xem chỗ đó vào cuối tuần này. Hãy cho tôi biết càng sớm càng tốt.\n\nBern"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Vì sao Ted không thích văn phòng hiện tại?",
+     "opts": [
+      "Nó nằm ở vị trí không tốt.",
+      "Nó quá đắt.",
+      "Nó không đủ rộng.",
+      "Nó không ở trong tình trạng tốt."
+     ]
+    },
+    "20": {
+     "q": "Khi nào Ted và Bernadette có thể chuyển vào văn phòng mới?",
+     "opts": [
+      "Ngày 10 tháng 4.",
+      "Ngày 15 tháng 4.",
+      "Ngày 10 tháng 5.",
+      "Ngày 15 tháng 5."
+     ]
+    },
+    "21": {
+     "q": "Họ phải làm gì trước cuối tháng này?",
+     "opts": [
+      "Sơn văn phòng.",
+      "Ký hợp đồng thuê.",
+      "Thay ổ khoá.",
+      "Rời khỏi văn phòng cũ."
+     ]
+    },
+    "22": {
+     "q": "Từ “apprehensive” gần nghĩa nhất với",
+     "opts": [
+      "chắc chắn",
+      "thư giãn",
+      "lo lắng",
+      "vui mừng"
+     ]
+    },
+    "23": {
+     "q": "Từ “option” gần nghĩa nhất với",
+     "opts": [
+      "sự lựa chọn",
+      "mong muốn",
+      "sự cần thiết",
+      "yêu cầu"
+     ]
+    }
+   }
+  }
+ }
+}

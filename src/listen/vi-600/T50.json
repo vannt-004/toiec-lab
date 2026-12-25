@@ -1,0 +1,118 @@
+{
+ "T50-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Chuyên viên tư vấn đang chào bác sĩ.",
+     "B": "Các tình nguyện viên đang lau dọn kệ.",
+     "C": "Dược sĩ đang kiểm tra các mẫu thuốc.",
+     "D": "Bệnh nhân đang hạn chế vận động."
+    },
+    "why": "Câu (C) tả đúng dược sĩ đang kiểm tra thuốc: pharmacist = dược sĩ, sample = mẫu (thuốc dùng thử). Các câu khác nói sai người và hành động: consultant (chuyên viên tư vấn), volunteers (tình nguyện viên), patient (bệnh nhân)."
+   }
+  }
+ },
+ "T50-02": {
+  "qs": {
+   "2": {
+    "question": "Đơn thuốc này có giới hạn số lần mua lại không?",
+    "options": {
+     "A": "Có, tôi có thể lấy thuốc theo đơn này trước ba giờ.",
+     "B": "Có, anh có thể lấy đơn thuốc này.",
+     "C": "Có, anh chỉ được lấy thêm hai lần."
+    },
+    "why": "Câu hỏi muốn biết có giới hạn số lần mua lại thuốc theo đơn (refill) không; (C) nêu rõ giới hạn là hai lần. (A) dùng “fill” gần âm với “refills”; (B) chỉ lặp từ “prescription”."
+   }
+  }
+ },
+ "T50-03": {
+  "qs": {
+   "3": {
+    "question": "Thuốc này có thể có những tác dụng phụ nào?",
+    "options": {
+     "A": "Đây là một trong những loại thuốc hiệu quả nhất tôi từng thấy.",
+     "B": "Nó có thể gây buồn ngủ ở một số người.",
+     "C": "Không, nó không thiết yếu."
+    },
+    "why": "“Side effects” là tác dụng phụ, và (B) nêu một tác dụng phụ là buồn ngủ. (A) dùng “effective” (hiệu quả) để gây nhầm với “effects”; (C) “essential” gần âm với “potential” và “No” không hợp với câu hỏi “What”."
+   }
+  }
+ },
+ "T50-04-06": {
+  "turns": [
+   "Những viên thuốc này sẽ giúp kiểm soát cơn đau lưng của anh. Anh sẽ thấy đỡ hơn trong vòng hai ngày.",
+   "Nhưng vợ tôi dùng một loại thuốc khác để trị đau lưng, và nó rất hiệu quả với cô ấy.",
+   "Một loại thuốc có tác dụng với người thân hay bạn bè không có nghĩa là nó cũng có tác dụng với anh. Mỗi người mỗi khác, và có nhiều yếu tố khác nhau quyết định thuốc sẽ có tác dụng thế nào. Tôi không thể cứ phát cùng một loại thuốc cho tất cả mọi người.",
+   "Vâng, đúng là làm thế thì không hợp lý. Được rồi, tôi sẽ dùng thử các mẫu thuốc này, và nếu có tác dụng, tôi sẽ đi mua thuốc theo đơn bác sĩ đã kê."
+  ],
+  "qs": {
+   "4": {
+    "question": "Người đàn ông đang nói chuyện với ai?",
+    "options": {
+     "A": "Một bác sĩ.",
+     "B": "Một dược sĩ.",
+     "C": "Vợ anh ấy.",
+     "D": "Bạn anh ấy."
+    },
+    "why": "Chọn (A) “A doctor”.\nDẫn chứng: “I'll go ahead and fill the prescription you wrote” (tôi sẽ đi mua thuốc theo đơn bác sĩ đã kê).\nParaphrase: the prescription you wrote (đơn thuốc cô đã kê): người kê đơn là bác sĩ (A doctor), còn dược sĩ chỉ bán thuốc theo đơn nên (B) là bẫy."
+   },
+   "5": {
+    "question": "Người đàn ông gặp vấn đề gì?",
+    "options": {
+     "A": "Đau đầu.",
+     "B": "Đau lưng.",
+     "C": "Gãy tay.",
+     "D": "Gãy mũi."
+    },
+    "why": "Chọn (B) “Backache”.\nDẫn chứng: “These pills should control your backache.” (Những viên thuốc này sẽ giúp kiểm soát cơn đau lưng của anh).\nParaphrase: backache = back pain (đau lưng)."
+   },
+   "6": {
+    "question": "Khi nào người đàn ông sẽ mua thuốc theo đơn?",
+    "options": {
+     "A": "Hôm nay.",
+     "B": "Trong vòng hai ngày.",
+     "C": "Trên đường đi làm.",
+     "D": "Sau khi dùng thử các mẫu thuốc."
+    },
+    "why": "Chọn (D) “After trying the samples”.\nDẫn chứng: “I'll try these samples, and if they work, I'll go ahead and fill the prescription you wrote” (tôi sẽ dùng thử các mẫu thuốc này, và nếu có tác dụng, tôi sẽ đi mua thuốc theo đơn bác sĩ đã kê).\nParaphrase: I'll try these samples, and if they work (dùng thử các mẫu này, nếu có tác dụng) = After trying the samples (sau khi dùng thử các mẫu thuốc). “Within two days” là thời gian thấy đỡ đau nên (B) là bẫy."
+   }
+  }
+ },
+ "T50-07-09": {
+  "turns": [
+   "Loại thuốc tôi muốn kê cho anh là một trong những thuốc hiệu quả nhất để kiểm soát chứng khó ngủ và cũng sẽ giúp làm dịu các cơn đau đầu của anh. Thuốc rất tiện dùng. Anh chỉ cần uống mỗi ngày một lần, khoảng ba mươi phút trước khi đi ngủ. Tôi sẽ đưa anh vài mẫu miễn phí để dùng thử. Hãy gọi cho tôi sau bốn hoặc năm ngày để cho tôi biết thuốc có tác dụng thế nào. Nhưng tôi chắc là anh sẽ hài lòng và muốn mua thuốc theo đơn. Tác dụng phụ duy nhất có thể gặp là đau dạ dày, và thuốc sẽ không tương tác với các thuốc khác anh đang dùng. Thời gian dùng thuốc cũng không bị giới hạn. Anh có thể tiếp tục uống chừng nào còn thấy cần."
+  ],
+  "qs": {
+   "7": {
+    "question": "Một tác dụng phụ có thể có của thuốc là gì?",
+    "options": {
+     "A": "Buồn ngủ.",
+     "B": "Đau dạ dày.",
+     "C": "Mệt mỏi.",
+     "D": "Đau đầu."
+    },
+    "why": "Chọn (B) “Stomachaches”.\nDẫn chứng: “The only potential side effect it has is stomachaches” (Tác dụng phụ duy nhất có thể gặp là đau dạ dày).\nParaphrase: potential side effect = possible side effect (tác dụng phụ có thể có). Đau đầu là chứng mà thuốc giúp làm dịu, không phải tác dụng phụ, nên (D) là bẫy."
+   },
+   "8": {
+    "question": "Bệnh nhân nên uống thuốc bao lâu một lần?",
+    "options": {
+     "A": "Mỗi ngày một lần.",
+     "B": "Mỗi ngày hai lần.",
+     "C": "Mỗi ngày ba lần.",
+     "D": "Mỗi ngày bốn lần."
+    },
+    "why": "Chọn (A) “Once a day”.\nDẫn chứng: “You just take it once a day, about thirty minutes before you go to bed.” (Anh chỉ cần uống mỗi ngày một lần, khoảng ba mươi phút trước khi đi ngủ)."
+   },
+   "9": {
+    "question": "Vì sao bệnh nhân nên gọi cho bác sĩ sau vài ngày?",
+    "options": {
+     "A": "Để xin nghỉ làm thêm vài ngày.",
+     "B": "Để báo thuốc có tác dụng thế nào.",
+     "C": "Để lấy thuốc trị đau đầu.",
+     "D": "Để xin thêm mẫu thuốc."
+    },
+    "why": "Chọn (B) “To report how the medication is working”.\nDẫn chứng: “Call me in four or five days to let me know how it's working.” (Hãy gọi cho tôi sau bốn hoặc năm ngày để cho tôi biết thuốc có tác dụng thế nào).\nParaphrase: let me know how it's working (cho tôi biết thuốc có tác dụng thế nào) = To report how the medication is working (báo thuốc có tác dụng thế nào)."
+   }
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "T42-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Vũ công đang tập dượt cho một buổi biểu diễn.",
+     "B": "Khán giả đang vào nhà hát.",
+     "C": "Nhà phê bình đang theo dõi diễn biến trên sân khấu.",
+     "D": "Diễn viên đang tiến lại gần nhạc công."
+    },
+    "why": "Câu (A) tả đúng vũ công đang tập múa: rehearse = tập dượt, performance = buổi biểu diễn. Các câu còn lại cũng dùng từ về nhà hát (audience – khán giả, reviewer – nhà phê bình, actor – diễn viên) để gây nhầm, nhưng nói sai người và sai hành động."
+   }
+  }
+ },
+ "T42-02": {
+  "qs": {
+   "2": {
+    "question": "Anh có nghĩ vé sẽ bán hết nhanh không?",
+    "options": {
+     "A": "Có, họ sẽ bán vé ở quầy vé.",
+     "B": "Có, đây là một vở kịch rất được yêu thích.",
+     "C": "Có, tôi sẽ báo cho họ về vé."
+    },
+    "why": "Vở kịch được yêu thích là lý do khiến vé nhanh hết, nên (B) hợp lý nhất (sell out = bán hết sạch). (A) lặp lại “sell” nhưng nói về nơi bán; (C) lặp “tickets” và dùng “tell” gần âm với “sell”."
+   }
+  }
+ },
+ "T42-03": {
+  "qs": {
+   "3": {
+    "question": "Buổi biểu diễn kéo dài bao lâu?",
+    "options": {
+     "A": "Không, nó là đầu tiên.",
+     "B": "Buổi diễn được dàn dựng rất tốt.",
+     "C": "Khoảng một tiếng rưỡi."
+    },
+    "why": "“How long” hỏi độ dài thời gian nên (C) “About an hour and a half” là câu đáp đúng. (A) đánh lừa bằng “first”, vì “last” còn có nghĩa “cuối cùng” (ở đây là động từ “kéo dài”); (B) khen chất lượng chứ không nói thời lượng."
+   }
+  }
+ },
+ "T42-04-06": {
+  "turns": [
+   "Cô đã đọc bài phê bình vở hài kịch ca nhạc mới trên báo hôm qua chưa?",
+   "Rồi, nghe hay đấy nhỉ? Người ta bảo lời thoại duyên dáng giữa các nhân vật rất buồn cười. Anh có muốn đi xem không?",
+   "Có chứ, nhưng tôi nghe nói vé của cả đợt diễn năm tuần đã bán hết rồi. Thật không tin nổi.",
+   "À, chuyện đó vẫn thường xảy ra khi vở kịch thật sự hay. Mà tôi có bất ngờ cho anh đây. Tôi đã có vé rồi. Thứ Sáu tuần trước tôi gọi cho nhà hát và mua được. Chúng ta sẽ đi xem suất chiều Chủ nhật."
+  ],
+  "qs": {
+   "4": {
+    "question": "Bài phê bình xuất hiện trên báo khi nào?",
+    "options": {
+     "A": "Hôm nay.",
+     "B": "Hôm qua.",
+     "C": "Bốn tuần trước.",
+     "D": "Năm tuần trước."
+    },
+    "why": "Chọn (B) “Yesterday”.\nDẫn chứng: “Did you read the review of the new musical comedy in yesterday's paper?” (Cô đã đọc bài phê bình vở hài kịch ca nhạc mới trên báo hôm qua chưa?).\nParaphrase: yesterday's paper (báo hôm qua) = Yesterday (hôm qua). “Five weeks” trong bài là độ dài đợt diễn, không phải ngày đăng báo."
+   },
+   "5": {
+    "question": "Người phụ nữ nói gì về vở kịch?",
+    "options": {
+     "A": "Cô ấy nghe nói vở kịch buồn cười.",
+     "B": "Vé vẫn còn bán.",
+     "C": "Vở kịch bị chê.",
+     "D": "Lời thoại khó hiểu."
+    },
+    "why": "Chọn (A) “She has heard that it is funny”.\nDẫn chứng: “They say the charming dialogue among the characters is very funny.” (Người ta bảo lời thoại duyên dáng giữa các nhân vật rất buồn cười).\nParaphrase: They say … is very funny (người ta bảo … rất buồn cười) = She has heard that it is funny (cô ấy nghe nói vở kịch buồn cười)."
+   },
+   "6": {
+    "question": "Người phụ nữ đã làm gì vào thứ Sáu tuần trước?",
+    "options": {
+     "A": "Cô ấy viết một bài phê bình.",
+     "B": "Cô ấy đoạt một giải thưởng.",
+     "C": "Cô ấy xem một buổi biểu diễn.",
+     "D": "Cô ấy mua vé."
+    },
+    "why": "Chọn (D) “She bought tickets”.\nDẫn chứng: “I called the theater last Friday and got them.” (Thứ Sáu tuần trước tôi gọi cho nhà hát và mua được vé).\nParaphrase: got them (mua được vé) = bought tickets (mua vé)."
+   }
+  }
+ },
+ "T42-07-09": {
+  "turns": [
+   "Khán giả không ngừng bàn tán về vở Romeo và Juliet do Nhà hát Shakespeare dàn dựng. Các nhà phê bình đã khen ngợi cách tiếp cận mới đầy sáng tạo của đạo diễn với câu chuyện vượt thời gian này. Sao bạn không tự mình đến xem? Các suất diễn bắt đầu lúc tám giờ tối từ thứ Năm đến Chủ nhật, và lúc hai giờ chiều thứ Bảy và Chủ nhật. Hãy đặt vé qua e-mail: tickets@shakespeare.org. Gọi số 656-9025 để biết giá vé và các thông tin khác, hoặc vào trang web www.shakespeare.org để đọc các bài phê bình vở kịch. Vé dự kiến sẽ bán hết rất nhanh, nên hãy đặt ngay hôm nay. Hãy đến xem Romeo và Juliet và trải nghiệm sự kỳ diệu của sân khấu trực tiếp."
+  ],
+  "qs": {
+   "7": {
+    "question": "Có thể xem vở Romeo và Juliet khi nào?",
+    "options": {
+     "A": "Hôm nay.",
+     "B": "Chiều thứ Năm.",
+     "C": "Sáng Chủ nhật.",
+     "D": "Tối thứ Năm."
+    },
+    "why": "Chọn (D) “On Thursday evening”.\nDẫn chứng: “Performances are at eight o'clock Thursday through Sunday evenings” (Các suất diễn bắt đầu lúc tám giờ tối từ thứ Năm đến Chủ nhật).\nParaphrase: Thursday through Sunday evenings (các tối từ thứ Năm đến Chủ nhật) gồm cả Thursday evening (tối thứ Năm). Suất chiều chỉ có vào thứ Bảy và Chủ nhật nên (B) sai."
+   },
+   "8": {
+    "question": "Làm thế nào để mua vé xem kịch?",
+    "options": {
+     "A": "Gọi cho Tổ chức Shakespeare.",
+     "B": "Gọi số 656-9025.",
+     "C": "Viết thư cho nhà hát.",
+     "D": "Đặt vé qua e-mail."
+    },
+    "why": "Chọn (D) “Order them by e-mail”.\nDẫn chứng: “Order your tickets by e-mail: tickets@shakespeare.org.” (Hãy đặt vé qua e-mail: tickets@shakespeare.org).\nParaphrase: Order your tickets by e-mail = Order them by e-mail (đặt vé qua e-mail). Số 656-9025 chỉ để hỏi giá và thông tin khác nên (B) là bẫy."
+   },
+   "9": {
+    "question": "Có thể đọc các bài phê bình vở kịch ở đâu?",
+    "options": {
+     "A": "Trên báo.",
+     "B": "Trên một trang web.",
+     "C": "Trên tạp chí.",
+     "D": "Tại nhà hát."
+    },
+    "why": "Chọn (B) “On a web site”.\nDẫn chứng: “visit our web site at www.shakespeare.org to read play reviews” (vào trang web www.shakespeare.org để đọc các bài phê bình vở kịch).\nParaphrase: our web site (trang web của chúng tôi) = On a web site (trên một trang web)."
+   }
+  }
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Bạn không thể tránh việc học cách dùng phần mềm mới vì từ nay nó sẽ cần thiết cho công việc hằng ngày.",
+   "opts": [
+    "(v) tránh",
+    "(V-ed) đã tránh",
+    "(V-ing) đang tránh",
+    "(n) sự né tránh"
+   ]
+  },
+  "11": {
+   "q": "Tôi không muốn làm phiền, nhưng bạn có muốn tôi hướng dẫn cách sử dụng chiếc máy đó không?",
+   "opts": [
+    "(v) trình bày, hướng dẫn cách làm",
+    "(n) sự trình diễn, buổi trình bày mẫu",
+    "(adj) mang tính minh hoạ; hay bộc lộ tình cảm",
+    "(n) người trình diễn; người biểu tình"
+   ]
+  },
+  "12": {
+   "q": "Trong khi xây dựng kế hoạch kinh doanh, bạn nên lưu giữ một thư viện gồm các tài liệu có giá trị.",
+   "opts": [
+    "(v) phát triển, xây dựng",
+    "(n) sự phát triển",
+    "(V-ing) đang phát triển, xây dựng",
+    "(n) nhà phát triển"
+   ]
+  },
+  "13": {
+   "q": "Sau khi nộp kế hoạch kinh doanh, bạn sẽ nhận được bản đánh giá bằng văn bản về bài làm của mình trong vòng hai tuần.",
+   "opts": [
+    "(n) người đánh giá",
+    "(adj) mang tính đánh giá",
+    "(v) đánh giá",
+    "(n) sự đánh giá, bản đánh giá"
+   ]
+  },
+  "14": {
+   "q": "Nếu suy nghĩ có chiến lược, chúng ta có thể đưa ra một kế hoạch hứa hẹn thành công.",
+   "opts": [
+    "(v) lập chiến lược",
+    "(adj) mang tính chiến lược",
+    "(adv) một cách có chiến lược",
+    "(n) nhà chiến lược"
+   ]
+  },
+  "15": {
+   "q": "Hiện nay, việc thay thuốc kê đơn bằng thuốc gốc là hợp pháp nếu bạn có sự đồng ý của bệnh nhân.",
+   "opts": [
+    "(v) thay thế",
+    "(V-ed) đã thay thế",
+    "(V-ing) đang thay thế",
+    "(n) sự thay thế"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Bản ghi nhớ",
+   "text": "Bản ghi nhớ\n\nGửi: Stephen Saunders, Chủ tịch\nTừ: Willa Richardson, Phòng Tiếp thị\nV/v: Những thay đổi trên thị trường\n\nĐể ứng phó với những thay đổi hiện đang diễn ra trên thị trường, tôi cho rằng chúng ta cần điều chỉnh kế hoạch kinh doanh. Tôi [16] đã và đang thu thập dữ liệu trong mấy tháng qua. Thông tin cho thấy rõ rằng những người ngày càng trẻ đang quan tâm đến việc mua các sản phẩm như của chúng ta. Chúng ta cần xây dựng một [17] chiến lược để tiếp cận nhóm tuổi trẻ hơn này. Chúng ta cần chuyển một phần nguồn lực sang mục tiêu này. Tôi nghĩ rằng nếu ưu tiên việc này trong năm tới, chúng ta sẽ có vị thế [18] mạnh hơn nhiều trước các đối thủ. Nếu không, chúng ta có nguy cơ mất thị phần hiện có. Tôi muốn chia sẻ với ông kết quả nghiên cứu của mình. Nó chứng minh rằng chúng ta cần tập trung sức lực vào nhóm tuổi trẻ hơn này. Xin cho tôi biết liệu chúng ta có thể gặp nhau trong tuần này để thảo luận không.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v) thu thập",
+      "(am + V-ing) đang thu thập",
+      "(had + V-ed) đã thu thập trước đó",
+      "(have been + V-ing) đã và đang thu thập"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(n) chiến lược",
+      "(v) lập chiến lược",
+      "(adj) mang tính chiến lược",
+      "(adv) một cách có chiến lược"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(adj) mạnh",
+      "mạnh hơn (dạng sai)",
+      "(so sánh hơn) mạnh hơn",
+      "(so sánh nhất) mạnh nhất"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Khi xây dựng kế hoạch cho một doanh nghiệp mới, lẽ tự nhiên là người khởi nghiệp muốn loại bỏ rủi ro. Tuy không thể tránh hết mọi rủi ro, mục tiêu là giảm thiểu chúng càng nhiều càng tốt. Chúng ta có thể làm điều này bằng cách nào? Nghiên cứu kỹ lưỡng và lập kế hoạch cẩn thận là chìa khoá. Một nghiên cứu tốt gồm hai phần. Thứ nhất, bạn phải chứng minh rằng có nhu cầu đối với sản phẩm hoặc dịch vụ bạn định cung cấp. Ngoài kia có đủ người sẵn lòng trả tiền cho nó không? Thứ hai, bạn phải xem xét đối thủ cạnh tranh. Bạn có gì để cung cấp mà đối thủ không có? Sản phẩm hay dịch vụ của bạn có chất lượng tốt hơn ở điểm nào đó không? Nó có rẻ hơn hay dễ mua hơn không? Có thị trường ngách nào mà đối thủ của bạn chưa quan tâm đến không? Nếu thứ bạn cung cấp giống hệt thứ đối thủ đang cung cấp, doanh nghiệp của bạn khó có khả năng thành công. Đây là một số điều cần cân nhắc khi đánh giá xem bạn có thể so được với đối thủ đến mức nào. Khi đã đánh giá nhu cầu đối với sản phẩm hoặc dịch vụ của mình và xác định nó sẽ khác với của đối thủ ra sao, bạn đã sẵn sàng bắt đầu phần tiếp theo của kế hoạch — tìm nguồn vốn."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Bài báo này chủ yếu nói về điều gì?",
+     "opts": [
+      "Cấp vốn cho các doanh nghiệp mới.",
+      "Cách định giá sản phẩm.",
+      "Sự cần thiết của việc nghiên cứu.",
+      "Những chiến lược tiếp thị tốt nhất."
+     ]
+    },
+    "20": {
+     "q": "Tác giả nói gì về rủi ro?",
+     "opts": [
+      "Chúng ta nên cố gắng giảm bớt rủi ro.",
+      "Chúng ta phải tránh rủi ro.",
+      "Chúng ta có thể loại bỏ rủi ro bằng cách lập kế hoạch cẩn thận.",
+      "Rủi ro là chìa khoá của thành công."
+     ]
+    },
+    "21": {
+     "q": "Theo bài báo, điều gì có thể dẫn đến thất bại của một doanh nghiệp mới?",
+     "opts": [
+      "Cung cấp sản phẩm rẻ hơn.",
+      "Bán đúng sản phẩm mà các đối thủ đang bán.",
+      "Chỉ bán cho một thị trường ngách.",
+      "Chỉ cung cấp dịch vụ mà không có sản phẩm."
+     ]
+    },
+    "22": {
+     "q": "Từ “addressing” gần nghĩa nhất với",
+     "opts": [
+      "tập trung vào",
+      "kêu gọi, ghé thăm",
+      "từ bỏ",
+      "tránh xa"
+     ]
+    },
+    "23": {
+     "q": "Từ “demonstrate” gần nghĩa nhất với",
+     "opts": [
+      "cảm thấy",
+      "tạo ra",
+      "loại bỏ",
+      "cho thấy"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Cô Handa không thể diễn tả hết lòng biết ơn của mình đối với tất cả những gì đồng nghiệp đã làm cho cô.",
+   "opts": [
+    "(n) sự biết ơn, trân trọng",
+    "(V-ed) đã trân trọng",
+    "(V-ing) đang trân trọng",
+    "(v, số ít) trân trọng"
+   ]
+  },
+  "11": {
+   "q": "Lập trình viên đang mã hoá tin nhắn để không phải ai cũng đọc được.",
+   "opts": [
+    "(n, v) mã; mã hoá",
+    "(V-ing) đang mã hoá",
+    "(V-ed) đã mã hoá",
+    "(n) người viết mã"
+   ]
+  },
+  "12": {
+   "q": "Có vẻ chiếc đĩa này đã bị tiếp xúc với nhiệt độ rất cao, vì nó bị cong vênh và rỗ mặt.",
+   "opts": [
+    "(v) để lộ ra, để tiếp xúc",
+    "(V-ed) bị tiếp xúc với",
+    "(V-ing) đang để tiếp xúc",
+    "(n) sự tiếp xúc, phơi nhiễm"
+   ]
+  },
+  "13": {
+   "q": "Thông lệ trả lời mỗi cuộc điện thoại ở hồi chuông thứ ba đòi hỏi phải có một nhân viên lễ tân chuyên trách.",
+   "opts": [
+    "(n, số nhiều) các thông lệ",
+    "(adj) thực tế, thiết thực",
+    "(V-ed, adj) đã thực hành; thành thạo",
+    "(n) thông lệ, thói quen làm việc"
+   ]
+  },
+  "14": {
+   "q": "Phòng Nhân sự cố gắng củng cố hiểu biết của nhân viên bằng cách tổ chức hội thảo hai lần một năm.",
+   "opts": [
+    "(v) củng cố",
+    "(V-ing) đang củng cố",
+    "(V-ed) đã củng cố",
+    "(n) sự củng cố"
+   ]
+  },
+  "15": {
+   "q": "Nhân viên lâu năm thường được yêu cầu diễn đạt các quy trình văn phòng thành lời.",
+   "opts": [
+    "(adv) bằng lời nói",
+    "(v) diễn đạt bằng lời",
+    "(adj) bằng lời nói",
+    "(V-ing) đang diễn đạt bằng lời"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thông báo",
+   "text": "Thông báo — Thứ Sáu ăn mặc thoải mái\nMột số nhân viên đã bày tỏ sự quan tâm đến ngày Thứ Sáu ăn mặc thoải mái. Tôi biết rằng ngày nay tục lệ này [16] được áp dụng ở nhiều văn phòng. Tôi ghi nhận việc nhiều bạn đã trao đổi [17] bằng lời với tôi về vấn đề này và chỉ ra rằng quy định trang phục nghiêm ngặt của chúng ta đã lỗi thời. Vì có rất nhiều người muốn được ăn mặc thoải mái mỗi tuần một lần, văn phòng chúng ta sẽ có ngày Thứ Sáu ăn mặc thoải mái kể từ tuần tới. Tuy muốn thoải mái, chúng ta không muốn [18] khiến đồng nghiệp phải nhìn thấy những kiểu trang phục có thể làm họ khó chịu. Vì vậy, dù quy định trang phục sẽ được nới lỏng, điều đó không có nghĩa là bạn có thể mặc bất cứ thứ gì mình muốn. Bắt buộc phải mang giày và mặc áo, còn đồ đi biển và đồ tập thể dục là không được chấp nhận.\n\nAmanda Jones, Giám đốc",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v, số ít) thực hành, áp dụng",
+      "(V-ed) đã áp dụng",
+      "(bị động) được áp dụng",
+      "(is + V-ing) đang áp dụng"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(n) động từ",
+      "(adj) bằng lời nói",
+      "(adv) bằng lời nói",
+      "(v) diễn đạt bằng lời"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v) để tiếp xúc, phơi bày",
+      "(to V) để tiếp xúc, phơi bày",
+      "(V-ing) đang để tiếp xúc",
+      "(have + V-ed) đã để tiếp xúc"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Khi bạn tuyển một nhân viên mới, điều quan trọng là bảo đảm người đó hiểu các quy trình thông thường ở văn phòng cũng như các quy tắc ứng xử. Những điều này cần được nêu rõ trong sổ tay nhân viên. Nhân viên mới nên hiểu rằng họ không chỉ liếc qua cuốn sổ tay rồi cất nó vào ngăn kéo. Đọc kỹ sổ tay sẽ giúp họ hiểu nhiều điều cần biết về văn hoá nơi làm việc. Nhân viên cũng trân trọng sự động viên, nhắc nhở bằng lời. Người giám sát nên cho họ biết khi họ hoàn thành tốt công việc, hoặc khi họ lách quy định quá mức. Có thể nhờ những đồng nghiệp nhiều kinh nghiệm hơn hỗ trợ nhân viên mới trong lúc họ làm quen với vị trí mới và giải thích các quy trình cho họ, nhưng xét cho cùng, người giám sát mới là người có trách nhiệm bảo đảm các thông lệ của văn phòng được thực hiện. Khi mọi người đều hiểu điều gì được mong đợi ở mình, các quy trình văn phòng sẽ vận hành trôi chảy hơn. Thực ra, thỉnh thoảng cùng toàn thể nhân viên xem lại các quy tắc và quy trình cũng là một ý hay. Việc này có thể được thực hiện định kỳ trong các cuộc họp nhân viên, hoặc là một phần của buổi đào tạo."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Nhân viên mới nên làm gì với cuốn sổ tay?",
+     "opts": [
+      "Đọc lướt nhanh.",
+      "Nghiên cứu đầy đủ, kỹ lưỡng.",
+      "Giấu nó trong ngăn kéo.",
+      "Chia sẻ nó với đồng nghiệp."
+     ]
+    },
+    "20": {
+     "q": "Người giám sát nên làm gì khi một nhân viên vi phạm quy định?",
+     "opts": [
+      "Phạt người đó.",
+      "Sa thải người đó.",
+      "Nói cho người đó biết.",
+      "Đào tạo lại người đó."
+     ]
+    },
+    "21": {
+     "q": "Đồng nghiệp có kinh nghiệm có thể giúp nhân viên mới bằng cách nào?",
+     "opts": [
+      "Bằng cách viết một cuốn sổ tay mới.",
+      "Bằng cách giải thích các quy trình văn phòng.",
+      "Bằng cách mời họ dự các cuộc họp nhân viên.",
+      "Bằng cách báo cho người giám sát khi có quy định bị vi phạm."
+     ]
+    },
+    "22": {
+     "q": "Cụm từ “bring in” gần nghĩa nhất với",
+     "opts": [
+      "mời",
+      "đào tạo",
+      "tuyển dụng",
+      "gặp gỡ"
+     ]
+    },
+    "23": {
+     "q": "Từ “codes” gần nghĩa nhất với",
+     "opts": [
+      "quy tắc",
+      "bài học",
+      "lỗi sai",
+      "loại"
+     ]
+    }
+   }
+  }
+ }
+}

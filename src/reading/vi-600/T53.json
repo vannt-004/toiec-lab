@@ -1,0 +1,187 @@
+{
+ "p5": {
+  "1": {
+   "q": "Nghĩ ra một quảng cáo hay là việc tốn thời gian.",
+   "opts": [
+    "nghĩ ra (coming up with)",
+    "đi đến; tỉnh lại",
+    "có được, kiếm được",
+    "tiến triển; bật lên"
+   ]
+  },
+  "2": {
+   "q": "Để tuyển được những người giỏi và sáng giá nhất, các công ty phải sẵn sàng trả lương cao.",
+   "opts": [
+    "(v, nguyên mẫu) tuyển dụng",
+    "(v, ngôi thứ ba số ít) tuyển dụng",
+    "(V-ing) tuyển dụng",
+    "(n) sự tuyển dụng"
+   ]
+  },
+  "3": {
+   "q": "Một ứng viên đủ năng lực thường toát lên sự tự tin.",
+   "opts": [
+    "(adj) tự tin",
+    "(n) sự tự tin",
+    "(adj) bí mật",
+    "(adv) một cách bí mật"
+   ]
+  },
+  "4": {
+   "q": "Ứng viên nào cũng nên tiếp nối buổi phỏng vấn bằng một bức thư ngắn hoặc một cuộc điện thoại.",
+   "opts": [
+    "đi theo sau",
+    "đi phía sau",
+    "làm bước tiếp theo, tiếp nối",
+    "follow + with (không thành cụm phù hợp)"
+   ]
+  },
+  "5": {
+   "q": "Người lao động được thăng chức dựa trên thành tích và công lao của họ.",
+   "opts": [
+    "(v) đạt được",
+    "(V-ed) đã đạt được",
+    "(n) người thành đạt",
+    "(n, số nhiều) thành tích"
+   ]
+  },
+  "6": {
+   "q": "Gói phúc lợi là một khía cạnh quan trọng trong đàm phán hợp đồng.",
+   "opts": [
+    "(v) đàm phán",
+    "(adj) có thể thương lượng",
+    "(n, số nhiều) các cuộc đàm phán",
+    "(V-ed) đã đàm phán"
+   ]
+  },
+  "7": {
+   "q": "Một số nhân viên phải chờ nhiều năm mới được hưởng đủ quyền lợi trong chương trình lương hưu của công ty.",
+   "opts": [
+    "(v, nguyên mẫu) trao quyền",
+    "(V-ed/V3) được hưởng đủ quyền lợi",
+    "(V-ing) trao quyền",
+    "(v, ngôi thứ ba số ít) trao quyền"
+   ]
+  },
+  "8": {
+   "q": "Phúc lợi y tế rất quan trọng với một nhân viên gặp vấn đề sức khoẻ nghiêm trọng.",
+   "opts": [
+    "(n, số ít / v) phúc lợi; có lợi cho",
+    "(n, số nhiều) phúc lợi",
+    "(adj) có lợi",
+    "(n) người thụ hưởng"
+   ]
+  },
+  "9": {
+   "q": "Một nhân viên tận tâm và chăm chỉ có thể trông đợi được thăng chức nhanh chóng.",
+   "opts": [
+    "(v) cống hiến",
+    "(n) sự tận tâm",
+    "(V-ing) cống hiến",
+    "(adj) tận tâm"
+   ]
+  },
+  "10": {
+   "q": "Một công ty biết ghi nhận công lao rõ ràng sẽ nhận lại lòng trung thành của nhân viên.",
+   "opts": [
+    "(adj) rõ ràng, hiển nhiên",
+    "(adv) một cách rõ ràng",
+    "(adj) không hay biết",
+    "(adv) một cách không hay biết"
+   ]
+  }
+ },
+ "p6": {
+  "11-13": {
+   "title": "Đoạn văn",
+   "text": "Cảm ơn bạn đã quan tâm đến việc làm tại Tập đoàn Plytel. Để ứng tuyển vào một vị trí, vui lòng [11] nộp sơ yếu lý lịch và một lá thư nói rõ quá trình học tập, làm việc và mối quan tâm của bạn. Chúng tôi sẽ lưu thông tin của bạn trong hồ sơ một năm. Nếu trình độ của bạn phù hợp với các vị trí đang tuyển, chúng tôi sẽ gọi bạn [12] đến phỏng vấn. Vui lòng không gọi cho chúng tôi; chúng tôi sẽ liên hệ với bạn nếu có vị trí phù hợp với [13] năng lực của bạn.",
+   "qs": {
+    "11": {
+     "opts": [
+      "(v, nguyên mẫu / mệnh lệnh) nộp",
+      "(tương lai) sẽ nộp",
+      "(to V) để nộp",
+      "(V-ing) nộp"
+     ]
+    },
+    "12": {
+     "opts": [
+      "trên",
+      "vào (call in: gọi đến)",
+      "đến",
+      "tại"
+     ]
+    },
+    "13": {
+     "opts": [
+      "(adj) có khả năng",
+      "(adv) một cách tài giỏi",
+      "(v) giúp cho có thể",
+      "(n, số nhiều) năng lực"
+     ]
+    }
+   }
+  },
+  "14-16": {
+   "title": "Đoạn văn",
+   "text": "Khi công ty bạn có vị trí cần tuyển, điều quan trọng là tuyển đúng người cho công việc đó. Buổi phỏng vấn việc làm cho bạn, nhà tuyển dụng, cơ hội tìm hiểu từng [14] ứng viên và đánh giá khả năng làm việc của họ. Bạn sẽ có nhiều câu hỏi dành cho ứng viên, nhưng bạn cũng nên [15] ở tư thế sẵn sàng trả lời các câu hỏi của họ. Ngoài việc tìm hiểu nhiệm vụ công việc, họ có thể muốn biết về các [16] phúc lợi mà công ty bạn dành cho nhân viên, chẳng hạn như ngày nghỉ phép và chăm sóc sức khoẻ.",
+   "qs": {
+    "14": {
+     "opts": [
+      "chuyên gia",
+      "người cố vấn",
+      "người giám sát",
+      "ứng viên"
+     ]
+    },
+    "15": {
+     "opts": [
+      "(v, nguyên mẫu) thì, ở trạng thái",
+      "(v) làm",
+      "(v) có",
+      "(tương lai) sẽ ở trạng thái"
+     ]
+    },
+    "16": {
+     "opts": [
+      "(n, số nhiều) người thụ hưởng",
+      "(adj) có lợi",
+      "(adj) nhân từ",
+      "(n, số nhiều) phúc lợi"
+     ]
+    }
+   }
+  },
+  "17-19": {
+   "title": "Đoạn văn",
+   "text": "Được thăng chức là một vinh dự lớn. Điều đó có nghĩa là công ty [17] ghi nhận công lao của bạn. Khi bạn được thăng chức lên vị trí giám sát, cuộc sống công việc của bạn thay đổi. Giờ đây bạn ở vị trí phải chịu trách nhiệm. Điều quan trọng là phải làm gương tốt vì nhân viên của bạn [18] noi theo bạn. Nếu bạn thực hiện trách nhiệm công việc [19] một cách tự tin, bạn sẽ có được sự tôn trọng của họ. Đây là chìa khoá thành công ở vị trí mới của bạn.",
+   "qs": {
+    "17": {
+     "opts": [
+      "tuyển dụng",
+      "đóng góp",
+      "ghi nhận",
+      "cống hiến"
+     ]
+    },
+    "18": {
+     "opts": [
+      "tìm kiếm",
+      "kính trọng, noi theo",
+      "coi thường",
+      "mong đợi"
+     ]
+    },
+    "19": {
+     "opts": [
+      "(adj) tự tin",
+      "(n) sự tự tin",
+      "(adv) một cách tự tin",
+      "(adj) bí mật"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {}
+}

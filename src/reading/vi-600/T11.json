@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Sơ yếu lý lịch của bạn cho thấy bạn đã đạt được rất nhiều thành tựu ở vị trí gần đây nhất.",
+   "opts": [
+    "(v) đạt được, hoàn thành",
+    "(n) thành tựu",
+    "(V-ed/V3) đã đạt được",
+    "(V-ing) đang đạt được"
+   ]
+  },
+  "11": {
+   "q": "Chương trình này được dùng để quét sơ yếu lý lịch và tìm những từ khoá trùng khớp.",
+   "opts": [
+    "(v) trùng khớp, phù hợp",
+    "(V-ed) đã trùng khớp",
+    "(V-ing) đang trùng khớp",
+    "(will + V) sẽ trùng khớp"
+   ]
+  },
+  "12": {
+   "q": "Việc phân loại ứng viên dựa trên giới tính hoặc sắc tộc là bất hợp pháp.",
+   "opts": [
+    "(v) lập hồ sơ, phân loại theo đặc điểm",
+    "(V-ing) đang phân loại",
+    "(V-ed) đã phân loại",
+    "(will + V) sẽ phân loại"
+   ]
+  },
+  "13": {
+   "q": "Những ứng viên đủ tiêu chuẩn sẽ được đưa bằng máy bay đến trụ sở công ty và phỏng vấn tại đó.",
+   "opts": [
+    "(n) năng lực, bằng cấp",
+    "(v) đủ tiêu chuẩn",
+    "(V-ing) đang đủ tiêu chuẩn",
+    "(v, số ít) đủ tiêu chuẩn"
+   ]
+  },
+  "14": {
+   "q": "Công ty đã thuê một chuyên viên tuyển dụng chuyên nghiệp để lấp các vị trí còn trống.",
+   "opts": [
+    "(V-ed) đã tuyển dụng",
+    "(V-ing) đang tuyển dụng",
+    "(n) việc tuyển dụng",
+    "(n) chuyên viên tuyển dụng"
+   ]
+  },
+  "15": {
+   "q": "Sau khi nộp tất cả tài liệu, anh ấy không còn lựa chọn nào ngoài việc ngồi chờ phản hồi.",
+   "opts": [
+    "(V-ing) việc nộp",
+    "(V-ed) đã nộp",
+    "(n) sự nộp, bài nộp",
+    "(v) nộp"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Những người tìm việc xin chú ý!\nHãy tham dự Hội chợ Tuyển dụng Toàn quốc được tổ chức vào thứ Bảy tới, ngày 11 tháng 5, tại Hinton Hotel. Hội chợ này [16] quy tụ đại diện của hơn 150 tập đoàn lớn trên toàn quốc. Tất cả họ đều đang tìm kiếm ứng viên đủ năng lực để ứng tuyển vào hàng nghìn vị trí việc làm hiện đang tuyển. Người tham dự nên mang theo 15 bản sơ yếu lý lịch cập nhật, trong đó nêu học vấn, kinh nghiệm làm việc và các [17] thành tựu nghề nghiệp. Nhiều cuộc phỏng vấn sẽ được tiến hành tại chỗ. Giờ đây bạn có thể chấm dứt cuộc tìm việc [18] tốn thời gian ấy, với hết cuộc gọi này đến cuộc gọi khác và gửi hết bản sơ yếu lý lịch này đến bản khác. Tất cả những công ty bạn muốn làm việc sẽ cùng có mặt dưới một mái nhà. Chắc chắn bạn sẽ tìm được công ty phù hợp nhất với mình. Vào cửa miễn phí.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v, số nhiều) quy tụ",
+      "(v, số ít) quy tụ",
+      "(V-ed) đã quy tụ",
+      "(to V) để quy tụ"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(v, số ít) đạt được",
+      "(V-ed) đã đạt được",
+      "(V-ing) đang đạt được",
+      "(n, số nhiều) các thành tựu"
+     ]
+    },
+    "18": {
+     "opts": [
+      "tốn thời gian",
+      "đang nộp",
+      "đang tuyển dụng",
+      "đang phân loại theo đặc điểm"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "Đến: Marjorie Morgan\nTừ: Bill Smithers\nTiêu đề: Tuyển dụng\n\nMarjorie,\n\nChúng ta cần bắt đầu tính đến việc tuyển thêm một số nhân viên mới trong mùa hè. Gần đây công ty chúng ta nhận được rất nhiều hợp đồng mới. Chúng ta có rất nhiều việc và cần nhận thêm hai hoặc ba nhân viên mới để hỗ trợ. Chúng ta nên đăng tuyển các vị trí này ở cấp khởi điểm và có cơ hội thăng tiến. Chúng ta nên chọn ứng viên thật cẩn thận vì tôi không muốn cuối cùng phải sa thải ai đó vì họ không phù hợp. Tôi muốn các nhân viên mới bắt đầu làm việc trước ngày 10 tháng 6. Vì vậy, chúng ta nên yêu cầu các ứng viên quan tâm nộp đơn trước cuối tháng 4 để có thể bắt đầu phỏng vấn vào đầu tháng 5. Cô hãy lập một kế hoạch tuyển dụng rồi cho tôi biết. Cảm ơn cô.\n\nBill."
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Bill Smithers\nTừ: Marjorie Morgan\nTiêu đề: trả lời: Tuyển dụng\nTệp đính kèm: bản nháp quảng cáo tuyển dụng\n\nBill\n\nĐây là kế hoạch tuyển nhân viên mới cho mùa hè này của tôi. Tôi sẽ đăng quảng cáo trên các báo địa phương, trên hai tờ báo lớn toàn quốc và trên các trang web lớn trước ngày 1 tháng 4. Hạn chót nộp đơn sẽ là ngày 30 tháng 4. Chúng ta sẽ bắt đầu phỏng vấn vào ngày 8 tháng 5. Trong quảng cáo, tôi sẽ nêu cẩn thận các năng lực mà chúng ta đang tìm kiếm. Tôi gửi kèm bản nháp của quảng cáo. Xin anh xem qua và gửi nhận xét cho tôi. Tôi muốn chắc chắn rằng nó có đủ mọi chi tiết anh muốn.\n\nMarjorie"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Vì sao ông Smithers cần tuyển nhân viên mới?",
+     "opts": [
+      "Gần đây ông đã sa thải vài nhân viên.",
+      "Công ty của ông có rất nhiều việc.",
+      "Marjorie Morgan sắp nghỉ việc.",
+      "Một số nhân viên đã được thăng chức."
+     ]
+    },
+    "20": {
+     "q": "Ông Smithers yêu cầu cô Morgan làm gì?",
+     "opts": [
+      "Phỏng vấn các ứng viên.",
+      "Gửi nhận xét cho ông.",
+      "Lập kế hoạch tuyển nhân viên mới.",
+      "Đọc các tờ báo lớn toàn quốc."
+     ]
+    },
+    "21": {
+     "q": "Điều gì sẽ diễn ra trước ngày 30 tháng 4?",
+     "opts": [
+      "Các ứng viên sẽ nộp đơn.",
+      "Các cuộc phỏng vấn sẽ bắt đầu.",
+      "Hai hoặc ba nhân viên mới sẽ được tuyển.",
+      "Các nhân viên mới sẽ bắt đầu làm việc."
+     ]
+    },
+    "22": {
+     "q": "Từ “candidates” trong e-mail thứ nhất gần nghĩa nhất với",
+     "opts": [
+      "quảng cáo",
+      "mô tả",
+      "lời giới thiệu",
+      "người nộp đơn, ứng viên"
+     ]
+    },
+    "23": {
+     "q": "Từ “qualifications” trong e-mail thứ hai gần nghĩa nhất với",
+     "opts": [
+      "số lượng",
+      "vị trí",
+      "năng lực",
+      "tiền lương"
+     ]
+    }
+   }
+  }
+ }
+}

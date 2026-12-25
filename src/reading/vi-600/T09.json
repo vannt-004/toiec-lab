@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Chỉ sau vài tháng, sự ưa chuộng của nhân viên đối với mạng máy tính mới đã thể hiện rõ.",
+   "opts": [
+    "(adj) được ưa chuộng, phổ biến",
+    "(v) phổ biến, đại chúng hoá",
+    "(n) sự ưa chuộng, tính phổ biến",
+    "(n) dân số"
+   ]
+  },
+  "11": {
+   "q": "Chúng tôi sẽ thay toàn bộ phần mềm lỗi thời của mình bằng các phiên bản mới nhất.",
+   "opts": [
+    "(n) sự thay thế",
+    "(V-ed) đã thay thế",
+    "(adj) có thể thay thế",
+    "(v) thay thế"
+   ]
+  },
+  "12": {
+   "q": "Có một phương pháp mang tính cách mạng về tích hợp thiết kế phần mềm mà mọi nhà phát triển phần mềm lớn hiện đang học.",
+   "opts": [
+    "(V-ed) đã được cách mạng hoá",
+    "(adj) mang tính cách mạng",
+    "(n) cuộc cách mạng",
+    "(n, v) cuộc nổi dậy; nổi loạn"
+   ]
+  },
+  "13": {
+   "q": "Dù kỹ năng máy tính của Fabio vượt trội hơn các kỹ thuật viên, anh ấy lại không thể truyền đạt nhu cầu cá nhân của mình với quản lý văn phòng.",
+   "opts": [
+    "(n) kỹ năng",
+    "(adj) có tay nghề",
+    "(adj) khéo léo, thành thạo",
+    "(adv) một cách khéo léo"
+   ]
+  },
+  "14": {
+   "q": "Ổ cứng có thể lưu trữ tới 25 gigabyte dữ liệu.",
+   "opts": [
+    "(v, số ít) lưu trữ",
+    "(n) sự lưu trữ, kho lưu trữ",
+    "(v) lưu trữ",
+    "(V-ing) đang lưu trữ"
+   ]
+  },
+  "15": {
+   "q": "Bài báo về sự phát triển của các loại cáp quang mới chứa đầy ngôn ngữ kỹ thuật đến mức không ai hiểu nổi.",
+   "opts": [
+    "(adj) thuộc về kỹ thuật, chuyên môn",
+    "(adv) về mặt kỹ thuật",
+    "(n) chi tiết kỹ thuật",
+    "(n) kỹ thuật, phương pháp"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Công nghệ máy tính đã mang đến một [16] cuộc cách mạng ở nơi làm việc. Giờ đây, nhân viên trên khắp đất nước làm toàn bộ hoặc một phần công việc của mình tại nhà. Hiện tượng này được gọi là làm việc từ xa và có được là nhờ việc sử dụng Internet rộng rãi. Làm việc từ xa đã trở nên [17] được ưa chuộng trong giới nhân viên, mặc dù phản ứng của các chủ lao động thì trái chiều. Một số người thích làm việc từ xa, một số thì không. Nhưng hầu hết đều đồng ý rằng nó tạo thuận lợi cho công việc của những nhân viên sống xa nơi làm việc. Làm việc từ xa giúp các công ty giữ được những nhân viên có tay nghề đã chuyển đi khỏi khu vực hoặc có nghĩa vụ gia đình buộc họ phải ở gần nhà. [18] Liệu nó có thay thế công việc văn phòng thông thường từ chín giờ đến năm giờ không? Có lẽ không hoàn toàn, nhưng chắc chắn chúng ta sẽ thấy nó ngày càng nhiều trong tương lai.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(V-ed) đã nổi dậy",
+      "(n) cuộc cách mạng",
+      "(adj) mang tính cách mạng",
+      "(v) cách mạng hoá"
+     ]
+    },
+    "17": {
+     "opts": [
+      "sắc bén",
+      "thuộc về kỹ thuật",
+      "được ưa chuộng, phổ biến",
+      "có thể thay thế"
+     ]
+    },
+    "18": {
+     "opts": [
+      "Nó thay thế",
+      "Nó sẽ thay thế",
+      "Liệu nó có thay thế (câu hỏi)",
+      "Liệu nó có bị thay thế bởi (câu hỏi, bị động)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "Đến: mary@acme.com\nTừ: fred@acme.com\nTiêu đề: đào tạo phần mềm\n\nMary,\n\nNhư cô biết, chúng ta đã quyết định thay phần mềm cũ bằng một chương trình mới giúp công việc của chúng ta thuận lợi hơn. Tuy phần mềm mới không khó sử dụng về mặt kỹ thuật, nó khác đáng kể so với phần mềm cũ. Toàn bộ nhân viên sẽ cần được đào tạo để sử dụng. Dĩ nhiên, không phải ai cũng có thể dự buổi đào tạo cùng một lúc, vì chúng ta cần luôn có một số nhân viên ở văn phòng. Người đào tạo đề xuất mỗi người dự một buổi đào tạo và một buổi tiếp theo. Mỗi buổi sẽ kéo dài từ ba đến bốn giờ. Người đào tạo có thể đến đây mỗi tuần một lần. Cô hãy lập lịch đào tạo sao cho mọi người đều được đào tạo trong hai tháng tới. Cảm ơn cô.\n\nFred"
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: fred@acme.com\nTừ: mary@acme.com\nTiêu đề: trả lời: đào tạo phần mềm\n\nFred,\n\nTôi đã soạn một lịch giúp quá trình đào tạo diễn ra thuận lợi. Sẽ có tổng cộng tám buổi đào tạo, mỗi tuần một buổi. Vì chúng ta có bốn phòng ban, cách dễ nhất là trong tháng đầu tiên, mỗi phòng ban cử một người đến mỗi buổi đào tạo. Dĩ nhiên mỗi tuần sẽ là một người khác nhau. Chúng ta có thể lặp lại quy trình này trong tháng thứ hai cho các buổi tiếp theo. Như vậy mọi người đều sẽ có cơ hội phát triển kỹ năng sử dụng phần mềm mới. Tôi gửi kèm một bản lịch. Xin cho tôi biết ý kiến của anh.\n\nMary"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Điều gì đúng về phần mềm mới?",
+     "opts": [
+      "Nó khó sử dụng.",
+      "Nó rất khác so với phần mềm cũ.",
+      "Nó đòi hỏi nhiều tháng đào tạo.",
+      "Nó rất đắt."
+     ]
+    },
+    "20": {
+     "q": "Những nhân viên nào sẽ được đào tạo sử dụng phần mềm mới?",
+     "opts": [
+      "Chỉ một người từ mỗi phòng ban.",
+      "Chỉ Fred và Mary.",
+      "Chỉ bốn người trong số họ.",
+      "Tất cả mọi người."
+     ]
+    },
+    "21": {
+     "q": "Mỗi người sẽ dự bao nhiêu buổi đào tạo?",
+     "opts": [
+      "Một.",
+      "Hai.",
+      "Bốn.",
+      "Tám."
+     ]
+    },
+    "22": {
+     "q": "Từ “skills” trong e-mail thứ hai gần nghĩa nhất với",
+     "opts": [
+      "khả năng",
+      "cơ hội",
+      "nhiệm vụ",
+      "ý tưởng"
+     ]
+    },
+    "23": {
+     "q": "Từ “replace” trong e-mail thứ nhất gần nghĩa nhất với",
+     "opts": [
+      "bán",
+      "thay đổi",
+      "giữ lại",
+      "định vị, tìm ra"
+     ]
+    }
+   }
+  }
+ }
+}

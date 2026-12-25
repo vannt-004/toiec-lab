@@ -1,0 +1,187 @@
+{
+ "p5": {
+  "1": {
+   "q": "Chủ công ty mới đã đích thân xem xét kỹ từng khoản chi.",
+   "opts": [
+    "(n) sự xem xét kỹ",
+    "(v, nguyên mẫu) xem xét kỹ",
+    "(V-ed) đã xem xét kỹ",
+    "(V-ing) xem xét kỹ"
+   ]
+  },
+  "2": {
+   "q": "Một số nhân viên sẽ cộng tác thiết kế văn phòng sao cho hiệu quả.",
+   "opts": [
+    "(v, nguyên mẫu) cộng tác",
+    "(V-ed) đã cộng tác",
+    "(V-ing) cộng tác",
+    "(n) sự cộng tác"
+   ]
+  },
+  "3": {
+   "q": "Khi có vấn đề với chính sách của công ty, vấn đề đó nên được nêu ra trước hội đồng quản trị.",
+   "opts": [
+    "(nguyên mẫu) nêu ra",
+    "(nguyên mẫu) đưa vào",
+    "(V3) được nêu ra",
+    "(V3) được đưa vào"
+   ]
+  },
+  "4": {
+   "q": "Phòng kiểm soát chất lượng cảm thấy mình đang tiến triển tốt khi số lỗi giảm xuống.",
+   "opts": [
+    "(n) sự tiến triển",
+    "(V-ed) đã tiến triển",
+    "(V-ing) tiến triển",
+    "(adj) tiến bộ; tăng dần"
+   ]
+  },
+  "5": {
+   "q": "Hàng lỗi có thể huỷ hoại tương lai của một công ty mới.",
+   "opts": [
+    "(n, số ít) lỗi, khuyết điểm",
+    "(n, số nhiều) lỗi, khuyết điểm",
+    "(adj) bị lỗi",
+    "(n) sự đào ngũ, sự rời bỏ"
+   ]
+  },
+  "6": {
+   "q": "Cách công chúng nhìn nhận một công ty phụ thuộc vào việc công ty đó bảo đảm cho sản phẩm của mình vững vàng đến đâu.",
+   "opts": [
+    "(v) nhận thấy",
+    "(adj) sâu sắc, tinh ý",
+    "(V-ed) được nhìn nhận",
+    "(n) cách nhìn nhận, nhận thức"
+   ]
+  },
+  "7": {
+   "q": "Kết quả nghiên cứu thị trường khớp với các giả định của chúng tôi.",
+   "opts": [
+    "(v, ngôi thứ ba số ít) giả định",
+    "(V-ing) giả định",
+    "(V-ed) đã giả định",
+    "(n, số nhiều) các giả định"
+   ]
+  },
+  "8": {
+   "q": "Để xác định độ an toàn của một thiết bị cụ thể, cần kiểm tra các linh kiện điện một cách có hệ thống.",
+   "opts": [
+    "(n, số ít) hệ thống",
+    "(n, số nhiều) hệ thống",
+    "(adj) có hệ thống",
+    "(v) hệ thống hoá"
+   ]
+  },
+  "9": {
+   "q": "Khi thuê văn phòng, bạn nên yêu cầu có quyền chọn gia hạn.",
+   "opts": [
+    "(v/n) thuê; hợp đồng thuê",
+    "(V-ing) thuê",
+    "(V-ed) được thuê",
+    "(n) người cho thuê"
+   ]
+  },
+  "10": {
+   "q": "Chấm dứt hợp đồng thuê trước hạn có thể tốn kém.",
+   "opts": [
+    "đi vào",
+    "lên (xe); tiến triển",
+    "rời khỏi, xuống khỏi",
+    "thoát khỏi, chấm dứt"
+   ]
+  }
+ },
+ "p6": {
+  "11-13": {
+   "title": "E-mail",
+   "text": "Đến: m_schwartz@donner.com\nTừ: j_holmes@blitzen.com\nTiêu đề: cuộc họp hội đồng quản trị\n\nMary,\n\nTất cả chúng tôi đều tiếc vì chị vắng mặt trong cuộc họp hôm qua, nhưng chị sẽ vui khi biết cuộc họp đã diễn ra tốt đẹp. Chúng tôi đã bám sát [11] theo chương trình họp và bàn hết mọi chủ đề trong thời gian cho phép. Wilbur đã giải thích [12] khá dài về ngân sách, và giờ tôi cảm thấy tất cả chúng tôi đều hiểu khá thấu đáo. Anh ấy dự định gửi e-mail cho chị một bản ghi chép của mình. Cuộc họp [13] đã kết thúc đúng giờ, lúc 5:00. Cuộc họp tiếp theo được lên lịch vào ngày 16 tháng 6.\n\nJohn",
+   "qs": {
+    "11": {
+     "opts": [
+      "đến (adhere to: tuân theo)",
+      "tại",
+      "của",
+      "trong"
+     ]
+    },
+    "12": {
+     "opts": [
+      "(n) độ dài",
+      "(adj) dài, dài dòng",
+      "(v) kéo dài",
+      "(adv) một cách dài dòng"
+     ]
+    },
+    "13": {
+     "opts": [
+      "(quá khứ hoàn thành) đã kết thúc",
+      "(hiện tại hoàn thành) đã kết thúc",
+      "(quá khứ đơn) đã kết thúc",
+      "(hiện tại đơn) kết thúc"
+     ]
+    }
+   }
+  },
+  "14-16": {
+   "title": "Đoạn văn",
+   "text": "Công việc của chúng ta tại Phòng Kiểm soát Chất lượng là bảo đảm không sản phẩm may mặc nào rời nhà máy trong tình trạng chưa hoàn hảo. Điều này có nghĩa là mỗi sản phẩm [14] được kiểm tra cẩn thận bởi một nhân viên kiểm tra hàng may mặc đã qua đào tạo. Chúng ta loại bỏ mọi sản phẩm [15] bị lỗi. Điều quan trọng là bảo vệ [16] thương hiệu của chúng ta và bảo đảm tên công ty luôn gắn liền với những sản phẩm chất lượng hàng đầu.",
+   "qs": {
+    "14": {
+     "opts": [
+      "(chủ động) kiểm tra",
+      "(bị động) được kiểm tra",
+      "(tiếp diễn) đang kiểm tra",
+      "(hoàn thành) đã kiểm tra"
+     ]
+    },
+    "15": {
+     "opts": [
+      "(n, số ít) lỗi",
+      "(n, số nhiều) lỗi",
+      "(n) thám tử",
+      "(adj) bị lỗi"
+     ]
+    },
+    "16": {
+     "opts": [
+      "sảnh",
+      "nghiên cứu",
+      "thương hiệu",
+      "nếp nhăn"
+     ]
+    }
+   }
+  },
+  "17-19": {
+   "title": "Thư",
+   "text": "Kính gửi ông Wilcox,\n\nHợp đồng thuê văn phòng mà ông [17] đang sử dụng tại số 121 North Main Street sẽ hết hạn vào tháng tới. Tôi sẽ rất vui nếu ông muốn gia hạn hợp đồng. Ông đã sử dụng mặt bằng đó được một [18] thập kỷ, và trong mười năm đó ông luôn là người thuê đáng tin cậy. Rất tiếc, [19] do chi phí ở khắp nơi đều tăng, tôi sẽ phải tăng tiền thuê mặt bằng đó thêm 20 phần trăm. Tôi hy vọng điều này không gây khó khăn cho ông. Vui lòng cho tôi biết nếu ông vẫn muốn gia hạn hợp đồng thuê, tôi sẽ nhờ trợ lý gửi hợp đồng đến cho ông.\n\nTrân trọng,\n\nAmanda Brightwood",
+   "qs": {
+    "17": {
+     "opts": [
+      "(v, hiện tại) sử dụng, chiếm giữ",
+      "(V-ed) đã sử dụng",
+      "(n) người sử dụng, người thuê",
+      "(n) sự sử dụng, sự chiếm giữ"
+     ]
+    },
+    "18": {
+     "opts": [
+      "tháng",
+      "học kỳ",
+      "thập kỷ",
+      "thế kỷ"
+     ]
+    },
+    "19": {
+     "opts": [
+      "bởi vì",
+      "lên",
+      "nên",
+      "do (due to)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {}
+}

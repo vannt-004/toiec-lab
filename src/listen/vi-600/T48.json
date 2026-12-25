@@ -1,0 +1,118 @@
+{
+ "T48-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Nhân viên chuyên môn thực hiện chụp cắt lớp CT.",
+     "B": "Người phụ nữ đang ký một hợp đồng bảo hiểm sức khoẻ.",
+     "C": "Nhân viên tiền lương đang chuẩn bị séc lương.",
+     "D": "Ban quản lý nhấn mạnh tầm quan trọng của việc nghỉ ngơi."
+    },
+    "why": "Câu (A) tả đúng cảnh chụp cắt lớp: specialized personnel = nhân viên chuyên môn, CAT scan = chụp cắt lớp vi tính (CT). Các câu khác dùng từ của bài học (health insurance policy, salary, emphasize) nhưng không đúng hành động."
+   }
+  }
+ },
+ "T48-02": {
+  "qs": {
+   "2": {
+    "question": "Bảo hiểm của tôi có chi trả cho ca phẫu thuật theo yêu cầu không?",
+    "options": {
+     "A": "Có, nó chi trả cho các ca cấp cứu.",
+     "B": "Anh có thể chọn bất kỳ bác sĩ phẫu thuật nào trong danh sách.",
+     "C": "Không, anh phải tự trả khoản đó."
+    },
+    "why": "Câu hỏi muốn biết bảo hiểm có chi trả cho phẫu thuật theo yêu cầu (elective surgery) không; (C) đáp là không, phải tự trả. (A) lặp “cover” nhưng nói về cấp cứu; (B) dùng “select/surgeon” gần âm với “elective/surgery”."
+   }
+  }
+ },
+ "T48-03": {
+  "qs": {
+   "3": {
+    "question": "Ai phụ trách việc chọn gói bảo hiểm cho công ty chúng ta?",
+    "options": {
+     "A": "Khoản đó được trừ vào lương hằng tháng của anh.",
+     "B": "Giám đốc nhân sự đã chọn nó.",
+     "C": "Chúng ta không thể thay đổi gì."
+    },
+    "why": "Chọn (B): “Who” hỏi người phụ trách và chỉ (B) nêu một người, Giám đốc nhân sự (Director of Personnel). (A) dùng “charged” để đánh lừa vì giống “in charge of”; (C) “changes” gần âm với “charge” và không nói đến ai.\nLưu ý: sách in đáp án (C) nhưng không khớp bài nghe hoặc ảnh nên đã được sửa."
+   }
+  }
+ },
+ "T48-04-06": {
+  "turns": [
+   "Chương trình bảo hiểm sức khoẻ có cho phép tôi gặp bác sĩ chuyên khoa ngay không, hay tôi phải gặp bác sĩ chăm sóc chính trước?",
+   "Nếu anh đi mà không có giấy giới thiệu của bác sĩ chăm sóc chính, anh sẽ phải chịu tỷ lệ cao hơn trong tổng chi phí.",
+   "Vậy là tôi sẽ phải trả phần nhiều hơn trong hoá đơn. Nhưng nếu tôi qua bác sĩ chăm sóc chính trước thì sẽ mất nhiều thời gian hơn mới gặp được bác sĩ chuyên khoa, vì sớm nhất cũng phải ba tuần nữa tôi mới hẹn được với bác sĩ chăm sóc chính.",
+   "Tôi vẫn nghĩ đó là lựa chọn tốt nhất cho anh. Nếu anh theo đúng quy trình thông thường và gặp bác sĩ chăm sóc chính trước, anh sẽ đỡ được nhiều phiền toái và cả tiền bạc nữa."
+  ],
+  "qs": {
+   "4": {
+    "question": "Điều gì sẽ xảy ra nếu người đàn ông gặp bác sĩ chuyên khoa mà không có giấy giới thiệu?",
+    "options": {
+     "A": "Anh ấy sẽ bị loại khỏi chương trình bảo hiểm.",
+     "B": "Anh ấy sẽ chỉ thấy một phần hoá đơn.",
+     "C": "Anh ấy sẽ không được chăm sóc tốt.",
+     "D": "Anh ấy sẽ trả tỷ lệ chi phí cao hơn."
+    },
+    "why": "Chọn (D) “He will pay a higher percentage of the cost”.\nDẫn chứng: “If you go without your primary provider's referral, you will incur a higher percentage of the total cost.” (Nếu anh đi mà không có giấy giới thiệu của bác sĩ chăm sóc chính, anh sẽ phải chịu tỷ lệ cao hơn trong tổng chi phí).\nParaphrase: incur a higher percentage of the total cost (chịu tỷ lệ cao hơn trong tổng chi phí) = pay a higher percentage of the cost (trả tỷ lệ chi phí cao hơn)."
+   },
+   "5": {
+    "question": "Khi nào người đàn ông có thể hẹn được với bác sĩ chăm sóc chính?",
+    "options": {
+     "A": "Ba ngày nữa.",
+     "B": "Mười ngày nữa.",
+     "C": "Hai tuần nữa.",
+     "D": "Ba tuần nữa."
+    },
+    "why": "Chọn (D) “In three weeks”.\nDẫn chứng: “the soonest I can get an appointment with the primary care provider is three weeks from now” (sớm nhất cũng phải ba tuần nữa tôi mới hẹn được với bác sĩ chăm sóc chính).\nParaphrase: three weeks from now = In three weeks (ba tuần nữa)."
+   },
+   "6": {
+    "question": "Người phụ nữ khuyên người đàn ông làm gì?",
+    "options": {
+     "A": "Sớm gặp bác sĩ chuyên khoa.",
+     "B": "Gặp bác sĩ chăm sóc chính trước.",
+     "C": "Điều trị chứng đau đầu.",
+     "D": "Làm một thủ thuật đặc biệt."
+    },
+    "why": "Chọn (B) “See his primary care provider first”.\nDẫn chứng: “If you follow the usual procedure and see your primary care provider first, you'll save yourself a lot of headaches as well as money.” (Nếu anh theo đúng quy trình thông thường và gặp bác sĩ chăm sóc chính trước, anh sẽ đỡ được nhiều phiền toái và cả tiền bạc nữa).\nParaphrase: “Headaches” ở đây nghĩa bóng là phiền toái, không phải bệnh đau đầu, nên (C) là bẫy; “procedure” là quy trình, không phải thủ thuật y khoa như (D)."
+   }
+  }
+ },
+ "T48-07-09": {
+  "turns": [
+   "Trước những băn khoăn mà nhiều nhân viên đã bày tỏ về chi phí của chương trình bảo hiểm sức khoẻ hiện tại, chúng tôi quyết định đưa ra một chương trình thay thế cho bất kỳ ai quan tâm. Chương trình này có ít quyền lợi hơn, nhưng những người chọn nó sẽ chịu ít chi phí hơn. Tôi muốn nhấn mạnh rằng tuy chúng tôi chọn phương án này để giúp mọi người tiết kiệm tiền, nó dành cho tất cả mọi người, bất kể mức lương hay thâm niên tại công ty. Chúng tôi đã mất vài tháng tìm một gói bảo hiểm sức khoẻ thay thế, và tôi vui mừng thông báo rằng cuối cùng chúng tôi đã tìm được một gói đáp ứng nhu cầu của chúng ta về mọi mặt. Nếu bạn muốn chuyển sang chương trình mới, vui lòng báo cho phòng Nhân sự trong vòng hai tuần tới. Gói bảo hiểm mới sẽ có hiệu lực từ đầu năm sau."
+  ],
+  "qs": {
+   "7": {
+    "question": "Vì sao một chương trình bảo hiểm sức khoẻ mới được chọn?",
+    "options": {
+     "A": "Để giúp mọi người tiết kiệm tiền.",
+     "B": "Vì chương trình cũ không còn nữa.",
+     "C": "Để có nhiều quyền lợi hơn.",
+     "D": "Vì mọi người quan tâm đến y học thay thế."
+    },
+    "why": "Chọn (A) “To help people save money”.\nDẫn chứng: “we have chosen this alternative to help people save money” (chúng tôi chọn phương án này để giúp mọi người tiết kiệm tiền).\nParaphrase: Chương trình mới có “fewer benefits” (ít quyền lợi hơn) nên (C) sai; “alternative” ở đây là phương án thay thế, không phải y học thay thế như (D)."
+   },
+   "8": {
+    "question": "Chương trình mới dành cho ai?",
+    "options": {
+     "A": "Chỉ những người có lương thấp.",
+     "B": "Bất kỳ ai quan tâm.",
+     "C": "Chỉ những người có vấn đề sức khoẻ đặc biệt.",
+     "D": "Chỉ những người đã làm ở công ty lâu năm."
+    },
+    "why": "Chọn (B) “Anyone who is interested”.\nDẫn chứng: “we have decided to make an alternative plan available to anyone who is interested” (chúng tôi quyết định đưa ra một chương trình thay thế cho bất kỳ ai quan tâm).\nParaphrase: anyone who is interested = Anyone who is interested (bất kỳ ai quan tâm). Chương trình áp dụng “regardless of” (bất kể) mức lương hay thâm niên nên (A) và (D) sai."
+   },
+   "9": {
+    "question": "Khi nào chương trình bảo hiểm mới có hiệu lực?",
+    "options": {
+     "A": "Hôm nay.",
+     "B": "Hai tuần nữa.",
+     "C": "Vài tháng nữa.",
+     "D": "Năm sau."
+    },
+    "why": "Chọn (D) “Next year”.\nDẫn chứng: “The new policy will go into effect at the beginning of next year.” (Gói bảo hiểm mới sẽ có hiệu lực từ đầu năm sau).\nParaphrase: at the beginning of next year (đầu năm sau) = Next year (năm sau). “Two weeks” là hạn đăng ký với phòng Nhân sự nên (B) là bẫy."
+   }
+  }
+ }
+}

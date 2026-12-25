@@ -1,0 +1,187 @@
+{
+ "p5": {
+  "1": {
+   "q": "Mặc dù việc đàm phán hợp đồng mới rất phức tạp, hai bên đã đạt được một thoả thuận làm cả hai hài lòng.",
+   "opts": [
+    "(v) đồng ý",
+    "(adj) dễ chịu; sẵn sàng đồng ý",
+    "(n) thoả thuận",
+    "(adv) một cách dễ chịu"
+   ]
+  },
+  "2": {
+   "q": "Hội nghị của hiệp hội là một cách tốt để nhân viên liên lạc với những người ở các tổ chức tương tự.",
+   "opts": [
+    "(V-ing) liên kết",
+    "(V-ed) có liên quan, được liên kết",
+    "(n, số nhiều) các hiệp hội",
+    "(n, số ít) hiệp hội"
+   ]
+  },
+  "3": {
+   "q": "Khi gia đình quyết định mở nhà hàng, họ phải tìm một địa điểm có thể thu hút khách.",
+   "opts": [
+    "(v) xác định vị trí",
+    "(n) thiết bị định vị",
+    "(V-ing) xác định vị trí",
+    "(n) địa điểm"
+   ]
+  },
+  "4": {
+   "q": "Một công ty có uy tín sẽ tôn trọng các điều khoản nêu trong giấy bảo hành của mình.",
+   "opts": [
+    "(n) danh tiếng",
+    "(adv) theo như người ta nói",
+    "(n) danh tiếng, uy tín",
+    "(adj) có uy tín"
+   ]
+  },
+  "5": {
+   "q": "Mục tiêu của tiếp thị là thu hút khách hàng, thuyết phục họ mua một sản phẩm hoặc dịch vụ.",
+   "opts": [
+    "(v) thu hút",
+    "(adj) hấp dẫn",
+    "(n) sự thu hút",
+    "(n) tính hấp dẫn"
+   ]
+  },
+  "6": {
+   "q": "Khi hai bên đã đồng ý ký hợp đồng, họ cũng đã đồng ý tuân theo từng điều khoản cụ thể.",
+   "opts": [
+    "(v) quy định cụ thể",
+    "(adj) cụ thể",
+    "(n) bản mô tả chi tiết, thông số",
+    "(n) tính cụ thể"
+   ]
+  },
+  "7": {
+   "q": "Lập kế hoạch kinh doanh tốt bao gồm việc xây dựng một chiến lược tổng thể, giải quyết những phản đối có thể gặp và chứng minh vì sao người mua tiềm năng cần sản phẩm hoặc dịch vụ đó.",
+   "opts": [
+    "(n) chiến lược",
+    "(adj) mang tính chiến lược",
+    "(adv) về mặt chiến lược",
+    "(v) lập chiến lược"
+   ]
+  },
+  "8": {
+   "q": "Khi đăng ký dự hội nghị ở thành phố khác, hãy đặt chỗ ở ngay khi bạn quyết định tham dự.",
+   "opts": [
+    "(v) cung cấp chỗ ở, đáp ứng",
+    "(n, số nhiều) chỗ ở",
+    "(V-ing / adj) đáp ứng; sẵn lòng giúp đỡ",
+    "(V-ed) được đáp ứng"
+   ]
+  },
+  "9": {
+   "q": "Người làm tiếp thị phải tránh đưa ra những lời hứa mà họ không thể giữ trong lúc chứng minh chất lượng sản phẩm hoặc dịch vụ của mình.",
+   "opts": [
+    "(v) chứng minh, trình bày",
+    "(n) sự chứng minh, buổi trình diễn",
+    "(adj) hay bộc lộ; mang tính minh hoạ",
+    "(adj) có thể chứng minh"
+   ]
+  },
+  "10": {
+   "q": "Một nhà tư vấn phải tuân thủ hợp đồng cẩn thận nếu muốn gây dựng uy tín kinh doanh tốt.",
+   "opts": [
+    "(v, nguyên mẫu) gây dựng, thiết lập",
+    "(n) sự thành lập; cơ sở",
+    "(V-ed) đã được thiết lập",
+    "(V-ing) thiết lập"
+   ]
+  }
+ },
+ "p6": {
+  "11-13": {
+   "title": "Đoạn văn",
+   "text": "Bạn đang tìm một nơi [11] để tổ chức hội nghị sắp tới? Trung tâm Hội nghị Littleton có địa điểm thuận tiện với mức giá phải chăng. Dù sự kiện của bạn lớn hay nhỏ, địa điểm của chúng tôi đều có thể đáp ứng nhu cầu của bạn. Chúng tôi có các phòng họp, nhiều khán phòng và một sảnh triển lãm lớn. Ngoài ra còn có dịch vụ ăn uống. Hãy [12] liên lạc với chúng tôi theo số 555-0964 để thu xếp cho sự kiện của bạn. Chúng tôi biết bạn sẽ [13] hài lòng với dịch vụ của chúng tôi.",
+   "qs": {
+    "11": {
+     "opts": [
+      "(v, nguyên mẫu) tổ chức",
+      "(V-ing) tổ chức",
+      "(tương lai) sẽ tổ chức",
+      "(to V) để tổ chức"
+     ]
+    },
+    "12": {
+     "opts": [
+      "trên",
+      "trong (in touch with: liên lạc với)",
+      "tại",
+      "đến"
+     ]
+    },
+    "13": {
+     "opts": [
+      "(v) làm hài lòng",
+      "(V-ed) hài lòng (thiếu “be”)",
+      "(bị động) được hài lòng",
+      "(tiếp diễn) đang làm hài lòng"
+     ]
+    }
+   }
+  },
+  "14-16": {
+   "title": "Đoạn văn",
+   "text": "[14] Người tiêu dùng thông minh so sánh giá trước khi mua. Đó là lý do cứ mười người mua sắm thì chín người chọn các sản phẩm tẩy rửa gia dụng Star Brand. Sản phẩm Star Brand là những sản phẩm tẩy rửa hiệu quả nhất hiện nay. Chúng đủ [15] mạnh để làm sạch cả những vết ố và vết bẩn cứng đầu nhất. Mỗi sản phẩm Star Brand đều đi kèm lời hứa của công ty: Nếu bạn không hài lòng 100%, bạn sẽ được hoàn tiền mà không phải trả lời câu hỏi nào. Lần tới khi mua sản phẩm tẩy rửa, [16] hãy cân nhắc Star Brand. Chúng tôi biết bạn sẽ vui vì đã làm vậy.",
+   "qs": {
+    "14": {
+     "opts": [
+      "người phỏng đoán",
+      "người tiêu dùng",
+      "người giả định",
+      "người tiếp tục lại"
+     ]
+    },
+    "15": {
+     "opts": [
+      "(adj) mạnh",
+      "(so sánh hơn) mạnh hơn",
+      "(adv) một cách mạnh mẽ",
+      "(so sánh nhất) mạnh nhất"
+     ]
+    },
+    "16": {
+     "opts": [
+      "(n) sự cân nhắc",
+      "(V-ing) cân nhắc",
+      "(v, nguyên mẫu / mệnh lệnh) cân nhắc",
+      "(v, ngôi thứ ba số ít) cân nhắc"
+     ]
+    }
+   }
+  },
+  "17-19": {
+   "title": "Đoạn văn",
+   "text": "Khi mua một thiết bị gia dụng mới, hãy kiểm tra để chắc chắn có kèm giấy bảo hành. Điều này [17] mang lại sự bảo vệ quan trọng cho bạn, người tiêu dùng. Nếu bạn quyết định trả lại một sản phẩm còn bảo hành, bạn sẽ phải [18] chứng minh rằng mọi hư hỏng không phải do sử dụng sai cách hoặc bất cẩn. Ngoài ra, hãy nhớ trả lại sản phẩm bị hỏng trước khi bảo hành [19] hết hạn. Các công ty không bắt buộc phải nhận lại những sản phẩm được trả sau ngày ghi trong giấy bảo hành.",
+   "qs": {
+    "17": {
+     "opts": [
+      "(v, số nhiều / nguyên mẫu) mang lại",
+      "(v, ngôi thứ ba số ít) mang lại",
+      "(tiếp diễn, số nhiều) đang mang lại",
+      "(hoàn thành, số nhiều) đã mang lại"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(n) sự chứng minh",
+      "(adj) mang tính minh hoạ",
+      "(n) người trình diễn, người biểu tình",
+      "(to V) chứng minh"
+     ]
+    },
+    "19": {
+     "opts": [
+      "hô hấp",
+      "truyền cảm hứng",
+      "hết hạn",
+      "đổ mồ hôi"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {}
+}

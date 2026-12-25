@@ -1,4 +1,5 @@
 import { SentenceList } from "./SentenceList.jsx";
+import { names } from "./test-label.js";
 import React, { Suspense, useState, useEffect, useRef } from "react";
 // hình động minh hoạ nghĩa trên mặt sau thẻ (Two.js nặng → tải lười)
 const WordStage = React.lazy(() => import("./WordStage.jsx"));
@@ -406,7 +407,7 @@ export function FlashcardStudio({ words, state, record, review, next }) {
                 <b>Góc ngữ cảnh TOEIC</b>
                 <p>
                   {w.context ||
-                    `Nguồn: Test ${w.tests.join(", ")} · Part ${w.parts.join(", ")}. Đọc câu ví dụ và chú ý vị trí của ${w.w} (${w.pos || "từ vựng"}) để nhận biết cách dùng.`}
+                    `Nguồn: ${names.list(w.tests)} · Part ${w.parts.join(", ")}. Đọc câu ví dụ và chú ý vị trí của ${w.w} (${w.pos || "từ vựng"}) để nhận biết cách dùng.`}
                 </p>
               </div>
             </div>

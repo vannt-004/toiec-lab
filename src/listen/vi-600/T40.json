@@ -1,0 +1,118 @@
+{
+ "T40-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Anh ấy thất vọng về bộ phim.",
+     "B": "Anh ấy đang xuất trình bằng lái xe.",
+     "C": "Anh ấy đang liên hệ với đại lý để thuê xe.",
+     "D": "Anh ấy đang muốn ăn thêm bánh."
+    },
+    "why": "Chọn (C): câu này tả một người đang liên hệ (contact) với đại lý để thuê xe (rent a car). Từ cần nhớ: disappointed = thất vọng, driver's license = bằng lái xe, be tempted to = muốn, khó cưỡng lại việc gì."
+   }
+  }
+ },
+ "T40-02": {
+  "qs": {
+   "2": {
+    "question": "Khi thuê xe thì bảo hiểm va chạm là tùy chọn phải không?",
+    "options": {
+     "A": "Không, chúng tôi vẫn chưa quyết định.",
+     "B": "Đúng vậy, nhưng chúng tôi khuyên anh/chị nên mua.",
+     "C": "Chúng tôi mong thuê được một chiếc xe hạng sang."
+    },
+    "why": "Chọn (B): xác nhận bảo hiểm là không bắt buộc (optional) và khuyên khách nên mua. (A) dùng decision gần âm với collision; (C) lặp car và dùng rent cùng gốc với rental."
+   }
+  }
+ },
+ "T40-03": {
+  "qs": {
+   "3": {
+    "question": "Anh/chị đã liên hệ bao nhiêu công ty cho thuê xe rồi?",
+    "options": {
+     "A": "Chúng tôi yêu cầu một chiếc xe nhỏ gọn.",
+     "B": "Tôi mới gọi hai, ba nơi thôi.",
+     "C": "Mỗi công ty có hợp đồng riêng."
+    },
+    "why": "Chọn (B): hỏi How many nên đáp bằng số lượng; called = contacted (đã liên hệ). (A) dùng compact, (C) dùng contract, đều gần âm với contacted."
+   }
+  }
+ },
+ "T40-04-06": {
+  "turns": [
+   "Anh có muốn mua bảo hiểm va chạm cho xe thuê không ạ? Không bắt buộc, nhưng chúng tôi khuyên anh nên mua.",
+   "Tôi không nghĩ là chúng tôi sẽ gặp tai nạn, nhưng có bảo hiểm thì tôi đỡ lo hơn.",
+   "Dĩ nhiên chẳng ai muốn gặp tai nạn cả, nhưng hầu hết khách thuê xe ở đây đều chọn mua bảo hiểm. Để tôi xem giá đã. Vâng, bảo hiểm cho xe này chỉ ba mươi đô la thôi ạ.",
+   "Được. Thẻ tín dụng của tôi đây. Cô cứ tính hết vào thẻ nhé."
+  ],
+  "qs": {
+   "4": {
+    "question": "Người đàn ông đang nói chuyện với ai?",
+    "options": {
+     "A": "Nhân viên bảo hiểm.",
+     "B": "Cảnh sát.",
+     "C": "Một khách hàng khác.",
+     "D": "Nhân viên cho thuê xe."
+    },
+    "why": "Chọn (D) “A car rental agent”.\nDẫn chứng: “most customers opt for the insurance when they rent from us” (hầu hết khách thuê xe ở đây đều chọn mua bảo hiểm)\nParaphrase: rent from us (thuê xe của chúng tôi) cho thấy người phụ nữ là a car rental agent (nhân viên cho thuê xe). Bẫy (A): bảo hiểm chỉ là phần mua kèm khi thuê xe."
+   },
+   "5": {
+    "question": "Bảo hiểm giá bao nhiêu?",
+    "options": {
+     "A": "4 đô la.",
+     "B": "9 đô la.",
+     "C": "13 đô la.",
+     "D": "30 đô la."
+    },
+    "why": "Chọn (D) “$30”.\nDẫn chứng: “the cost of insurance for this car is just thirty dollars” (bảo hiểm cho xe này chỉ ba mươi đô la thôi)\nParaphrase: Chú ý phân biệt thirty (30) với thirteen (13)."
+   },
+   "6": {
+    "question": "Người đàn ông sẽ trả tiền bằng gì?",
+    "options": {
+     "A": "Tiền mặt.",
+     "B": "Séc.",
+     "C": "Thẻ tín dụng.",
+     "D": "Phiếu chuyển tiền."
+    },
+    "why": "Chọn (C) “Credit card”.\nDẫn chứng: “Here's my credit card. You can charge everything on that.” (Thẻ tín dụng của tôi đây. Cô cứ tính hết vào thẻ nhé.)\nParaphrase: Bẫy (B): check the price là “xem giá”, không phải tờ séc."
+   }
+  }
+ },
+ "T40-07-09": {
+  "turns": [
+   "Nếu bạn sắp đi nước ngoài và định thuê xe ở đó thì có vài việc cần làm trước khi lên đường. Trước hết, hãy làm bằng lái xe quốc tế. Sau đó, liên hệ với công ty cho thuê xe ở địa phương bạn để hỏi xem họ có văn phòng ở nước ngoài không. Nếu có, bạn có thể đặt thuê xe qua họ và tránh được sự rắc rối khi ký hợp đồng bằng tiếng nước ngoài. Nhờ vậy, khi đến nơi và nhận xe, bạn sẽ không phải thất vọng. Lúc nhận xe thuê, ai cũng dễ muốn nhảy ngay vào xe và lái đi. Đừng làm vậy. Trước tiên, hãy kiểm tra kỹ xem xe có dấu hiệu hư hỏng nào không. Nếu thấy, hãy chỉ cho nhân viên cho thuê xe biết. Bạn đâu muốn phải trả tiền cho hư hỏng không do mình gây ra."
+  ],
+  "qs": {
+   "7": {
+    "question": "Bài nói này dành cho ai?",
+    "options": {
+     "A": "Những người làm ở đại lý du lịch.",
+     "B": "Những người thuê xe trong vùng.",
+     "C": "Những người làm ở công ty cho thuê xe.",
+     "D": "Những người đi du lịch nước ngoài."
+    },
+    "why": "Chọn (D) “People who travel to other countries”.\nDẫn chứng: “If you are traveling to another country and intend to rent a car while there, there are several things to do before you leave.” (Nếu bạn sắp đi nước ngoài và định thuê xe ở đó thì có vài việc cần làm trước khi lên đường.)\nParaphrase: traveling to another country (đi sang nước khác) = travel to other countries (đi đến các nước khác)."
+   },
+   "8": {
+    "question": "Khi nào người đi du lịch nên làm bằng lái xe quốc tế?",
+    "options": {
+     "A": "Sau khi đến nước khác.",
+     "B": "Sau khi liên hệ công ty cho thuê xe ở địa phương.",
+     "C": "Trước khi lên đường.",
+     "D": "Khi ký hợp đồng thuê xe."
+    },
+    "why": "Chọn (C) “Before leaving on a trip”.\nDẫn chứng: “there are several things to do before you leave. First, get an international driver's license.” (có vài việc cần làm trước khi lên đường. Trước hết, hãy làm bằng lái xe quốc tế.)\nParaphrase: before you leave (trước khi đi) = before leaving on a trip (trước khi lên đường). Bẫy (B): liên hệ công ty cho thuê xe là bước sau (Then)."
+   },
+   "9": {
+    "question": "Khi nhận xe thuê, người đi du lịch nên làm gì?",
+    "options": {
+     "A": "Tìm xem có hư hỏng không.",
+     "B": "Ký séc.",
+     "C": "Lái xe đi ngay.",
+     "D": "Đặt lịch hẹn."
+    },
+    "why": "Chọn (A) “Look for damage”.\nDẫn chứng: “First, check the car carefully for signs of damage.” (Trước tiên, hãy kiểm tra kỹ xem xe có dấu hiệu hư hỏng nào không.)\nParaphrase: check … for signs of damage (kiểm tra dấu hiệu hư hỏng) = look for damage (tìm chỗ hư hỏng). Bẫy (B): check và sign trong bài không nói về việc ký séc."
+   }
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Sau khi đã tập hợp tất cả các tài liệu cần thiết, chúng tôi sẽ bắt đầu phân tích dữ liệu.",
+   "opts": [
+    "(v) tập hợp, biên soạn",
+    "(V-ed) đã tập hợp",
+    "(V-ing) đang tập hợp",
+    "(n) sự tập hợp, bản tổng hợp"
+   ]
+  },
+  "11": {
+   "q": "Tuy làm việc rất hiệu quả với máy móc và số liệu, anh ấy lại chậm chạp và lúng túng với khách hàng và đồng nghiệp.",
+   "opts": [
+    "(adj) hiệu quả",
+    "(adv) một cách hiệu quả",
+    "(n) tính hiệu quả, hiệu suất",
+    "(n) hiệu lực, công hiệu"
+   ]
+  },
+  "12": {
+   "q": "Mặc dù chi phí ước tính là đủ dùng khi xin ký hợp đồng, khách hàng vẫn thích hoá đơn được liệt kê chi tiết từng khoản.",
+   "opts": [
+    "(n, v) bản ước tính; ước tính",
+    "(n) người lập dự toán",
+    "(adj) được ước tính",
+    "(n) sự ước lượng"
+   ]
+  },
+  "13": {
+   "q": "Khách hàng thường thanh toán hoá đơn nhanh chóng để tránh bị áp phí trả chậm.",
+   "opts": [
+    "(V-ed) đã áp đặt",
+    "(adv) một cách bề thế",
+    "(v) áp đặt",
+    "(n) sự áp đặt, việc áp phí"
+   ]
+  },
+  "14": {
+   "q": "Khách hàng tức giận vì những lỗi sai trên hoá đơn của mình.",
+   "opts": [
+    "(n, số nhiều) các lỗi sai",
+    "(adj) nhầm lẫn",
+    "(adj) dễ nhầm lẫn",
+    "(V-ing) việc nhầm lẫn"
+   ]
+  },
+  "15": {
+   "q": "Khách hàng sẽ rất cảm kích nếu hoá đơn được gửi nhanh chóng để ông ấy có thể thanh toán trước khi hết năm tài chính.",
+   "opts": [
+    "(adv) một cách nhanh chóng",
+    "(n) sự nhanh chóng",
+    "(V-ed) đã thúc đẩy",
+    "(adj, v) nhanh chóng; thúc đẩy"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Hoá đơn là phần thiết yếu của mọi doanh nghiệp và cần được quan tâm đúng mức. Suy cho cùng, nếu không có hoá đơn thì doanh nghiệp sẽ không nhận được tiền cho các dịch vụ đã cung cấp. Các [16] điều khoản của hoá đơn phải được nêu rõ ràng, nghĩa là khách hàng cần biết chính xác mình bị tính tiền cho khoản gì và khi nào đến hạn thanh toán. Nếu khách hàng phát hiện lỗi trên hoá đơn, lỗi đó cần được sửa càng sớm càng tốt. Nếu khoản phí cuối cùng cao hơn nhiều so với ước tính ban đầu, lý do cần được giải thích thật rõ ràng và đơn giản trên hoá đơn. Một số doanh nghiệp [17] áp phí trả chậm đối với các khoản thanh toán trễ hạn. Trong những trường hợp như vậy, điều này cũng phải được ghi rõ trên hoá đơn. Cuối cùng, hoá đơn phải được gửi cho khách hàng [18] nhanh chóng để khuyến khích họ thanh toán đúng hạn.",
+   "qs": {
+    "16": {
+     "opts": [
+      "các điều khoản",
+      "các đơn đặt hàng",
+      "các khoản giảm giá",
+      "các bản tổng hợp"
+     ]
+    },
+    "17": {
+     "opts": [
+      "sự áp đặt (n)",
+      "áp đặt (V-ing)",
+      "kẻ mạo danh (n)",
+      "áp đặt (v)"
+     ]
+    },
+    "18": {
+     "opts": [
+      "nhanh chóng (adj)",
+      "nhanh chóng hơn (adj, so sánh hơn)",
+      "một cách nhanh chóng (adv)",
+      "sự nhanh chóng (n)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Hoá đơn",
+     "text": "Clary Closets\n\"Giúp thế giới của bạn ngăn nắp hơn.\"\n\nHoá đơn\n\nGửi: Millicent Pensky\n752 Montrose Avenue\nProctorville, VT\n\nNgày: 10 tháng 11, 20—\n\nPhí tư vấn ban đầu: $75\nSắp xếp bốn tủ quần áo: $800\nVật dụng: $225\n\nTổng cộng phải trả: $1,100\n\nCảm ơn quý khách đã sử dụng dịch vụ của chúng tôi.\n\nVui lòng thanh toán trước hoặc trong ngày 30 tháng 11. Các khoản thanh toán trễ sẽ bị tính phí trả chậm 10 phần trăm."
+    },
+    {
+     "title": "Thư",
+     "text": "Ngày 15 tháng 11, 20—\n\nClary Closets\n18 North Main Street\nChester, VT\n\nKính gửi bà Clary,\n\nTôi viết thư này để khiếu nại các khoản phí trên hoá đơn mà tôi vừa nhận được từ công ty của bà. Hoá đơn có một số lỗi. Thứ nhất, tôi được cho biết sẽ không bị tính phí tư vấn ban đầu nếu quyết định sử dụng dịch vụ của bà. Vì tôi quả thực đã thuê bà sắp xếp các tủ quần áo, tôi không phải trả khoản phí này. Thứ hai, khoản phí cuối cùng cho việc sắp xếp bốn tủ quần áo cao hơn $250 so với ước tính ban đầu. Tôi cho rằng như vậy là quá nhiều và tôi chỉ nên bị tính phí không quá mức ước tính ban đầu. Cuối cùng, tôi bị tính tiền cho những vật dụng mà bà đã đặt mua khi chưa được tôi cho phép. Tôi có thể tự mua đúng những vật dụng đó với giá thấp hơn. Vì tôi không cho phép khoản phí này, tôi nghĩ mình nên được trả mức giá thấp hơn cho các vật dụng.\n\nTôi chọn Clary Closets để sắp xếp tủ quần áo vì một số bạn bè và đối tác làm ăn của tôi là khách hàng hài lòng của bà. Tuy nhiên, tôi thấy khó tin là một công ty chuyên về sắp xếp lại có thể kém hiệu quả đến vậy trong chuyện hoá đơn. Vui lòng sửa những lỗi này và nhanh chóng gửi cho tôi hoá đơn đã chỉnh sửa.\n\nTrân trọng,\n\nMillicent Pensky"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Bà Pensky đã thuê bà Clary làm gì?",
+     "opts": [
+      "Viết hoá đơn.",
+      "Thu phí.",
+      "Sắp xếp tủ quần áo.",
+      "Mua vật dụng."
+     ]
+    },
+    "20": {
+     "q": "Theo điều khoản của hoá đơn, bà Pensky sẽ nợ bao nhiêu nếu thanh toán vào ngày 1 tháng 12?",
+     "opts": [
+      "$110.",
+      "$1,100.",
+      "$1,110.",
+      "$1,210."
+     ]
+    },
+    "21": {
+     "q": "Mức ước tính ban đầu là bao nhiêu?",
+     "opts": [
+      "$250.",
+      "$550.",
+      "$800.",
+      "$850."
+     ]
+    },
+    "22": {
+     "q": "Từ “ordered” trong lá thư gần nghĩa nhất với",
+     "opts": [
+      "đã mua",
+      "đã sử dụng",
+      "đã mượn",
+      "đã tận hưởng"
+     ]
+    },
+    "23": {
+     "q": "Từ “rectify” trong lá thư gần nghĩa nhất với",
+     "opts": [
+      "giải thích",
+      "tính toán",
+      "sửa",
+      "nhìn thấy"
+     ]
+    }
+   }
+  }
+ }
+}

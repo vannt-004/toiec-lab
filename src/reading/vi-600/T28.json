@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Thiết bị bị lỗi trên xe mới không chỉ gây tốn kém mà còn nguy hiểm.",
+   "opts": [
+    "(n) lỗi, khiếm khuyết",
+    "(n) kẻ đào ngũ",
+    "(adj) bị lỗi",
+    "(n) sự đào ngũ"
+   ]
+  },
+  "11": {
+   "q": "Trong số các đồng nghiệp ở bộ phận kiểm soát chất lượng, Rebecca được biết đến là kiểm tra viên #321.",
+   "opts": [
+    "(v) kiểm tra",
+    "(n) sự kiểm tra",
+    "(n) kiểm tra viên",
+    "(V-ing) việc kiểm tra"
+   ]
+  },
+  "12": {
+   "q": "Một nhân viên coi công việc của mình là quan trọng sẽ làm việc tốt hơn người chỉ muốn lĩnh lương.",
+   "opts": [
+    "(v, ngôi thứ ba số ít) nhận thấy, coi là",
+    "(V-ed) đã nhận thấy",
+    "(adj) sâu sắc, tinh ý",
+    "(n) sự nhận thức"
+   ]
+  },
+  "13": {
+   "q": "Agnes thấy khó chịu vì mùi của lớp chống thấm.",
+   "opts": [
+    "(v) đẩy lùi, làm khó chịu",
+    "(adj, n) chống lại; chất xua đuổi",
+    "(V-ed) bị làm cho khó chịu",
+    "(V-ing) đang đẩy lùi"
+   ]
+  },
+  "14": {
+   "q": "Các sản phẩm được tiêu chuẩn hoá có hình thức đồng nhất.",
+   "opts": [
+    "(n, số nhiều) đồng phục",
+    "(adv) một cách đồng đều",
+    "(adj, n) đồng nhất; đồng phục",
+    "(adj) chưa định hình"
+   ]
+  },
+  "15": {
+   "q": "Sarah muốn trả lại chiếc váy cho cửa hàng vì nó quá dễ nhăn.",
+   "opts": [
+    "(v, ngôi thứ ba số ít) bị nhăn",
+    "(adj) nhăn nheo",
+    "(n, v) nếp nhăn; làm nhăn",
+    "(V-ing) đang bị nhăn"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Cảm ơn quý khách đã mua sản phẩm của Flexco. Flexco là tên tuổi hàng đầu trong ngành thời trang nữ, và nhãn hiệu Flexco nổi tiếng về chất lượng xuất sắc. Sự hài lòng của khách hàng là ưu tiên hàng đầu của chúng tôi, và mọi trang phục Flexco đều đi kèm bảo đảm của Flexco. Tất cả sản phẩm của chúng tôi phải [16] đạt các tiêu chuẩn cao. Chúng [17] được các chuyên viên đã qua đào tạo kiểm tra trước khi rời nhà máy. Nếu món hàng quý khách mua bị lỗi dưới bất kỳ hình thức nào, quý khách có thể mang [18] trả lại cửa hàng để được hoàn tiền toàn bộ.",
+   "qs": {
+    "16": {
+     "opts": [
+      "tuân theo (nguyên mẫu)",
+      "tuân theo (ngôi thứ ba số ít)",
+      "tuân theo (V-ing)",
+      "tuân theo (to V)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "kiểm tra",
+      "đã kiểm tra",
+      "được kiểm tra (bị động)",
+      "đã kiểm tra (hiện tại hoàn thành)"
+     ]
+    },
+    "18": {
+     "opts": [
+      "lên (take up: bắt đầu làm)",
+      "ra ngoài (take out: lấy ra)",
+      "rời đi (take off: cởi ra)",
+      "trở lại (take back: trả lại)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Ngày 10 tháng 10, 20—\n\nPhòng Dịch vụ khách hàng\nFlexco Women's Clothing\n234502 Anthony Place\nWoodston, NY 12229\n\nKính gửi Phòng Dịch vụ khách hàng,\n\nTôi viết thư này để bày tỏ sự vô cùng không hài lòng về một trang phục Flexco tôi mua gần đây. Tuần trước tôi đến cửa hàng bách hoá ở địa phương để mua quà cho vợ. Tôi đã chọn một chiếc áo mưa Flexco rất đẹp và tặng cho vợ vào ngày sinh nhật cô ấy hôm thứ Bảy vừa rồi. Cô ấy rất thích món quà và đã mặc nó hôm qua vì trời có mưa bão lớn. Cả hai chúng tôi đều ngạc nhiên khi phát hiện chiếc áo mưa hoàn toàn không chống thấm nước. Vợ tôi đi dạo về mà ướt sũng. Ngoài ra, vải áo bị nhăn khi gặp mưa. Tôi mua áo mưa Flexco cho vợ vì Flexco là một trong những nhãn hiệu cô ấy yêu thích. Cô ấy đã có vài chiếc váy liền, chân váy và áo kiểu của Flexco. Chúng tôi chưa bao giờ nghĩ sẽ phải thất vọng vì một sản phẩm của Flexco.\n\nSáng nay tôi đã mang chiếc áo mưa trả lại cửa hàng. Người quản lý ở đó nói rằng ông không thấy áo có lỗi gì, nhưng ông đề nghị đổi cho tôi một chiếc áo khác. Vì tôi hiểu rằng Flexco bảo đảm hoàn tiền toàn bộ cho tất cả sản phẩm, tôi đã không nhận lời đề nghị của người quản lý. Tôi hy vọng Flexco sẽ giữ đúng cam kết bảo đảm của mình. Tôi gửi trả chiếc áo mưa kèm theo thư này, cùng với hoá đơn của cửa hàng bách hoá, và mong được hoàn tiền toàn bộ trước cuối tháng. Cảm ơn quý công ty đã quan tâm đến vấn đề này.\n\nTrân trọng,\n\nThomas Jamison"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Vì sao ông Jamison viết lá thư này?",
+     "opts": [
+      "Ông ấy muốn đặt thêm quần áo của Flexco.",
+      "Ông ấy không hài lòng với món hàng đã mua.",
+      "Ông ấy đang tìm quà cho vợ.",
+      "Ông ấy muốn bày tỏ sự yêu thích đối với sản phẩm Flexco."
+     ]
+    },
+    "20": {
+     "q": "Ông Jamison đã mua sản phẩm nào của Flexco?",
+     "opts": [
+      "Một chiếc váy liền.",
+      "Một chiếc chân váy.",
+      "Một chiếc áo kiểu.",
+      "Một chiếc áo mưa."
+     ]
+    },
+    "21": {
+     "q": "Chuyện gì xảy ra khi ông Jamison quay lại cửa hàng?",
+     "opts": [
+      "Ông ấy mua thêm quần áo.",
+      "Ông ấy được đề nghị hoàn tiền.",
+      "Ông ấy được đề nghị đổi áo mới.",
+      "Ông ấy nhận thấy một số quần áo bị lỗi."
+     ]
+    },
+    "22": {
+     "q": "Từ “wrinkled” gần nghĩa nhất với",
+     "opts": [
+      "bị nhàu",
+      "ướt",
+      "bị phá huỷ",
+      "bẩn"
+     ]
+    },
+    "23": {
+     "q": "Từ “brands” gần nghĩa nhất với",
+     "opts": [
+      "quà tặng",
+      "tên hiệu",
+      "cửa hàng",
+      "kiểu dáng"
+     ]
+    }
+   }
+  }
+ }
+}

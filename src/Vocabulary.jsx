@@ -33,7 +33,8 @@ import { LEVELS } from "./exposure.js";
 // hình động minh hoạ nghĩa (Two.js nặng → tải lười, dùng chung với thẻ ghi nhớ)
 const WordStage = React.lazy(() => import("./WordStage.jsx"));
 import { TOPICS, OTHER, groupByTopic, topicMeta } from "./topics.js";
-import { availableTests } from "./SourceSwitcher.jsx";
+import { vocabTests } from "./SourceSwitcher.jsx";
+import { names } from "./test-label.js";
 import { shortName, RarityStrip, SelectBar, ViewToggle, Pager, Roster, SelectToggle, SelectionBar } from "./WordSelect.jsx";
 import { trashedWords, trashWords, restoreWords } from "./trash.js";
 import { parseItemId } from "./listen/vocab-merge.js";
@@ -350,7 +351,7 @@ export function VocabListView({ words, allWords = words, state, update, start })
         ) : (
 null
         )}
-        <SelectBar filter={filter} setFilter={F} poses={poses} tests={availableTests} />
+        <SelectBar filter={filter} setFilter={F} poses={poses} tests={vocabTests} />
         <div className="wl-filters">
           <RarityStrip counts={rankCounts} ready={meta.ready} value={rank} onChange={R} />
           <div className="wl-right">
@@ -451,7 +452,7 @@ null
                       </div>
                       <span className="ipa">{w.ipa || ""}</span>
                       <small>
-                        Test {w.tests.join(", ")} · Part {w.parts.join(", ")}
+                        {names.list(w.tests)} · Part {w.parts.join(", ")}
                       </small>
                     </div>
                   </div>
@@ -651,7 +652,7 @@ export function WordDetail({ word: w, state, update, close }) {
               const info = parseItemId(id);
               return (
                 <a key={id} href={`#/listening?id=${id}&tab=vocab`} title="Mở bài nghe">
-                  <Headphones size={13} /> Test {info.test} · Câu {info.label}
+                  <Headphones size={13} /> {names.label(info.test)} · Câu {info.label}
                 </a>
               );
             })}

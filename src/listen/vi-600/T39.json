@@ -1,0 +1,118 @@
+{
+ "T39-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Các vị khách đang làm thủ tục nhận phòng khách sạn.",
+     "B": "Nhân viên dọn phòng đang lau dọn căn phòng.",
+     "C": "Căn phòng này đã được dọn xong và sẵn sàng đón khách.",
+     "D": "Nhân viên đặt phòng đang báo một mức giá cao."
+    },
+    "why": "Chọn (C): câu này tả căn phòng đã được dọn dẹp (has been serviced) và sẵn sàng cho khách vào ở (ready for occupancy). Các câu còn lại đều cần có người đang hành động: check in = nhận phòng, housekeeper = nhân viên dọn phòng, quote a rate = báo giá."
+   }
+  }
+ },
+ "T39-02": {
+  "qs": {
+   "2": {
+    "question": "Phòng đôi bên anh/chị giá bao nhiêu?",
+    "options": {
+     "A": "Vâng, anh/chị có thể đổi sang phòng đôi.",
+     "B": "Tám mươi lăm đô la một đêm.",
+     "C": "Khách sạn này có phòng rất tuyệt."
+    },
+    "why": "Chọn (B): câu hỏi về giá (rate) nên đáp bằng số tiền mỗi đêm. (A) dùng change gần âm với charge và lặp double room; (C) dùng great gần âm với rate."
+   }
+  }
+ },
+ "T39-03": {
+  "qs": {
+   "3": {
+    "question": "Chúng tôi nên nhận phòng lúc mấy giờ?",
+    "options": {
+     "A": "Trước chín giờ.",
+     "B": "Chúng tôi chỉ nhận thẻ tín dụng.",
+     "C": "Tại quầy đăng ký."
+    },
+    "why": "Chọn (A): hỏi What time nên đáp bằng mốc giờ. (B) gợi liên tưởng từ check (séc) sang thẻ tín dụng; (C) trả lời cho câu hỏi Where."
+   }
+  }
+ },
+ "T39-04-06": {
+  "turns": [
+   "Chính sách hủy đặt phòng của chuỗi khách sạn mình thế nào vậy anh?",
+   "Nếu được báo hủy ít nhất hai mươi bốn tiếng trước giờ nhận phòng thì mình hoàn lại tiền đặt cọc.",
+   "Vậy thì tốt quá, vì tôi vừa nói chuyện với một khách muốn hủy phòng và mong được trả lại tiền cọc.",
+   "Chắc không có vấn đề gì đâu. Cô cứ gọi lại cho khách và nói rằng mình sẽ hủy khoản đã tính trên thẻ tín dụng của ông ấy."
+  ],
+  "qs": {
+   "4": {
+    "question": "Khi nào khách hàng phải báo cho khách sạn?",
+    "options": {
+     "A": "Khi muốn đặt cọc.",
+     "B": "Khi sẽ nhận phòng sớm.",
+     "C": "Khi dự định quay lại khách sạn.",
+     "D": "Khi muốn hủy đặt phòng."
+    },
+    "why": "Chọn (D) “When he wants to cancel a reservation”.\nDẫn chứng: “If we are notified of a cancellation at least twenty-four hours in advance of check-in time, we refund the deposit.” (Nếu được báo hủy ít nhất hai mươi bốn tiếng trước giờ nhận phòng thì mình hoàn lại tiền đặt cọc.)\nParaphrase: a cancellation (việc hủy) = cancel a reservation (hủy đặt phòng). Bẫy: deposit, check-in, returned có trong bài nhưng (A), (B), (C) dùng với ý khác."
+   },
+   "5": {
+    "question": "Khách hàng nên báo cho khách sạn trước bao lâu?",
+    "options": {
+     "A": "Hai đến bốn tiếng.",
+     "B": "Bốn tiếng.",
+     "C": "Hai mươi bốn tiếng.",
+     "D": "Bốn mươi bốn tiếng."
+    },
+    "why": "Chọn (C) “Twenty-four hours”.\nDẫn chứng: “at least twenty-four hours in advance of check-in time” (ít nhất hai mươi bốn tiếng trước giờ nhận phòng)\nParaphrase: Bẫy (A): two to four nghe gần giống twenty-four."
+   },
+   "6": {
+    "question": "Người đàn ông bảo người phụ nữ làm gì?",
+    "options": {
+     "A": "Gọi điện cho khách hàng.",
+     "B": "Gửi hóa đơn cho khách hàng.",
+     "C": "Tính thêm tiền của khách hàng.",
+     "D": "Lấy số thẻ tín dụng của khách hàng."
+    },
+    "why": "Chọn (A) “Telephone the customer”.\nDẫn chứng: “Just call the customer back and tell him we will remove the charge from his credit card.” (Cô cứ gọi lại cho khách và nói rằng mình sẽ hủy khoản đã tính trên thẻ tín dụng của ông ấy.)\nParaphrase: call the customer back (gọi lại cho khách) = telephone the customer (gọi điện cho khách hàng)."
+   }
+  }
+ },
+ "T39-07-09": {
+  "turns": [
+   "Chào mừng các bạn đến với chuỗi khách sạn Palm Garden. Là nhân viên khách sạn, các bạn có rất nhiều cơ hội đang chờ phía trước. Có thể các bạn bắt đầu từ vị trí nhân viên dọn phòng, nhưng ai trong số các bạn cũng có thể thăng tiến lên quản lý khi đã tích lũy kinh nghiệm. Mục tiêu của khách sạn Palm Garden là mang đến chất lượng dịch vụ cao nhất có thể. Khách hàng trả giá cao để ở khách sạn của chúng ta, và đổi lại họ mong được phục vụ ở mức cao cấp. Với mục tiêu đó, đương nhiên nhân viên của chúng ta không được có thái độ nào khác ngoài thái độ chuyên nghiệp. Chúng tôi mong tất cả các bạn phục vụ ở mức tốt nhất. Giờ chúng ta bắt đầu tham quan khách sạn. Chúng ta sẽ bắt đầu ngay bên cạnh, ở phòng ăn, rồi đi tiếp đến nhà bếp. Mời các bạn đi lối này."
+  ],
+  "qs": {
+   "7": {
+    "question": "Người nói đang nói với ai?",
+    "options": {
+     "A": "Nhân viên khách sạn mới.",
+     "B": "Khách quen của khách sạn.",
+     "C": "Các quản lý khách sạn giàu kinh nghiệm.",
+     "D": "Các chủ chuỗi khách sạn."
+    },
+    "why": "Chọn (A) “New hotel employees”.\nDẫn chứng: “You may be starting out as housekeepers” (Có thể các bạn bắt đầu từ vị trí nhân viên dọn phòng)\nParaphrase: starting out (mới bắt đầu làm) = new hotel employees (nhân viên khách sạn mới)."
+   },
+   "8": {
+    "question": "Mục tiêu của chuỗi khách sạn là gì?",
+    "options": {
+     "A": "Có thêm khách hàng.",
+     "B": "Mang đến dịch vụ tốt nhất.",
+     "C": "Thu giá cao hơn.",
+     "D": "Tuyển thêm nhân viên."
+    },
+    "why": "Chọn (B) “To provide the best service”.\nDẫn chứng: “Our goal at the Palm Garden Hotels is to provide the highest level of service possible.” (Mục tiêu của khách sạn Palm Garden là mang đến chất lượng dịch vụ cao nhất có thể.)\nParaphrase: the highest level of service (mức dịch vụ cao nhất) = the best service (dịch vụ tốt nhất)."
+   },
+   "9": {
+    "question": "Người nói sẽ đưa người nghe đến đâu?",
+    "options": {
+     "A": "Đến cửa trước.",
+     "B": "Đến lối vào dành cho nhân viên phục vụ.",
+     "C": "Đến văn phòng tour.",
+     "D": "Đến phòng ăn."
+    },
+    "why": "Chọn (D) “To the dining room”.\nDẫn chứng: “We'll begin right next door in the dining room” (Chúng ta sẽ bắt đầu ngay bên cạnh, ở phòng ăn)\nParaphrase: Bẫy: door, service, tour đều có trong bài nhưng không phải nơi sắp đến."
+   }
+  }
+ }
+}

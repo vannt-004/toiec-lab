@@ -1,0 +1,118 @@
+{
+ "T29-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Cô ấy đang xác minh giờ bay.",
+     "B": "Cô ấy đang quan sát kỹ thứ bên trong ống nghiệm.",
+     "C": "Cô ấy đang thử một đường về nhà mới.",
+     "D": "Cô ấy đang giải ô chữ."
+    },
+    "why": "(B) mô tả đúng hành động: “examine” = xem xét kỹ, “contents” = thứ chứa bên trong, “test tube” = ống nghiệm. (A) “ascertain” (xác minh), (C) “experiment” (thử nghiệm) và (D) “solve” (giải) là từ cùng chủ đề nghiên cứu nhưng sai nội dung."
+   }
+  }
+ },
+ "T29-02": {
+  "qs": {
+   "2": {
+    "question": "Bạn làm giám sát viên được bao lâu rồi?",
+    "options": {
+     "A": "Tôi rất thích công việc đó.",
+     "B": "Anh ấy không có người cố vấn.",
+     "C": "Gần một thập kỷ rồi."
+    },
+    "why": "“How long” hỏi khoảng thời gian, nên (C) “For almost a decade” (gần mười năm) là đúng. (B) gài từ gần âm “advisor” – “supervisor”; (A) trả lời cho câu hỏi về cảm nhận."
+   }
+  }
+ },
+ "T29-03": {
+  "qs": {
+   "3": {
+    "question": "Jim có những trách nhiệm gì ở công việc mới?",
+    "options": {
+     "A": "Anh ấy giám sát toàn bộ phòng ban.",
+     "B": "Anh ấy là người khá nhanh nhạy trong việc hồi đáp.",
+     "C": "Anh ấy đang phản hồi rất tốt."
+    },
+    "why": "(A) nêu đúng một nhiệm vụ: “supervises the entire department”. (B) “responsive” và (C) “responding” chỉ gần âm với “responsibilities” (trách nhiệm)."
+   }
+  }
+ },
+ "T29-04-06": {
+  "turns": [
+   "Chúng ta cần xem xét dữ liệu bán hàng của búp bê Binky trước khi quyết định cải tiến nó thế nào.",
+   "Có mấy công ty đã thử nghiệm thành công những thay đổi như dùng màu sắc tươi sáng và gắn bộ phận phát ra tiếng.",
+   "Người tiêu dùng bây giờ đang lo về lạm phát, nên thay đổi tiếp theo của chúng ta nên là làm cho búp bê rẻ hơn. Tôi nghĩ nếu giảm giá mười lăm phần trăm, chúng ta có thể tăng doanh số thêm ba mươi phần trăm hoặc hơn.",
+   "Có thể vậy, nhưng cô không thể cứ thế mà giả định những con số đó. Trước hết cô cần nghiên cứu giá cả và doanh số một cách có hệ thống."
+  ],
+  "qs": {
+   "4": {
+    "question": "Người phụ nữ muốn làm gì với con búp bê?",
+    "options": {
+     "A": "Làm cho nó rẻ hơn.",
+     "B": "Kiểm tra nó.",
+     "C": "Đổi màu của nó.",
+     "D": "Gắn thêm bộ phận phát ra tiếng."
+    },
+    "why": "Chọn (A) “Make it less expensive”.\nDẫn chứng: “our next modification should be to make the doll cheaper” (thay đổi tiếp theo của chúng ta nên là làm cho búp bê rẻ hơn)\nParaphrase: cheaper = less expensive (rẻ hơn). Màu sắc (C) và bộ phận phát tiếng (D) là điều người đàn ông kể về các công ty khác; thứ cô ấy muốn “examine” là dữ liệu, không phải búp bê."
+   },
+   "5": {
+    "question": "Người phụ nữ nghĩ doanh số sẽ tăng bao nhiêu?",
+    "options": {
+     "A": "13 phần trăm.",
+     "B": "15 phần trăm.",
+     "C": "30 phần trăm.",
+     "D": "40 phần trăm."
+    },
+    "why": "Chọn (C) “30 percent”.\nDẫn chứng: “we can increase sales by thirty percent or more” (chúng ta có thể tăng doanh số thêm ba mươi phần trăm hoặc hơn)\n“Fifteen percent” là mức giảm giá, không phải mức tăng doanh số."
+   },
+   "6": {
+    "question": "Người đàn ông đề nghị người phụ nữ làm gì?",
+    "options": {
+     "A": "Tìm một con búp bê to hơn.",
+     "B": "Nghiên cứu giá cả và doanh số.",
+     "C": "Tạo cho búp bê một dáng hình mới.",
+     "D": "Thuê thêm nhân viên bán hàng."
+    },
+    "why": "Chọn (B) “Research prices and sales”.\nDẫn chứng: “You need to do some systematic price and sales research first.” (Trước hết cô cần nghiên cứu giá cả và doanh số một cách có hệ thống.)\nParaphrase: do some … price and sales research = Research prices and sales (nghiên cứu giá cả và doanh số). (C) gài từ “figure” (con số / dáng hình)."
+   }
+  }
+ },
+ "T29-07-09": {
+  "turns": [
+   "Sản phẩm này đã có mặt trên thị trường hơn hai thập kỷ và vẫn tiếp tục bán chạy. Các nhà nghiên cứu không chắc vì sao lại như vậy. Họ đã xem xét hàng trăm trang dữ liệu thị trường nhưng vẫn chưa xác định được lý do chính xác khiến sản phẩm được ưa chuộng. Là do giá thấp hay do mua ở đâu cũng có? Có lẽ là vì người tiêu dùng đã quen thuộc với nó. Các nhà nghiên cứu không biết yếu tố nào tạo nên điều đó, nhưng người tiêu dùng vẫn tiếp tục mua khi sản phẩm bước sang năm thứ hai mươi hai trên thị trường. Thực tế, đây là sản phẩm cùng loại được thanh thiếu niên ưa chuộng nhất, và bán chạy hơn hẳn những sản phẩm tương tự dành cho nam giới, phụ nữ và trẻ em."
+  ],
+  "qs": {
+   "7": {
+    "question": "Vì sao sản phẩm được ưa chuộng?",
+    "options": {
+     "A": "Nó có giá thấp.",
+     "B": "Mọi người quen thuộc với nó.",
+     "C": "Nó có bán ở khắp nơi.",
+     "D": "Không ai chắc chắn về lý do."
+    },
+    "why": "Chọn (D) “Nobody is sure of the reason”.\nDẫn chứng: “Researchers aren't sure of the reason for this.” (Các nhà nghiên cứu không chắc vì sao lại như vậy.)\n(A), (B) và (C) chỉ là những giả thuyết được nêu ra, chưa có điều nào được xác nhận."
+   },
+   "8": {
+    "question": "Sản phẩm đã có mặt trên thị trường bao lâu?",
+    "options": {
+     "A": "Đúng hai năm.",
+     "B": "Đúng hai mươi năm.",
+     "C": "Hơn hai mươi năm.",
+     "D": "Khoảng mười năm."
+    },
+    "why": "Chọn (C) “More than twenty years”.\nDẫn chứng: “This product has been on the market for over two decades” (Sản phẩm này đã có mặt trên thị trường hơn hai thập kỷ)\nParaphrase: over two decades (hơn hai thập kỷ) = More than twenty years (hơn hai mươi năm)."
+   },
+   "9": {
+    "question": "Ai mua sản phẩm này?",
+    "options": {
+     "A": "Trẻ em.",
+     "B": "Thanh thiếu niên.",
+     "C": "Nam giới và phụ nữ.",
+     "D": "Mọi người ở mọi lứa tuổi."
+    },
+    "why": "Chọn (B) “Teenagers”.\nDẫn chứng: “it is the most popular product of its kind for teenagers” (đây là sản phẩm cùng loại được thanh thiếu niên ưa chuộng nhất)\n“Men, women, and children” là đối tượng của những sản phẩm tương tự khác, không phải của sản phẩm này."
+   }
+  }
+ }
+}

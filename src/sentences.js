@@ -1,5 +1,6 @@
 // Câu thật trong đề chứa một từ vựng: Part 5 (đã điền đáp án), Part 6 (điền chỗ trống), Part 7 (văn bản).
 import { stem } from "./exposure.js";
+import { names } from "./test-label.js";
 const TOKEN = /[A-Za-z]+/g;
 const toks = (text) => {
   const out = [];
@@ -36,17 +37,17 @@ export function buildSentenceCorpus(tests = []) {
   for (const t of tests) {
     for (const q of t.part5 || []) {
       const full = String(q.q || "").replace(/_{2,}/, opt(q));
-      for (const s of splitSentences(full)) add(s, `Test ${t.test} · Câu ${q.n}`, 5);
+      for (const s of splitSentences(full)) add(s, `${names.label(t.test)} · Câu ${q.n}`, 5);
     }
     for (const g of t.part6 || []) {
       let text = String(g.text || "");
       for (const q of g.qs || []) text = text.replace(`[${q.n}]`, opt(q));
-      for (const s of splitSentences(text)) add(s, `Test ${t.test} · Part 6 (${g.range})`, 6);
+      for (const s of splitSentences(text)) add(s, `${names.label(t.test)} · Part 6 (${g.range})`, 6);
     }
     for (const g of t.part7 || [])
       for (const d of g.docs || [])
         for (const s of splitSentences(typeof d === "string" ? d : d.text))
-          add(s, `Test ${t.test} · Part 7 (${g.range})`, 7);
+          add(s, `${names.label(t.test)} · Part 7 (${g.range})`, 7);
   }
   return out;
 }

@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Khi sử dụng các tiện ích này, vui lòng tuân thủ nội quy dán cạnh cửa.",
+   "opts": [
+    "(v) tuân thủ",
+    "(V-ing) việc tuân thủ",
+    "(n) sự tuân thủ",
+    "(V-ed) đã tuân thủ"
+   ]
+  },
+  "11": {
+   "q": "Khi vị chủ tịch đứng lên phát biểu lời kết, mọi người trong phòng đều lắng nghe.",
+   "opts": [
+    "(n) lời kết, kết luận",
+    "(v) kết thúc, kết luận",
+    "(adj) có tính kết luận, dứt khoát",
+    "(adj, V-ing) cuối cùng, để kết thúc"
+   ]
+  },
+  "12": {
+   "q": "George quyết định kéo dài chuyến công tác thêm vài ngày để có thể đi tham quan.",
+   "opts": [
+    "(n) chiều dài",
+    "(v) kéo dài",
+    "(adj) dài dòng, kéo dài",
+    "(V-ed) đã kéo dài"
+   ]
+  },
+  "13": {
+   "q": "Các thành viên ban đầu của uỷ ban định kỳ gặp nhau ăn trưa hoặc ăn tối.",
+   "opts": [
+    "(n) giai đoạn",
+    "(n, số nhiều) các giai đoạn",
+    "(adv) một cách định kỳ",
+    "(adj) định kỳ"
+   ]
+  },
+  "14": {
+   "q": "Ưu tiên hàng đầu của nữ chủ tịch uỷ ban là thu hút những thành viên mới, năng nổ vào nhóm.",
+   "opts": [
+    "(adj) trước đó",
+    "(n) sự ưu tiên",
+    "(v) ưu tiên",
+    "(V-ed) đã được ưu tiên"
+   ]
+  },
+  "15": {
+   "q": "Ngay cả khi đã đọc dần qua hàng trăm trang tài liệu bổ trợ, uỷ ban vẫn chưa tin rằng dự án là hợp lý.",
+   "opts": [
+    "(n) sự tiến triển",
+    "(V-ed) đã tiến triển, tiến dần qua",
+    "(v, ngôi thứ ba số ít) tiến triển",
+    "(adj) tiến bộ, tăng dần"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thông báo nội bộ",
+   "text": "Thông báo nội bộ\nGửi: Nhân viên trong phòng\nTừ: Alison Roth, Trưởng phòng\nV/v: Họp\n\nTất cả nhân viên trong phòng được yêu cầu dự cuộc họp phòng vào sáng thứ Sáu tới. Như các bạn đã biết, chúng ta họp [16] định kỳ để xem lại công việc của những tháng vừa qua và chốt kế hoạch cho những tháng sắp tới. Mục tiêu của cuộc họp thứ Sáu này là đặt ra các ưu tiên cho sáu tháng tới. Chương trình họp được đính kèm để các bạn xem trước. Chúng ta hãy thống nhất bám sát chương trình và không [17] nêu ra các vấn đề khác vào lúc này để có thể kết thúc cuộc họp đúng giờ. Nội dung quan trọng nhất trong chương trình là ngân sách. Chúng ta cần xem xét kỹ cách chi tiêu của mình. Chúng ta [18] đã lãng phí quá nhiều tiền trong sáu tháng qua. Các bạn hãy mang theo ý tưởng về cách sử dụng ngân quỹ hiệu quả hơn trong tương lai. Vui lòng đến họp đúng giờ để chúng ta có thể kết thúc trước 12:00.",
+   "qs": {
+    "16": {
+     "opts": [
+      "giai đoạn (n)",
+      "định kỳ (adj)",
+      "tạp chí định kỳ (n)",
+      "một cách định kỳ (adv)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "làm chậm trễ",
+      "tiến hành",
+      "nêu ra",
+      "tuân thủ"
+     ]
+    },
+    "18": {
+     "opts": [
+      "lãng phí (hiện tại đơn)",
+      "đã lãng phí (hiện tại hoàn thành)",
+      "sẽ lãng phí",
+      "đang lãng phí"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Chương trình họp",
+     "text": "Perruche, Inc.\nCuộc họp thường niên\nNgày 17 tháng 5, 20—\n1:00 chiều\n\nChương trình họp\n\n1. Báo cáo tiến độ mở rộng ra nước ngoài — Robert Fleurat\n2. Giảm lãng phí trong các nhà máy — Madeline Costello\n3. Đánh giá lại các mục tiêu tài chính — Jean Duprey\n4. Chính sách tuyển dụng và sa thải — Cynthia Weinstein\n5. Hướng về phía trước: các ưu tiên cho thập kỷ tới — Samuel Lyon"
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Cynthia Weinstein\nTừ: Samuel Lyon\nChủ đề: Cuộc họp hôm qua\n\nChào Cynthia,\n\nTất cả chúng tôi đều tiếc vì bạn vắng mặt trong cuộc họp hôm qua. Chúng tôi lo lắng khi biết một ca cấp cứu y tế khiến bạn không dự được, nhưng rất mừng là giờ bạn đã ổn. Cuộc họp diễn ra tốt đẹp, và chúng tôi đã bám sát chương trình ở hầu hết các phần. Chỉ có một thay đổi nhỏ. Jean trình bày phần tài chính ngay sau Robert vì anh ấy phải về sớm. Thư ký của bạn đã fax cho tôi một bản báo cáo của bạn, và tôi đã đọc thay bạn. Có một vài câu hỏi sẽ được gửi cho bạn qua e-mail. Cuộc họp không hề kéo dài. Thực ra, dù đã dành ra ba tiếng cho toàn bộ cuộc họp, chúng tôi lại kết thúc sớm hơn nửa tiếng. Bạn thấy đấy, chúng ta đã làm việc hiệu quả đến thế nào. Một bản biên bản cuộc họp sẽ được fax cho bạn trước 5 giờ chiều hôm nay. Tôi mong sớm được nói chuyện với bạn.\n\nSamuel"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Nội dung thứ hai được trình bày tại cuộc họp là gì?",
+     "opts": [
+      "Báo cáo tiến độ mở rộng ra nước ngoài.",
+      "Giảm lãng phí trong các nhà máy.",
+      "Đánh giá lại các mục tiêu tài chính.",
+      "Chính sách tuyển dụng và sa thải."
+     ]
+    },
+    "20": {
+     "q": "Ai đã đọc báo cáo về chính sách tuyển dụng và sa thải?",
+     "opts": [
+      "Madeline Costello.",
+      "Jean Duprey.",
+      "Cynthia Weinstein.",
+      "Samuel Lyon."
+     ]
+    },
+    "21": {
+     "q": "Cuộc họp kết thúc lúc mấy giờ?",
+     "opts": [
+      "1:00.",
+      "3:30.",
+      "4:00.",
+      "4:30."
+     ]
+    },
+    "22": {
+     "q": "Từ “goals” trong chương trình họp gần nghĩa nhất với",
+     "opts": [
+      "mục tiêu",
+      "vấn đề",
+      "nhu cầu",
+      "quyết định"
+     ]
+    },
+    "23": {
+     "q": "Cụm từ “adhere to” trong e-mail gần nghĩa nhất với",
+     "opts": [
+      "nghiên cứu",
+      "thiết kế",
+      "làm theo",
+      "hiểu"
+     ]
+    }
+   }
+  }
+ }
+}

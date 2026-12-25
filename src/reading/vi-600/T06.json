@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Để truy cập các e-mail của mình, bạn phải nhập mật khẩu.",
+   "opts": [
+    "(v) truy cập",
+    "(adj) có thể truy cập, dễ tiếp cận",
+    "(V-ed) đã truy cập",
+    "(n) khả năng tiếp cận"
+   ]
+  },
+  "11": {
+   "q": "Sau khi xem lại lịch trình, tôi nhận ra chúng ta chưa phân bổ đủ thời gian cho việc đào tạo phần mềm.",
+   "opts": [
+    "(v) phân bổ",
+    "(V-ed/V3) đã phân bổ",
+    "(V-ing) đang phân bổ",
+    "(n) sự phân bổ"
+   ]
+  },
+  "12": {
+   "q": "Nhân viên máy tính chịu trách nhiệm bảo đảm mọi tệp hệ thống đều được sao chép dự phòng.",
+   "opts": [
+    "(n) sự sao chép",
+    "(V-ed) được sao chép",
+    "(n) máy sao chép",
+    "(v, n) sao chép; bản sao"
+   ]
+  },
+  "13": {
+   "q": "Việc không xem xét cẩn thận các khả năng của máy tính đã khiến chúng tôi tốn rất nhiều thời gian và tiền bạc.",
+   "opts": [
+    "(v) thất bại, không làm được",
+    "(n) sự thất bại, việc không làm",
+    "(V-ed) đã thất bại",
+    "(adj) có thể sai lầm"
+   ]
+  },
+  "14": {
+   "q": "Cô ấy đã phớt lờ cảnh báo rằng ổ cứng đã đầy, và hậu quả là họ không thể lưu dữ liệu thử nghiệm.",
+   "opts": [
+    "(v) phớt lờ",
+    "(V-ed) đã phớt lờ",
+    "(V-ing) đang phớt lờ",
+    "(adj) thiếu hiểu biết"
+   ]
+  },
+  "15": {
+   "q": "Máy tính sẽ nhắc bạn lưu lại công việc trước khi thoát.",
+   "opts": [
+    "(n, V-ing) lời cảnh báo; đang cảnh báo",
+    "(V-ed) đã cảnh báo",
+    "(v) cảnh báo, nhắc",
+    "(v, số ít) cảnh báo"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Bản ghi nhớ",
+   "text": "Bản ghi nhớ\nGửi: Toàn thể nhân viên văn phòng\nTừ: Phòng Công nghệ thông tin\nV/v: Tránh các sự cố máy tính\n\nChúng tôi ở đây để giúp các bạn xử lý mọi vấn đề có thể gặp với máy tính. Xin hãy giúp công việc của chúng tôi dễ dàng hơn bằng cách tuân thủ các hướng dẫn sau.\n\n• Nếu bạn khó nhìn thấy [16] màn hình hiển thị, hãy kiểm tra để chắc chắn rằng màn hình đã được bật.\n• Nếu máy tính của bạn bị treo, hãy ghi lại mọi thông báo cảnh báo xuất hiện. Chúng tôi có thể [17] tìm ra vấn đề dễ dàng hơn nếu có thông tin này.\n• Vui lòng không cài đặt bất kỳ phần mềm mới nào khi chưa có sự chấp thuận của chúng tôi. Một số phần mềm không tương thích với những gì đã có sẵn trên máy và có thể gây ra sự cố.\n• Một số phần của trang web công ty [18] không thể truy cập nếu không có mật khẩu. Nếu bạn cần mật khẩu, hãy cho chúng tôi biết và chúng tôi sẽ cấp cho bạn.",
+   "qs": {
+    "16": {
+     "opts": [
+      "bàn phím",
+      "màn hình hiển thị",
+      "máy in",
+      "các nút điều khiển"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(V nguyên mẫu) tìm ra, hiểu ra",
+      "(to V) để tìm ra",
+      "(will + V) sẽ tìm ra",
+      "(v, số ít) tìm ra"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v, số ít) truy cập",
+      "(V-ing) đang truy cập",
+      "(adj) có thể truy cập",
+      "(adj) không thể truy cập"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Tin nhắn",
+     "text": "Jim,\n\nMình đã quyết định mua một chiếc máy tính mới cho văn phòng tại nhà, và mình cần lời khuyên của bạn để chọn được chiếc phù hợp. Mình đã dành ra một khoản tiền nhất định trong ngân sách cho việc này. Mình nghĩ số tiền đó đủ để mua một bộ hoàn toàn mới gồm máy tính, màn hình, máy in và máy quét. Mình muốn tiếp tục dùng phần mềm mà mình đang dùng, nên cần một bộ máy tương thích với hệ thống và phần mềm hiện tại. Tuy nhiên, mình nghĩ nên mua nhãn hiệu khác. Chiếc máy hiện giờ chỉ toàn gây rắc rối cho mình. Nó thường tắt mà không báo trước, và đôi khi mình không mở được các tệp của mình. Mình chưa tìm ra nguyên nhân của những sự cố này, và cũng chưa ai sửa được nó cho mình.\n\nMình định đi vài cửa hàng vào thứ Bảy và Chủ nhật này để tìm máy tính mới. Bạn có thể đi cùng mình không? Nếu không, mình sẽ gọi cho bạn trước cuối tuần để xin lời khuyên. Tháng sau mình có một dự án lớn, nên mình muốn máy tính mới sớm đi vào hoạt động. Cho mình biết nếu cuối tuần này bạn giúp được mình nhé.\n\nJanet"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Janet muốn Jim giúp việc gì?",
+     "opts": [
+      "Kiếm tiền để mua máy tính.",
+      "Truy cập các tệp của cô.",
+      "Chọn một chiếc máy tính mới.",
+      "Sửa máy tính của cô."
+     ]
+    },
+    "20": {
+     "q": "Janet dự định làm gì vào cuối tuần này?",
+     "opts": [
+      "Gọi cho Jim.",
+      "Đi hẹn hò với Jim.",
+      "Tìm mua máy tính mới.",
+      "Tìm ra nguyên nhân các sự cố của cô."
+     ]
+    },
+    "21": {
+     "q": "Dự án lớn của Janet sẽ bắt đầu khi nào?",
+     "opts": [
+      "Thứ Bảy.",
+      "Chủ nhật.",
+      "Trước cuối tuần.",
+      "Tháng sau."
+     ]
+    },
+    "22": {
+     "q": "Từ “allocated” gần nghĩa nhất với",
+     "opts": [
+      "kiếm được",
+      "dành riêng, chỉ định",
+      "vay mượn",
+      "loại bỏ"
+     ]
+    },
+    "23": {
+     "q": "Từ “access” gần nghĩa nhất với",
+     "opts": [
+      "lưu",
+      "viết",
+      "đóng",
+      "mở"
+     ]
+    }
+   }
+  }
+ }
+}

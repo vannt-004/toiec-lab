@@ -1,0 +1,187 @@
+{
+ "p5": {
+  "1": {
+   "q": "Hầu hết các nhà buôn đều vui khi tìm được bất kỳ cách nào để mở rộng lượng khách hàng của mình.",
+   "opts": [
+    "(v, nguyên mẫu) mở rộng",
+    "(V-ing) mở rộng",
+    "(n) sự mở rộng",
+    "(V-ed) đã mở rộng"
+   ]
+  },
+  "2": {
+   "q": "Mọi xu hướng thời trang đều có tuổi thọ giới hạn.",
+   "opts": [
+    "(n, số ít) xu hướng",
+    "(n, số nhiều) xu hướng",
+    "(adj) hợp thời trang",
+    "(V-ing) đang thịnh hành"
+   ]
+  },
+  "3": {
+   "q": "Một văn phòng không duy trì đủ văn phòng phẩm là một văn phòng được quản lý kém.",
+   "opts": [
+    "(v, nguyên mẫu) duy trì",
+    "(V-ed) đã duy trì",
+    "(V-ing) duy trì",
+    "(n) sự duy trì, bảo trì"
+   ]
+  },
+  "4": {
+   "q": "Đôi khi quy định của văn phòng không cho phép công ty mua vật tư rẻ hơn khi có thể mua chúng từ nơi khác ngoài nhà cung cấp ưu tiên.",
+   "opts": [
+    "(v, nguyên mẫu) có được, mua được",
+    "(V-ed) đã có được",
+    "(V-ing) có được",
+    "(adj) có thể có được"
+   ]
+  },
+  "5": {
+   "q": "Một nhà cung cấp thường xuyên gặp khó khăn trong việc hoàn thành nghĩa vụ với khách hàng sẽ nhanh chóng mất khách.",
+   "opts": [
+    "(v, nguyên mẫu) hoàn thành",
+    "(v, ngôi thứ ba số ít) hoàn thành",
+    "(V-ing) hoàn thành",
+    "(n) sự hoàn thành"
+   ]
+  },
+  "6": {
+   "q": "Để giảm tối đa sự gián đoạn, người mua nên đặt hàng sớm trước khi cần.",
+   "opts": [
+    "(n/adj) mức tối thiểu",
+    "(adj) tối thiểu",
+    "(v) giảm đến mức tối thiểu",
+    "(adv) ở mức tối thiểu"
+   ]
+  },
+  "7": {
+   "q": "Bắt đầu bằng việc lập danh mục các thiết bị hiện có là điều khôn ngoan.",
+   "opts": [
+    "(v, nguyên mẫu) biên soạn, lập",
+    "(V-ing) biên soạn, lập",
+    "(n) người biên soạn",
+    "(n) sự biên soạn"
+   ]
+  },
+  "8": {
+   "q": "Nếu nhà cung cấp không đáp ứng được yêu cầu của khách hàng, họ nên khắc phục vấn đề càng sớm càng tốt.",
+   "opts": [
+    "(v) khắc phục, sửa chữa",
+    "(n) bộ chỉnh lưu; người sửa",
+    "(adj) có thể khắc phục",
+    "(n) sự khắc phục"
+   ]
+  },
+  "9": {
+   "q": "Nếu mức tiêu thụ một số vật tư tăng đều, quản lý văn phòng nên có sự điều chỉnh thích hợp trong đơn đặt hàng thường kỳ.",
+   "opts": [
+    "(v) điều chỉnh",
+    "(n) người điều chỉnh, giám định viên",
+    "(V-ing) điều chỉnh",
+    "(n) sự điều chỉnh"
+   ]
+  },
+  "10": {
+   "q": "Quản lý văn phòng cũng nên xác định xem lượng vật tư tồn kho có phản ánh đúng mức sử dụng trong văn phòng hay không.",
+   "opts": [
+    "(v, nguyên mẫu) phản ánh",
+    "(v, ngôi thứ ba số ít) phản ánh",
+    "(V-ing) phản ánh",
+    "(n) sự phản ánh"
+   ]
+  }
+ },
+ "p6": {
+  "11-13": {
+   "title": "Bản ghi nhớ",
+   "text": "Bản ghi nhớ\nĐến: Các quản lý tầng\nTừ: Quản lý trưởng\nVề việc: Đợt giảm giá mùa xuân\n\nĐợt Giảm giá Mùa xuân lớn của chúng ta bắt đầu vào tuần tới. Trước khi cửa hàng mở cửa vào thứ Hai, tất cả hàng giảm giá phải được đặt trên các giá gần khu vực [11] thanh toán. Việc này bảo đảm khách sẽ nhìn thấy chúng ngay trước khi trả tiền. Chúng tôi dự kiến cửa hàng sẽ rất đông khách trong đợt giảm giá, vì vậy việc [12] giữ trật tự sẽ rất quan trọng. Điều này có nghĩa là nhặt mọi món đồ rơi xuống sàn hoặc nằm sai kệ, và bảo đảm mọi mặt hàng đều được ghi giá đúng, rõ ràng. [13] Hãy nhớ, một cửa hàng bắt mắt sẽ thu hút nhiều khách hơn.",
+   "qs": {
+    "11": {
+     "opts": [
+      "danh mục hàng",
+      "hàng hoá",
+      "hãng vận chuyển",
+      "thanh toán"
+     ]
+    },
+    "12": {
+     "opts": [
+      "liên quan đến",
+      "giữ, duy trì",
+      "còn lại, vẫn",
+      "cây mã đề; chuối nấu"
+     ]
+    },
+    "13": {
+     "opts": [
+      "(mệnh lệnh) hãy nhớ",
+      "(V-ing) nhớ",
+      "(to V) để nhớ",
+      "phải nhớ (thiếu chủ ngữ)"
+     ]
+    }
+   }
+  },
+  "14-16": {
+   "title": "E-mail",
+   "text": "Đến: Betsy Barnes\nTừ: Bộ phận Dịch vụ Khách hàng Lighting Limited\nTiêu đề: Đơn hàng của bạn\n\nBetsy Barnes thân mến,\n\nChúng tôi đã nhận được tin nhắn của bạn về đơn hàng gần đây gồm một chiếc đèn bàn có chụp thuỷ tinh. Bạn cho biết [14] lô hàng đến nơi trong tình trạng hư hỏng. Chúng tôi sẵn lòng đổi hàng bị hỏng mà không tính thêm [15] phí với bạn. Bạn sẽ không phải trả gì cả. Chỉ cần đặt món hàng bị hỏng trở lại hộp và dán nhãn “đã trả bưu phí” bên ngoài. Ngay khi chúng tôi nhận được, một chiếc đèn thay thế sẽ được gửi [16] ngay cho bạn. Chúng tôi xin lỗi vì mọi bất tiện mà việc này có thể đã gây ra.\n\nManuel Gozanlez\nNhân viên Dịch vụ Khách hàng Lighting Limited",
+   "qs": {
+    "14": {
+     "opts": [
+      "(v/n) vận chuyển; con tàu",
+      "(V-ing / n) việc vận chuyển",
+      "(n) lô hàng",
+      "(adj) có thể vận chuyển"
+     ]
+    },
+    "15": {
+     "opts": [
+      "sự rượt đuổi",
+      "cơ hội",
+      "sự thay đổi",
+      "khoản phí"
+     ]
+    },
+    "16": {
+     "opts": [
+      "(adj) nhanh chóng",
+      "(adv) ngay, nhanh chóng",
+      "(so sánh hơn) nhanh hơn",
+      "(n) sự nhanh chóng"
+     ]
+    }
+   }
+  },
+  "17-19": {
+   "title": "E-mail",
+   "text": "Đến: Joanne Simmons\nTừ: Bill Smithers\nTiêu đề: Vật tư\n\nJoanne,\n\nĐã đến lúc đặt mua một số vật tư. Chúng ta cần vài hộp [17] văn phòng phẩm, gồm phong bì lớn và nhỏ cùng với giấy viết thư. Đừng đặt những thứ này ở XYZ Printers. Tôi không hài lòng với [18] chất lượng giấy trong đơn hàng trước. Giấy rất dễ rách. Zippo Printers trên đường Elm có thể là nơi cung cấp tốt hơn. Lần này chúng ta hãy thử họ xem. Có lẽ cũng nên mua thêm vài hộp mực in. Cô kiểm tra xem chúng ta còn [19] sẵn bao nhiêu nhé? Nếu chỉ còn một hoặc hai hộp thì cô nên đặt thêm. Cảm ơn cô.\n\nBill",
+   "qs": {
+    "17": {
+     "opts": [
+      "văn phòng phẩm",
+      "hoá đơn",
+      "món hời",
+      "hàng tồn kho"
+     ]
+    },
+    "18": {
+     "opts": [
+      "số lượng",
+      "mỏ đá",
+      "chất lượng",
+      "tình thế khó xử"
+     ]
+    },
+    "19": {
+     "opts": [
+      "bởi, gần",
+      "đến",
+      "lên",
+      "trên (on hand: có sẵn)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {}
+}

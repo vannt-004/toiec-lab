@@ -1,0 +1,118 @@
+{
+ "T34-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Bếp trưởng đang hướng dẫn những người học việc.",
+     "B": "Những người thợ chuyên nghiệp đang thái thức ăn.",
+     "C": "Các khách hàng đang yêu cầu được xem thực đơn.",
+     "D": "Các nhà thiết kế đang đưa họa tiết hình cá vào phần trang trí."
+    },
+    "why": "Chọn (A): câu này tả bếp trưởng (chef) đang chỉ dẫn (instruct) các học viên học nghề (apprentice). Từ cần nhớ: chop = thái, chặt; demand = đòi hỏi, yêu cầu; incorporate … into … = đưa cái gì vào cái gì."
+   }
+  }
+ },
+ "T34-02": {
+  "qs": {
+   "2": {
+    "question": "Vì sao anh/chị quyết định theo nghề nấu ăn?",
+    "options": {
+     "A": "Vâng, tôi vẫn đang tìm một nghề.",
+     "B": "Cửa bếp ở bên phải anh/chị.",
+     "C": "Tôi luôn muốn được làm việc trong nhà hàng."
+    },
+    "why": "Chọn (C): nêu động cơ đến với nghề bếp. (A) trả lời Yes cho câu hỏi How và lặp lại profession; (B) gợi liên tưởng cooking – kitchen, enter – door nhưng lại chỉ đường."
+   }
+  }
+ },
+ "T34-03": {
+  "qs": {
+   "3": {
+    "question": "Anh/chị định thu hút khách mới đến nhà hàng bằng cách nào?",
+    "options": {
+     "A": "Vâng, tôi quen ăn ở đây rồi.",
+     "B": "Chúng tôi sẽ mở rộng thực đơn và đưa ra các món đặc biệt mới.",
+     "C": "Chúng tôi thấy vài khách mới ở đó."
+    },
+    "why": "Chọn (B): nêu cách làm cụ thể, đúng với câu hỏi How. (A) dùng accustomed gần âm với customers; (C) lặp lại new customers nhưng không nói cách thu hút."
+   }
+  }
+ },
+ "T34-04-06": {
+  "turns": [
+   "Gần đây có rất nhiều đầu bếp mới đổ vào nghề. Mà ai cũng đòi lương cao.",
+   "Đầu bếp giỏi thì kéo được khách đến nhà hàng, nên họ xứng đáng với mức lương được trả.",
+   "Đúng, những người giỏi thì vậy. Với một đầu bếp chuyên nghiệp có tay nghề, nấu ăn có thể là một nghề hái ra tiền.",
+   "Chắc cô nói đúng, dù tôi không hình dung nổi mình làm đầu bếp. Tôi không hứng thú với việc nấu nướng. Nhưng tôi rất thích thưởng thức thành quả của một đầu bếp giỏi. Mình tính đi ăn ngoài thường xuyên hơn đi."
+  ],
+  "qs": {
+   "4": {
+    "question": "Theo đoạn hội thoại, đầu bếp giỏi làm được điều gì?",
+    "options": {
+     "A": "Đòi hỏi nhiều ở các phụ tá.",
+     "B": "Quản lý tốt nhà hàng của mình.",
+     "C": "Thu hút khách hàng.",
+     "D": "Ảnh hưởng đến các đầu bếp mới."
+    },
+    "why": "Chọn (C) “Attract customers”.\nDẫn chứng: “Good chefs manage to draw customers into restaurants” (Đầu bếp giỏi thì kéo được khách đến nhà hàng)\nParaphrase: draw customers (kéo khách) = attract customers (thu hút khách hàng). Bẫy: manage to draw nghĩa là “làm được”, không phải “quản lý” như (B); influx nghe gần giống influence ở (D)."
+   },
+   "5": {
+    "question": "Người phụ nữ nghĩ gì về nghề nấu ăn?",
+    "options": {
+     "A": "Nghề này có thu nhập tốt.",
+     "B": "Nghề này khó quản lý.",
+     "C": "Nghề này không đáng công sức bỏ ra.",
+     "D": "Nghề này đòi hỏi rất cao."
+    },
+    "why": "Chọn (A) “It pays well”.\nDẫn chứng: “For a skilled, professional chef, cooking can be quite a profitable career.” (Với một đầu bếp chuyên nghiệp có tay nghề, nấu ăn có thể là một nghề hái ra tiền.)\nParaphrase: profitable (sinh lợi) = it pays well (thu nhập tốt)."
+   },
+   "6": {
+    "question": "Người đàn ông dự định làm gì?",
+    "options": {
+     "A": "Nghỉ ngơi nhiều hơn.",
+     "B": "Ăn ở nhà hàng thường xuyên hơn.",
+     "C": "Trở thành đầu bếp.",
+     "D": "Tập nấu ăn."
+    },
+    "why": "Chọn (B) “Eat at restaurants more often”.\nDẫn chứng: “Let's plan to eat out more often.” (Mình tính đi ăn ngoài thường xuyên hơn đi.)\nParaphrase: eat out (ăn ngoài) = eat at restaurants (ăn ở nhà hàng)."
+   }
+  }
+ },
+ "T34-07-09": {
+  "turns": [
+   "Bạn đang cân nhắc chọn nghề? Đừng quên nghĩ đến nghề ẩm thực. Nhiều người thấy rằng nấu ăn chuyên nghiệp là nơi tuyệt vời để thỏa sức sáng tạo. Đây là nghề đòi hỏi cao nhưng thú vị, với vô số cơ hội. Được đào tạo bài bản là điều quan trọng trong nghề này. Đừng lầm tưởng rằng chỉ học việc là đủ. Ai dự định trở thành đầu bếp nên ghi danh vào một trường dạy nấu ăn được công nhận. Ở đó họ sẽ học các phương pháp mà những nhà hàng tốt nhất trên khắp thế giới sử dụng. Người tốt nghiệp trường nấu ăn trở thành đầu bếp, người cung cấp dịch vụ tiệc, giáo viên dạy nấu ăn và nhiều nghề khác nữa. Hãy gia nhập cùng đông đảo những người sáng tạo đã bị nghề bếp cuốn hút. Bạn sẽ không bao giờ thấy chán!"
+  ],
+  "qs": {
+   "7": {
+    "question": "Bài nói này dành cho ai?",
+    "options": {
+     "A": "Giáo viên dạy nấu ăn.",
+     "B": "Những người làm trong ngành ẩm thực.",
+     "C": "Những người đang tìm một nghề.",
+     "D": "Chuyên viên tư vấn nghề nghiệp."
+    },
+    "why": "Chọn (C) “People looking for a profession”.\nDẫn chứng: “Are you trying to decide on a profession?” (Bạn đang cân nhắc chọn nghề?)\nParaphrase: trying to decide on a profession (đang cân nhắc chọn nghề) = looking for a profession (đang tìm một nghề)."
+   },
+   "8": {
+    "question": "Kiểu người nào bị nghề nấu ăn thu hút?",
+    "options": {
+     "A": "Buồn chán.",
+     "B": "Hay đòi hỏi.",
+     "C": "Thú vị.",
+     "D": "Sáng tạo."
+    },
+    "why": "Chọn (D) “Creative”.\nDẫn chứng: “Join the many creative people who have been drawn to the cooking profession.” (Hãy gia nhập cùng đông đảo những người sáng tạo đã bị nghề bếp cuốn hút.)\nParaphrase: drawn to (bị cuốn hút) = attracted to (bị thu hút). Bẫy: demanding và exciting trong bài là tả nghề, không phải tả người."
+   },
+   "9": {
+    "question": "Người nói khuyên làm gì để trở thành đầu bếp chuyên nghiệp?",
+    "options": {
+     "A": "Đi học việc.",
+     "B": "Đọc sách dạy nấu ăn.",
+     "C": "Đến các nhà hàng trên khắp thế giới.",
+     "D": "Theo học một trường dạy nấu ăn."
+    },
+    "why": "Chọn (D) “Attending a culinary school”.\nDẫn chứng: “People who plan to become chefs should enroll in an accredited culinary school.” (Ai dự định trở thành đầu bếp nên ghi danh vào một trường dạy nấu ăn được công nhận.)\nParaphrase: enroll in (ghi danh vào) = attending (theo học). Bẫy (A): bài nói chỉ học việc thôi là chưa đủ."
+   }
+  }
+ }
+}

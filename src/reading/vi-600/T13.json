@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Buổi thuyết trình được tiến hành trôi chảy, tạo ấn tượng mạnh về cả đội.",
+   "opts": [
+    "(v) tiến hành",
+    "(V-ed) được tiến hành",
+    "(V-ing) đang tiến hành",
+    "(n) người điều khiển, nhạc trưởng"
+   ]
+  },
+  "11": {
+   "q": "Bạn cần xem xét mình đã tạo ra bao nhiêu đơn hàng mới so với số khách hàng lâu năm đã đặt hàng.",
+   "opts": [
+    "(n) máy phát điện, bộ tạo",
+    "(V-ed) đã tạo ra",
+    "(V-ing) đang tạo ra",
+    "(n) thế hệ, sự tạo ra"
+   ]
+  },
+  "12": {
+   "q": "Sau khi được tuyển dụng, anh ấy tiếp tục theo học các lớp để nâng cao kỹ năng.",
+   "opts": [
+    "(V-ing) đang tuyển dụng",
+    "(v, số ít) tuyển dụng",
+    "(V-ed) được tuyển dụng",
+    "(v, n) tuyển dụng; người mới tuyển"
+   ]
+  },
+  "13": {
+   "q": "Đáng tiếc là không phải ứng viên nào cũng được mời làm việc; một số người phải bị từ chối.",
+   "opts": [
+    "(V-ed) bị từ chối",
+    "(V-ing) đang từ chối",
+    "(n) sự từ chối",
+    "(v) từ chối"
+   ]
+  },
+  "14": {
+   "q": "Thành công của chương trình phụ thuộc vào sự tham gia tích cực của mọi người.",
+   "opts": [
+    "(adv) một cách thành công",
+    "(v) thành công",
+    "(adj) thành công",
+    "(n) sự thành công"
+   ]
+  },
+  "15": {
+   "q": "Trong suốt những năm làm công tác đào tạo, tôi chưa từng thấy một nhóm nhân viên mới nào có động lực như vậy.",
+   "opts": [
+    "(n) người được đào tạo, học viên",
+    "(n, V-ing) việc đào tạo",
+    "(v, số ít) đào tạo",
+    "(n) người đào tạo"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Kèm cặp\nĐể bảo đảm [16] sự thành công của nhân viên mới, nhiều công ty đã triển khai chương trình kèm cặp. Đây là cách chính thức để cung cấp cho nhân viên mới sự hướng dẫn họ cần để [17] theo sát các trách nhiệm ở vị trí mới. Khi có người kèm cặp, nhân viên mới biết chính xác phải tìm đến ai khi còn lúng túng về các chính sách và quy trình. Ngoài ra, nhiều người kèm cặp còn tổ chức các cuộc gặp định kỳ với những người mình phụ trách. Nhờ vậy, họ có thể bảo đảm không nảy sinh vấn đề nghiêm trọng nào. Người kèm cặp không nhất thiết thay thế các chương trình [18] đào tạo chính thức. Thực ra, hai việc này thường đi đôi với nhau. Ban đầu, nhân viên mới có thể cần nhiều hỗ trợ. Người kèm cặp là một cách hay để mang lại điều đó.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(n) sự thành công",
+      "(v) thành công",
+      "(adj) thành công",
+      "(adv) một cách thành công"
+     ]
+    },
+    "17": {
+     "opts": [
+      "thiết lập, sắp đặt",
+      "kính trọng, noi theo",
+      "theo kịp",
+      "theo sát, làm đúng tiến độ"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v) đào tạo",
+      "(n) người đào tạo",
+      "(V-ed) được đào tạo",
+      "(n, V-ing) việc đào tạo"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bản ghi nhớ",
+     "text": "Bản ghi nhớ\n\nGửi: Tất cả nhân viên mới\nTừ: Edwin Mallory, Giám đốc Nhân sự\nV/v: Buổi đào tạo\n\nTất cả nhân viên mới bắt buộc phải tham dự buổi đào tạo diễn ra vào thứ Sáu, ngày 12 tháng 10, từ 9:30 sáng đến 3:30 chiều. Buổi đào tạo sẽ được tiến hành tại Phòng họp 3, có phục vụ bữa trưa. Trong buổi này, các bạn sẽ được giới thiệu tổng quan về các chính sách và quy trình của công ty. Các bạn cũng sẽ được cập nhật những thay đổi trong gói phúc lợi và tìm hiểu về các cơ hội phát triển nghề nghiệp mà các bạn bắt buộc phải tham gia để theo kịp những thay đổi trong lĩnh vực của mình. Mọi người được tuyển từ tháng 6 năm nay đều bắt buộc phải tham dự buổi đào tạo này. Không chấp nhận bất kỳ lý do vắng mặt nào."
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Edwin Mallory\nTừ: Amelia Foote\nTiêu đề: Buổi đào tạo\n\nKính gửi ông Mallory,\n\nQua bản ghi nhớ của ông, tôi vừa biết rằng mình bắt buộc phải tham dự buổi đào tạo vào ngày 12 tháng 10. Rất tiếc, tôi đã lên kế hoạch vắng mặt ở văn phòng tuần đó để dự đám cưới của cháu gái. Người giám sát của tôi đã cho phép tôi nghỉ khoảng thời gian đó, và tôi đã mua vé máy bay rồi. Khi sắp xếp những kế hoạch này, tôi không biết ngày diễn ra buổi đào tạo, và giờ rất khó để thay đổi. Người kèm cặp gợi ý tôi xin phép ông cho vắng mặt ở buổi đào tạo này. Tôi sẵn sàng tham dự buổi kế tiếp để thay thế. Tôi hy vọng ông không từ chối đề nghị này. Được tham dự sự kiện gia đình này là điều rất quan trọng đối với tôi. Xin cảm ơn ông.\n\nAmelia Foote"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Buổi đào tạo sẽ kéo dài bao lâu?",
+     "opts": [
+      "Ba giờ.",
+      "Sáu giờ.",
+      "Chín giờ.",
+      "Mười hai giờ."
+     ]
+    },
+    "20": {
+     "q": "Ai phải tham dự buổi đào tạo?",
+     "opts": [
+      "Toàn bộ nhân viên công ty.",
+      "Chỉ các thành viên phòng Nhân sự.",
+      "Những người kèm cặp và giám sát.",
+      "Tất cả nhân viên mới."
+     ]
+    },
+    "21": {
+     "q": "Vì sao Amelia Foote không muốn tham dự buổi đào tạo?",
+     "opts": [
+      "Cô có một sự kiện gia đình quan trọng.",
+      "Cô nghĩ nó sẽ không hữu ích.",
+      "Cô tin rằng buổi kế tiếp sẽ tốt hơn.",
+      "Cô không được người giám sát cho phép."
+     ]
+    },
+    "22": {
+     "q": "Từ “conducted” trong bản ghi nhớ gần nghĩa nhất với",
+     "opts": [
+      "được công bố",
+      "được thông tin",
+      "được học",
+      "được tổ chức"
+     ]
+    },
+    "23": {
+     "q": "Từ “reject” trong e-mail gần nghĩa nhất với",
+     "opts": [
+      "cân nhắc",
+      "chấp nhận",
+      "nói không, từ chối",
+      "đồng ý với"
+     ]
+    }
+   }
+  }
+ }
+}

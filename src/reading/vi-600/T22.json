@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Kế toán viên của công ty đã học ngành tài chính và quản trị kinh doanh.",
+   "opts": [
+    "(n) tài khoản",
+    "(n) ngành kế toán",
+    "(V-ed) đã giải thích, chiếm",
+    "(n) kế toán viên"
+   ]
+  },
+  "11": {
+   "q": "Người quản lý khách hàng này đã tích luỹ được một khối tài sản khổng lồ trong một thời gian rất ngắn.",
+   "opts": [
+    "(V-ed) đã tích luỹ",
+    "(n) sự tích luỹ",
+    "(V-ing) đang tích luỹ",
+    "(v, ngôi thứ ba số ít) tích luỹ"
+   ]
+  },
+  "12": {
+   "q": "Chúng tôi đã rà soát kỹ sổ sách để chuẩn bị cho buổi gặp kiểm toán viên.",
+   "opts": [
+    "(n, v) cuộc kiểm toán; kiểm toán",
+    "(n) kiểm toán viên",
+    "(V-ing) việc kiểm toán",
+    "(V-ed) đã được kiểm toán"
+   ]
+  },
+  "13": {
+   "q": "Cuối tuần tới, tất cả trưởng bộ phận sẽ họp để trình bày một bản ngân sách hợp nhất.",
+   "opts": [
+    "(V-ing) việc lập ngân sách",
+    "(n) ngân sách",
+    "(V-ed) đã lập ngân sách",
+    "(n, số nhiều) các ngân sách"
+   ]
+  },
+  "14": {
+   "q": "Tôi đã tích luỹ được ít tiền tiết kiệm trong tài khoản ngân hàng trước khi đầu tư kinh doanh.",
+   "opts": [
+    "(V-ing) đang tích luỹ",
+    "(n) sự tích tụ",
+    "(quá khứ) đã tích luỹ",
+    "(v) xây dựng"
+   ]
+  },
+  "15": {
+   "q": "Tất cả nhân viên sẽ được hưởng lợi nếu lợi nhuận của công ty tiếp tục tăng.",
+   "opts": [
+    "(V-ed) đã thu lợi",
+    "(adj) có lãi",
+    "(n, số nhiều) lợi nhuận",
+    "(adv) một cách có lãi"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Wilson and Jones, Ltd.\nKế toán\n\nChúng tôi chuyên phục vụ các doanh nghiệp nhỏ.\n\nBạn đang gặp khó khăn khi đối chiếu sổ sách?\nBạn cần cải thiện tình hình thuế của mình?\nBạn muốn thoát khỏi nợ nần và làm cho doanh nghiệp của mình [16] có lãi?\n\nWilson & Jones, Ltd. là công ty kế toán trọn gói có thể giúp các chủ doanh nghiệp nhỏ như bạn trong mọi khía cạnh sổ sách. Dịch vụ lập ngân sách của chúng tôi sẽ giúp bạn trả hết các khoản nợ [17] chưa thanh toán để bạn có thể bắt đầu tích luỹ tiền tiết kiệm. Dịch vụ thuế của chúng tôi hỗ trợ hoạch định thuế, lập tờ khai thuế và chuẩn bị cho các đợt kiểm toán. Dịch vụ ghi sổ của chúng tôi bảo đảm sổ sách của bạn luôn được cập nhật. Hãy gọi cho chúng tôi ngay hôm nay để đặt hẹn. Ngày mai bạn sẽ hết thua lỗ và sạch [18] nợ.",
+   "qs": {
+    "16": {
+     "opts": [
+      "thu lợi (V-ing)",
+      "có lãi (adj)",
+      "một cách có lãi (adv)",
+      "kẻ trục lợi (n)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "khách hàng",
+      "ngân sách",
+      "doanh thu, tỷ lệ thay nhân sự",
+      "chưa thanh toán"
+     ]
+    },
+    "18": {
+     "opts": [
+      "cuộc tranh luận",
+      "sự nghi ngờ",
+      "khoản ghi nợ",
+      "nợ nần"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Ngày 17 tháng 1, 20—\n\nBuzzi Accountants\n128 Waterford Drive\nNew Hanover, VA\n\nKính gửi bà Buzzi,\n\nTôi vừa được biết hồ sơ thuế của tôi sẽ bị chính phủ kiểm tra. Tôi muốn thuê một người ở công ty bà giúp tôi chuẩn bị cho việc này. Tôi điều hành một doanh nghiệp biên tập nhỏ do tôi thành lập cách đây năm năm. Ban đầu tôi vay ngân hàng một khoản để khởi nghiệp. Doanh nghiệp của tôi luôn có lãi, và tôi đã trả được khoản vay đó nhanh chóng. Tính đến nay, doanh nghiệp của tôi không còn khoản nợ nào chưa thanh toán. Đội ngũ nhân viên của tôi khá nhỏ. Tôi bắt đầu với một trợ lý, người hiện vẫn làm việc cùng tôi. Khi danh sách khách hàng tăng dần, tôi thuê thêm trợ lý thứ hai, người này cũng vẫn đang làm cho tôi. Vì vậy, tôi không gặp vấn đề về biến động nhân sự. Nói tóm lại, bà có thể thấy tình hình kinh doanh và tài chính của tôi khá ổn định.\n\nTôi luôn khai thuế cẩn thận và lưu giữ sổ sách kỹ lưỡng. Tôi hình dung đợt kiểm tra này sẽ khá bình thường theo thủ tục. Tuy nhiên, tôi muốn chắc chắn rằng mình được chuẩn bị đúng cách, và tôi thấy thuê kế toán viên là cách tốt nhất. Vui lòng gọi cho tôi để chúng ta trao đổi về việc này. Bà có thể liên lạc với tôi tại văn phòng vào thứ Hai, thứ Tư và thứ Sáu. Một trong các trợ lý của tôi cũng thường có mặt ở văn phòng vào thứ Ba và thứ Năm, thỉnh thoảng cả thứ Bảy, và sẽ nhận lời nhắn giúp tôi.\n\nTôi mong được trao đổi với bà.\n\nTrân trọng,\n\nJonathan Stein"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Vì sao ông Stein muốn thuê kế toán viên?",
+     "opts": [
+      "Để khai thuế cho ông.",
+      "Để giúp ông trong đợt kiểm tra thuế.",
+      "Để giúp ông thoát nợ.",
+      "Để giúp ông ổn định tài chính."
+     ]
+    },
+    "20": {
+     "q": "Có bao nhiêu người làm việc cho ông Stein?",
+     "opts": [
+      "Một.",
+      "Hai.",
+      "Ba.",
+      "Bốn."
+     ]
+    },
+    "21": {
+     "q": "Ông Stein có mặt ở văn phòng khi nào?",
+     "opts": [
+      "Từ thứ Hai đến thứ Sáu.",
+      "Thứ Ba và thứ Năm.",
+      "Thứ Hai, thứ Tư và thứ Sáu.",
+      "Thỉnh thoảng vào thứ Bảy."
+     ]
+    },
+    "22": {
+     "q": "Từ “profitable” gần nghĩa nhất với",
+     "opts": [
+      "lớn",
+      "đang mắc nợ",
+      "thú vị",
+      "kiếm ra tiền"
+     ]
+    },
+    "23": {
+     "q": "Cụm từ “built up” gần nghĩa nhất với",
+     "opts": [
+      "đã xây dựng",
+      "đã tăng lên",
+      "đã tuyển dụng",
+      "đã phục vụ"
+     ]
+    }
+   }
+  }
+ }
+}

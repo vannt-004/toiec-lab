@@ -1,5 +1,6 @@
 import React from "react";
 import { Library } from "lucide-react";
+import { names } from "./test-label.js";
 import { reloadWithTransition } from "./page-transition.js";
 export const activeSource = window.ETS_ACTIVE_SOURCE || {
   id: "ets-2026",
@@ -9,6 +10,8 @@ export const activeSource = window.ETS_ACTIVE_SOURCE || {
 };
 export const progressKey = window.ETS_PROGRESS_KEY || "ets-reading-2026-v1";
 export const availableTests = (window.DATA?.tests || []).map((t) => t.test);
+// Đề có từ vựng, cho các bộ lọc từ (bài ôn tập của bộ 600 từ vựng không có từ riêng).
+export const vocabTests = (window.DATA?.tests || []).filter((t) => !names.byLesson || t.vocab?.length).map((t) => t.test);
 // Chọn bộ nội dung: chỉ icon + ô chọn; mô tả nằm trong title (tiến độ vẫn lưu riêng từng bộ).
 export function SourceSwitcher() {
   const change = (e) => {

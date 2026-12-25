@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Theo tính toán của tôi, năm nay chúng ta nợ rất nhiều tiền thuế.",
+   "opts": [
+    "(n, số nhiều) các phép tính, tính toán",
+    "(V-ed) đã tính toán",
+    "(n, số nhiều) máy tính bỏ túi",
+    "(v) tính toán"
+   ]
+  },
+  "11": {
+   "q": "Những tập hồ sơ trên bàn tôi chứa mọi thông tin chúng ta cần để khai thuế.",
+   "opts": [
+    "(V-ed) đã nộp, lưu",
+    "(n, số nhiều) các tập hồ sơ",
+    "(n, v) hồ sơ; nộp, lưu",
+    "(V-ing) việc nộp, lưu hồ sơ"
+   ]
+  },
+  "12": {
+   "q": "Vợ chồng thường có lợi hơn khi khai thuế thu nhập chung.",
+   "opts": [
+    "(n, số nhiều) các khớp nối",
+    "(adv) cùng nhau, chung",
+    "(adj, n) chung; khớp nối",
+    "(adj) có khớp"
+   ]
+  },
+  "13": {
+   "q": "Chúng tôi không biết mình phải khai tiền lãi từ tài khoản tiết kiệm và đã bị phạt vì sai sót đó.",
+   "opts": [
+    "(v) phạt",
+    "(V-ing) đang phạt",
+    "(n) tiền phạt, hình phạt",
+    "(V-ed) bị phạt"
+   ]
+  },
+  "14": {
+   "q": "Việc chuẩn bị các mẫu đơn mất ít thời gian hơn nhiều so với chúng tôi dự kiến.",
+   "opts": [
+    "(adj) mang tính chuẩn bị",
+    "(n) sự chuẩn bị",
+    "(V-ed) đã chuẩn bị",
+    "(v, ngôi thứ ba số ít) chuẩn bị"
+   ]
+  },
+  "15": {
+   "q": "Năm nay tôi không nộp dư thuế nên không được hoàn tiền.",
+   "opts": [
+    "(V-ed) đã hoàn tiền",
+    "(adj) có thể hoàn lại",
+    "(n) khoản hoàn tiền",
+    "(n, số nhiều) các khoản hoàn tiền"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Smith & Johnson\nDịch vụ khai thuế\nChúng tôi giúp bạn hết đau đầu trong mùa khai thuế.\n\n[16] Việc tự khai thuế có thể gây bực bội và thường dẫn đến những lỗi tính toán tốn kém. Bạn đã sẵn sàng từ bỏ việc cố tự mình điền [17] vào các mẫu khai thuế chưa? Dịch vụ khai thuế Smith & Johnson có thể giúp bạn!\nNhững người sử dụng dịch vụ khai thuế chuyên nghiệp nhận được khoản hoàn thuế lớn hơn và tránh được [18] các khoản phạt do nộp thiếu và trễ hạn.\n\nHãy làm cho mùa thuế trở nên nhẹ nhàng hơn. Gọi cho chúng tôi ngay hôm nay. Bạn xứng đáng được như vậy.",
+   "qs": {
+    "16": {
+     "opts": [
+      "chuẩn bị (nguyên mẫu)",
+      "chuẩn bị, để chuẩn bị (to V)",
+      "việc chuẩn bị (V-ing)",
+      "sự chuẩn bị (n)"
+     ]
+    },
+    "17": {
+     "opts": [
+      "vào (fill in: điền vào)",
+      "lên (fill up: đổ đầy)",
+      "ra (fill out: điền đầy đủ biểu mẫu)",
+      "xuyên qua"
+     ]
+    },
+    "18": {
+     "opts": [
+      "cờ đuôi nheo",
+      "các khoản phạt",
+      "vùng nửa tối",
+      "các bán đảo"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Ngày 1 tháng 4, 20—\n\nÔng Roger Earnshaw\n2943 Northern Boulevard\nNew Orange, NH\n\nKính gửi ông Earnshaw,\n\nGửi kèm đây là các mẫu khai thuế đã hoàn tất mà tôi chuẩn bị theo yêu cầu của ông. Tôi rất tiếc phải báo rằng ông sẽ không nhận được khoản hoàn thuế $500 như ông mong đợi. Thay vào đó, tính toán của tôi cho thấy ông còn nợ $450 tiền thuế, cộng thêm khoản phạt $45 do nộp thiếu. Lý do là năm nay hai vợ chồng ông đã chọn không khai thuế chung. Ông có thể cân nhắc lại điều này cho những năm sau vì, như ông thấy, các cặp vợ chồng khai riêng sẽ tốn kém hơn. Nếu vợ chồng ông muốn tiếp tục khai riêng, ông có thể đề nghị công ty khấu trừ nhiều hơn từ tiền lương của mình để năm sau không lại phải nợ thuế. Điều này sẽ càng quan trọng hơn nếu ông được tăng lương như ông vẫn mong đợi.\n\nHãy viết séc cho số thuế còn nợ và khoản phạt, rồi gửi qua bưu điện cùng các mẫu khai thuế trước hạn chót ngày 15 tháng 4. Vui lòng cho tôi biết nếu ông cần hỗ trợ gì thêm.\n\nTrân trọng,\n\nKathleen O'Hara\nCPA"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Ai đã viết lá thư?",
+     "opts": [
+      "Một nhân viên cơ quan thuế.",
+      "Một người làm dịch vụ khai thuế.",
+      "Vợ của ông Earnshaw.",
+      "Công ty nơi ông Earnshaw làm việc."
+     ]
+    },
+    "20": {
+     "q": "Tổng số tiền ông Earnshaw nợ là bao nhiêu?",
+     "opts": [
+      "$45.",
+      "$450.",
+      "$495.",
+      "$500."
+     ]
+    },
+    "21": {
+     "q": "Bà O'Hara khuyên ông Earnshaw làm gì để cải thiện tình hình thuế của mình?",
+     "opts": [
+      "Kết hôn.",
+      "Khai riêng.",
+      "Xin tăng lương.",
+      "Cho khấu trừ nhiều hơn từ tiền lương."
+     ]
+    },
+    "22": {
+     "q": "Từ “jointly” gần nghĩa nhất với",
+     "opts": [
+      "cùng nhau",
+      "riêng rẽ",
+      "đúng giờ",
+      "cuối cùng"
+     ]
+    },
+    "23": {
+     "q": "Từ “deadline” gần nghĩa nhất với",
+     "opts": [
+      "ngày lễ",
+      "lịch trình",
+      "ngày kỷ niệm",
+      "ngày đến hạn"
+     ]
+    }
+   }
+  }
+ }
+}

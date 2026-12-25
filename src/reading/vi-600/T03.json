@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Dây đai cam thường có dấu hiệu mòn đặc trưng sau khoảng 180.000 dặm.",
+   "opts": [
+    "(n) tính cách, nhân vật",
+    "(n, adj) đặc điểm; đặc trưng",
+    "(v) mô tả đặc điểm, là đặc trưng của",
+    "(adv) theo đúng đặc trưng"
+   ]
+  },
+  "11": {
+   "q": "Jacques và Louisa sẽ chỉ cân nhắc mua những thiết bị có kèm cam kết hoàn tiền.",
+   "opts": [
+    "(n) sự cân nhắc",
+    "(v) cân nhắc",
+    "(V-ing) đang cân nhắc",
+    "(adj) đáng kể"
+   ]
+  },
+  "12": {
+   "q": "Nếu có bất kỳ dấu hiệu ám chỉ nào về việc giám đốc có liên quan, chúng ta cần theo dõi xử lý nhanh chóng và triệt để.",
+   "opts": [
+    "(v) ám chỉ, ngụ ý",
+    "(adj) ngầm, ẩn ý",
+    "(adj, V-ed) bị dính líu",
+    "(n) sự ám chỉ, hàm ý"
+   ]
+  },
+  "13": {
+   "q": "Mức độ bảo vệ mà giấy bảo hành ngụ ý đã gây hiểu lầm.",
+   "opts": [
+    "(v) bảo vệ",
+    "(adj) mang tính bảo vệ",
+    "(n) sự bảo vệ",
+    "(n) người bảo vệ, thiết bị bảo vệ"
+   ]
+  },
+  "14": {
+   "q": "Khi mua một món đồ lớn, việc cân nhắc uy tín của nhà sản xuất và người bán có thể rất hữu ích.",
+   "opts": [
+    "(n) uy tín, danh tiếng",
+    "(adj) có uy tín",
+    "(V-ing) đang cho là",
+    "(adj) được cho là, được đồn là"
+   ]
+  },
+  "15": {
+   "q": "Nếu thiết bị hỏng trong vòng hai năm kể từ khi mua, nhà sản xuất bắt buộc phải gửi cho bạn một sản phẩm thay thế miễn phí.",
+   "opts": [
+    "(V-ing) đang yêu cầu",
+    "(adj, n) cần thiết; thứ cần có",
+    "(n) yêu cầu",
+    "(V-ed) bị yêu cầu, bắt buộc phải"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Bảo hành có giới hạn một năm\nChế độ bảo hành này [16] bảo vệ người mua trước mọi trục trặc của sản phẩm do lỗi vật liệu hoặc lỗi gia công. Chỉ người mua sản phẩm đầu tiên mới được bảo hành. Việc bán lại sản phẩm sẽ tự động làm bảo hành này mất hiệu lực. Chế độ bảo hành này [17] yêu cầu nhà sản xuất sửa chữa mọi sản phẩm bị lỗi hoặc hoàn lại toàn bộ giá mua cho người mua, tuỳ theo quyết định của nhà sản xuất. Trách nhiệm của nhà sản xuất không vượt quá giá mua sản phẩm. Bảo hành này không ngụ ý rằng người mua có bất kỳ quyền nào trong trường hợp sản phẩm bị lỗi ngoài những quyền đã nêu ở đây. Bảo hành này [18] sẽ hết hạn sau một năm kể từ ngày mua. Cần có biên lai hoặc bằng chứng mua hàng khác để yêu cầu bồi thường theo các điều khoản của bảo hành này.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v, số ít) bảo vệ",
+      "(n, số nhiều) những người bảo vệ",
+      "(n) sự bảo vệ",
+      "(adj) mang tính bảo vệ"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(v, số nhiều) yêu cầu",
+      "(v, số ít) yêu cầu",
+      "(is + V-ing) đang yêu cầu",
+      "(has + V-ed) đã yêu cầu"
+     ]
+    },
+    "18": {
+     "opts": [
+      "nên hết hạn",
+      "có lẽ sẽ hết hạn",
+      "sẽ hết hạn",
+      "có thể hết hạn"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Kitchen Electronics, Inc.\n\nNgày 12 tháng 10 năm 20—\n\nBà Sophie Bordeaux\n118 Montrose Street\nStoneybrook, MI\n\nKính gửi bà Bordeaux,\n\nChúng tôi đã nhận được chiếc máy nướng bánh mì bị lỗi mà bà gửi trả, kèm yêu cầu hoàn tiền đầy đủ theo điều khoản bảo hành một năm. Rất tiếc, bảo hành của chiếc máy đã hết hạn cách đây một tháng. Các điều khoản bảo hành không áp dụng cho sản phẩm khi đã hết hạn. Do đó, chúng tôi không thể hoàn tiền cho bà. Tuy nhiên, nếu bà muốn, chúng tôi có thể gửi cho bà một chiếc máy nướng bánh mì tân trang cùng mẫu để đổi lấy chiếc bị lỗi. Xin cho chúng tôi biết cách giải quyết như vậy có làm bà hài lòng không.\n\nXin đừng ngần ngại liên hệ với tôi nếu bà có bất kỳ câu hỏi nào. Cảm ơn bà đã sử dụng sản phẩm của chúng tôi.\n\nMatthew Bodine\nQuản lý Dịch vụ khách hàng"
+    },
+    {
+     "title": "Thư",
+     "text": "Ngày 1 tháng 11 năm 20—\n\nMatthew Bodine\nQuản lý Dịch vụ khách hàng\nKitchen Electronics, Inc.\n194294 Honeywell Boulevard\nVictoria Springs, AL\n\nKính gửi ông Bodine,\n\nTôi đã nhận được thư của ông đề nghị gửi cho tôi một chiếc máy nướng bánh mì tân trang thay cho chiếc bị lỗi của tôi. Tôi đã không nhận ra là bảo hành của mình đã hết hạn. Sau khi cân nhắc, tôi quyết định nhận chiếc máy tân trang. Công ty của ông có uy tín tốt, và tôi thường xuyên dùng sản phẩm của công ty. Thật ra, đây là lần đầu tiên tôi gặp vấn đề với một món hàng mua của công ty. Vì vậy, tôi tin chắc chiếc máy tân trang sẽ hoạt động tốt như một chiếc mới tinh. Tuy nhiên, tôi muốn được bảo đảm rằng chiếc máy tân trang cũng sẽ được bảo hành giống như một chiếc máy mới. Nếu đúng như vậy, xin hãy gửi máy cho tôi càng sớm càng tốt. Cảm ơn ông.\n\nTrân trọng,\n\nSophie Bordeaux"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Vì sao khách hàng trả lại máy nướng bánh mì?",
+     "opts": [
+      "Máy không hoạt động.",
+      "Máy quá đắt.",
+      "Bà muốn một chiếc mới tinh.",
+      "Bà thích một mẫu khác hơn."
+     ]
+    },
+    "20": {
+     "q": "Bà mua máy nướng bánh mì khi nào?",
+     "opts": [
+      "Cách đây một tháng.",
+      "Tháng 10 năm ngoái.",
+      "Cách đây đúng một năm.",
+      "Cách đây hơn một năm một chút."
+     ]
+    },
+    "21": {
+     "q": "Bà sẽ nhận được gì thay cho chiếc máy đã trả lại?",
+     "opts": [
+      "Không nhận được gì.",
+      "Tiền hoàn lại.",
+      "Một chiếc máy mới tinh.",
+      "Một chiếc máy khác đã được sửa chữa."
+     ]
+    },
+    "22": {
+     "q": "Từ “considering” trong bức thư thứ hai gần nghĩa nhất với",
+     "opts": [
+      "đọc về",
+      "suy nghĩ về",
+      "nói về",
+      "lo lắng về"
+     ]
+    },
+    "23": {
+     "q": "Từ “frequently” trong bức thư thứ hai gần nghĩa nhất với",
+     "opts": [
+      "thường xuyên",
+      "hiếm khi",
+      "không bao giờ",
+      "thỉnh thoảng"
+     ]
+    }
+   }
+  }
+ }
+}

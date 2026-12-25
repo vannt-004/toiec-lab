@@ -1,6 +1,6 @@
 import { defineConfig } from "vite";
 import { copyFileSync, createReadStream, existsSync, mkdirSync, readdirSync, statSync } from "node:fs";
-import { extname, join, normalize } from "node:path";
+import { extname, join, normalize, resolve } from "node:path";
 
 // Audio và ảnh đề nghe nằm trong src/LISTENING; phục vụ tại /listening/... (dev) và chép vào dist/listening (build).
 const flat = (dir) => ({
@@ -44,6 +44,10 @@ const LISTENING_MEDIA = {
   "/listening/img/": flat("src/LISTENING/img"),
   "/listening/audio-2027/": audio2027,
   "/listening/img-2027/": flat("src/LISTENING/img-2027"),
+  // 600 Essential Words: bài nghe, ảnh Part 1 và bản đọc từng từ của sách
+  "/listening/audio-600/": flat("src/LISTENING/audio-600"),
+  "/listening/img-600/": flat("src/LISTENING/img-600"),
+  "/listening/words-600/": flat("src/LISTENING/words-600"),
 };
 const TYPES = { ".mp3": "audio/mpeg", ".jpg": "image/jpeg", ".png": "image/png" };
 
@@ -70,11 +74,12 @@ function serveMedia(req, res, next) {
   }
 }
 
+let outDir = "dist"; // theo --outDir của lần build
 function copyMedia() {
   for (const [prefix, media] of Object.entries(LISTENING_MEDIA)) {
     const files = media.list();
     if (!files.length) continue;
-    const out = join("dist", prefix);
+    const out = join(outDir, prefix);
     mkdirSync(out, { recursive: true });
     for (const [f, src] of files) {
       if (!TYPES[extname(f)]) continue;
@@ -90,6 +95,9 @@ export default defineConfig({
   plugins: [
     {
       name: "listening-media",
+      configResolved(config) {
+        outDir = resolve(config.root, config.build.outDir);
+      },
       configureServer(server) {
         server.middlewares.use(serveMedia);
       },
@@ -108,9 +116,10 @@ export default defineConfig({
           "legacy-base.css",
           "collections-data.js",
           "ets-2027-data.js",
+          "essential-600-data.js",
           "source-mode.js",
         ])
-          copyFileSync(file, `dist/${file}`);
+          if (existsSync(file)) copyFileSync(file, join(outDir, file));
       },
     },
   ],

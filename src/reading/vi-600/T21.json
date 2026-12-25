@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Tôi sẽ gọi trước cho giám đốc ngân hàng để chắc chắn rằng bà ấy sẽ nhận séc cá nhân để mở tài khoản mới.",
+   "opts": [
+    "(v) chấp nhận",
+    "(V-ed) đã chấp nhận",
+    "(n) sự chấp nhận",
+    "(adj) có thể chấp nhận"
+   ]
+  },
+  "11": {
+   "q": "Chúng tôi cảm thấy dè dặt về việc nộp đơn xin một khoản vay lớn như vậy.",
+   "opts": [
+    "(adv) một cách thận trọng",
+    "(n, v) sự thận trọng; cảnh báo",
+    "(V-ing) đang cảnh báo",
+    "(adj) thận trọng, dè dặt"
+   ]
+  },
+  "12": {
+   "q": "Mỗi tháng, khoản trả góp mua xe tự động của tôi hiện lên dưới dạng một khoản khấu trừ trên bản sao kê hằng tháng.",
+   "opts": [
+    "(v) khấu trừ",
+    "(n) khoản khấu trừ",
+    "(V-ing) đang khấu trừ",
+    "(V-ed) đã khấu trừ"
+   ]
+  },
+  "13": {
+   "q": "Số lần rút tiền miễn phí từ tài khoản tiết kiệm của quý khách bị giới hạn ở mức ba lần.",
+   "opts": [
+    "(V-ing) đang giới hạn",
+    "(V-ed) bị giới hạn",
+    "(v) giới hạn",
+    "(n) sự hạn chế"
+   ]
+  },
+  "14": {
+   "q": "Ở sảnh ngân hàng có một quầy để khách hàng có thể ký giấy tờ.",
+   "opts": [
+    "(V-ing) việc ký",
+    "(V-ed) đã ký",
+    "(v) ký",
+    "(n) chữ ký"
+   ]
+  },
+  "15": {
+   "q": "Các giao dịch này phải được hoàn tất trước khi hết giờ làm việc hôm nay.",
+   "opts": [
+    "(v, ngôi thứ ba số ít) giao dịch",
+    "(V-ing) đang giao dịch",
+    "(V-ed) đã giao dịch",
+    "(n, số nhiều) các giao dịch"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thư",
+   "text": "Kính gửi Quý khách hàng,\n\nHồ sơ của chúng tôi cho thấy quý khách đủ điều kiện tham gia chương trình thanh toán khoản vay mua nhà tự động mới. Theo chương trình này, các khoản trả góp mua nhà hằng tháng của quý khách [16] được tự động trừ từ tài khoản tiết kiệm. Giờ đây quý khách không còn phải lo về việc trả tiền đúng hạn nữa! Chúng tôi sẽ làm tất cả cho quý khách. Quý khách phải duy trì [17] số dư đủ trong tài khoản để chi trả các khoản thanh toán hằng tháng. Nếu quan tâm đến việc tham gia chương trình này, quý khách chỉ cần điền vào mẫu đơn đính kèm. Có một số [18] hạn chế áp dụng cho chương trình này, vì vậy vui lòng đọc kỹ phần giải thích ở mặt sau của mẫu đơn. Quý khách có thể gửi lại mẫu đơn trong phong bì kèm theo. Đừng quên ký tên ở cuối đơn. Việc khấu trừ tự động có thể bắt đầu ngay từ tháng sau.",
+   "qs": {
+    "16": {
+     "opts": [
+      "khấu trừ",
+      "đã khấu trừ",
+      "được khấu trừ (bị động)",
+      "đang khấu trừ"
+     ]
+    },
+    "17": {
+     "opts": [
+      "cổ tức",
+      "số dư",
+      "giao dịch",
+      "khoản trả trước"
+     ]
+    },
+    "18": {
+     "opts": [
+      "các hạn chế (n)",
+      "mang tính hạn chế (adj)",
+      "bị hạn chế (V-ed)",
+      "hạn chế (v, ngôi thứ ba số ít)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Ngày 16 tháng 7, 20—\n\nPhòng Dịch vụ khách hàng\nNational Bank of Augusta\n1398 State Street\nAugusta, MD\n\nKính gửi Phòng Dịch vụ khách hàng,\n\nTôi là khách hàng mới của quý ngân hàng. Tôi đã mở tài khoản tại đây vào tháng trước và vừa nhận được bản sao kê hằng tháng đầu tiên. Tôi thấy có phí dịch vụ đối với ba trong số những tấm séc tôi đã viết. Tôi được hiểu rằng tài khoản này được viết séc miễn phí, nên tôi ngạc nhiên khi thấy khoản phí này. Có lẽ đây là một sự nhầm lẫn. Tôi gửi kèm một bản sao của sao kê. Vui lòng làm rõ vấn đề này giúp tôi. Xin cảm ơn.\n\nTrân trọng,\n\nMarvin Gardner"
+    },
+    {
+     "title": "Thư",
+     "text": "Ngày 3 tháng 8, 20—\n\nMarvin Gardner\n145 Merywood Lane\nAugusta, MD\n\nKính gửi ông Gardner,\n\nChúng tôi vừa nhận được thư của ông hỏi về các khoản phí trong tài khoản. Đúng là tài khoản của ông được viết séc miễn phí, nhưng có một số hạn chế được áp dụng. Ông có thể viết năm tấm séc mỗi tháng mà không mất phí. Vượt quá số đó, ông phải duy trì số dư bình quân tối thiểu $600 trong tài khoản để tiếp tục được viết séc miễn phí. Vì số dư bình quân của ông tháng trước chỉ là $435, ông chỉ được hưởng năm tấm séc miễn phí. Phí dịch vụ đã được áp dụng cho những tấm séc ông viết vượt quá mức đó. Tôi hy vọng lời giải thích này làm ông hài lòng.\n\nNhân dịp này, tôi muốn chắc chắn rằng ông biết về những dịch vụ khác mà ông có thể sử dụng với tài khoản của mình. Ông có thể đăng ký để các hoá đơn điện nước hằng tháng được trừ từ tài khoản. Ông cũng đủ điều kiện vay những khoản tiền nhỏ từ ngân hàng với lãi suất thấp. Nếu ông quan tâm đến những dịch vụ này hoặc bất kỳ dịch vụ nào khác, mời ông ghé ngân hàng, và một nhân viên sẽ sẵn lòng giải thích mọi chi tiết cho ông. Cảm ơn ông đã là khách hàng của National Bank of Augusta.\n\nTrân trọng,\n\nEloise Lockwood\nNhân viên Dịch vụ khách hàng"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Vì sao ông Gardner viết lá thư này?",
+     "opts": [
+      "Để thanh toán các hoá đơn điện nước hằng tháng.",
+      "Để tìm hiểu về việc vay tiền.",
+      "Để hỏi về bản sao kê hằng tháng của mình.",
+      "Để đặt một số séc miễn phí."
+     ]
+    },
+    "20": {
+     "q": "Ông ấy mở tài khoản tại National Bank of Augusta khi nào?",
+     "opts": [
+      "Tháng 5.",
+      "Tháng 6.",
+      "Tháng 7.",
+      "Tháng 8."
+     ]
+    },
+    "21": {
+     "q": "Tháng trước ông ấy đã viết bao nhiêu tấm séc?",
+     "opts": [
+      "Ba.",
+      "Năm.",
+      "Sáu.",
+      "Tám."
+     ]
+    },
+    "22": {
+     "q": "Từ “restrictions” trong lá thư thứ hai gần nghĩa nhất với",
+     "opts": [
+      "những giới hạn",
+      "các khoản phí",
+      "khách hàng",
+      "các con số"
+     ]
+    },
+    "23": {
+     "q": "Từ “deducted” trong lá thư thứ hai gần nghĩa nhất với",
+     "opts": [
+      "được vay mượn",
+      "được đính kèm",
+      "bị trừ đi",
+      "được cộng thêm"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,4349 @@
+[
+{
+"test": 1,
+"items": [
+{
+"id": "T01-01",
+"part": 1,
+"q": 1,
+"audio": "T01-01.mp3",
+"speakers": [],
+"options": {
+"A": "The signers are having a party.",
+"B": "The men are signing an agreement.",
+"C": "The provisions are in the cabinet.",
+"D": "The cancelled flight is on the tarmac."
+},
+"answer": "B",
+"image": "T01-01.jpg"
+},
+{
+"id": "T01-02",
+"part": 2,
+"q": 2,
+"audio": "T01-02.mp3",
+"speakers": [],
+"question": "You were engaged when you bought the car, right?",
+"options": {
+"A": "Yes, it's in the cage by the cart.",
+"B": "No, my fiancé can't drive.",
+"C": "We bought the car in March."
+},
+"answer": "C"
+},
+{
+"id": "T01-03",
+"part": 2,
+"q": 3,
+"audio": "T01-03.mp3",
+"speakers": [],
+"question": "Haven't you resolved that problem yet?",
+"options": {
+"A": "We're working on it.",
+"B": "We have both letters.",
+"C": "You have my assurance."
+},
+"answer": "A"
+},
+{
+"id": "T01-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T01-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "Do you think we will ever resolve our difficulties with the computer company? They keep charging us for extra services that they haven't provided."
+},
+{
+"s": "W",
+"t": "They've assured me several times that they will correct our bills, but they haven't done it yet."
+},
+{
+"s": "M",
+"t": "Last month they charged us for repair services that we never ordered. Maybe we should cancel their services now and find another provider."
+},
+{
+"s": "W",
+"t": "No, we signed an agreement to use their services for only a year. There's just two months left on that contract, then we can sign with a different company."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What problem do the speakers have with the computer company?",
+"options": {
+"A": "It won't renew the contract.",
+"B": "It can't repair the computer.",
+"C": "It sends incorrect bills.",
+"D": "It charges them for extra spare parts."
+},
+"answer": "C"
+},
+{
+"q": 5,
+"question": "When will the contract run out?",
+"options": {
+"A": "In two months.",
+"B": "In nine months.",
+"C": "In one year.",
+"D": "In four years."
+},
+"answer": "A"
+},
+{
+"q": 6,
+"question": "What does the woman suggest doing?",
+"options": {
+"A": "Asking the company to write a new contract.",
+"B": "Canceling the contract.",
+"C": "Renewing the contract.",
+"D": "Waiting until the contract runs out."
+},
+"answer": "D"
+}
+]
+},
+{
+"id": "T01-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T01-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "The last provision in the contract states that if either party determines it is in his best interest to cancel the contract, he is obligated to inform the other immediately of his intention. If you both agree, we can specify that the canceling party must communicate his intent at least thirty days prior to cancellation. All the rest seems to be in order. I can have my assistant write up the agreement and have it ready for the two of you to sign at the end of the week."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Who is talking?",
+"options": {
+"A": "A lawyer.",
+"B": "An upset signer of the contract.",
+"C": "A secretary.",
+"D": "Someone who has canceled his agreement."
+},
+"answer": "A"
+},
+{
+"q": 8,
+"question": "Which part of the contract are they looking at?",
+"options": {
+"A": "A cancellation clause.",
+"B": "The assurance of quality.",
+"C": "The agreement on payment.",
+"D": "A provision in case of bankruptcy."
+},
+"answer": "A"
+},
+{
+"q": 9,
+"question": "When can the parties sign the contract?",
+"options": {
+"A": "In two days.",
+"B": "At the end of the week.",
+"C": "Next week.",
+"D": "In thirty days."
+},
+"answer": "B"
+}
+]
+}
+]
+},
+{
+"test": 12,
+"items": [
+{
+"id": "T12-01",
+"part": 1,
+"q": 1,
+"audio": "T12-01.mp3",
+"speakers": [],
+"options": {
+"A": "The applicant is called in for an interview.",
+"B": "The expert is putting on his coat.",
+"C": "The sick cat is hiding its weakness.",
+"D": "The room is ready for a party."
+},
+"answer": "A",
+"image": "T12-01.jpg"
+},
+{
+"id": "T12-02",
+"part": 2,
+"q": 2,
+"audio": "T12-02.mp3",
+"speakers": [],
+"question": "Can I mail in this application?",
+"options": {
+"A": "Yes, the address is on the last page.",
+"B": "It's not applicable.",
+"C": "It doesn't apply here."
+},
+"answer": "A"
+},
+{
+"id": "T12-03",
+"part": 2,
+"q": 3,
+"audio": "T12-03.mp3",
+"speakers": [],
+"question": "Are you ready for the written test?",
+"options": {
+"A": "The test is administered by computer.",
+"B": "My score was sent in the mail.",
+"C": "Not quite, I don't have a pencil."
+},
+"answer": "C"
+},
+{
+"id": "T12-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T12-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "Do you remember the first time I applied for a job? I had absolutely no confidence in myself."
+},
+{
+"s": "M",
+"t": "And look where you are now—a widely respected expert in the field of computer networks."
+},
+{
+"s": "W",
+"t": "Isn't it interesting how we change and grow. I was hesitant to go on my first job interview because I didn't think I could present myself well. I was sure no one would hire me."
+},
+{
+"s": "M",
+"t": "And now you're asked to speak at conferences all over the country. In fact, I'd like to ask you to help me out with planning a workshop I have to give next week."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What do people think about the woman now?",
+"options": {
+"A": "She has no confidence.",
+"B": "She is an expert.",
+"C": "She is a beginner at networking.",
+"D": "Her computer skills are weak."
+},
+"answer": "B"
+},
+{
+"q": 5,
+"question": "What was the woman hesitant to do?",
+"options": {
+"A": "Apply for a job.",
+"B": "Use a computer.",
+"C": "Give a presentation.",
+"D": "Go to a job interview."
+},
+"answer": "D"
+},
+{
+"q": 6,
+"question": "What does the man want the woman to do?",
+"options": {
+"A": "Help him with a workshop.",
+"B": "Speak at a conference.",
+"C": "Give him some change.",
+"D": "Hire him."
+},
+"answer": "A"
+}
+]
+},
+{
+"id": "T12-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T12-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Thank you for calling the Salvo Human Resources Department Job Hotline. Salvo is currently looking to hire people with a background in Asian Languages as well as software design. To hear about this special opportunity, press one. To listen to job descriptions for all of our current job openings, press two. To request an application, press three. To follow up on your application status, press four. To learn the location of a Salvo Employment Presentation in a city near you, press five. Please have a pen and paper by the phone and be ready to record the relevant information."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Who would call in to this hotline?",
+"options": {
+"A": "An expert in Salvo's product line.",
+"B": "An employer.",
+"C": "A human resources presenter.",
+"D": "A job seeker."
+},
+"answer": "D"
+},
+{
+"q": 8,
+"question": "What is the purpose of this recording?",
+"options": {
+"A": "To inform callers about Salvo.",
+"B": "To explain to callers what they can do.",
+"C": "To present the company's philosophy.",
+"D": "To give background information about a product problem."
+},
+"answer": "B"
+},
+{
+"q": 9,
+"question": "What kind of people is Salvo currently looking for?",
+"options": {
+"A": "Fashion designers.",
+"B": "Foreign language speakers.",
+"C": "Human resource experts.",
+"D": "Software users."
+},
+"answer": "B"
+}
+]
+}
+]
+},
+{
+"test": 26,
+"items": [
+{
+"id": "T26-01",
+"part": 1,
+"q": 1,
+"audio": "T26-01.mp3",
+"speakers": [],
+"options": {
+"A": "They're scrutinizing the drawings.",
+"B": "They're moving up the ladder.",
+"C": "They're concentrating on the pathway.",
+"D": "They're working in the street."
+},
+"answer": "A",
+"image": "T26-01.jpg"
+},
+{
+"id": "T26-02",
+"part": 2,
+"q": 2,
+"audio": "T26-02.mp3",
+"speakers": [],
+"question": "Where is your new office?",
+"options": {
+"A": "It's adjacent to the lobby.",
+"B": "I moved up to a new position.",
+"C": "I'm open to it."
+},
+"answer": "A"
+},
+{
+"id": "T26-03",
+"part": 2,
+"q": 3,
+"audio": "T26-03.mp3",
+"speakers": [],
+"question": "Is your boss open to new ideas?",
+"options": {
+"A": "Yes, I like to keep the window open.",
+"B": "Yes, it opens early every day.",
+"C": "Yes, she always listens to my proposals."
+},
+"answer": "C"
+},
+{
+"id": "T26-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T26-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "I hear the remodeling of the office lobby will start soon. I hope the new lobby ends up more conducive to conversation than our current lobby is."
+},
+{
+"s": "W",
+"t": "I've spent a lot of time scrutinizing the plans for the new lobby, and I'm quite pleased. I think it will be everything you hope for."
+},
+{
+"s": "M",
+"t": "Good. And I hope the remodeling work doesn't take too long. I am afraid it will be disruptive to our business."
+},
+{
+"s": "W",
+"t": "It shouldn't take more than a few weeks. It will be finished by the middle of next month."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What does the man think of the current lobby?",
+"options": {
+"A": "People conduct a lot of conversations there.",
+"B": "It's quite pleasant.",
+"C": "More people should use it.",
+"D": "It's not a good place for conversations."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "What might be disruptive to the business?",
+"options": {
+"A": "Loud conversations in the lobby.",
+"B": "Remodeling work.",
+"C": "The need to scrutinize plans.",
+"D": "A heavy workload."
+},
+"answer": "B"
+},
+{
+"q": 6,
+"question": "When will the new lobby be finished?",
+"options": {
+"A": "This afternoon.",
+"B": "In two weeks.",
+"C": "Next month.",
+"D": "In four months."
+},
+"answer": "C"
+}
+]
+},
+{
+"id": "T26-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T26-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "The design of an office can contribute a great deal to employee productivity. It is important to plan your office space so that it is conducive to collaboration, yet at the same time allows staff members to concentrate on their work. Many companies opt for a design that includes several smaller offices adjacent to a lobby rather than one large one, as they find the level of activity in an open office is often disruptive to work. At the same time, it is also important to include at least one larger work room so that staff members can work collaboratively. Such spaces would be used for meetings, team work on projects, and the like."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What is this talk about?",
+"options": {
+"A": "How to encourage collaboration.",
+"B": "How to increase productivity.",
+"C": "How to concentrate.",
+"D": "How to design an office."
+},
+"answer": "D"
+},
+{
+"q": 8,
+"question": "What is the problem with a large, open office?",
+"options": {
+"A": "It isn't conducive to collaboration.",
+"B": "It doesn't include options.",
+"C": "Work is easily disrupted.",
+"D": "It isn't adjacent to a lobby."
+},
+"answer": "C"
+},
+{
+"q": 9,
+"question": "Why is it important to have a large work room?",
+"options": {
+"A": "To allow staff members to work together.",
+"B": "To maintain a high level of activity.",
+"C": "To increase concentration.",
+"D": "To have a more attractive design."
+},
+"answer": "A"
+}
+]
+}
+]
+},
+{
+"test": 27,
+"items": [
+{
+"id": "T27-01",
+"part": 1,
+"q": 1,
+"audio": "T27-01.mp3",
+"speakers": [],
+"options": {
+"A": "The periodicals are on the stand.",
+"B": "The cars are going ahead.",
+"C": "The waste basket is under the table.",
+"D": "The meeting is adhering to an agenda."
+},
+"answer": "D",
+"image": "T27-01.jpg"
+},
+{
+"id": "T27-02",
+"part": 2,
+"q": 2,
+"audio": "T27-02.mp3",
+"speakers": [],
+"question": "Do your staff members meet periodically?",
+"options": {
+"A": "They read several newspapers and magazines.",
+"B": "I haven't seen him for quite a long period.",
+"C": "We have a meeting every Friday."
+},
+"answer": "C"
+},
+{
+"id": "T27-03",
+"part": 2,
+"q": 3,
+"audio": "T27-03.mp3",
+"speakers": [],
+"question": "How did the meeting go?",
+"options": {
+"A": "It was right after lunch.",
+"B": "It was in the boardroom.",
+"C": "It was a real waste of time."
+},
+"answer": "C"
+},
+{
+"id": "T27-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T27-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "That meeting was such a waste of time."
+},
+{
+"s": "W",
+"t": "You're right. It was too lengthy, and we didn't accomplish anything."
+},
+{
+"s": "M",
+"t": "We were in there for three hours, and no one even brought up the most important matters on the agenda. Next time there's one of these meetings, remind me not to attend it."
+},
+{
+"s": "W",
+"t": "I'm with you. I don't plan to go to another one of these meetings, either."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What do the speakers say about the meeting?",
+"options": {
+"A": "They had a good time.",
+"B": "A lot was accomplished.",
+"C": "Important matters were discussed.",
+"D": "It was too long."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "How long did the meeting last?",
+"options": {
+"A": "Two hours.",
+"B": "Three hours.",
+"C": "Four hours.",
+"D": "Nine hours."
+},
+"answer": "B"
+},
+{
+"q": 6,
+"question": "What will the speakers do the next time there is a meeting?",
+"options": {
+"A": "Look at the agenda.",
+"B": "Accomplish more things.",
+"C": "Avoid attending it.",
+"D": "Plan it better."
+},
+"answer": "C"
+}
+]
+},
+{
+"id": "T27-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T27-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "In order to keep everyone from feeling that this meeting is a waste of time, I've developed the following guidelines. Please adhere to them. One: Please discuss only the items on the agenda. This is not the time to bring up irrelevant or personal matters. Two: Please do not make unnecessarily lengthy speeches. Make your point as quickly and clearly as possible. Three: My goal is to conclude this meeting by four thirty. We will be able to do this if we all follow the guidelines. Thank you for your cooperation."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What is this talk about?",
+"options": {
+"A": "How to have a better staff meeting.",
+"B": "How to make speeches.",
+"C": "How to write an agenda.",
+"D": "How to develop guidelines."
+},
+"answer": "A"
+},
+{
+"q": 8,
+"question": "What are the listeners asked to do?",
+"options": {
+"A": "Make long speeches.",
+"B": "Discuss personal matters.",
+"C": "Bring something to the meeting.",
+"D": "Follow the agenda."
+},
+"answer": "D"
+},
+{
+"q": 9,
+"question": "What will happen at 4:30?",
+"options": {
+"A": "The meeting will end.",
+"B": "Goals will be discussed.",
+"C": "Guidelines will be presented.",
+"D": "A new item will be introduced."
+},
+"answer": "A"
+}
+]
+}
+]
+},
+{
+"test": 28,
+"items": [
+{
+"id": "T28-01",
+"part": 1,
+"q": 1,
+"audio": "T28-01.mp3",
+"speakers": [],
+"options": {
+"A": "She's trying on a new garment.",
+"B": "She's taking back damaged goods to the store.",
+"C": "She's inspecting the products for defects.",
+"D": "She's throwing out her uniform."
+},
+"answer": "C",
+"image": "T28-01.jpg"
+},
+{
+"id": "T28-02",
+"part": 2,
+"q": 2,
+"audio": "T28-02.mp3",
+"speakers": [],
+"question": "Which brand is better?",
+"options": {
+"A": "I love the music that band plays.",
+"B": "Most of our customers prefer this one.",
+"C": "No, I don't understand this letter."
+},
+"answer": "B"
+},
+{
+"id": "T28-03",
+"part": 2,
+"q": 3,
+"audio": "T28-03.mp3",
+"speakers": [],
+"question": "Is this coat water repellent?",
+"options": {
+"A": "Yes, this water tastes excellent.",
+"B": "Yes, it will keep you very dry.",
+"C": "Yes, you can wash it with soap and water."
+},
+"answer": "B"
+},
+{
+"id": "T28-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T28-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "What does the company do with garments that have defects in them?"
+},
+{
+"s": "W",
+"t": "If the defects aren't too bad, we change the brand name and sell them in discount stores. You can find our skirts all over the country under different names."
+},
+{
+"s": "M",
+"t": "That's certainly more profitable than throwing them away. Do many of your garments end up that way?"
+},
+{
+"s": "W",
+"t": "We find that about fifteen percent of them end up with defects. We sell our skirts at all the better women's clothing stores, so they have to conform to high standards."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What does the company do with garments that have defects?",
+"options": {
+"A": "It exchanges them for better products.",
+"B": "It throws them out.",
+"C": "It stores them at the factory.",
+"D": "It sells them at a discount."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "How many of the garments end up with defects?",
+"options": {
+"A": "15 percent.",
+"B": "16 percent.",
+"C": "50 percent.",
+"D": "60 percent."
+},
+"answer": "A"
+},
+{
+"q": 6,
+"question": "What type of garment does the company manufacture?",
+"options": {
+"A": "Shirts.",
+"B": "Skirts.",
+"C": "Sweaters.",
+"D": "Uniforms."
+},
+"answer": "B"
+}
+]
+},
+{
+"id": "T28-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T28-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "We assure you that all our products go through strict quality control. All defective products are thrown out before they leave the factory. You can be sure that all our products that reach the store have been thoroughly inspected to make sure they conform to our high quality standards. If for any reason, however, you perceive a defect in one of our products or are not completely satisfied with it for any reason at all, you can take it back to the store for a one hundred percent refund, no questions asked."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Who is this talk directed at?",
+"options": {
+"A": "Store employees.",
+"B": "Factory workers.",
+"C": "Product inspectors.",
+"D": "Customers."
+},
+"answer": "D"
+},
+{
+"q": 8,
+"question": "When is a product inspected?",
+"options": {
+"A": "When it reaches the store.",
+"B": "Before it leaves the factory.",
+"C": "Before the customer takes it home.",
+"D": "When the customer returns it."
+},
+"answer": "B"
+},
+{
+"q": 9,
+"question": "What can a customer do with a defective product?",
+"options": {
+"A": "Ask for a new product in exchange.",
+"B": "Send it back to the factory.",
+"C": "Show it to an inspector.",
+"D": "Return it to the store."
+},
+"answer": "D"
+}
+]
+}
+]
+},
+{
+"test": 29,
+"items": [
+{
+"id": "T29-01",
+"part": 1,
+"q": 1,
+"audio": "T29-01.mp3",
+"speakers": [],
+"options": {
+"A": "She's ascertaining the time of the flight.",
+"B": "She's examining the contents of the test tube.",
+"C": "She's experimenting with a new way home.",
+"D": "She's solving a crossword puzzle."
+},
+"answer": "B",
+"image": "T29-01.jpg"
+},
+{
+"id": "T29-02",
+"part": 2,
+"q": 2,
+"audio": "T29-02.mp3",
+"speakers": [],
+"question": "How long have you worked as a supervisor?",
+"options": {
+"A": "I like it very much.",
+"B": "He doesn't have an advisor.",
+"C": "For almost a decade."
+},
+"answer": "C"
+},
+{
+"id": "T29-03",
+"part": 2,
+"q": 3,
+"audio": "T29-03.mp3",
+"speakers": [],
+"question": "What kind of responsibilities does Jim have at his new job?",
+"options": {
+"A": "He supervises the entire department.",
+"B": "He's a fairly responsive person.",
+"C": "He's responding very well."
+},
+"answer": "A"
+},
+{
+"id": "T29-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T29-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "We need to examine the data for our Binky doll sales before we decide how to modify it."
+},
+{
+"s": "M",
+"t": "Several companies have successfully experimented with modifications such as bright colors and noisemakers."
+},
+{
+"s": "W",
+"t": "Consumers today are anxious about inflation so our next modification should be to make the doll cheaper. I think if we lower the price by fifteen percent, we can increase sales by thirty percent or more."
+},
+{
+"s": "M",
+"t": "Maybe so, but you can't just assume those figures. You need to do some systematic price and sales research first."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What does the woman want to do with the doll?",
+"options": {
+"A": "Make it less expensive.",
+"B": "Examine it.",
+"C": "Change its color.",
+"D": "Add a noisemaker."
+},
+"answer": "A"
+},
+{
+"q": 5,
+"question": "How much does the woman think that sales will increase?",
+"options": {
+"A": "13 percent.",
+"B": "15 percent.",
+"C": "30 percent.",
+"D": "40 percent."
+},
+"answer": "C"
+},
+{
+"q": 6,
+"question": "What does the man suggest that the woman do?",
+"options": {
+"A": "Search for a bigger doll.",
+"B": "Research prices and sales.",
+"C": "Give the doll a new figure.",
+"D": "Hire more salespeople."
+},
+"answer": "B"
+}
+]
+},
+{
+"id": "T29-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T29-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "This product has been on the market for over two decades, and it continues to sell well. Researchers aren't sure of the reason for this. They have examined hundreds of pages of market data but haven't ascertained an exact reason for the product's popularity. Is it the low price or the wide availability? Perhaps it is the consumers' familiarity with it. Researchers don't know which factors are responsible, but consumers continue to buy the product as it enters its twenty-second year on the market. In fact, it is the most popular product of its kind for teenagers, and far outsells similar products aimed at men, women, and children."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Why is the product popular?",
+"options": {
+"A": "It has a low price.",
+"B": "People are familiar with it.",
+"C": "It is available everywhere.",
+"D": "Nobody is sure of the reason."
+},
+"answer": "D"
+},
+{
+"q": 8,
+"question": "How long has the product been on the market?",
+"options": {
+"A": "Exactly two years.",
+"B": "Exactly twenty years.",
+"C": "More than twenty years.",
+"D": "About ten years."
+},
+"answer": "C"
+},
+{
+"q": 9,
+"question": "Who buys the product?",
+"options": {
+"A": "Children.",
+"B": "Teenagers.",
+"C": "Men and women.",
+"D": "People of all ages."
+},
+"answer": "B"
+}
+]
+}
+]
+},
+{
+"test": 30,
+"items": [
+{
+"id": "T30-01",
+"part": 1,
+"q": 1,
+"audio": "T30-01.mp3",
+"speakers": [],
+"options": {
+"A": "The woman is apprehensive about signing the lease.",
+"B": "The couple is due to arrive any minute.",
+"C": "The man is trying to get out of the building.",
+"D": "The occupancy rate for this room is 450."
+},
+"answer": "A",
+"image": "T30-01.jpg"
+},
+{
+"id": "T30-02",
+"part": 2,
+"q": 2,
+"audio": "T30-02.mp3",
+"speakers": [],
+"question": "Who are the occupants on the second floor?",
+"options": {
+"A": "They'll take occupancy next week.",
+"B": "Two lawyers' offices.",
+"C": "No, we only occupy the first floor."
+},
+"answer": "B"
+},
+{
+"id": "T30-03",
+"part": 2,
+"q": 3,
+"audio": "T30-03.mp3",
+"speakers": [],
+"question": "Is the building in good condition?",
+"options": {
+"A": "Yes, the landlord keeps it in good repair.",
+"B": "Yes, it's near all the bus routes.",
+"C": "Yes, all the tenants are very nice."
+},
+"answer": "A"
+},
+{
+"id": "T30-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T30-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "I understand that we may be able to get out of this unfortunate circumstance."
+},
+{
+"s": "W",
+"t": "Yes, under certain conditions a clause in your contract may not be valid."
+},
+{
+"s": "M",
+"t": "I'll pay you whatever it takes to get us out of this legally. I don't want to be subjected to any lawsuit."
+},
+{
+"s": "W",
+"t": "You don't need to be apprehensive about that. Due to the poorly written clause, you have the option to get out of the contract if you decide to do so by the end of the month."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What does the man want to do?",
+"options": {
+"A": "Validate his signature.",
+"B": "Sign a contract.",
+"C": "Become a lawyer.",
+"D": "Get out of a lease."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "What is he afraid of?",
+"options": {
+"A": "Wearing the wrong suit.",
+"B": "Paying too much money.",
+"C": "Making the wrong decision.",
+"D": "Being sued."
+},
+"answer": "D"
+},
+{
+"q": 6,
+"question": "When does he have to make a decision?",
+"options": {
+"A": "Before 10:00.",
+"B": "Before the end of the month.",
+"C": "In four months.",
+"D": "In ten months."
+},
+"answer": "B"
+}
+]
+},
+{
+"id": "T30-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T30-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Before you sign a lease on a space for your business, make sure you have chosen the best location. Look for the indicators of a neighborhood that is good for business. Are there other, successful businesses occupying spaces nearby? Is there access to public transportation? Is the area attractive to customers and clients? If the conditions don't look right for your business, look into other options. Don't lock yourself into a long-term lease on a space that isn't right for you. Once you have found the best space for your business, then you can look at signing a long-term lease. Rental rates often fluctuate. If you sign a lease for five years, then you are guaranteed a rent you can afford."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Who is the audience for this talk?",
+"options": {
+"A": "Customers and clients.",
+"B": "Landlords.",
+"C": "Lawyers.",
+"D": "Tenants."
+},
+"answer": "D"
+},
+{
+"q": 8,
+"question": "What should a business owner do before signing a lease?",
+"options": {
+"A": "Make sure her business is successful.",
+"B": "Look at the neighborhood.",
+"C": "Get more customers.",
+"D": "Occupy the space."
+},
+"answer": "B"
+},
+{
+"q": 9,
+"question": "What length of time does the speaker recommend for a lease?",
+"options": {
+"A": "Four years.",
+"B": "Five years.",
+"C": "Nine years.",
+"D": "Ten years."
+},
+"answer": "B"
+}
+]
+}
+]
+},
+{
+"test": 31,
+"items": [
+{
+"id": "T31-01",
+"part": 1,
+"q": 1,
+"audio": "T31-01.mp3",
+"speakers": [],
+"options": {
+"A": "They're relying on the waiter's suggestions.",
+"B": "They're guiding the man through the mall.",
+"C": "They're arriving at an empty restaurant.",
+"D": "They're securing the cloth to the table."
+},
+"answer": "A",
+"image": "T31-01.jpg"
+},
+{
+"id": "T31-02",
+"part": 2,
+"q": 2,
+"audio": "T31-02.mp3",
+"speakers": [],
+"question": "How can I secure reservations at such a popular restaurant?",
+"options": {
+"A": "Call early in the day.",
+"B": "You can feel secure at that restaurant.",
+"C": "I can recommend a popular restaurant."
+},
+"answer": "A"
+},
+{
+"id": "T31-03",
+"part": 2,
+"q": 3,
+"audio": "T31-03.mp3",
+"speakers": [],
+"question": "How can I choose a good restaurant?",
+"options": {
+"A": "Look in the restaurant guide.",
+"B": "I never refuse food at a restaurant.",
+"C": "Yes, it's a very good restaurant."
+},
+"answer": "A"
+},
+{
+"id": "T31-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T31-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "The woman who writes the weekly restaurant reviews for the local newspaper has published a guide to local restaurants."
+},
+{
+"s": "M",
+"t": "That won't be too helpful. I don't think the same food appeals to her as appeals to me."
+},
+{
+"s": "W",
+"t": "I know what you mean. There's a lot of subjectivity in reviewing restaurants."
+},
+{
+"s": "M",
+"t": "Yes, I usually don't bother reading the reviews. I often eat out on weekends, but I rely on my coworkers to suggest good places to eat. They're familiar with a lot of the restaurants in the city."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "How often do restaurant reviews appear in the local newspaper?",
+"options": {
+"A": "Every day.",
+"B": "Every week.",
+"C": "Every month.",
+"D": "Every year."
+},
+"answer": "B"
+},
+{
+"q": 5,
+"question": "What is the speakers' opinion of restaurant reviews?",
+"options": {
+"A": "They are appealing.",
+"B": "They are usually helpful.",
+"C": "They are very subjective.",
+"D": "They are mean."
+},
+"answer": "C"
+},
+{
+"q": 6,
+"question": "Who recommends restaurants to the man?",
+"options": {
+"A": "His friends.",
+"B": "His mother.",
+"C": "His brother.",
+"D": "His coworkers."
+},
+"answer": "D"
+}
+]
+},
+{
+"id": "T31-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T31-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Good afternoon. I am calling from the Patio Terrace Restaurant about your request for a reservation. I have secured a reservation for you at 8:30 P.M. tomorrow evening. Please arrive on time. We have a bar where you can enjoy appetizers and mixed drinks before dinner. If that idea appeals to you, I suggest arriving at seven thirty or eight o'clock. We have a parking lot in back for the exclusive use of our customers. Are you familiar with our location, or will you need directions?"
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Where is the listener now?",
+"options": {
+"A": "At home.",
+"B": "In the bar.",
+"C": "At the restaurant.",
+"D": "In the parking lot."
+},
+"answer": "A"
+},
+{
+"q": 8,
+"question": "What does the speaker suggest?",
+"options": {
+"A": "Driving to the restaurant.",
+"B": "Arriving early for drinks.",
+"C": "Making a reservation.",
+"D": "Bringing a big appetite."
+},
+"answer": "B"
+},
+{
+"q": 9,
+"question": "What time is the reservation for?",
+"options": {
+"A": "7:30.",
+"B": "8:00.",
+"C": "8:30.",
+"D": "11:00."
+},
+"answer": "C"
+}
+]
+}
+]
+},
+{
+"test": 32,
+"items": [
+{
+"id": "T32-01",
+"part": 1,
+"q": 1,
+"audio": "T32-01.mp3",
+"speakers": [],
+"options": {
+"A": "The chef is adding ingredients to his list.",
+"B": "The patron is waiting to be served.",
+"C": "The forecaster is making a prediction.",
+"D": "The judge is consulting with the lawyers."
+},
+"answer": "B",
+"image": "T32-01.jpg"
+},
+{
+"id": "T32-02",
+"part": 2,
+"q": 2,
+"audio": "T32-02.mp3",
+"speakers": [],
+"question": "What kinds of flavors does the chef use?",
+"options": {
+"A": "I don't like this kind of food.",
+"B": "She uses a blend of Asian spices.",
+"C": "Yes, the food is very flavorful."
+},
+"answer": "B"
+},
+{
+"id": "T32-03",
+"part": 2,
+"q": 3,
+"audio": "T32-03.mp3",
+"speakers": [],
+"question": "Can you judge a restaurant just by looking at the menu?",
+"options": {
+"A": "No, the judge didn't like that restaurant.",
+"B": "No, I haven't looked at the menu yet.",
+"C": "No, I think you have to eat there first."
+},
+"answer": "C"
+},
+{
+"id": "T32-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T32-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "This restaurant reminds me of the one we visited on vacation last year. I think they use many of the same ingredients in the dishes."
+},
+{
+"s": "W",
+"t": "You're right. The flavor of the dishes is similar. The food here is really quite tasty."
+},
+{
+"s": "M",
+"t": "It's fantastic. Let's not forget where this restaurant is so we can come back again and try some more dishes."
+},
+{
+"s": "W",
+"t": "This place just opened up last week, I think, but the food is so delicious I predict that it will have a lot of patrons very soon."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What are the speakers discussing?",
+"options": {
+"A": "The flavor of the food.",
+"B": "Their last vacation.",
+"C": "The restaurant décor.",
+"D": "The serving dishes."
+},
+"answer": "A"
+},
+{
+"q": 5,
+"question": "What does the man want to do?",
+"options": {
+"A": "Take a rest.",
+"B": "Return to the restaurant.",
+"C": "Forget about the restaurant.",
+"D": "Get a new set of dishes."
+},
+"answer": "B"
+},
+{
+"q": 6,
+"question": "What does the woman predict?",
+"options": {
+"A": "The restaurant will close soon.",
+"B": "The flavor of the dishes will improve.",
+"C": "The waiter will be very patient.",
+"D": "The restaurant will become popular."
+},
+"answer": "D"
+}
+]
+},
+{
+"id": "T32-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T32-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "I'm sorry for the delay. I'm sure you thought I'd forgotten your order. The problem is, we have a new assistant chef, and he's mixed up everything in the kitchen. It will take a while longer for your meal to be ready, but we want to keep all our patrons happy so I'd be happy to bring you some free appetizers while you wait. It won't be too much longer. Your food should be on the table in about fifteen minutes or so. And I predict that when you finally get your meal, you'll judge that our chef's cooking is worth the wait."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Who is speaking?",
+"options": {
+"A": "The kitchen assistant.",
+"B": "The head chef.",
+"C": "A patron.",
+"D": "A waitress."
+},
+"answer": "D"
+},
+{
+"q": 8,
+"question": "What does the speaker offer?",
+"options": {
+"A": "To cook the meal.",
+"B": "To take the order.",
+"C": "To bring some free food.",
+"D": "To serve water."
+},
+"answer": "C"
+},
+{
+"q": 9,
+"question": "When will the food be ready?",
+"options": {
+"A": "In 2 minutes.",
+"B": "In 8 minutes.",
+"C": "In 15 minutes.",
+"D": "In 50 minutes."
+},
+"answer": "C"
+}
+]
+}
+]
+},
+{
+"test": 33,
+"items": [
+{
+"id": "T33-01",
+"part": 1,
+"q": 1,
+"audio": "T33-01.mp3",
+"speakers": [],
+"options": {
+"A": "The customer is settling the bill.",
+"B": "The waiter is picking up the glass.",
+"C": "The individual is ordering his lunch.",
+"D": "The patron is making a fist."
+},
+"answer": "C",
+"image": "T33-01.jpg"
+},
+{
+"id": "T33-02",
+"part": 2,
+"q": 2,
+"audio": "T33-02.mp3",
+"speakers": [],
+"question": "Does your restaurant have free delivery?",
+"options": {
+"A": "Yes, deliveries are free on orders of ten dollars or more.",
+"B": "Yes, we charge a fee for that service.",
+"C": "Yes, we make deliveries after three."
+},
+"answer": "A"
+},
+{
+"id": "T33-03",
+"part": 2,
+"q": 3,
+"audio": "T33-03.mp3",
+"speakers": [],
+"question": "Would you like that order delivered, or will you pick it up?",
+"options": {
+"A": "Yes, please pick it up.",
+"B": "I'll pick it up in half an hour.",
+"C": "Pick up after yourself."
+},
+"answer": "B"
+},
+{
+"id": "T33-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T33-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "Will you please arrange for an elegant lunch to be delivered to the office during the regional manager's visit?"
+},
+{
+"s": "W",
+"t": "That's such an annoying burden. It always falls to me to arrange these things. Why don't you just go to a restaurant?"
+},
+{
+"s": "M",
+"t": "I need to show our impressive sales data during lunch and can't show slides at a restaurant."
+},
+{
+"s": "W",
+"t": "All right, then. I'll call the restaurant soon, and I'll ask for the lunch to be delivered by one o'clock. I suppose you'll want it served in the conference room."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "Why does the man want to have lunch at the office?",
+"options": {
+"A": "It is burdensome to leave the office.",
+"B": "He has a bad impression of the restaurant.",
+"C": "The office is more elegant than the restaurant.",
+"D": "He wants to show slides during lunch."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "Who will the man have lunch with?",
+"options": {
+"A": "The woman.",
+"B": "The sales staff.",
+"C": "The regional manager.",
+"D": "The conference attendees."
+},
+"answer": "C"
+},
+{
+"q": 6,
+"question": "What time will lunch be delivered?",
+"options": {
+"A": "Noon.",
+"B": "1:00.",
+"C": "1:30.",
+"D": "2:00."
+},
+"answer": "B"
+}
+]
+},
+{
+"id": "T33-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T33-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Don't settle for uninteresting food and slow service. Order your next lunch from the Parkside Café, where speedy service is guaranteed. We're here to meet the needs of busy business people like you, and ordering from us is so easy. Simply make your selection from our list of made-to-order sandwiches and salads, then call in your order, and it will be ready to be picked up in ten minutes, guaranteed. Or have your meal delivered directly to your office. Our delivery fee is just fifteen percent of the price of your order. We handle both individual and group orders."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What takes 10 minutes?",
+"options": {
+"A": "Delivering the order.",
+"B": "Selecting a meal from the list.",
+"C": "Getting the food ready to be picked up.",
+"D": "Making a group order."
+},
+"answer": "C"
+},
+{
+"q": 8,
+"question": "How much does a delivery cost?",
+"options": {
+"A": "15 percent.",
+"B": "50 cents.",
+"C": "It's free.",
+"D": "50 percent."
+},
+"answer": "A"
+},
+{
+"q": 9,
+"question": "What kind of food can be ordered from the Parkside Café?",
+"options": {
+"A": "Rice.",
+"B": "Meat.",
+"C": "Sandwiches.",
+"D": "Ice cream."
+},
+"answer": "C"
+}
+]
+}
+]
+},
+{
+"test": 34,
+"items": [
+{
+"id": "T34-01",
+"part": 1,
+"q": 1,
+"audio": "T34-01.mp3",
+"speakers": [],
+"options": {
+"A": "The chef is instructing the apprentices.",
+"B": "The professionals are chopping the food.",
+"C": "The customers are demanding menus.",
+"D": "The designers are incorporating fish motifs into the décor."
+},
+"answer": "A",
+"image": "T34-01.jpg"
+},
+{
+"id": "T34-02",
+"part": 2,
+"q": 2,
+"audio": "T34-02.mp3",
+"speakers": [],
+"question": "How did you decide to enter the cooking profession?",
+"options": {
+"A": "Yes, I'm still looking for a profession.",
+"B": "The kitchen door is to your right.",
+"C": "I've always wanted to work in a restaurant."
+},
+"answer": "C"
+},
+{
+"id": "T34-03",
+"part": 2,
+"q": 3,
+"audio": "T34-03.mp3",
+"speakers": [],
+"question": "How do you plan to draw new customers to the restaurant?",
+"options": {
+"A": "Yes, I'm accustomed to eating here.",
+"B": "We will expand the menu and offer new specials.",
+"C": "We saw several new customers there."
+},
+"answer": "B"
+},
+{
+"id": "T34-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T34-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "There's been a large influx of new chefs recently. And they're all demanding high salaries."
+},
+{
+"s": "M",
+"t": "Good chefs manage to draw customers into restaurants, so they're worth the salaries they're paid."
+},
+{
+"s": "W",
+"t": "Yes, the good ones are. For a skilled, professional chef, cooking can be quite a profitable career."
+},
+{
+"s": "M",
+"t": "I suppose you're right, though I can't see becoming a chef myself. I have no interest in practicing the culinary arts. But I do enjoy the results of a good chef's work. Let's plan to eat out more often."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "According to the conversation, what do good chefs do?",
+"options": {
+"A": "Demand a lot from their assistants.",
+"B": "Manage their restaurants well.",
+"C": "Attract customers.",
+"D": "Influence new chefs."
+},
+"answer": "C"
+},
+{
+"q": 5,
+"question": "What does the woman think of cooking as a career?",
+"options": {
+"A": "It pays well.",
+"B": "It's hard to manage.",
+"C": "It's not worth the effort.",
+"D": "It's very demanding."
+},
+"answer": "A"
+},
+{
+"q": 6,
+"question": "What does the man plan to do?",
+"options": {
+"A": "Take more rests.",
+"B": "Eat at restaurants more often.",
+"C": "Become a chef.",
+"D": "Practice cooking."
+},
+"answer": "B"
+}
+]
+},
+{
+"id": "T34-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T34-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Are you trying to decide on a profession? Don't forget to consider a career in the culinary arts. Many people find professional cooking to be an excellent outlet for their creativity. It's a demanding but exciting career with numerous opportunities. It is important to become well-trained in this profession. Don't be fooled into thinking that an apprenticeship is enough. People who plan to become chefs should enroll in an accredited culinary school. There they will learn the methods used by the best restaurants all around the world. Graduates of culinary schools become chefs, caterers, cooking instructors, and more. Join the many creative people who have been drawn to the cooking profession. You'll never be bored!"
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Who is this talk for?",
+"options": {
+"A": "Cooking instructors.",
+"B": "People who work in the culinary arts.",
+"C": "People looking for a profession.",
+"D": "Career counselors."
+},
+"answer": "C"
+},
+{
+"q": 8,
+"question": "What kind of people are attracted to the cooking profession?",
+"options": {
+"A": "Bored.",
+"B": "Demanding.",
+"C": "Exciting.",
+"D": "Creative."
+},
+"answer": "D"
+},
+{
+"q": 9,
+"question": "What does the speaker recommend to become a professional chef?",
+"options": {
+"A": "Becoming an apprentice.",
+"B": "Reading cookbooks.",
+"C": "Visiting restaurants around the world.",
+"D": "Attending a culinary school."
+},
+"answer": "D"
+}
+]
+}
+]
+},
+{
+"test": 35,
+"items": [
+{
+"id": "T35-01",
+"part": 1,
+"q": 1,
+"audio": "T35-01.mp3",
+"speakers": [],
+"options": {
+"A": "The exact number of guests is ten.",
+"B": "The location is ideal for a playground.",
+"C": "The regulations limit parking at night.",
+"D": "The banquet is staged in the ballroom."
+},
+"answer": "D",
+"image": "T35-01.jpg"
+},
+{
+"id": "T35-02",
+"part": 2,
+"q": 2,
+"audio": "T35-02.mp3",
+"speakers": [],
+"question": "Can you give me a general idea of the number of guests you expect?",
+"options": {
+"A": "That's the ideal number.",
+"B": "About 150 people will attend.",
+"C": "Generally, I have good expectations."
+},
+"answer": "B"
+},
+{
+"id": "T35-03",
+"part": 2,
+"q": 3,
+"audio": "T35-03.mp3",
+"speakers": [],
+"question": "How much lead time will we need?",
+"options": {
+"A": "The event should last about three or four hours.",
+"B": "I was the leader last time.",
+"C": "The hall has to be reserved a month in advance."
+},
+"answer": "C"
+},
+{
+"id": "T35-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T35-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "I've found the ideal site for our wedding reception. The dimensions are just right, and the manager will assist us with coordinating all the details."
+},
+{
+"s": "W",
+"t": "But you didn't tell me where it is."
+},
+{
+"s": "M",
+"t": "It's at the Berkshire Country Club. It's exactly what we wanted, and there's plenty of parking. I want you to see it right away because we have to sign the contract before the end of the week."
+},
+{
+"s": "W",
+"t": "That won't be hard. I'm free all day. Let's go look at it now."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What are the speakers discussing?",
+"options": {
+"A": "The wedding coordinator.",
+"B": "The place for the wedding reception.",
+"C": "The decorations for the reception.",
+"D": "The wedding date."
+},
+"answer": "B"
+},
+{
+"q": 5,
+"question": "Where does the man want to hold the wedding reception?",
+"options": {
+"A": "At a hotel.",
+"B": "In a park.",
+"C": "At a club.",
+"D": "In his backyard."
+},
+"answer": "C"
+},
+{
+"q": 6,
+"question": "When do they have to sign the contract?",
+"options": {
+"A": "Right now.",
+"B": "Later today.",
+"C": "This week.",
+"D": "In four weeks."
+},
+"answer": "C"
+}
+]
+},
+{
+"id": "T35-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T35-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "I am coordinating the plans for our next big event, the year-end office party. Tom is assisting me, and we have already had several meetings. The event isn't until next month, so we've given ourselves plenty of lead time. Right now we're looking for a site that is in close proximity to the office and isn't too small to stage our event. You all know that the event is informal and that there won't be any ceremony or speeches. However, we will need to have more than just a general idea of how many will attend. We'll need an exact count by the end of the week, so please let us know soon if you plan to attend."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What event is being planned?",
+"options": {
+"A": "A meeting.",
+"B": "An awards ceremony.",
+"C": "A formal dance.",
+"D": "An office party."
+},
+"answer": "D"
+},
+{
+"q": 8,
+"question": "When will the event take place?",
+"options": {
+"A": "Next week.",
+"B": "Next month.",
+"C": "In the afternoon.",
+"D": "Next weekend."
+},
+"answer": "B"
+},
+{
+"q": 9,
+"question": "What kind of site are they looking for?",
+"options": {
+"A": "One that is near the office.",
+"B": "A small one.",
+"C": "One that has a stage.",
+"D": "An inexpensive one."
+},
+"answer": "A"
+}
+]
+}
+]
+},
+{
+"test": 36,
+"items": [
+{
+"id": "T36-01",
+"part": 1,
+"q": 1,
+"audio": "T36-01.mp3",
+"speakers": [],
+"options": {
+"A": "The passengers are waiting for an announcement.",
+"B": "The travel agents are issuing the tickets.",
+"C": "The travelers are claiming their bags.",
+"D": "The flight crew is boarding the plane."
+},
+"answer": "A",
+"image": "T36-01.jpg"
+},
+{
+"id": "T36-02",
+"part": 2,
+"q": 2,
+"audio": "T36-02.mp3",
+"speakers": [],
+"question": "When does the train depart?",
+"options": {
+"A": "In fifteen minutes.",
+"B": "From Gate fifteen.",
+"C": "In another part of the station."
+},
+"answer": "A"
+},
+{
+"id": "T36-03",
+"part": 2,
+"q": 3,
+"audio": "T36-03.mp3",
+"speakers": [],
+"question": "Will a meal be served during the flight?",
+"options": {
+"A": "Yes, I reserved your flight.",
+"B": "No, just beverages and a snack.",
+"C": "Their service is all right."
+},
+"answer": "B"
+},
+{
+"id": "T36-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T36-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "Would you care for another beverage?"
+},
+{
+"s": "M",
+"t": "Is there time? According to my itinerary, we should be landing soon."
+},
+{
+"s": "W",
+"t": "You must have missed the announcement. We've been delayed and won't be landing for another hour."
+},
+{
+"s": "M",
+"t": "An hour? But I was supposed to be ready to board my connecting flight by three o'clock. I'll never make it on time. Now I'll have to change my whole itinerary."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "Who is the man speaking with?",
+"options": {
+"A": "A pilot.",
+"B": "A waitress.",
+"C": "A travel agent.",
+"D": "A flight attendant."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "What does the woman offer the man?",
+"options": {
+"A": "Something to eat.",
+"B": "Something to read.",
+"C": "Something to drink.",
+"D": "Something to listen to."
+},
+"answer": "C"
+},
+{
+"q": 6,
+"question": "When will they arrive?",
+"options": {
+"A": "In one hour.",
+"B": "In two hours.",
+"C": "In three hours.",
+"D": "In four hours."
+},
+"answer": "A"
+}
+]
+},
+{
+"id": "T36-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T36-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Welcome to flight one fifteen. We will begin embarkation in five minutes. Please have a valid passport and ticket ready to show the flight attendant as you board. The itinerary for our trip today includes a thirty-minute stop in Chicago before we continue on to Los Angeles. We are scheduled for takeoff in twenty minutes, and since the captain has announced that he expects no delays in our trip, we should be departing on time. Please remember that once you are on board the plane, use of cell phones is prohibited until after we have taken off. We will begin our beverage service soon after takeoff, and lunch will be served later on. Have a pleasant flight."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What do passengers have to show the flight attendant?",
+"options": {
+"A": "An embarkation card.",
+"B": "A passport.",
+"C": "A trip itinerary.",
+"D": "A boarding pass."
+},
+"answer": "B"
+},
+{
+"q": 8,
+"question": "When will the flight leave?",
+"options": {
+"A": "At 1:15.",
+"B": "In twenty minutes.",
+"C": "At nine o'clock.",
+"D": "In five minutes."
+},
+"answer": "B"
+},
+{
+"q": 9,
+"question": "What is not allowed before takeoff?",
+"options": {
+"A": "Talking on the phone.",
+"B": "Selling things.",
+"C": "Drinking.",
+"D": "Dining."
+},
+"answer": "A"
+}
+]
+}
+]
+},
+{
+"test": 37,
+"items": [
+{
+"id": "T37-01",
+"part": 1,
+"q": 1,
+"audio": "T37-01.mp3",
+"speakers": [],
+"options": {
+"A": "The airline system is on strike.",
+"B": "The tourists are looking for an excursion ticket.",
+"C": "The passengers are arriving at their destination.",
+"D": "The expensive business class section is not crowded."
+},
+"answer": "D",
+"image": "T37-01.jpg"
+},
+{
+"id": "T37-02",
+"part": 2,
+"q": 2,
+"audio": "T37-02.mp3",
+"speakers": [],
+"question": "How can we keep expenses down?",
+"options": {
+"A": "You're right, it's too expensive to keep.",
+"B": "We can use the elevator.",
+"C": "We can fly in economy class."
+},
+"answer": "C"
+},
+{
+"id": "T37-03",
+"part": 2,
+"q": 3,
+"audio": "T37-03.mp3",
+"speakers": [],
+"question": "How long can you extend your stay?",
+"options": {
+"A": "It's a long way away.",
+"B": "I can't spend any more money.",
+"C": "I can stay three more days."
+},
+"answer": "C"
+},
+{
+"id": "T37-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T37-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "The airfares to Australia are quite expensive, and I know you need to economize. Let me see what I can do to get you a better airfare."
+},
+{
+"s": "W",
+"t": "I'll really need a substantial discount to make my trip possible."
+},
+{
+"s": "M",
+"t": "I understand your situation. Now, if you are willing to change your destination and fly into Melbourne rather than Sydney, that would save you some money. And if you extend your trip by just two days, I think I can work out a really good fare for you."
+},
+{
+"s": "W",
+"t": "Fine, fine. The only important thing is that I need to arrive by next Sunday."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What are the speakers discussing?",
+"options": {
+"A": "The length of the trip.",
+"B": "The schedule of the airline.",
+"C": "The cost of the ticket.",
+"D": "The quality of the airline."
+},
+"answer": "C"
+},
+{
+"q": 5,
+"question": "How can the woman get a lower airfare?",
+"options": {
+"A": "By staying for just two days.",
+"B": "By flying to a different city.",
+"C": "By charging it as a work expense.",
+"D": "By changing the day of her arrival."
+},
+"answer": "B"
+},
+{
+"q": 6,
+"question": "When does the woman want to arrive?",
+"options": {
+"A": "Sunday.",
+"B": "Monday.",
+"C": "Tuesday.",
+"D": "Wednesday."
+},
+"answer": "A"
+}
+]
+},
+{
+"id": "T37-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T37-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Thank you for calling Travel Time Travel Agency, your place for economically-priced airline tickets. If your destination is within this country, press one. If your destination is in another country, press two. If you would like to make hotel reservations or travel arrangements other than purchasing airline tickets, press three. We're sorry, information on special excursion rates is not currently available because our computer system is down. Please call back later to find out if the situation has changed."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "How can a client find out about tickets to another country?",
+"options": {
+"A": "Call back later.",
+"B": "Press two.",
+"C": "Use the computer.",
+"D": "Press one."
+},
+"answer": "B"
+},
+{
+"q": 8,
+"question": "What can a client do by pressing three?",
+"options": {
+"A": "Make hotel reservations.",
+"B": "Purchase airline tickets.",
+"C": "Find out about excursion rates.",
+"D": "Connect with the agency's computer."
+},
+"answer": "A"
+},
+{
+"q": 9,
+"question": "Why is there no information on excursions?",
+"options": {
+"A": "The excursion rates are no longer available.",
+"B": "The computer system is not working.",
+"C": "The situation has changed.",
+"D": "The excursions have all been reserved."
+},
+"answer": "B"
+}
+]
+}
+]
+},
+{
+"test": 38,
+"items": [
+{
+"id": "T38-01",
+"part": 1,
+"q": 1,
+"audio": "T38-01.mp3",
+"speakers": [],
+"options": {
+"A": "They're checking the directory.",
+"B": "They're paying their fare.",
+"C": "They're promptly boarding the train.",
+"D": "They're using the remainder of their ticket."
+},
+"answer": "C",
+"image": "T38-01.jpg"
+},
+{
+"id": "T38-02",
+"part": 2,
+"q": 2,
+"audio": "T38-02.mp3",
+"speakers": [],
+"question": "Why is the fare to London so high?",
+"options": {
+"A": "Because this is a deluxe train.",
+"B": "The weather in London is unusually fair.",
+"C": "We already said good-bye."
+},
+"answer": "A"
+},
+{
+"id": "T38-03",
+"part": 2,
+"q": 3,
+"audio": "T38-03.mp3",
+"speakers": [],
+"question": "Do you think the train will be punctual?",
+"options": {
+"A": "Yes, it's always fun to ride the train.",
+"B": "No, it will be several minutes late.",
+"C": "Everything functions well."
+},
+"answer": "B"
+},
+{
+"id": "T38-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T38-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "According to the directory, the next train to New York leaves at ten. Do you think it'll leave punctually?"
+},
+{
+"s": "M",
+"t": "I think so. The trains have to operate on time or people won't want to ride them. I see here that the ten o'clock train arrives in New York at 1:30. That's a relatively short trip."
+},
+{
+"s": "W",
+"t": "But it's long enough for me to get hungry. Let's buy some snacks now so we'll have something to eat on the trip."
+},
+{
+"s": "M",
+"t": "There's no time. It's almost ten now, and we have to buy our tickets before we get on the train, or we'll pay a higher fare on board."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What are the speakers discussing?",
+"options": {
+"A": "The operator of the train.",
+"B": "The comfort of the train ride.",
+"C": "The directions to the train station.",
+"D": "The time the train leaves."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "How long will their train ride be?",
+"options": {
+"A": "Three and a half hours.",
+"B": "Five hours.",
+"C": "Ten hours.",
+"D": "Thirty hours."
+},
+"answer": "A"
+},
+{
+"q": 6,
+"question": "What will they do now?",
+"options": {
+"A": "Eat some snacks.",
+"B": "Buy their train tickets.",
+"C": "Get on the train.",
+"D": "Buy something to read."
+},
+"answer": "B"
+}
+]
+},
+{
+"id": "T38-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T38-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "People often ask if the higher fares charged on the new high-speed trains are offset by the savings in time. The answer is yes. In fact, the duration of a high-speed train trip in some cases is not much more than a plane trip, and the fare is always cheaper than a plane ticket. Unfortunately, these trains operate out of far fewer cities than do planes and the traditional slower trains. On the other hand, all tickets on high-speed trains are first class. This means that your fare entitles you to a deluxe ride in a comfortable seat from which you can enjoy the scenery as it moves past your window. Unlike first-class plane tickets, however, meals are not usually included in the price of your train ticket. You have to pay extra for food."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What is an advantage of riding a high-speed train?",
+"options": {
+"A": "It is always on time.",
+"B": "It goes to many cities.",
+"C": "You can get off anytime you want.",
+"D": "It is cheaper than a plane."
+},
+"answer": "D"
+},
+{
+"q": 8,
+"question": "What is true about a high-speed train?",
+"options": {
+"A": "It operates in most cities.",
+"B": "It is almost as slow as a traditional train.",
+"C": "It is almost as fast as a plane in some cases.",
+"D": "It is just as fast as a traditional train."
+},
+"answer": "C"
+},
+{
+"q": 9,
+"question": "What is included in the cost of a high-speed train ticket?",
+"options": {
+"A": "A comfortable seat.",
+"B": "A movie.",
+"C": "A book.",
+"D": "A free meal."
+},
+"answer": "A"
+}
+]
+}
+]
+},
+{
+"test": 39,
+"items": [
+{
+"id": "T39-01",
+"part": 1,
+"q": 1,
+"audio": "T39-01.mp3",
+"speakers": [],
+"options": {
+"A": "The guests are checking into the hotel.",
+"B": "The housekeeper is cleaning the room.",
+"C": "This room has been serviced and is ready for occupancy.",
+"D": "The reservations agent is quoting a high rate."
+},
+"answer": "C",
+"image": "T39-01.jpg"
+},
+{
+"id": "T39-02",
+"part": 2,
+"q": 2,
+"audio": "T39-02.mp3",
+"speakers": [],
+"question": "What rate do you charge for a double room?",
+"options": {
+"A": "Yes, you could change to a double room.",
+"B": "It costs eighty-five dollars a night.",
+"C": "This hotel has great rooms."
+},
+"answer": "B"
+},
+{
+"id": "T39-03",
+"part": 2,
+"q": 3,
+"audio": "T39-03.mp3",
+"speakers": [],
+"question": "What time should we check in?",
+"options": {
+"A": "Before nine o'clock.",
+"B": "We only take credit cards.",
+"C": "At the registration desk."
+},
+"answer": "A"
+},
+{
+"id": "T39-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T39-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "What is our hotel chain's policy on canceling reservations?"
+},
+{
+"s": "M",
+"t": "If we are notified of a cancellation at least twenty-four hours in advance of check-in time, we refund the deposit."
+},
+{
+"s": "W",
+"t": "That's good news because I just talked to a customer who wants to cancel and expects to have his deposit returned."
+},
+{
+"s": "M",
+"t": "That should be no problem. Just call the customer back and tell him we will remove the charge from his credit card."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "When must a customer notify the hotel?",
+"options": {
+"A": "When he wants to leave a deposit.",
+"B": "When he will check in early.",
+"C": "When he expects to return to the hotel.",
+"D": "When he wants to cancel a reservation."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "How much in advance should the customer notify the hotel?",
+"options": {
+"A": "Two to four hours.",
+"B": "Four hours.",
+"C": "Twenty-four hours.",
+"D": "Forty-four hours."
+},
+"answer": "C"
+},
+{
+"q": 6,
+"question": "What does the man tell the woman to do?",
+"options": {
+"A": "Telephone the customer.",
+"B": "Send the customer a bill.",
+"C": "Charge the customer extra.",
+"D": "Get the customer's credit card number."
+},
+"answer": "A"
+}
+]
+},
+{
+"id": "T39-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T39-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Welcome to the Palm Garden Hotel chain. As a hotel employee, many opportunities await you. You may be starting out as housekeepers, but any one of you could advance to manager as you gain experience. Our goal at the Palm Garden Hotels is to provide the highest level of service possible. Our customers pay high rates to stay at our hotels, and they expect an advanced level of service in return. This goal, quite naturally, precludes anything but a professional attitude on the part of our employees. We expect the highest level of service from all of you. Now, we are ready to start our tour of the hotel. We'll begin right next door in the dining room, then move on to the kitchen. This way, please."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Who is the speaker addressing?",
+"options": {
+"A": "New hotel employees.",
+"B": "Regular hotel customers.",
+"C": "Experienced hotel managers.",
+"D": "Hotel chain owners."
+},
+"answer": "A"
+},
+{
+"q": 8,
+"question": "What is the goal of the hotel chain?",
+"options": {
+"A": "To get more customers.",
+"B": "To provide the best service.",
+"C": "To charge higher rates.",
+"D": "To hire more employees."
+},
+"answer": "B"
+},
+{
+"q": 9,
+"question": "Where will the speaker take the listeners?",
+"options": {
+"A": "To the front door.",
+"B": "To the service entrance.",
+"C": "To the tour office.",
+"D": "To the dining room."
+},
+"answer": "D"
+}
+]
+}
+]
+},
+{
+"test": 40,
+"items": [
+{
+"id": "T40-01",
+"part": 1,
+"q": 1,
+"audio": "T40-01.mp3",
+"speakers": [],
+"options": {
+"A": "He's disappointed in the movie.",
+"B": "He's showing his driver's license.",
+"C": "He's contacting the agency to rent a car.",
+"D": "He's tempted to have more cake."
+},
+"answer": "C",
+"image": "T40-01.jpg"
+},
+{
+"id": "T40-02",
+"part": 2,
+"q": 2,
+"audio": "T40-02.mp3",
+"speakers": [],
+"question": "Is collision insurance optional with a rental car?",
+"options": {
+"A": "No, we haven't yet made a decision.",
+"B": "Yes, but we recommend you get it.",
+"C": "We hope to rent a luxury car."
+},
+"answer": "B"
+},
+{
+"id": "T40-03",
+"part": 2,
+"q": 3,
+"audio": "T40-03.mp3",
+"speakers": [],
+"question": "How many car rental agencies have you contacted?",
+"options": {
+"A": "We asked for a compact car.",
+"B": "I've only called two or three.",
+"C": "Each agency has its own contract."
+},
+"answer": "B"
+},
+{
+"id": "T40-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T40-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "Would you like collision insurance on your rental car? It's optional, though we do recommend it."
+},
+{
+"s": "M",
+"t": "I doubt that we'll have an accident, but I'd feel less nervous with the insurance."
+},
+{
+"s": "W",
+"t": "No one ever intends to have an accident, of course, but most customers opt for the insurance when they rent from us. Let me just check the price. OK, the cost of insurance for this car is just thirty dollars."
+},
+{
+"s": "M",
+"t": "Fine. Here's my credit card. You can charge everything on that."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "Who is the man speaking with?",
+"options": {
+"A": "An insurance agent.",
+"B": "A police officer.",
+"C": "Another customer.",
+"D": "A car rental agent."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "How much does insurance cost?",
+"options": {
+"A": "$4.",
+"B": "$9.",
+"C": "$13.",
+"D": "$30."
+},
+"answer": "D"
+},
+{
+"q": 6,
+"question": "How will the man pay?",
+"options": {
+"A": "Cash.",
+"B": "Check.",
+"C": "Credit card.",
+"D": "Money order."
+},
+"answer": "C"
+}
+]
+},
+{
+"id": "T40-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T40-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "If you are traveling to another country and intend to rent a car while there, there are several things to do before you leave. First, get an international driver's license. Then contact your local car rental agency to find out if they have offices abroad. If so, you can arrange to rent your car through them and avoid the confusion of signing a contract in a foreign language. This way, when you arrive and pick up your car, you won't be disappointed. It is tempting when you pick up your rental car to jump right in and drive away. Don't do this. First, check the car carefully for signs of damage. If you see any, point them out to the agent. You don't want to have to pay for damage that you didn't cause."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Who is the audience for this talk?",
+"options": {
+"A": "People who work in travel agencies.",
+"B": "People who rent cars locally.",
+"C": "People who work in car rental agencies.",
+"D": "People who travel to other countries."
+},
+"answer": "D"
+},
+{
+"q": 8,
+"question": "When should a traveler get an international driver's license?",
+"options": {
+"A": "After arriving in another country.",
+"B": "After contacting a local rental agency.",
+"C": "Before leaving on a trip.",
+"D": "When signing a car rental contract."
+},
+"answer": "C"
+},
+{
+"q": 9,
+"question": "What should a traveler do when picking up a rental car?",
+"options": {
+"A": "Look for damage.",
+"B": "Sign a check.",
+"C": "Drive it right away.",
+"D": "Make an appointment."
+},
+"answer": "A"
+}
+]
+}
+]
+},
+{
+"test": 41,
+"items": [
+{
+"id": "T41-01",
+"part": 1,
+"q": 1,
+"audio": "T41-01.mp3",
+"speakers": [],
+"options": {
+"A": "There are four separate movie posters on the wall.",
+"B": "The film description is read to the moviegoers.",
+"C": "The pedestrians are being entertained.",
+"D": "The fans are continuing to buy tickets."
+},
+"answer": "A",
+"image": "T41-01.jpg"
+},
+{
+"id": "T41-02",
+"part": 2,
+"q": 2,
+"audio": "T41-02.mp3",
+"speakers": [],
+"question": "When will the movie be released?",
+"options": {
+"A": "It'll be reviewed in next Friday's paper.",
+"B": "It'll be over in about 30 minutes.",
+"C": "It'll be in theaters next month."
+},
+"answer": "C"
+},
+{
+"id": "T41-03",
+"part": 2,
+"q": 3,
+"audio": "T41-03.mp3",
+"speakers": [],
+"question": "How would you describe that movie?",
+"options": {
+"A": "It was the most romantic film I've ever seen.",
+"B": "I'd move it over here.",
+"C": "We decided it together."
+},
+"answer": "A"
+},
+{
+"id": "T41-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T41-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "Sam Peterson is one of my favorite actors. I thought his latest movie was even more entertaining than his previous ones. It's easy to see how he's been influenced by situation comedies on television."
+},
+{
+"s": "M",
+"t": "He certainly has developed a broader range of styles over the past two years."
+},
+{
+"s": "W",
+"t": "Yes, though I prefer him in his recent comedies more than in his earlier movies. I guess I just like comedy movies more than dramas or mysteries. I like to laugh."
+},
+{
+"s": "M",
+"t": "I think he's brilliant in all his movies, and I have no doubt that his success will continue. He's already made three movies this year, and another will be released before the end of this month."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What are the speakers discussing?",
+"options": {
+"A": "The lighting in the theater.",
+"B": "The price of entertainment.",
+"C": "Shows on television.",
+"D": "An actor's acting style."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "What type of movie does the woman prefer?",
+"options": {
+"A": "Comedy.",
+"B": "Drama.",
+"C": "Mystery.",
+"D": "Documentary."
+},
+"answer": "A"
+},
+{
+"q": 6,
+"question": "How many movies has the actor made this year?",
+"options": {
+"A": "One.",
+"B": "Two.",
+"C": "Three.",
+"D": "Ten."
+},
+"answer": "C"
+}
+]
+},
+{
+"id": "T41-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T41-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "On next week's show we'll interview a big name in the entertainment industry, Maria Moreno. Ms. Moreno's combined beauty and talent have made her popular everywhere. She's attained worldwide fame over the last several years through her outstanding performances in several hit movies. Her impressive acting abilities range from the comedic to the dramatic. Ms. Moreno will describe for us her latest movie, which has recently finished production and will be released next month. We'll also talk about the directors and fellow actors who have influenced her career."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Who is Ms. Moreno?",
+"options": {
+"A": "A director.",
+"B": "An actress.",
+"C": "A movie producer.",
+"D": "A movie reviewer."
+},
+"answer": "B"
+},
+{
+"q": 8,
+"question": "What will Ms. Moreno do next week?",
+"options": {
+"A": "She will attend a performance.",
+"B": "She will start a trip around the world.",
+"C": "She will be interviewed.",
+"D": "She will start a new career."
+},
+"answer": "C"
+},
+{
+"q": 9,
+"question": "When will the movie be released?",
+"options": {
+"A": "Next month.",
+"B": "In several weeks.",
+"C": "Next year.",
+"D": "In several years."
+},
+"answer": "A"
+}
+]
+}
+]
+},
+{
+"test": 42,
+"items": [
+{
+"id": "T42-01",
+"part": 1,
+"q": 1,
+"audio": "T42-01.mp3",
+"speakers": [],
+"options": {
+"A": "The dancer is rehearsing for a performance.",
+"B": "The audience is entering the theater.",
+"C": "The reviewer is watching the action.",
+"D": "The actor is approaching the musician."
+},
+"answer": "A",
+"image": "T42-01.jpg"
+},
+{
+"id": "T42-02",
+"part": 2,
+"q": 2,
+"audio": "T42-02.mp3",
+"speakers": [],
+"question": "Do you think tickets will sell out quickly?",
+"options": {
+"A": "Yes, they'll sell them at the box office.",
+"B": "Yes, it's a very popular play.",
+"C": "Yes, I'll tell them about the tickets."
+},
+"answer": "B"
+},
+{
+"id": "T42-03",
+"part": 2,
+"q": 3,
+"audio": "T42-03.mp3",
+"speakers": [],
+"question": "How long did the performance last?",
+"options": {
+"A": "No, it was first.",
+"B": "It was very well-done.",
+"C": "About an hour and a half."
+},
+"answer": "C"
+},
+{
+"id": "T42-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T42-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "Did you read the review of the new musical comedy in yesterday's paper?"
+},
+{
+"s": "W",
+"t": "Yes, it sounds great, doesn't it? They say the charming dialogue among the characters is very funny. Would you like to see it?"
+},
+{
+"s": "M",
+"t": "Yes, but I've heard the tickets are sold out for the entire five-week run. I can't believe it."
+},
+{
+"s": "W",
+"t": "Well, that often occurs when a play is really great. And, I have a surprise for you. I already got tickets. I called the theater last Friday and got them. We're going to see the Sunday afternoon performance."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "When did the review appear in the newspaper?",
+"options": {
+"A": "Today.",
+"B": "Yesterday.",
+"C": "Four weeks ago.",
+"D": "Five weeks ago."
+},
+"answer": "B"
+},
+{
+"q": 5,
+"question": "What does the woman say about the play?",
+"options": {
+"A": "She has heard that it is funny.",
+"B": "Tickets are still on sale.",
+"C": "It got a bad review.",
+"D": "The dialogue is hard to understand."
+},
+"answer": "A"
+},
+{
+"q": 6,
+"question": "What did the woman do last Friday?",
+"options": {
+"A": "She wrote a review.",
+"B": "She won a prize.",
+"C": "She saw a performance.",
+"D": "She bought tickets."
+},
+"answer": "D"
+}
+]
+},
+{
+"id": "T42-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T42-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Audiences can't stop talking about the Shakespeare Theater's production of Romeo and Juliet. Reviewers have praised the director's creative new approach to this timeless story. Shouldn't you see it for yourself? Performances are at eight o'clock Thursday through Sunday evenings and at two o'clock on Saturday and Sunday afternoons. Order your tickets by e-mail: tickets@shakespeare.org. Call 656-9025 for prices and other information, or visit our web site at www.shakespeare.org to read play reviews. Tickets are expected to sell out quickly, so order yours today. See Romeo and Juliet and experience the magic of live theater."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "When can a performance of Romeo and Juliet be seen?",
+"options": {
+"A": "Today.",
+"B": "On Thursday afternoon.",
+"C": "On Sunday morning.",
+"D": "On Thursday evening."
+},
+"answer": "D"
+},
+{
+"q": 8,
+"question": "How can you get tickets to the play?",
+"options": {
+"A": "Call the Shakespeare Organization.",
+"B": "Call 656-9025.",
+"C": "Write to the theater.",
+"D": "Order them by e-mail."
+},
+"answer": "D"
+},
+{
+"q": 9,
+"question": "Where can reviews of the play be read?",
+"options": {
+"A": "In a newspaper.",
+"B": "On a web site.",
+"C": "In a magazine.",
+"D": "At the theater."
+},
+"answer": "B"
+}
+]
+}
+]
+},
+{
+"test": 43,
+"items": [
+{
+"id": "T43-01",
+"part": 1,
+"q": 1,
+"audio": "T43-01.mp3",
+"speakers": [],
+"options": {
+"A": "The critic is tasting the new dish.",
+"B": "The fans are urging the team to win.",
+"C": "The nurse is recommending relaxation.",
+"D": "The orchestra is playing the conductor's favorite music."
+},
+"answer": "D",
+"image": "T43-01.jpg"
+},
+{
+"id": "T43-02",
+"part": 2,
+"q": 2,
+"audio": "T43-02.mp3",
+"speakers": [],
+"question": "Is there a reason that you don't like opera?",
+"options": {
+"A": "Yes, I find it really boring.",
+"B": "The opera season begins in December.",
+"C": "No, I don't."
+},
+"answer": "A"
+},
+{
+"id": "T43-03",
+"part": 2,
+"q": 3,
+"audio": "T43-03.mp3",
+"speakers": [],
+"question": "What are your musical preferences?",
+"options": {
+"A": "The musical instruments are in the next room.",
+"B": "The library has a good reference collection.",
+"C": "I like jazz and classical music."
+},
+"answer": "C"
+},
+{
+"id": "T43-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T43-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "I looked for the music I favor at the store, but they were out of stock. Everything available was pretty uninteresting. With all the disparate music out there, I can't believe that all they had was the same old boring stuff."
+},
+{
+"s": "W",
+"t": "I guess your tastes just don't match those of the majority of the people. That must be why you never listen to the radio."
+},
+{
+"s": "M",
+"t": "You're right. But, look, I really need to get a CD today. It's for a birthday present for a classmate and the party's tonight."
+},
+{
+"s": "W",
+"t": "Relax. I know another music store downtown that you can go to. They have a broad range of music there."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What does the man say about the music at the store?",
+"options": {
+"A": "It matches his tastes.",
+"B": "It is boring.",
+"C": "It sounds pretty.",
+"D": "It is interesting."
+},
+"answer": "B"
+},
+{
+"q": 5,
+"question": "Why does the man want to buy a CD?",
+"options": {
+"A": "For relaxation.",
+"B": "For school.",
+"C": "For a present.",
+"D": "For a dance party."
+},
+"answer": "C"
+},
+{
+"q": 6,
+"question": "What does the woman suggest that the man do?",
+"options": {
+"A": "Go to another store.",
+"B": "Take a music class.",
+"C": "Listen to the radio.",
+"D": "Improve his taste."
+},
+"answer": "A"
+}
+]
+},
+{
+"id": "T43-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T43-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Welcome to the Music Appreciation class. I know you are all here to broaden your tastes in music and to discover which types of music you prefer most. We'll do that by looking at several categories of music and disparate composers' styles. We'll also look at the development of musical instruments throughout history. The textbook for this class is available at the college bookstore, and I urge you to buy it and start reading it right away. At the end of the semester, we'll have the opportunity to attend a concert of the City Symphony Orchestra. Unfortunately, I am not able to obtain free tickets for you, but I can get them at a twenty-five percent discount so you'll only have to pay thirty dollars each. Please let me know before you leave class today whether or not you are interested in this opportunity."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What is the class about?",
+"options": {
+"A": "The history of music.",
+"B": "Playing musical instruments.",
+"C": "Music appreciation.",
+"D": "Reading music."
+},
+"answer": "C"
+},
+{
+"q": 8,
+"question": "What does the speaker urge the listeners to do?",
+"options": {
+"A": "Buy the text right away.",
+"B": "Try a musical instrument.",
+"C": "Take a test.",
+"D": "Start listening to music every day."
+},
+"answer": "A"
+},
+{
+"q": 9,
+"question": "How much will students pay for concert tickets?",
+"options": {
+"A": "$3.",
+"B": "$13.",
+"C": "$25.",
+"D": "$30."
+},
+"answer": "D"
+}
+]
+}
+]
+},
+{
+"test": 44,
+"items": [
+{
+"id": "T44-01",
+"part": 1,
+"q": 1,
+"audio": "T44-01.mp3",
+"speakers": [],
+"options": {
+"A": "The secretary is keeping a schedule.",
+"B": "The artist is expressing himself by drawing.",
+"C": "The carpenter is working leisurely.",
+"D": "The critic is admiring her collection."
+},
+"answer": "B",
+"image": "T44-01.jpg"
+},
+{
+"id": "T44-02",
+"part": 2,
+"q": 2,
+"audio": "T44-02.mp3",
+"speakers": [],
+"question": "Which artist do you admire most?",
+"options": {
+"A": "Painting is the hardest to do.",
+"B": "We hired a photographer.",
+"C": "Picasso is my favorite."
+},
+"answer": "C"
+},
+{
+"id": "T44-03",
+"part": 2,
+"q": 3,
+"audio": "T44-03.mp3",
+"speakers": [],
+"question": "Have you seen the museum's sculpture collection?",
+"options": {
+"A": "Yes, your coats are over there.",
+"B": "Yes, I can give you directions to the museum.",
+"C": "Yes, they have some amazing pieces of sculpture."
+},
+"answer": "C"
+},
+{
+"id": "T44-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T44-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "Art historians say that this painting is a significant contribution to the field. Do you like it?"
+},
+{
+"s": "W",
+"t": "I have to admit that art history was never my strong subject, so I'm not sure what my opinion's worth. I can say that I'm drawn to the painting, but I'm never sure I can tell what abstract art is trying to express."
+},
+{
+"s": "M",
+"t": "Neither can I, but I still think it's a beautiful painting. I admire the use of color."
+},
+{
+"s": "W",
+"t": "Well, yes. Fortunately, the museum's collection covers a wide spectrum of styles. They've acquired some really interesting pieces. It's certainly worth the price of admission."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What are the speakers discussing?",
+"options": {
+"A": "A drawing.",
+"B": "A sculpture.",
+"C": "A painting.",
+"D": "A photograph."
+},
+"answer": "C"
+},
+{
+"q": 5,
+"question": "What does the man like about it?",
+"options": {
+"A": "The size.",
+"B": "The color.",
+"C": "The style.",
+"D": "The subject."
+},
+"answer": "B"
+},
+{
+"q": 6,
+"question": "What does the woman say about the museum?",
+"options": {
+"A": "The admission fee is too expensive.",
+"B": "They should acquire more works.",
+"C": "It's not very interesting.",
+"D": "The collection is varied."
+},
+"answer": "D"
+}
+]
+},
+{
+"id": "T44-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T44-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Thank you for calling the National Museum of Art. Our collection of newly acquired paintings is on view this month in the main gallery. Also opening this month is a special exhibit of prints entitled \"Clothing Fashions of the Early Twentieth Century.\" Next month begins our winter lecture series. The series this year includes specialists in African sculpture, nineteenth-century painting, and several well-known art critics. To hear the lecture series schedule, press one. To hear the schedule of guided tours, press two. To speak with an operator, please stay on the line."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "When does the lecture series at the museum begin?",
+"options": {
+"A": "Next month.",
+"B": "Next week.",
+"C": "This month.",
+"D": "This week."
+},
+"answer": "A"
+},
+{
+"q": 8,
+"question": "How can you find out the schedule of guided tours?",
+"options": {
+"A": "Visit the main gallery.",
+"B": "Press two.",
+"C": "Go online.",
+"D": "Speak with an operator."
+},
+"answer": "B"
+},
+{
+"q": 9,
+"question": "What is the topic of the print exhibit?",
+"options": {
+"A": "Fashion.",
+"B": "Sculpture.",
+"C": "African art.",
+"D": "Nineteenth-century art."
+},
+"answer": "A"
+}
+]
+}
+]
+},
+{
+"test": 45,
+"items": [
+{
+"id": "T45-01",
+"part": 1,
+"q": 1,
+"audio": "T45-01.mp3",
+"speakers": [],
+"options": {
+"A": "The magazine reader is subscribing to a journal.",
+"B": "The newspaper journalist is choosing a story.",
+"C": "The TV reporter is covering an assignment.",
+"D": "The e-columnist is adding a link online."
+},
+"answer": "C",
+"image": "T45-01.jpg"
+},
+{
+"id": "T45-02",
+"part": 2,
+"q": 2,
+"audio": "T45-02.mp3",
+"speakers": [],
+"question": "Why do you subscribe to that newspaper?",
+"options": {
+"A": "I decided to buy the newspaper.",
+"B": "Yes, I write for that newspaper.",
+"C": "Because it's the best newspaper around."
+},
+"answer": "C"
+},
+{
+"id": "T45-03",
+"part": 2,
+"q": 3,
+"audio": "T45-03.mp3",
+"speakers": [],
+"question": "Who did you assign that story to?",
+"options": {
+"A": "I gave the assignment to Mr. Lee.",
+"B": "I've already signed the papers.",
+"C": "I didn't see the signs."
+},
+"answer": "A"
+},
+{
+"id": "T45-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T45-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "Would you choose to work for television instead of a newspaper?"
+},
+{
+"s": "W",
+"t": "Never! Newspapers can cover a story much more thoroughly than television news shows can."
+},
+{
+"s": "M",
+"t": "That's certainly a decisive answer. But I suppose your thirteen years as an investigative reporter for a newspaper gives you the authority to answer the question."
+},
+{
+"s": "W",
+"t": "Yes. It's clear that newspapers can offer in-depth news in ways that television just can't. It's important for you, as a journalism student, to understand that."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "According to the woman, why are newspapers better than TV news shows?",
+"options": {
+"A": "Newspaper editors are decisive.",
+"B": "Newspaper coverage is more thorough.",
+"C": "Newspaper stories are more interesting.",
+"D": "Newspapers cover better stories."
+},
+"answer": "B"
+},
+{
+"q": 5,
+"question": "How long has the woman worked as a newspaper reporter?",
+"options": {
+"A": "Four years.",
+"B": "Thirteen years.",
+"C": "Fourteen years.",
+"D": "Thirty years."
+},
+"answer": "B"
+},
+{
+"q": 6,
+"question": "What is the man's job?",
+"options": {
+"A": "Investigative reporter.",
+"B": "TV news reader.",
+"C": "Journalism teacher.",
+"D": "Journalism student."
+},
+"answer": "D"
+}
+]
+},
+{
+"id": "T45-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T45-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Coming up next on the six o'clock news we'll bring you in-depth coverage of the investigation into the fraud allegedly committed by the president of the National Industrial Company over the past twelve months. We'll have commentary on whether or not the president's alleged actions constitute a crime that should be prosecuted in court, then we'll look at the impact this controversy could have on our national economy. Remember, you heard it first on the Channel Five Six O'Clock News, your link to what's happening in the world. The news tonight will be reported by James Smith, substituting for Mary Milo who is away on a special assignment."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What is the topic of the news report?",
+"options": {
+"A": "A speech made by the country's president.",
+"B": "The state of the national economy.",
+"C": "Fraud committed by a company president.",
+"D": "An industry report."
+},
+"answer": "C"
+},
+{
+"q": 8,
+"question": "At what time can this news report be heard?",
+"options": {
+"A": "5:00.",
+"B": "12:00.",
+"C": "6:00.",
+"D": "10:00."
+},
+"answer": "C"
+},
+{
+"q": 9,
+"question": "Why won't Mary Milo report the news tonight?",
+"options": {
+"A": "She is sick.",
+"B": "She got a new job.",
+"C": "She is away on vacation.",
+"D": "She has another assignment."
+},
+"answer": "D"
+}
+]
+}
+]
+},
+{
+"test": 46,
+"items": [
+{
+"id": "T46-01",
+"part": 1,
+"q": 1,
+"audio": "T46-01.mp3",
+"speakers": [],
+"options": {
+"A": "He's diagnosing a patient.",
+"B": "He's making an appointment to play golf.",
+"C": "He's recommending a restaurant.",
+"D": "He's playing a musical instrument."
+},
+"answer": "A",
+"image": "T46-01.jpg"
+},
+{
+"id": "T46-02",
+"part": 2,
+"q": 2,
+"audio": "T46-02.mp3",
+"speakers": [],
+"question": "What is the most effective way to prevent heart disease?",
+"options": {
+"A": "Yes, I feel at ease.",
+"B": "He was born with a heart defect.",
+"C": "Diet and exercise are the best way."
+},
+"answer": "C"
+},
+{
+"id": "T46-03",
+"part": 2,
+"q": 3,
+"audio": "T46-03.mp3",
+"speakers": [],
+"question": "What is that instrument for?",
+"options": {
+"A": "No, I only use three instruments.",
+"B": "It's for listening to your heart.",
+"C": "Yes, I used it before."
+},
+"answer": "B"
+},
+{
+"id": "T46-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T46-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "I'm recommending that you see a specialist at the university hospital for another test."
+},
+{
+"s": "M",
+"t": "That sounds serious. Am I OK?"
+},
+{
+"s": "W",
+"t": "Don't worry. I often refer patients to specialists who have more experience than I do with the latest diagnostic methods. But you should make your appointment soon, before the end of this month, if possible."
+},
+{
+"s": "M",
+"t": "I'll call today. You'll give me a copy of my medical record to take with me, won't you, Doctor?"
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What does the doctor recommend that the man do?",
+"options": {
+"A": "Research diagnostic methods.",
+"B": "Visit patients.",
+"C": "See a specialist.",
+"D": "Check into the best hospital."
+},
+"answer": "C"
+},
+{
+"q": 5,
+"question": "When does the doctor say that the man should do this?",
+"options": {
+"A": "This afternoon.",
+"B": "Before 10:00.",
+"C": "This month.",
+"D": "In ten months."
+},
+"answer": "C"
+},
+{
+"q": 6,
+"question": "What does the man ask the doctor to give him?",
+"options": {
+"A": "An appointment.",
+"B": "A new diagnosis.",
+"C": "A special treatment.",
+"D": "A copy of his record."
+},
+"answer": "D"
+}
+]
+},
+{
+"id": "T46-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T46-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Dr. Sato's office has an opening for an experienced office manager. Responsibilities include keeping track of the doctor's appointments, managing patients' medical and insurance records, and overseeing the work of two office assistants who answer the phones and make appointments. The successful candidate will be an effective organizer and have a serious attitude. Previous experience in a doctor's office is required. Benefits include competitive salary and three weeks vacation annually. Please send a résumé and two letters of recommendation to Dr. Sato before the first of next month."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What kind of job is being advertised?",
+"options": {
+"A": "Doctor.",
+"B": "Office manager.",
+"C": "Director.",
+"D": "Office assistant."
+},
+"answer": "B"
+},
+{
+"q": 8,
+"question": "How can someone apply for this job?",
+"options": {
+"A": "Send in a résumé.",
+"B": "Make an appointment.",
+"C": "Telephone the office.",
+"D": "Submit records."
+},
+"answer": "A"
+},
+{
+"q": 9,
+"question": "What is a benefit of the job?",
+"options": {
+"A": "An annual doctor's appointment.",
+"B": "Three weeks of vacation a year.",
+"C": "A yearly salary raise.",
+"D": "Health insurance."
+},
+"answer": "B"
+}
+]
+}
+]
+},
+{
+"test": 47,
+"items": [
+{
+"id": "T47-01",
+"part": 1,
+"q": 1,
+"audio": "T47-01.mp3",
+"speakers": [],
+"options": {
+"A": "The neighbors are catching up on the news.",
+"B": "The dental technician is restoring the whiteness to his teeth.",
+"C": "The plumber checks the drains regularly.",
+"D": "The dietician is encouraging good eating habits."
+},
+"answer": "B",
+"image": "T47-01.jpg"
+},
+{
+"id": "T47-02",
+"part": 2,
+"q": 2,
+"audio": "T47-02.mp3",
+"speakers": [],
+"question": "Can you restore my broken tooth?",
+"options": {
+"A": "Yes, I'll remove it.",
+"B": "Yes, the store is open tonight.",
+"C": "Yes, I can fix it."
+},
+"answer": "C"
+},
+{
+"id": "T47-03",
+"part": 2,
+"q": 3,
+"audio": "T47-03.mp3",
+"speakers": [],
+"question": "Can you adjust the position of the chair?",
+"options": {
+"A": "I can change it if you're uncomfortable.",
+"B": "The chair belongs to me.",
+"C": "I think the air feels fine."
+},
+"answer": "A"
+},
+{
+"id": "T47-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T47-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "A quick overview of your dental records shows that there is cause for concern. You need to make more regular dental appointments if you want to have a healthy mouth."
+},
+{
+"s": "M",
+"t": "I don't care about cavities. I just want you to restore the shine to my teeth."
+},
+{
+"s": "W",
+"t": "Then I encourage you to kick the habits of smoking and drinking coffee. They both dull the teeth. We can also schedule an appointment for a special cleaning to whiten your teeth."
+},
+{
+"s": "M",
+"t": "That's a good idea. I'd like to do it as soon as possible. Can we do it next week?"
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What does the dentist recommend that the patient do?",
+"options": {
+"A": "Visit her office more regularly.",
+"B": "Shop at a certain store.",
+"C": "Review his records.",
+"D": "Talk about his concerns."
+},
+"answer": "A"
+},
+{
+"q": 5,
+"question": "What does the patient want?",
+"options": {
+"A": "Shinier teeth.",
+"B": "A cup of coffee.",
+"C": "A copy of his records.",
+"D": "Fillings in his cavities."
+},
+"answer": "A"
+},
+{
+"q": 6,
+"question": "When does the patient want an appointment?",
+"options": {
+"A": "This afternoon.",
+"B": "Tonight.",
+"C": "Next week.",
+"D": "Next month."
+},
+"answer": "C"
+}
+]
+},
+{
+"id": "T47-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T47-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "Would you like to illuminate the room with your smile? It can be done. Most people aren't aware of how easy and inexpensive it is to restore the whiteness to your teeth. Our product can be used at home without the need to visit the dentist. Just apply the product to your teeth every night after your regular tooth brushing. It's that simple. Maintain your usual cleaning habits, and after just a few days, your teeth will start to look whiter. Unlike similar products, ours is guaranteed not to irritate sensitive gums. Why wait? Visit our web site at www.whiterteeth.com and order your supply today. You'll see why our company has the highest sales of all dental product companies in the nation."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What product is advertised?",
+"options": {
+"A": "False teeth.",
+"B": "A tooth whitener.",
+"C": "Chewing gum.",
+"D": "A toothbrush."
+},
+"answer": "B"
+},
+{
+"q": 8,
+"question": "What are the customers asked to do?",
+"options": {
+"A": "Use the product for just two days.",
+"B": "Change their cleaning habits.",
+"C": "Use the product every night.",
+"D": "Visit the dentist."
+},
+"answer": "C"
+},
+{
+"q": 9,
+"question": "Where can the product be bought?",
+"options": {
+"A": "At a store.",
+"B": "At the dentist's office.",
+"C": "From a sales representative.",
+"D": "Online."
+},
+"answer": "D"
+}
+]
+}
+]
+},
+{
+"test": 48,
+"items": [
+{
+"id": "T48-01",
+"part": 1,
+"q": 1,
+"audio": "T48-01.mp3",
+"speakers": [],
+"options": {
+"A": "Specialized personnel give a CAT scan.",
+"B": "The woman is signing a health insurance policy.",
+"C": "The pay clerk is preparing the salary checks.",
+"D": "Administrators emphasize the importance of rest."
+},
+"answer": "A",
+"image": "T48-01.jpg"
+},
+{
+"id": "T48-02",
+"part": 2,
+"q": 2,
+"audio": "T48-02.mp3",
+"speakers": [],
+"question": "Will my insurance policy cover my elective surgery?",
+"options": {
+"A": "Yes, it covers emergencies.",
+"B": "You can select any surgeon on the list.",
+"C": "No, you have to pay for that yourself."
+},
+"answer": "C"
+},
+{
+"id": "T48-03",
+"part": 2,
+"q": 3,
+"audio": "T48-03.mp3",
+"speakers": [],
+"question": "Who was in charge of choosing an insurance policy for our company?",
+"options": {
+"A": "It's charged against your monthly salary.",
+"B": "The Director of Personnel chose it.",
+"C": "We can't make any changes."
+},
+"answer": "B"
+},
+{
+"id": "T48-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T48-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "M",
+"t": "Does the health plan allow me to see a specialist immediately, or do I have to see my primary care provider first?"
+},
+{
+"s": "W",
+"t": "If you go without your primary provider's referral, you will incur a higher percentage of the total cost."
+},
+{
+"s": "M",
+"t": "Then I would pay an increased portion of the bill. But if I go through my primary care provider first, it will take a lot longer to get to the specialist because the soonest I can get an appointment with the primary care provider is three weeks from now."
+},
+{
+"s": "W",
+"t": "I still think it's your best alternative. If you follow the usual procedure and see your primary care provider first, you'll save yourself a lot of headaches as well as money."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What will happen if the man sees a specialist without a referral?",
+"options": {
+"A": "He will be dropped from his health plan.",
+"B": "He will see only a portion of the bill.",
+"C": "He won't be provided with good care.",
+"D": "He will pay a higher percentage of the cost."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "When can the man get an appointment with his primary care provider?",
+"options": {
+"A": "In three days.",
+"B": "In ten days.",
+"C": "In two weeks.",
+"D": "In three weeks."
+},
+"answer": "D"
+},
+{
+"q": 6,
+"question": "What does the woman recommend to the man?",
+"options": {
+"A": "See a specialist soon.",
+"B": "See his primary care provider first.",
+"C": "Get a treatment for his headache.",
+"D": "Get a special procedure."
+},
+"answer": "B"
+}
+]
+},
+{
+"id": "T48-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T48-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "In response to the concerns many of our personnel have expressed about the cost of our current health plan, we have decided to make an alternative plan available to anyone who is interested. This plan offers fewer benefits, but those who opt for it will incur fewer costs. I would like to emphasize that even though we have chosen this alternative to help people save money, it is available to everyone regardless of what your salary is or how long you have worked at the company. We have spent several months searching for an alternative health insurance policy, and I am happy to say we have finally found one that will suit our needs in all aspects. If you are interested in switching to the new plan, please let Human Resources know within the next two weeks. The new policy will go into effect at the beginning of next year."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Why has a new health plan been chosen?",
+"options": {
+"A": "To help people save money.",
+"B": "Because the old plan is no longer available.",
+"C": "To get more benefits.",
+"D": "Because people are interested in alternative medicine."
+},
+"answer": "A"
+},
+{
+"q": 8,
+"question": "Who will the new plan be available to?",
+"options": {
+"A": "Only people who earn a low salary.",
+"B": "Anyone who is interested.",
+"C": "Only people who have special health concerns.",
+"D": "Just those who have worked at the company for a long time."
+},
+"answer": "B"
+},
+{
+"q": 9,
+"question": "When will the new health plan be in effect?",
+"options": {
+"A": "Today.",
+"B": "In two weeks.",
+"C": "In several months.",
+"D": "Next year."
+},
+"answer": "D"
+}
+]
+}
+]
+},
+{
+"test": 49,
+"items": [
+{
+"id": "T49-01",
+"part": 1,
+"q": 1,
+"audio": "T49-01.mp3",
+"speakers": [],
+"options": {
+"A": "The escort's leading the group.",
+"B": "The guard's authorizing the visitors.",
+"C": "The musician's following the procedures.",
+"D": "The physician's identifying the medicine."
+},
+"answer": "D",
+"image": "T49-01.jpg"
+},
+{
+"id": "T49-02",
+"part": 2,
+"q": 2,
+"audio": "T49-02.mp3",
+"speakers": [],
+"question": "When will I be permitted to go home?",
+"options": {
+"A": "Because you're in good health now.",
+"B": "You'll be admitted to the hospital next week.",
+"C": "You can leave tomorrow morning."
+},
+"answer": "C"
+},
+{
+"id": "T49-03",
+"part": 2,
+"q": 3,
+"audio": "T49-03.mp3",
+"speakers": [],
+"question": "When will I find out my test results?",
+"options": {
+"A": "Some time next week.",
+"B": "They look very good.",
+"C": "I found them in the drawer."
+},
+"answer": "A"
+},
+{
+"id": "T49-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T49-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "I'm not at all happy with the care my husband received here. Is there someone designated to handle complaints?"
+},
+{
+"s": "M",
+"t": "Our mission is to deliver complete satisfaction. What is your problem?"
+},
+{
+"s": "W",
+"t": "The hospital identified my husband incorrectly in the computer system, and now all his records are mixed up. They almost gave him the wrong medication twice, and now they want to charge us for surgery when he only came in for some tests."
+},
+{
+"s": "M",
+"t": "If you will permit me to take a look at your statement. Yes, I think I see what the problem is. Exactly how is your husband's name spelled?"
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "What is the woman's complaint?",
+"options": {
+"A": "The records weren't delivered on time.",
+"B": "Her husband didn't get an identification card.",
+"C": "The computer system broke down.",
+"D": "Her husband's records got mixed up."
+},
+"answer": "D"
+},
+{
+"q": 5,
+"question": "Who is the man?",
+"options": {
+"A": "A hospital administrator.",
+"B": "A hospital patient.",
+"C": "A doctor.",
+"D": "A nurse."
+},
+"answer": "A"
+},
+{
+"q": 6,
+"question": "Why was the woman's husband in the hospital?",
+"options": {
+"A": "For a surgical procedure.",
+"B": "To change his medications.",
+"C": "For tests.",
+"D": "To visit a friend."
+},
+"answer": "C"
+}
+]
+},
+{
+"id": "T49-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T49-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "I've gotten the lab results from the tests we did last week and, as I expected, you'll have to be admitted to the hospital for surgery. I've already sent the form to the insurance company. It's not unusual for it to take seven or eight days to receive their authorization, so I'd like to schedule the procedure for ten days from now. You should expect a hospital stay of two or three days. I'll prepare the pertinent paperwork for you to give to the admitting nurse."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "Who is the speaker?",
+"options": {
+"A": "A doctor.",
+"B": "A lab technician.",
+"C": "A nurse.",
+"D": "An insurance agent."
+},
+"answer": "A"
+},
+{
+"q": 8,
+"question": "When will the surgery take place?",
+"options": {
+"A": "In eight days.",
+"B": "In a week.",
+"C": "In ten days.",
+"D": "In 23 days."
+},
+"answer": "C"
+},
+{
+"q": 9,
+"question": "What will the listener do with the paperwork?",
+"options": {
+"A": "Prepare it.",
+"B": "Give it to the nurse.",
+"C": "Take it to the lab.",
+"D": "Submit it to the insurance company."
+},
+"answer": "B"
+}
+]
+}
+]
+},
+{
+"test": 50,
+"items": [
+{
+"id": "T50-01",
+"part": 1,
+"q": 1,
+"audio": "T50-01.mp3",
+"speakers": [],
+"options": {
+"A": "The consultant is greeting the doctor.",
+"B": "The volunteers are cleaning the shelves.",
+"C": "The pharmacist is checking the samples.",
+"D": "The patient is limiting his activity."
+},
+"answer": "C",
+"image": "T50-01.jpg"
+},
+{
+"id": "T50-02",
+"part": 2,
+"q": 2,
+"audio": "T50-02.mp3",
+"speakers": [],
+"question": "Is there a limited number of refills I can have on this prescription?",
+"options": {
+"A": "Yes, I can fill it before three o'clock.",
+"B": "Yes, you can have this prescription.",
+"C": "Yes, you only get two."
+},
+"answer": "C"
+},
+{
+"id": "T50-03",
+"part": 2,
+"q": 3,
+"audio": "T50-03.mp3",
+"speakers": [],
+"question": "What are the potential side effects of this medication?",
+"options": {
+"A": "It's one of the most effective medications I've seen.",
+"B": "It can cause sleepiness in some people.",
+"C": "No, it isn't essential."
+},
+"answer": "B"
+},
+{
+"id": "T50-04-06",
+"part": 3,
+"q": 4,
+"group": "04-06",
+"audio": "T50-04-06.mp3",
+"speakers": [
+"M",
+"W"
+],
+"turns": [
+{
+"s": "W",
+"t": "These pills should control your backache. You should detect improvement within two days."
+},
+{
+"s": "M",
+"t": "But my wife used a different medication for her back pain, and it really worked for her."
+},
+{
+"s": "W",
+"t": "Just because a certain pill worked for a relative or friend doesn't mean it'll work for you. Everybody is different, and there are different factors that determine how a medication will work. I can't just hand out the same pills to everyone."
+},
+{
+"s": "M",
+"t": "No, I guess that wouldn't make sense. OK, I'll try these samples, and if they work, I'll go ahead and fill the prescription you wrote."
+}
+],
+"questions": [
+{
+"q": 4,
+"question": "Who is the man talking to?",
+"options": {
+"A": "A doctor.",
+"B": "A pharmacist.",
+"C": "His wife.",
+"D": "His friend."
+},
+"answer": "A"
+},
+{
+"q": 5,
+"question": "What is the man's problem?",
+"options": {
+"A": "Headache.",
+"B": "Backache.",
+"C": "Broken hand.",
+"D": "Broken nose."
+},
+"answer": "B"
+},
+{
+"q": 6,
+"question": "When will the man fill the prescription?",
+"options": {
+"A": "Today.",
+"B": "Within two days.",
+"C": "On the way to work.",
+"D": "After trying the samples."
+},
+"answer": "D"
+}
+]
+},
+{
+"id": "T50-07-09",
+"part": 4,
+"q": 7,
+"group": "07-09",
+"audio": "T50-07-09.mp3",
+"speakers": [],
+"turns": [
+{
+"s": "",
+"t": "The medication I'd like to prescribe for you is one of the most effective drugs for controlling sleeping problems and should also help alleviate your headaches. It's very convenient to use. You just take it once a day, about thirty minutes before you go to bed. I'll give you a few free samples to try out. Call me in four or five days to let me know how it's working. But I'm sure you'll be happy with it and want to fill the prescription. The only potential side effect it has is stomachaches, and it shouldn't have any interactions with your other medications. There's also no limit to the length of time you can use it. You can just keep on taking it as long as you feel a need."
+}
+],
+"questions": [
+{
+"q": 7,
+"question": "What is a possible side effect of the medication?",
+"options": {
+"A": "Sleepiness.",
+"B": "Stomachaches.",
+"C": "Fatigue.",
+"D": "Headaches."
+},
+"answer": "B"
+},
+{
+"q": 8,
+"question": "How often should the patient take the medication?",
+"options": {
+"A": "Once a day.",
+"B": "Two times a day.",
+"C": "Three times a day.",
+"D": "Four times a day."
+},
+"answer": "A"
+},
+{
+"q": 9,
+"question": "Why should the patient call the doctor in a few days?",
+"options": {
+"A": "To request more days off work.",
+"B": "To report how the medication is working.",
+"C": "To get pills for his headaches.",
+"D": "To ask for more samples."
+},
+"answer": "B"
+}
+]
+}
+]
+}
+]

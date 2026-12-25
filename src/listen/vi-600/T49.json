@@ -1,0 +1,118 @@
+{
+ "T49-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Người hộ tống đang dẫn đoàn.",
+     "B": "Người bảo vệ đang cho phép khách vào.",
+     "C": "Nhạc công đang làm theo quy trình.",
+     "D": "Bác sĩ đang nhận diện thuốc."
+    },
+    "why": "Câu (D) tả đúng bác sĩ đang xem để nhận biết thuốc: physician = bác sĩ, identify = nhận diện, xác định. Chú ý (C) “musician” (nhạc công) nghe gần giống “physician”; (A) và (B) nói về người hộ tống và bảo vệ."
+   }
+  }
+ },
+ "T49-02": {
+  "qs": {
+   "2": {
+    "question": "Khi nào tôi được phép về nhà?",
+    "options": {
+     "A": "Vì bây giờ anh khoẻ rồi.",
+     "B": "Tuần sau anh sẽ nhập viện.",
+     "C": "Sáng mai anh có thể về."
+    },
+    "why": "“When” hỏi thời điểm được về nhà và (C) trả lời “sáng mai”; leave = go home (ra về). (A) trả lời cho “Why”; (B) có mốc thời gian nhưng nói về nhập viện, với “admitted” gần âm với “permitted”."
+   }
+  }
+ },
+ "T49-03": {
+  "qs": {
+   "3": {
+    "question": "Khi nào tôi biết kết quả xét nghiệm?",
+    "options": {
+     "A": "Khoảng tuần sau.",
+     "B": "Trông chúng rất tốt.",
+     "C": "Tôi tìm thấy chúng trong ngăn kéo."
+    },
+    "why": "“When” cần một mốc thời gian nên (A) “Some time next week” đúng. (B) nhận xét kết quả chứ không nói khi nào; (C) dùng “found” (tìm thấy) để gây nhầm với “find out” (biết được)."
+   }
+  }
+ },
+ "T49-04-06": {
+  "turns": [
+   "Tôi hoàn toàn không hài lòng với cách chăm sóc chồng tôi ở đây. Có ai được phân công giải quyết khiếu nại không?",
+   "Sứ mệnh của chúng tôi là mang lại sự hài lòng trọn vẹn. Chị gặp vấn đề gì ạ?",
+   "Bệnh viện nhập sai thông tin nhận dạng của chồng tôi trong hệ thống máy tính, và giờ toàn bộ hồ sơ của anh ấy bị lẫn lộn. Hai lần họ suýt cho anh ấy uống nhầm thuốc, và bây giờ họ lại muốn tính tiền phẫu thuật trong khi anh ấy chỉ vào đây để làm vài xét nghiệm.",
+   "Chị cho phép tôi xem qua bảng kê viện phí nhé. Vâng, tôi nghĩ tôi hiểu vấn đề rồi. Tên chồng chị đánh vần chính xác thế nào ạ?"
+  ],
+  "qs": {
+   "4": {
+    "question": "Người phụ nữ phàn nàn về điều gì?",
+    "options": {
+     "A": "Hồ sơ không được giao đúng hạn.",
+     "B": "Chồng cô ấy không nhận được thẻ nhận dạng.",
+     "C": "Hệ thống máy tính bị hỏng.",
+     "D": "Hồ sơ của chồng cô ấy bị lẫn lộn."
+    },
+    "why": "Chọn (D) “Her husband's records got mixed up”.\nDẫn chứng: “now all his records are mixed up” (giờ toàn bộ hồ sơ của anh ấy bị lẫn lộn).\nParaphrase: all his records are mixed up (toàn bộ hồ sơ của anh ấy bị lẫn lộn) = Her husband's records got mixed up (hồ sơ của chồng cô ấy bị lẫn lộn). Hệ thống máy tính chỉ chứa thông tin sai, không bị hỏng, nên (C) sai."
+   },
+   "5": {
+    "question": "Người đàn ông là ai?",
+    "options": {
+     "A": "Nhân viên quản lý hành chính của bệnh viện.",
+     "B": "Một bệnh nhân.",
+     "C": "Một bác sĩ.",
+     "D": "Một y tá."
+    },
+    "why": "Chọn (A) “A hospital administrator”.\nDẫn chứng: “Our mission is to deliver complete satisfaction. What is your problem?” (Sứ mệnh của chúng tôi là mang lại sự hài lòng trọn vẹn. Chị gặp vấn đề gì ạ?).\nParaphrase: Anh ấy tiếp nhận khiếu nại và xem bảng kê viện phí (statement), không khám chữa bệnh, nên là người làm công tác hành chính của bệnh viện (A hospital administrator)."
+   },
+   "6": {
+    "question": "Vì sao chồng của người phụ nữ vào bệnh viện?",
+    "options": {
+     "A": "Để phẫu thuật.",
+     "B": "Để đổi thuốc.",
+     "C": "Để làm xét nghiệm.",
+     "D": "Để thăm một người bạn."
+    },
+    "why": "Chọn (C) “For tests”.\nDẫn chứng: “they want to charge us for surgery when he only came in for some tests” (họ lại muốn tính tiền phẫu thuật trong khi anh ấy chỉ vào đây để làm vài xét nghiệm).\nParaphrase: only came in for some tests (chỉ vào để làm vài xét nghiệm) = For tests (để làm xét nghiệm). Phẫu thuật là khoản bị tính tiền nhầm nên (A) là bẫy."
+   }
+  }
+ },
+ "T49-07-09": {
+  "turns": [
+   "Tôi đã nhận được kết quả các xét nghiệm chúng ta làm tuần trước và, như tôi dự đoán, anh sẽ phải nhập viện để phẫu thuật. Tôi đã gửi mẫu đơn cho công ty bảo hiểm. Việc mất bảy hay tám ngày mới nhận được phê duyệt của họ là chuyện bình thường, nên tôi muốn xếp lịch mổ sau mười ngày nữa. Anh nên dự kiến nằm viện hai hoặc ba ngày. Tôi sẽ chuẩn bị các giấy tờ cần thiết để anh đưa cho y tá tiếp nhận."
+  ],
+  "qs": {
+   "7": {
+    "question": "Người nói là ai?",
+    "options": {
+     "A": "Một bác sĩ.",
+     "B": "Một kỹ thuật viên phòng xét nghiệm.",
+     "C": "Một y tá.",
+     "D": "Một nhân viên bảo hiểm."
+    },
+    "why": "Chọn (A) “A doctor”.\nDẫn chứng: “I've gotten the lab results from the tests we did last week and, as I expected, you'll have to be admitted to the hospital for surgery.” (Tôi đã nhận được kết quả các xét nghiệm chúng ta làm tuần trước và, như tôi dự đoán, anh sẽ phải nhập viện để phẫu thuật).\nParaphrase: Người đọc kết quả xét nghiệm, quyết định phẫu thuật và xếp lịch mổ là bác sĩ (A doctor). Phòng xét nghiệm, y tá và công ty bảo hiểm chỉ được nhắc đến trong bài."
+   },
+   "8": {
+    "question": "Ca phẫu thuật sẽ diễn ra khi nào?",
+    "options": {
+     "A": "Tám ngày nữa.",
+     "B": "Một tuần nữa.",
+     "C": "Mười ngày nữa.",
+     "D": "23 ngày nữa."
+    },
+    "why": "Chọn (C) “In ten days”.\nDẫn chứng: “I'd like to schedule the procedure for ten days from now” (tôi muốn xếp lịch mổ sau mười ngày nữa).\nParaphrase: the procedure (ca mổ) = the surgery; ten days from now = In ten days (mười ngày nữa). “Seven or eight days” là thời gian chờ bảo hiểm phê duyệt nên (A) là bẫy."
+   },
+   "9": {
+    "question": "Người nghe sẽ làm gì với giấy tờ?",
+    "options": {
+     "A": "Chuẩn bị giấy tờ.",
+     "B": "Đưa cho y tá.",
+     "C": "Mang đến phòng xét nghiệm.",
+     "D": "Nộp cho công ty bảo hiểm."
+    },
+    "why": "Chọn (B) “Give it to the nurse”.\nDẫn chứng: “I'll prepare the pertinent paperwork for you to give to the admitting nurse.” (Tôi sẽ chuẩn bị các giấy tờ cần thiết để anh đưa cho y tá tiếp nhận).\nParaphrase: give to the admitting nurse (đưa cho y tá tiếp nhận) = Give it to the nurse (đưa cho y tá). Người chuẩn bị giấy tờ là bác sĩ, không phải người nghe, nên (A) sai."
+   }
+  }
+ }
+}

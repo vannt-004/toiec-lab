@@ -1,0 +1,118 @@
+{
+ "T38-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Họ đang tra bảng chỉ dẫn.",
+     "B": "Họ đang trả tiền vé.",
+     "C": "Họ đang nhanh chóng lên tàu.",
+     "D": "Họ đang dùng phần còn lại của vé."
+    },
+    "why": "Chọn (C): câu này tả mọi người đang lên tàu (board the train) một cách nhanh chóng, đúng giờ (promptly). Từ cần nhớ: directory = bảng chỉ dẫn, danh mục; fare = tiền vé; remainder = phần còn lại."
+   }
+  }
+ },
+ "T38-02": {
+  "qs": {
+   "2": {
+    "question": "Sao giá vé đi London cao vậy?",
+    "options": {
+     "A": "Vì đây là tàu hạng sang.",
+     "B": "Thời tiết ở London đẹp khác thường.",
+     "C": "Chúng tôi đã nói lời tạm biệt rồi."
+    },
+    "why": "Chọn (A): nêu lý do vé đắt, hợp với câu hỏi Why. (B) lặp London và dùng fair (trời đẹp) đồng âm với fare (tiền vé); (C) dùng good-bye vì high nghe giống “hi”."
+   }
+  }
+ },
+ "T38-03": {
+  "qs": {
+   "3": {
+    "question": "Anh/chị có nghĩ tàu sẽ đúng giờ không?",
+    "options": {
+     "A": "Có, đi tàu lúc nào cũng vui.",
+     "B": "Không, nó sẽ trễ vài phút.",
+     "C": "Mọi thứ đều hoạt động tốt."
+    },
+    "why": "Chọn (B): punctual = đúng giờ, câu đáp cho biết tàu sẽ trễ vài phút. (A) lặp train nhưng nói chuyện đi tàu vui; (C) dùng functions gần âm với punctual."
+   }
+  }
+ },
+ "T38-04-06": {
+  "turns": [
+   "Theo bảng giờ tàu thì chuyến tiếp theo đi New York khởi hành lúc mười giờ. Anh nghĩ nó có chạy đúng giờ không?",
+   "Tôi nghĩ là có. Tàu phải chạy đúng giờ, không thì chẳng ai muốn đi nữa. Ở đây ghi chuyến mười giờ đến New York lúc 1 giờ 30. Chuyến đi như vậy cũng tương đối ngắn.",
+   "Nhưng cũng đủ lâu để tôi thấy đói. Mình mua ít đồ ăn vặt bây giờ đi, để có cái ăn dọc đường.",
+   "Không kịp đâu. Gần mười giờ rồi, mà mình phải mua vé trước khi lên tàu, không thì mua trên tàu sẽ đắt hơn."
+  ],
+  "qs": {
+   "4": {
+    "question": "Hai người đang bàn về điều gì?",
+    "options": {
+     "A": "Người vận hành tàu.",
+     "B": "Sự thoải mái khi đi tàu.",
+     "C": "Đường đến ga tàu.",
+     "D": "Giờ tàu khởi hành."
+    },
+    "why": "Chọn (D) “The time the train leaves”.\nDẫn chứng: “the next train to New York leaves at ten. Do you think it'll leave punctually?” (chuyến tiếp theo đi New York khởi hành lúc mười giờ. Anh nghĩ nó có chạy đúng giờ không?)\nParaphrase: Bẫy: operate và directory trong bài gần giống operator ở (A) và directions ở (C)."
+   },
+   "5": {
+    "question": "Chuyến tàu của họ kéo dài bao lâu?",
+    "options": {
+     "A": "Ba tiếng rưỡi.",
+     "B": "Năm tiếng.",
+     "C": "Mười tiếng.",
+     "D": "Ba mươi tiếng."
+    },
+    "why": "Chọn (A) “Three and a half hours”.\nDẫn chứng: “the ten o'clock train arrives in New York at 1:30” (chuyến mười giờ đến New York lúc 1 giờ 30)\nParaphrase: Từ 10 giờ đến 1 giờ 30 là ba tiếng rưỡi."
+   },
+   "6": {
+    "question": "Bây giờ họ sẽ làm gì?",
+    "options": {
+     "A": "Ăn đồ ăn vặt.",
+     "B": "Mua vé tàu.",
+     "C": "Lên tàu.",
+     "D": "Mua thứ gì đó để đọc."
+    },
+    "why": "Chọn (B) “Buy their train tickets”.\nDẫn chứng: “we have to buy our tickets before we get on the train” (mình phải mua vé trước khi lên tàu)\nParaphrase: Bẫy (A): người đàn ông nói không kịp mua đồ ăn vặt; (C): phải mua vé xong mới lên tàu."
+   }
+  }
+ },
+ "T38-07-09": {
+  "turns": [
+   "Mọi người thường hỏi liệu thời gian tiết kiệm được có bù lại giá vé cao hơn của các tàu cao tốc mới hay không. Câu trả lời là có. Thực tế, trong một số trường hợp, đi tàu cao tốc không lâu hơn đi máy bay là mấy, mà giá vé lúc nào cũng rẻ hơn vé máy bay. Đáng tiếc là các tàu này xuất phát từ ít thành phố hơn hẳn so với máy bay và loại tàu truyền thống chậm hơn. Bù lại, mọi vé tàu cao tốc đều là vé hạng nhất. Nghĩa là với tấm vé đó, bạn được hưởng một chuyến đi sang trọng trên chiếc ghế êm ái, từ đó có thể ngắm phong cảnh lướt qua cửa sổ. Tuy nhiên, khác với vé máy bay hạng nhất, giá vé tàu thường không bao gồm bữa ăn. Bạn phải trả thêm tiền cho đồ ăn."
+  ],
+  "qs": {
+   "7": {
+    "question": "Đi tàu cao tốc có lợi thế gì?",
+    "options": {
+     "A": "Tàu luôn đúng giờ.",
+     "B": "Tàu đi đến nhiều thành phố.",
+     "C": "Bạn có thể xuống tàu bất cứ lúc nào.",
+     "D": "Rẻ hơn đi máy bay."
+    },
+    "why": "Chọn (D) “It is cheaper than a plane”.\nDẫn chứng: “the fare is always cheaper than a plane ticket” (giá vé lúc nào cũng rẻ hơn vé máy bay)\nParaphrase: Bẫy (B): tàu cao tốc xuất phát từ ít thành phố hơn hẳn (far fewer cities)."
+   },
+   "8": {
+    "question": "Điều nào đúng về tàu cao tốc?",
+    "options": {
+     "A": "Tàu hoạt động ở hầu hết các thành phố.",
+     "B": "Tàu chậm gần bằng tàu truyền thống.",
+     "C": "Trong một số trường hợp, tàu nhanh gần bằng máy bay.",
+     "D": "Tàu chỉ nhanh bằng tàu truyền thống."
+    },
+    "why": "Chọn (C) “It is almost as fast as a plane in some cases”.\nDẫn chứng: “the duration of a high-speed train trip in some cases is not much more than a plane trip” (trong một số trường hợp, đi tàu cao tốc không lâu hơn đi máy bay là mấy)\nParaphrase: duration … not much more than a plane trip (thời gian không hơn máy bay bao nhiêu) = almost as fast as a plane (nhanh gần bằng máy bay)."
+   },
+   "9": {
+    "question": "Giá vé tàu cao tốc bao gồm những gì?",
+    "options": {
+     "A": "Một chỗ ngồi thoải mái.",
+     "B": "Một bộ phim.",
+     "C": "Một quyển sách.",
+     "D": "Một bữa ăn miễn phí."
+    },
+    "why": "Chọn (A) “A comfortable seat”.\nDẫn chứng: “your fare entitles you to a deluxe ride in a comfortable seat” (với tấm vé đó, bạn được hưởng một chuyến đi sang trọng trên chiếc ghế êm ái)\nParaphrase: Bẫy (D): bữa ăn thường không nằm trong giá vé (meals are not usually included)."
+   }
+  }
+ }
+}

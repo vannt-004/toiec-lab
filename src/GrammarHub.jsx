@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Swords, Shuffle, Puzzle, Search, Eye, EyeOff, Volume2, Lightbulb, ArrowRight, ChevronDown, BookOpen, FileText, Play, ScrollText, Trophy } from "lucide-react";
 import { grammarData, shuffle, fold, orderable, stripHtml } from "./grammar-data.js";
+import { names } from "./test-label.js";
 import { QuizGame, PairGame, OrderGame, readBest, groupBest } from "./GrammarGames.jsx";
 import { shortVi } from "./MatchGame.jsx";
 import { sayWord } from "./voice.js";
@@ -73,7 +74,7 @@ function gamesFor(kind, g, data) {
     const qs = g.qs.filter((q) => q.part === 5 && q.q && q.ans >= 0);
     if (qs.length >= 3)
       out.quiz = () =>
-        shuffle(qs).slice(0, 10).map((q) => ({ id: q.id, stem: q.q, options: q.opts, answer: q.ans, explain: q.exp, src: `Test ${q.test} · Câu ${q.n}` }));
+        shuffle(qs).slice(0, 10).map((q) => ({ id: q.id, stem: q.q, options: q.opts, answer: q.ans, explain: q.exp, src: `${names.label(q.test)} · Câu ${q.n}` }));
     const topic = window.GRAMMAR?.find((x) => x.id === g.id)?.topic;
     const sents = [
       ...g.ex.map((e, k) => ({ id: "ex" + k, text: stripHtml(e[0]), vi: e[1] })),
@@ -84,7 +85,7 @@ function gamesFor(kind, g, data) {
     const qs = g.items.filter((x) => x.q?.part === 5 && x.q.q && x.q.ans >= 0);
     if (qs.length >= 3)
       out.quiz = () =>
-        shuffle(qs).slice(0, 10).map((x) => ({ id: x.q.id, stem: x.q.q, options: x.q.opts, answer: x.q.ans, explain: `${x.en} — ${x.vi}`, src: `Test ${x.test} · Câu ${x.n}` })); // tên cấu trúc lộ đáp án → chỉ hiện sau khi trả lời
+        shuffle(qs).slice(0, 10).map((x) => ({ id: x.q.id, stem: x.q.q, options: x.q.opts, answer: x.q.ans, explain: `${x.en} — ${x.vi}`, src: `${names.label(x.test)} · Câu ${x.n}` })); // tên cấu trúc lộ đáp án → chỉ hiện sau khi trả lời
     const sents = g.items.filter((x) => orderable(x.ex)).map((x) => ({ id: "st" + x.k, text: x.ex, vi: x.en }));
     if (sents.length >= 3) out.order = () => shuffle(sents).slice(0, 6);
   } else if (kind === "phrases") {
@@ -329,7 +330,7 @@ function Lesson({ g }) {
                     ))}
                 </span>
                 <small>
-                  Test {q.test} · Câu {q.n} · Đáp án {L[q.ans]}. {q.exp}
+                  {names.label(q.test)} · Câu {q.n} · Đáp án {L[q.ans]}. {q.exp}
                 </small>
               </li>
             ))}
@@ -377,11 +378,11 @@ function ItemList({ kind, items, tests }) {
           <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Tìm tiếng Anh hoặc tiếng Việt…" aria-label="Tìm" />
         </label>
         <label className="gx-select">
-          <select value={test} onChange={(e) => setTest(e.target.value)} aria-label="Lọc theo Test">
-            <option value="">Mọi Test</option>
+          <select value={test} onChange={(e) => setTest(e.target.value)} aria-label={`Lọc theo ${names.one}`}>
+            <option value="">Mọi {names.byLesson ? names.one.toLowerCase() : names.one}</option>
             {tests.map((t) => (
               <option key={t} value={t}>
-                Test {t}
+                {names.long(t)}
               </option>
             ))}
           </select>
@@ -420,7 +421,7 @@ function ItemList({ kind, items, tests }) {
                 )}
                 <small className="gx-meta">
                   {x.use && <span className="gx-tag">{x.use}</span>}
-                  {kind === "structures" ? `Test ${x.test} · Câu ${x.n}` : `Test ${x.tests.join(", ")}`}
+                  {kind === "structures" ? `${names.label(x.test)} · Câu ${x.n}` : names.list(x.tests)}
                 </small>
               </li>
             );

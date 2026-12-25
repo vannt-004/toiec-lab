@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Những loại rau củ nhiều màu sắc khiến món ăn trông hấp dẫn.",
+   "opts": [
+    "(v-ed) đã hấp dẫn, thu hút",
+    "(adj) hấp dẫn, ngon mắt",
+    "(v, ngôi thứ 3 số ít) hấp dẫn, thu hút",
+    "(adv) một cách hấp dẫn"
+   ]
+  },
+  "11": {
+   "q": "Mặc dù nhà hàng trông có vẻ đắt tiền, Pat vẫn dám gọi món mà không hỏi giá.",
+   "opts": [
+    "(adj, V-ing) táo bạo",
+    "(adv) một cách táo bạo",
+    "(v-ed) đã dám",
+    "(v, ngôi thứ 3 số ít) dám"
+   ]
+  },
+  "12": {
+   "q": "Nếu bạn cần lời khuyên về việc nên gọi món gì, hãy hỏi người phục vụ của mình.",
+   "opts": [
+    "(n, v) người hướng dẫn; hướng dẫn",
+    "(n số nhiều, v) những người hướng dẫn; hướng dẫn",
+    "(v-ed) được hướng dẫn",
+    "(n) sự hướng dẫn, lời khuyên"
+   ]
+  },
+  "13": {
+   "q": "Bố bạn đang ở trong bếp trộn một mẻ bánh quy sô-cô-la chip trứ danh của ông ấy.",
+   "opts": [
+    "(n) hỗn hợp",
+    "(v-ed) đã trộn; được trộn",
+    "(v, n) trộn; hỗn hợp",
+    "(V-ing) đang trộn"
+   ]
+  },
+  "14": {
+   "q": "Cuốn sách hướng dẫn này đã ra đời cách đây vài năm, nên tôi e là nó không còn đáng tin cậy.",
+   "opts": [
+    "(v) dựa vào, tin vào",
+    "(n) sự phụ thuộc, sự trông cậy",
+    "(n) độ tin cậy",
+    "(V-ing) dựa vào, tin vào"
+   ]
+  },
+  "15": {
+   "q": "Tôi luôn thấy những gợi ý về nhà hàng của Lola rất hay, nên tôi vẫn tiếp tục nhờ cô ấy tư vấn.",
+   "opts": [
+    "(n, số nhiều) gợi ý, đề xuất",
+    "(v) gợi ý, đề xuất",
+    "(adj) có tính gợi ý, gợi liên tưởng",
+    "(adj) dễ bị ảnh hưởng, dễ bị ám thị"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Bạn đang tìm một bữa trưa ngon miệng mà không làm cạn ví? Hãy thử Blue Shutters Café.\nThực đơn đa dạng của chúng tôi [16] hợp với mọi khẩu vị.\nChúng tôi nổi tiếng với các món súp nhà làm, salad tươi hái từ vườn, cùng bánh mì và bánh ngọt mới ra lò.\nHãy thử các loại bánh pie nhà làm đủ hương vị, từ những món được ưa thích [17] quen thuộc như bánh pie táo đến những lựa chọn lạ miệng như mâm xôi lai (loganberry) và meringue hạt dẻ.\nNhưng [18] đừng chỉ tin vào lời chúng tôi nói. Hãy ghé qua và tự mình nếm thử. Chúng tôi mở cửa từ thứ Hai đến thứ Bảy, từ 11 giờ sáng đến 2 giờ 30 chiều. Mời bạn đọc bài viết về Blue Shutters Café trong ấn bản mới đây của cẩm nang nhà hàng địa phương \"Restaurants of Riverdale\".",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v, nguyên mẫu) hấp dẫn, hợp với",
+      "(v, ngôi thứ 3 số ít) hấp dẫn, hợp với",
+      "(v-ed) đã hấp dẫn",
+      "(hiện tại tiếp diễn, số nhiều) đang hấp dẫn"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(adv) một cách nổi tiếng",
+      "(adj) đói lả",
+      "(adj) quen thuộc",
+      "(n) gia đình"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(sai ngữ pháp: no + V) không tin",
+      "(sai ngữ pháp: not + V) không tin",
+      "(not to V) để không tin vào",
+      "(mệnh lệnh phủ định) đừng tin vào"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài đánh giá nhà hàng",
+     "text": "Mountain View Restaurant là một địa điểm ăn tối duyên dáng vừa khai trương tại Falls Village. Thực đơn mang đến sự kết hợp thú vị giữa các món chính có thịt và món chay. Bếp trưởng, người từng được đào tạo ở Paris, đã giới thiệu một số món lạ như Soufflé bạch tuộc và Salad ba loại củ. Với những thực khách ít mạo hiểm hơn, thực đơn cũng có rất nhiều lựa chọn quen thuộc như Gà nướng lò và Bít tết phủ tiêu. Dù bạn chọn một món quen cho chắc chắn hay quyết định thử nghiệm một món lạ, bạn chắc chắn sẽ hài lòng với bữa ăn của mình. Tất cả những món tôi đã nếm đều ngon, và giá cả khá phải chăng. Đừng quên để dành bụng cho món tráng miệng. Tôi đặc biệt gợi ý món bánh sô-cô-la. Đó là món bánh ngon nhất thị trấn. Đáng tiếc là cách bài trí lại không có được nét quyến rũ như các món trong thực đơn. Nó khá buồn tẻ và thiếu cảm hứng. Nếu bạn đến quán vào một tối cuối tuần, hãy có mặt trước 6 giờ vì nhà hàng không nhận đặt chỗ, và sau 7 giờ rất khó có bàn trừ khi bạn sẵn lòng chờ nửa tiếng hoặc lâu hơn."
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Margaret Smithers\nTừ: Anna Simpson\nChủ đề: Đi ăn tối\n\nChào Margaret,\n\nBạn đã đọc bài đánh giá về Mountain View Inn trên tờ Falls Village Times Chủ nhật này chưa? Nghe rất tuyệt. Tôi thường đọc các bài đánh giá nhà hàng trên báo đó, và phần lớn đều khá chính xác. Tôi tin những bài đánh giá ấy hơn nhiều so với những bài trong cẩm nang nhà hàng địa phương của chúng ta. Tôi nghĩ chúng ta nên thử quán này. Tối thứ Bảy bạn có rảnh không? Tôi nghĩ chúng ta nên đến vào giờ mà bài báo gợi ý. Như vậy chúng ta có thể ăn uống thong thả mà sau đó vẫn kịp đi xem phim lúc 8 giờ 30. Bạn đi được không? Hãy báo cho tôi trước khi bạn tan làm hôm nay nhé.\n\nAnna"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Người đánh giá có ý kiến gì về nhà hàng?",
+     "opts": [
+      "Giá quá cao.",
+      "Đồ ăn rất ngon.",
+      "Cách bài trí độc đáo, lạ mắt.",
+      "Thực đơn nhàm chán."
+     ]
+    },
+    "20": {
+     "q": "Người đánh giá khuyên nên gọi món gì?",
+     "opts": [
+      "Soufflé bạch tuộc.",
+      "Salad củ.",
+      "Gà nướng lò.",
+      "Bánh sô-cô-la."
+     ]
+    },
+    "21": {
+     "q": "Anna muốn đến nhà hàng lúc nào?",
+     "opts": [
+      "Trước 6 giờ.",
+      "Sau 7 giờ.",
+      "Lúc 8 giờ.",
+      "Trước 8 giờ 30."
+     ]
+    },
+    "22": {
+     "q": "Từ “mix” trong bài đánh giá nhà hàng gần nghĩa nhất với từ nào?",
+     "opts": [
+      "phong cách",
+      "sự kết hợp",
+      "số lượng",
+      "món ăn (trong bữa)"
+     ]
+    },
+    "23": {
+     "q": "Từ “majority” trong e-mail gần nghĩa nhất với từ nào?",
+     "opts": [
+      "ít",
+      "một số",
+      "phần lớn",
+      "vài"
+     ]
+    }
+   }
+  }
+ }
+}

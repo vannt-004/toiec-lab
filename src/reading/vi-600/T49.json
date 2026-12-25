@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Trước khi được nhập viện, bố tôi đã phải trải qua một loạt xét nghiệm.",
+   "opts": [
+    "(v, nguyên mẫu) cho nhập viện",
+    "(V-ed/V3) được cho nhập viện",
+    "(n) sự được phép vào",
+    "(n, số nhiều) việc nhập viện"
+   ]
+  },
+  "11": {
+   "q": "Công ty bảo hiểm của bạn có chấp thuận việc đi khám bác sĩ chuyên khoa không?",
+   "opts": [
+    "(v) chấp thuận, cho phép",
+    "(n) sự cho phép",
+    "(n) thẩm quyền",
+    "(V-ing) cho phép"
+   ]
+  },
+  "12": {
+   "q": "Để phòng xa, bạn nên chỉ định một người trong gia đình thay bạn đưa ra các quyết định về chăm sóc sức khoẻ, phòng khi có lúc bạn không thể tự quyết định.",
+   "opts": [
+    "(n) sự chỉ định",
+    "(v) chỉ định",
+    "(n) người chỉ định",
+    "(V-ed) được chỉ định"
+   ]
+  },
+  "13": {
+   "q": "Phim X-quang của bạn sẽ được in tên và số an sinh xã hội, nhờ đó chúng tôi có thể dễ dàng nhận ra đó là phim của bạn.",
+   "opts": [
+    "(adv) một cách có thể nhận ra",
+    "(n) sự nhận dạng; giấy tờ tuỳ thân",
+    "(adj) có thể nhận ra",
+    "(v) nhận ra, xác định"
+   ]
+  },
+  "14": {
+   "q": "Trước khi bắt đầu phẫu thuật, chúng tôi cần giấy chấp thuận có chữ ký của bạn cho phép chúng tôi thực hiện thủ thuật này.",
+   "opts": [
+    "(v) cho phép / (n) giấy phép",
+    "(adj) dễ dãi",
+    "(n) sự cho phép",
+    "(adj) được phép"
+   ]
+  },
+  "15": {
+   "q": "Bác sĩ yêu cầu làm nhiều xét nghiệm như vậy có phải là chuyện bình thường không?",
+   "opts": [
+    "(adj) thông thường, bình thường",
+    "(adv) thường thường",
+    "(adv) một cách bất thường",
+    "(V-ed / adj) đã dùng; quen với"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Bệnh viện City\nThủ tục nhập viện\n• Khi đến nơi, hãy báo với y tá trực tại quầy lễ tân.\n• Mọi bệnh nhân phải có [16] giấy cho phép có chữ ký của bác sĩ trước khi nhập viện. Vui lòng đưa mẫu đơn đã ký cho y tá.\n• Y tá cũng cần xem giấy tờ tuỳ thân và giấy chứng nhận bảo hiểm. Chúng tôi không thể [17] nhận bất kỳ ai vào viện nếu thiếu những giấy tờ này. Không có trường hợp ngoại lệ.\n• Y tá sẽ hoàn tất các giấy tờ liên quan và xếp phòng cho quý vị.\n• Vui lòng chờ ở khu vực được chỉ định. Một nhân viên bệnh viện [18] sẽ đưa quý vị về phòng.\n• Người nhà không được phép đi cùng bệnh nhân về phòng. Họ phải chờ đến giờ thăm bệnh thông thường mới được gặp người thân. Lịch thăm bệnh được dán ở sảnh chính.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(n) tác giả",
+      "(v) cho phép",
+      "(n) thẩm quyền",
+      "(n) giấy cho phép, sự cho phép"
+     ]
+    },
+    "17": {
+     "opts": [
+      "nộp, đệ trình",
+      "cho vào, cho nhập viện",
+      "chuyển tiền",
+      "bỏ sót, lược bỏ"
+     ]
+    },
+    "18": {
+     "opts": [
+      "đưa đi (hiện tại đơn)",
+      "sẽ đưa đi (tương lai)",
+      "đang đưa đi (hiện tại tiếp diễn)",
+      "đã đưa đi (hiện tại hoàn thành)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "Đến: Annabelle Pope\nTừ: Henry Rice\nTiêu đề: Phẫu thuật\n\nChào Annabelle,\n\nMình không biết bạn có thể giúp mình một việc không. Bác sĩ khuyên mình phẫu thuật thay khớp gối. Mình đang cố tìm bệnh viện tốt nhất cho loại phẫu thuật này. Bác sĩ của mình nói chị ấy thường giới thiệu Bệnh viện City, nhưng mình nghe nói Bệnh viện Upstate chuyên về loại phẫu thuật này. Năm ngoái bạn cũng làm một ca phẫu thuật tương tự, đúng không? Mình nghĩ là bạn bị gãy đầu gối, hay là khuỷu tay nhỉ? Bạn đã đến bệnh viện nào? Bạn có hài lòng với kết quả điều trị không, và nhân viên ở đó có chăm sóc bạn chu đáo không? Mình rất mong được nghe lời khuyên của bạn. Mình cần quyết định sớm vì bác sĩ cho rằng việc này nên được thực hiện trong vòng một tháng tới. Cảm ơn bạn.\n\nHenry"
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Henry Rice\nTừ: Annabelle Pope\nTiêu đề: Re: Phẫu thuật\n\nChào Henry,\n\nMình rất tiếc khi biết bạn cần phẫu thuật, nhưng mình chắc bạn sẽ thấy điều đó là xứng đáng. Mình đã phẫu thuật tại Bệnh viện Upstate, và mình sẵn sàng giới thiệu nơi đó cho bất kỳ ai. Ca phẫu thuật của mình tương tự của bạn, chỉ khác là ở khớp háng chứ không phải đầu gối. Bác sĩ phẫu thuật của mình rất giỏi, và mình được toàn thể nhân viên chăm sóc chu đáo. Sứ mệnh của bệnh viện là mang đến sự chăm sóc ở mức cao nhất có thể, và toàn bộ nhân viên đều nỗ lực để hoàn thành sứ mệnh đó. Ban đầu mình được báo là cần nằm viện một tuần, nhưng khi thấy rõ là đến lúc đó mình vẫn chưa hồi phục đủ, bác sĩ đã không ngần ngại giữ mình lại thêm ba ngày. Họ không cho mình về nhà cho đến khi chắc chắn là mình đã sẵn sàng. Mình thực sự nghĩ Upstate là bệnh viện tốt nhất cho ca phẫu thuật của bạn. Khi nào có lịch thì báo mình biết, mình sẽ đến đó thăm bạn.\n\nAnnabelle"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Henry nhờ Annabelle làm gì?",
+     "opts": [
+      "Giới thiệu một bệnh viện.",
+      "Thực hiện phẫu thuật.",
+      "Đến thăm anh ở bệnh viện.",
+      "Nói chuyện với bác sĩ của anh."
+     ]
+    },
+    "20": {
+     "q": "Vì sao năm ngoái Annabelle nằm viện?",
+     "opts": [
+      "Vì gãy đầu gối.",
+      "Vì gãy khuỷu tay.",
+      "Để thay khớp háng.",
+      "Để thay khớp gối."
+     ]
+    },
+    "21": {
+     "q": "Annabelle đã nằm viện bao lâu?",
+     "opts": [
+      "Ba ngày.",
+      "Một tuần.",
+      "Mười ngày.",
+      "Một tháng."
+     ]
+    },
+    "22": {
+     "q": "Từ “results” trong e-mail thứ nhất gần nghĩa nhất với",
+     "opts": [
+      "kết quả",
+      "quá trình",
+      "bản chất",
+      "giá cả"
+     ]
+    },
+    "23": {
+     "q": "Từ “mission” trong e-mail thứ hai gần nghĩa nhất với",
+     "opts": [
+      "quy tắc",
+      "mục tiêu",
+      "đòi hỏi",
+      "yêu cầu bắt buộc"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Tôi không muốn làm phức tạp vấn đề, nhưng bạn đã cân nhắc dùng màu sắc để cuốn quảng cáo của mình nổi bật chưa?",
+   "opts": [
+    "(v) làm phức tạp",
+    "(n) sự phức tạp, rắc rối",
+    "(adj, V-ed) phức tạp; đã làm phức tạp",
+    "(V-ing) đang làm phức tạp"
+   ]
+  },
+  "11": {
+   "q": "Cũng đáng nhắc đến trong bản ghi nhớ rằng chúng ta đã hoàn thành bản nháp của đề xuất.",
+   "opts": [
+    "(adj) có thể nhắc đến",
+    "(V-ing) việc nhắc đến",
+    "(v, số ít) nhắc đến",
+    "(V-ed) đã nhắc đến"
+   ]
+  },
+  "12": {
+   "q": "Không phải mọi chữ ký trên bản kiến nghị đều đọc được vì mưa đã làm nhoè mực.",
+   "opts": [
+    "(n) bản kiến nghị",
+    "(V-ing) đang kiến nghị",
+    "(n, số nhiều) những người kiến nghị",
+    "(V-ed) đã kiến nghị"
+   ]
+  },
+  "13": {
+   "q": "Gửi thư thương mại đi mà không đọc soát lỗi là thiếu chuyên nghiệp.",
+   "opts": [
+    "(V-ing) việc đọc soát lỗi",
+    "(n, v) bản in thử, bằng chứng; soát lỗi",
+    "(n) người đọc soát lỗi",
+    "(v) đọc soát lỗi"
+   ]
+  },
+  "14": {
+   "q": "Phòng thư tín hiếm khi được yêu cầu gửi thư bằng đường thư bảo đảm.",
+   "opts": [
+    "(v, số ít) đăng ký",
+    "(adj) được đăng ký, (thư) bảo đảm",
+    "(v, n) đăng ký; sổ đăng ký",
+    "(n) việc đăng ký"
+   ]
+  },
+  "15": {
+   "q": "Sau mỗi lần chỉnh sửa, bạn cần đọc lại những gì mình đã viết và ghi lại các đề xuất thay đổi.",
+   "opts": [
+    "(v) chỉnh sửa",
+    "(V-ed) đã chỉnh sửa",
+    "(n) sự chỉnh sửa, bản sửa",
+    "(will + V) sẽ chỉnh sửa"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Bản ghi nhớ",
+   "text": "Bản ghi nhớ\nGửi: Nhân viên phòng Sản xuất\nTừ: George Jones\nV/v: Chuẩn bị tài liệu\n\nĐể tránh làm thêm việc và lãng phí vật tư, vui lòng tuân thủ các hướng dẫn sau khi chuẩn bị tài liệu để sao chụp và phân phát. Mục tiêu là giữ mọi thứ đơn giản và tránh [16] những rắc rối.\n\n• Khi làm bản chỉnh sửa cuối cùng của tài liệu, hãy đặc biệt chú ý đến cách trình bày. Cách trình bày tài liệu cũng quan trọng như chính nội dung.\n• Đừng vội chạy ra máy photocopy ngay khi bản chỉnh sửa cuối cùng vừa xong. Hãy [17] đọc soát lỗi từng tài liệu thật cẩn thận trước đó.\n• Chúng ta có công nghệ hỗ trợ việc tập hợp tài liệu. Máy photocopy lớn ở tầng hai có thể [18] gấp giấy, ngoài việc đóng ghim. Điều này sẽ giúp bạn hoàn thành công việc hiệu quả.\n• Nếu tài liệu cần được giao ngay trong ngày hoàn thành, vui lòng sử dụng dịch vụ chuyển phát nhanh.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v) làm phức tạp",
+      "(v, số ít) làm phức tạp",
+      "(adj, V-ed) phức tạp",
+      "(n, số nhiều) những rắc rối"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(V, mệnh lệnh) hãy soát lỗi",
+      "(v, số ít) soát lỗi",
+      "(to V) để soát lỗi",
+      "(V-ing) việc soát lỗi"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(n) bìa kẹp hồ sơ, thư mục",
+      "(V-ed) đã gấp",
+      "(v, số ít) gấp",
+      "(V nguyên mẫu) gấp"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Bạn đang điều hành một doanh nghiệp nhỏ? Nếu vậy, có lẽ bạn không có đủ nhân sự để lo việc soạn thảo, sao chụp và gửi đi tất cả tài liệu và thư từ của mình. Sao không để Office Systems, Inc. lo việc này cho bạn? Chúng tôi cung cấp các dịch vụ sau:\nBiên tập\nĐừng gửi tài liệu đi cho đến khi bạn chắc chắn chúng thật sự hoàn hảo. Chúng tôi cung cấp dịch vụ chỉnh sửa và đọc soát lỗi cho mọi tài liệu, dù lớn hay nhỏ.\nThiết kế và sản xuất\nCác nhà thiết kế đồ hoạ chuyên nghiệp của chúng tôi làm việc cùng bạn để xây dựng định dạng và bố cục tốt nhất cho tài liệu. Chúng tôi cũng cung cấp dịch vụ sao chụp và tập hợp tài liệu, bao gồm gấp, đóng ghim và đóng gói.\nGiao nhận\nChúng tôi có thể kết nối bạn với nhiều dịch vụ giao nhận khác nhau, gồm hệ thống bưu điện và các công ty chuyển phát tư nhân. Thư từ của bạn cần gấp? Dịch vụ giao hàng hoả tốc của chúng tôi bảo đảm đưa thư đến tay người nhận trong vòng 24 giờ hoặc ít hơn. Hãy đến bất kỳ chi nhánh nào của chúng tôi để mở tài khoản ngay hôm nay. Bạn có thể tải mẫu đơn từ trang web của chúng tôi và điền trước để thủ tục diễn ra suôn sẻ hơn. Đừng để những chi tiết của việc thư từ và soạn thảo tài liệu làm cuộc sống của bạn thêm phức tạp. Hãy để Office Systems, Inc. lo tất cả cho bạn.\nTruy cập www.officesys.com để tìm chi nhánh gần bạn nhất."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Quảng cáo này hướng đến đối tượng nào?",
+     "opts": [
+      "Biên tập viên.",
+      "Nhân viên chuyển phát.",
+      "Giám đốc các tập đoàn.",
+      "Chủ doanh nghiệp nhỏ."
+     ]
+    },
+    "20": {
+     "q": "Dịch vụ nào sau đây được Office Systems, Inc. cung cấp?",
+     "opts": [
+      "Kế toán.",
+      "Phát triển trang web.",
+      "Tập hợp tài liệu.",
+      "Đọc thư."
+     ]
+    },
+    "21": {
+     "q": "Khách hàng có thể mở tài khoản tại Office Systems, Inc. bằng cách nào?",
+     "opts": [
+      "Bằng cách đến một chi nhánh của công ty.",
+      "Bằng cách gửi e-mail.",
+      "Bằng cách điền vào bảng câu hỏi trực tuyến.",
+      "Bằng cách viết thư."
+     ]
+    },
+    "22": {
+     "q": "Từ “revision” gần nghĩa nhất với",
+     "opts": [
+      "việc sao chép",
+      "việc viết lại",
+      "việc giao hàng",
+      "sự phát triển"
+     ]
+    },
+    "23": {
+     "q": "Từ “beforehand” gần nghĩa nhất với",
+     "opts": [
+      "bằng tay",
+      "một cách kỹ lưỡng",
+      "trước, từ trước",
+      "trực tiếp, đích thân"
+     ]
+    }
+   }
+  }
+ }
+}

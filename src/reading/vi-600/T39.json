@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Chúng tôi đã trả rất nhiều tiền cho căn phòng này và chúng tôi mong đợi một mức dịch vụ cao cấp.",
+   "opts": [
+    "(n, v) sự tiến bộ; tiến lên",
+    "(n số nhiều, v) những tiến bộ; tiến lên",
+    "(adj) cao cấp, tiên tiến",
+    "(V-ing) đang tiến lên"
+   ]
+  },
+  "11": {
+   "q": "Gladys đã xác nhận việc đặt phòng bằng cách gọi điện trước.",
+   "opts": [
+    "(n) sự xác nhận",
+    "(v-ed) đã xác nhận",
+    "(V-ing) xác nhận",
+    "(adj) có tính xác nhận"
+   ]
+  },
+  "12": {
+   "q": "Phòng Thương mại đã kỳ vọng cao vào lượng khách và việc kinh doanh mà khách sạn mới sẽ mang lại cho thị trấn.",
+   "opts": [
+    "(n) sự trông đợi",
+    "(v-ed, adj) đã mong đợi; được dự kiến",
+    "(v) mong đợi",
+    "(n, số nhiều) kỳ vọng"
+   ]
+  },
+  "13": {
+   "q": "Khách sạn đã nhận được thông báo rằng chúng tôi đến sớm và đã chuẩn bị sẵn sàng mọi thứ cho chúng tôi.",
+   "opts": [
+    "(v-ed) đã thông báo; được thông báo",
+    "(v, ngôi thứ 3 số ít) thông báo",
+    "(n) thông báo",
+    "(v) thông báo"
+   ]
+  },
+  "14": {
+   "q": "Tôi muốn được tính đúng mức giá đã báo cho tôi qua điện thoại và tôi sẽ không chấp nhận bất kỳ thay đổi nào.",
+   "opts": [
+    "(v-ed) được báo giá",
+    "(n) bảng báo giá; lời trích dẫn",
+    "(adj) đáng trích dẫn",
+    "(v, ngôi thứ 3 số ít; n số nhiều) báo giá; lời trích dẫn"
+   ]
+  },
+  "15": {
+   "q": "Vì đã đặt phòng từ rất sớm, chúng tôi tiết kiệm được đáng kể tiền phòng.",
+   "opts": [
+    "(v) đặt trước",
+    "(n) việc đặt trước",
+    "(v-ed, adj) đã đặt trước",
+    "(adj) có thể đặt trước"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Chào mừng quý khách đến với Springflower Radford Hotel. Chúng tôi là thành viên của Radford Hotel Group, một trong những chuỗi khách sạn hàng đầu thế giới.\nSự thoải mái của quý khách rất quan trọng với chúng tôi. Khi [16] nhận phòng, vui lòng cho chúng tôi biết nếu quý khách cần dịch vụ đặc biệt nào trong thời gian lưu trú.\n[17] Nhân viên buồng phòng sẽ dọn phòng hằng ngày và cung cấp khăn, ga trải giường sạch cho quý khách. Vui lòng báo cho nhân viên nếu quý khách cần thêm vật dụng nào cho phòng.\nPhòng tập thể dục và hồ bơi dành cho tất cả khách lưu trú. Các lớp thể dục được tổ chức hằng ngày. Cần đăng ký [18] trước. Vui lòng gặp nhân viên lễ tân để biết thêm thông tin.\nQuý khách có thể đặt tour tham quan thành phố qua chúng tôi. Hãy gặp nhân viên lễ tân để được báo giá. Nếu quý khách đã đặt chỗ cho một tour thành phố, chúng tôi có thể xác nhận giúp quý khách.\nCảm ơn quý khách đã chọn khách sạn Radford. Chúc quý khách có kỳ nghỉ vui vẻ.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(check in) nhận phòng",
+      "(check out) trả phòng",
+      "(check up) kiểm tra",
+      "(check for) tìm xem có hay không"
+     ]
+    },
+    "17": {
+     "opts": [
+      "người quản lý",
+      "người phục vụ bàn",
+      "nhân viên buồng phòng",
+      "người lao công"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(n) sự thăng tiến, sự tiến bộ",
+      "(adj) cao cấp, tiên tiến",
+      "(n) người thúc đẩy (từ ít dùng)",
+      "(n) sự đi trước (in advance: trước)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Ngày 10 tháng 6 năm 20—\n\nGisela Fried\nSpringflower Radford Hotel\n2857 King Street\nHartsdale, WI\n\nKính gửi bà Fried,\n\nTôi viết thư này để cho bà biết về dịch vụ tuyệt vời mà tôi đã nhận được từ nhân viên của bà trong lần lưu trú gần đây tại Springflower Radford Hotel. Mặc dù đã đặt phòng trước, tôi lại quên xác nhận. Vì vậy, khi tôi làm thủ tục nhận phòng thì khách sạn không còn loại phòng tôi muốn. Những nhân viên tử tế và chuyên nghiệp của bà đã ngay lập tức tìm cho tôi một phòng khác sang trọng hơn. Dù phòng này đắt hơn phòng tôi đã đặt, họ vẫn tính cho tôi mức giá đã báo ban đầu.\n\nDịch vụ tuyệt vời ấy tiếp tục suốt thời gian tôi lưu trú và thực sự vượt quá mong đợi của tôi. Chẳng hạn, có hôm nhân viên buồng phòng đã vui vẻ đến dọn phòng cho tôi lúc 10 giờ tối sau khi bồn tắm của tôi gặp sự cố tràn nước. Nhân viên lễ tân luôn sẵn sàng trả lời các câu hỏi của tôi và rất nhiệt tình giúp tôi tìm đường trong thành phố. Nhìn chung, kỳ lưu trú tại khách sạn là một trải nghiệm rất dễ chịu. Tôi chắc chắn sẽ giới thiệu khách sạn này cho bất kỳ người bạn nào của tôi định đến thăm Hartsdale trong tương lai.\n\nTrân trọng,\n\nAndrew Wyatt"
+    },
+    {
+     "title": "Thư",
+     "text": "Ngày 17 tháng 6 năm 20—\n\nAndrew Wyatt\n23 North Cuttersville Road\nCreek Lake, MI\n\nKính gửi ông Wyatt,\n\nCảm ơn ông rất nhiều về bức thư ngày 10 tháng 6 cho tôi biết về dịch vụ tốt mà ông đã nhận được trong thời gian lưu trú tại Springflower Radford Hotel. Tôi rất vui khi biết ông đã có trải nghiệm tốt như vậy khi là khách của chúng tôi. Chúng tôi ở chuỗi khách sạn Radford luôn tự hào về chất lượng dịch vụ cao của mình. Là quản lý khách sạn, đôi khi tôi nghe những lời phàn nàn về nhân viên của mình, nhưng việc được nghe về những điều tốt họ làm cũng quan trọng không kém đối với tôi.\n\nTôi gửi kèm một phiếu ưu đãi của nhà hàng khách sạn để lần tới khi ở với chúng tôi, ông có thể thưởng thức một bữa ăn miễn phí tại Springflower Restaurant.\n\nTrân trọng,\n\nGisela Fried"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Vì sao ông Wyatt viết thư?",
+     "opts": [
+      "Để phàn nàn về khách sạn.",
+      "Để hỏi báo giá.",
+      "Để đặt phòng.",
+      "Để khen ngợi nhân viên khách sạn."
+     ]
+    },
+    "20": {
+     "q": "Bà Fried là ai?",
+     "opts": [
+      "Một khách của khách sạn.",
+      "Quản lý khách sạn.",
+      "Một nhân viên buồng phòng.",
+      "Nhân viên lễ tân."
+     ]
+    },
+    "21": {
+     "q": "Bà Fried tặng ông Wyatt điều gì?",
+     "opts": [
+      "Một bữa ăn miễn phí.",
+      "Một phòng rẻ hơn.",
+      "Một lời giới thiệu.",
+      "Một công việc."
+     ]
+    },
+    "22": {
+     "q": "Từ “rate” trong bức thư thứ nhất gần nghĩa nhất với từ nào?",
+     "opts": [
+      "thời gian",
+      "địa điểm",
+      "giá",
+      "tốc độ"
+     ]
+    },
+    "23": {
+     "q": "Từ “notifying” trong bức thư thứ hai gần nghĩa nhất với từ nào?",
+     "opts": [
+      "quảng cáo",
+      "phàn nàn",
+      "thông báo",
+      "la mắng"
+     ]
+    }
+   }
+  }
+ }
+}

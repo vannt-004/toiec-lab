@@ -1,4 +1,4 @@
-// Phát âm: ưu tiên bản ghi âm người thật (Free Dictionary API) cho từ đơn,
+// Phát âm: ưu tiên bản đọc của sách nếu bộ đang chọn có (wordAudio, kể cả cụm từ), rồi tới bản ghi âm người thật (Free Dictionary API) cho từ đơn,
 // sau đó dùng giọng máy tốt nhất trình duyệt có (neural/online), người dùng có thể tự chọn
 // hoặc để ngẫu nhiên (trộn giọng Mỹ/Anh/Úc như đề TOEIC).
 // Trạng thái đọc (loading → playing → idle) phát qua sự kiện "ets-say" để giao diện hiển thị.
@@ -243,6 +243,13 @@ export function sayWordUntilDone(raw, accent, maxMs = 5000) {
   });
 }
 
+// Bản đọc từng từ kèm theo bộ đang chọn (600 từ vựng): từ chữ thường → "01-05" (listening/words-600/01-05.mp3).
+const bookAudio = (raw) => {
+  const map = globalThis.window?.ETS_ACTIVE_SOURCE?.wordAudio;
+  const key = [String(raw).trim().toLowerCase(), clean(raw)].find((k) => map && Object.hasOwn(map, k));
+  return key ? { url: `listening/words-600/${map[key]}.mp3`, accent: "Mỹ" } : null;
+};
+
 let current;
 export async function sayWord(raw, accent) {
   const p = readPref();
@@ -252,28 +259,39 @@ export async function sayWord(raw, accent) {
   window.speechSynthesis?.cancel();
   const id = begin(String(raw));
   const tts = () => speakTTS(String(raw).replace(/\(.*?\)/g, " "), { accent: p.random ? undefined : accent, rate: p.rate, id, word: String(raw) });
+  // Phát một bản ghi âm; trả về "human" | "stale", hoặc null nếu không phát được.
+  const playHuman = async (pick) => {
+    const a = audioFor(pick.url);
+    current = a;
+    a.currentTime = 0;
+    a.playbackRate = Math.max(0.7, Math.min(1.1, p.rate + 0.1));
+    a.onplaying = () => id === token && emit("playing", { word: raw, voice: "Người thật", accent: pick.accent, source: "human" });
+    a.onended = () => id === token && emit("idle");
+    // lỗi khi đang phát mới báo xong; lỗi tải thì play() bị từ chối và rơi xuống nguồn kế tiếp
+    a.onerror = null;
+    try {
+      await a.play();
+      a.onerror = () => id === token && emit("idle");
+      return "human";
+    } catch {
+      // không phát được bản ghi → chuyển sang nguồn khác; gỡ handler để thẻ audio lỗi
+      // về sau không báo "đọc xong" nhầm trong lúc giọng máy còn đang nói
+      a.onplaying = a.onended = a.onerror = null;
+      return id === token ? null : "stale";
+    }
+  };
+  const book = p.human && bookAudio(raw);
+  if (book) {
+    const r = await playHuman(book);
+    if (r) return r;
+  }
   // Chỉ từ đơn (có thể có gạch nối) mới có bản ghi âm trong từ điển.
   if (p.human && /^[a-z][a-z'-]*$/.test(word) && navigator.onLine !== false) {
     const rec = await Promise.race([lookupAudio(word), new Promise((r) => setTimeout(() => r(undefined), HUMAN_WAIT))]);
     if (id !== token) return "stale";
     const pick = humanUrl(rec, accent, p.random);
-    if (pick) {
-      const a = audioFor(pick.url);
-      current = a;
-      a.currentTime = 0;
-      a.playbackRate = Math.max(0.7, Math.min(1.1, p.rate + 0.1));
-      a.onplaying = () => id === token && emit("playing", { word: raw, voice: "Người thật", accent: pick.accent, source: "human" });
-      a.onended = a.onerror = () => id === token && emit("idle");
-      try {
-        await a.play();
-        return "human";
-      } catch {
-        // không phát được bản ghi → chuyển sang giọng máy; gỡ handler để thẻ audio lỗi
-        // về sau không báo "đọc xong" nhầm trong lúc giọng máy còn đang nói
-        a.onplaying = a.onended = a.onerror = null;
-        if (id !== token) return "stale";
-      }
-    }
+    const r = pick && (await playHuman(pick));
+    if (r) return r;
   }
   tts();
   return "tts";

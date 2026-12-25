@@ -1,0 +1,118 @@
+{
+ "T31-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Họ đang dựa vào gợi ý của người phục vụ.",
+     "B": "Họ đang dẫn người đàn ông đi qua trung tâm mua sắm.",
+     "C": "Họ đang đến một nhà hàng vắng khách.",
+     "D": "Họ đang cố định khăn trải bàn vào bàn."
+    },
+    "why": "(A) mô tả đúng cảnh thực khách nghe người phục vụ gợi ý món: “rely on” = dựa vào, “suggestion” = gợi ý. Các câu sai dùng lại từ của bài: “guide” (dẫn đường), “arrive” (đến nơi), “secure” (cố định / giữ được chỗ)."
+   }
+  }
+ },
+ "T31-02": {
+  "qs": {
+   "2": {
+    "question": "Làm sao tôi đặt được chỗ ở một nhà hàng đông khách như vậy?",
+    "options": {
+     "A": "Hãy gọi sớm trong ngày.",
+     "B": "Bạn có thể cảm thấy an toàn ở nhà hàng đó.",
+     "C": "Tôi có thể giới thiệu một nhà hàng được ưa chuộng."
+    },
+    "why": "“Secure reservations” = giữ được chỗ, nên (A) chỉ cách làm là gọi sớm. (B) gài nghĩa khác của “secure” (an toàn), (C) lặp lại “popular restaurant” nhưng không trả lời “How”."
+   }
+  }
+ },
+ "T31-03": {
+  "qs": {
+   "3": {
+    "question": "Làm sao tôi chọn được một nhà hàng ngon?",
+    "options": {
+     "A": "Hãy xem trong cẩm nang nhà hàng.",
+     "B": "Tôi không bao giờ từ chối đồ ăn ở nhà hàng.",
+     "C": "Vâng, đó là một nhà hàng rất ngon."
+    },
+    "why": "(A) chỉ ra cách chọn: xem “restaurant guide” (cẩm nang nhà hàng). (B) và (C) chỉ lặp lại từ “restaurant”; hơn nữa không thể trả lời câu hỏi How bằng “Yes”."
+   }
+  }
+ },
+ "T31-04-06": {
+  "turns": [
+   "Người phụ nữ viết bài đánh giá nhà hàng hằng tuần cho tờ báo địa phương vừa xuất bản một cuốn cẩm nang về các nhà hàng trong vùng.",
+   "Cuốn đó chắc không giúp được gì nhiều. Tôi không nghĩ cô ấy với tôi thích cùng một kiểu món ăn.",
+   "Tôi hiểu ý anh. Việc đánh giá nhà hàng mang tính chủ quan rất nhiều.",
+   "Đúng vậy, tôi thường chẳng buồn đọc các bài đánh giá. Cuối tuần tôi hay đi ăn ngoài, nhưng tôi nhờ đồng nghiệp gợi ý chỗ ăn ngon. Họ biết rất nhiều nhà hàng trong thành phố."
+  ],
+  "qs": {
+   "4": {
+    "question": "Bài đánh giá nhà hàng xuất hiện trên báo địa phương bao lâu một lần?",
+    "options": {
+     "A": "Mỗi ngày.",
+     "B": "Mỗi tuần.",
+     "C": "Mỗi tháng.",
+     "D": "Mỗi năm."
+    },
+    "why": "Chọn (B) “Every week”.\nDẫn chứng: “The woman who writes the weekly restaurant reviews for the local newspaper” (Người phụ nữ viết bài đánh giá nhà hàng hằng tuần cho tờ báo địa phương)\nParaphrase: weekly (hằng tuần) = Every week (mỗi tuần)."
+   },
+   "5": {
+    "question": "Hai người nói có ý kiến gì về các bài đánh giá nhà hàng?",
+    "options": {
+     "A": "Chúng hấp dẫn.",
+     "B": "Chúng thường hữu ích.",
+     "C": "Chúng rất chủ quan.",
+     "D": "Chúng ác ý."
+    },
+    "why": "Chọn (C) “They are very subjective”.\nDẫn chứng: “There's a lot of subjectivity in reviewing restaurants.” (Việc đánh giá nhà hàng mang tính chủ quan rất nhiều.)\nParaphrase: a lot of subjectivity (nhiều tính chủ quan) = very subjective (rất chủ quan). (D) gài từ “mean” (có ý là / ác ý)."
+   },
+   "6": {
+    "question": "Ai giới thiệu nhà hàng cho người đàn ông?",
+    "options": {
+     "A": "Bạn bè của anh ấy.",
+     "B": "Mẹ của anh ấy.",
+     "C": "Anh/em trai của anh ấy.",
+     "D": "Đồng nghiệp của anh ấy."
+    },
+    "why": "Chọn (D) “His coworkers”.\nDẫn chứng: “I rely on my coworkers to suggest good places to eat” (tôi nhờ đồng nghiệp gợi ý chỗ ăn ngon)\nParaphrase: suggest good places to eat (gợi ý chỗ ăn ngon) = recommends restaurants (giới thiệu nhà hàng)."
+   }
+  }
+ },
+ "T31-07-09": {
+  "turns": [
+   "Xin chào quý khách. Tôi gọi từ nhà hàng Patio Terrace về yêu cầu đặt bàn của quý khách. Tôi đã giữ được bàn cho quý khách vào 8 giờ 30 tối mai. Xin quý khách vui lòng đến đúng giờ. Chúng tôi có quầy bar, nơi quý khách có thể thưởng thức món khai vị và đồ uống pha chế trước bữa tối. Nếu quý khách thích ý tưởng đó, tôi gợi ý quý khách đến lúc bảy giờ rưỡi hoặc tám giờ. Chúng tôi có bãi đỗ xe phía sau dành riêng cho khách của nhà hàng. Quý khách đã biết địa điểm của chúng tôi chưa, hay cần được chỉ đường?"
+  ],
+  "qs": {
+   "7": {
+    "question": "Người nghe hiện đang ở đâu?",
+    "options": {
+     "A": "Ở nhà.",
+     "B": "Trong quầy bar.",
+     "C": "Tại nhà hàng.",
+     "D": "Trong bãi đỗ xe."
+    },
+    "why": "Chọn (A) “At home”.\nDẫn chứng: “I am calling from the Patio Terrace Restaurant about your request for a reservation.” (Tôi gọi từ nhà hàng Patio Terrace về yêu cầu đặt bàn của quý khách.)\nNhà hàng gọi điện đến và bàn đặt là cho tối mai, nên người nghe chưa ở nhà hàng, quầy bar hay bãi đỗ xe; hợp lý nhất là đang ở nhà."
+   },
+   "8": {
+    "question": "Người nói gợi ý điều gì?",
+    "options": {
+     "A": "Lái xe đến nhà hàng.",
+     "B": "Đến sớm để uống nước.",
+     "C": "Đặt bàn.",
+     "D": "Mang theo cái bụng đói."
+    },
+    "why": "Chọn (B) “Arriving early for drinks”.\nDẫn chứng: “If that idea appeals to you, I suggest arriving at seven thirty or eight o'clock.” (Nếu quý khách thích ý tưởng đó, tôi gợi ý quý khách đến lúc bảy giờ rưỡi hoặc tám giờ.)\n“That idea” là dùng món khai vị và đồ uống ở quầy bar trước bữa tối; 7:30 hoặc 8:00 là sớm hơn giờ đặt bàn 8:30, nên = Arriving early for drinks (đến sớm để uống nước)."
+   },
+   "9": {
+    "question": "Bàn được đặt cho mấy giờ?",
+    "options": {
+     "A": "7 giờ 30.",
+     "B": "8 giờ.",
+     "C": "8 giờ 30.",
+     "D": "11 giờ."
+    },
+    "why": "Chọn (C) “8:30”.\nDẫn chứng: “I have secured a reservation for you at 8:30 P.M. tomorrow evening.” (Tôi đã giữ được bàn cho quý khách vào 8 giờ 30 tối mai.)\n7:30 và 8:00 là giờ gợi ý đến sớm, không phải giờ đặt bàn."
+   }
+  }
+ }
+}

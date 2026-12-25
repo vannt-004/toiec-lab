@@ -1,0 +1,118 @@
+{
+ "T26-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Họ đang xem xét kỹ các bản vẽ.",
+     "B": "Họ đang leo lên thang.",
+     "C": "Họ đang tập trung vào lối đi.",
+     "D": "Họ đang làm việc ngoài đường."
+    },
+    "why": "(A) mô tả đúng việc mọi người đang chăm chú xem bản vẽ: “scrutinize” = xem xét kỹ lưỡng. (B) và (C) dùng lại từ của bài là “move up” (đi lên / thăng tiến) và “concentrate” (tập trung) nhưng sai nội dung."
+   }
+  }
+ },
+ "T26-02": {
+  "qs": {
+   "2": {
+    "question": "Văn phòng mới của bạn ở đâu?",
+    "options": {
+     "A": "Nó nằm ngay cạnh sảnh.",
+     "B": "Tôi đã được thăng lên một vị trí mới.",
+     "C": "Tôi sẵn lòng cân nhắc điều đó."
+    },
+    "why": "Câu hỏi “Where” cần một địa điểm: (A) “adjacent to the lobby” = ngay cạnh sảnh. (B) lặp lại từ “new” và “position” ở đây là chức vụ, không phải vị trí địa lý; (C) “open to” nghĩa là sẵn lòng đón nhận."
+   }
+  }
+ },
+ "T26-03": {
+  "qs": {
+   "3": {
+    "question": "Sếp của bạn có cởi mở với những ý tưởng mới không?",
+    "options": {
+     "A": "Có, tôi thích để cửa sổ mở.",
+     "B": "Có, chỗ đó mở cửa sớm mỗi ngày.",
+     "C": "Có, chị ấy luôn lắng nghe các đề xuất của tôi."
+    },
+    "why": "“Be open to new ideas” = sẵn sàng đón nhận ý tưởng mới, nên (C) “always listens to my proposals” là khớp. (A) và (B) dùng “open” theo nghĩa mở cửa để gài bẫy."
+   }
+  }
+ },
+ "T26-04-06": {
+  "turns": [
+   "Tôi nghe nói việc sửa sang lại sảnh văn phòng sắp bắt đầu. Tôi hy vọng sảnh mới sẽ thuận tiện cho việc trò chuyện hơn sảnh hiện tại.",
+   "Tôi đã dành nhiều thời gian xem kỹ bản thiết kế sảnh mới và tôi khá hài lòng. Tôi nghĩ nó sẽ đúng như những gì anh mong đợi.",
+   "Tốt quá. Và tôi cũng mong việc sửa sang không kéo dài quá lâu. Tôi e là nó sẽ làm gián đoạn công việc của chúng ta.",
+   "Chắc không quá vài tuần đâu. Đến giữa tháng sau là xong."
+  ],
+  "qs": {
+   "4": {
+    "question": "Người đàn ông nghĩ gì về sảnh hiện tại?",
+    "options": {
+     "A": "Mọi người trò chuyện rất nhiều ở đó.",
+     "B": "Nó khá dễ chịu.",
+     "C": "Nên có nhiều người sử dụng nó hơn.",
+     "D": "Đó không phải là chỗ thích hợp để trò chuyện."
+    },
+    "why": "Chọn (D) “It's not a good place for conversations”.\nDẫn chứng: “I hope the new lobby ends up more conducive to conversation than our current lobby is.” (Tôi hy vọng sảnh mới sẽ thuận tiện cho việc trò chuyện hơn sảnh hiện tại.)\nMong sảnh mới “more conducive to conversation” nghĩa là sảnh hiện tại chưa thuận tiện để trò chuyện. (A) gài từ gần âm “conduct” – “conducive”."
+   },
+   "5": {
+    "question": "Điều gì có thể làm gián đoạn công việc kinh doanh?",
+    "options": {
+     "A": "Những cuộc trò chuyện ồn ào ở sảnh.",
+     "B": "Việc sửa sang.",
+     "C": "Việc phải xem kỹ bản thiết kế.",
+     "D": "Khối lượng công việc nặng."
+    },
+    "why": "Chọn (B) “Remodeling work”.\nDẫn chứng: “I hope the remodeling work doesn't take too long. I am afraid it will be disruptive to our business.” (Tôi mong việc sửa sang không kéo dài quá lâu. Tôi e là nó sẽ làm gián đoạn công việc của chúng ta.)\n“It” ở câu sau thay cho “the remodeling work” (việc sửa sang)."
+   },
+   "6": {
+    "question": "Khi nào sảnh mới sẽ hoàn thành?",
+    "options": {
+     "A": "Chiều nay.",
+     "B": "Trong hai tuần nữa.",
+     "C": "Tháng sau.",
+     "D": "Trong bốn tháng nữa."
+    },
+    "why": "Chọn (C) “Next month”.\nDẫn chứng: “It will be finished by the middle of next month.” (Đến giữa tháng sau là xong.)\nParaphrase: by the middle of next month (trước giữa tháng sau) = Next month (tháng sau). “A few weeks” không có nghĩa là đúng hai tuần."
+   }
+  }
+ },
+ "T26-07-09": {
+  "turns": [
+   "Thiết kế văn phòng có thể góp phần rất lớn vào năng suất của nhân viên. Điều quan trọng là phải bố trí không gian văn phòng sao cho thuận lợi cho việc hợp tác, đồng thời vẫn để nhân viên tập trung được vào công việc. Nhiều công ty chọn thiết kế gồm vài văn phòng nhỏ nằm cạnh sảnh thay vì một văn phòng lớn, vì họ thấy mức độ hoạt động trong văn phòng mở thường làm gián đoạn công việc. Đồng thời, cũng cần có ít nhất một phòng làm việc lớn hơn để nhân viên có thể làm việc cùng nhau. Những không gian như vậy sẽ được dùng cho các cuộc họp, làm dự án theo nhóm và những việc tương tự."
+  ],
+  "qs": {
+   "7": {
+    "question": "Bài nói này về chủ đề gì?",
+    "options": {
+     "A": "Cách khuyến khích sự hợp tác.",
+     "B": "Cách tăng năng suất.",
+     "C": "Cách tập trung.",
+     "D": "Cách thiết kế một văn phòng."
+    },
+    "why": "Chọn (D) “How to design an office”.\nDẫn chứng: “The design of an office can contribute a great deal to employee productivity.” (Thiết kế văn phòng có thể góp phần rất lớn vào năng suất của nhân viên.)\nHợp tác, năng suất và sự tập trung đều được nhắc đến, nhưng chỉ là mục tiêu của chủ đề chính: thiết kế văn phòng."
+   },
+   "8": {
+    "question": "Văn phòng lớn, không gian mở có vấn đề gì?",
+    "options": {
+     "A": "Nó không thuận lợi cho việc hợp tác.",
+     "B": "Nó không có các lựa chọn.",
+     "C": "Công việc dễ bị gián đoạn.",
+     "D": "Nó không nằm cạnh sảnh."
+    },
+    "why": "Chọn (C) “Work is easily disrupted”.\nDẫn chứng: “they find the level of activity in an open office is often disruptive to work” (họ thấy mức độ hoạt động trong văn phòng mở thường làm gián đoạn công việc)\nParaphrase: disruptive to work (gây gián đoạn công việc) = Work is easily disrupted (công việc dễ bị gián đoạn)."
+   },
+   "9": {
+    "question": "Vì sao cần có một phòng làm việc lớn?",
+    "options": {
+     "A": "Để nhân viên có thể làm việc cùng nhau.",
+     "B": "Để duy trì mức độ hoạt động cao.",
+     "C": "Để tăng sự tập trung.",
+     "D": "Để có thiết kế hấp dẫn hơn."
+    },
+    "why": "Chọn (A) “To allow staff members to work together”.\nDẫn chứng: “it is also important to include at least one larger work room so that staff members can work collaboratively” (cũng cần có ít nhất một phòng làm việc lớn hơn để nhân viên có thể làm việc cùng nhau)\nParaphrase: work collaboratively (làm việc theo hướng hợp tác) = work together (làm việc cùng nhau)."
+   }
+  }
+ }
+}

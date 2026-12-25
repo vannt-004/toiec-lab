@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Tôi không muốn gây áp lực cho anh/chị, nhưng anh/chị cần chọn phóng viên sẽ đưa tin về cuộc đua chức thị trưởng năm nay.",
+   "opts": [
+    "(v3) đã chọn; được chọn",
+    "(adj) kén chọn",
+    "(v) chọn",
+    "(n) sự lựa chọn"
+   ]
+  },
+  "11": {
+   "q": "Nhờ liên tục đặt câu hỏi, Harry đã có được thông tin mình muốn cho bài phóng sự.",
+   "opts": [
+    "(adj) liên tục, không đổi",
+    "(n) sự kiên định, tính bất biến",
+    "(n) tính nhất quán (từ ít dùng)",
+    "(adv) liên tục"
+   ]
+  },
+  "12": {
+   "q": "Georgette quyết định ngừng đặt mua tờ báo vì cô ấy cảm thấy chất lượng tin bài đã sa sút.",
+   "opts": [
+    "(n) quyết định",
+    "(v-ed) đã quyết định",
+    "(v, ngôi thứ 3 số ít) quyết định",
+    "(adj) dứt khoát, quyết đoán"
+   ]
+  },
+  "13": {
+   "q": "Các phóng viên đã theo sát cuộc điều tra chính thức bằng cách phỏng vấn tất cả nhân chứng của vụ án.",
+   "opts": [
+    "(v) điều tra",
+    "(n) cuộc điều tra",
+    "(adj) có tính điều tra",
+    "(adj) thuộc về điều tra, nghiên cứu"
+   ]
+  },
+  "14": {
+   "q": "Tôi cần gia hạn thuê bao truyền hình cáp, nhưng tôi không tìm thấy mẫu đơn.",
+   "opts": [
+    "(V-ing) đăng ký, đặt mua dài hạn",
+    "(n) thuê bao, sự đặt mua dài hạn",
+    "(n) người đăng ký, thuê bao",
+    "(v) đăng ký, đặt mua dài hạn"
+   ]
+  },
+  "15": {
+   "q": "Biên tập viên ấn tượng với sự kỹ lưỡng của phóng viên khi lấy thông tin chi tiết từ các nguồn tin.",
+   "opts": [
+    "(adj) kỹ lưỡng",
+    "(n) sự kỹ lưỡng",
+    "(adv) một cách kỹ lưỡng",
+    "(adj, n) thuần chủng; ngựa thuần chủng"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Hãy nắm bắt mọi điều đang diễn ra trong thế giới ngày nay bằng cách [16] đặt mua dài hạn News Story Weekly, tạp chí tin tức hằng tuần được các chính trị gia, lãnh đạo doanh nghiệp và những công dân bình thường như bạn tìm đọc.\n\nNews Story Weekly mang đến cho bạn các tin bài [17] chuyên sâu về những tin tức quan trọng nhất trong tuần, cả trong nước lẫn quốc tế. News Story Weekly điều tra kỹ lưỡng các sự kiện trên toàn thế giới có tác động đến cuộc sống của bạn và chuyển những tin tức này đến hộp thư của bạn mỗi tuần.\n\nNews Story Weekly được phát hành khắp cả nước và được người dân thuộc mọi tầng lớp tìm đọc. Những người quan tâm đến những gì đang diễn ra trên thế giới [18] chọn News Story Weekly. Chẳng phải bạn cũng nên là một trong số họ sao?\n\nĐể đặt mua News Story Weekly, hãy gọi đến văn phòng của chúng tôi theo số 888-685-9321, hoặc truy cập trang web của chúng tôi tại www.nsw.com.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v, nguyên mẫu) đặt mua dài hạn",
+      "(to V) để đặt mua dài hạn",
+      "(V-ing) việc đặt mua dài hạn",
+      "(should + V) nên đặt mua dài hạn"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(n) độ sâu",
+      "(adj) chuyên sâu",
+      "(v) làm sâu thêm",
+      "(v-ed) đã làm sâu thêm; được làm sâu thêm"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(hiện tại tiếp diễn, số ít) đang chọn",
+      "(hiện tại hoàn thành, số ít) đã chọn",
+      "(v, ngôi thứ 3 số ít) chọn",
+      "(v, số nhiều) chọn"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Ngày 12 tháng 4 năm 20—\n\nMichelle Richards\nNews Story Weekly\n346 Howard Avenue\nWhite River, NH\n\nKính gửi bà Richards,\n\nTôi là một nhà báo và là độc giả trung thành của News Story Weekly. Từ lâu tôi đã mơ ước được viết cho tạp chí của bà. Tôi tốt nghiệp National University cách đây một năm với bằng báo chí. Trong sáu tháng qua, tôi làm phóng viên điều tra cho Bluefield Daily, tờ báo ở quê tôi. Tờ báo này được phát hành khắp tiểu bang. Tôi phụ trách những đề tài liên quan đến chính trị địa phương.\n\nTheo tôi, News Story Weekly là tạp chí tin tức hàng đầu cả nước. Tạp chí đã có tác động rất lớn đến cuộc đời tôi. Tôi bắt đầu đọc tạp chí từ khi còn nhỏ, và nó đã truyền cảm hứng cho tôi theo đuổi nghề phóng viên. Nếu News Story Weekly đang có vị trí phóng viên còn trống, tôi rất muốn ứng tuyển. Tôi tin rằng nền tảng học vấn và kinh nghiệm làm việc giúp tôi đủ điều kiện cho vị trí như vậy. Tôi gửi kèm một số bài báo của mình đã đăng trên Bluefield Daily để làm bài viết mẫu. Tôi có sẵn thư giới thiệu nếu bà cần. Tôi mong sớm nhận được hồi âm của bà.\n\nTrân trọng,\n\nMark Conway"
+    },
+    {
+     "title": "Thư",
+     "text": "Ngày 19 tháng 4 năm 20—\n\nMark Conway\n1255 Park Place, Apt. 10\nBluefield, MA\n\nKính gửi ông Conway,\n\nCảm ơn ông về bức thư ngày 12 tháng 4 hỏi về vị trí phóng viên. Chúng tôi liên tục tìm kiếm phóng viên làm việc cho tạp chí, và hiện chúng tôi đang có một vị trí trống cho phóng viên đưa tin khu vực. Ông có vẻ rất đủ năng lực, và chúng tôi hoan nghênh ông nộp đơn. Tôi cần xem các thư giới thiệu cũng như sơ yếu lý lịch của ông. Hạn chót nhận hồ sơ cho vị trí này là ngày 15 tháng 5. Chúng tôi sẽ lựa chọn sau ngày đó và cho ông biết quyết định trước ngày 1 tháng 6. Cảm ơn ông đã quan tâm đến News Story Weekly.\n\nTrân trọng,\n\nMichelle Richards"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Vì sao Mark Conway viết thư?",
+     "opts": [
+      "Để bày tỏ ý kiến về tin tức.",
+      "Để đặt mua dài hạn News Story Weekly.",
+      "Để giao cho bà Richards một nhiệm vụ.",
+      "Để xin việc làm phóng viên."
+     ]
+    },
+    "20": {
+     "q": "Mark Conway gửi kèm gì theo thư?",
+     "opts": [
+      "Các bài báo.",
+      "Một bản sơ yếu lý lịch.",
+      "Các thư giới thiệu.",
+      "Bằng đại học của mình."
+     ]
+    },
+    "21": {
+     "q": "Khi nào Mark Conway sẽ biết quyết định của Michelle Richards?",
+     "opts": [
+      "Ngày 12 tháng 4.",
+      "Ngày 15 tháng 4.",
+      "Ngày 15 tháng 5.",
+      "Ngày 1 tháng 6."
+     ]
+    },
+    "22": {
+     "q": "Từ “impact” trong bức thư thứ nhất gần nghĩa nhất với từ nào?",
+     "opts": [
+      "sự quan tâm",
+      "ảnh hưởng",
+      "sự khác biệt",
+      "giáo dục"
+     ]
+    },
+    "23": {
+     "q": "Từ “constantly” trong bức thư thứ hai gần nghĩa nhất với từ nào?",
+     "opts": [
+      "luôn luôn",
+      "đôi khi",
+      "hiếm khi",
+      "không thường xuyên"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,221 @@
+#18
+accurately|B2|một cách chính xác|Để ước tính chính xác các con số này, trước hết ta cần một số dữ kiện từ bộ phận giao hàng.
+carrier|B2|hãng vận chuyển|Lou, người vận chuyển chúng tôi ưa thích nhất, đặc biệt cẩn thận với những thùng ghi "dễ vỡ".
+catalog|B1|danh mục hàng; lập danh mục|Danh mục mùa thu sắp tới có một số mặt hàng từ Lào mà ông Lau trước nay chưa từng bán được.
+fulfill|B2|hoàn thành, đáp ứng|Các kỹ sư đã đáp ứng yêu cầu của khách hàng về màn hình lớn hơn.
+integral|C1|không thể thiếu|Quan hệ khách hàng tốt là phần không thể thiếu của bất kỳ doanh nghiệp nào.
+inventory|B2|hàng tồn kho; việc kiểm kê|Mỗi năm cửa hàng đóng cửa một ngày để nhân viên kiểm kê kho.
+minimize|B2|giảm thiểu|Nhân viên giao hàng đã giảm thiểu khiếu nại của khách bằng cách làm thêm giờ để giao hàng nhanh.
+on hand|B2|có sẵn; có mặt sẵn|Chúng tôi có quá nhiều hàng tồn sẵn nên đã tổ chức đợt giảm giá mùa hè.
+remember|A2|nhớ, nhớ ra|Tôi nhớ ra tên nhân viên giao hàng ngay khi vừa gác máy.|/rɪˈmembər/
+ship|B1|gửi hàng, vận chuyển|Eva gửi gói hàng cẩn thận vì cô biết bên trong làm bằng thủy tinh.
+sufficiently|B2|đủ, ở mức đủ|Toa hàng hư hỏng đến mức không thể xếp lên xe tải.|/səˈfɪʃntli/
+supply|B1|nguồn cung, vật tư; cung cấp|Nếu tận dụng vật tư tốt hơn, chúng ta có thể chưa phải đặt hàng cho đến tháng sau.
+#19
+charge|B1|tính phí; khoản phí|Nhân viên chăm sóc khách hàng chịu trách nhiệm báo cho mọi khách hiện tại rằng tháng sau giá sẽ tăng.
+compile|B2|tổng hợp, biên soạn|Tôi đã tổng hợp danh sách những mặt hàng bán chạy nhất trong danh mục của chúng ta.
+customer|A2|khách hàng|Hãy đảm bảo mọi hóa đơn gửi cho khách hàng được lưu theo thứ tự chữ cái.
+discount|A2|sự giảm giá; giảm giá|Chúng tôi đang giảm 10 phần trăm cho mọi khách hàng mới.
+efficient|B1|hiệu quả, năng suất|Kế toán xử lý biên lai khách hàng hiệu quả đến mức cô làm xong trước bữa trưa.
+estimate|B2|ước tính; bản ước tính|Chúng tôi ước tính khoản lỗ năm nay vào khoảng năm nghìn đô la.
+impose|B2|áp đặt, áp dụng (phí, thuế); làm phiền (impose upon)|Công ty sẽ áp dụng phụ phí với mọi mặt hàng bị trả lại.|/ɪmˈpoʊz/
+mistake|A2|lỗi, sai lầm|Tôi đã cộng nhầm hóa đơn của bạn và chúng tôi tính dư hai mươi đô la.|/mɪˈsteɪk/
+order|A2|đơn đặt hàng; ra lệnh, đặt hàng|Khách hàng đã đặt mười chiếc ghế mới.
+promptly|B2|nhanh chóng, đúng giờ|Chúng tôi luôn trả lời thư của khách hàng nhanh chóng.
+rectify|C1|sửa chữa, khắc phục|Ông ấy khắc phục vấn đề bằng cách ghi có cho khách các món chưa dùng mà cô ấy trả lại.|/ˈrektɪfaɪ/
+terms|B2|điều khoản, điều kiện|Điều khoản thanh toán được ghi rõ ở cuối hóa đơn.
+#20
+adjustment|B2|sự điều chỉnh|Với những điều chỉnh này về số lượng ốc vít và đai ốc, chúng ta gần có được con số chính xác.
+automatically|B1|tự động|Chương trình tự động gửi e-mail phản hồi mọi tin nhắn khi cô ấy đi vắng.
+crucial|B2|cực kỳ quan trọng|Biết trong kho có bao nhiêu sản phẩm là điều cực kỳ quan trọng với quy trình giao hàng của chúng ta.
+discrepancy|C1|sự chênh lệch, không khớp|Chúng tôi dễ dàng giải thích sự chênh lệch giữa hai lần đếm.|/dɪˈskrepənsi/
+disturb|B1|làm phiền|Hãy xem ta đếm trước được bao nhiêu sản phẩm trước đợt kiểm kê để ít làm phiền khách hơn.|/dɪˈstɜːrb/
+liability|C1|trách nhiệm pháp lý; điều gây bất lợi|Bảo hiểm trách nhiệm của cửa hàng bảo vệ trước trộm cắp và hàng tồn bị hư hại.|/ˌlaɪəˈbɪləti/
+reflection|B2|hình phản chiếu; sự phản ánh|Cô ấy nhìn thấy hình phản chiếu của mình trong gương.|/rɪˈflekʃn/
+run|B1|vận hành, chạy, điều hành|Chừng nào máy tính còn chạy, bạn vẫn có thể thêm dữ liệu mới.
+scan|B1|quét; đọc lướt|Đầu đọc quang của máy tính đã quét thông tin giá và đặt hàng.
+subtract|B1|trừ đi|Khi bạn tính tiền một món, máy tính tự động trừ món đó khỏi sổ tồn kho.|/səbˈtrækt/
+tedious|B2|tẻ nhạt, buồn chán|Việc này có thể tẻ nhạt nhưng bạn sẽ mừng vì tồn kho chính xác khi đến mùa mua sắm cao điểm.|/ˈtiːdiəs/
+verify|B2|xác minh, kiểm chứng|Tôi không thể xác minh độ chính xác của các con số này vì tôi không có mặt vào cuối tuần kiểm kê.
+#21
+accept|B1|nhận, chấp nhận|Nhân viên lễ tân đã nhận gói hàng từ người chuyển phát.
+balance|B2|số dư; cân đối sổ sách|Số dư ngân hàng dồi dào cho thấy ông ấy có thói quen tiết kiệm lâu năm.
+borrow|A2|mượn, vay|Bạn có muốn mượn bút không?
+cautiously|B2|một cách thận trọng|Giám đốc ngân hàng nói năng thận trọng khi cung cấp thông tin cho người bà không quen.|/ˈkɔːʃəsli/
+deduct|B2|khấu trừ|Trước khi tính thuế, Christophe nhớ khấu trừ các chi phí sửa nhà được phép.
+dividend|C1|cổ tức|Các cổ đông phẫn nộ khi cổ tức hằng quý của họ quá ít.|/ˈdɪvɪdend/
+down payment|B2|khoản trả trước|Nhờ trả trước một khoản lớn, cặp vợ chồng đã tiết kiệm được rất nhiều tiền lãi vay mua nhà.|/ˌdaʊn ˈpeɪmənt/
+mortgage|B2|khoản vay thế chấp; thế chấp nhà|Nhờ lãi suất thấp, Sheila nhanh chóng tìm được khoản vay mua nhà có lợi.
+restricted|B2|bị giới hạn, hạn chế|Số lần rút tiền miễn phí từ tài khoản của khách hàng bị giới hạn ở năm lần mỗi tháng.
+signature|B1|chữ ký|Khi có chữ ký của bạn, hợp đồng sẽ hoàn tất.
+take out|B1|rút (tiền); lấy ra, mang ra|Tài khoản vãng lai cho phép tôi rút tiền miễn phí ở bất kỳ chi nhánh nào.|/teɪk aʊt/
+transaction|B2|giao dịch|Các giao dịch ngân hàng sẽ xuất hiện trên bảng sao kê hằng tháng của bạn.
+#22
+accounting|B2|kế toán|Doanh nghiệp nào cũng cần kế toán tốt.
+accumulate|B2|tích lũy, dồn lại|Họ đã tích lũy quá đủ thông tin.
+asset|B2|tài sản; điều có giá trị|Tài sản của công ty trị giá hàng triệu đô la.
+audit|B2|cuộc kiểm toán; kiểm toán|Không ai mong bị chính phủ kiểm toán.
+budget|B1|ngân sách; lập ngân sách|Trưởng phòng vui vì ngân sách của bà được tăng 10 phần trăm.
+build up|B2|tích lũy, tạo dựng dần|Công ty đã tạo dựng được uy tín vững chắc.|/bɪld ʌp/
+client|B1|khách hàng (dịch vụ)|Chúng ta phải cung cấp dịch vụ xuất sắc cho khách hàng, nếu không sẽ mất họ vào tay đối thủ.
+debt|B2|khoản nợ|Công ty rất thận trọng và đang dần thoát khỏi nợ nần.|/det/
+outstanding|B2|chưa thanh toán; nổi bật|Khách hàng đó vẫn còn vài hóa đơn chưa thanh toán.
+profitably|C1|một cách có lợi, sinh lời|Công ty đã tận dụng lời khuyên của kế toán một cách có lợi.|/ˈprɑːfɪtəbli/
+reconcile|C1|đối chiếu, làm cho khớp|Khách hàng dùng bảng sao kê ngân hàng để đối chiếu các tài khoản của mình.|/ˈrekənsaɪl/
+turnover|B2|tỷ lệ thay nhân sự; vòng quay hàng hóa|Chúng ta phải thêm một ca sản xuất để theo kịp vòng quay hàng hóa cao.|/ˈtɜːrnoʊvər/
+#23
+aggressively|B2|quyết liệt, mạnh bạo|Một số người ưa mạo hiểm và thích đầu tư mạnh bạo.|/əˈɡresɪvli/
+attitude|B1|thái độ|Thái độ của nhà quản lý quỹ mới thay đổi nhanh chóng sau đợt suy giảm lớn đầu tiên của thị trường.
+commit|B2|cam kết, dành cho|Nên dành một tỷ lệ thu nhập nhất định cho đầu tư.|/kəˈmɪt/
+conservative|B2|thận trọng, dè dặt|Chiến lược thận trọng của bà ấy đã mang lại kết quả qua nhiều năm.|/kənˈsɜːrvətɪv/
+fund|B2|quỹ; cấp vốn|Anh ấy sẽ được sử dụng quỹ ủy thác khi 21 tuổi.
+invest|B1|đầu tư|Giám đốc tài chính đã đầu tư vào cổ phiếu đúng thời điểm rất tốt.|/ɪnˈvest/
+long-term|B2|dài hạn|Mục tiêu dài hạn của giám đốc điều hành là tăng lợi nhuận đầu tư.
+portfolio|B2|danh mục đầu tư|Nhà đầu tư được khuyên nên có danh mục đa dạng.
+pull out|B2|rút ra, rút khỏi; sự rút lui|Cố vấn khuyên cô ấy rút các khoản đầu tư khỏi đất nước đang bất ổn đó.|/pʊl aʊt/
+resource|B2|nguồn lực, tài nguyên|Nếu không đầu tư vào tài nguyên dầu mỏ lúc này, bạn sẽ thấy giá cổ phiếu vượt khỏi tầm với.
+return|B2|lợi nhuận, tiền lời|Mức lợi nhuận 44 phần trăm của cổ phiếu mới vượt xa dự đoán của nhà môi giới.
+wisely|B2|một cách khôn ngoan|Nếu đầu tư khôn ngoan, bạn sẽ có thể nghỉ hưu sớm.|/ˈwaɪzli/
+#24
+calculation|B2|phép tính, sự tính toán|Kế toán của tôi mất một thời gian mới tính xong thuế thu nhập cho tôi.|/ˌkælkjuˈleɪʃn/
+deadline|B1|hạn chót|Hạn nộp thuế năm nay chỉ còn hai tuần nữa.
+file|B2|nộp (hồ sơ, đơn)|Nếu nộp tờ khai thuế trễ, bạn sẽ phải trả tiền phạt.
+fill out|B1|điền (biểu mẫu)|Tôi thường nhờ người giúp điền tờ khai thuế.
+give up|B1|từ bỏ|Bruce đã thôi tự làm tờ khai thuế và nay thuê kế toán làm việc đó.|/ɡɪv ʌp/
+joint|B2|chung, cùng nhau|Chúng tôi mở tài khoản ngân hàng chung năm năm trước.|/dʒɔɪnt/
+owe|B1|nợ|Nhiều người thường ngạc nhiên khi thấy mình còn nợ thêm thuế thu nhập vào cuối năm.
+penalty|B2|tiền phạt, hình phạt|Ai nộp thuế ít hơn mức phải nộp sẽ bị phạt.|/ˈpenəlti/
+preparation|B1|sự chuẩn bị|Việc chuẩn bị hồ sơ thuế thu nhập có thể mất nhiều thời gian.
+refund|B1|khoản hoàn tiền; hoàn tiền|Với khoản hoàn thuế, chúng tôi đã mua hai vé máy bay.
+spouse|B2|vợ hoặc chồng|Bạn có thể khai vợ hoặc chồng là người phụ thuộc nếu họ không có thu nhập.|/spaʊs/
+withhold|C1|giữ lại, khấu trừ|Công ty tôi giữ lại một phần tiền trong mỗi kỳ lương để đóng thuế thu nhập cho tôi.|/wɪðˈhoʊld/
+#25
+desire|B2|mong muốn, khao khát|Chúng tôi mong muốn có ngôi nhà của riêng mình.|/dɪˈzaɪər/
+detail|B2|trình bày chi tiết|Trưởng phòng hành chính trình bày chi tiết từng bước kiểm kê tại buổi họp nhân viên.
+forecast|B2|dự báo; dự đoán|Dự báo tài chính cho thấy sẽ có thâm hụt trong quý tới.
+level|B1|mức độ, cấp bậc|Trước đây chúng tôi chưa từng có kế toán nào làm việc ở trình độ cao như vậy.
+overall|B2|tổng thể, chung; nhìn chung|Kỳ vọng chung của công ty là không tương xứng với thực tế.
+perspective|B2|góc nhìn, quan điểm|Bảng ngân sách sẽ giúp người quản lý có góc nhìn về việc chi phí vận hành nằm ở đâu.
+project|B2|dự tính, ước đoán|Chúng ta cần dự tính thu nhập và chi phí để lập ngân sách năm sau.
+realistic|B2|thực tế|Stefano thấy rằng kế toán chính xác cho anh ý niệm thực tế về hướng tài chính của doanh nghiệp.
+target|B2|đặt mục tiêu; mục tiêu|Chúng tôi đặt tháng Ba làm hạn hoàn thành báo cáo tài chính.
+translation|B1|bản dịch, sự dịch thuật|Bản dịch báo cáo từ tiếng Nhật sang tiếng Anh rất hữu ích.|/trænzˈleɪʃn/
+typically|B2|thông thường, điển hình|Chi phí văn phòng thường gồm những khoản như lương, tiền thuê và văn phòng phẩm.|/ˈtɪpɪkli/
+yield|C1|sản lượng, kết quả thu được; sinh lợi|Bảng ngân sách của Henry đã cho kết quả mong muốn: dấu hiệu rõ hơn về lợi nhuận dự kiến.
+#26
+adjacent|B2|liền kề, sát bên|Văn phòng của tôi liền kề khu lễ tân ở tầng ba.
+collaboration|B2|sự hợp tác|Người quản lý chưa từng thấy sự hợp tác hiệu quả như vậy giữa hai nhóm.
+concentrate|B1|tập trung|Trong văn phòng yên tĩnh ở góc, người quản lý cuối cùng cũng tập trung và làm xong việc.
+conducive|C1|có lợi cho, thuận lợi cho|Cách bố trí văn phòng mới thuận lợi cho công việc hơn nhiều so với không gian tối tăm, buồn tẻ trước đây.|/kənˈduːsɪv/
+disruption|B2|sự gián đoạn|Nếu không bị gián đoạn, việc cải tạo văn phòng sẽ hoàn thành trong tuần này.
+hamper|C1|cản trở, gây trở ngại|Khi mưa băng nặng làm đứt đường dây điện thoại, công việc của nhân viên bán hàng qua điện thoại bị cản trở nghiêm trọng.|/ˈhæmpər/
+inconsiderately|C1|thiếu ý tứ, không nghĩ đến người khác|Người quản lý thiếu ý tứ xếp cuộc họp vào cuối chiều thứ Sáu.|/ˌɪnkənˈsɪdərətli/
+lobby|B1|sảnh, tiền sảnh|Nhân viên bán hàng chờ ở sảnh đông đúc để được người mua tiếp.
+move up|B2|thăng tiến|Khi thăng tiến trên nấc thang công ty, cô ấy không bao giờ quên nơi mình bắt đầu.|/muːv ʌp/
+open to|B2|cởi mở với; dễ bị|Điều tôi quý nhất ở cấp trên trước đây là bà luôn cởi mở với ý tưởng và đề xuất.|/ˈoʊpən tuː/
+opt|B2|chọn, quyết định chọn|Giám đốc vận hành đã chọn thiết kế văn phòng ít tốn kém hơn.|/ɑːpt/
+scrutiny|C1|sự xem xét kỹ lưỡng|Sau khi xem xét rất kỹ, người quản lý kết luận rằng công việc của nhân viên đã tiến bộ đáng kể.|/ˈskruːtəni/
+#27
+adhere to|C1|tuân thủ, bám theo|Chủ tịch chưa bao giờ tuân thủ các quy định của chính mình.|/ədˈhɪr tuː/
+agenda|B2|chương trình họp|Hội đồng quản trị đã bàn được mười lăm mục trong chương trình họp.
+bring up|B2|nêu ra, đề cập|Ngay khi cuộc họp sắp kết thúc, người quản lý nêu ra một vấn đề gây tranh cãi.
+conclude|B2|kết thúc; kết luận|Các thành viên ủy ban kết thúc cuộc họp sớm để kịp hoàn thành ngân sách.
+go ahead|B1|tiến hành; sự cho phép|Năm trong sáu thành viên cho rằng nên tiến hành kế hoạch.
+goal|B1|mục tiêu|Nhân viên được yêu cầu phân tích và đánh giá mục tiêu hằng năm của mình.
+lengthy|B2|dài, kéo dài|Sau những cuộc thảo luận kéo dài, chủ tịch được bầu lại thêm một nhiệm kỳ.
+matter|B1|vấn đề, việc|Nếu không còn vấn đề nào để thảo luận, chúng ta sẽ kết thúc cuộc họp.|/ˈmætər/
+periodically|B2|định kỳ, thỉnh thoảng|Nhóm cố gắng họp định kỳ.
+priority|B2|sự ưu tiên|Vì các vấn đề còn lại không phải ưu tiên, nhóm quyết định chuyển chúng sang chương trình họp tuần sau.
+progress|B1|tiến độ, tiến triển; tiến lên|Ban điều hành yêu cầu mỗi nhóm trình bày báo cáo về tiến độ trong năm.
+waste|B1|lãng phí; sự lãng phí|Không có người lãnh đạo, các thành viên đã lãng phí thời gian và sức lực để tự tổ chức.|/weɪst/
+#28
+brand|B1|nhãn hiệu, thương hiệu|Người tiêu dùng thường mua những nhãn hiệu giày thể thao được quảng cáo rầm rộ.
+conform|C1|tuân theo, phù hợp với|Quản lý chất lượng yêu cầu mọi sản phẩm xuất xưởng phải đáp ứng tiêu chuẩn khắt khe của công ty.|/kənˈfɔːrm/
+defect|B2|lỗi, khiếm khuyết|Vì một lỗi đường may, cả bộ đồ đã bị bỏ đi.
+enhance|B2|nâng cao, tăng cường|Lý do của việc kiểm soát chất lượng là nâng cao danh tiếng của công ty về sản phẩm vượt trội.
+garment|B2|quần áo, hàng may mặc|Mọi sản phẩm may mặc phải được kiểm tra lỗi kỹ trước khi giao.|/ˈɡɑːrmənt/
+inspect|B2|kiểm tra, thanh tra|Nhân viên kiểm soát chất lượng không kiểm tra kỹ từng sản phẩm có thể hủy hoại danh tiếng công ty.
+perceptive|C1|nhạy bén, tinh ý|Dora luôn tuyển được nhân viên giỏi vì cô rất tinh ý về năng lực con người.|/pərˈseptɪv/
+repel|C1|đẩy lùi; chống thấm; làm xa lánh|Những chiếc ô không chống thấm nước không bao giờ được cho qua khâu kiểm tra chất lượng.|/rɪˈpel/
+take back|B1|trả lại, nhận lại; rút lại|Kiểm soát chất lượng tốt làm giảm đáng kể số sản phẩm bị trả lại để hoàn tiền.|/teɪk bæk/
+throw out|B1|vứt bỏ|Vứt bỏ sản phẩm kém chất lượng còn rẻ hơn là mất khách hàng.|/θroʊ aʊt/
+uniformly|C1|đồng đều, thống nhất|Sản phẩm được kiểm tra để bảo đảm đóng gói đồng đều trước khi rời nhà máy.|/ˈjuːnɪfɔːrmli/
+wrinkle|B2|nếp nhăn|Một nếp nhăn bị ủi chết trên sản phẩm chống nhăn sẽ khiến người tiêu dùng khó chịu mỗi lần mặc.|/ˈrɪŋkl/
+#29
+anxious|B2|lo lắng|Các nhà phát triển lo lắng về dự báo doanh số của sản phẩm mới.|/ˈæŋkʃəs/
+ascertain|C1|xác định, tìm hiểu chắc chắn|Một phần cần thiết của phát triển sản phẩm là xác định sản phẩm có an toàn hay không.|/ˌæsərˈteɪn/
+assume|B2|đảm nhận; cho rằng|Chàng trai trẻ thấy sẵn sàng đảm nhận trách nhiệm mới khi được thăng chức.|/əˈsuːm/
+decade|B1|thập kỷ|Sau một thập kỷ nỗ lực, công ty cuối cùng đã phát triển được một sản phẩm vượt trội hẳn.
+examine|B2|kiểm tra, xem xét kỹ|Trước khi đưa sản phẩm mới ra thị trường, các nhà nghiên cứu phải xem xét kỹ nó từ mọi khía cạnh.
+experiment|B1|thử nghiệm; cuộc thí nghiệm|Người phát triển sản phẩm phải tiến hành hàng trăm thí nghiệm trong nghiên cứu.|/ɪkˈsperɪmənt/
+logical|B2|hợp lý, logic|Nhóm nghiên cứu và phát triển chỉ tập trung vào một hoặc hai sản phẩm mới cùng lúc là điều hợp lý.|/ˈlɑːdʒɪkl/
+research|B1|sự nghiên cứu|Một phần nghiên cứu của nhóm là xác định xem trên thị trường đã có sản phẩm tương tự chưa.
+responsibility|B1|trách nhiệm|Bộ phận phát triển sản phẩm có trách nhiệm rất lớn trong việc đảm bảo sản phẩm an toàn, kể cả khi dùng sai cách.
+solve|B1|giải quyết|Các nhà nghiên cứu nhận thấy cứ giải quyết được một vấn đề thì lại nảy sinh hai vấn đề khác.|/sɑːlv/
+supervisor|B1|người giám sát, cấp trên|Người giám sát bộ phận phải cân đối trách nhiệm của bộ phận để chủ tịch luôn hài lòng với tiến độ.
+systematically|C1|một cách có hệ thống|Khi hoàn tất giai đoạn sáng tạo, bộ phận làm việc có hệ thống để biến ý tưởng thành hiện thực.|/ˌsɪstəˈmætɪkli/
+#30
+apprehensive|C1|lo ngại, e sợ|Hầu hết người mua nhà mới đều lo ngại về quyết định của mình.|/ˌæprɪˈhensɪv/
+circumstance|B2|hoàn cảnh, tình huống|Trong hoàn cảnh kinh tế hiện nay, họ sẽ không thể mua bất động sản đó.|/ˈsɜːrkəmstæns/
+condition|B1|tình trạng; điều kiện|Trừ vài chỗ cần sửa nhỏ, tòa nhà ở trong tình trạng rất tốt.
+due to|B1|do, vì|Do lãi suất thấp, khó tìm được mặt bằng văn phòng tốt.|/duː tuː/
+fluctuate|C1|dao động, biến động|Không ai yên tâm đầu tư lớn khi giá trị tiền tệ dao động gần như hằng ngày.|/ˈflʌktʃueɪt/
+get out of|B1|thoát khỏi, ra khỏi|Người môi giới không chắc các giám đốc có thể thoát khỏi thỏa thuận bất động sản trước đó hay không.|/ɡet aʊt əv/
+indicator|B2|dấu hiệu, chỉ báo|Nếu nền kinh tế là chỉ báo chính xác, giá thuê sẽ tăng nhanh trong sáu tháng tới.|/ˈɪndɪkeɪtər/
+lease|B2|hợp đồng thuê; thuê, cho thuê|Vì hợp đồng thuê hết hạn vào năm sau, họ cần bắt đầu tìm địa điểm mới càng sớm càng tốt.
+lock into|C1|ràng buộc vào|Công ty đã tự ràng buộc vào hợp đồng thuê mười năm mà họ không muốn.|/lɑːk ˈɪntuː/
+occupy|B2|ở, sử dụng (chỗ)|Người thuê thường được dọn vào từ ngày đầu tiên của tháng.
+option|B1|lựa chọn, phương án|Bạn có thể thỏa thuận hợp đồng thuê kèm quyền mua sau một thời gian nhất định.
+subject to|C1|chịu sự chi phối của; tùy thuộc vào|Hợp đồng này chịu sự điều chỉnh của mọi luật và quy định của tiểu bang.
+#31
+appeal|B2|sức hút, sự hấp dẫn|Nhà hàng có đồ ăn ngon và giá hợp lý rất có sức hút.
+arrive|A2|đến nơi|Đến khi món ăn được mang ra thì nó đã nguội.
+compromise|B2|sự thỏa hiệp; thỏa hiệp|Hai người đã thỏa hiệp và gọi món mang về.|/ˈkɑːmprəmaɪz/
+daringly|C1|một cách táo bạo|Chúng tôi táo bạo gọi món mực sống.|/ˈderɪŋli/
+familiar|B1|quen thuộc|Thật vui khi thấy vài món quen thuộc trong thực đơn.
+guide|A2|hướng dẫn viên; sách hướng dẫn|Hướng dẫn viên đưa đoàn chúng tôi đến một nhà hàng nhỏ chỉ dân địa phương mới biết.
+majority|B2|đa số, phần lớn|Phần lớn mọi người trong nhóm muốn thử nhà hàng Trung Hoa mới.
+mix|B1|trộn, pha; sự kết hợp|Đầu bếp táo bạo đã trộn hai nguyên liệu hiếm khi đi cùng nhau.|/mɪks/
+rely|B2|dựa vào, tin cậy (rely on)|Tôi luôn tin vào lời khuyên về nhà hàng của cuốn hướng dẫn này.|/rɪˈlaɪ/
+secure|B2|giành được, có được|Dù nhà hàng rất đông khách, Max vẫn đặt được chỗ cho tối nay.
+subjective|B2|chủ quan|Sở thích ăn uống mang tính chủ quan và không phải ai cũng đồng ý món nào ngon.|/səbˈdʒektɪv/
+suggestion|B1|lời đề nghị, gợi ý|Tôi có thể gợi ý món nên gọi được không?
+#32
+basic|B1|cơ bản, đơn giản|Nhà hàng mới có thực đơn rất cơ bản.
+complete|A2|hoàn thành, làm trọn vẹn; điền|Chúng tôi gọi món tráng miệng để bữa ăn thêm trọn vẹn.
+excite|B1|gây hứng thú, kích thích|Hương vị lạ luôn làm tôi hứng thú.|/ɪkˈsaɪt/
+flavor|B1|hương vị|Ẩm thực kết hợp nổi bật nhờ sự pha trộn hương vị thú vị.
+forget|A2|quên|Người phục vụ quên mang bánh mì ra, làm khách khó chịu.|/fərˈɡet/
+ingredient|B1|nguyên liệu, thành phần|Đầu bếp ra chợ nông sản để chọn nguyên liệu tươi nhất cho thực đơn tối nay.
+judge|B1|đánh giá, phán xét|Hector không quen món Á nên không đánh giá được mì đã nấu đúng cách chưa.|/dʒʌdʒ/
+mix-up|B2|sự nhầm lẫn|Trong bếp có sự nhầm lẫn nên món của quý khách sẽ bị chậm.|/ˈmɪks ʌp/
+patron|C1|khách hàng, khách quen|Khi tin về đầu bếp mới lan ra, thực khách xếp hàng để vào nhà hàng.
+predict|B1|dự đoán|Tôi đã dự đoán nhà hàng này sẽ nổi tiếng và tôi đã đúng.
+randomly|B2|một cách ngẫu nhiên|Chúng tôi chọn món ngẫu nhiên trong thực đơn.|/ˈrændəmli/
+remind|B1|nhắc nhở|Cô Smith bực mình vì phải nhắc người phục vụ mang hóa đơn ra.
+#33
+burden|C1|gánh nặng|Thư ký thường gánh việc đặt bữa trưa cho các cuộc họp công việc.|/ˈbɜːrdn/
+commonly|B2|thông thường, thường|Những người làm việc trong tòa nhà này thường đặt bữa trưa ở tiệm bánh mì kẹp tầng một.|/ˈkɑːmənli/
+delivery|B1|sự giao hàng|Người cung cấp dịch vụ tiệc đã thuê người chuyển phát để giao hàng.
+elegance|B2|sự thanh lịch, trang nhã|Sự trang nhã của nhà hàng khiến nơi đây trở thành chỗ ăn dễ chịu.|/ˈelɪɡəns/
+fall to|C1|trở thành trách nhiệm của|Việc chuẩn bị bữa ăn thuộc về phụ bếp khi bếp trưởng bị ốm.|/fɔːl tuː/
+impress|B1|gây ấn tượng|Tôi ấn tượng vì họ giao bữa trưa cho chúng tôi nhanh như vậy.
+individual|B1|riêng lẻ, cá nhân|Chúng tôi nhờ người giao hàng ghi rõ món trong từng phần riêng.
+list|A2|danh sách|Trưởng phòng hành chính đã lập danh sách món của mọi người.
+multiple|B2|nhiều, gồm nhiều phần|Người giao hàng không theo dõi nổi đơn hàng nhiều món nên đã giao nhầm đồ ăn.
+narrow|B2|thu hẹp|Etseko đã thu hẹp các lựa chọn nhà hàng xuống còn ba.|/ˈnæroʊ/
+pick up|A2|đến lấy; đón|Người giao hàng đi lấy đơn đồ ăn trưa bằng xe tay ga.
+settle|B2|thanh toán; quyết định chọn (settle on)|Chúng tôi thanh toán hóa đơn với thu ngân.
+#34
+accustom to|B2|làm quen với|Đầu bếp phải tập quen với việc làm nhiều giờ.|/əˈkʌstəm tuː/
+apprentice|B2|người học việc|Thay vì học trường nấu ăn, Raul chọn làm người học việc cho một đầu bếp giàu kinh nghiệm.|/əˈprentɪs/
+culinary|C1|thuộc về nấu nướng, ẩm thực|Vị đầu bếp nổi tiếng khắp nơi vì tài nghệ ẩm thực.
+demand|B2|đòi hỏi|Theodore luôn kiệt sức vì công việc mới ở nhà hàng đòi hỏi quá nhiều ở anh.
+draw|B2|thu hút|Chúng tôi hy vọng nhà hàng mới sẽ thu hút các doanh nghiệp khác đến khu vực này.
+incorporate|B2|kết hợp, đưa vào|Coca đã đưa các gợi ý của thực khách vào thực đơn mới.
+influx|C1|dòng người đổ vào, sự tràn vào|Luôn cần có một dòng đầu bếp mới để lấp các vị trí còn trống.|/ˈɪnflʌks/
+method|B1|phương pháp|Gloria đã hoàn thiện một phương pháp đơn giản để làm bánh sừng bò.
+outlet|B2|chỗ giải tỏa, nơi thể hiện|Ngay cả trước khi trở thành thợ làm bánh chuyên nghiệp, Jacob đã làm bánh để giải tỏa bực dọc.
+profession|B1|nghề nghiệp (chuyên môn)|Nấu ăn được coi là một nghề chuyên môn không kém gì luật hay y.|/prəˈfeʃn/
+relinquish|C1|từ bỏ, buông bỏ|Người ta thấy khó từ bỏ sở thích ăn uống quen thuộc để thử món mới.|/rɪˈlɪŋkwɪʃ/
+theme|B1|chủ đề|Đơn vị cung cấp dịch vụ tiệc đã chuẩn bị đồ ăn cho bữa tiệc theo chủ đề đảo nhiệt đới.

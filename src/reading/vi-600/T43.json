@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Bạn bè đã khuyên tôi mở rộng gu âm nhạc của mình để nghe thêm nhạc cổ điển.",
+   "opts": [
+    "(adj) rộng",
+    "(adv) một cách rộng rãi, nói chung",
+    "(v) mở rộng",
+    "(v-ed) đã mở rộng; được mở rộng"
+   ]
+  },
+  "11": {
+   "q": "Tôi không biết phải phân loại gu âm nhạc của mình như thế nào.",
+   "opts": [
+    "(v) phân loại",
+    "(n, số nhiều) các loại",
+    "(adj) dứt khoát, tuyệt đối",
+    "(adv) một cách dứt khoát"
+   ]
+  },
+  "12": {
+   "q": "Nhóm tứ tấu đàn dây được so sánh theo hướng khen ngợi với những nhóm xuất sắc nhất của thể loại này.",
+   "opts": [
+    "(n, v) ân huệ; ủng hộ",
+    "(n) sự thiên vị",
+    "(adv) một cách thuận lợi, có thiện cảm",
+    "(adj) thuận lợi, có thiện cảm"
+   ]
+  },
+  "13": {
+   "q": "Các thành viên dàn nhạc giao hưởng thích chỉ đi lưu diễn nước ngoài mỗi năm một lần.",
+   "opts": [
+    "(v) thích hơn",
+    "(adj) đáng thích hơn, tốt hơn",
+    "(n) sự ưa thích",
+    "(adj) ưu đãi, ưu tiên"
+   ]
+  },
+  "14": {
+   "q": "Sau một ngày làm việc vất vả, chúng tôi thích thư giãn với âm nhạc êm dịu.",
+   "opts": [
+    "(n) sự thư giãn",
+    "(v, ngôi thứ 3 số ít) thư giãn",
+    "(adj, V-ing) có tính thư giãn; thư giãn",
+    "(v) thư giãn"
+   ]
+  },
+  "15": {
+   "q": "Thỉnh thoảng tôi lại có mong muốn thôi thúc học chơi một nhạc cụ.",
+   "opts": [
+    "(adj) khẩn cấp",
+    "(n, v) sự thôi thúc; thúc giục",
+    "(n số nhiều, v) những sự thôi thúc; thúc giục",
+    "(adv) một cách khẩn cấp"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Thư viện Âm nhạc\nHướng dẫn sử dụng\n\nBộ sưu tập âm nhạc của thư viện được [16] chia thành các thể loại sau: cổ điển, jazz, nhạc kịch, rock, dân ca và quốc tế. Sơ đồ bên dưới cho biết vị trí của từng thể loại. Để biết một đĩa CD cụ thể hiện có [17] sẵn hay không, vui lòng dùng máy tính ở phía trước để tra danh mục. Nếu bạn lấy một đĩa CD khỏi kệ, chúng tôi [18] đề nghị bạn đừng tự cất lại. Vui lòng đưa đĩa cho thủ thư để họ xếp lại đúng chỗ. Bạn có thể thưởng thức CD ở phòng nghe liền kề. Độc giả nào thích nghe CD ở nhà có thể dùng thẻ thư viện để mượn tối đa năm đĩa mỗi lần trong thời hạn hai tuần. Nếu cần giúp đỡ vì bất kỳ lý do gì, vui lòng hỏi thủ thư đang trực.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v, nguyên mẫu) chia",
+      "(v, ngôi thứ 3 số ít) chia",
+      "(v3) được chia",
+      "(V-ing) đang chia"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(n) sự thừa nhận",
+      "(adj) như người chú, người bác hiền hậu",
+      "(adj) có thể tránh được",
+      "(adj) có sẵn"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v, n) thúc giục, khuyên; sự thôi thúc",
+      "(adj) khẩn cấp",
+      "(n) thuốc mỡ",
+      "(adv) một cách khẩn cấp"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài đánh giá",
+     "text": "Chúng ta thật may mắn khi nghệ sĩ vĩ cầm được quốc tế ca ngợi Maria Rogoff biểu diễn tại Symphony Hall tối thứ Bảy vừa qua. Cô Rogoff dường như sinh ra đã có bản năng âm nhạc. Cô chơi vĩ cầm hết sức tự nhiên, như thể cây đàn là một người bạn cũ. Các bản nhạc cô chọn trình diễn thật xuất sắc. Cô ưu tiên những bản nhạc sôi nổi, thú vị khiến khán giả say mê trong suốt buổi diễn. Nhìn chung, đó là một buổi tối vô cùng thú vị và thư giãn. Những người yêu nhạc ở khắp nơi nên đi nghe cô Rogoff chơi đàn bất cứ khi nào có cơ hội."
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Polly Andrews\nTừ: Gus Hall\nChủ đề: Buổi hoà nhạc\n\nChào Polly,\n\nBạn đã xem bài đánh giá buổi hoà nhạc của Maria Rogoff trên báo Chủ nhật chưa? Bạn có tin được là họ khen cô ấy đến thế không? Mình hoàn toàn không đồng ý với những gì người đánh giá nói về các bản nhạc cô ấy chọn. Thật ra, mình nghĩ hoàn toàn ngược lại. Và cô ấy còn mắc vài lỗi khi chơi đàn. Bạn có nhận ra không? Thôi, dù sao thì mình cũng thích nhạc cello hơn. Nó hợp gu mình hơn nhiều. Có lẽ đó mới là lý do thật sự khiến mình không thích buổi hoà nhạc. Nhân tiện, thứ Sáu này có một buổi hoà nhạc khác. Một nghệ sĩ dương cầm sẽ biểu diễn tại Symphony Hall. Bạn có muốn đi không? Mình khá chắc là vẫn còn vé. Mình nghĩ thứ Năm cũng có một buổi diễn, nhưng tối đó mình có cuộc họp. Hãy cho mình biết bạn có đi được không, rồi mình sẽ đặt vé.\n\nGus"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Buổi hoà nhạc của Maria Rogoff diễn ra khi nào?",
+     "opts": [
+      "Thứ Năm.",
+      "Thứ Sáu.",
+      "Thứ Bảy.",
+      "Chủ nhật."
+     ]
+    },
+    "20": {
+     "q": "Gus có ý kiến gì về âm nhạc trong buổi hoà nhạc?",
+     "opts": [
+      "Nó sôi nổi.",
+      "Nó nhàm chán.",
+      "Nó thư giãn.",
+      "Nó làm say mê."
+     ]
+    },
+    "21": {
+     "q": "Gus thích nhạc cụ nào hơn?",
+     "opts": [
+      "Viola.",
+      "Cello.",
+      "Vĩ cầm.",
+      "Dương cầm."
+     ]
+    },
+    "22": {
+     "q": "Từ “instinct” trong bài đánh giá gần nghĩa nhất với từ nào?",
+     "opts": [
+      "sở thích",
+      "kiến thức",
+      "dòng dõi",
+      "bản tính, thiên bẩm"
+     ]
+    },
+    "23": {
+     "q": "Từ “relaxing” trong bài đánh giá gần nghĩa nhất với từ nào?",
+     "opts": [
+      "vui",
+      "hào hứng",
+      "êm đềm, thanh thản",
+      "có tính giáo dục"
+     ]
+    }
+   }
+  }
+ }
+}

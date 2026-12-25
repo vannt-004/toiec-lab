@@ -1,16 +1,19 @@
 // Từ vựng phần nghe (ô "어휘" trong sách transcript, xem tools/listening/vocab.py) → dạng `tests[].vocab`
 // mà normalize() trong model.js đã hiểu, để gộp vào kho từ chung của bộ ETS 2026.
-export const partOfQ = (q) => (q <= 6 ? 1 : q <= 31 ? 2 : q <= 70 ? 3 : 4);
+import { names } from "../test-label.js";
+
+const LAST = names.byLesson ? [1, 3, 6] : [6, 31, 70]; // câu cuối của Part 1, 2, 3
+export const partOfQ = (q) => (q <= LAST[0] ? 1 : q <= LAST[1] ? 2 : q <= LAST[2] ? 3 : 4);
 
 // "T01-32-34" → { test: 1, q: 32, part: 3, label: "32–34" }
 export function parseItemId(id) {
   const m = /^T(\d+)-(\d+)(?:-(\d+))?$/.exec(id);
   if (!m) return null;
   const q = +m[2];
-  return { test: +m[1], q, part: partOfQ(q), label: m[3] ? `${q}–${m[3]}` : String(q) };
+  return { test: +m[1], q, part: partOfQ(q), label: m[3] ? `${q}–${+m[3]}` : String(q) };
 }
 
-export const listenSrc = (info) => `Nghe · Test ${info.test} · Part ${info.part} · Câu ${info.label}`;
+export const listenSrc = (info) => `Nghe · ${names.label(info.test)} · Part ${info.part} · Câu ${info.label}`;
 
 // map: { itemId: [{ w, pos, vi, ex?, exVi?, ipa?, dup?, skip? }] }
 // dup = từ đã có ở bộ đề khác, skip = từ không được chọn vào kho học (quá cơ bản hoặc ít gặp):

@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Phòng tiệc có thể chứa tới 750 khách ăn tối.",
+   "opts": [
+    "(V-ed) đã chứa",
+    "(v) có đủ chỗ cho, chứa",
+    "(n) chỗ ở, chỗ nghỉ",
+    "(V-ing) đang chứa; (adj) dễ chịu, sẵn lòng giúp"
+   ]
+  },
+  "11": {
+   "q": "Helen đã thu xếp lần cuối với tổng giám đốc khách sạn về việc sử dụng phòng hội nghị.",
+   "opts": [
+    "(V-ing) đang sắp xếp",
+    "(v) sắp xếp",
+    "(n) sự sắp xếp, thu xếp",
+    "(V-ed) đã sắp xếp"
+   ]
+  },
+  "12": {
+   "q": "Đối với hầu hết mọi người, nhắc đến Samco là nghĩ đến việc sản xuất chip máy tính.",
+   "opts": [
+    "(v, n) liên hệ, gắn với; cộng sự",
+    "(V-ed) được gắn liền với",
+    "(V-ing) đang gắn với",
+    "(n) hiệp hội, sự liên kết"
+   ]
+  },
+  "13": {
+   "q": "Chúng tôi dự kiến sẽ có ít khách hơn tham dự buổi dạ tiệc.",
+   "opts": [
+    "(v) tham dự",
+    "(V-ing) đang tham dự",
+    "(n) sự chú ý",
+    "(n) sự tham dự, số người tham dự"
+   ]
+  },
+  "14": {
+   "q": "Các thành viên hiệp hội được yêu cầu đăng ký dự phiên họp đặc biệt từ sớm vì giảng đường có số chỗ hạn chế.",
+   "opts": [
+    "(v) đăng ký",
+    "(n) việc đăng ký",
+    "(V-ing) đang đăng ký",
+    "(n) cán bộ phụ trách đăng ký, giáo vụ"
+   ]
+  },
+  "15": {
+   "q": "Bằng cách bổ sung thêm nhiều lựa chọn lớp học, đội ngũ nhân viên đã làm hài lòng được nhiều hội viên hơn.",
+   "opts": [
+    "(v) lựa chọn",
+    "(adj) có chọn lọc",
+    "(V-ing) đang lựa chọn",
+    "(n, số nhiều) các lựa chọn"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Trân trọng mời toàn thể thành viên Hiệp hội Chủ doanh nghiệp nhỏ toàn quận tham gia hội nghị thường niên của chúng ta, được tổ chức vào ngày 31 tháng 3 tại Grand Hotel ở Marysville.\n\nHội nghị bắt đầu lúc 8:30 sáng với bài phát biểu của khách mời năm nay, Cynthia Quinn, chủ sở hữu Designs by Cynthia, Inc., người đã giành nhiều giải thưởng kinh doanh và cộng đồng. Các phiên thảo luận nhóm nhỏ buổi sáng bắt đầu lúc 9:30. Người tham dự có thể [16] lựa chọn trong nhiều chủ đề khác nhau, bao gồm Tìm vốn cho doanh nghiệp mới; Chọn địa điểm tốt nhất; và Công thức thành công. Bữa trưa sẽ được phục vụ lúc 12:30, tiếp theo là các phiên thảo luận nhóm nhỏ buổi chiều lúc 2:00.\n\nĐây là sự kiện được yêu thích nhất của Hiệp hội, vì vậy hãy [17] đăng ký sớm để bảo đảm có chỗ. Hãy điền vào mẫu dưới đây và gửi cho Thư ký Hiệp hội trước ngày 1 tháng 3. Để thu xếp [18] chỗ nghỉ qua đêm tại Grand Hotel, hãy liên lạc với nhân viên đặt phòng của khách sạn theo số 498-1231. Hãy nhắc đến hội nghị để được hưởng giá ưu đãi đặc biệt.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v) lựa chọn",
+      "(n) sự lựa chọn",
+      "(adj) có chọn lọc",
+      "(adv) một cách chọn lọc"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(will + V) sẽ đăng ký",
+      "phải đăng ký",
+      "(V-ing) đang đăng ký",
+      "(V, mệnh lệnh) hãy đăng ký"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v) có đủ chỗ cho",
+      "(V-ing) đang cung cấp chỗ; (adj) dễ chịu",
+      "(n, số nhiều) chỗ ở, chỗ nghỉ",
+      "(v, số ít) có đủ chỗ cho"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "Đến: Max Sullivan\nTừ: Martha Reynolds\nTiêu đề: Hội nghị\n\nMax,\n\nTôi đang lo thu xếp cho hội nghị sắp tới của chúng ta. Tôi đã tìm hiểu về City Convention Center và cho rằng đó là địa điểm thuận tiện nhất. Nơi này gần phương tiện giao thông công cộng và các khách sạn. Cơ sở vật chất ở đó cũng rất tốt. Các phòng đều rộng, và chúng ta có thể đặt tối đa mười phòng họp. Tuy nhiên, giá lại cao hơn gần 50% so với mức chúng ta đã thống nhất là có thể chi. Lựa chọn còn lại là Mayfield Hotel. Nhiều hiệp hội tổ chức hội nghị ở đó. Đó là một nơi đẹp và giá cả hợp lý. Tuy nhiên, nó không gần tàu điện ngầm. Ngoài ra, nó nhỏ hơn Convention Center nhiều. Tôi nghĩ chúng ta chỉ có thể thuê được ba phòng họp. Như vậy có đủ không? Vui lòng liên lạc với tôi trong hôm nay để cho tôi biết ý kiến của anh. Tôi cần sớm đặt chỗ.\n\nMartha"
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: Martha Reynolds\nTừ: Max Sullivan\nTiêu đề: Trả lời: Hội nghị\n\nMartha,\n\nVề việc chọn địa điểm cho hội nghị, tôi nghĩ Convention Center tốt hơn Mayfield Hotel. Khách sạn đó quá nhỏ. Hãy nhớ là chúng ta dự định tổ chức ít nhất năm phiên cùng một lúc. Ở khách sạn thì chúng ta không thể làm vậy. Chúng ta dự kiến năm nay sẽ có nhiều người tham gia hội nghị hơn, nên điều quan trọng là phải có một không gian đủ chỗ cho tất cả mọi người. Về giá cả, tôi nghĩ chúng ta có thể sắp xếp lại ngân sách một chút để có thể chi trả. Vậy cô cứ tiến hành đặt chỗ tại Convention Center nhé.\n\nMax"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Những e-mail này nói về điều gì?",
+     "opts": [
+      "Ngày tổ chức hội nghị.",
+      "Địa điểm hội nghị.",
+      "Chủ đề của các phiên hội nghị.",
+      "Số người tham dự hội nghị."
+     ]
+    },
+    "20": {
+     "q": "Họ sẽ cần bao nhiêu phòng họp?",
+     "opts": [
+      "Chỉ ba phòng.",
+      "Ít nhất năm phòng.",
+      "Tối đa mười phòng.",
+      "Gần 50 phòng."
+     ]
+    },
+    "21": {
+     "q": "Max thích điều gì hơn ở Convention Center?",
+     "opts": [
+      "Giá cả.",
+      "Vị trí.",
+      "Quy mô, độ rộng.",
+      "Con người."
+     ]
+    },
+    "22": {
+     "q": "Cụm từ “get in touch” trong e-mail thứ nhất gần nghĩa nhất với",
+     "opts": [
+      "đề nghị",
+      "thảo luận",
+      "cung cấp",
+      "liên lạc"
+     ]
+    },
+    "23": {
+     "q": "Từ “selecting” trong e-mail thứ hai gần nghĩa nhất với",
+     "opts": [
+      "lựa chọn",
+      "đặt chỗ",
+      "so sánh",
+      "tìm kiếm"
+     ]
+    }
+   }
+  }
+ }
+}

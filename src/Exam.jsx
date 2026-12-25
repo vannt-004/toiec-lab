@@ -6,6 +6,7 @@
 // - Xem lại có bản dịch tiếng Việt (src/reading/vi/TXX.json): đoạn văn song ngữ từng dòng, dịch câu hỏi và từng đáp án.
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { results as logResults } from "./study-log.js";
+import { names } from "./test-label.js";
 import {
   Timer,
   Clock,
@@ -42,8 +43,10 @@ const data = () => window.ETS_EXAM_DATA || { QS: [], TOPIC: {}, tests: [] };
 const PKEY = window.ETS_PROGRESS_KEY || "ets-reading-2026-v1";
 const HKEY = PKEY + ":exams";
 const DKEY = PKEY + ":exam-draft";
-const FULL_SECS = 75 * 60;
 const PACE = 45; // giây/câu như thi thật (75 phút / 100 câu)
+const minutes = (n) => Math.ceil((n * PACE) / 60); // làm tròn lên phút
+// Thời gian làm trọn một đề: 75 phút; bộ theo bài (600 từ vựng) tính theo số câu thật.
+const fullSecs = (n) => (names.byLesson ? minutes(n) : 75) * 60;
 
 const readJSON = (k, fb) => {
   try {
@@ -83,11 +86,14 @@ const readHistory = () => readJSON(HKEY, []);
 const readDraft = () => readJSON(DKEY, null);
 
 /* ---------------- tiện ích hiển thị ---------------- */
-/* Bản dịch tiếng Việt khi xem lại: mỗi đề một file src/reading/vi/T01.json… (ETS 2027: vi-2027), chỉ tải khi chữa bài. */
-const IS_2027 = window.ETS_ACTIVE_SOURCE?.id === "ets-2027";
-const RVI = IS_2027 ? import.meta.glob("./reading/vi-2027/T*.json", { import: "default" }) : import.meta.glob("./reading/vi/T*.json", { import: "default" });
+/* Bản dịch tiếng Việt khi xem lại: mỗi đề một file src/reading/vi/T01.json… (ETS 2027: vi-2027, 600 từ vựng: vi-600), chỉ tải khi chữa bài. */
+const RVI_SETS = {
+  "ets-2027": ["vi-2027", import.meta.glob("./reading/vi-2027/T*.json", { import: "default" })],
+  "essential-600": ["vi-600", import.meta.glob("./reading/vi-600/T*.json", { import: "default" })],
+};
+const [RVI_DIR, RVI] = RVI_SETS[window.ETS_ACTIVE_SOURCE?.id] || ["vi", import.meta.glob("./reading/vi/T*.json", { import: "default" })];
 const rviCache = {};
-const rviPath = (t) => `./reading/${IS_2027 ? "vi-2027" : "vi"}/T${pad(t)}.json`;
+const rviPath = (t) => `./reading/${RVI_DIR}/T${pad(t)}.json`;
 const hasReadingVi = (tests) => tests.some((t) => RVI[rviPath(t)]);
 function useReadingVi(tests, on) {
   const [, bump] = useState(0);
@@ -236,15 +242,16 @@ function Setup({ params, onStart, onResume, onOpen }) {
     [m, inTest, parts, topic, topics],
   );
   const wrong = scope.filter((q) => ans[q.id] && !ans[q.id].ok);
+  const mark = (h) => (names.byLesson ? h.correct : h.score);
   const best = useMemo(() => {
     const b = {};
-    for (const h of hist) if (h.mode === "full" && h.score != null && (!b[h.test] || h.score > b[h.test].score)) b[h.test] = h;
+    for (const h of hist) if (h.mode === "full" && (names.byLesson || h.score != null) && (!b[h.test] || mark(h) > mark(b[h.test]))) b[h.test] = h;
     return b;
   }, [hist]);
-  const secs = m === "full" ? FULL_SECS : limit === "pace" ? scope.length * PACE : +limit * 60;
+  const secs = m === "full" ? fullSecs(scope.length) : limit === "pace" ? (names.byLesson ? minutes(scope.length) * 60 : scope.length * PACE) : +limit * 60;
   const title = (list, kind) =>
-    (allTests ? "Tất cả đề" : "Test " + sel.join(", ")) +
-    (kind === "full" ? " · Full test" : kind === "mistakes" ? " · Câu sai" : " · " + [...new Set(list.map((q) => "P" + q.part))].join("+"));
+    (allTests ? (names.byLesson ? names.all(tests.length) : "Tất cả đề") : names.list(sel)) +
+    (kind === "full" ? " · " + names.whole : kind === "mistakes" ? " · Câu sai" : " · " + [...new Set(list.map((q) => "P" + q.part))].join("+"));
   const start = (list, kind) => {
     if (!list.length) return;
     if (order === "rand" && kind !== "full") {
@@ -268,7 +275,7 @@ function Setup({ params, onStart, onResume, onOpen }) {
       test: allTests ? "all" : isAll ? sel.join(",") : sel[0],
       mode: kind,
       qids: list.map((q) => q.id),
-      limit: kind === "full" ? FULL_SECS : kind === "mistakes" ? 0 : secs,
+      limit: kind === "full" ? fullSecs(list.length) : kind === "mistakes" ? 0 : secs,
       elapsed: 0,
       answers: {},
       flags: {},
@@ -291,7 +298,7 @@ function Setup({ params, onStart, onResume, onOpen }) {
   const doneAll = tests.reduce((n, t) => n + progress[t].done, 0);
   return (
     <div className="xs rp">
-      <RealmHead el="hoa" title="Luyện đề" power={power} note={`${tests.length} đề · đã làm ${doneAll.toLocaleString("vi-VN")}/${QS.length.toLocaleString("vi-VN")} câu`} />
+      <RealmHead el="hoa" title="Luyện đề" power={power} note={`${tests.length} ${names.many} · đã làm ${doneAll.toLocaleString("vi-VN")}/${QS.length.toLocaleString("vi-VN")} câu`} />
       {draft && (
         <div className="realm-card xs-resume">
           <h2>
@@ -332,10 +339,10 @@ function Setup({ params, onStart, onResume, onOpen }) {
             items={[
               {
                 key: "full",
-                label: "Full test (100 câu)",
+                label: names.byLesson ? names.whole : "Full test (100 câu)",
                 icon: Flame,
                 on: m === "full",
-                title: isAll ? "Full test làm từng đề một: sẽ giữ lại đề đầu tiên đang chọn" : undefined,
+                title: isAll ? names.byLesson ? "Trọn bài làm từng bài một: sẽ giữ lại bài đầu tiên đang chọn" : "Full test làm từng đề một: sẽ giữ lại đề đầu tiên đang chọn" : undefined,
                 onClick: () => {
                   if (isAll) setSel([sel[0]]);
                   setMode("full");
@@ -344,17 +351,17 @@ function Setup({ params, onStart, onResume, onOpen }) {
               { key: "practice", label: "Luyện tập", icon: Target, on: m === "practice", onClick: () => setMode("practice") },
             ]}
           />
-          <div className="rp-cells" role="listbox" aria-multiselectable="true" aria-label="Chọn đề (chọn nhiều được)">
+          <div className={"rp-cells" + (names.byLesson ? " many" : "")} role="listbox" aria-multiselectable="true" aria-label="Chọn đề (chọn nhiều được)">
             {tests.map((t) => {
               const { done, total } = progress[t];
               const on = sel.includes(t);
               return (
-                <button key={t} role="option" aria-selected={on} aria-label={`Đề ${t}, đã làm ${done}/${total} câu`} className={"rp-cell" + (on ? " on" : "")} onClick={() => pickTest(t)}>
+                <button key={t} role="option" aria-selected={on} aria-label={`${names.byLesson ? names.long(t) : `Đề ${t}`}, đã làm ${done}/${total} câu`} title={names.byLesson ? names.long(t) : undefined} className={"rp-cell" + (names.isReview(t) ? " review" : "") + (on ? " on" : "")} onClick={() => pickTest(t)}>
                   {on && <Seal el="hoa" />}
-                  <b>{t}</b>
+                  <b>{names.short(t)}</b>
                   {best[t] ? (
-                    <small title="Điểm cao nhất (ước tính)">
-                      <Trophy size={11} /> {best[t].score}
+                    <small title={names.byLesson ? `${names.whole} cao nhất: ${best[t].correct}/${best[t].total}` : "Điểm cao nhất (ước tính)"}>
+                      <Trophy size={11} /> {mark(best[t])}
                     </small>
                   ) : (
                     <span className="rp-done" title={`Đã làm ${done}/${total} câu`}>
@@ -364,7 +371,7 @@ function Setup({ params, onStart, onResume, onOpen }) {
                 </button>
               );
             })}
-            <button role="option" aria-selected={allTests} className={"rp-cell all" + (allTests ? " on" : "")} onClick={() => setSel(allTests ? [tests[0]] : [...tests])} title={allTests ? "Bỏ chọn tất cả" : "Chọn tất cả đề"}>
+            <button role="option" aria-selected={allTests} className={"rp-cell all" + (allTests ? " on" : "")} onClick={() => setSel(allTests ? [tests[0]] : [...tests])} title={allTests ? "Bỏ chọn tất cả" : `Chọn tất cả ${names.many}`}>
               Tất cả
             </button>
           </div>
@@ -386,7 +393,7 @@ function Setup({ params, onStart, onResume, onOpen }) {
 
         <section className="realm-card rp-mission" aria-labelledby="rp-mission">
           <h2 id="rp-mission">
-            <ElementIcon element="hoa" size={26} /> Nhiệm vụ Hành Hỏa: {allTests ? "tất cả đề" : `Test ${sel.join(", ")}`}
+            <ElementIcon element="hoa" size={26} /> Nhiệm vụ Hành Hỏa: {allTests ? `tất cả ${names.many}` : sel.length === 1 ? names.long(sel[0]) : names.list(sel)}
           </h2>
           {m === "practice" && (
             <div className="xs-fields">
@@ -405,7 +412,7 @@ function Setup({ params, onStart, onResume, onOpen }) {
                 <Clock size={15} />
                 <select value={limit} onChange={(e) => setLimit(e.target.value)} aria-label="Thời gian làm bài">
                   <option value="0">Không giới hạn</option>
-                  <option value="pace">Như thi thật · {Math.ceil((scope.length * PACE) / 60)}′</option>
+                  <option value="pace">Như thi thật · {minutes(scope.length)}′</option>
                   {[5, 10, 15, 20, 30, 45, 60, 75].map((n) => (
                     <option key={n} value={n}>
                       {n} phút
@@ -468,7 +475,7 @@ function Setup({ params, onStart, onResume, onOpen }) {
           <table>
             <thead>
               <tr>
-                <th>Đề</th>
+                <th>{names.byLesson ? names.one : "Đề"}</th>
                 <th>Kết quả</th>
                 <th>Thời điểm</th>
                 <th className="rp-wide">Làm trong</th>

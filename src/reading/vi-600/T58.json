@@ -1,0 +1,187 @@
+{
+ "p5": {
+  "1": {
+   "q": "Khi lấy hành lý, hãy nhớ kiểm tra tên trên thẻ.",
+   "opts": [
+    "(v, nguyên mẫu / n) nhận lại; yêu cầu",
+    "(V-ed) đã nhận lại",
+    "(n) người yêu cầu quyền lợi",
+    "(V-ing) nhận lại"
+   ]
+  },
+  "2": {
+   "q": "Chuyến bay bị hoãn khởi hành cho đến khi cánh máy bay được làm tan băng.",
+   "opts": [
+    "(v) khởi hành",
+    "(V-ed) đã khởi hành",
+    "(n) sự khởi hành",
+    "(V-ing) khởi hành"
+   ]
+  },
+  "3": {
+   "q": "Nhiều hãng hàng không dành ưu đãi giảm giá cho người cao tuổi.",
+   "opts": [
+    "(v) dành cho, mở rộng",
+    "(V-ing) dành cho, mở rộng",
+    "(n) sự mở rộng, gia hạn",
+    "(adj) rộng rãi, bao quát"
+   ]
+  },
+  "4": {
+   "q": "Việc đặt chỗ sẽ dễ xử lý hơn nếu bạn nói cụ thể các yêu cầu của mình.",
+   "opts": [
+    "buôn bán (mặt hàng)",
+    "deal + from (không thành cụm phù hợp)",
+    "chia, phân phát",
+    "xử lý, giải quyết"
+   ]
+  },
+  "5": {
+   "q": "Tàu hoả nhìn chung đúng giờ hơn các hãng hàng không.",
+   "opts": [
+    "(n) sự đúng giờ",
+    "(adv) một cách đúng giờ",
+    "(adj) đúng giờ",
+    "(v) chấm câu; ngắt quãng"
+   ]
+  },
+  "6": {
+   "q": "Một số công ty du lịch hoạt động với ngân sách rất eo hẹp.",
+   "opts": [
+    "(V-ing) hoạt động",
+    "(n) sự hoạt động",
+    "(v, ngôi thứ ba số ít) hoạt động",
+    "(v, số nhiều) hoạt động"
+   ]
+  },
+  "7": {
+   "q": "Ngay cả khi trả tiền mặt, bạn vẫn cần thẻ tín dụng chỉ để làm thủ tục nhận phòng khách sạn.",
+   "opts": [
+    "(nguyên mẫu) làm thủ tục nhận phòng",
+    "(ngôi thứ ba số ít) làm thủ tục nhận phòng",
+    "(V-ing) làm thủ tục nhận phòng",
+    "(V-ed) đã làm thủ tục nhận phòng"
+   ]
+  },
+  "8": {
+   "q": "Đôi khi bạn đến nơi mà không có phòng, dù đặt phòng đã được xác nhận.",
+   "opts": [
+    "(v, nguyên mẫu) xác nhận",
+    "(v, ngôi thứ ba số ít) xác nhận",
+    "(adj) đã được xác nhận",
+    "(n) sự xác nhận"
+   ]
+  },
+  "9": {
+   "q": "Nếu không đặt trước, việc thuê xe có thể là một nỗi thất vọng lớn.",
+   "opts": [
+    "(v) làm thất vọng",
+    "(adj) cảm thấy thất vọng",
+    "(adj) gây thất vọng",
+    "(n) nỗi thất vọng"
+   ]
+  },
+  "10": {
+   "q": "Không ai cho một người không có bằng lái thuê xe.",
+   "opts": [
+    "(adj) được cấp phép",
+    "(n) bằng lái, giấy phép",
+    "(V-ing) cấp phép",
+    "(n) người được cấp phép"
+   ]
+  }
+ },
+ "p6": {
+  "11-13": {
+   "title": "Đoạn văn",
+   "text": "Bạn cần [11] tiết kiệm? Tàu hoả là một cách tuyệt vời để tiết kiệm tiền khi đi lại. Trong hầu hết các trường hợp, vé tàu rẻ hơn vé máy bay đáng kể. Mặt khác, nếu với bạn sự thoải mái quan trọng hơn việc tiết kiệm tiền, bạn sẽ vui khi biết rằng hầu hết các chuyến tàu đều có chỗ ngồi [12] hạng sang. Khi bạn [13] đặt vé, chỉ cần báo với nhân viên rằng bạn muốn ghế hạng nhất.",
+   "qs": {
+    "11": {
+     "opts": [
+      "(n) nền kinh tế; sự tiết kiệm",
+      "(v) tiết kiệm",
+      "(n) nhà kinh tế học",
+      "(adj) tiết kiệm"
+     ]
+    },
+    "12": {
+     "opts": [
+      "hạng sang",
+      "có hiệu lực",
+      "xa xôi",
+      "đúng giờ"
+     ]
+    },
+    "13": {
+     "opts": [
+      "(tương lai) sẽ đặt",
+      "(V-ing) đặt",
+      "(V-ed) đã đặt",
+      "(v, hiện tại) đặt"
+     ]
+    }
+   }
+  },
+  "14-16": {
+   "title": "E-mail",
+   "text": "Đến: Margaret Berdan\nTừ: Ban quản lý Khách sạn Spring Flower\nTiêu đề: Đặt phòng của quý khách\n\nKính gửi bà Berdan,\n\nCảm ơn bà đã đặt phòng tại Khách sạn Spring Flower cho các đêm từ 11 đến 14 tháng 5. Chúng tôi đề nghị bà gọi cho khách sạn [14] để xác nhận đặt phòng trước 24 giờ. Bà cần thanh toán đầy đủ khi làm thủ tục [15] nhận phòng, trước khi chúng tôi có thể giao chìa khoá phòng. Xin nhớ rằng, với tư cách là khách của Khách sạn Spring Flower, bà [16] được quyền sử dụng không giới hạn phòng tập thể dục và hồ bơi của khách sạn. Chúng tôi mong được gặp bà.\n\nTrân trọng,\n\nVăn phòng Quản lý Khách sạn Spring Flower",
+   "qs": {
+    "14": {
+     "opts": [
+      "(v, nguyên mẫu) xác nhận",
+      "(V-ing) xác nhận",
+      "(to V) để xác nhận",
+      "đã xác nhận (dạng nhấn mạnh với did)"
+     ]
+    },
+    "15": {
+     "opts": [
+      "vào (check in: nhận phòng)",
+      "lên (check up: kiểm tra)",
+      "ra (check out: trả phòng)",
+      "xuyên qua"
+     ]
+    },
+    "16": {
+     "opts": [
+      "(v, số nhiều / nguyên mẫu) cho quyền",
+      "(v, ngôi thứ ba số ít) cho quyền",
+      "(V-ed) đã cho quyền",
+      "(bị động) được cho quyền"
+     ]
+    }
+   }
+  },
+  "17-19": {
+   "title": "Đoạn văn",
+   "text": "Nếu bạn định nhận xe thuê ở sân bay, tốt nhất nên đặt xe trước. Bạn có thể dễ dàng làm việc này qua Internet hoặc điện thoại. Khi nhận xe, bạn sẽ phải xuất trình [17] bằng lái còn hiệu lực để chứng minh bạn được phép lái xe hợp pháp. Hãy đọc kỹ hợp đồng và bảo đảm rằng [18] mức giá ghi trong đó đúng bằng mức bạn được báo ban đầu. Bạn không muốn phải trả nhiều hơn dự kiến. Cũng nên nhớ rằng một số tính năng, chẳng hạn hệ thống âm thanh, là [19] không bắt buộc. Bạn không phải nhận và trả tiền cho chúng nếu không muốn.",
+   "qs": {
+    "17": {
+     "opts": [
+      "hộ chiếu",
+      "vé",
+      "lịch trình chuyến đi",
+      "bằng lái"
+     ]
+    },
+    "18": {
+     "opts": [
+      "mức giá",
+      "tuyến đường",
+      "cuộc bạo loạn",
+      "con còi cọc nhất lứa"
+     ]
+    },
+    "19": {
+     "opts": [
+      "(v) lựa chọn",
+      "(n) sự lựa chọn",
+      "(adj) tuỳ chọn, không bắt buộc",
+      "(adv) một cách tuỳ chọn"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {}
+}

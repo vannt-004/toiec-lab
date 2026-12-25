@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Tất cả nhân viên thời vụ được trả lương theo giờ và không được hưởng phúc lợi.",
+   "opts": [
+    "(n, v) nền, đáy; đặt cơ sở",
+    "(V-ed) được dựa trên",
+    "(n) cơ sở, căn cứ (on a … basis: theo)",
+    "(adj) cơ bản"
+   ]
+  },
+  "11": {
+   "q": "Chính sách của công ty về phúc lợi cho nhân viên bán thời gian là gì?",
+   "opts": [
+    "(V-ed) đã được lợi",
+    "(adj) có lợi",
+    "(n, số nhiều) phúc lợi",
+    "(n, v) lợi ích; có lợi cho"
+   ]
+  },
+  "12": {
+   "q": "Người nhân viên mệt mỏi hy vọng mình sẽ được đền bù cho tất cả những giờ làm dài và những cuối tuần đã đi làm.",
+   "opts": [
+    "(n) sự đền bù, tiền thù lao",
+    "(v, số ít) đền bù",
+    "(V-ed) được đền bù",
+    "(v) đền bù"
+   ]
+  },
+  "13": {
+   "q": "Đôi khi người quản lý quá linh hoạt, dễ dãi và nhân viên của ông ấy lợi dụng điều đó.",
+   "opts": [
+    "(v) uốn cong, co cơ",
+    "(adj) linh hoạt, dễ dãi",
+    "(adv) một cách linh hoạt",
+    "(n) sự linh hoạt"
+   ]
+  },
+  "14": {
+   "q": "Nếu các cuộc đàm phán kéo dài đến tối, chúng ta sẽ nghỉ ăn tối lúc sáu giờ.",
+   "opts": [
+    "(n) người đàm phán",
+    "(n, số nhiều) các cuộc đàm phán",
+    "(v) đàm phán",
+    "(V-ed) đã đàm phán"
+   ]
+  },
+  "15": {
+   "q": "Không ai chắc điều gì sẽ xảy ra với công ty khi vị chủ tịch cuối cùng cũng nghỉ hưu.",
+   "opts": [
+    "(v, số ít) nghỉ hưu",
+    "(n) sự nghỉ hưu",
+    "(V-ed, adj) đã nghỉ hưu",
+    "(n) người về hưu"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thư",
+   "text": "Gửi toàn thể đoàn viên công đoàn:\n\nCông đoàn vẫn luôn làm việc vì các bạn. Có thể các bạn [16] đã biết rằng chúng tôi đang đàm phán với ban quản lý để cải thiện gói phúc lợi. Hôm qua, hai bên đã đạt được thoả thuận về các điểm sau:\n\n1) Mọi nhân viên của công ty sẽ [17] đủ điều kiện được tăng lương sáu tháng một lần, sau một đợt đánh giá hiệu quả công việc. Lý do từ chối tăng lương phải được ghi chép cẩn thận theo hướng dẫn của công đoàn.\n2) Nhân viên [18] sẽ được trả bằng một lần rưỡi mức lương theo giờ thông thường cho những giờ làm thêm. Mọi thời gian làm việc vượt quá 40 giờ một tuần được tính là làm thêm giờ.\n3) Nhân viên bán thời gian nay có thể được hưởng đầy đủ phúc lợi y tế. Mỗi nhân viên có trách nhiệm điền và nộp các mẫu đơn đăng ký. Nhân viên bán thời gian cũng được bảo đảm năm ngày nghỉ phép có lương mỗi năm. Hai phúc lợi này áp dụng cho nhân viên làm việc tối thiểu 20 giờ mỗi tuần theo hình thức lâu dài.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(V nguyên mẫu) thì, là",
+      "(hiện tại, số ít) thì, là",
+      "(hiện tại, số nhiều) thì, là",
+      "(quá khứ) đã là"
+     ]
+    },
+    "17": {
+     "opts": [
+      "linh hoạt",
+      "có lợi",
+      "đủ điều kiện",
+      "có thể thương lượng"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(will + V) sẽ đền bù",
+      "(be going to) sắp đền bù",
+      "(bị động, tương lai) sẽ được trả, được đền bù",
+      "phải đền bù"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "Đến: James Porter\nTừ: Helene Bourassa\nTiêu đề: Trả lời: Câu hỏi về phúc lợi\n\nJames thân mến,\n\nTôi sẽ cố gắng làm rõ các câu hỏi của anh về phúc lợi hưu trí.\n\nThời điểm nghỉ hưu: Thời điểm nhân viên có thể nghỉ hưu được tính dựa trên tuổi và số năm làm việc cho công ty. Nhân viên có thể nghỉ hưu với đầy đủ phúc lợi ở tuổi 55 nếu đã làm việc cho công ty tối thiểu 30 năm. Nhân viên có thể nghỉ hưu từ 60 tuổi trở lên nếu đã làm việc cho công ty 25 năm. Vì anh chưa đến 60 tuổi và đã làm cho công ty được 22 năm, anh sẽ chưa đủ điều kiện nghỉ hưu trong vài năm nữa.\n\nPhúc lợi cho vợ của anh: Tôi biết đây là chuyện tế nhị, nhưng cần phải biết. Nếu anh qua đời trước vợ, chị ấy sẽ tiếp tục được nhận đầy đủ phúc lợi hưu trí đến hết đời.\n\nBảo hiểm y tế: Người về hưu đủ điều kiện nhận bảo hiểm y tế. Có một số gói để lựa chọn, và tôi sẽ gửi cho anh các tập giới thiệu về chúng. Vợ anh cũng sẽ đủ điều kiện hưởng bảo hiểm y tế khi anh nghỉ hưu. Nếu anh có con phụ thuộc dưới 21 tuổi và đang sống cùng nhà, các cháu cũng sẽ đủ điều kiện hưởng bảo hiểm y tế.\n\nTôi hy vọng những điều này giải đáp được thắc mắc của anh. Đừng ngần ngại liên hệ với tôi nếu anh cần thêm thông tin.\n\nHelene"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "James Porter bao nhiêu tuổi?",
+     "opts": [
+      "Từ 22 đến 25 tuổi.",
+      "25 tuổi.",
+      "Dưới 60 tuổi.",
+      "Đúng 60 tuổi."
+     ]
+    },
+    "20": {
+     "q": "Ai có thể nhận phúc lợi hưu trí sau khi James qua đời?",
+     "opts": [
+      "Các con của ông.",
+      "Vợ của ông.",
+      "Tất cả những người phụ thuộc vào ông.",
+      "Không ai cả."
+     ]
+    },
+    "21": {
+     "q": "Ai có thể được hưởng bảo hiểm y tế khi James nghỉ hưu?",
+     "opts": [
+      "Con trai 19 tuổi đang sống cùng nhà.",
+      "Con gái 20 tuổi đang sống với chồng.",
+      "Bất kỳ người con nào của ông muốn có.",
+      "Chỉ vợ của ông."
+     ]
+    },
+    "22": {
+     "q": "Từ “basis” gần nghĩa nhất với",
+     "opts": [
+      "giải pháp",
+      "công thức",
+      "số lượng",
+      "nền tảng"
+     ]
+    },
+    "23": {
+     "q": "Từ “delicate” gần nghĩa nhất với",
+     "opts": [
+      "nhạy cảm, tế nhị",
+      "phức tạp",
+      "cần thiết",
+      "thú vị"
+     ]
+    }
+   }
+  }
+ }
+}

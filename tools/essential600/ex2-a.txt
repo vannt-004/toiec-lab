@@ -1,0 +1,300 @@
+1.1|abide by the terms (tuân theo điều khoản)|Nhiều năm nay ông ấy luôn giữ đúng cam kết tăng lương hằng năm cho nhân viên.
+1.2|reach an agreement (đạt được thỏa thuận)|Theo hợp đồng, bên cung cấp tiệc cũng sẽ lo phần hoa cho sự kiện.
+1.3|give an assurance (đưa ra lời cam đoan)|Sự tự tin của cô ấy cho thấy rõ vì sao cô là người phụ trách cuộc đàm phán.
+1.4|cancellation fee (phí hủy)|Điều khoản hủy hợp đồng nằm ở cuối bản hợp đồng.
+1.5|determine the cause (xác định nguyên nhân)|Tài thương lượng của đại diện công đoàn sẽ quyết định việc nhà máy ô tô có mở cửa vào tuần tới hay không.
+1.6|engage in business (tham gia kinh doanh)|Anh ấy lôi cuốn chúng tôi vào một cuộc thảo luận thú vị về luật kinh doanh hiện hành.
+1.7|establish a company (thành lập công ty)|Việc sáp nhập hai công ty đã tạo nên một tập đoàn mới hùng mạnh.
+1.8|be obligated to pay (có nghĩa vụ phải trả)|Tôi thấy mình có nghĩa vụ phải hoàn thành dự án dù tôi có thể dùng quyền rút lui.
+1.9|a third party (bên thứ ba)|Bên soạn thảo hợp đồng có lợi thế rõ rệt.
+1.10|a contract provision (điều khoản hợp đồng)|Hợp đồng có một điều khoản quy định cách thức thanh toán nếu John mất việc.
+1.11|resolve a dispute (giải quyết tranh chấp)|Vị doanh nhân quyết tâm dọn sạch toàn bộ hồ sơ trước cuối tuần.
+1.12|specific details (chi tiết cụ thể)|Trong hợp đồng, một từ cụ thể có thể làm thay đổi hẳn ý nghĩa.
+2.1|attract customers (thu hút khách hàng)|Quảng cáo mới thu hút không đúng đối tượng khách hàng đến cửa hàng.
+2.2|compare prices (so sánh giá)|Giá của nhãn hiệu này cao so với các nhãn hiệu khác trên thị trường.
+2.3|fierce competition (sự cạnh tranh khốc liệt)|Công ty đã quyết định không tham gia cuộc cạnh tranh ngày càng gay gắt để giành vị trí thống lĩnh thị trường chất bán dẫn.
+2.4|consume energy (tiêu thụ năng lượng)|Máy in này tốn mực hơn máy in ở tầng dưới.
+2.5|convince customers to buy (thuyết phục khách hàng mua)|Trước khi có thể thuyết phục khách hàng rằng mình cung cấp sản phẩm chất lượng, doanh nghiệp phải thuyết phục được chính đội ngũ tiếp thị của mình.
+2.6|currently available (hiện đang có sẵn)|Hiện nay khách hàng đang đòi giảm giá mạnh cho các đơn hàng số lượng lớn.
+2.7|a passing fad (mốt nhất thời)|Gu cổ điển có thể có vẻ nhàm chán nhưng đã chứng tỏ là không bị các mốt nhất thời lấn át.
+2.8|a source of inspiration (nguồn cảm hứng)|Doanh số cao của Marta ở Tây Ban Nha là nguồn cảm hứng cho các đại diện bán hàng khác ở châu Âu.
+2.9|market a product (tiếp thị sản phẩm)|Nhu cầu quần áo màu sắc rực rỡ năm ngoái rất sôi động, nhưng năm nay lại khá ảm đạm.
+2.10|the power of persuasion (sức mạnh thuyết phục)|Nhờ anh ấy thuyết phục, cô đã quay lại trường học lấy bằng MBA.
+2.11|a productive meeting (cuộc họp hiệu quả)|Alonzo rất phấn khởi về đội ngũ nhân viên làm việc năng suất của mình.
+2.12|customer satisfaction (sự hài lòng của khách hàng)|Chúng tôi sẽ in quảng cáo sao cho quý khách hài lòng.
+3.1|a key characteristic (đặc điểm chính)|Một đặc điểm của cửa hàng này là gửi séc hoàn tiền rất chậm.
+3.2|as a consequence of (do hậu quả của)|Do nhiều năm không đi khám nha sĩ, Lydia bị sâu mấy chiếc răng.
+3.3|consider all the options (cân nhắc mọi lựa chọn)|Sau khi cân nhắc mọi lựa chọn, Della quyết định mua một chiếc xe cũ.
+3.4|cover the cost (chi trả chi phí)|Bảo hiểm xe của cô ấy chi trả toàn bộ thiệt hại do va chạm.
+3.5|expiration date (ngày hết hạn)|Có thể dự đoán rằng việc hợp đồng với Nhật Bản hết hạn sẽ ảnh hưởng đến doanh số năm tới.
+3.6|frequently asked questions (các câu hỏi thường gặp)|Bảo hành cho loại đồ gia dụng này thường có phạm vi hạn chế.
+3.7|an implied warranty (bảo hành ngầm định)|Nhân viên đại lý du lịch ngụ ý rằng khách sạn của chúng tôi không nằm ở khu an toàn nhất thành phố, nhưng khi bị hỏi kỹ thì lại nói vị trí đó ổn.
+3.8|keep a promise (giữ lời hứa)|Nhân viên bán hàng hứa rằng tấm nệm mới của chúng tôi sẽ được giao đến trước trưa thứ Bảy.
+3.9|protect consumers' rights (bảo vệ quyền lợi người tiêu dùng)|Bạn có thể tự bảo vệ mình khỏi lừa đảo bằng cách tìm hiểu thông tin chi tiết về người bán.
+3.10|build a good reputation (xây dựng danh tiếng tốt)|Công ty biết rằng uy tín của sản phẩm là tài sản quan trọng nhất mà mình có.
+3.11|be required by law (được luật pháp yêu cầu)|Luật quy định mỗi mặt hàng phải ghi rõ thông tin bảo hành.
+3.12|a wide variety of products (nhiều loại sản phẩm đa dạng)|Nhiều vấn đề ngoài dự kiến đã xuất hiện sau khi sản phẩm có mặt trên thị trường khoảng sáu tháng.
+4.1|address a problem (giải quyết vấn đề)|Kế hoạch kinh doanh của Marco đáp ứng nhu cầu của các chủ doanh nghiệp nhỏ.
+4.2|avoid delays (tránh chậm trễ)|Những sai sót kế toán của Lloyd đã có thể tránh được nếu anh ấy tham khảo ý kiến ngân hàng về việc kinh doanh.
+4.3|demonstrate a product (trình diễn sản phẩm)|Qua một nghiên cứu tình huống, vị giáo sư đã chỉ ra rằng kế hoạch kinh doanh có thể gây ấn tượng với bên cho vay.
+4.4|develop a new product (phát triển sản phẩm mới)|Nhà hàng Wanda mở mười năm trước nay đã phát triển thành chuỗi trên toàn quốc.
+4.5|evaluate performance (đánh giá hiệu quả công việc)|Bên cho vay đã đánh giá mức độ tín nhiệm của chúng tôi và quyết định cho vay tiền.
+4.6|gather information (thu thập thông tin)|Tôi hiểu là lãi suất dành cho doanh nghiệp nhỏ sắp thay đổi.
+4.7|accept an offer (chấp nhận lời đề nghị)|Jackie phải đưa ra số liệu mới để thuyết phục ngân hàng cho cô vay vốn khởi nghiệp.
+4.8|be primarily responsible for (chịu trách nhiệm chính về)|Các nhà phát triển chủ yếu đang nghĩ cách thâm nhập thị trường Nam Mỹ.
+4.9|take a risk (chấp nhận rủi ro)|Mở rộng sang một thị trường mới là một rủi ro lớn.
+4.10|marketing strategy (chiến lược tiếp thị)|Chúng ta hãy xây dựng một chiến lược quảng bá cho tiệm kem của mình.
+4.11|a strong economy (nền kinh tế vững mạnh)|Ngay cả khi kinh tế vững mạnh, nhiều doanh nghiệp vẫn thất bại, vì vậy hãy lập kế hoạch thật cẩn thận.
+4.12|make a substitution (thực hiện việc thay thế)|Không gì thay thế được sự chăm chỉ và lòng kiên trì.
+5.1|accommodate a request (đáp ứng yêu cầu)|Vì đã quá hạn đặt phòng, quản lý khách sạn không thể đáp ứng nhu cầu lấy thêm phòng của chúng tôi.
+5.2|make travel arrangements (sắp xếp việc đi lại)|Các diễn giả được xếp theo thứ tự chữ cái để tránh làm ai phật lòng.
+5.3|a trade association (hiệp hội thương mại)|Các công ty điện thoại địa phương đã thành lập một hiệp hội để phục vụ mục tiêu chung, đáp ứng nhu cầu chung và nâng cao hiệu quả.
+5.4|attend a conference (tham dự hội nghị)|Quản lý khách sạn đã nhanh chóng lo chu đáo mọi nhu cầu của chúng tôi.
+5.5|get in touch with a client (liên lạc với khách hàng)|Bàn đăng ký là vị trí trung tâm thuận tiện để mọi người liên lạc với nhau.
+5.6|hold a meeting (tổ chức cuộc họp)|Cô ấy tổ chức một hội thảo thường niên rất được ưa thích.
+5.7|a convenient location (vị trí thuận tiện)|Disney World là địa điểm lý tưởng cho cuộc họp thường niên vì nhiều hội viên có thể đưa gia đình theo.
+5.8|an overcrowded room (căn phòng quá đông)|Để tránh quá đông, chúng tôi đã giới hạn số khách mà hội viên được đưa theo.
+5.9|register for a conference (đăng ký dự hội nghị)|Khách sạn yêu cầu mọi khách đăng ký và cung cấp địa chỉ nhà.
+5.10|select a candidate (lựa chọn ứng viên)|Những người chiến thắng là một nhóm được tuyển chọn kỹ.
+5.11|a training session (buổi đào tạo)|Vì khóa học này được nhiều người quan tâm, chúng tôi sẽ mở hai buổi.
+5.12|take part in a discussion (tham gia thảo luận)|Chúng tôi không tìm đủ người tham gia cuộc họp nên đã hủy.
+6.1|have access to (có quyền truy cập, sử dụng)|Chúng tôi đã truy cập thông tin trên trang web của công ty.
+6.2|allocate funds (phân bổ kinh phí)|Kiến trúc sư phần mềm đã không cấp đủ bộ nhớ để card âm thanh hoạt động trên máy tính của bạn.
+6.3|be compatible with (tương thích với)|Người dùng phần mềm ứng dụng muốn các phiên bản mới tương thích với phiên bản hiện tại.
+6.4|delete a file (xóa tệp)|Nút này trên bàn phím dùng để xóa ký tự khỏi màn hình.
+6.5|be on display (được trưng bày)|Chương trình kế toán hiển thị số dư hiện tại khi được mở.
+6.6|a duplicate copy (bản sao)|Trước khi ra về, vui lòng sao lưu tệp đó bằng cách chép một bản sang CD-ROM.
+6.7|power failure (sự cố mất điện)|Việc máy in của cô ấy hỏng đi hỏng lại khiến kỹ thuật viên bối rối.
+6.8|figure out a solution (tìm ra giải pháp)|Chúng tôi tính ra rằng sẽ mất ít nhất mười phút để tải tệp về.
+6.9|ignore a warning (phớt lờ lời cảnh báo)|Đừng bỏ qua lời khuyên của kỹ thuật viên khi nối dây cáp.
+6.10|search for information (tìm kiếm thông tin)|Máy tính đã tìm tất cả những tên bắt đầu bằng chữ W.
+6.11|shut down the system (tắt hệ thống)|Chúng tôi luôn tắt hệ thống điều hòa vào cuối tuần.
+6.12|a warning sign (biển cảnh báo; dấu hiệu cảnh báo)|Hình ảnh nhấp nháy trên trang web là những cảnh báo nhằm thu hút sự chú ý của người dùng.
+7.1|at an affordable price (với giá phải chăng)|Rõ ràng, những hệ thống máy tính vừa túi tiền một công ty thuộc nhóm Fortune 500 sẽ không vừa túi tiền một công ty nhỏ.
+7.2|on an as-needed basis (theo nhu cầu, khi cần)|Hợp đồng dịch vụ nêu rõ việc sửa chữa sẽ được thực hiện khi có nhu cầu.
+7.3|be in charge of a project (phụ trách dự án)|Máy tính không nên điều khiển bạn, mà chính bạn phải làm chủ máy tính của mình.
+7.4|at full capacity (hết công suất)|Yêu cầu bộ nhớ của phần mềm ứng dụng này vượt quá dung lượng máy tính của chúng tôi.
+7.5|durable materials (vật liệu bền)|Những chiếc ghế này bền hơn những chiếc chúng ta xem lúc đầu.
+7.6|take the initiative (chủ động hành động)|Sáng kiến công nghệ của chúng tôi bao gồm một hệ thống cơ sở dữ liệu mới đầy hứa hẹn và sẽ giúp chúng tôi đổi mới triệt để dịch vụ khách hàng.
+7.7|physically demanding work (công việc nặng về thể lực)|Tự tay chuyển màn hình từ chỗ này sang chỗ khác trên bàn có thể giúp giảm hội chứng căng cơ do ngồi mãi một tư thế.
+7.8|a service provider (nhà cung cấp dịch vụ)|Là nhà cung cấp dịch vụ y tế của bạn, chúng tôi muốn chắc chắn rằng bạn vui vẻ và hài lòng với dịch vụ đang nhận được.
+7.9|a recurring problem (vấn đề tái diễn)|Các quản lý không muốn lỗi đó tái diễn.
+7.10|cost reduction (việc cắt giảm chi phí)|Việc cắt giảm nhân viên văn phòng khiến công ty cần phải tự động hóa thêm nhiều công việc.
+7.11|stay on top of the latest trends (nắm bắt xu hướng mới nhất)|Trong ngành này, bạn phải luôn theo sát những diễn biến hiện tại.
+7.12|out of stock (hết hàng)|Lượng mực dự trữ cho máy fax của văn phòng đang cạn nhanh.
+8.1|show appreciation (thể hiện sự cảm kích)|Việc bạn trân trọng nỗ lực của tôi đã tiếp thêm động lực cho tôi trong suốt những giai đoạn cuối của công trình.
+8.2|be made of steel (được làm bằng thép)|Người ta nói nhà đàm phán đó có thần kinh thép.
+8.3|bring in a consultant (mời chuyên gia tư vấn về)|Công ty đã tuyển về một nhóm mới gồm những người lập kế hoạch dự án.
+8.4|dress casually (ăn mặc thoải mái)|Martin nói chuyện thoải mái như thể đang tán gẫu với bạn bè.
+8.5|dress code (quy định về trang phục)|Ngay cả những công ty truyền thống nhất cũng đang đổi quy định trang phục sang kiểu bớt trang trọng hơn.
+8.6|be exposed to new ideas (được tiếp xúc với ý tưởng mới)|Một tuần ở mỗi phòng ban đã giúp các nhân viên mới làm quen với những chức năng khác nhau trong công ty.
+8.7|catch a glimpse of (thoáng nhìn thấy)|Sau một năm làm ở công ty, anh ấy vẫn cảm thấy mình mới chỉ hiểu thoáng qua về toàn bộ hoạt động.
+8.8|out of order (bị hỏng, không hoạt động)|Người thuyết trình hết thời gian trước khi nói đến phần kết luận.
+8.9|outdated equipment (thiết bị lỗi thời)|Trước khi gửi thư hàng loạt, hãy đảm bảo không có địa chỉ nào đã cũ.
+8.10|business practices (cách thức kinh doanh)|Bill tập trả lời điện thoại cho đến khi thấy hài lòng.
+8.11|reinforce the message (củng cố thông điệp)|Nhân viên củng cố kiến thức đã học bằng cách thực hành tại nơi làm việc.
+8.12|agree verbally (đồng ý bằng lời)|Sự bảo đảm đó chỉ được đưa ra bằng lời nói.
+9.1|hard disk (đĩa cứng)|Đĩa CD ghi lại được đắt hơn đĩa CD chỉ đọc.
+9.2|facilitate communication (tạo thuận lợi cho giao tiếp)|Giám đốc cố gắng giúp việc chuyển sang chính sách mới dễ dàng hơn bằng cách gặp tất cả nhân viên chịu ảnh hưởng.
+9.3|a computer network (mạng máy tính)|Chúng tôi đã lắp đặt một mạng mới trong văn phòng để chia sẻ tệp.
+9.4|gain popularity (ngày càng được ưa chuộng)|Nhãn hiệu máy tính này cực kỳ được sinh viên đại học ưa chuộng.
+9.5|process an order (xử lý đơn hàng)|Có một quy trình để xác định vì sao máy tính của bạn bị trục trặc.
+9.6|replace A with B (thay A bằng B)|Chúng tôi đã tìm suốt ba tháng mà vẫn chưa có ai thay thế được quản trị viên cũ.
+9.7|the digital revolution (cuộc cách mạng số)|Đầu đĩa CD của tôi bị hỏng; đĩa không quay được trọn một vòng quanh nam châm.
+9.8|a sharp increase (sự tăng mạnh)|Nhân viên mới đã chứng tỏ mình nhạy bén thế nào khi thành thạo chương trình mới chỉ trong vài ngày.
+9.9|communication skills (kỹ năng giao tiếp)|Công việc thiết kế dụng cụ điện tử của Salman tận dụng tốt sự khéo tay của anh.
+9.10|install software (cài đặt phần mềm)|Nhiều máy tính được cài sẵn phần mềm khi bán ra.
+9.11|store data (lưu trữ dữ liệu)|Chúng tôi cất các đĩa gốc trong két chống cháy.
+9.12|technically possible (khả thi về mặt kỹ thuật)|Cuối cùng văn phòng cũng bắt kịp trình độ hiện đại về mặt kỹ thuật.
+10.1|assemble the parts (lắp ráp các bộ phận)|Nhân viên phòng thư đọc hướng dẫn trước khi lắp ráp các bộ phận của máy in tem bưu phí mới.
+10.2|prepare beforehand (chuẩn bị từ trước)|Hàng đã có thể được gửi đi hôm nay nếu họ fax đơn đặt hàng từ trước.
+10.3|avoid complications (tránh rắc rối)|Rắc rối luôn nảy sinh khi chúng ta cố đề cập quá nhiều chủ đề trong một lá thư.
+10.4|courier service (dịch vụ chuyển phát)|Dịch vụ chuyển phát sẽ làm thủ tục thông quan cho hàng hóa.
+10.5|express delivery (giao hàng nhanh)|Chuyển phát nhanh tốn kém hơn gửi thư thường nhưng hiệu quả hơn.
+10.6|fold in half (gấp đôi)|Đừng gấp tài liệu nếu nó không vừa phong bì.
+10.7|page layout (bố cục trang)|Bố cục của tờ quảng cáo mới do nhà thiết kế gửi lên.
+10.8|as mentioned above (như đã đề cập ở trên)|Trong thư, bạn nên nhắc rằng chúng ta có thể lo việc gửi các tờ quảng cáo qua bưu điện cũng như in chúng.
+10.9|sign a petition (ký đơn kiến nghị)|Chúng tôi đã kiến nghị các quan chức bưu điện bắt đầu phát thư hai lần một ngày ở các khu kinh doanh.
+10.10|proof of purchase (bằng chứng mua hàng)|Để được hoàn lại một phần tiền, bạn phải gửi kèm bằng chứng mua hàng.
+10.11|registered mail (thư bảo đảm)|Mọi người cần ký vào sổ đăng ký trước khi vào phòng thư.
+10.12|a revised version (bản đã chỉnh sửa)|Chúng ta cần sửa lại mẫu thư vì địa chỉ của chúng ta đã thay đổi.
+11.1|abundant resources (nguồn lực dồi dào)|Nhà tuyển dụng ngạc nhiên trước số lượng dồi dào ứng viên đủ tiêu chuẩn.
+11.2|a sense of accomplishment (cảm giác đạt được thành tựu)|Để ghi nhận những thành tích của cô ấy, vị quản lý đã được thăng chức.
+11.3|bring together experts (quy tụ các chuyên gia)|Mục tiêu năm nay của chúng tôi là quy tụ nhóm người sáng tạo nhất có thể tìm được.
+11.4|a qualified candidate (ứng viên đủ tiêu chuẩn)|Chủ tịch công ty chúng tôi là ứng viên cho Giải thưởng Doanh nghiệp Xuất sắc.
+11.5|come up with an idea (nghĩ ra ý tưởng)|Làm sao nhân viên mới có thể nghĩ ra ý tưởng cắt giảm chi phí đó chỉ sau một tuần làm việc?
+11.6|commensurate with experience (tương xứng với kinh nghiệm)|Như đã nêu trong tập tài liệu của các bạn, số người mới tuyển sẽ tương ứng với số vị trí còn trống tại công ty.
+11.7|a perfect match (sự phù hợp hoàn hảo)|Chuyên viên săn đầu người kết nối ứng viên đủ năng lực với vị trí thích hợp.
+11.8|a company profile (hồ sơ giới thiệu công ty)|Khi công việc thay đổi, bản mô tả ứng viên mà công ty tìm kiếm cũng thay đổi theo.
+11.9|meet the qualifications (đáp ứng yêu cầu về trình độ)|Ứng viên có nhiều năng lực đến mức công ty đã tạo hẳn một vị trí mới cho cô ấy.
+11.10|recruit new employees (tuyển nhân viên mới)|Những người mới tuyển dành cả ngày để tham gia đào tạo.
+11.11|submit an application (nộp đơn ứng tuyển)|Ứng viên đã nộp đầy đủ giấy tờ một cách chuyên nghiệp và đúng hạn.
+11.12|a time-consuming process (quy trình tốn thời gian)|Sau năm buổi phỏng vấn, cô Lopez đã được nhận, nhưng đó là quy trình tốn thời gian nhất mà cô từng trải qua.
+12.1|the ability to work under pressure (khả năng làm việc dưới áp lực)|Khả năng làm việc với người khác là một yêu cầu then chốt.
+12.2|apply for a job (nộp đơn xin việc)|Ai quan tâm nên đến nộp đơn trực tiếp tại bất kỳ chi nhánh nào.
+12.3|educational background (trình độ học vấn)|Nhà tuyển dụng đã kiểm tra lý lịch kỹ lưỡng trước khi mời anh ấy vào làm.
+12.4|be ready for an interview (sẵn sàng cho buổi phỏng vấn)|Nhà tuyển dụng chưa chuẩn bị cho những câu hỏi của ứng viên.
+12.5|be called in for an interview (được mời đến phỏng vấn)|Trưởng phòng nhân sự đã mời tất cả ứng viên đủ tiêu chuẩn đến phỏng vấn vòng hai.
+12.6|have confidence in (tin tưởng vào)|Anh ấy quá tự tin và nghĩ rằng công việc đó chắc chắn thuộc về mình.
+12.7|constantly changing (thay đổi liên tục)|Martin liên tục kiểm tra tin nhắn xem có ai gọi mời phỏng vấn không.
+12.8|an expert in the field (chuyên gia trong lĩnh vực)|Ứng viên đã chứng tỏ mình là chuyên gia về tiếp thị.
+12.9|follow up with a client (liên hệ tiếp với khách hàng)|Để tiếp nối buổi phỏng vấn, ứng viên đã gửi cho công ty danh sách người giới thiệu.
+12.10|be hesitant to accept (ngần ngại chấp nhận)|Anh sinh viên mới tốt nghiệp do dự về việc nhận lời mời làm việc đầu tiên.
+12.11|present a proposal (trình bày bản đề xuất)|Ứng viên trình bày năng lực của mình tốt đến mức nhà tuyển dụng mời cô vào làm ngay tại chỗ.
+12.12|smile weakly (cười yếu ớt)|Cô ấy viết nét yếu đến mức chúng tôi không đọc được.
+13.1|conduct a survey (tiến hành khảo sát)|Các buổi phỏng vấn được tiến hành trong khoảng thời gian ba tuần.
+13.2|generate revenue (tạo ra doanh thu)|Hội chợ việc làm tại trường đại học chắc sẽ tạo được sự quan tâm đến công ty chúng ta.
+13.3|a new hire (nhân viên mới)|Cô ấy được tuyển sau buổi phỏng vấn thứ ba.
+13.4|keep up with demand (theo kịp nhu cầu)|Nhân viên được khuyến khích tham gia các khóa học để theo kịp những phát triển mới.
+13.5|look up to a leader (ngưỡng mộ người lãnh đạo)|Trên đời này có rất ít người mà tôi kính trọng nhiều như kính trọng bạn.
+13.6|a mentor program (chương trình cố vấn, kèm cặp)|Một vấn đề của nhiều chương trình là người cố vấn không thấy mình gắn bó với sự tiến bộ của những nhân viên mà họ kèm cặp.
+13.7|stay on track (giữ đúng tiến độ)|Bạn có rất nhiều việc; nếu không theo kịp tiến độ, hãy báo cho tôi ngay.
+13.8|reject an offer (từ chối lời đề nghị)|Dù ông Lukin đã từ chối lời đề nghị của họ, hai bên vẫn giữ liên lạc.
+13.9|set up a meeting (sắp xếp cuộc họp)|Hãy sắp xếp thời gian và địa điểm họp rồi thông báo cho tất cả những người liên quan.
+13.10|achieve success (đạt được thành công)|Khi nhận giải thưởng, vị quản lý cho rằng thành công của mình là nhờ các đồng nghiệp.
+13.11|a training program (chương trình đào tạo)|Khóa đào tạo được thiết kế để giúp mọi nhân viên, cả mới lẫn cũ, chuẩn bị cho những thay đổi mà công ty sẽ đối mặt.
+13.12|provide an update (cung cấp thông tin cập nhật)|Thông tin cập nhật mới nhất của chúng tôi cho thấy hoạt động kinh doanh giảm 15 phần trăm.
+14.1|on a regular basis (một cách thường xuyên)|Căn cứ vào mười năm gắn bó với công ty này, tôi thấy mình xứng đáng được nghỉ phép ba tuần.
+14.2|be aware of the risks (nhận thức được rủi ro)|Bạn có biết quá trình làm việc trước đây của nhân viên mới không?
+14.3|a benefits package (gói phúc lợi)|Tất cả chúng ta đều được lợi từ chính sách đánh giá nửa năm một lần của công ty.
+14.4|compensate for a loss (bồi thường tổn thất)|Công ty sẽ hoàn trả cho nhân viên mọi chi phí đi lại.
+14.5|a delicately worded letter (lá thư dùng từ khéo léo)|Người quản lý tế nhị hỏi thăm sức khỏe của khách hàng.
+14.6|be eligible for a promotion (đủ điều kiện được thăng chức)|Tôi không hiểu vì sao mình không đủ điều kiện dù đã làm ở công ty hơn một năm.
+14.7|work flexibly (làm việc linh hoạt)|Chúng ta cần phản ứng linh hoạt nếu muốn giữ khách hàng trong thị trường cạnh tranh này.
+14.8|negotiate a contract (đàm phán hợp đồng)|Người cộng sự mong đến ngày có thể tự mình đàm phán hợp đồng.
+14.9|ask for a raise (xin tăng lương)|Chúng ta cần nâng cao tiêu chuẩn về sự đúng hạn.
+14.10|retire early (nghỉ hưu sớm)|Nhiều người muốn trúng xổ số rồi nghỉ hưu.
+14.11|have a vested interest in (có lợi ích gắn liền với)|Công ty có lợi ích gắn liền với sự hài lòng của nhân viên.
+14.12|minimum wage (mức lương tối thiểu)|Thực tập sinh dành hơn một nửa tiền công của mình để trả tiền thuê nhà.
+15.1|an outstanding achievement (thành tích xuất sắc)|Những thành tựu của Joseph trong nghiên cứu và phát triển sẽ được ghi vào lịch sử công ty.
+15.2|contribute to the success of (đóng góp vào thành công của)|Tất cả nhân viên được đề nghị dành vài phút rảnh rỗi để dọn dẹp văn phòng.
+15.3|hard work and dedication (sự chăm chỉ và tận tâm)|Chúng ta sẽ không bao giờ có được vị trí hôm nay nếu không có bao giờ làm việc dài và sự cống hiến lớn đến vậy.
+15.4|look forward to hearing from you (mong nhận được hồi âm của bạn)|Chúng tôi mong được gặp bạn tại cuộc họp tới.
+15.5|look to someone for advice (trông cậy ai cho lời khuyên)|Nhân viên đang trông cậy vào người giám sát để được hướng dẫn và định hướng.
+15.6|loyal customers (khách hàng trung thành)|Dù trợ lý của bạn trung thành, bạn vẫn phải xem xét lại hiệu quả công việc của anh ấy.
+15.7|a merit increase (tăng lương theo thành tích)|Công việc của bạn đã tiến bộ vượt bậc và rất có giá trị.
+15.8|obviously wrong (rõ ràng là sai)|Rõ ràng đây không phải lần đầu khách hàng gặp vấn đề với mẫu máy chà nhám này.
+15.9|a productive employee (nhân viên làm việc năng suất)|Các quản lý đã có một cuộc họp rất hiệu quả và giải quyết được nhiều vấn đề.
+15.10|be promoted to manager (được thăng chức lên quản lý)|Trợ lý giám đốc cổ xúy cho ý kiến rằng giám đốc không đủ năng lực.
+15.11|in recognition of (để ghi nhận)|Việc ghi nhận thành tích xuất sắc nên là điều thường lệ với mọi người quản lý.
+15.12|value your opinion (coi trọng ý kiến của bạn)|Chuyên gia định giá văn bản đó ở mức 7.000 đô la.
+16.1|bargain price (giá hời)|Lois so sánh kỹ các chiếc áo len để xem chiếc nào hời hơn.
+16.2|bear with me (hãy kiên nhẫn chờ tôi)|Nếu bạn chịu khó đợi tôi một chút, tôi muốn ghé thêm một cửa hàng nữa.
+16.3|consumer behavior (hành vi người tiêu dùng)|Hành vi đáng ngờ trong cửa hàng bách hóa sẽ thu hút sự chú ý của nhân viên bảo vệ.
+16.4|checkout counter (quầy thanh toán)|Bạn vào xếp hàng thanh toán ngay đi, tôi sẽ mang nốt mấy món cuối đến sau.
+16.5|for your comfort (để bạn được thoải mái)|Tôi thích ăn mặc thoải mái nếu dành cả ngày đi mua sắm.
+16.6|expand the business (mở rộng kinh doanh)|Cửa hàng giày đã hết chỗ và đang tính mở rộng sang tòa nhà trống bên cạnh.
+16.7|explore new markets (khám phá thị trường mới)|Trong lúc mẹ mua quần áo, Michael lang thang đi khám phá khu đồ chơi.
+16.8|sale items (các mặt hàng giảm giá)|Bạn nghĩ tôi có thể cho hết những món này vào một túi không?
+16.9|mandatory training (khóa đào tạo bắt buộc)|Quầy thanh toán này có quy định bắt buộc là tối đa chín món.
+16.10|defective merchandise (hàng hóa bị lỗi)|Helen muốn chắc chắn cửa hàng có nhiều loại hàng hóa trước khi quyết định mua phiếu quà tặng.
+16.11|strictly prohibited (bị nghiêm cấm)|Tỷ lệ nhân viên nghỉ việc cao của họ không có gì lạ, xét đến cách người quản lý đối xử nghiêm khắc với họ.
+16.12|market trends (xu hướng thị trường)|Mioshi đã theo dõi sát xu hướng thị trường trước khi mua nhượng quyền kinh doanh quần áo.
+17.1|diversify the product line (đa dạng hóa dòng sản phẩm)|Chuyên gia tư vấn mà chúng tôi thuê khuyên không nên đa dạng hóa vào lúc này.
+17.2|a commercial enterprise (doanh nghiệp thương mại)|Doanh nghiệp này đã trở nên khó quản lý và bắt đầu thua lỗ.
+17.3|essentially the same (về cơ bản là giống nhau)|Sau khi phân phát hết số hộp mực đã đặt, chúng tôi về cơ bản không còn hộp nào.
+17.4|everyday use (việc sử dụng hằng ngày)|Công việc thường ngày là phải kiểm tra hàng tồn kho này thật nhàm chán.
+17.5|function properly (hoạt động bình thường)|Chức năng của thiết bị này là gì?
+17.6|maintain equipment (bảo trì thiết bị)|Cố duy trì hai kho hàng khác nhau là quá nhiều việc.
+17.7|obtain permission (xin được phép)|Nhân viên đã lấy được bản báo cáo từ người giám sát của mình.
+17.8|a prerequisite for the job (điều kiện tiên quyết cho công việc)|Đây là những thứ bắt buộc bạn phải mua trước khi đến lớp.
+17.9|high-quality products (sản phẩm chất lượng cao)|Chất lượng quần áo của họ đã giảm kể từ khi họ bắt đầu dùng vải rẻ hơn để may.
+17.10|a smooth transition (sự chuyển tiếp suôn sẻ)|Cách cư xử khéo léo giúp cô ấy được lòng quản lý nhưng không được lòng đồng nghiệp.
+17.11|a reliable source (nguồn đáng tin cậy)|Nguồn gốc của loại đồ gốm hiếm mà chúng tôi đang bán trong cửa hàng là một ngôi làng nhỏ ở Ấn Độ.
+17.12|company stationery (giấy viết thư của công ty)|Giấy viết thư mới có in logo công ty bằng mực xanh ở đầu trang.
+18.1|accurately reflect (phản ánh chính xác)|Công ty vận tải container phải cân bằng tải trọng chính xác, nếu không có thể xảy ra thảm họa trên biển.
+18.2|a shipping carrier (hãng vận chuyển hàng hóa)|Ông Lau đã đổi hãng vận chuyển để tiết kiệm chi phí giao hàng ra ngoài tiểu bang.
+18.3|a product catalog (danh mục sản phẩm)|Ellen lập danh mục các khiếu nại theo mức độ nghiêm trọng.
+18.4|fulfill an order (hoàn thành đơn hàng)|Kỳ vọng của cô ấy cao đến mức chúng tôi biết là khó mà đáp ứng được.
+18.5|an integral part of (một phần không thể thiếu của)|Nguồn hàng tồn kho ổn định là yếu tố không thể thiếu để giao hàng đúng hẹn, đáng tin cậy.
+18.6|take inventory (kiểm kê hàng hóa)|Lượng hàng tồn kho của họ không thay đổi nhiều qua các năm.
+18.7|minimize costs (giảm thiểu chi phí)|Để làm hài lòng khách và giảm thiểu ảnh hưởng của cuộc đình công bên hãng vận chuyển, chúng tôi đã giao hàng trực tiếp cho họ.
+18.8|have stock on hand (có sẵn hàng trong kho)|Nhân viên mới sẽ có mặt sẵn nếu chúng ta cần thêm người giúp gửi các đơn hàng.
+18.9|remember to call (nhớ gọi điện)|Tôi sẽ nhớ mã số mở két mà không cần ghi ra.
+18.10|ship an order (gửi đơn hàng đi)|Rất ít khách hàng nghĩ đến việc gói hàng của mình được vận chuyển ra sao, và họ hiếm khi có nhà lúc hàng đến.
+18.11|sufficiently large (đủ lớn)|Chúng tôi đã sắp xếp đủ ổn để bắt đầu chuyển các pallet hàng vào ngày mai.
+18.12|office supplies (văn phòng phẩm)|Gerald đã cung cấp cho nhân viên giao hàng số nhãn đủ dùng cả năm.
+19.1|free of charge (miễn phí)|Phụ phí gói quà cho món hàng bạn mua sẽ được ghi trên hóa đơn.
+19.2|compile a list (lập danh sách tổng hợp)|Nhân viên văn phòng chịu trách nhiệm tổng hợp các đơn hàng vào cuối ngày.
+19.3|customer service (dịch vụ khách hàng)|Trong kế hoạch nâng cao sự hài lòng của khách hàng, chúng ta hãy giảm giá cho những khách thanh toán hóa đơn trong vòng một tuần.
+19.4|offer a discount (giảm giá)|Họ đã giảm giá số hàng hóa bị hư hại trong lúc vận chuyển.
+19.5|an efficient system (hệ thống hiệu quả)|Việc lập hóa đơn điện tử đã giúp chúng tôi làm việc hiệu quả.
+19.6|a cost estimate (bản ước tính chi phí)|Theo đánh giá của chủ công ty, mức độ hài lòng cao của khách hàng là thước đo đủ để biết công ty hoạt động tốt đến đâu.
+19.7|impose a fine (áp dụng tiền phạt)|Chúng ta không nên làm phiền nhân viên bằng cách bắt họ làm việc vào cuối tuần.
+19.8|make a mistake (mắc lỗi)|Tôi đã sai lầm khi nghĩ rằng sếp sẽ thông cảm khi tôi giải thích hoàn cảnh của mình.
+19.9|place an order (đặt hàng)|Chúng tôi được lệnh kiểm kê hàng ngay lập tức để có thể làm rõ những món bị thiếu.
+19.10|respond promptly (phản hồi nhanh chóng)|Nhân viên bán hàng mới đã nhanh chóng đề nghị hoàn tiền toàn bộ cho số hàng bị hư hỏng.
+19.11|rectify an error (sửa lỗi)|Xấu hổ vì cách cư xử của mình, anh ấy đã khắc phục tình hình bằng cách viết thư xin lỗi.
+19.12|terms and conditions (điều khoản và điều kiện)|Các điều khoản của thỏa thuận yêu cầu hàng phải được thanh toán đầy đủ trước khi gửi đi.
+20.1|make an adjustment (thực hiện điều chỉnh)|Điều chỉnh số lượng hàng bị hư hại sẽ giúp chúng ta làm khớp các số liệu.
+20.2|be automatically renewed (được tự động gia hạn)|Cửa mở tự động.
+20.3|play a crucial role (đóng vai trò cực kỳ quan trọng)|Kiểm kê là một quy trình cực kỳ quan trọng và mọi nhân viên phải thực hiện nghiêm túc.
+20.4|a discrepancy between A and B (sự chênh lệch giữa A và B)|Nếu bạn không phát hiện lỗi ngay, số liệu chênh lệch sẽ được nhập vào máy tính và rất khó sửa.
+20.5|do not disturb (xin đừng làm phiền)|Mong là tôi không làm phiền bạn, nhưng tôi cần nhờ bạn dịch sang một bên để ghi lại các sản phẩm phía sau bạn.
+20.6|liability insurance (bảo hiểm trách nhiệm)|Những bậc thang trơn trượt là mối nguy lớn về trách nhiệm pháp lý đối với cửa hàng.
+20.7|an accurate reflection of (sự phản ánh chính xác về)|Hình phản chiếu trên mặt kính khiến cô ấy khó phân biệt được có bao nhiêu món trên kệ.
+20.8|run a business (điều hành doanh nghiệp)|Cuối tuần tới chúng ta sẽ tiến hành kiểm kê, vì vậy đừng lên kế hoạch gì khác.
+20.9|scan a document (quét tài liệu)|Jasmine đọc lướt nhanh danh sách để xem có thiếu thông tin nào không.
+20.10|subtract A from B (lấy B trừ đi A)|Người kiểm kê đã quên trừ những món bị hư hại khi giao đến và chưa từng được đưa vào kho.
+20.11|a tedious task (công việc tẻ nhạt)|Đếm hàng hóa suốt cuối tuần là công việc tẻ nhạt nhất mà tôi có thể hình dung.
+20.12|verify the information (xác minh thông tin)|Quá trình kiểm kê xác minh rằng bạn đã tính đủ mọi mặt hàng đáng lẽ phải có trong cửa hàng.
+21.1|accept a job offer (nhận lời mời làm việc)|Không chút do dự, cô ấy nhận công việc giao dịch viên ngân hàng.
+21.2|account balance (số dư tài khoản)|Anh ấy mất hơn một tiếng để cân đối sổ séc của mình.
+21.3|borrow money from a bank (vay tiền ngân hàng)|Cặp vợ chồng đã vay tiền ngân hàng để mua nhà.
+21.4|proceed cautiously (tiến hành thận trọng)|Hãy thận trọng khi ký hợp đồng và đọc thật kỹ trước đã.
+21.5|deduct a fee (khấu trừ phí)|Nhờ trừ khoản phí hằng tháng khỏi tài khoản vãng lai, Yi đã cân đối được tài khoản của mình.
+21.6|pay a dividend (trả cổ tức)|Cổ tức đã được tính toán và chia cho cả nhóm.
+21.7|make a down payment (trả trước một khoản)|Karl thất vọng khi nhân viên bất động sản cho biết anh cần khoản trả trước lớn hơn để mua căn nhà.
+21.8|mortgage payment (khoản trả nợ vay mua nhà)|Hiram đã thế chấp nhà để có thêm tiền đầu tư vào việc kinh doanh.
+21.9|restricted area (khu vực hạn chế ra vào)|Chỉ người giữ chìa khóa mới được vào hầm chứa két an toàn.
+21.10|a signature is required (cần có chữ ký)|Chữ ký của khách hàng được lưu trong hồ sơ để nhận dạng.
+21.11|take out a loan (vay một khoản tiền)|Họ đã dọn hết ghế ở sảnh ngân hàng nên giờ không còn chỗ nào để ngồi.
+21.12|a business transaction (giao dịch kinh doanh)|Bạn có thể thực hiện những giao dịch phổ biến nhất từ máy tính cá nhân của mình.
+22.1|the accounting department (phòng kế toán)|Việc hạch toán các khoản chi phí rất tốn thời gian.
+22.2|accumulate debt (dồn nợ)|Hóa đơn bắt đầu dồn lại sau khi thư ký nghỉ việc.
+22.3|a valuable asset (tài sản quý giá)|Một hệ thống kế toán tinh vi là tài sản quý của công ty.
+22.4|conduct an audit (tiến hành kiểm toán)|Các kế toán viên độc lập đã kiểm toán sổ sách của công ty.
+22.5|within budget (trong phạm vi ngân sách)|Năm tới công ty sẽ phải dành thêm ngân sách cho phòng này.
+22.6|build up a customer base (gây dựng lượng khách hàng)|Hãy cẩn thận, lượng linh kiện tồn kho của bạn đang tăng dần lên.
+22.7|a potential client (khách hàng tiềm năng)|Giữ liên hệ chặt chẽ với khách hàng giúp các quản lý khách hàng nắm được những nhu cầu đang thay đổi.
+22.8|pay off a debt (trả hết nợ)|Các ngân hàng lo ngại về khoản nợ ngày càng tăng của bạn.
+22.9|outstanding balance (số dư chưa thanh toán)|Khách hàng còn hóa đơn chưa thanh toán sẽ không được phục vụ tiếp cho đến khi trả xong.
+22.10|operate profitably (hoạt động có lãi)|Chúng tôi đã đầu tư vào thị trường chứng khoán có lãi.
+22.11|reconcile accounts (đối chiếu tài khoản)|Kế toán đã phát hiện ra lỗi khi đối chiếu tài khoản.
+22.12|employee turnover (tỷ lệ thay đổi nhân viên)|Chi nhánh ở nước ngoài có tỷ lệ nhân viên nghỉ việc thấp hơn nhiều so với các cơ sở trong nước.
+23.1|compete aggressively (cạnh tranh quyết liệt)|Ý kiến của anh ấy không được đón nhận vì anh nói năng quá gay gắt.
+23.2|a positive attitude (thái độ tích cực)|Mỗi nhà đầu tư nên tự đánh giá thái độ của mình đối với việc đầu tư.
+23.3|be committed to quality (cam kết về chất lượng)|Nhà môi giới chứng khoán đã cam kết tìm những khoản đầu tư tốt nhất cho từng khách hàng.
+23.4|a conservative estimate (ước tính thận trọng)|Nói chung, người lớn tuổi nên đầu tư thận trọng hơn người trẻ.
+23.5|raise funds (gây quỹ)|Công ty sẽ chi tiền cho chuyến đi dự hội nghị.
+23.6|invest in stocks (đầu tư vào cổ phiếu)|Đừng dồn hết thời gian của bạn vào chỉ một dự án.
+23.7|long-term investment (đầu tư dài hạn)|Theo dự báo dài hạn, tỷ lệ thất nghiệp dự kiến sẽ giữ ổn định.
+23.8|investment portfolio (danh mục đầu tư)|Danh mục của nhà đầu tư gồm cổ phiếu của các công ty hàng đầu và trái phiếu chính phủ.
+23.9|pull out of a deal (rút khỏi thương vụ)|Việc ngân hàng rút lui đã khiến công ty không còn nguồn tài trợ.
+23.10|human resources (nguồn nhân lực; phòng nhân sự)|Nguồn lực quý giá nhất của công ty là đội ngũ nhân viên.
+23.11|return on investment (lợi nhuận trên vốn đầu tư)|Một số nhà đầu tư hài lòng với mức lợi nhuận 15 phần trăm, trong khi những người khác muốn mức cao hơn nhiều.
+23.12|spend money wisely (tiêu tiền khôn ngoan)|Mary đã khôn ngoan nghe theo lời khuyên của nhà môi giới chứng khoán và rút tiền khỏi vài khoản đầu tư kém.
+24.1|make a calculation (thực hiện phép tính)|Theo tính toán của tôi, năm nay tôi sẽ phải nộp ít thuế thu nhập hơn.
+24.2|meet a deadline (kịp hạn chót)|Tôi làm việc tốt nhất khi có hạn chót nghiêm ngặt.
+24.3|file a complaint (nộp đơn khiếu nại)|Nếu bạn cho rằng người làm hồ sơ thuế đã cung cấp thông tin sai, bạn nên gửi khiếu nại lên sếp của cô ấy.
+24.4|fill out a form (điền biểu mẫu)|Đừng quên ký vào tờ khai thuế sau khi bạn đã điền xong.
+24.5|give up a position (từ bỏ vị trí)|Cô Gomez lạc quan đến mức không bao giờ bỏ cuộc.
+24.6|a joint venture (liên doanh)|Cặp vợ chồng đó không còn nộp tờ khai thuế chung nữa.
+24.7|owe money to the bank (nợ tiền ngân hàng)|Khi việc kinh doanh phát triển, người chủ đã trả được các khoản vay và bớt nợ hơn.
+24.8|pay a penalty (nộp tiền phạt)|Tiền phạt được áp dụng để ngăn việc nộp thiếu thuế, bằng cách cộng thêm một tỷ lệ phần trăm vào số thuế bạn đang nợ.
+24.9|in preparation for (để chuẩn bị cho)|Điều quan trọng là bạn nên tự chuẩn bị một phần trước khi thuê kế toán làm tờ khai thuế.
+24.10|a full refund (hoàn tiền toàn bộ)|Chính phủ sẽ hoàn lại mọi khoản tiền bạn đã nộp thừa.
+24.11|employees and their spouses (nhân viên và vợ hoặc chồng của họ)|Vợ/chồng tôi làm tờ khai thuế cho cả hai chúng tôi.
+24.12|withhold taxes (khấu trừ thuế)|Đừng giấu kế toán bất kỳ thông tin nào, nếu không anh ấy sẽ không thể lập tờ khai thuế chính xác cho bạn.
+25.1|the desired result (kết quả mong muốn)|Anh ấy mong muốn nghỉ hưu khi bước sang tuổi bốn mươi.
+25.2|a detailed report (báo cáo chi tiết)|Fabio đã lập một báo cáo tài chính trình bày chi tiết từng khoản chi dự kiến cho quý tới.
+25.3|sales forecast (dự báo doanh số)|Các nhà phân tích dự báo triển vọng kinh tế khả quan.
+25.4|a high level of service (mức độ phục vụ cao)|Cuộc họp chỉ dành cho nhân viên từ cấp trợ lý giám đốc trở lên.
+25.5|overall performance (hiệu quả tổng thể)|Nhìn chung, chi phí của chúng ta đang diễn biến đúng như dự đoán.
+25.6|from a business perspective (từ góc độ kinh doanh)|Kế toán của Joseph đã cho anh một góc nhìn cùng một số dữ liệu về mức thu nhập anh có thể kỳ vọng trong năm đầu kinh doanh.
+25.7|projected sales (doanh số dự tính)|Giám đốc dự tính năm nay công ty sẽ cần tuyển mười nhân viên mới.
+25.8|a realistic goal (mục tiêu thực tế)|Kỳ vọng thực tế là điều quan trọng khi bạn xem xét các báo cáo tài chính của mình.
+25.9|target market (thị trường mục tiêu)|Hầu hết các nhà quản lý đặt mức thu nhập mong muốn làm tiêu chí chính để đánh giá thành công.
+25.10|translation services (dịch vụ dịch thuật)|Kế toán đã có thể dịch các thuật ngữ kinh tế được dùng trong cuộc họp.
+25.11|typically take two weeks (thường mất hai tuần)|Giám đốc thường lấn át mọi người trong các cuộc họp nhân viên.
+25.12|yield results (mang lại kết quả)|Khoản đầu tư của công ty đã sinh lợi nhuận cao.

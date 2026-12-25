@@ -77,6 +77,16 @@ html[data-el] body .rp .wide .rp-cell { min-height: 48px; font-size: 14.5px; }
 html[data-el] body .rp .wide .rp-cell.all { grid-column: auto; font-size: 14.5px; }
 html[data-el] body .rp .five .rp-cell { min-height: 46px; font-size: 13.5px; }
 html[data-el] body .rp .five .rp-cell.all { grid-column: span 2; font-size: 14.5px; }
+/* Bộ nhiều bài ngắn (600 từ vựng, 60 bài): ô nhỏ, 10 cột, đủ thấy hết trong thẻ */
+html[data-el] body .rp .rp-cells.many { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; }
+@media (min-width: 981px) { html[data-el] body .lx .lx-tests.many { grid-template-columns: repeat(14, minmax(0, 1fr)); } }
+html[data-el] body .rp .many .rp-cell { min-height: 38px; padding: 4px 2px; gap: 4px; border-radius: 8px; }
+html[data-el] body .rp .many .rp-cell.review { grid-column: span 2; }
+html[data-el] body .rp .many .rp-cell.all { grid-column: 1 / -1; min-height: 34px; font-size: 14.5px; }
+.many .rp-cell > b { font-size: 15.5px; }
+.many .rp-cell > small { font-size: 10.5px; }
+.many .rp-done { width: 22px; height: 3px; }
+.many .rp-seal { display: none; } /* ô quá nhỏ, dấu ấn sẽ đè lên số */
 html[data-el] body .rp .rp-cell:disabled { opacity: 0.5; cursor: default; }
 .rp-cell > b { font: 650 21px/1 var(--display, var(--font)); font-variant-numeric: tabular-nums; }
 .rp-cell > small { display: inline-flex; align-items: center; gap: 3px; font: 600 11.5px/1 var(--font); color: var(--realm-ink); }
@@ -233,6 +243,7 @@ html[data-el] body .rp .rp-row-go:not(:disabled):hover { border-color: var(--rea
   .rp-mission { padding: 14px 14px 0; }
   .rp-reward { margin-inline: -14px; padding-inline: 14px; }
   .rp-cells { gap: 9px; }
+  html[data-el] body .rp .rp-cells.many { grid-template-columns: repeat(6, minmax(0, 1fr)); max-height: 290px; margin: -4px; padding: 4px; overflow-y: auto; }
   .rp-cells.wide { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   html[data-el] body .rp .rp-cells.five { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
   html[data-el] body .rp .rp-tabs > :is(button, a) { padding: 0 8px; font-size: 14.5px; }

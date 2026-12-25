@@ -1,0 +1,118 @@
+{
+ "T27-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Các tạp chí định kỳ nằm trên giá.",
+     "B": "Những chiếc ô tô đang tiến về phía trước.",
+     "C": "Giỏ rác ở dưới gầm bàn.",
+     "D": "Cuộc họp đang bám sát chương trình nghị sự."
+    },
+    "why": "(D) mô tả đúng cảnh một cuộc họp: “adhere to an agenda” = bám sát chương trình nghị sự. Các câu khác gài từ của chủ đề họp hành theo nghĩa khác: “periodicals” (tạp chí, gần với periodically), “go ahead” (tiến lên / tiến hành), “waste” (rác / lãng phí)."
+   }
+  }
+ },
+ "T27-02": {
+  "qs": {
+   "2": {
+    "question": "Nhân viên của bạn có họp định kỳ không?",
+    "options": {
+     "A": "Họ đọc nhiều báo và tạp chí.",
+     "B": "Tôi không gặp anh ấy khá lâu rồi.",
+     "C": "Chúng tôi họp vào thứ Sáu hằng tuần."
+    },
+    "why": "(C) “every Friday” cho thấy họ có họp định kỳ (periodically). (A) gài liên tưởng với “periodical” (tạp chí định kỳ), (B) gài từ gần âm “period” (khoảng thời gian)."
+   }
+  }
+ },
+ "T27-03": {
+  "qs": {
+   "3": {
+    "question": "Cuộc họp diễn ra thế nào?",
+    "options": {
+     "A": "Nó diễn ra ngay sau bữa trưa.",
+     "B": "Nó diễn ra trong phòng họp ban giám đốc.",
+     "C": "Thật là phí thời gian."
+    },
+    "why": "“How did … go?” hỏi về kết quả hoặc ấn tượng, nên (C) “a real waste of time” là lời nhận xét phù hợp. (A) trả lời cho “When”, (B) trả lời cho “Where”."
+   }
+  }
+ },
+ "T27-04-06": {
+  "turns": [
+   "Cuộc họp đó đúng là phí thời gian.",
+   "Anh nói đúng. Nó dài quá mà chúng ta chẳng làm được việc gì.",
+   "Chúng ta ngồi trong đó suốt ba tiếng mà không ai nêu ra những vấn đề quan trọng nhất trong chương trình nghị sự. Lần sau có cuộc họp kiểu này, nhớ nhắc tôi đừng dự nhé.",
+   "Tôi cũng nghĩ vậy. Tôi cũng không định dự thêm cuộc họp nào như thế nữa."
+  ],
+  "qs": {
+   "4": {
+    "question": "Hai người nói gì về cuộc họp?",
+    "options": {
+     "A": "Họ đã có khoảng thời gian vui vẻ.",
+     "B": "Nhiều việc đã được hoàn thành.",
+     "C": "Những vấn đề quan trọng đã được bàn đến.",
+     "D": "Nó quá dài."
+    },
+    "why": "Chọn (D) “It was too long”.\nDẫn chứng: “It was too lengthy, and we didn't accomplish anything.” (Nó dài quá mà chúng ta chẳng làm được việc gì.)\nParaphrase: too lengthy = too long (quá dài). (B) và (C) trái với lời của hai người."
+   },
+   "5": {
+    "question": "Cuộc họp kéo dài bao lâu?",
+    "options": {
+     "A": "Hai tiếng.",
+     "B": "Ba tiếng.",
+     "C": "Bốn tiếng.",
+     "D": "Chín tiếng."
+    },
+    "why": "Chọn (B) “Three hours”.\nDẫn chứng: “We were in there for three hours” (Chúng ta ngồi trong đó suốt ba tiếng)"
+   },
+   "6": {
+    "question": "Hai người sẽ làm gì khi lần sau có cuộc họp?",
+    "options": {
+     "A": "Xem chương trình nghị sự.",
+     "B": "Hoàn thành nhiều việc hơn.",
+     "C": "Tránh tham dự.",
+     "D": "Lên kế hoạch tốt hơn."
+    },
+    "why": "Chọn (C) “Avoid attending it”.\nDẫn chứng: “I don't plan to go to another one of these meetings, either.” (Tôi cũng không định dự thêm cuộc họp nào như thế nữa.)\nParaphrase: remind me not to attend it / don't plan to go (không định dự) = Avoid attending it (tránh tham dự)."
+   }
+  }
+ },
+ "T27-07-09": {
+  "turns": [
+   "Để không ai cảm thấy cuộc họp này là phí thời gian, tôi đã soạn những nguyên tắc sau. Xin mọi người hãy tuân thủ. Một: Chỉ thảo luận các mục trong chương trình nghị sự. Đây không phải lúc để nêu những chuyện không liên quan hoặc chuyện cá nhân. Hai: Đừng phát biểu dài dòng không cần thiết. Hãy trình bày ý của mình nhanh gọn và rõ ràng nhất có thể. Ba: Mục tiêu của tôi là kết thúc cuộc họp này trước bốn giờ rưỡi. Chúng ta sẽ làm được nếu tất cả cùng tuân theo các nguyên tắc. Cảm ơn sự hợp tác của mọi người."
+  ],
+  "qs": {
+   "7": {
+    "question": "Bài nói này về chủ đề gì?",
+    "options": {
+     "A": "Cách để có cuộc họp nhân viên tốt hơn.",
+     "B": "Cách phát biểu.",
+     "C": "Cách viết chương trình nghị sự.",
+     "D": "Cách soạn các nguyên tắc."
+    },
+    "why": "Chọn (A) “How to have a better staff meeting”.\nDẫn chứng: “In order to keep everyone from feeling that this meeting is a waste of time, I've developed the following guidelines.” (Để không ai cảm thấy cuộc họp này là phí thời gian, tôi đã soạn những nguyên tắc sau.)\nCác nguyên tắc được đưa ra để cuộc họp hiệu quả hơn, chứ không phải để dạy cách soạn nguyên tắc (D)."
+   },
+   "8": {
+    "question": "Người nghe được yêu cầu làm gì?",
+    "options": {
+     "A": "Phát biểu dài.",
+     "B": "Bàn chuyện cá nhân.",
+     "C": "Mang theo thứ gì đó đến cuộc họp.",
+     "D": "Bám theo chương trình nghị sự."
+    },
+    "why": "Chọn (D) “Follow the agenda”.\nDẫn chứng: “Please discuss only the items on the agenda.” (Chỉ thảo luận các mục trong chương trình nghị sự.)\nParaphrase: discuss only the items on the agenda (chỉ bàn các mục trong chương trình) = Follow the agenda (bám theo chương trình). (C) gài từ “bring up” (nêu ra), khác với “bring” (mang theo)."
+   },
+   "9": {
+    "question": "Điều gì sẽ xảy ra lúc 4 giờ 30?",
+    "options": {
+     "A": "Cuộc họp sẽ kết thúc.",
+     "B": "Các mục tiêu sẽ được thảo luận.",
+     "C": "Các nguyên tắc sẽ được trình bày.",
+     "D": "Một mục mới sẽ được giới thiệu."
+    },
+    "why": "Chọn (A) “The meeting will end”.\nDẫn chứng: “My goal is to conclude this meeting by four thirty.” (Mục tiêu của tôi là kết thúc cuộc họp này trước bốn giờ rưỡi.)\nParaphrase: conclude (kết thúc) = end."
+   }
+  }
+ }
+}

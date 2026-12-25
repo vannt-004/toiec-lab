@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Đến nửa đêm, hai bên vẫn chẳng tiến gần tới một thoả thuận cuối cùng hơn chút nào so với lúc giữa trưa.",
+   "opts": [
+    "(n) thoả thuận, sự đồng ý",
+    "(adj) dễ chịu; sẵn lòng đồng ý",
+    "(v) đồng ý",
+    "(V-ed) đã đồng ý; được nhất trí"
+   ]
+  },
+  "11": {
+   "q": "Đại diện công đoàn của chúng tôi cam đoan với các thành viên rằng quyền lợi của chúng tôi sẽ được bảo vệ.",
+   "opts": [
+    "(V-ed) đã cam đoan",
+    "(n) sự cam đoan, sự bảo đảm",
+    "(adv) chắc chắn, một cách tự tin",
+    "(v) cam đoan, bảo đảm"
+   ]
+  },
+  "12": {
+   "q": "Nếu bạn huỷ đặt chỗ trước 48 giờ, bạn sẽ không bị tính tiền.",
+   "opts": [
+    "(will + V) sẽ huỷ",
+    "(v) huỷ",
+    "(n) sự huỷ bỏ",
+    "(V-ed) đã huỷ"
+   ]
+  },
+  "13": {
+   "q": "Tôi không thấy mình có nghĩa vụ gì phải báo trước cho sếp hơn hai tuần khi tôi nghỉ việc.",
+   "opts": [
+    "(v) bắt buộc, buộc phải",
+    "(adj) mang tính bắt buộc",
+    "(adj, V-ed) bị bắt buộc, có bổn phận",
+    "(n) nghĩa vụ, bổn phận"
+   ]
+  },
+  "14": {
+   "q": "Các điều khoản về việc chấm dứt hợp đồng đã không được bàn đến.",
+   "opts": [
+    "(v) cung cấp",
+    "(n, số nhiều) các điều khoản",
+    "(n) nhà cung cấp",
+    "(V-ing) việc cung ứng, tiếp tế"
+   ]
+  },
+  "15": {
+   "q": "Hợp đồng yêu cầu công đoàn nêu rõ ai sẽ là người đại diện thương lượng của họ.",
+   "opts": [
+    "(adj) cụ thể",
+    "(n) thông số, sự nêu rõ",
+    "(V-ing) đang nêu rõ",
+    "(v) nêu rõ, chỉ định"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Bất động sản cho thuê dành cho mọi người\nNgày nay, ngày càng có nhiều người đầu tư vào bất động sản cho thuê. Dù bạn có một căn hộ nhỏ trong nhà để cho thuê hay quyết định đầu tư vào một toà chung cư hoặc toà nhà văn phòng, bất động sản cho thuê có thể mang lại thêm thu nhập cho bạn và gia đình. Mỗi chủ nhà cần biết những gì?\nHợp đồng thuê\nHợp đồng thuê là một [16] thoả thuận giữa chủ nhà và người thuê. Mẫu hợp đồng thuê tiêu chuẩn có bán ở hầu hết các cửa hàng văn phòng phẩm, và nhiều chủ sở hữu nhà thấy chúng khá ổn. Hãy đọc kỹ hợp đồng mẫu để xác định xem nó có đáp ứng nhu cầu trong trường hợp của bạn hay không. Có thể bạn sẽ muốn bổ sung thêm một số [17] điều khoản. Chẳng hạn, bạn có thể muốn thêm điều khoản về vật nuôi, hoặc đưa ra những quy định khác liên quan đến tiền đặt cọc. Nếu quyết định sửa đổi hợp đồng mẫu, bạn nên gặp luật sư. Hợp đồng thuê là công cụ quan trọng nhất của bạn khi cần giải quyết tranh chấp với người thuê. Khi hợp đồng thuê do luật sư soạn, bạn [18] được bảo đảm rằng mình có sự bảo vệ cần thiết.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v) đồng ý",
+      "(V-ed) đã đồng ý",
+      "(adj) dễ chịu; sẵn lòng đồng ý",
+      "(n) thoả thuận"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(n, số ít) điều khoản",
+      "(n, số nhiều) các điều khoản",
+      "(n, số ít) nhà cung cấp",
+      "(n, số nhiều) các nhà cung cấp"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(v) bảo đảm, cam đoan",
+      "(will + V) sẽ bảo đảm",
+      "(are + V-ing) đang bảo đảm",
+      "(bị động) được bảo đảm"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Santos Office Cleaners\n112 Main St.\nWindsor, Ontario\n\nNgày 15 tháng 12 năm 20—\n\nÔng James Harrison\n17 Hartland Road\nWindsor, Ontario\n\nKính gửi ông Harrison,\n\nChúng tôi rất tiếc khi ông quyết định huỷ hợp đồng dịch vụ vệ sinh với chúng tôi. Để bảo đảm cung cấp cho khách hàng dịch vụ tốt nhất có thể, chúng tôi luôn cố gắng tìm hiểu lý do huỷ hợp đồng. Xin ông dành vài phút điền vào mẫu đính kèm. Mẫu này chỉ để chúng tôi tham khảo; việc điền mẫu không ràng buộc ông phải mua bất kỳ sản phẩm nào hay ký thêm thoả thuận mới nào với công ty chúng tôi. Chúng tôi rất cảm ơn sự hợp tác của ông. Nếu sau này, vào bất cứ lúc nào, ông quyết định gia hạn hợp đồng với chúng tôi, xin đừng ngần ngại liên hệ với tôi.\n\nTrân trọng,\n\nRosa Santos\nChủ doanh nghiệp"
+    },
+    {
+     "title": "Biểu mẫu",
+     "text": "Santos Office Cleaners\nPhiếu khảo sát khách hàng\n\nNgày ký hợp đồng: 23 tháng 3 năm 20—\n\nLoại cơ sở:\n☒ một văn phòng riêng lẻ\n☐ toà nhà văn phòng\n☐ nhà riêng\n☐ khác\n\nTần suất dịch vụ:\n☐ hằng ngày\n☒ hằng tuần\n☐ hằng tháng\n☐ khác\n\nLý do huỷ hợp đồng (chọn một):\n☐ không còn cần dịch vụ\n☐ đã ký hợp đồng với công ty khác\n☒ tranh chấp về thanh toán không được giải quyết thoả đáng\n☐ khiếu nại cụ thể không được giải quyết\n☐ khác\n\nÝ kiến: Tôi luôn hài lòng với dịch vụ do nhân viên của quý công ty cung cấp. Tuy nhiên, tôi bực mình vì quý công ty không giải quyết được các vấn đề về thanh toán."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Mục đích của bức thư là gì?",
+     "opts": [
+      "Để tìm hiểu vì sao ông Harrison không còn muốn dùng dịch vụ này.",
+      "Để đề nghị ông Harrison gia hạn hợp đồng.",
+      "Để quảng cáo các dịch vụ mới của công ty.",
+      "Để đưa ra cho khách hàng một hợp đồng tốt hơn."
+     ]
+    },
+    "20": {
+     "q": "Bà Santos kinh doanh trong lĩnh vực gì?",
+     "opts": [
+      "Quan hệ khách hàng.",
+      "Dịch vụ vệ sinh.",
+      "Rà soát hợp đồng.",
+      "Giải quyết xung đột."
+     ]
+    },
+    "21": {
+     "q": "Vì sao khách hàng này huỷ hợp đồng?",
+     "opts": [
+      "Công ty làm hỏng đồ trong văn phòng của ông.",
+      "Nhân viên phục vụ không đạt yêu cầu.",
+      "Ông có bất đồng về hoá đơn của mình.",
+      "Ông không còn muốn dùng loại dịch vụ này nữa."
+     ]
+    },
+    "22": {
+     "q": "Từ “assure” trong bức thư gần nghĩa nhất với",
+     "opts": [
+      "bảo đảm.",
+      "phát hiện.",
+      "chứng minh.",
+      "quảng cáo."
+     ]
+    },
+    "23": {
+     "q": "Từ “specific” trong biểu mẫu gần nghĩa nhất với",
+     "opts": [
+      "cá nhân, riêng tư.",
+      "quan trọng.",
+      "lặp đi lặp lại.",
+      "cụ thể, riêng biệt."
+     ]
+    }
+   }
+  }
+ }
+}

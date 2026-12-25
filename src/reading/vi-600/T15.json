@@ -1,0 +1,151 @@
+{
+ "p5": {
+  "10": {
+   "q": "Khi nghĩ về sự nghiệp lâu dài của mình, ông nhận ra thành tựu lớn nhất của mình là đào tạo nên những nhà lãnh đạo mới của công ty.",
+   "opts": [
+    "(n) người thành đạt",
+    "(V-ed) đã đạt được",
+    "(n) thành tựu",
+    "(v, số ít) đạt được"
+   ]
+  },
+  "11": {
+   "q": "Cô ấy đã đóng góp nhiều thời gian và công sức cho dự án đến mức tên cô ấy nên có trên giải thưởng.",
+   "opts": [
+    "(v, số ít) đóng góp",
+    "(n) sự đóng góp",
+    "(V-ed/V3) đã đóng góp",
+    "(n) người đóng góp"
+   ]
+  },
+  "12": {
+   "q": "Làm việc chăm chỉ và sự tận tâm sẽ giúp bạn thăng tiến trên nấc thang sự nghiệp.",
+   "opts": [
+    "(adj, V-ed) tận tâm",
+    "(v, số ít) cống hiến",
+    "(n) sự tận tâm",
+    "(v) cống hiến, tận tâm (nguyên mẫu)"
+   ]
+  },
+  "13": {
+   "q": "Không có lý do gì để nghi ngờ lòng trung thành của cô ấy với công ty chúng ta.",
+   "opts": [
+    "(adj) trung thành",
+    "(adv) một cách trung thành",
+    "(n) lòng trung thành",
+    "(n, số nhiều) vinh quang, vòng nguyệt quế"
+   ]
+  },
+  "14": {
+   "q": "Những vi mạch này được sản xuất nhanh hơn và rẻ hơn ở châu Á.",
+   "opts": [
+    "(v) sản xuất",
+    "(V-ed) được sản xuất",
+    "(n) sản phẩm",
+    "(n) sự sản xuất"
+   ]
+  },
+  "15": {
+   "q": "Vì bạn là một nhân viên tận tâm và được quý trọng, chúng tôi thăng chức bạn lên làm giám đốc phòng.",
+   "opts": [
+    "(V-ing) đang thăng chức",
+    "(v) thăng chức",
+    "(n) sự thăng chức",
+    "(n) người quảng bá, người tổ chức"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Thư",
+   "text": "Harry thân mến,\n\nChúng tôi vui mừng thông báo về việc anh được thăng chức trong công ty. Bắt đầu từ ngày mùng một tháng sau, anh sẽ đảm nhận vị trí mới là quản lý phòng Hoàn tất đơn hàng. Trong những năm là nhân viên của phòng Hoàn tất đơn hàng, anh đã có nhiều [16] đóng góp cho năng suất và sự vận hành trôi chảy của phòng. Chúng tôi luôn trân trọng sự tận tâm của anh với công việc, và giờ đây chúng tôi vui mừng có thể [17] ghi nhận sự chăm chỉ và kỹ năng xuất sắc của anh bằng lần thăng chức này. Chúng tôi biết anh sẽ làm rất tốt. Phòng Nhân sự sẽ sớm liên hệ với anh về những thay đổi trong lương và phúc lợi. Chúng tôi [18] mong được chào đón anh vào vị trí mới trong tháng tới.\n\nTrân trọng,\n\nMadeline Kovacs\nChủ tịch",
+   "qs": {
+    "16": {
+     "opts": [
+      "(v) đóng góp",
+      "(v, số ít) đóng góp",
+      "(n, số nhiều) những người đóng góp",
+      "(n, số nhiều) những đóng góp"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(v) ghi nhận, công nhận",
+      "(to V) ghi nhận, công nhận",
+      "(V-ing) đang ghi nhận",
+      "(will + V) sẽ ghi nhận"
+     ]
+    },
+    "18": {
+     "opts": [
+      "mong đợi",
+      "ghé thăm",
+      "tìm kiếm",
+      "trông cậy vào"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bản ghi nhớ",
+     "text": "Gửi: Toàn thể nhân viên công ty\nTừ: Claude Dubois, Quản lý Nhân sự\nV/v: Lễ trao giải thường niên\n\nĐã đến lúc bắt đầu chuẩn bị cho lễ trao giải thường niên của công ty. Buổi lễ sẽ diễn ra tại Merrimack Hotel vào thứ Sáu, ngày 10 tháng 11. Tối đa 15 nhân viên sẽ được chủ tịch công ty trao giải vào tối hôm đó. Chúng tôi trông cậy vào các bạn, những nhân viên của công ty, giúp chọn ra những người xứng đáng nhận giải. Xin hãy gửi đề cử cho những đồng nghiệp mà bạn cho là xứng đáng được ghi nhận bằng một giải thưởng. Rõ ràng, chúng tôi muốn thấy tên của những người đã đóng góp cho công ty nhiều hơn mức trung bình. Hãy gửi đề cử cho tôi qua e-mail trước ngày 15 tháng 10 để chúng tôi có thể hoàn tất danh sách trước ngày 5 tháng 11. Xin cảm ơn."
+    },
+    {
+     "title": "E-mail",
+     "text": "Đến: claude_dubois@starco.com\nTừ: marilyn_freeland@starco.com\nTiêu đề: đề cử\n\nChào Claude,\n\nTôi muốn đề cử đồng nghiệp của mình, Janet McGhee, trợ lý quản lý phòng nghiên cứu, cho một giải thưởng. Sự tận tâm của cô ấy với công việc vượt xa mức trung bình. Cô ấy luôn làm việc nhiều giờ để bảo đảm hoàn thành công việc. Nếu đang làm một dự án quan trọng, cô ấy sẽ đến văn phòng cả vào cuối tuần nếu thấy cần thiết để hoàn thành công việc đúng hạn. Những người còn lại trong phòng chúng tôi luôn xem Janet là tấm gương về cách làm việc cho đúng. Nếu có ai xứng đáng được trao giải vì lòng trung thành và sự tận tâm, thì đó chính là Janet. Tôi hy vọng anh sẽ cân nhắc cô ấy cho giải thưởng.\n\nXin cảm ơn,\n\nMarilyn"
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Lễ trao giải sẽ được tổ chức khi nào?",
+     "opts": [
+      "Ngày 15 tháng 10.",
+      "Ngày 5 tháng 11.",
+      "Ngày 10 tháng 11.",
+      "Ngày 15 tháng 11."
+     ]
+    },
+    "20": {
+     "q": "Ai sẽ đề xuất người nhận giải?",
+     "opts": [
+      "Quản lý nhân sự.",
+      "Chủ tịch công ty.",
+      "Trợ lý quản lý.",
+      "Các nhân viên công ty."
+     ]
+    },
+    "21": {
+     "q": "Vì sao Marilyn Freeland cho rằng Janet McGhee xứng đáng nhận giải?",
+     "opts": [
+      "Cô ấy làm các dự án quan trọng.",
+      "Cô ấy luôn làm việc nhiều giờ.",
+      "Cô ấy xem người khác là tấm gương.",
+      "Cô ấy quản lý phòng nghiên cứu."
+     ]
+    },
+    "22": {
+     "q": "Từ “obviously” trong bản ghi nhớ gần nghĩa nhất với",
+     "opts": [
+      "rõ ràng",
+      "nhanh chóng",
+      "thường thường",
+      "một cách quan trọng"
+     ]
+    },
+    "23": {
+     "q": "Từ “dedication” trong e-mail gần nghĩa nhất với",
+     "opts": [
+      "khả năng",
+      "sự tận tâm, cam kết",
+      "kiến thức",
+      "sự tham dự"
+     ]
+    }
+   }
+  }
+ }
+}

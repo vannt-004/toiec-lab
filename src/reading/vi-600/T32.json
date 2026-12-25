@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Bạn có muốn kết thúc trọn vẹn bữa ăn bằng một ly đồ uống sau bữa tối không?",
+   "opts": [
+    "(v, adj) hoàn tất, làm cho trọn vẹn",
+    "(v-ed) đã hoàn tất",
+    "(adv) hoàn toàn",
+    "(n) sự hoàn thành"
+   ]
+  },
+  "11": {
+   "q": "Hôm nay tôi đã có đủ sự phấn khích rồi.",
+   "opts": [
+    "(v) làm phấn khích",
+    "(adj) thú vị, gây phấn khích",
+    "(n) sự phấn khích",
+    "(v, ngôi thứ 3 số ít) làm phấn khích"
+   ]
+  },
+  "12": {
+   "q": "Tôi không đoán ra được bếp trưởng đã dùng những nguyên liệu nào để tạo hương vị cho món này.",
+   "opts": [
+    "(v-ed) đã tạo hương vị; có hương vị",
+    "(adj) đậm đà hương vị",
+    "(n số nhiều, v) hương vị; tạo hương vị",
+    "(v, n) tạo hương vị; hương vị"
+   ]
+  },
+  "13": {
+   "q": "Tôi đã quên mất bàn khách vừa rồi gọi món gì.",
+   "opts": [
+    "(v) quên",
+    "(adj) hay quên",
+    "(v3) đã quên",
+    "(n) tính hay quên"
+   ]
+  },
+  "14": {
+   "q": "Đáng tiếc là vào ngày nhà hàng khai trương, trong bếp đã xảy ra một sự nhầm lẫn lớn.",
+   "opts": [
+    "(n) sự nhầm lẫn",
+    "(v-ed) đã nhầm lẫn; bối rối",
+    "(v) làm lẫn lộn",
+    "(V-ing) làm lẫn lộn"
+   ]
+  },
+  "15": {
+   "q": "Không ai có thể đoán trước nhà hàng sẽ thành công đến thế.",
+   "opts": [
+    "(adj) có tính dự đoán",
+    "(adv) đúng như dự đoán",
+    "(adj) có thể đoán trước",
+    "(v3) đã đoán trước"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Một trong những niềm vui của việc du lịch nước ngoài là có dịp nếm thử nhiều loại món ăn khác nhau. Du khách nên luôn chú ý ăn các món địa phương. Thật thú vị khi được thử những món làm từ nguyên liệu lạ và có [16] hương vị khác thường. Những du khách táo bạo có thể gọi món [17] một cách ngẫu nhiên trong thực đơn. Hoặc họ có thể nhìn những món mà các thực khách khác đang ăn rồi gọi món nào trông hấp dẫn. Du khách không nói giỏi tiếng địa phương có thể gọi món bằng cách chỉ vào những món mình muốn. Đó là cách dễ nhất để tránh bị [18] nhầm lẫn. Cuối cùng, không nên quên món tráng miệng. Một món ngọt cuối bữa sẽ làm trọn vẹn trải nghiệm thưởng thức ẩm thực nước ngoài.",
+   "qs": {
+    "16": {
+     "opts": [
+      "ân huệ, sự giúp đỡ",
+      "hương vị",
+      "tờ năm bảng, tờ năm đô",
+      "cơn sốt"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(adj) ngẫu nhiên",
+      "(adv) một cách ngẫu nhiên",
+      "(v) chọn ngẫu nhiên",
+      "(n) tính ngẫu nhiên"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(mix-up) sự nhầm lẫn",
+      "vào trong",
+      "của",
+      "ra ngoài"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Đừng bỏ lỡ Lễ hội Ẩm thực Yorktown. Sự kiện thường niên sôi động này sẽ diễn ra từ ngày 10 đến ngày 16 tháng 5 tại Yorktown Fairgrounds.* Hơn 100 nhà hàng địa phương sẽ tham gia. Đâu là những nhà hàng ngon nhất thị trấn? Bạn hãy là giám khảo! Giá vé vào cửa bao gồm:\n\n— Các phần ăn thử của tất cả nhà hàng tham gia\n— Phần trình diễn nấu ăn của các bếp trưởng địa phương\n— Bản sao công thức một số món được yêu thích nhất ở Yorktown, gồm danh sách nguyên liệu và hướng dẫn chế biến\n— Mũ đầu bếp và tạp dề miễn phí của Lễ hội Ẩm thực\n\nNăm mươi người có vé lễ hội sẽ được chọn ngẫu nhiên để thưởng thức một bữa ăn do bếp trưởng nổi tiếng thế giới Jean Pierre de la Farge, giám đốc Paris School of Cuisine, chuẩn bị riêng cho lễ hội. Bạn có thể là một trong số đó! Hãy mua vé ngay hôm nay. Bảo đảm bạn sẽ có một trải nghiệm khó quên.\n\nVé có bán tại tất cả các nhà hàng tham gia và tại Văn phòng Du lịch Yorktown. Giá vé là $15/ngày hoặc $50 cho cả tuần.\n\n*Nếu dự báo có mưa, sự kiện sẽ diễn ra tại Yorktown Sports Arena."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Lễ hội diễn ra bao lâu một lần?",
+     "opts": [
+      "Mỗi ngày một lần.",
+      "Mỗi tuần một lần.",
+      "Mỗi tháng một lần.",
+      "Mỗi năm một lần."
+     ]
+    },
+    "20": {
+     "q": "Mọi người có thể làm gì tại lễ hội?",
+     "opts": [
+      "Nếm thử nhiều loại món ăn.",
+      "Nấu một bữa ăn.",
+      "Chấm một cuộc thi.",
+      "Mua mũ và tạp dề."
+     ]
+    },
+    "21": {
+     "q": "50 người sẽ được nhận gì?",
+     "opts": [
+      "Một tấm vé.",
+      "Một buổi học nấu ăn.",
+      "Một bữa ăn miễn phí.",
+      "Một chuyến đi Paris."
+     ]
+    },
+    "22": {
+     "q": "Từ “randomly” gần nghĩa nhất với từ nào?",
+     "opts": [
+      "một cách nhanh chóng",
+      "một cách tình cờ, ngẫu nhiên",
+      "từ trước",
+      "một cách quyết tâm"
+     ]
+    },
+    "23": {
+     "q": "Từ “predicted” gần nghĩa nhất với từ nào?",
+     "opts": [
+      "nặng, to",
+      "được dự kiến",
+      "đang rơi",
+      "có vấn đề"
+     ]
+    }
+   }
+  }
+ }
+}

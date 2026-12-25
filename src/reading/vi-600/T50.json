@@ -1,0 +1,147 @@
+{
+ "p5": {
+  "10": {
+   "q": "Bạn vui lòng xếp lịch cho bệnh nhân một buổi tư vấn y tế vào chiều mai được không?",
+   "opts": [
+    "(v) hỏi ý kiến, tư vấn",
+    "(n) buổi tư vấn",
+    "(V-ing) tư vấn",
+    "(adj) mang tính tư vấn"
+   ]
+  },
+  "11": {
+   "q": "Thuốc theo toa của bạn sẽ sẵn sàng sau một tiếng nữa, nếu như vậy thuận tiện cho bạn.",
+   "opts": [
+    "(n, số nhiều) tiện nghi",
+    "(adv) một cách thuận tiện",
+    "(n) sự thuận tiện",
+    "(adj) thuận tiện"
+   ]
+  },
+  "12": {
+   "q": "Thủ thuật đã phát hiện một vấn đề nhỏ, nhưng bác sĩ trấn an chúng tôi rằng không cần lo lắng.",
+   "opts": [
+    "(V-ed) đã phát hiện",
+    "(v, nguyên mẫu) phát hiện",
+    "(n) sự phát hiện",
+    "(adj) có thể phát hiện"
+   ]
+  },
+  "13": {
+   "q": "Bác sĩ của tôi đã quyết định hạn chế lượng thuốc tôi đang dùng.",
+   "opts": [
+    "(v, nguyên mẫu) hạn chế",
+    "(V-ed) đã hạn chế; có hạn",
+    "(V-ing) hạn chế",
+    "(v, ngôi thứ ba số ít / n, số nhiều) hạn chế; giới hạn"
+   ]
+  },
+  "14": {
+   "q": "Hãy cho dược sĩ biết các loại thuốc khác bạn đang dùng để tránh mọi tương tác thuốc có thể xảy ra.",
+   "opts": [
+    "(adv) có khả năng",
+    "(adj) tiềm tàng, có thể xảy ra",
+    "(n) tính tiềm tàng",
+    "(n) hiệu lực, độ mạnh"
+   ]
+  },
+  "15": {
+   "q": "Chúng tôi đang rất cần tình nguyện viên đến giúp tại phòng khám miễn phí vào tháng tới.",
+   "opts": [
+    "(adj) tự nguyện",
+    "(n, số ít / v) tình nguyện viên; tình nguyện",
+    "(n, số nhiều) tình nguyện viên",
+    "(n) tinh thần tình nguyện"
+   ]
+  }
+ },
+ "p6": {
+  "16-18": {
+   "title": "Đoạn văn",
+   "text": "Nhà thuốc Cloverdale\nNhà thuốc trong khu phố mà bạn có thể tin cậy!\n\nCloverdale mở cửa 24 giờ một ngày, bảy ngày một tuần. Khác với những nhà thuốc có giờ mở cửa hạn chế, chúng tôi luôn mở cửa. Bạn có thể trông cậy vào chúng tôi khi khẩn cấp vào bất kỳ lúc nào trong ngày. Hơn nữa, giờ mở cửa của chúng tôi giúp những người đi làm bận rộn thấy [16] thuận tiện khi mua thuốc theo toa sau giờ làm hoặc vào cuối tuần.\n\nBạn luôn an toàn với chúng tôi! Khi bạn mua thuốc theo toa tại Cloverdale, chúng tôi lưu hồ sơ cẩn thận. Nhờ đó, chúng tôi có thể dễ dàng [17] theo dõi các loại thuốc bạn đang dùng và báo cho bạn biết về mọi tương tác có thể gây hại.\nBạn cần giúp chọn thuốc không kê toa? Các dược sĩ của chúng tôi sẵn sàng [18] trao đổi với bạn và giúp bạn chọn loại thuốc phù hợp với nhu cầu.\n\nNhà thuốc Cloverdale. Chúng tôi ở đây để phục vụ bạn.",
+   "qs": {
+    "16": {
+     "opts": [
+      "(adj) thuận tiện",
+      "(n) sự thuận tiện",
+      "(adv) một cách thuận tiện",
+      "(n) hội nghị; quy ước"
+     ]
+    },
+    "17": {
+     "opts": [
+      "(bị động) được theo dõi",
+      "(bị động, nguyên mẫu) được theo dõi",
+      "(to V) để theo dõi",
+      "(v, nguyên mẫu) theo dõi"
+     ]
+    },
+    "18": {
+     "opts": [
+      "tiến hành",
+      "trao đổi, tư vấn",
+      "xây dựng",
+      "liên kết, kết hợp"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "19-23": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Nhiều người không nhận ra rằng dược sĩ là một thành viên quan trọng trong đội ngũ chăm sóc sức khoẻ của mình. Nếu bạn luôn mua thuốc theo toa ở cùng một nhà thuốc, bạn sẽ có một dược sĩ hiểu rõ các vấn đề sức khoẻ của bạn và có thể phát hiện mọi vấn đề có thể có với thuốc của bạn. Thực tế, khi đến gặp một dược sĩ mới, bạn nên chủ động cung cấp thông tin về các loại thuốc mình đang dùng. Khi đó, dược sĩ có thể thêm thông tin này vào hồ sơ của bạn và có một bộ thông tin đầy đủ. Dược sĩ có thể theo dõi các loại thuốc bạn đang dùng và cho bạn biết về mọi tương tác có thể xảy ra hoặc tác dụng phụ có hại.\n\nNếu chi phí là vấn đề với bạn, dược sĩ có thể giúp. Hãy hỏi xem có nhãn hiệu nào rẻ hơn cho loại thuốc của bạn không. Hoặc bạn có thể yêu cầu dược sĩ chỉ bán một nửa số thuốc trong toa, để bạn có cơ hội dùng thử thuốc trước khi trả tiền cho toàn bộ. Bạn cũng có thể xin bác sĩ vài mẫu thuốc miễn phí. Khi đã chắc chắn rằng thuốc được kê có hiệu quả với mình, bạn có thể yêu cầu dược sĩ bán đủ thuốc theo toa. Khi đến lấy thuốc, đừng quên nhờ dược sĩ giải thích cách dùng nếu bạn có bất kỳ thắc mắc nào. Dược sĩ cũng có thể cung cấp cho bạn hướng dẫn bằng văn bản.\n\nDược sĩ có thể hỗ trợ bạn rất nhiều, nhưng những gì họ có thể làm cũng có giới hạn. Nếu nghi ngờ mình có vấn đề cần được chăm sóc y tế, bạn phải luôn hỏi ý kiến bác sĩ ngay."
+    }
+   ],
+   "qs": {
+    "19": {
+     "q": "Mục đích của bài báo này là gì?",
+     "opts": [
+      "Để giải thích vai trò của dược sĩ.",
+      "Để giúp chọn thuốc.",
+      "Để hướng dẫn cách dùng thuốc.",
+      "Để quảng cáo cho một nhà thuốc cụ thể."
+     ]
+    },
+    "20": {
+     "q": "Bạn có thể nhờ dược sĩ làm gì?",
+     "opts": [
+      "Giới thiệu một bác sĩ giỏi.",
+      "Gợi ý các nhãn hiệu khác.",
+      "Kê toa thuốc.",
+      "Chăm sóc y tế cho bạn."
+     ]
+    },
+    "21": {
+     "q": "Bạn nên yêu cầu điều gì khi đến lấy thuốc theo toa?",
+     "opts": [
+      "Một nhãn hiệu rẻ hơn.",
+      "Vài mẫu miễn phí.",
+      "Hướng dẫn sử dụng.",
+      "Giảm giá."
+     ]
+    },
+    "22": {
+     "q": "Từ “detect” gần nghĩa nhất với",
+     "opts": [
+      "sửa chữa",
+      "tạo ra",
+      "thông báo",
+      "phát hiện"
+     ]
+    },
+    "23": {
+     "q": "Từ “potential” gần nghĩa nhất với",
+     "opts": [
+      "phổ biến",
+      "thú vị",
+      "nguy hiểm",
+      "có thể xảy ra"
+     ]
+    }
+   }
+  }
+ }
+}

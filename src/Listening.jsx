@@ -1,5 +1,6 @@
 import React, { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { result as logResult } from "./study-log.js";
+import { names, qRange } from "./test-label.js";
 import {
   Play, Pause, RotateCcw, RotateCw, Repeat, ChevronLeft, ChevronRight, Check, Eye, Lightbulb,
   PenLine, ListChecks, FileText, Keyboard, CheckCircle2, XCircle, Shuffle, Image as ImageIcon, RefreshCw, Volume2,
@@ -14,7 +15,7 @@ import { RealmHead, RealmReward, Seal, useElementPower } from "./Realm.jsx";
 import { buildUnits, rmsFrames, speechChunks, alignUnits, compare, clozeMask, hintOf, normWord } from "./listen/model.js";
 import "./listening.css";
 import { celebrate } from "./sound.js";
-import { ListenExam, bestExam, examMinutes } from "./ListenExam.jsx";
+import { ListenExam, bestExam, countQ, examMinutes } from "./ListenExam.jsx";
 import "./listen-hub.css";
 
 const PARTS = {
@@ -99,7 +100,7 @@ const go = (params) => {
   location.hash = "#/listening" + (q ? "?" + q : "");
 };
 const fmt = (s) => (isFinite(s) ? `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}` : "0:00");
-const label = (x) => (x.group ? `Câu ${x.group.replace("-", "–")}` : `Câu ${x.q}`);
+const label = (x) => `Câu ${qRange(x)}`;
 const vocabOf = (x) => LISTEN_VOCAB[x.id] || [];
 const TOPIC_LIST = [...TOPICS, OTHER];
 function TopicTag({ k, href }) {
@@ -213,7 +214,7 @@ function useAudio(item, rate) {
       .then((ab) => {
         if (!alive || !ab) return;
         const chunks = speechChunks(rmsFrames(ab.getChannelData(0), ab.sampleRate));
-        setSegs(alignUnits(buildUnits(item), chunks, ab.duration));
+        setSegs(alignUnits(buildUnits(item, !names.byLesson), chunks, ab.duration));
       })
       .catch(() => {
         if (alive && !el.src) el.src = src; // vẫn nghe được cả bài, chỉ không tách câu
@@ -565,7 +566,7 @@ const clozeScore = (line, seed, level, value) => {
 
 function DictPanel({ item, a, saved, onSave, settings, setSettings, apiRef }) {
   const lines = useMemo(() => {
-    const segs = a.segs || buildUnits(item);
+    const segs = a.segs || buildUnits(item, !names.byLesson);
     return segs.filter((s) => s.kind === "line");
   }, [a.segs, item]);
   const level = settings.level || "easy";
@@ -1028,14 +1029,14 @@ function ItemView({ item, prev, next, store, update, tab }) {
         </a>
         <h1>
           <span className="ls-h-ctx">
-            Test {item.test} · {PARTS[item.part][0]} ·{" "}
+            {names.label(item.test)} · {PARTS[item.part][0]} ·{" "}
           </span>
           {label(item)}
         </h1>
         {/* điện thoại: "Test · Part" xuống dòng phụ cạnh chủ đề để tiêu đề không bị cắt */}
         <div className="ls-top-sub">
           <span className="ls-h-sub">
-            Test {item.test} · {PARTS[item.part][0]}
+            {names.label(item.test)} · {PARTS[item.part][0]}
           </span>
           {item.topic && item.topic !== OTHER.key && <TopicTag k={item.topic} href={`#/listening?p=${item.part}&topic=${item.topic}`} />}
         </div>
@@ -1104,7 +1105,7 @@ function ItemView({ item, prev, next, store, update, tab }) {
         )}
         {next && (
           <button type="button" className="ls-primary" onClick={() => nav(next)}>
-            {next.test !== item.test ? `Test ${next.test} · ` : ""}
+            {next.test !== item.test ? `${names.label(next.test)} · ` : ""}
             {label(next)} <ChevronRight size={15} />
           </button>
         )}
@@ -1150,6 +1151,7 @@ function Hub({ data, flat, store, t, p, topic }) {
   const href = (o) => "#/listening?" + new URLSearchParams(Object.entries({ t: every ? "all" : test.test, p, topic, ...o }).filter(([, v]) => v)).toString();
   const info = topic && topicInfo(topic);
   const partQ = (k) => test.items.filter((x) => x.part === k).reduce((s, x) => s + questionsOf(x).length, 0);
+  const total = countQ(test.items);
   const power = useElementPower("thuy");
   const [showAll, setShowAll] = useState(false);
   const hist = Object.entries(store.exams || {})
@@ -1159,8 +1161,8 @@ function Hub({ data, flat, store, t, p, topic }) {
   // chờ App đưa trang mới lên đầu (main.jsx) rồi mới cuộn xuống danh sách bài
   const showGrid = () => setTimeout(() => grid.current?.scrollIntoView({ block: "start", behavior: "smooth" }), 120);
   const note = [
-    `${data.length} đề`,
-    `đã luyện ${practiced}/${flat.length} bài`,
+    `${data.length} ${names.many}`,
+    `đã luyện ${practiced}/${flat.length} bài${names.byLesson ? " nghe" : ""}`,
     qTotal > 0 && `đúng ${Math.round((qOk / qTotal) * 100)}% của ${qTotal.toLocaleString("vi-VN")} câu`,
     dicts.length > 0 && `chép chính tả trung bình ${Math.round(dicts.reduce((s, x) => s + x.best, 0) / dicts.length)}%`,
   ];
@@ -1169,16 +1171,16 @@ function Hub({ data, flat, store, t, p, topic }) {
       <RealmHead el="thuy" title="Luyện nghe" power={power} note={note.filter(Boolean).join(" · ")} />
 
       <div className="rp-top">
-        <section className="realm-card rp-pick" aria-label="Chọn đề và Part">
-          <nav className="rp-cells" aria-label="Chọn đề">
+        <section className="realm-card rp-pick" aria-label={`Chọn ${names.byLesson ? "bài" : "đề"} và Part`}>
+          <nav className={"rp-cells" + (names.byLesson ? " many" : "")} aria-label={names.byLesson ? "Chọn bài" : "Chọn đề"}>
             {data.map((d) => {
               const n = d.items.filter(isDone).length, b = bestExam(store, d.test), on = !mixed && d.test === test.test;
               return (
-                <a key={d.test} className={"rp-cell" + (on ? " on" : "")} aria-current={on ? "true" : undefined} aria-label={`Đề ${d.test}, đã luyện ${n}/${d.items.length} bài`} href={href({ t: d.test, topic: "" })}>
+                <a key={d.test} className={"rp-cell" + (on ? " on" : "")} aria-current={on ? "true" : undefined} title={names.byLesson ? names.long(d.test) : undefined} aria-label={`${names.byLesson ? names.long(d.test) : `Đề ${d.test}`}, đã luyện ${n}/${d.items.length} bài`} href={href({ t: d.test, topic: "" })}>
                   {on && <Seal el="thuy" />}
                   <b>{d.test}</b>
                   {b ? (
-                    <small title={`Full test cao nhất: ${b.ok}/100${b.scaled ? ` · ≈${b.scaled} điểm` : ""}`}>
+                    <small title={`${names.whole} cao nhất: ${b.ok}/${b.total}${b.scaled ? ` · ≈${b.scaled} điểm` : ""}`}>
                       <Trophy size={11} /> {b.ok}
                     </small>
                   ) : (
@@ -1208,7 +1210,7 @@ function Hub({ data, flat, store, t, p, topic }) {
 
         <section className="realm-card rp-mission" aria-labelledby="lh-mission">
           <h2 id="lh-mission">
-            <ElementIcon element="thuy" size={26} /> Nhiệm vụ Hành Thủy: {info ? info.name : every ? "mọi đề" : `Test ${test.test}`}
+            <ElementIcon element="thuy" size={26} /> Nhiệm vụ Hành Thủy: {info ? info.name : every ? names.every : names.long(test.test)}
           </h2>
           {mixed ? (
             <>
@@ -1229,7 +1231,7 @@ function Hub({ data, flat, store, t, p, topic }) {
             <>
               <div className="rp-facts">
                 <span>
-                  <FileText size={15} /> 100 câu
+                  <FileText size={15} /> {total} câu
                 </span>
                 <span>
                   <Clock size={15} /> {examMinutes(test.items)} phút
@@ -1242,14 +1244,14 @@ function Hub({ data, flat, store, t, p, topic }) {
                 </span>
               </div>
               <a className="btn rp-go" href={`#/listening?exam=${test.test}`}>
-                <Play size={18} fill="currentColor" /> Bắt đầu ngay — 100 câu · {examMinutes(test.items)}′
+                <Play size={18} fill="currentColor" /> Bắt đầu ngay — {total} câu · {examMinutes(test.items)}′
               </a>
               <div className="rp-also">
                 <a href={`#/listening?exam=${test.test}&parts=${p}`}>
                   <Play size={14} /> Chỉ {PARTS[p][0]} · {partQ(p)} câu
                 </a>
               </div>
-              <RealmReward el="thuy" power={power} questions={100} />
+              <RealmReward el="thuy" power={power} questions={total} />
             </>
           )}
         </section>
@@ -1264,7 +1266,7 @@ function Hub({ data, flat, store, t, p, topic }) {
             <table>
               <thead>
                 <tr>
-                  <th>Đề</th>
+                  <th>{names.byLesson ? names.one : "Đề"}</th>
                   <th>Kết quả</th>
                   <th>Thời điểm</th>
                   <th className="rp-wide">Làm trong</th>
@@ -1279,7 +1281,7 @@ function Hub({ data, flat, store, t, p, topic }) {
                   return (
                     <tr key={e.test + "-" + e.at} onClick={() => (location.hash = to)}>
                       <td>
-                        Test {e.test} · {e.parts === "1234" ? "Full test" : "Part " + e.parts.split("").join(", ")}
+                        {names.label(e.test)} · {e.parts === "1234" ? names.whole : "Part " + e.parts.split("").join(", ")}
                       </td>
                       <td>
                         <i className={"rp-dot " + (rate >= 0.8 ? "good" : rate >= 0.5 ? "mid" : "low")} aria-hidden="true" />
@@ -1310,16 +1312,16 @@ function Hub({ data, flat, store, t, p, topic }) {
       <section className="realm-card rp-list lh-items" aria-labelledby="lh-items" ref={grid}>
         <div className="rp-list-head">
           <h2 id="lh-items">
-            <ListChecks size={21} /> {PARTS[p][0]} · {info ? info.name : every ? "mọi đề" : `Test ${test.test}`}
+            <ListChecks size={21} /> {PARTS[p][0]} · {info ? info.name : every ? names.every : names.long(test.test)}
           </h2>
           <div className="lh-tools">
             <label className="lh-topic">
               <span className="sr-only">Lọc theo chủ đề</span>
               <select value={topic} onChange={(e) => (location.hash = href({ topic: e.target.value }))}>
-                <option value="">Mọi chủ đề · {every ? "mọi đề" : `Test ${test.test}`}</option>
+                <option value="">Mọi chủ đề · {every ? names.every : names.long(test.test)}</option>
                 {TOPIC_LIST.filter((x) => counts.get(x.key)).map((x) => (
                   <option key={x.key} value={x.key}>
-                    {x.name} ({counts.get(x.key)} bài, 10 đề)
+                    {x.name} ({counts.get(x.key)} bài{names.byLesson ? " nghe" : ", 10 đề"})
                   </option>
                 ))}
               </select>
@@ -1332,7 +1334,7 @@ function Hub({ data, flat, store, t, p, topic }) {
         </div>
         {lastItem && !topic && (
           <a className="lh-resume realm-sub" href={`#/listening?id=${lastItem.id}`}>
-            <Play size={14} /> Tiếp tục bài đang nghe: <b>Test {lastItem.test} · {label(lastItem)}</b> <ChevronRight size={14} />
+            <Play size={14} /> Tiếp tục bài đang nghe: <b>{names.label(lastItem.test)} · {label(lastItem)}</b> <ChevronRight size={14} />
           </a>
         )}
         <div className={"ls-grid lh-grid p" + p}>
@@ -1344,7 +1346,7 @@ function Hub({ data, flat, store, t, p, topic }) {
                 {x.image && <img src={IMG + x.image} alt="" loading="lazy" />}
                 <span className="ls-item-h">
                   <b>
-                    {mixed ? `Test ${x.test} · ` : ""}
+                    {mixed ? `${names.label(x.test)} · ` : ""}
                     {label(x)}
                   </b>
                   {x.graphic && <ImageIcon size={13} aria-label="Có hình" />}
@@ -1375,7 +1377,7 @@ function Hub({ data, flat, store, t, p, topic }) {
         </div>
         {!items.length && <p className="rp-empty realm-sub">Không có bài nào thuộc chủ đề này ở {PARTS[p][0]}.</p>}
         <p className="ls-tip">
-          Mẹo: làm full test để biết điểm, rồi mở lại từng câu sai để nghe & trả lời, xem transcript. Sau đó dùng <b>Chép chính tả</b> — bắt đầu ở <i>Điền từ · dễ</i>{" "}
+          Mẹo: làm {names.byLesson ? "trọn bài" : "full test"} để biết điểm, rồi mở lại từng câu sai để nghe & trả lời, xem transcript. Sau đó dùng <b>Chép chính tả</b> — bắt đầu ở <i>Điền từ · dễ</i>{" "}
           0.85×, tăng dần tới <i>Chép cả câu</i> ở 1×.
         </p>
       </section>

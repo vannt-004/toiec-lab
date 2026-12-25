@@ -1,0 +1,187 @@
+{
+ "p5": {
+  "1": {
+   "q": "Lời khuyên của bác sĩ cũng quan trọng như đơn thuốc của họ.",
+   "opts": [
+    "(v) khuyên, giới thiệu",
+    "(V-ed) được khuyên",
+    "(V-ing) khuyên",
+    "(n, số nhiều) lời khuyên"
+   ]
+  },
+  "2": {
+   "q": "Nha sĩ quan tâm đến thói quen chăm sóc răng của bạn không kém gì tình trạng răng của bạn.",
+   "opts": [
+    "(n, số nhiều) thói quen",
+    "(adj) thành thói quen",
+    "(adv) theo thói quen",
+    "(V-ed) đã quen với"
+   ]
+  },
+  "3": {
+   "q": "Để tránh phải chịu thêm bất kỳ khoản phí nào, bạn nên xin xuất viện.",
+   "opts": [
+    "(v, nguyên mẫu) gánh chịu",
+    "(v, ngôi thứ ba số ít) gánh chịu",
+    "(V-ed) đã gánh chịu",
+    "(V-ing) gánh chịu"
+   ]
+  },
+  "4": {
+   "q": "Hỏi ý kiến dược sĩ cũng nhanh chóng và hiệu quả như hỏi ý kiến bác sĩ.",
+   "opts": [
+    "(v, nguyên mẫu) hỏi ý kiến",
+    "(V-ing) hỏi ý kiến",
+    "(V-ed) đã hỏi ý kiến",
+    "(n) buổi tư vấn"
+   ]
+  },
+  "5": {
+   "q": "Mặc dù khám sức khoẻ hằng năm là quan trọng, bạn cũng nên đặt lịch hẹn mỗi khi có điều lo lắng về sức khoẻ.",
+   "opts": [
+    "(v) bổ nhiệm",
+    "(V-ed) được bổ nhiệm",
+    "(n, số ít) lịch hẹn",
+    "(n, số nhiều) lịch hẹn"
+   ]
+  },
+  "6": {
+   "q": "Nha sĩ có thể thực hiện phục hình răng cũng như chăm sóc răng định kỳ.",
+   "opts": [
+    "(v) phục hồi",
+    "(V-ed) được phục hồi",
+    "(V-ing) phục hồi",
+    "(n) sự phục hồi, phục hình"
+   ]
+  },
+  "7": {
+   "q": "Một chương trình bảo hiểm y tế tốt sẽ chú trọng cả các chương trình phòng bệnh lẫn việc điều trị.",
+   "opts": [
+    "(v, nguyên mẫu) nhấn mạnh, chú trọng",
+    "(n) sự nhấn mạnh",
+    "(V-ing) nhấn mạnh",
+    "(V-ed) đã nhấn mạnh"
+   ]
+  },
+  "8": {
+   "q": "Phần khó khăn nhất của việc nằm viện là được nhận vào viện.",
+   "opts": [
+    "(v, nguyên mẫu) cho nhập viện",
+    "(V-ed/V3) được cho nhập viện",
+    "(n, số nhiều) việc nhập viện",
+    "(V-ing) cho nhập viện"
+   ]
+  },
+  "9": {
+   "q": "Dược sĩ sẽ theo dõi các loại thuốc của khách hàng.",
+   "opts": [
+    "(v, nguyên mẫu) theo dõi",
+    "(v, ngôi thứ ba số ít) theo dõi",
+    "(V-ing) theo dõi",
+    "(V-ed) đã theo dõi"
+   ]
+  },
+  "10": {
+   "q": "Tôi không hiểu phần lớn những gì mình đọc trong bảng kê chi phí của bệnh viện.",
+   "opts": [
+    "(v/n) nêu rõ; tình trạng",
+    "(V-ed) đã nêu rõ",
+    "(V-ing) nêu rõ",
+    "(n) bảng kê, bản sao kê"
+   ]
+  }
+ },
+ "p6": {
+  "11-13": {
+   "title": "Đoạn văn",
+   "text": "Phần quan trọng nhất trong việc chăm sóc sức khoẻ của bạn là buổi khám bác sĩ [11] hằng năm. Khi đi khám mỗi năm một lần, bạn có thể yên tâm rằng mọi thay đổi về sức khoẻ của mình sẽ được phát hiện. Bác sĩ có thể [12] khuyên bạn thay đổi lối sống, chẳng hạn chế độ ăn uống và tập luyện, là những điều bạn cần thực hiện để giữ gìn sức khoẻ. Suy cho cùng, cách tốt nhất để [13] ngăn ngừa bệnh nặng là duy trì lối sống lành mạnh.",
+   "qs": {
+    "11": {
+     "opts": [
+      "hằng ngày",
+      "hằng tháng",
+      "hằng năm",
+      "lâu dài, lặp đi lặp lại mãi"
+     ]
+    },
+    "12": {
+     "opts": [
+      "(v, nguyên mẫu) khuyên",
+      "(v, ngôi thứ ba số ít) khuyên",
+      "(to V) để khuyên",
+      "(V-ing) khuyên"
+     ]
+    },
+    "13": {
+     "opts": [
+      "(v) ngăn ngừa",
+      "(n) sự ngăn ngừa",
+      "(adj) mang tính phòng ngừa",
+      "(adv) một cách phòng ngừa"
+     ]
+    }
+   }
+  },
+  "14-16": {
+   "title": "Bản ghi nhớ",
+   "text": "Bản ghi nhớ\nĐến: Toàn thể nhân viên công ty\nTừ: Phòng Nhân sự\nVề việc: Bảo hiểm nha khoa\n\nBảo hiểm nha khoa nay được áp dụng cho toàn thể [14] nhân viên công ty. Chúng tôi có thể cung cấp cho anh chị một hợp đồng bảo hiểm chi trả mọi thủ thuật nha khoa [15] thông thường, chẳng hạn như làm sạch răng và trám răng. Rất tiếc, phẫu thuật và các thủ thuật phức tạp khác sẽ không được chi trả. Nếu anh chị muốn đăng ký loại bảo hiểm này, vui lòng báo cho phòng chúng tôi trước cuối tháng này. Chúng tôi [16] khuyến khích anh chị tận dụng cơ hội này để có được dịch vụ chăm sóc răng với chi phí phải chăng cho bản thân và gia đình.",
+   "qs": {
+    "14": {
+     "opts": [
+      "(n) người",
+      "(adj) cá nhân",
+      "(v) nhân cách hoá",
+      "(n) nhân viên, nhân sự"
+     ]
+    },
+    "15": {
+     "opts": [
+      "(adv) thường thường",
+      "(adj) thông thường",
+      "(adj) bất thường",
+      "(adv) một cách bất thường"
+     ]
+    },
+    "16": {
+     "opts": [
+      "(bị động) được khuyến khích",
+      "(V-ing) khuyến khích",
+      "(V-ed) đã khuyến khích",
+      "(v, hiện tại) khuyến khích"
+     ]
+    }
+   }
+  },
+  "17-19": {
+   "title": "Đoạn văn",
+   "text": "Bác sĩ đã kê loại thuốc này để điều trị các triệu chứng của bạn. Hãy dùng thuốc theo chỉ dẫn của bác sĩ. Thuốc [17] hiệu quả nhất khi uống trong bữa ăn. Hãy hỏi ý kiến bác sĩ trước khi dùng thêm bất kỳ loại thuốc nào để tránh các tương tác [18] có khả năng gây hại. Các tác dụng phụ có thể gặp của thuốc này gồm buồn ngủ và [19] kích ứng dạ dày.",
+   "qs": {
+    "17": {
+     "opts": [
+      "(n) tác động, hiệu ứng",
+      "(adj) hiệu quả",
+      "(adv) một cách hiệu quả",
+      "(n) tính hiệu quả"
+     ]
+    },
+    "18": {
+     "opts": [
+      "(adj) mạnh, có hiệu lực",
+      "(n) thuốc nước, độc dược",
+      "(adj/n) tiềm tàng; tiềm năng",
+      "(adv) có khả năng"
+     ]
+    },
+    "19": {
+     "opts": [
+      "(v) gây kích ứng",
+      "(n) chất gây kích ứng",
+      "(n) sự kích ứng",
+      "(V-ing / adj) gây kích ứng"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {}
+}
