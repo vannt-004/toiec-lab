@@ -10,6 +10,7 @@ import {
   Square,
   BookOpenText,
   MessageSquareText,
+  LayoutGrid,
   Search,
   Check,
   Layers,
@@ -25,6 +26,7 @@ import { TOPICS, OTHER, groupByTopic, topicMeta, buildIndex, segment } from "./t
 import { TOPIC_LIB } from "./topic-library.js";
 import { ICONS } from "./Topics.jsx";
 import { Illust } from "./Illust.jsx";
+import { RealmTabs } from "./Realm.jsx";
 import { play } from "./sound.js";
 import { speakTTS, randomPool, readPref } from "./voice.js";
 import { chunksOf } from "./speech-chunks.js";
@@ -221,10 +223,8 @@ function Reader({ entry, words, start, done, markDone }) {
   const Icon = ICONS[topic.icon] || Shapes;
   return (
     <article className="rd-read" style={{ "--h": topic.hue }}>
-      <div className="rd-cols">
-      <aside className="rd-side">
-      <div className="rd-bar">
-        <button className="rd-ic" onClick={() => go(`t=${entry.topic}`)} aria-label="Quay lại" title="Quay lại">
+      <div className="rd-bar realm-card is-plain">
+        <button className="rd-ic realm-sub" onClick={() => go(`t=${entry.topic}`)} aria-label="Quay lại" title="Quay lại">
           <ChevronLeft size={18} />
         </button>
         <span className="rd-crumb">
@@ -233,7 +233,7 @@ function Reader({ entry, words, start, done, markDone }) {
         <span className="rd-sp" />
         {canStage && (
           <button
-            className={`rd-ic ${stage ? "on" : ""}`}
+            className={`rd-ic realm-sub ${stage ? "on" : ""}`}
             onClick={() => (stopAll(), setStage(!stage))}
             aria-pressed={stage}
             title="Mô phỏng (thử nghiệm)"
@@ -242,14 +242,14 @@ function Reader({ entry, words, start, done, markDone }) {
             <Clapperboard size={17} />
           </button>
         )}
-        <button className={`rd-ic ${speaking ? "on" : ""}`} onClick={speak} aria-pressed={speaking} title="Nghe cả bài">
+        <button className={`rd-ic realm-sub ${speaking ? "on" : ""}`} onClick={speak} aria-pressed={speaking} title="Nghe cả bài">
           {speaking ? <Square size={15} /> : <Volume2 size={17} />}
         </button>
-        <button className={`rd-ic ${vi ? "on" : ""}`} onClick={() => V(!vi)} aria-pressed={vi} title="Dịch tiếng Việt" data-sound="toggle">
+        <button className={`rd-ic realm-sub ${vi ? "on" : ""}`} onClick={() => V(!vi)} aria-pressed={vi} title="Dịch tiếng Việt" data-sound="toggle">
           <Languages size={17} />
         </button>
         <button
-          className={`rd-ic ${hide ? "on" : ""}`}
+          className={`rd-ic realm-sub ${hide ? "on" : ""}`}
           onClick={() => (H(!hide), R(new Set()))}
           aria-pressed={hide}
           title="Tự kiểm tra: che từ của chủ đề"
@@ -258,6 +258,9 @@ function Reader({ entry, words, start, done, markDone }) {
           {hide ? <EyeOff size={17} /> : <Eye size={17} />}
         </button>
       </div>
+      <div className="rd-cols">
+      <aside className="rd-side">
+      <section className="realm-card rd-media">
       <header className="rd-head">
         <span className="rd-tag">
           {kind === "passage" ? <BookOpenText size={13} /> : <MessageSquareText size={13} />}
@@ -268,7 +271,7 @@ function Reader({ entry, words, start, done, markDone }) {
         <h2 lang="en">{item.title}</h2>
       </header>
       {stage ? (
-        <div className="rd-cover rd-stagewrap">
+        <div className="rd-cover rd-stagewrap realm-sub">
           <Suspense fallback={<Illust title={item.title} topic={entry.topic} hue={topic.hue} kind={kind} />}>
             <TwoStage
               kind={kind}
@@ -321,21 +324,22 @@ function Reader({ entry, words, start, done, markDone }) {
           </div>
         </div>
       ) : (
-        <div className="rd-cover">
+        <div className="rd-cover realm-sub">
           <Illust title={item.title} topic={entry.topic} hue={topic.hue} kind={kind} />
         </div>
       )}
+      </section>
       {found.length > 0 && (
-        <section className="rd-words">
+        <section className="rd-words realm-card">
           <header>
             <b>{found.length}</b> từ chủ đề
-            <button className="rd-pill" onClick={() => start("flash", found)}>
+            <button className="realm-sub" onClick={() => start("flash", found)}>
               <Layers size={14} /> Học
             </button>
           </header>
           <div>
             {found.map((w) => (
-              <button key={w.id} onClick={() => K(w)}>
+              <button key={w.id} className="realm-sub" onClick={() => K(w)}>
                 {w.w}
               </button>
             ))}
@@ -343,11 +347,11 @@ function Reader({ entry, words, start, done, markDone }) {
         </section>
       )}
       </aside>
-      <div className="rd-main">
+      <div className="rd-main realm-card">
       {kind === "passage" ? (
         <div className="rd-text">
           {item.en.map((p, i) => (
-            <div key={i} className={"rd-para" + (stage && act === i ? " act" : "") + (stage && pend === i ? " wait" : "")} data-line={i}>
+            <div key={i} className={"rd-para" + (stage && act === i ? " realm-sub on" : "") + (stage && pend === i ? " wait" : "")} data-line={i}>
               {stage && (
                 <button className="rd-pplay" onClick={() => playOne(i)} aria-label={`Diễn đoạn ${i + 1}`} title="Diễn đoạn này">
                   {act === i && talking ? <Volume2 size={13} /> : <Play size={12} fill="currentColor" />}
@@ -365,7 +369,7 @@ function Reader({ entry, words, start, done, markDone }) {
           {item.lines.map(([who, en, viText], i) => {
             const side = speakers.indexOf(who) % 2;
             return (
-              <li key={i} className={(side ? "r" : "") + (stage && act === i ? " act" : "") + (stage && act === i && talking ? " talk" : "") + (stage && pend === i ? " wait" : "")} data-line={i}>
+              <li key={i} className={(side ? "r" : "") + (stage && act === i && talking ? " talk" : "") + (stage && pend === i ? " wait" : "")} data-line={i}>
                 <button
                   type="button"
                   className="rd-av"
@@ -375,7 +379,7 @@ function Reader({ entry, words, start, done, markDone }) {
                 >
                   {who[0]}
                 </button>
-                <div>
+                <div className={"realm-sub" + (stage && act === i ? " on" : "")}>
                   <small>{who}</small>
                   <p lang="en">
                     <Marked text={en} {...props} />
@@ -389,31 +393,31 @@ function Reader({ entry, words, start, done, markDone }) {
       )}
       </div>
       </div>
-      <footer className="rd-foot">
-        <button className="rd-nav" onClick={() => go(`id=${sib(-1).id}`)} aria-label="Bài trước">
+      <footer className="rd-foot realm-card is-plain">
+        <button className="btn ghost rd-nav" onClick={() => go(`id=${sib(-1).id}`)} aria-label="Bài trước">
           <ChevronLeft size={16} />
           <span>{sib(-1).item.title}</span>
         </button>
-        <button className={`rd-done ${done ? "on" : ""}`} onClick={markDone} data-sound={done ? "tap" : "success"}>
+        <button className={`btn rd-done ${done ? "ghost" : ""}`} onClick={markDone} data-sound={done ? "tap" : "success"}>
           <Check size={16} /> {done ? "Đã đọc" : "Xong"}
         </button>
-        <button className="rd-nav nx" onClick={() => go(`id=${sib(1).id}`)} aria-label="Bài sau">
+        <button className="btn ghost rd-nav nx" onClick={() => go(`id=${sib(1).id}`)} aria-label="Bài sau">
           <span>{sib(1).item.title}</span>
           <ChevronRight size={16} />
         </button>
       </footer>
       {picked && createPortal(
-        <div className="rd-peek" style={{ "--h": topic.hue }} role="dialog" aria-label={picked.w}>
+        <div className="rd-peek realm-pop" style={{ "--h": topic.hue }} role="dialog" aria-label={picked.w}>
           <div>
             <b>{picked.w}</b>
             {picked.pos && <em>{picked.pos}</em>}
-            <button className="rd-ic" onClick={() => say(picked.w)} aria-label="Phát âm">
+            <button className="rd-ic realm-sub" onClick={() => say(picked.w)} aria-label="Phát âm">
               <Volume2 size={16} />
             </button>
           </div>
           <p>{picked.vi}</p>
           {picked.ex && <small lang="en">{picked.ex}</small>}
-          <button className="rd-x rd-ic" onClick={() => K(null)} aria-label="Đóng">
+          <button className="rd-x rd-ic realm-sub" onClick={() => K(null)} aria-label="Đóng">
             <X size={15} />
           </button>
         </div>
@@ -450,38 +454,38 @@ export default function Reading({ words, query, start }) {
   );
   const readCount = ALL.filter((x) => done.has(x.id)).length;
   return (
-    <div className="rd">
+    <div className="rd rp">
       <div className="rd-top">
         <Title title="Bài đọc" />
-        <span className="rd-count" title="Đã đọc">
-          <Check size={14} /> {readCount}/{ALL.length}
+        <span className="rd-count rp-facts" title="Đã đọc">
+          <span>
+            <Check size={14} /> {readCount}/{ALL.length}
+          </span>
         </span>
       </div>
+      <section className="realm-card rd-lib">
       <div className="rd-tools">
-        <div className="seg" role="tablist">
-          {[
-            ["all", "Tất cả", null],
+        <RealmTabs
+          label="Loại bài"
+          items={[
+            ["all", "Tất cả", LayoutGrid],
             ["passage", "Đoạn văn", BookOpenText],
             ["dialogue", "Hội thoại", MessageSquareText],
-          ].map(([k, label, I]) => (
-            <button key={k} role="tab" aria-selected={kind === k} className={kind === k ? "on" : ""} onClick={() => setKind(k)}>
-              {I && <I size={14} />} {label}
-            </button>
-          ))}
-        </div>
+          ].map(([key, label, icon]) => ({ key, label, icon, on: kind === key, onClick: () => setKind(key) }))}
+        />
         <label className="rd-search">
           <Search size={15} />
           <input value={text} onChange={(e) => setText(e.target.value)} placeholder="Tìm bài" aria-label="Tìm bài" />
         </label>
       </div>
       <div className="rd-topics" role="tablist" aria-label="Chủ đề">
-        <button className={!t ? "on" : ""} onClick={() => go("")}>
+        <button className={"realm-sub" + (!t ? " on" : "")} onClick={() => go("")}>
           Tất cả
         </button>
         {TOPIC_LIST.map((tp) => {
           const I = ICONS[tp.icon] || Shapes;
           return (
-            <button key={tp.key} className={t === tp.key ? "on" : ""} style={{ "--h": tp.hue }} onClick={() => go(`t=${tp.key}`)} title={tp.name}>
+            <button key={tp.key} className={"realm-sub" + (t === tp.key ? " on" : "")} style={{ "--h": tp.hue }} onClick={() => go(`t=${tp.key}`)} title={tp.name}>
               <I size={14} /> {tp.en}
             </button>
           );
@@ -492,7 +496,7 @@ export default function Reading({ words, query, start }) {
           {list.map((x) => {
             const tp = topicMeta(x.topic) || OTHER;
             return (
-              <a key={x.id} className={`rd-card ${done.has(x.id) ? "done" : ""}`} href={`#/reading?id=${x.id}`} style={{ "--h": tp.hue }}>
+              <a key={x.id} className={`rd-card realm-sub ${done.has(x.id) ? "done" : ""}`} href={`#/reading?id=${x.id}`} style={{ "--h": tp.hue }}>
                 <Illust title={x.item.title} topic={x.topic} hue={tp.hue} kind={x.kind} />
                 <div className="rd-card-b">
                   <span className="rd-tag">
@@ -515,6 +519,7 @@ export default function Reading({ words, query, start }) {
       ) : (
         <p className="rd-empty">—</p>
       )}
+      </section>
     </div>
   );
 }

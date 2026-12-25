@@ -12,6 +12,7 @@ import { checkSentence, checkEmail, checkEssay, countWords, passed, baseOf, TRAN
 import { Editor, Feedback, TopicChips, useStore } from "./writing-ui.jsx";
 import { useAiReview, AiHint, AiStatus, AiSetup } from "./WritingAI.jsx";
 import { DialogueMode, ExpressionMode } from "./WritingPlus.jsx";
+import "./writing.css";
 
 const NOTES_KEY = "ets-quick-notes-v1";
 const MODES = [
@@ -46,7 +47,7 @@ const REVIEW = [
 function SelfReview() {
   const [on, setOn] = useState(() => new Set());
   return (
-    <div className="wr-review">
+    <div className="wt-review realm-sub">
       <h4>
         <ListChecks size={15} /> Tự rà soát ({on.size}/{REVIEW.length})
       </h4>
@@ -62,17 +63,17 @@ function SelfReview() {
 function Sample({ paras, vi, label = "Bài mẫu" }) {
   const [showVi, setShowVi] = useState(false);
   return (
-    <section className="wr-sample">
+    <section className="wt-sample realm-sub">
       <header>
         <h4>{label}</h4>
-        <button type="button" className={showVi ? "on" : ""} aria-pressed={showVi} onClick={() => setShowVi(!showVi)}>
+        <button type="button" className={"wt-btn realm-sub" + (showVi ? " on" : "")} aria-pressed={showVi} onClick={() => setShowVi(!showVi)}>
           <Languages size={14} /> Dịch
         </button>
       </header>
       {paras.map((p, i) => (
         <div key={i}>
           <p lang="en">{p}</p>
-          {showVi && <p className="wr-vi">{vi[i]}</p>}
+          {showVi && <p className="wt-vi">{vi[i]}</p>}
         </div>
       ))}
     </section>
@@ -94,16 +95,16 @@ function TimerBar({ t }) {
   const neg = t.left < 0,
     s = Math.abs(t.left);
   return (
-    <div className={`wr-timer ${neg ? "over" : ""}`}>
+    <div className={`wt-timer realm-sub ${neg ? "over" : ""}`}>
       <Timer size={15} />
       <b>
         {neg ? "+" : ""}
         {String(Math.floor(s / 60)).padStart(2, "0")}:{String(s % 60).padStart(2, "0")}
       </b>
-      <button type="button" onClick={t.toggle} aria-label={t.run ? "Tạm dừng" : "Bắt đầu bấm giờ"}>
+      <button type="button" className="wt-btn realm-sub" onClick={t.toggle} aria-label={t.run ? "Tạm dừng" : "Bắt đầu bấm giờ"}>
         {t.run ? <Pause size={14} /> : <Play size={14} />}
       </button>
-      <button type="button" onClick={t.reset} aria-label="Đặt lại giờ">
+      <button type="button" className="wt-btn realm-sub" onClick={t.reset} aria-label="Đặt lại giờ">
         <RotateCcw size={14} />
       </button>
     </div>
@@ -132,7 +133,7 @@ function SentenceMode({ words }) {
       targets: task.words.map((w) => baseOf(w.w)),
     }),
   });
-  if (!task) return <p className="wr-empty">Chưa đủ từ vựng để tạo đề cho chủ đề này.</p>;
+  if (!task) return <p className="wt-empty realm-card">Chưa đủ từ vựng để tạo đề cho chủ đề này.</p>;
   const check = () => {
     const checks = checkSentence(text[task.id] || "", task.words);
     setRes((r) => ({ ...r, [task.id]: checks }));
@@ -146,36 +147,36 @@ function SentenceMode({ words }) {
   const checked = round.filter((t) => res[t.id]).length;
   const meta = topicMeta(task.topic);
   return (
-    <div className="wr-grid">
-      <aside className="wr-side">
+    <div className="wt-grid">
+      <aside className="wt-side realm-card is-plain">
         <TopicChips value={topic} onChange={setTopic} />
-        <div className="wr-dots" role="tablist" aria-label="Các câu trong bộ">
+        <div className="wt-dots" role="tablist" aria-label="Các câu trong bộ">
           {round.map((t, i) => (
             <button
               key={t.id}
               type="button"
               role="tab"
               aria-selected={i === idx}
-              className={`${i === idx ? "on" : ""} ${res[t.id] ? (passed(res[t.id]) ? "pass" : "fail") : ""}`}
+              className={`realm-sub ${i === idx ? "on" : ""} ${res[t.id] ? (passed(res[t.id]) ? "is-ok" : "is-no") : ""}`}
               onClick={() => setIdx(i)}
             >
               {i + 1}
             </button>
           ))}
-          <button type="button" className="wr-ghost" onClick={() => setSeed((s) => s + 1)} title="Tạo bộ 5 câu mới">
+          <button type="button" className="wt-btn realm-sub" onClick={() => setSeed((s) => s + 1)} title="Tạo bộ 5 câu mới">
             <RefreshCw size={14} /> Bộ mới
           </button>
         </div>
         <TimerBar t={timer} />
-        <p className="wr-hint">Khuyến nghị: 8 phút cho cả bộ 5 câu. Bạn đã đạt {score}/{round.length}{checked < round.length ? ` (đã kiểm tra ${checked})` : ""}.</p>
+        <p className="wt-hint">Khuyến nghị: 8 phút cho cả bộ 5 câu. Bạn đã đạt {score}/{round.length}{checked < round.length ? ` (đã kiểm tra ${checked})` : ""}.</p>
       </aside>
-      <section className="wr-main">
-        <div className="wr-prompt" style={{ "--h": meta?.hue }}>
+      <section className="wt-main">
+        <div className="wt-prompt realm-card is-plain" style={{ "--h": meta?.hue }}>
           <small>Câu {idx + 1} · chủ đề {meta?.name}</small>
           <h3>Viết MỘT câu có dùng cả hai từ sau, có thể đổi dạng từ.</h3>
-          <div className="wr-keys">
+          <div className="wt-keys">
             {task.words.map((w) => (
-              <div key={w.id}>
+              <div key={w.id} className="realm-sub">
                 <b>{baseOf(w.w)}</b>
                 <em>{w.pos}</em>
                 <span>{w.vi}</span>
@@ -191,28 +192,27 @@ function SentenceMode({ words }) {
           placeholder="Viết câu của bạn tại đây…"
           onCheck={check}
           extra={ai.button}
-        />
+        >
+          {res[task.id] && <Feedback checks={res[task.id]} />}
+        </Editor>
         {ai.panel}
         {res[task.id] && (
-          <>
-            <Feedback checks={res[task.id]} />
-            <section className="wr-sample">
-              <header>
-                <h4>Tham khảo: câu trong đề có chứa các từ này</h4>
-              </header>
-              {task.words.map((w) => (
-                <div key={w.id}>
-                  <p lang="en">
-                    <b>{baseOf(w.w)}</b>: “{w.ex}”
-                  </p>
-                  {w.exVi && <p className="wr-vi">{w.exVi}</p>}
-                </div>
-              ))}
-            </section>
-          </>
+          <section className="wt-sample realm-card is-plain">
+            <header>
+              <h4>Tham khảo: câu trong đề có chứa các từ này</h4>
+            </header>
+            {task.words.map((w) => (
+              <div key={w.id}>
+                <p lang="en">
+                  <b>{baseOf(w.w)}</b>: “{w.ex}”
+                </p>
+                {w.exVi && <p className="wt-vi">{w.exVi}</p>}
+              </div>
+            ))}
+          </section>
         )}
-        <div className="wr-nav">
-          <button type="button" disabled={idx === 0} onClick={() => setIdx(idx - 1)}>
+        <div className="wt-nav realm-card is-plain">
+          <button type="button" className="btn ghost" disabled={idx === 0} onClick={() => setIdx(idx - 1)}>
             <ChevronLeft size={15} /> Câu trước
           </button>
           <button type="button" className="wr-primary" disabled={idx === round.length - 1} onClick={() => setIdx(idx + 1)}>
@@ -233,15 +233,15 @@ function TaskList({ tasks, done, value, onPick, topic, setTopic }) {
   }, [tasks]);
   const shown = topic ? tasks.filter((t) => t.topic === topic) : tasks;
   return (
-    <aside className="wr-side">
+    <aside className="wt-side realm-card is-plain">
       <TopicChips value={topic} onChange={setTopic} counts={counts} />
-      <p className="wr-hint">
+      <p className="wt-hint">
         Đã hoàn thành {tasks.filter((t) => done[t.id]).length}/{tasks.length} đề
       </p>
-      <ul className="wr-tasks">
+      <ul className="wt-tasks">
         {shown.map((t) => (
           <li key={t.id}>
-            <button type="button" className={`${t.id === value ? "on" : ""} ${done[t.id] ? "done" : ""}`} style={{ "--h": topicMeta(t.topic)?.hue }} onClick={() => onPick(t.id)}>
+            <button type="button" className={`realm-sub ${t.id === value ? "on" : ""} ${done[t.id] ? "done" : ""}`} style={{ "--h": topicMeta(t.topic)?.hue }} onClick={() => onPick(t.id)}>
               <i aria-hidden="true" />
               <span>{t.title}</span>
               {done[t.id] && <Check size={14} />}
@@ -261,12 +261,13 @@ function Actions({ title, text }) {
     return () => clearTimeout(id);
   }, [msg]);
   return (
-    <div className="wr-actions">
-      <button type="button" disabled={!text.trim()} onClick={() => setMsg(saveToNotes(title, text) ? "Đã lưu vào Ghi chú" : "Không lưu được")}>
+    <div className="wt-actions">
+      <button type="button" className="wt-btn realm-sub" disabled={!text.trim()} onClick={() => setMsg(saveToNotes(title, text) ? "Đã lưu vào Ghi chú" : "Không lưu được")}>
         <NotebookPen size={14} /> Lưu vào ghi chú
       </button>
       <button
         type="button"
+        className="wt-btn realm-sub"
         disabled={!text.trim()}
         onClick={() => navigator.clipboard?.writeText(text).then(() => setMsg("Đã sao chép"), () => setMsg("Không sao chép được"))}
       >
@@ -299,7 +300,7 @@ function EmailMode() {
     text,
     build: () => ({ kind: "email", context: emailCtx(), task: `${task.task} (at least ${task.minWords} words)` }),
   });
-  if (!task) return <p className="wr-empty">Chưa có đề email.</p>;
+  if (!task) return <p className="wt-empty realm-card">Chưa có đề email.</p>;
   const setText = (v) => update((s) => ({ ...s, drafts: { ...s.drafts, [task.id]: v } }));
   const check = () => {
     const checks = checkEmail(text, task);
@@ -308,13 +309,13 @@ function EmailMode() {
     if (passed(checks)) update((s) => ({ ...s, done: { ...s.done, [task.id]: { at: Date.now(), words: countWords(text) } } }));
   };
   return (
-    <div className="wr-grid">
+    <div className="wt-grid">
       <TaskList tasks={EMAILS} done={store.done} value={task.id} onPick={setId} topic={topic} setTopic={setTopic} />
-      <section className="wr-main">
-        <article className="wr-mail" style={{ "--h": topicMeta(task.topic)?.hue }}>
+      <section className="wt-main">
+        <article className="wt-mail realm-card is-plain" style={{ "--h": topicMeta(task.topic)?.hue }}>
           <header>
             <small>Email nhận được</small>
-            <button type="button" className={showVi ? "on" : ""} aria-pressed={showVi} onClick={() => setShowVi(!showVi)}>
+            <button type="button" className={"wt-btn realm-sub" + (showVi ? " on" : "")} aria-pressed={showVi} onClick={() => setShowVi(!showVi)}>
               <Languages size={14} /> Dịch
             </button>
           </header>
@@ -327,47 +328,52 @@ function EmailMode() {
           {task.body.map((p, i) => (
             <div key={i}>
               <p lang="en">{p}</p>
-              {showVi && <p className="wr-vi">{task.bodyVi[i]}</p>}
+              {showVi && <p className="wt-vi">{task.bodyVi[i]}</p>}
             </div>
           ))}
         </article>
-        <div className="wr-task">
-          <div>
-            <strong>Yêu cầu</strong>
-            <p lang="en">{task.task}</p>
-            <p className="wr-vi">{task.taskVi}</p>
+        <section className="wt-task realm-card is-plain">
+          <div className="wt-task-top">
+            <div>
+              <strong>Yêu cầu</strong>
+              <p lang="en">{task.task}</p>
+              <p className="wt-vi">{task.taskVi}</p>
+            </div>
+            <TimerBar t={timer} />
           </div>
-          <TimerBar t={timer} />
-        </div>
-        <details className="wr-help">
-          <summary>
-            <Lightbulb size={14} /> Cụm từ gợi ý
-          </summary>
-          <ul>
-            {task.phrases.map((p, i) => (
-              <li key={i}>
-                <b>{p.en}</b> <span>{p.vi}</span>
-              </li>
-            ))}
-          </ul>
-        </details>
-        <AiHint id={"mail:" + task.id} build={() => ({ context: emailCtx(), task: task.task, bank: task.phrases.map((p) => p.en) })} />
-        <Editor value={text} onChange={setText} min={task.minWords} rows={10} placeholder={"Dear …,\n\n…"} onCheck={check} extra={ai.button} />
-        <Actions title={task.title} text={text} />
+          <details className="wt-help realm-sub">
+            <summary>
+              <Lightbulb size={14} /> Cụm từ gợi ý
+            </summary>
+            <ul>
+              {task.phrases.map((p, i) => (
+                <li key={i}>
+                  <b>{p.en}</b> <span>{p.vi}</span>
+                </li>
+              ))}
+            </ul>
+          </details>
+          <AiHint id={"mail:" + task.id} build={() => ({ context: emailCtx(), task: task.task, bank: task.phrases.map((p) => p.en) })} />
+        </section>
+        <Editor value={text} onChange={setText} min={task.minWords} rows={10} placeholder={"Dear …,\n\n…"} onCheck={check} extra={ai.button}>
+          <Actions title={task.title} text={text} />
+          {res[task.id] && (
+            <>
+              <Feedback checks={res[task.id]} />
+              <SelfReview />
+            </>
+          )}
+        </Editor>
         {ai.panel}
-        {res[task.id] && (
-          <>
-            <Feedback checks={res[task.id]} />
-            <SelfReview />
-          </>
-        )}
-        <div className="wr-sample-toggle">
-          <button type="button" onClick={() => setSample(!sample)}>
-            {sample ? <EyeOff size={14} /> : <Eye size={14} />} {sample ? "Ẩn bài mẫu" : "Xem bài mẫu"}
-          </button>
-          {!res[task.id] && !sample && <small>Nên tự viết trước rồi mới xem bài mẫu.</small>}
-        </div>
-        {sample && <Sample paras={task.sample.en} vi={task.sample.vi} />}
+        <section className="wt-model realm-card is-plain">
+          <div className="wt-sample-toggle">
+            <button type="button" className="wt-btn realm-sub" onClick={() => setSample(!sample)}>
+              {sample ? <EyeOff size={14} /> : <Eye size={14} />} {sample ? "Ẩn bài mẫu" : "Xem bài mẫu"}
+            </button>
+            {!res[task.id] && !sample && <small>Nên tự viết trước rồi mới xem bài mẫu.</small>}
+          </div>
+          {sample && <Sample paras={task.sample.en} vi={task.sample.vi} />}
+        </section>
       </section>
     </div>
   );
@@ -399,7 +405,7 @@ function EssayMode() {
       targets: [],
     }),
   });
-  if (!task) return <p className="wr-empty">Chưa có đề luận.</p>;
+  if (!task) return <p className="wt-empty realm-card">Chưa có đề luận.</p>;
   const setText = (v) => update((s) => ({ ...s, drafts: { ...s.drafts, [task.id]: v } }));
   const check = () => {
     const checks = checkEssay(text, task);
@@ -408,71 +414,76 @@ function EssayMode() {
     if (passed(checks)) update((s) => ({ ...s, done: { ...s.done, [task.id]: { at: Date.now(), words: countWords(text) } } }));
   };
   return (
-    <div className="wr-grid">
+    <div className="wt-grid">
       <TaskList tasks={ESSAYS} done={store.done} value={task.id} onPick={setId} topic={topic} setTopic={setTopic} />
-      <section className="wr-main">
-        <div className="wr-prompt" style={{ "--h": topicMeta(task.topic)?.hue }}>
+      <section className="wt-main">
+        <div className="wt-prompt realm-card is-plain" style={{ "--h": topicMeta(task.topic)?.hue }}>
           <small>Đề · {topicMeta(task.topic)?.name}</small>
           <h3 lang="en">{task.question}</h3>
-          <p className="wr-vi">{task.questionVi}</p>
-          <div className="wr-kw">
+          <p className="wt-vi">{task.questionVi}</p>
+          <div className="wt-kw">
             <span>Từ gợi ý:</span>
             {task.keywords.map((k) => (
               <code key={k}>{k}</code>
             ))}
           </div>
         </div>
-        <div className="wr-task">
-          <div className="wr-hint">Mục tiêu: ít nhất {task.minWords} từ (bài thi thật khuyến nghị khoảng 300 từ). Khuyến nghị 30 phút.</div>
-          <TimerBar t={timer} />
-        </div>
-        <details className="wr-help">
-          <summary>
-            <Lightbulb size={14} /> Dàn ý và ý tưởng gợi ý
-          </summary>
-          <div className="wr-outline">
-            {OUTLINE.map(([a, b, c]) => (
-              <div key={a}>
-                <b>{a}</b>
-                <span>{b}</span>
-                <code>{c}</code>
-              </div>
-            ))}
+        <section className="wt-task realm-card is-plain">
+          <div className="wt-task-top">
+            <div className="wt-hint">Mục tiêu: ít nhất {task.minWords} từ (bài thi thật khuyến nghị khoảng 300 từ). Khuyến nghị 30 phút.</div>
+            <TimerBar t={timer} />
           </div>
-          <div className="wr-seg" role="group" aria-label="Phía quan điểm">
-            <button type="button" className={side === "agree" ? "on" : ""} onClick={() => setSide("agree")}>
-              Đồng ý
-            </button>
-            <button type="button" className={side === "disagree" ? "on" : ""} onClick={() => setSide("disagree")}>
-              Không đồng ý
-            </button>
-          </div>
-          <ul className="wr-ideas">
-            {task.ideas[side].map((x, i) => (
-              <li key={i}>{x}</li>
-            ))}
-          </ul>
-          <p className="wr-hint">
-            Từ nối nên dùng: {TRANSITIONS.filter((x) => /^(first|in addition|however|for example|therefore|in conclusion|as a result|on the other hand)$/.test(x)).join(", ")}
-          </p>
-        </details>
-        <AiHint id={"essay:" + task.id + side} build={() => ({ context: "TOEIC Writing Q8 opinion essay.", task: `${task.question} The learner wants to ${side === "agree" ? "agree" : "disagree"}.`, bank: [...task.keywords, ...TRANSITIONS.slice(0, 12)] })} />
-        <Editor value={text} onChange={setText} min={task.minWords} rows={14} placeholder="Viết bài của bạn, xuống dòng để tách đoạn…" onCheck={check} extra={ai.button} />
-        <Actions title={task.title} text={text} />
+          <details className="wt-help realm-sub">
+            <summary>
+              <Lightbulb size={14} /> Dàn ý và ý tưởng gợi ý
+            </summary>
+            <div className="wt-outline">
+              {OUTLINE.map(([a, b, c]) => (
+                <div key={a}>
+                  <b>{a}</b>
+                  <span>{b}</span>
+                  <code>{c}</code>
+                </div>
+              ))}
+            </div>
+            <div className="wt-seg" role="group" aria-label="Phía quan điểm">
+              <button type="button" className={"wt-btn realm-sub" + (side === "agree" ? " on" : "")} onClick={() => setSide("agree")}>
+                Đồng ý
+              </button>
+              <button type="button" className={"wt-btn realm-sub" + (side === "disagree" ? " on" : "")} onClick={() => setSide("disagree")}>
+                Không đồng ý
+              </button>
+            </div>
+            <ul className="wt-ideas">
+              {task.ideas[side].map((x, i) => (
+                <li key={i}>{x}</li>
+              ))}
+            </ul>
+            <p className="wt-hint">
+              Từ nối nên dùng: {TRANSITIONS.filter((x) => /^(first|in addition|however|for example|therefore|in conclusion|as a result|on the other hand)$/.test(x)).join(", ")}
+            </p>
+          </details>
+          <AiHint id={"essay:" + task.id + side} build={() => ({ context: "TOEIC Writing Q8 opinion essay.", task: `${task.question} The learner wants to ${side === "agree" ? "agree" : "disagree"}.`, bank: [...task.keywords, ...TRANSITIONS.slice(0, 12)] })} />
+        </section>
+        <Editor value={text} onChange={setText} min={task.minWords} rows={14} placeholder="Viết bài của bạn, xuống dòng để tách đoạn…" onCheck={check} extra={ai.button}>
+          <Actions title={task.title} text={text} />
+          {res[task.id] && (
+            <>
+              <Feedback checks={res[task.id]} />
+              <SelfReview />
+            </>
+          )}
+        </Editor>
         {ai.panel}
-        {res[task.id] && (
-          <>
-            <Feedback checks={res[task.id]} />
-            <SelfReview />
-          </>
-        )}
-        <div className="wr-sample-toggle">
-          <button type="button" onClick={() => setSample(!sample)}>
-            {sample ? <EyeOff size={14} /> : <Eye size={14} />} {sample ? "Ẩn bài mẫu" : "Xem bài mẫu"}
-          </button>
-          {!res[task.id] && !sample && <small>Nên tự viết trước rồi mới xem bài mẫu.</small>}
-        </div>
-        {sample && <Sample paras={task.sample.en} vi={task.sample.vi} label={`Bài mẫu (${task.sample.stance === "agree" ? "đồng ý" : "không đồng ý"})`} />}
+        <section className="wt-model realm-card is-plain">
+          <div className="wt-sample-toggle">
+            <button type="button" className="wt-btn realm-sub" onClick={() => setSample(!sample)}>
+              {sample ? <EyeOff size={14} /> : <Eye size={14} />} {sample ? "Ẩn bài mẫu" : "Xem bài mẫu"}
+            </button>
+            {!res[task.id] && !sample && <small>Nên tự viết trước rồi mới xem bài mẫu.</small>}
+          </div>
+          {sample && <Sample paras={task.sample.en} vi={task.sample.vi} label={`Bài mẫu (${task.sample.stance === "agree" ? "đồng ý" : "không đồng ý"})`} />}
+        </section>
       </section>
     </div>
   );
@@ -488,21 +499,21 @@ export function Writing({ words }) {
   }, []);
   const m = MODES.some((x) => x[0] === mode) ? mode : "sentence";
   return (
-    <div className="wr">
-      <Title title="Luyện viết">
-        Ba dạng bài TOEIC Writing cùng hai dạng luyện với cụm từ, mẫu câu, cấu trúc và hội thoại trong đề. Bài được lưu nháp tự động; AI (Google Gemini) chấm điểm, sửa lỗi và gợi ý cách viết hay hơn.
-      </Title>
-      <div className="wa-bar">
+    <div className="writing-page">
+      <div className="wt-top">
+        <Title title="Luyện viết">
+          Ba dạng bài TOEIC Writing cùng hai dạng luyện với cụm từ, mẫu câu, cấu trúc và hội thoại trong đề. Bài được lưu nháp tự động; AI (Google Gemini) chấm điểm, sửa lỗi và gợi ý cách viết hay hơn.
+        </Title>
         <AiStatus open={aiOpen} onToggle={() => setAiOpen(!aiOpen)} />
       </div>
       {aiOpen && (
-        <div className="wa-panel">
+        <section className="wa-panel realm-card">
           <AiSetup onDone={() => setTimeout(() => setAiOpen(false), 900)} />
-        </div>
+        </section>
       )}
-      <div className="wr-modes" role="tablist">
+      <div className="wt-modes realm-card is-plain" role="tablist">
         {MODES.map(([k, name, sub, Icon]) => (
-          <button key={k} type="button" role="tab" aria-selected={m === k} className={m === k ? "on" : ""} onClick={() => (location.hash = `#/writing?m=${k}`)}>
+          <button key={k} type="button" role="tab" aria-selected={m === k} className={"realm-sub" + (m === k ? " on" : "")} onClick={() => (location.hash = `#/writing?m=${k}`)}>
             <Icon size={18} />
             <span>
               <b>{name}</b>

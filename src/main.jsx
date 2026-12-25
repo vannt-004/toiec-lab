@@ -16,6 +16,7 @@ import { installSounds } from "./sound.js";
 import { installAmbient } from "./ambient.js";
 import { SoundSettings } from "./SoundSettings.jsx";
 import { installElement } from "./element.js";
+import { installElementMotion } from "./ElementMotion.jsx";
 import { installCloudSync } from "./cloud-sync.js";
 import { installAiKeySync } from "./ai-key-sync.js";
 import { installStudyLog, result as logResult } from "./study-log.js";
@@ -26,8 +27,9 @@ installSounds();
 installAmbient();
 window.ETS_SAY = (t) => sayWord(t);
 installElement();
+installElementMotion();
 import { PersistentChrome } from "./TopMotivationBar.jsx";
-import { today, real } from "./shared.jsx";
+import { today, real, offLibrary } from "./shared.jsx";
 import { Vocabulary } from "./Vocabulary.jsx";
 import { Flash } from "./Flash.jsx";
 import { Study } from "./Study.jsx";
@@ -48,6 +50,8 @@ import { activeWords, viewState, withTrash } from "./trash.js";
 import { Home } from "./Home.jsx";
 import "./atlas.css";
 import "./actions.css";
+import "./realm.css";
+import "./realm-card.css";
 const KEY = window.ETS_PROGRESS_KEY || "ets-reading-2026-v1";
 const empty = () => ({
   srs: {},
@@ -91,7 +95,7 @@ function App() {
   const raw = demo ? demoData : data,
     allWords = demo ? MOCK : real;
   const words = useMemo(() => activeWords(allWords, raw), [allWords, raw.trash]);
-  const state = useMemo(() => viewState(raw), [raw]);
+  const state = useMemo(() => viewState(raw, demo ? null : offLibrary), [raw, demo]);
   const update = (fn) => {
     if (demo) setDemoData((s) => fn(s));
     else
@@ -297,7 +301,7 @@ function App() {
       )}
       {toast &&
         createPortal(
-          <div className="trash-toast" role="status" key={toast.key}>
+          <div className="trash-toast realm-pop" role="status" key={toast.key}>
             <Trash2 size={16} />
             <span>{toast.text}</span>
             {toast.undo && (
@@ -332,7 +336,7 @@ window.ETS_REACT = {
     const host = document.querySelector("#vocabulary-root, #home-root");
     if (host && !host._root) {
       host._root = createRoot(host);
-      host._root.render(host.homeData ? <Home {...host.homeData} /> : <App />);
+      host._root.render(host.id === "home-root" ? <Home /> : <App />);
     }
   },
 };

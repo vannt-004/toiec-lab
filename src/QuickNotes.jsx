@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { NotebookPen, X, Trash2, Pencil, Check, Download, Copy, Search, FileText, Braces, ArrowDownUp, ChevronDown, StickyNote } from "lucide-react";
+import "./pop.css";
 
 const KEY = "ets-quick-notes-v1";
 const PROGRESS_KEY = window.ETS_PROGRESS_KEY || "ets-reading-2026-v1";
@@ -192,7 +193,7 @@ export function QuickNotes() {
         createPortal(
           <div className="qn-root">
             <div className="qn-backdrop" onClick={() => setOpen(false)} />
-            <aside ref={panel} className="qn-drawer" role="dialog" aria-modal="true" aria-label="Ghi chú nhanh">
+            <aside ref={panel} className="realm-pop qn-drawer" role="dialog" aria-modal="true" aria-label="Ghi chú nhanh">
               <header className="qn-head">
                 <span className="qn-badge">
                   <StickyNote size={18} />
@@ -209,7 +210,7 @@ export function QuickNotes() {
                 </button>
               </header>
 
-              <div className="qn-compose">
+              <div className="realm-sub qn-compose">
                 <textarea
                   ref={area}
                   className="qn-input"
@@ -255,7 +256,7 @@ export function QuickNotes() {
                       const long = body.length > 220 || body.split("\n").length > 5;
                       const isOpen = expanded.has(n.id);
                       return (
-                        <article key={n.id} className={`qn-card ${editing === n.id ? "editing" : ""}`}>
+                        <article key={n.id} className={`realm-sub qn-card ${editing === n.id ? "on" : ""}`}>
                           {editing === n.id ? (
                             <>
                               <textarea

@@ -2,8 +2,10 @@ import React, { useEffect, useRef } from "react";
 import { Languages, PenLine } from "lucide-react";
 import { Writing } from "./Writing.jsx";
 import { Exam } from "./Exam.jsx";
+import { RealmTabs } from "./Realm.jsx";
+import "./translate.css";
 
-// Nhóm Thủy: Luyện dịch / Luyện viết (chọn bằng thanh phân đoạn). Luyện đề (Hỏa) là màn thi riêng.
+// Nhóm Thủy: Luyện dịch / Luyện viết (chọn bằng hàng tab). Luyện đề (Hỏa) là màn thi riêng.
 const MODES = [
   ["/translate", "Dịch", Languages],
   ["/writing", "Viết", PenLine],
@@ -33,28 +35,17 @@ function LegacyHost({ mode, query }) {
 export function PracticeHub({ words, path, query }) {
   const mode = path.replace("#/", "");
   if (mode === "practice") return <Exam key={query} query={query} />;
+  // Bấm lại tab Dịch đang mở: hash không đổi → tự quay về màn thiết lập.
+  const again = (e) => {
+    if (mode === "translate" && e.target.closest('a[href="#/translate"]')) {
+      e.preventDefault();
+      window.ETS_LEGACY?.translate?.({});
+    }
+  };
   return (
     <>
-      <div className="edtech ph-head">
-        <div className="seg ph-seg" role="tablist" aria-label="Dạng luyện tập">
-          {MODES.map(([url, name, Icon]) => (
-            <a
-              key={url}
-              role="tab"
-              href={"#" + url}
-              onClick={(e) => {
-                if ("#" + url === path && url !== "/writing") {
-                  e.preventDefault();
-                  window.ETS_LEGACY?.[url.slice(1)]?.({});
-                }
-              }}
-              className={"#" + url === path ? "on" : ""}
-              aria-selected={"#" + url === path}
-            >
-              <Icon size={16} /> {name}
-            </a>
-          ))}
-        </div>
+      <div className="edtech rp ph-head" onClick={again}>
+        <RealmTabs label="Dạng luyện tập" items={MODES.map(([url, label, icon]) => ({ key: url, label, icon, href: "#" + url, on: "#" + url === path }))} />
       </div>
       {mode === "writing" ? (
         <div className="edtech">

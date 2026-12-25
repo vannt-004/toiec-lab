@@ -1,6 +1,5 @@
 /* =====================================================================
-   Cảnh nền Ngũ hành (element-art.js)
-   Lớp cố định phía sau nội dung: minh hoạ góc trên phải (viền màn hình ở element-edge.css).
+   Cảnh nền Ngũ hành (element-art.js): lớp màu cố định phía sau nội dung.
    ===================================================================== */
 
 /* Nền trang chuyển xuống canvas để lớp cảnh (z-index -1) hiện ra sau nội dung. */
@@ -11,37 +10,6 @@ html body, html body .shell, html body .main-column, html body main { background
 .el-layer { position: absolute; inset: 0; opacity: 0; transition: opacity 0.6s var(--ease, ease); }
 .el-layer.in { opacity: 1; }
 .el-layer.out { opacity: 0; }
-
-/* sắc nền rất nhạt theo hành, đậm dần về góc minh hoạ — nối minh hoạ với ánh sáng rìa */
-.el-layer::before {
-  content: ""; position: absolute; inset: 0;
-  background: radial-gradient(ellipse 58% 60% at 90% 8%, var(--sc-tint) 0%, transparent 72%);
-}
-.el-layer[data-scene="kim"]  { --sc-tint: #e9edf2; }
-.el-layer[data-scene="moc"]  { --sc-tint: #e3f5e8; }
-.el-layer[data-scene="thuy"] { --sc-tint: #e2effc; }
-.el-layer[data-scene="hoa"]  { --sc-tint: #fde2e4; }
-.el-layer[data-scene="tho"]  { --sc-tint: #faefd5; }
-
-.el-hero {
-  position: absolute; top: 46px; right: clamp(8px, 2vw, 32px);
-  width: clamp(260px, 32vw, 460px); aspect-ratio: 3 / 2;
-  opacity: 0.9;
-  transform: translateY(14px) scale(0.98); transform-origin: 80% 0;
-  /* mờ dần sang trái, phải và xuống đáy: tranh chỉ đọng ở vùng tiêu đề, không có mép cắt cứng */
-  -webkit-mask-image: linear-gradient(to bottom, #000 38%, transparent 86%), linear-gradient(to right, transparent, #000 34%, #000 84%, transparent);
-  -webkit-mask-composite: source-in;
-          mask-image: linear-gradient(to bottom, #000 38%, transparent 86%), linear-gradient(to right, transparent, #000 34%, #000 84%, transparent);
-          mask-composite: intersect;
-  transition: transform 0.8s var(--ease, ease);
-}
-.el-layer.in .el-hero { transform: none; }
-
-/* chuyển màn: các lớp giấy trượt vào lệch nhịp (sau chậm, trước nhanh) và chìm xuống khi rời đi */
-.el-layer .pp-back { transform: translateY(4%); }
-.el-layer .pp-front { transform: translateY(10%); transition-delay: 0.08s; }
-.el-layer.in .pp-back, .el-layer.in .pp-front { transform: none; }
-.el-layer.out .pp-front { transform: translateY(8%); transition-delay: 0s; }
 
 /* ---- Huy hiệu hành ở thanh trên ---- */
 html body .el-seal {
@@ -84,13 +52,12 @@ html body .sidebar-brand .brand-copy small {
   display: block; margin-top: 3px; font: 600 9px/1 var(--font); letter-spacing: 0.16em; color: #575361;
 }
 
-/* ---- Di động: minh hoạ nhỏ, nhạt hơn ---- */
+/* ---- Di động ---- */
 @media (max-width: 820px) {
-  .el-hero { top: 56px; width: 58vw; opacity: 0.55; }
   html body .el-seal b { display: none; }
   html body .el-seal { padding: 0 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .el-scene *, .el-layer, .el-hero, html body .el-seal { animation: none !important; transition: none !important; }
+  .el-layer, html body .el-seal { animation: none !important; transition: none !important; }
 }

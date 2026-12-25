@@ -67,6 +67,20 @@ Chạy hoàn toàn phía trình duyệt (không có backend), nên deploy tĩnh 
 
 Khi không có `VITE_GOOGLE_CLIENT_ID`, nút đồng bộ bị ẩn và app chạy như cũ.
 
+## Kho từ vựng ETS 2026 được chọn tay
+
+Bộ 2026 có 4.396 từ trong đề, nhưng kho học chỉ gồm các từ trong `src/vocab-keep-2026.js`: hay dùng trong đề hoặc công việc và đáng học. Từ quá cơ bản, quá hiếm hoặc trùng biến thể được bỏ khỏi thẻ nhớ, quiz, lịch và thống kê, nhưng vẫn tra được và vẫn hiện trong bài nghe. Từ đã gắn sao hoặc ghi chú luôn được giữ. Tiến độ đã lưu không bị xóa: thêm từ trở lại danh sách là tiến độ hiện lại.
+
+## Bộ ETS 2027 (Listening & Reading)
+
+Chọn **ETS 2027** ở ô bộ nội dung cuối thanh bên. Bộ này có 10 đề đủ 200 câu, bản dịch và giải thích lấy từ sách trong `src/TOEIC 2027`. Tiến độ lưu riêng (`ets-reading-ets-2027-v1`, `ets-listening-2027-v1`).
+
+- **Tạo lại dữ liệu** (cần Python và PyMuPDF): `py -X utf8 tools/toeic2027/build.py`. Lệnh này đọc PDF (`reading.py`, `listening.py`) rồi ghi `ets-2027-data.js`, `src/reading/vi-2027/`, `src/listen/data-2027.json`, `src/listen/vi-2027/` và `src/LISTENING/img-2027/`. Đừng sửa tay các file này.
+- **Kho từ vựng được chọn tay**: chỉ các từ trong `tools/toeic2027/vocab-keep.txt` (đáng học, hay gặp trong đề hoặc công việc) vào kho học. Muốn thêm bớt thì sửa file đó rồi chạy lại `build.py`.
+- **Từ vựng không lặp lại ETS 2026**: từ đã có ở bộ 2026, hoặc chỉ khác số nhiều, -ed/-ing, gạch nối, không vào kho học. Các từ đó vẫn tra được và vẫn hiện trong từng bài nghe với nhãn "Đã có ở ETS 2026".
+- **Audio** để nguyên trong `src/TOEIC 2027/…/t1…t10`. `vite.config.js` phục vụ tại `/listening/audio-2027/T01-32-34.mp3` và chép vào `dist` khi build (khoảng 390 MB). Thiếu thư mục này thì đề nghe vẫn mở được nhưng không có tiếng.
+- Part 1–2 không có giải thích vì sách không có. Mục "Mẫu câu" cũng trống ở bộ này.
+
 ## Hành vi học tập
 
 - Focus Mode ẩn nghĩa bằng blur; hover, bàn phím hoặc chạm hé lộ. Các thông tin từ, ví dụ, họ từ vẫn có trong chi tiết.

@@ -128,7 +128,7 @@ export function MatchGame({ words, state, record, flag, onReplay, onReview }) {
 
   if (!rounds.length)
     return (
-      <div className="mg-empty card">
+      <div className="ses-end realm-card">
         <Puzzle size={30} />
       </div>
     );
@@ -137,9 +137,9 @@ export function MatchGame({ words, state, record, flag, onReplay, onReview }) {
     const missed = words.filter((w) => mistakes.current.has(w.id));
     const acc = Math.round((total / (total + [...mistakes.current.values()].reduce((a, b) => a + b, 0))) * 100);
     return (
-      <div className="mg mg-end card">
-        <span className="mg-trophy">
-          <Trophy size={30} />
+      <div className="ses-end realm-card">
+        <span className="ses-cup">
+          <Trophy size={32} />
         </span>
         <b className="mg-final">{final.score.toLocaleString("vi-VN")}</b>
         {final.score > best && best > 0 && <span className="mg-record">Kỷ lục mới</span>}
@@ -183,10 +183,9 @@ export function MatchGame({ words, state, record, flag, onReplay, onReview }) {
   const tile = (side, w) => {
     const id = w.id;
     const cls =
-      "mg-tile" +
-      (done.has(id) ? " done" : "") +
-      (sel?.side === side && sel.id === id ? " sel" : "") +
-      (bad && bad[side === "en" ? 0 : 1] === id ? " bad" : "");
+      "realm-sub mg-tile" +
+      (done.has(id) ? " is-ok" : "") +
+      (bad && bad[side === "en" ? 0 : 1] === id ? " is-no" : sel?.side === side && sel.id === id ? " on" : "");
     return (
       <button key={side + id} className={cls} disabled={done.has(id)} onClick={() => pick(side, id)} data-silent lang={side === "en" ? "en" : "vi"}>
         {side === "en" ? w.w : shortVi(w.vi)}
@@ -195,8 +194,8 @@ export function MatchGame({ words, state, record, flag, onReplay, onReview }) {
   };
 
   return (
-    <div className="mg">
-      <div className="mg-bar">
+    <div className="ses">
+      <div className="ses-bar">
         <span className="mg-title">
           <Puzzle size={18} /> Ghép đôi
         </span>
@@ -218,7 +217,7 @@ export function MatchGame({ words, state, record, flag, onReplay, onReview }) {
           <Clock size={14} /> {Math.floor(secs / 60)}:{String(secs % 60).padStart(2, "0")}
         </span>
       </div>
-      <div className="mg-board" key={round}>
+      <div className="realm-card is-plain mg-board" key={round}>
         <div className="mg-col">{left.map((w) => tile("en", w))}</div>
         <div className="mg-col">{right.map((w) => tile("vi", w))}</div>
       </div>

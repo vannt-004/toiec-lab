@@ -1,0 +1,182 @@
+/* Trang Luyện viết (Writing.jsx, WritingPlus.jsx, writing-ui.jsx). Phần AI chữa bài và nút nhỏ .wt-btn: writing-ai.css.
+   Dáng thẻ, khối con, trạng thái lấy từ realm-card.css; ở đây chỉ có bố cục và cỡ chữ. */
+.writing-page { display: flex; flex-direction: column; gap: var(--card-gap); max-width: 1180px; }
+.wt-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+html body .wt-top .page-heading { margin: 0; }
+.wt-grid { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: var(--card-gap); align-items: start; }
+.wt-main { display: flex; flex-direction: column; gap: var(--card-gap); min-width: 0; }
+.wt-main > * { min-width: 0; }
+.wt-empty { margin: 0; padding: var(--card-pad); font: 500 15px/1.5 var(--font); color: var(--realm-ink); }
+.wt-hint { margin: 0; font: 500 13.5px/1.5 var(--font); color: var(--realm-ink); }
+.wt-vi { margin: 4px 0 0 !important; font: 500 14.5px/1.6 var(--font) !important; color: var(--realm-ink) !important; }
+.writing-page code { padding: 2px 8px; border-radius: 7px; background: color-mix(in srgb, var(--realm-lit) 18%, white); color: var(--realm-tone); font: 550 13.5px/1.5 var(--font); }
+
+/* ---------- 5 dạng bài ---------- */
+.wt-modes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; padding: 14px; }
+.edtech .wt-modes button { justify-content: flex-start; align-items: flex-start; gap: 10px; min-width: 0; margin: 0; padding: 12px; color: var(--realm-text); text-align: left; cursor: pointer; }
+.wt-modes svg { flex: none; margin-top: 1px; color: var(--realm-tone); }
+.wt-modes b { display: block; font: 650 14.5px/1.3 var(--font); }
+.edtech .wt-modes button.on b { color: var(--realm-tone); }
+.edtech .wt-modes small { margin: 3px 0 0; font: 500 13px/1.4 var(--font); color: var(--realm-ink); }
+
+/* ---------- Cột chọn đề ---------- */
+.wt-side {
+  position: sticky; top: 94px; display: flex; flex-direction: column; gap: 14px; box-sizing: border-box;
+  max-height: calc(100vh - 114px); padding: var(--card-pad); overflow-y: auto; scrollbar-width: thin;
+}
+.wt-side > * { flex: none; }
+.wt-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.edtech .wt-chips button { gap: 5px; min-height: 32px; margin: 0; padding: 4px 10px; color: var(--realm-text); font: 600 13.5px/1.2 var(--font); cursor: pointer; }
+.edtech .wt-chips button.on { color: var(--realm-tone); }
+.wt-chips b { font-weight: 600; color: var(--realm-ink); }
+/* chỉ danh sách đề cuộn; chủ đề và số đề đã xong luôn thấy */
+.wt-side > .wt-tasks { flex: 1 1 auto; min-height: 180px; overflow-y: auto; scrollbar-width: thin; margin-right: -4px; padding-right: 4px; }
+.wt-tasks { display: grid; align-content: start; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.edtech .wt-tasks button { width: 100%; justify-content: flex-start; gap: 10px; margin: 0; padding: 9px 12px; color: var(--realm-text); font: 550 14px/1.4 var(--font); text-align: left; cursor: pointer; }
+.wt-tasks span { flex: 1; min-width: 0; }
+.wt-tasks i { flex: none; width: 8px; height: 8px; border-radius: 50%; background: hsl(var(--h, 210) 60% 58%); }
+.wt-tasks svg { flex: none; }
+.edtech .wt-tasks button.done { color: #20713e; }
+.edtech .wt-tasks small { margin: 0; font: 600 13px/1.4 var(--font); color: var(--realm-ink); }
+.wt-dots { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+.wt-dots.realm-card { padding: 10px 12px; }
+.edtech .wt-dots [role="tab"] { min-width: 38px; min-height: 36px; margin: 0; padding: 4px 8px; color: var(--realm-text); font: 650 14.5px/1.2 var(--font); cursor: pointer; }
+/* câu đang mở mà đã chấm: giữ nền đúng/sai, viền theo trạng thái đang chọn */
+html[data-el] body .wt-dots .realm-sub.on { border-color: var(--realm-tone); }
+.wt-dots .wt-btn { margin-left: auto; }
+.wt-timer { display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; padding: 6px 8px 6px 12px; color: var(--realm-ink); }
+.wt-timer b { min-width: 54px; font: 650 16px/1.3 var(--font); font-variant-numeric: tabular-nums; color: var(--realm-text); }
+.wt-timer.over b { color: #b3261e; }
+.edtech .wt-timer .wt-btn { min-height: 30px; padding: 4px 9px; }
+.wt-seg { display: flex; flex-wrap: wrap; gap: 7px; }
+.wt-side .wt-btn { flex: 1 1 auto; }
+.wt-side :is(.wt-dots, .wt-timer) .wt-btn { flex: none; }
+.wt-side .wx-src { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.edtech .wx-src .wt-btn { padding-inline: 4px; }
+
+/* ---------- Đề bài ---------- */
+.wt-prompt, .wt-mail, .wt-task, .wt-model, .wt-sample.realm-card { padding: var(--card-pad); }
+.edtech :is(.wt-prompt, .wt-mail header) small { margin: 0; font: 600 14px/1.4 var(--font); color: var(--realm-tone); }
+.edtech .wt-prompt h3 { margin: 6px 0 0; font: 650 19px/1.4 var(--display, var(--font)); letter-spacing: -0.012em; }
+.wt-keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 14px; }
+.wt-keys > div { display: grid; gap: 2px; padding: var(--card-pad-sub); }
+.wt-keys b { font: 700 20px/1.3 var(--display, var(--font)); color: var(--realm-text); overflow-wrap: anywhere; }
+.wt-keys em { font: 500 13px/1.4 var(--font); color: var(--realm-ink); }
+.wt-keys span { font: 500 14.5px/1.45 var(--font); color: var(--realm-tone); }
+.wt-kw { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 12px; font: 500 14px/1.4 var(--font); color: var(--realm-ink); }
+.wt-mail header, .wt-sample header { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+.wt-mail dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 12px; margin: 0 0 12px; padding-bottom: 12px; border-bottom: 1px solid var(--realm-line); font: 500 14.5px/1.5 var(--font); }
+.wt-mail dt { font-weight: 600; color: var(--realm-ink); }
+.wt-mail dd { margin: 0; color: var(--realm-text); }
+.wt-mail p, .wt-sample p, .wt-task-top p { margin: 0 0 8px; font: 450 16px/1.7 var(--font); color: var(--realm-text); }
+/* câu dịch nằm sát câu gốc, cách đoạn sau */
+:is(.wt-mail, .wt-sample) p:has(+ .wt-vi) { margin-bottom: 0; }
+:is(.wt-mail, .wt-sample) .wt-vi { margin: 2px 0 12px !important; }
+:is(.wt-mail, .wt-sample) > div:last-child p:last-child { margin-bottom: 0 !important; }
+
+.wt-task { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.wt-task-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px 16px; }
+.wt-task-top > div:first-child { flex: 1; min-width: 220px; }
+.wt-task strong { font: 650 19px/1.3 var(--display, var(--font)); color: var(--realm-text); }
+.wt-help { margin: 0; padding: var(--card-pad-sub); }
+.wt-help summary { display: flex; align-items: center; gap: 8px; color: var(--realm-tone); font: 600 14.5px/1.4 var(--font); cursor: pointer; }
+.wt-help ul { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.wt-help li { font: 500 14.5px/1.5 var(--font); color: var(--realm-ink); }
+.wt-help li b { margin-right: 6px; font-weight: 600; color: var(--realm-text); }
+.wt-outline { display: grid; margin: 10px 0 14px; }
+.wt-outline > div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 4px 12px; padding: 9px 0; font: 500 14px/1.5 var(--font); }
+.wt-outline > div + div { border-top: 1px solid color-mix(in srgb, var(--realm-line) 65%, transparent); }
+.wt-outline b { font-weight: 650; color: var(--realm-text); }
+.wt-outline span { color: var(--realm-ink); }
+.wt-outline code { grid-column: 2; justify-self: start; }
+.wt-help .wt-ideas { margin: 10px 0; padding-left: 18px; }
+.wt-ideas li { list-style: disc; color: var(--realm-text); }
+
+/* ---------- Ô viết và kết quả kiểm tra ---------- */
+.wt-editor { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: var(--card-pad); }
+.wt-editor textarea {
+  width: 100%; box-sizing: border-box; min-height: 90px; padding: 12px 14px; resize: vertical; border: 1px solid var(--realm-line); border-radius: 10px;
+  background: rgb(255 255 255 / 0.8); color: var(--realm-text); font: 450 16px/1.7 var(--font);
+}
+.wt-editor textarea:focus { border-color: var(--realm-tone); }
+.wt-editor-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+.wt-editor-foot > span { font: 500 14px/1.4 var(--font); color: var(--realm-ink); font-variant-numeric: tabular-nums; }
+.wt-editor-foot > span.ok { color: #20713e; }
+.wt-editor-btns { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+.wt-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.wt-actions span { font: 550 13.5px/1.4 var(--font); color: #20713e; }
+.wt-feedback, .wt-review { padding: var(--card-pad-sub); }
+.wt-feedback strong { display: block; margin-bottom: 8px; font: 650 15.5px/1.4 var(--font); color: var(--realm-text); }
+.wt-feedback ul { display: grid; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.wt-feedback li { display: flex; align-items: flex-start; gap: 8px; font: 500 14.5px/1.5 var(--font); color: var(--realm-text); }
+.wt-feedback li svg { flex: none; margin-top: 3px; }
+.wt-feedback li.ok svg { color: #2f9e58; }
+.wt-feedback li.warn svg { color: #b57a00; }
+.wt-feedback li.bad svg { color: #cf4a35; }
+.edtech .wt-feedback small { display: block; margin: 0; font: 500 13.5px/1.5 var(--font); color: var(--realm-ink); }
+.edtech .wt-feedback .wt-note { margin-top: 10px; }
+.wt-review h4, .wt-sample h4 { display: flex; align-items: center; gap: 8px; margin: 0; font: 650 16px/1.4 var(--display, var(--font)); color: var(--realm-text); }
+.wt-review h4 { margin-bottom: 8px; }
+.wt-review h4 svg { flex: none; color: var(--realm-tone); }
+.wt-review label { display: flex; align-items: center; gap: 9px; padding: 4px 0; font: 500 14.5px/1.45 var(--font); color: var(--realm-text); cursor: pointer; }
+.wt-model { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.wt-sample.realm-sub { padding: var(--card-pad-sub); }
+.wt-sample-toggle { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.edtech .wt-sample-toggle small { margin: 0; font: 500 14px/1.4 var(--font); color: var(--realm-ink); }
+.wt-nav { display: flex; justify-content: space-between; gap: 10px; padding: 10px 12px; }
+
+/* ---------- Nhập vai hội thoại ---------- */
+.wd-roles, .wd-opts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 12px; font: 500 14px/1.4 var(--font); color: var(--realm-ink); }
+.wd-opts { gap: 6px 18px; }
+.wd-opts label { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; }
+.wd-chat { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin: 0; padding: var(--card-pad); list-style: none; }
+.wd-line { display: grid; gap: 3px; max-width: 82%; animation: wa-in 0.25s ease; }
+.wd-line.them { justify-self: start; }
+.wd-line.me { justify-self: end; justify-items: end; }
+.wd-who { padding: 0 4px; font: 650 13px/1.4 var(--font); color: var(--realm-ink); }
+.wd-bubble { display: grid; gap: 4px; padding: 10px 14px; }
+html[data-el] body .wd-line.me .wd-bubble { background: color-mix(in srgb, var(--realm-3) 26%, white); }
+html[data-el] body .wd-line.me.now .wd-bubble { min-width: min(320px, 100%); border: 1px dashed var(--realm-tone); background: #fff; }
+.wd-bubble p { margin: 0; font: 450 15.5px/1.6 var(--font); color: var(--realm-text); }
+.wd-bubble .wd-vi { display: flex; align-items: flex-start; gap: 6px; font-size: 14px; color: var(--realm-ink); }
+.wd-vi svg { flex: none; margin-top: 4px; }
+.wd-bubble .wd-orig { font-size: 14.5px; }
+.edtech .wd-orig small { display: inline-block; margin: 0 4px 0 0; padding: 1px 7px; border: 1px solid var(--realm-line); border-radius: 7px; background: #fff; font: 600 13px/1.4 var(--font); color: var(--realm-ink); }
+.wd-bubble .wd-turn { font-weight: 650; color: var(--realm-tone); }
+.wd-sugg { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 2px; font: 500 13.5px/1.4 var(--font); color: var(--realm-ink); }
+.wd-sugg code { cursor: help; }
+.edtech .wd-spk { width: 24px; height: 24px; min-height: 0; margin: 0; padding: 0; vertical-align: -5px; border: 0; background: color-mix(in srgb, var(--realm-lit) 20%, white); color: var(--realm-tone); cursor: pointer; }
+.wd-end { height: 0; }
+.wd-self { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: var(--card-pad-sub); font: 500 14.5px/1.4 var(--font); color: var(--realm-text); }
+.wd-done { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: var(--card-pad); color: #20713e; }
+.wd-done > div { flex: 1; min-width: 200px; }
+.wd-done > div b { font: 650 17px/1.3 var(--display, var(--font)); }
+.edtech .wd-done > div small { margin: 2px 0 0; font: 500 14px/1.45 var(--font); color: var(--realm-ink); }
+
+/* ---------- Viết với cụm từ ---------- */
+.wx-score { margin-left: 6px; }
+.edtech .wt-prompt .wx-target { font-size: 22px; line-height: 1.35; overflow-wrap: anywhere; }
+.wx-vi { margin: 4px 0 0; font: 600 15.5px/1.5 var(--font); color: var(--realm-tone); }
+.wx-use { margin: 4px 0 0; font: 500 14px/1.5 var(--font); color: var(--realm-ink); }
+.wx-task { margin: 10px 0 0; font: 650 15px/1.5 var(--font); color: var(--realm-text); }
+.wx-ctx { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; font: 500 14px/1.4 var(--font); color: var(--realm-ink); }
+.wx-ctx .wt-btn { margin-left: auto; }
+.wx-ex { margin: 12px 0 0; padding: var(--card-pad-sub); font: italic 450 15px/1.6 var(--font); color: var(--realm-text); }
+
+@media (max-width: 1100px) {
+  .wt-modes { display: flex; flex-wrap: wrap; }
+  .wt-modes button { flex: 1 1 200px; }
+}
+@media (max-width: 900px) {
+  .wt-grid { grid-template-columns: minmax(0, 1fr); }
+  .wt-side { position: static; max-height: none; }
+  .wt-side > .wt-tasks { max-height: 260px; }
+}
+@media (max-width: 640px) {
+  .wt-modes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .wt-modes button { flex: none; width: 210px; }
+  .wd-line { max-width: 94%; }
+  .wt-editor-btns { width: 100%; }
+  #view .wt-editor-btns > button { flex: 1 1 auto; padding-inline: 12px; white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) { .wd-line { animation: none; } }

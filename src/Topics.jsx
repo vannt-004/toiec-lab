@@ -179,34 +179,34 @@ export function TopicPanel({ tkey, words, list, state, start, open }) {
   const Icon = ICONS[topic.icon] || Shapes;
   const todo = list.filter((w) => status(state.srs?.[w.id]) !== "known");
   return (
-    <section className="tp-detail tp-inline" style={{ "--h": topic.hue }}>
-      <header className="tp-hero">
-        <span className="tp-icon big">
-          <Icon size={30} />
+    <section className="tp-panel">
+      <header className="realm-sub tp-head">
+        <span className="tp-ico">
+          <Icon size={24} />
         </span>
         <div>
           <h2>{topic.name}</h2>
           <p>{topic.desc}</p>
-          <div className="tp-progress">
-            <div className="tp-bar">
-              <i style={{ width: `${list.length ? (c.known / list.length) * 100 : 0}%` }} />
-            </div>
+          <span className="realm-bar">
+            <i style={{ width: `${list.length ? (c.known / list.length) * 100 : 0}%` }} />
+          </span>
+          <div className="tp-counts">
             <span>
               {c.known}/{list.length} đã thuộc · {c.review} đang ôn · {c.new} chưa học
             </span>
             {texts && (
-              <span className="tp-cover">
-                <BookOpenText size={12} /> {covered.size}/{list.length}
+              <span>
+                <BookOpenText size={14} /> {covered.size}/{list.length}
               </span>
             )}
           </div>
         </div>
         <div className="tp-actions">
-          <button className="primary" disabled={!todo.length} onClick={() => start("flash", todo.slice(0, 20))}>
+          <button className="btn" disabled={!todo.length} onClick={() => start("flash", todo.slice(0, 20))}>
             <Layers size={16} /> Học {Math.min(20, todo.length)} thẻ
           </button>
           <button
-            className="ghost"
+            className="btn ghost"
             disabled={list.length < 4}
             onClick={() => start("quiz", Object.assign(shuffled(list).slice(0, 15), { mode: "en" }))}
           >
@@ -215,7 +215,7 @@ export function TopicPanel({ tkey, words, list, state, start, open }) {
         </div>
       </header>
       {texts ? (
-        <a className="tp-readlink" href={`#/reading?t=${tkey}`}>
+        <a className="realm-sub tp-readlink" href={`#/reading?t=${tkey}`}>
           <span className="tp-readthumbs">
             {[...texts.passages.slice(0, 2), ...texts.dialogues.slice(0, 1)].map((x, i) => (
               <Illust key={i} title={x.title} topic={tkey} hue={topic.hue} kind={i === 2 ? "dialogue" : "passage"} />
@@ -226,7 +226,7 @@ export function TopicPanel({ tkey, words, list, state, start, open }) {
               <BookOpenText size={15} /> Bài đọc
             </b>
             <small>
-              {texts.passages.length} <BookOpenText size={12} /> · {texts.dialogues.length} <MessageSquareText size={12} />
+              {texts.passages.length} <BookOpenText size={14} /> · {texts.dialogues.length} <MessageSquareText size={14} />
             </small>
           </span>
           <ChevronRight size={18} />

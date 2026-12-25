@@ -3,21 +3,20 @@ import { result as logResult } from "./study-log.js";
 import {
   Play, Pause, RotateCcw, RotateCw, Repeat, ChevronLeft, ChevronRight, Check, Eye, Lightbulb,
   PenLine, ListChecks, FileText, Keyboard, CheckCircle2, XCircle, Shuffle, Image as ImageIcon, RefreshCw, Volume2,
-  BookOpen, X, Languages, ChevronDown, Trophy,
+  BookOpen, Languages, ChevronDown, Trophy, Clock, ScrollText,
 } from "lucide-react";
 import { Title, say } from "./shared.jsx";
 import { TOPICS, OTHER } from "./topics.js";
-import LISTEN_VOCAB from "./listen/vocab.json";
+import { AUDIO, IMG, LISTEN_KEY as KEY, LISTEN_VOCAB, loadListen as loadData, viLoader } from "./listen/source.js";
 import { classifyItem, topicInfo } from "./listen/topic.js";
-import { Lottie } from "./lottie.jsx";
+import { ElementIcon } from "./ElementIcon.jsx";
+import { RealmHead, RealmReward, Seal, useElementPower } from "./Realm.jsx";
 import { buildUnits, rmsFrames, speechChunks, alignUnits, compare, clozeMask, hintOf, normWord } from "./listen/model.js";
 import "./listening.css";
 import { celebrate } from "./sound.js";
 import { ListenExam, bestExam, examMinutes } from "./ListenExam.jsx";
 import "./listen-hub.css";
 
-const MEDIA = "listening/";
-const KEY = "ets-listening-v1";
 const PARTS = {
   1: ["Part 1", "Mô tả tranh"],
   2: ["Part 2", "Hỏi – đáp"],
@@ -37,19 +36,15 @@ const TABS = [
   ["script", "Transcript", FileText, "Transcript"],
 ];
 
-let dataPromise = null;
-const loadData = () => (dataPromise ??= import("./listen/data.json").then((m) => m.default));
-
-/* Bản dịch tiếng Việt + giải thích đáp án: mỗi đề một file (src/listen/vi/T01.json…), chỉ tải khi mở bài của đề đó. */
-const VI_FILES = import.meta.glob("./listen/vi/T*.json", { import: "default" });
+/* Bản dịch tiếng Việt + giải thích đáp án (xem listen/source.js) */
 const viCache = {};
 function useVi(item) {
-  const path = `./listen/vi/${item.id.slice(0, 3)}.json`;
+  const path = item.id.slice(0, 3);
   const [all, setAll] = useState(() => viCache[path]);
   useEffect(() => {
-    if (viCache[path] || !VI_FILES[path]) return setAll(viCache[path]);
+    if (viCache[path] || !viLoader(path)) return setAll(viCache[path]);
     let alive = true;
-    VI_FILES[path]().then(
+    viLoader(path)().then(
       (d) => {
         viCache[path] = d;
         if (alive) setAll(d);
@@ -79,7 +74,7 @@ const richWhy = (s) =>
 function Explain({ text, open = true }) {
   if (!text) return null;
   return (
-    <details className="ls-why" lang="vi" open={open}>
+    <details className="ls-why realm-sub is-warn" lang="vi" open={open}>
       <summary className="ls-why-h">
         <Lightbulb size={13} /> Giải thích <ChevronDown size={14} className="ls-why-chev" />
       </summary>
@@ -166,7 +161,7 @@ function useAudio(item, rate) {
       alive = true,
       raf = 0,
       last = 0;
-    const src = MEDIA + "audio/" + item.audio;
+    const src = AUDIO + item.audio;
     setSt({ ready: false, playing: false, time: 0, dur: 0, error: "" });
     setSegs(null);
     setRng(null);
@@ -290,7 +285,7 @@ function PlayerBar({ a, rate, setRate }) {
     a.seek(((e.clientX - r.left) / r.width) * a.dur);
   };
   return (
-    <div className="ls-player" role="group" aria-label="Trình phát">
+    <div className="realm-card is-plain ls-player" role="group" aria-label="Trình phát">
       <button type="button" className="ls-play" onClick={a.toggle} disabled={!a.ready} aria-label={a.playing ? "Tạm dừng" : "Phát"}>
         {a.playing ? <Pause size={18} /> : <Play size={18} />}
       </button>
@@ -360,11 +355,11 @@ function QuizPanel({ item, a, saved, onSave, vi, showVi, setShowVi }) {
   const tv = (q) => (viOn ? vi.qs?.[q.q] : null);
   return (
     <div className={"ls-quiz p" + item.part}>
-      {item.image && <img className="ls-photo" src={MEDIA + "img/" + item.image} alt={`Tranh câu ${item.q}`} />}
+      {item.image && <img className="ls-photo realm-sub" src={IMG + item.image} alt={`Tranh câu ${item.q}`} />}
       <div className="ls-quiz-main">
       {item.graphic && (
         <figure className="ls-graphic">
-          <img src={MEDIA + "img/" + item.graphic} alt="Biểu đồ / hình đi kèm" />
+          <img className="realm-sub" src={IMG + item.graphic} alt="Biểu đồ / hình đi kèm" />
           <figcaption>
             <ImageIcon size={13} /> Hình đi kèm câu “Look at the graphic”
           </figcaption>
@@ -390,7 +385,13 @@ function QuizPanel({ item, a, saved, onSave, vi, showVi, setShowVi }) {
               const seg = done && item.part <= 2 ? lineSeg(k) : null;
               return (
                 <div key={k} className={"ls-opt " + st}>
-                  <button type="button" disabled={done} onClick={() => setPicks((p) => ({ ...p, [q.q]: k }))} aria-pressed={picks[q.q] === k}>
+                  <button
+                    type="button"
+                    className={"realm-sub" + (st === "right" ? " is-ok" : st === "wrong" ? " is-no" : st ? " on" : "")}
+                    disabled={done}
+                    onClick={() => setPicks((p) => ({ ...p, [q.q]: k }))}
+                    aria-pressed={picks[q.q] === k}
+                  >
                     <span className="ls-bub">{k}</span>
                     {reveal && (
                       <span className="ls-otext">
@@ -419,7 +420,7 @@ function QuizPanel({ item, a, saved, onSave, vi, showVi, setShowVi }) {
             <span className={"ls-result " + (ok === qs.length ? "good" : ok ? "mid" : "bad")}>
               Đúng {ok}/{qs.length}
             </span>
-            <button type="button" onClick={reset}>
+            <button type="button" className="rp-row-go" onClick={reset}>
               <RefreshCw size={14} /> Làm lại
             </button>
           </>
@@ -429,7 +430,7 @@ function QuizPanel({ item, a, saved, onSave, vi, showVi, setShowVi }) {
               <Check size={15} /> Kiểm tra
             </button>
             {vi && item.part > 2 && (
-              <button type="button" className={showVi ? "on" : ""} aria-pressed={!!showVi} onClick={() => setShowVi(!showVi)} title="Dịch câu hỏi và phương án sang tiếng Việt">
+              <button type="button" className={"rp-row-go" + (showVi ? " on" : "")} aria-pressed={!!showVi} onClick={() => setShowVi(!showVi)} title="Dịch câu hỏi và phương án sang tiếng Việt">
                 <Languages size={14} /> {showVi ? "Ẩn bản dịch" : "Dịch câu hỏi"}
               </button>
             )}
@@ -652,7 +653,7 @@ function DictPanel({ item, a, saved, onSave, settings, setSettings, apiRef }) {
       {!timed && <p className="ls-note">Đang tách câu theo audio… Trong lúc chờ, nút nghe sẽ phát cả bài.</p>}
 
       {line && (
-        <section className="ls-card" aria-label={`Câu ${cur + 1} trên ${lines.length}`}>
+        <section className="ls-card realm-sub" aria-label={`Câu ${cur + 1} trên ${lines.length}`}>
           <header>
             <span className="ls-count">
               Câu {cur + 1}/{lines.length}
@@ -721,11 +722,11 @@ function DictPanel({ item, a, saved, onSave, settings, setSettings, apiRef }) {
             ) : (
               <>
                 {full && (
-                  <button type="button" onClick={() => setHint({ ...hint, [cur]: true })} disabled={hint[cur]}>
+                  <button type="button" className="rp-row-go" onClick={() => setHint({ ...hint, [cur]: true })} disabled={hint[cur]}>
                     <Lightbulb size={14} /> Gợi ý chữ cái đầu
                   </button>
                 )}
-                <button type="button" onClick={doCheck} title="Chấm luôn và hiện đáp án">
+                <button type="button" className="rp-row-go" onClick={doCheck} title="Chấm luôn và hiện đáp án">
                   <Eye size={14} /> Xem đáp án
                 </button>
                 <span className="sp" />
@@ -739,16 +740,16 @@ function DictPanel({ item, a, saved, onSave, settings, setSettings, apiRef }) {
       )}
 
       {finished && (
-        <div className="ls-summary" role="status">
+        <div className={"ls-summary realm-sub " + (avg >= 90 ? "is-ok" : avg >= 60 ? "is-warn" : "is-no")} role="status">
           <b>Hoàn thành bài chép: trung bình {avg}%</b>
           <span>{avg >= 90 ? "Rất tốt! Thử tăng tốc độ phát hoặc chuyển sang mức khó hơn." : avg >= 60 ? "Khá. Nghe lại các câu điểm thấp bên dưới." : "Hãy giảm tốc độ 0.75× và nghe từng câu nhiều lần."}</span>
-          <button type="button" onClick={() => (setInputs({}), setChecked({}), setHint({}), setCur(0))}>
+          <button type="button" className="rp-row-go" onClick={() => (setInputs({}), setChecked({}), setHint({}), setCur(0))}>
             <RefreshCw size={14} /> Chép lại
           </button>
         </div>
       )}
 
-      <ol className="ls-lines">
+      <ol className="ls-lines rp-table">
         {lines.map((l, i) => (
           <li key={i} className={(i === cur ? "cur " : "") + (checked[i] != null ? "done" : "")}>
             <button type="button" onClick={() => setCur(i)}>
@@ -809,7 +810,7 @@ function ScriptPanel({ item, a, vi, showVi, setShowVi }) {
   const tq = (q) => (on ? vi.qs?.[q] : null);
   const bar = vi && (
     <div className="ls-script-bar" lang="vi">
-      <button type="button" className={on ? "on" : ""} aria-pressed={on} onClick={() => setShowVi(!showVi)} title="Hiện / ẩn bản dịch tiếng Việt">
+      <button type="button" className={"rp-row-go" + (on ? " on" : "")} aria-pressed={on} onClick={() => setShowVi(!showVi)} title="Hiện / ẩn bản dịch tiếng Việt">
         <Languages size={14} /> {on ? "Ẩn bản dịch" : "Hiện bản dịch"}
       </button>
     </div>
@@ -839,7 +840,7 @@ function ScriptPanel({ item, a, vi, showVi, setShowVi }) {
           </p>
         ))}
         <Explain text={vi?.qs?.[item.q]?.why} />
-        <p className="ls-meta">Giọng đọc: {item.speakers.join(" · ") || "—"} · Bôi đen từ bất kỳ để tra nghĩa.</p>
+        <p className="ls-meta">{item.speakers.length > 0 && <>Giọng đọc: {item.speakers.join(" · ")} · </>}Bôi đen từ bất kỳ để tra nghĩa.</p>
       </div>
     );
   }
@@ -877,7 +878,7 @@ function ScriptPanel({ item, a, vi, showVi, setShowVi }) {
           <Explain text={vi?.qs?.[q.q]?.why} />
         </div>
       ))}
-      <p className="ls-meta">Giọng đọc: {item.speakers.join(" · ") || "—"} · Bấm vào câu để nghe lại · Bôi đen từ để tra nghĩa.</p>
+      <p className="ls-meta">{item.speakers.length > 0 && <>Giọng đọc: {item.speakers.join(" · ")} · </>}Bấm vào câu để nghe lại · Bôi đen từ để tra nghĩa.</p>
     </div>
   );
 }
@@ -920,7 +921,7 @@ function VocabPanel({ item, a }) {
   };
   if (!list.length)
     return (
-      <p className="ls-note">
+      <p className="rp-empty realm-sub">
         Bài này không có ô từ vựng trong sách. Mở <b>Transcript</b> và bôi đen từ bất kỳ để tra nghĩa.
       </p>
     );
@@ -932,11 +933,11 @@ function VocabPanel({ item, a }) {
           <input type="checkbox" checked={hide} onChange={(e) => (setHide(e.target.checked), setShown({}))} /> Ẩn nghĩa để tự kiểm tra
         </label>
         <span className="sp" />
-        <a className="ls-link" href="#/vocab" title="Các từ này đã được thêm vào kho Từ vựng (lọc Part 1–4)">
+        <a className="ls-link" href="#/vocab" title="Các từ này đã được thêm vào kho Từ vựng (lọc Part 1–4), trừ từ đã có ở ETS 2026 và từ quá cơ bản hoặc ít gặp">
           <BookOpen size={14} /> Mở kho Từ vựng
         </a>
       </div>
-      <ul className="ls-vlist">
+      <ul className="ls-vlist rp-table">
         {list.map((v, i) => {
           const seg = segFor(v.ex);
           const open = !hide || shown[i];
@@ -949,6 +950,11 @@ function VocabPanel({ item, a }) {
                 <b lang="en">{v.w}</b>
                 {v.pos && <span className="ls-pos">{v.pos}</span>}
                 {v.ipa && <span className="ls-ipa">{v.ipa}</span>}
+                {v.dup && (
+                  <span className="ls-dup" title="Từ này đã có trong kho từ vựng ETS 2026 nên không lặp lại trong kho của bộ này">
+                    Đã có ở ETS 2026
+                  </span>
+                )}
                 {open ? (
                   <span className="ls-vi">{v.vi}</span>
                 ) : (
@@ -971,6 +977,7 @@ function VocabPanel({ item, a }) {
                   </button>
                   <span>
                     <Highlight text={v.ex} term={v.w} />
+                    {open && <Vi>{v.exVi}</Vi>}
                   </span>
                 </p>
               )}
@@ -1014,7 +1021,7 @@ function ItemView({ item, prev, next, store, update, tab }) {
   const nav = (x) => x && go({ id: x.id, tab });
   const q = new URLSearchParams(location.hash.split("?")[1] || "");
   return (
-    <div className="ls">
+    <div className="ls rp">
       <div className="ls-top">
         <a className="ls-back" href={`#/listening?t=${item.test}&p=${item.part}`} aria-label="Về danh sách bài">
           <ChevronLeft size={16} /> <span>Danh sách</span>
@@ -1041,53 +1048,55 @@ function ItemView({ item, prev, next, store, update, tab }) {
         </button>
       </div>
       <PlayerBar a={a} rate={rate} setRate={(r) => setSettings({ rate: r })} />
-      <div className="ls-tabs" role="tablist">
-        {TABS.map(([k, name, Icon, short]) => (
-          <a
-            key={k}
-            role="tab"
-            aria-selected={tab === k}
-            className={tab === k ? "on" : ""}
-            href={`#/listening?${new URLSearchParams({ id: item.id, tab: k })}`}
-            onClick={() => q.get("tab") !== k && a.stop()}
-          >
-            <Icon size={15} />
-            <span className="ls-tab-l">{name}</span>
-            <span className="ls-tab-s">{short}</span>
-            {k === "vocab" && vocabOf(item).length > 0 && <small className="ls-tabn">{vocabOf(item).length}</small>}
-          </a>
-        ))}
-      </div>
-      {tab === "dict" ? (
-        <DictPanel
-          key={settings.level || "easy"}
-          item={item}
-          a={a}
-          saved={store.dict[item.id]}
-          onSave={(v) => update((s) => ({ ...s, dict: { ...s.dict, [item.id]: v } }))}
-          settings={settings}
-          setSettings={setSettings}
-          apiRef={dictApi}
-        />
-      ) : tab === "vocab" ? (
-        <VocabPanel item={item} a={a} />
-      ) : tab === "script" ? (
-        <ScriptPanel item={item} a={a} vi={vi} showVi={settings.viScript !== false} setShowVi={(v) => setSettings({ viScript: v })} />
-      ) : (
-        <QuizPanel
-          key={item.id}
-          item={item}
-          a={a}
-          saved={store.quiz[item.id]}
-          onSave={(v) => update((s) => ({ ...s, quiz: { ...s.quiz, [item.id]: v } }))}
-          vi={vi}
-          showVi={!!settings.viQuiz}
-          setShowVi={(v) => setSettings({ viQuiz: v })}
-        />
-      )}
+      <section className="realm-card is-plain ls-body">
+        <div className="rp-tabs ls-itabs" role="tablist">
+          {TABS.map(([k, name, Icon, short]) => (
+            <a
+              key={k}
+              role="tab"
+              aria-selected={tab === k}
+              className={tab === k ? "on" : ""}
+              href={`#/listening?${new URLSearchParams({ id: item.id, tab: k })}`}
+              onClick={() => q.get("tab") !== k && a.stop()}
+            >
+              <Icon size={17} />
+              <span className="ls-tab-l">{name}</span>
+              <span className="ls-tab-s">{short}</span>
+              {k === "vocab" && vocabOf(item).length > 0 && <small className="ls-tabn">{vocabOf(item).length}</small>}
+            </a>
+          ))}
+        </div>
+        {tab === "dict" ? (
+          <DictPanel
+            key={settings.level || "easy"}
+            item={item}
+            a={a}
+            saved={store.dict[item.id]}
+            onSave={(v) => update((s) => ({ ...s, dict: { ...s.dict, [item.id]: v } }))}
+            settings={settings}
+            setSettings={setSettings}
+            apiRef={dictApi}
+          />
+        ) : tab === "vocab" ? (
+          <VocabPanel item={item} a={a} />
+        ) : tab === "script" ? (
+          <ScriptPanel item={item} a={a} vi={vi} showVi={settings.viScript !== false} setShowVi={(v) => setSettings({ viScript: v })} />
+        ) : (
+          <QuizPanel
+            key={item.id}
+            item={item}
+            a={a}
+            saved={store.quiz[item.id]}
+            onSave={(v) => update((s) => ({ ...s, quiz: { ...s.quiz, [item.id]: v } }))}
+            vi={vi}
+            showVi={!!settings.viQuiz}
+            setShowVi={(v) => setSettings({ viQuiz: v })}
+          />
+        )}
+      </section>
       <div className="ls-foot-nav">
         {prev ? (
-          <button type="button" onClick={() => nav(prev)}>
+          <button type="button" className="rp-row-go" onClick={() => nav(prev)}>
             <ChevronLeft size={15} /> {label(prev)}
           </button>
         ) : (
@@ -1104,6 +1113,8 @@ function ItemView({ item, prev, next, store, update, tab }) {
   );
 }
 
+const fmtSecs = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+
 /* ---------------- trang tổng ---------------- */
 function itemStatus(x, store) {
   const qz = store.quiz[x.id],
@@ -1115,10 +1126,13 @@ function itemStatus(x, store) {
   };
 }
 
+// t: số đề hoặc "all" (mọi đề, để lọc bài theo Part/chủ đề và luyện ngẫu nhiên).
 function Hub({ data, flat, store, t, p, topic }) {
+  const every = t === "all";
   const test = data.find((x) => x.test === t) || data[0];
+  const mixed = every || !!topic;
   const inPart = flat.filter((x) => x.part === p);
-  const items = topic ? inPart.filter((x) => x.topic === topic) : inPart.filter((x) => x.test === test.test);
+  const items = topic ? inPart.filter((x) => x.topic === topic) : every ? inPart : inPart.filter((x) => x.test === test.test);
   const counts = new Map();
   for (const x of inPart) counts.set(x.topic, (counts.get(x.topic) || 0) + 1);
   const quizDone = Object.values(store.quiz);
@@ -1126,111 +1140,183 @@ function Hub({ data, flat, store, t, p, topic }) {
     qOk = quizDone.reduce((s, x) => s + x.ok, 0);
   const dicts = Object.values(store.dict).filter((x) => x.best != null);
   const lastItem = store.last && flat.find((x) => x.id === store.last);
-  const practiced = flat.filter((x) => store.quiz[x.id] || store.dict[x.id]).length;
+  const isDone = (x) => !!(store.quiz[x.id] || store.dict[x.id]);
+  const practiced = flat.filter(isDone).length;
   const pickRandom = () => {
-    const pool = items.filter((x) => !store.quiz[x.id] && !store.dict[x.id]);
+    const pool = items.filter((x) => !isDone(x));
     const list = pool.length ? pool : items;
     go({ id: list[Math.floor(Math.random() * list.length)].id });
   };
-  const href = (o) => "#/listening?" + new URLSearchParams(Object.entries({ t: test.test, p, topic, ...o }).filter(([, v]) => v)).toString();
+  const href = (o) => "#/listening?" + new URLSearchParams(Object.entries({ t: every ? "all" : test.test, p, topic, ...o }).filter(([, v]) => v)).toString();
   const info = topic && topicInfo(topic);
-  const best = bestExam(store, test.test);
-  const exams = Object.values(store.exams || {}).flat();
   const partQ = (k) => test.items.filter((x) => x.part === k).reduce((s, x) => s + questionsOf(x).length, 0);
-  const rail = useRef(null);
-  useEffect(() => {
-    // thanh đề nằm ngang trên điện thoại: đưa đề đang chọn vào giữa
-    const box = rail.current,
-      on = box?.querySelector(".on");
-    if (box && on && box.scrollWidth > box.clientWidth) box.scrollLeft += on.getBoundingClientRect().left - box.getBoundingClientRect().left - (box.clientWidth - on.offsetWidth) / 2;
-  }, [t, topic]);
+  const power = useElementPower("thuy");
+  const [showAll, setShowAll] = useState(false);
+  const hist = Object.entries(store.exams || {})
+    .flatMap(([n, list]) => list.map((e) => ({ ...e, test: +n })))
+    .sort((a, b) => b.at - a.at);
+  const grid = useRef(null);
+  // chờ App đưa trang mới lên đầu (main.jsx) rồi mới cuộn xuống danh sách bài
+  const showGrid = () => setTimeout(() => grid.current?.scrollIntoView({ block: "start", behavior: "smooth" }), 120);
+  const note = [
+    `${data.length} đề`,
+    `đã luyện ${practiced}/${flat.length} bài`,
+    qTotal > 0 && `đúng ${Math.round((qOk / qTotal) * 100)}% của ${qTotal.toLocaleString("vi-VN")} câu`,
+    dicts.length > 0 && `chép chính tả trung bình ${Math.round(dicts.reduce((s, x) => s + x.best, 0) / dicts.length)}%`,
+  ];
   return (
-    <div className="ls lh">
-      <Title title="Luyện nghe">Làm đề, nghe & trả lời từng bài, chép chính tả · ETS 2026 · 10 đề</Title>
+    <div className="ls lh rp">
+      <RealmHead el="thuy" title="Luyện nghe" power={power} note={note.filter(Boolean).join(" · ")} />
 
-      <section className="lh-top">
-        <div className="lh-exam">
-          <span className="lh-pool" title={`Đã luyện ${practiced}/${flat.length} bài`}>
-            <Lottie name="water" progress={practiced / (flat.length || 1)} growMs={1600} label={`Đã luyện ${practiced}/${flat.length} bài`} />
-            <b>{Math.round((practiced / (flat.length || 1)) * 100)}%</b>
-          </span>
-          <div className="lh-exam-t">
-            <small>Test {test.test}</small>
-            <b>Full test</b>
-            <span>
-              100 câu · {examMinutes(test.items)} phút
-            </span>
-            <div className="lh-exam-parts">
-              {[1, 2, 3, 4].map((k) => (
-                <a key={k} href={`#/listening?exam=${test.test}&parts=${k}`}>
-                  {PARTS[k][0]} <small>{partQ(k)} câu</small>
+      <div className="rp-top">
+        <section className="realm-card rp-pick" aria-label="Chọn đề và Part">
+          <nav className="rp-cells" aria-label="Chọn đề">
+            {data.map((d) => {
+              const n = d.items.filter(isDone).length, b = bestExam(store, d.test), on = !mixed && d.test === test.test;
+              return (
+                <a key={d.test} className={"rp-cell" + (on ? " on" : "")} aria-current={on ? "true" : undefined} aria-label={`Đề ${d.test}, đã luyện ${n}/${d.items.length} bài`} href={href({ t: d.test, topic: "" })}>
+                  {on && <Seal el="thuy" />}
+                  <b>{d.test}</b>
+                  {b ? (
+                    <small title={`Full test cao nhất: ${b.ok}/100${b.scaled ? ` · ≈${b.scaled} điểm` : ""}`}>
+                      <Trophy size={11} /> {b.ok}
+                    </small>
+                  ) : (
+                    <span className="rp-done" title={`Đã luyện ${n}/${d.items.length} bài`}>
+                      <i style={{ width: (n / d.items.length) * 100 + "%" }} />
+                    </span>
+                  )}
                 </a>
-              ))}
-            </div>
-          </div>
-          <div className="lh-exam-go">
-            {best && (
-              <span className="lh-best" title="Kết quả full test cao nhất của đề này">
-                <Trophy size={14} /> {best.ok}/100{best.scaled ? ` · ≈${best.scaled}` : ""}
-              </span>
-            )}
-            <a className="btn" href={`#/listening?exam=${test.test}`}>
-              <Play size={16} /> Làm đề
+              );
+            })}
+            <a className={"rp-cell all" + (every && !topic ? " on" : "")} aria-current={every && !topic ? "true" : undefined} href={href({ t: "all", topic: "" })}>
+              {every && !topic && <Seal el="thuy" />}
+              Tất cả
             </a>
-          </div>
-        </div>
-        <div className="lh-kpis">
-          <div>
-            <b>{qTotal}</b>
-            <span>câu đã trả lời</span>
-          </div>
-          <div>
-            <b>{qTotal ? Math.round((qOk / qTotal) * 100) + "%" : "–"}</b>
-            <span>độ chính xác</span>
-          </div>
-          <div>
-            <b>{exams.length}</b>
-            <span>lần làm đề</span>
-          </div>
-          <div>
-            <b>{dicts.length ? Math.round(dicts.reduce((s, x) => s + x.best, 0) / dicts.length) + "%" : "–"}</b>
-            <span>điểm chép TB · {dicts.length} bài</span>
-          </div>
-        </div>
-      </section>
-
-      <div className="lh-layout">
-        <nav className={"lh-rail" + (topic ? " off" : "")} aria-label="Chọn đề" ref={rail}>
-          {data.map((d) => {
-            const n = d.items.filter((x) => store.quiz[x.id] || store.dict[x.id]).length;
-            const b = bestExam(store, d.test);
-            const on = !topic && d.test === test.test;
-            return (
-              <a key={d.test} className={on ? "on" : ""} aria-current={on ? "true" : undefined} href={href({ t: d.test, topic: "" })}>
-                <span className="lh-rail-n">Test {d.test}</span>
-                <small>{b ? `${b.ok}/100` : `${n}/${d.items.length}`}</small>
-                <i className="lh-rail-bar" aria-hidden="true">
-                  <i style={{ width: (n / d.items.length) * 100 + "%" }} />
-                </i>
+          </nav>
+          <hr className="rp-sep" />
+          <nav className="rp-cells wide" aria-label="Chọn Part">
+            {[1, 2, 3, 4].map((k) => (
+              <a key={k} className={"rp-cell" + (k === p ? " on" : "")} aria-current={k === p ? "true" : undefined} href={href({ p: k })} onClick={showGrid}>
+                {k === p && <Seal el="thuy" />}
+                {PARTS[k][0]}
+                <small>{PARTS[k][1]}</small>
               </a>
-            );
-          })}
-        </nav>
+            ))}
+          </nav>
+        </section>
 
-        <section className="lh-main">
-          <div className="lh-tools">
-            <div className="lh-parts" role="tablist" aria-label="Chọn Part">
-              {[1, 2, 3, 4].map((k) => (
-                <a key={k} role="tab" aria-selected={k === p} className={k === p ? "on" : ""} href={href({ p: k })}>
-                  <b>{PARTS[k][0]}</b>
-                  <span>{PARTS[k][1]}</span>
+        <section className="realm-card rp-mission" aria-labelledby="lh-mission">
+          <h2 id="lh-mission">
+            <ElementIcon element="thuy" size={26} /> Nhiệm vụ Hành Thủy: {info ? info.name : every ? "mọi đề" : `Test ${test.test}`}
+          </h2>
+          {mixed ? (
+            <>
+              <div className="rp-facts">
+                <span>
+                  <FileText size={15} /> {items.length} bài {PARTS[p][0]}
+                </span>
+                <span>
+                  <Check size={15} /> Đã luyện {items.filter(isDone).length}
+                </span>
+              </div>
+              <button type="button" className="btn rp-go" disabled={!items.length} onClick={pickRandom}>
+                <Shuffle size={18} /> Mở một bài ngẫu nhiên
+              </button>
+              <RealmReward el="thuy" power={power} />
+            </>
+          ) : (
+            <>
+              <div className="rp-facts">
+                <span>
+                  <FileText size={15} /> 100 câu
+                </span>
+                <span>
+                  <Clock size={15} /> {examMinutes(test.items)} phút
+                </span>
+                <span>
+                  <Eye size={15} /> Chấm khi nộp
+                </span>
+                <span>
+                  <Volume2 size={15} /> Audio liên tục
+                </span>
+              </div>
+              <a className="btn rp-go" href={`#/listening?exam=${test.test}`}>
+                <Play size={18} fill="currentColor" /> Bắt đầu ngay — 100 câu · {examMinutes(test.items)}′
+              </a>
+              <div className="rp-also">
+                <a href={`#/listening?exam=${test.test}&parts=${p}`}>
+                  <Play size={14} /> Chỉ {PARTS[p][0]} · {partQ(p)} câu
                 </a>
-              ))}
-            </div>
+              </div>
+              <RealmReward el="thuy" power={power} questions={100} />
+            </>
+          )}
+        </section>
+      </div>
+
+      {hist.length > 0 && (
+        <section className="realm-card rp-list" aria-labelledby="lh-history">
+          <h2 id="lh-history">
+            <ScrollText size={21} /> Lịch sử luyện nghe
+          </h2>
+          <div className="rp-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Đề</th>
+                  <th>Kết quả</th>
+                  <th>Thời điểm</th>
+                  <th className="rp-wide">Làm trong</th>
+                  <th>
+                    <span className="sr-only">Thao tác</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {(showAll ? hist : hist.slice(0, 4)).map((e) => {
+                  const rate = e.ok / (e.total || 1), to = `#/listening?exam=${e.test}&parts=${e.parts}&at=${e.at}`;
+                  return (
+                    <tr key={e.test + "-" + e.at} onClick={() => (location.hash = to)}>
+                      <td>
+                        Test {e.test} · {e.parts === "1234" ? "Full test" : "Part " + e.parts.split("").join(", ")}
+                      </td>
+                      <td>
+                        <i className={"rp-dot " + (rate >= 0.8 ? "good" : rate >= 0.5 ? "mid" : "low")} aria-hidden="true" />
+                        {e.ok}/{e.total}
+                        {e.scaled != null && <small>≈{e.scaled} điểm</small>}
+                      </td>
+                      <td>{new Date(e.at).toLocaleString("vi-VN", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}</td>
+                      <td className="rp-wide">{fmtSecs(e.secs)}</td>
+                      <td>
+                        <a className="rp-review" href={to} onClick={(ev) => ev.stopPropagation()}>
+                          Xem lại
+                        </a>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          {hist.length > 4 && (
+            <button type="button" className="rp-more" onClick={() => setShowAll(!showAll)}>
+              {showAll ? "Thu gọn" : `Xem thêm ${hist.length - 4} lần làm`}
+            </button>
+          )}
+        </section>
+      )}
+
+      <section className="realm-card rp-list lh-items" aria-labelledby="lh-items" ref={grid}>
+        <div className="rp-list-head">
+          <h2 id="lh-items">
+            <ListChecks size={21} /> {PARTS[p][0]} · {info ? info.name : every ? "mọi đề" : `Test ${test.test}`}
+          </h2>
+          <div className="lh-tools">
             <label className="lh-topic">
               <span className="sr-only">Lọc theo chủ đề</span>
               <select value={topic} onChange={(e) => (location.hash = href({ topic: e.target.value }))}>
-                <option value="">Mọi chủ đề · Test {test.test}</option>
+                <option value="">Mọi chủ đề · {every ? "mọi đề" : `Test ${test.test}`}</option>
                 {TOPIC_LIST.filter((x) => counts.get(x.key)).map((x) => (
                   <option key={x.key} value={x.key}>
                     {x.name} ({counts.get(x.key)} bài, 10 đề)
@@ -1239,68 +1325,60 @@ function Hub({ data, flat, store, t, p, topic }) {
               </select>
               <ChevronDown size={15} aria-hidden="true" />
             </label>
-            <button type="button" className="lh-rand" onClick={pickRandom} disabled={!items.length} title="Mở một bài ngẫu nhiên chưa làm">
-              <Shuffle size={14} /> <span>Ngẫu nhiên</span>
+            <button type="button" className="rp-row-go" onClick={pickRandom} disabled={!items.length} title="Mở một bài ngẫu nhiên chưa làm">
+              <Shuffle size={14} /> Ngẫu nhiên
             </button>
           </div>
-          {lastItem && !topic && (
-            <a className="lh-resume" href={`#/listening?id=${lastItem.id}`}>
-              <Play size={14} /> Tiếp tục bài đang nghe: <b>Test {lastItem.test} · {label(lastItem)}</b> <ChevronRight size={14} />
-            </a>
-          )}
-          {info && (
-            <p className="ls-topic-head">
-              <b>{info.name}</b> · {items.length} bài {PARTS[p][0]} trong 10 đề
-              <a href={href({ topic: "" })} className="ls-clear">
-                <X size={13} /> Bỏ lọc
+        </div>
+        {lastItem && !topic && (
+          <a className="lh-resume realm-sub" href={`#/listening?id=${lastItem.id}`}>
+            <Play size={14} /> Tiếp tục bài đang nghe: <b>Test {lastItem.test} · {label(lastItem)}</b> <ChevronRight size={14} />
+          </a>
+        )}
+        <div className={"ls-grid lh-grid p" + p}>
+          {items.map((x) => {
+            const s = itemStatus(x, store);
+            const nv = vocabOf(x).length;
+            return (
+              <a key={x.id} className={"ls-item realm-sub" + (s.quiz ? { good: " is-ok", mid: " is-warn", bad: " is-no" }[s.quiz] : "")} href={`#/listening?id=${x.id}`}>
+                {x.image && <img src={IMG + x.image} alt="" loading="lazy" />}
+                <span className="ls-item-h">
+                  <b>
+                    {mixed ? `Test ${x.test} · ` : ""}
+                    {label(x)}
+                  </b>
+                  {x.graphic && <ImageIcon size={13} aria-label="Có hình" />}
+                </span>
+                {x.part > 2 && <span className="ls-item-q">{x.questions[0].question}</span>}
+                {x.part === 2 && x.speakers.length > 0 && <span className="ls-item-q">{x.speakers.join(" → ")}</span>}
+                <span className="ls-item-s">
+                  {!topic && x.topic !== OTHER.key && <TopicTag k={x.topic} />}
+                  {nv > 0 && (
+                    <em className="voc" title="Từ vựng của bài">
+                      <BookOpen size={11} /> {nv}
+                    </em>
+                  )}
+                  {s.quiz && (
+                    <em className={s.quiz} title="Kết quả trả lời">
+                      {s.quizText}
+                    </em>
+                  )}
+                  {s.dict && (
+                    <em className="dict" title="Chép chính tả">
+                      <PenLine size={11} /> {s.dict}
+                    </em>
+                  )}
+                </span>
               </a>
-            </p>
-          )}
-          <div className={"ls-grid lh-grid p" + p}>
-            {items.map((x) => {
-              const s = itemStatus(x, store);
-              const nv = vocabOf(x).length;
-              return (
-                <a key={x.id} className={"ls-item" + (s.quiz ? " is-" + s.quiz : "")} href={`#/listening?id=${x.id}`}>
-                  {x.image && <img src={MEDIA + "img/" + x.image} alt="" loading="lazy" />}
-                  <span className="ls-item-h">
-                    <b>
-                      {topic ? `Test ${x.test} · ` : ""}
-                      {label(x)}
-                    </b>
-                    {x.graphic && <ImageIcon size={13} aria-label="Có hình" />}
-                  </span>
-                  {x.part > 2 && <span className="ls-item-q">{x.questions[0].question}</span>}
-                  {x.part === 2 && <span className="ls-item-q">{x.speakers.join(" → ")}</span>}
-                  <span className="ls-item-s">
-                    {!topic && x.topic !== OTHER.key && <TopicTag k={x.topic} />}
-                    {nv > 0 && (
-                      <em className="voc" title="Từ vựng của bài">
-                        <BookOpen size={11} /> {nv}
-                      </em>
-                    )}
-                    {s.quiz && (
-                      <em className={s.quiz} title="Kết quả trả lời">
-                        {s.quizText}
-                      </em>
-                    )}
-                    {s.dict && (
-                      <em className="dict" title="Chép chính tả">
-                        <PenLine size={11} /> {s.dict}
-                      </em>
-                    )}
-                  </span>
-                </a>
-              );
-            })}
-          </div>
-          {!items.length && <p className="ls-note">Không có bài nào thuộc chủ đề này ở {PARTS[p][0]}.</p>}
-          <p className="ls-tip">
-            Mẹo: làm full test để biết điểm, rồi mở lại từng câu sai để nghe & trả lời, xem transcript. Sau đó dùng <b>Chép chính tả</b> — bắt đầu ở <i>Điền từ · dễ</i>{" "}
-            0.85×, tăng dần tới <i>Chép cả câu</i> ở 1×.
-          </p>
-        </section>
-      </div>
+            );
+          })}
+        </div>
+        {!items.length && <p className="rp-empty realm-sub">Không có bài nào thuộc chủ đề này ở {PARTS[p][0]}.</p>}
+        <p className="ls-tip">
+          Mẹo: làm full test để biết điểm, rồi mở lại từng câu sai để nghe & trả lời, xem transcript. Sau đó dùng <b>Chép chính tả</b> — bắt đầu ở <i>Điền từ · dễ</i>{" "}
+          0.85×, tăng dần tới <i>Chép cả câu</i> ở 1×.
+        </p>
+      </section>
     </div>
   );
 }
@@ -1324,15 +1402,15 @@ export function Listening({ query }) {
         <p className="ls-note">{err || "Đang tải dữ liệu bài nghe…"}</p>
       </div>
     );
-  const exam = +params.get("exam");
-  if (exam) return <ListenExam data={data} test={exam} parts={params.get("parts")} mode={params.get("mode")} store={store} update={update} />;
+  const exam = +params.get("exam"), at = params.get("at") || "";
+  if (exam) return <ListenExam key={at} at={at} data={data} test={exam} parts={params.get("parts")} mode={params.get("mode")} store={store} update={update} />;
   const id = params.get("id");
   const idx = id ? flat.findIndex((x) => x.id === id) : -1;
   if (idx >= 0) {
     const tab = TABS.some((t) => t[0] === params.get("tab")) ? params.get("tab") : "quiz";
     return <ItemView key={flat[idx].id} item={flat[idx]} prev={flat[idx - 1]} next={flat[idx + 1]} store={store} update={update} tab={tab} />;
   }
-  const t = +params.get("t") || 1,
+  const t = params.get("t") === "all" ? "all" : +params.get("t") || 1,
     p = [1, 2, 3, 4].includes(+params.get("p")) ? +params.get("p") : 1,
     topic = TOPIC_LIST.some((x) => x.key === params.get("topic")) ? params.get("topic") : "";
   return <Hub data={data} flat={flat} store={store} t={t} p={p} topic={topic} />;

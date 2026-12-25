@@ -1,0 +1,152 @@
+/* =====================================================================
+   Lịch học: bố cục trong các thẻ. Nền, viền, góc bo, bóng của thẻ ở realm-card.css.
+   Màu mức học của ô lịch (.missed, .future, .level1…4) ở pastel.css.
+   ===================================================================== */
+.sch { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--card-gap); max-width: 1180px; color: var(--realm-text); }
+html body .sch .page-heading { margin: 0; }
+.sch small { margin: 0; }
+.sch :is(.sch-plan, .sch-map, .sch-day) { padding: var(--card-pad); }
+html[data-el] body .sch h2 {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 9px; margin: 0;
+  font: 650 19px/1.3 var(--display); letter-spacing: -0.012em; color: var(--realm-text);
+}
+.sch h2 > svg { flex: none; color: var(--realm-tone); }
+.sch h2 > span { font: 500 14px/1.4 var(--font); letter-spacing: 0; color: var(--realm-ink); }
+.sch-ico {
+  flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 9px;
+  background: color-mix(in srgb, var(--realm-2) 70%, white); color: var(--realm-tone);
+}
+.sch-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 14px; }
+.sch-head > div:first-child { flex: 1 1 200px; min-width: 0; }
+.sch-head p { margin: 3px 0 0; font: 500 14px/1.4 var(--font); color: var(--realm-ink); font-variant-numeric: tabular-nums; }
+.sch-period { display: inline-flex; align-items: center; gap: 6px; font: 500 14px/1.3 var(--font); color: var(--realm-ink); font-variant-numeric: tabular-nums; }
+html[data-el] body .sch .sch-today {
+  gap: 5px; min-height: 32px; padding: 4px 6px; border: 0; border-radius: 8px; background: none; color: var(--realm-tone); font: 600 14px/1.2 var(--font);
+}
+html[data-el] body .sch .sch-today:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Lộ trình ---------- */
+.sch-fields { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.sch-fields > label, .sch-picker > label { display: grid; gap: 6px; font: 600 13.5px/1.3 var(--font); color: var(--realm-ink); }
+html[data-el] body .sch .sch-fields :is(input[type="date"], select, summary) {
+  width: 100%; min-height: 44px; margin: 0; padding: 9px 12px; border: 1px solid var(--card-line); border-radius: 10px;
+  background-color: rgb(255 255 255 / 0.8); color: var(--realm-text); font: 550 14.5px/1.4 var(--font);
+}
+html[data-el] body .sch .sch-fields :is(input, select, summary):is(:hover, :focus-visible) { border-color: var(--realm-tone); }
+.sch-picker { position: relative; min-width: 0; }
+.sch-picker > label { margin-bottom: 6px; }
+.sch-picker details { margin: 0; }
+.sch-picker summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; list-style: none; cursor: pointer; }
+.sch-picker summary::-webkit-details-marker { display: none; }
+.sch-picker summary svg { flex: none; color: var(--realm-ink); transition: transform 0.18s; }
+.sch-picker details[open] summary svg { transform: rotate(90deg); }
+.sch-picker-list { position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 40; max-height: 270px; overflow: auto; padding: 6px; }
+.sch-picker-list label { display: flex; align-items: center; gap: 9px; min-height: 36px; padding: 4px 8px; border-radius: 8px; font: 500 14.5px/1.3 var(--font); color: var(--realm-text); cursor: pointer; }
+.sch-picker-list label:hover { background: color-mix(in srgb, var(--realm-2) 70%, white); }
+.sch-picker-list input { flex: none; width: 16px; height: 16px; margin: 0; accent-color: var(--action-ink); }
+.sch-plan-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; margin-top: 16px; }
+.sch-plan-foot > span { display: inline-flex; align-items: center; gap: 7px; font: 500 14.5px/1.4 var(--font); color: var(--realm-ink); font-variant-numeric: tabular-nums; }
+.sch-msg { display: flex; align-items: center; gap: 7px; margin: 14px 0 0; padding: var(--card-pad-sub); font: 500 14.5px/1.45 var(--font); }
+.sch-msg.is-ok { color: #1f6b3a; }
+.sch-msg.is-no { color: #a12828; }
+
+/* ---------- Ba số liệu ---------- */
+.sch-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--card-gap); }
+.sch-kpis > div { display: flex; align-items: flex-start; gap: 12px; padding: var(--card-pad); }
+.sch-kpis > div > div { min-width: 0; font: 500 14px/1.4 var(--font); color: var(--realm-ink); }
+.sch-kpis strong { display: block; margin-top: 2px; font: 700 26px/1.2 var(--display); letter-spacing: -0.02em; color: var(--realm-text); font-variant-numeric: tabular-nums; }
+.sch-kpis strong small { display: inline; margin-left: 5px; font: 500 14px/1 var(--font); letter-spacing: 0; color: var(--realm-ink); }
+.sch-kpis p { margin: 2px 0 0; }
+
+/* ---------- Lịch ---------- */
+.sch-cal-scroll { overflow: auto; margin: 0 -4px; padding: 4px; scrollbar-width: thin; scrollbar-color: var(--realm-3) transparent; }
+.sch-months, .sch-weeks { display: grid; grid-template-columns: 74px repeat(var(--week-count), minmax(78px, 1fr)); gap: 6px; }
+/* tuần có chiều ngang tối thiểu: lịch dài thì cuộn ngang thay vì ép ô nhỏ lại */
+.sch-cal { min-width: calc(74px + var(--week-count) * 84px); }
+.sch-months { margin-bottom: 4px; }
+.sch-months > div {
+  min-width: 0; padding: 6px 10px; border-radius: 8px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+  background: color-mix(in srgb, var(--realm-3) 30%, transparent); color: var(--realm-ink); font: 600 13.5px/1.3 var(--font);
+}
+.sch-months b { font-weight: 600; }
+.sch-months > div::first-letter { text-transform: uppercase; }
+.sch-weekdays, .sch-week { display: grid; grid-template-rows: 26px repeat(7, 38px); gap: 6px; min-width: 0; }
+.sch-weekdays { position: sticky; left: -4px; z-index: 3; background: var(--realm-1); font: 500 13px/1.2 var(--font); color: var(--realm-ink); }
+.sch-weekdays > span { display: flex; align-items: center; }
+.sch-week-date { text-align: center; white-space: nowrap; font: 500 13px/26px var(--font); color: var(--realm-ink); font-variant-numeric: tabular-nums; }
+.sch-week-date small { display: inline; font: inherit; }
+html[data-el] body .sch .sch-cell {
+  position: relative; display: flex; align-items: center; justify-content: center; gap: 6px; min-width: 0; min-height: 0; margin: 0; padding: 3px 4px;
+  border: 1px solid color-mix(in srgb, var(--card-line) 70%, white); border-radius: 8px; color: var(--realm-ink); font: 500 13px/1.2 var(--font); white-space: nowrap;
+  font-variant-numeric: tabular-nums; transition: border-color 0.15s;
+}
+html[data-el] body .sch button.sch-cell:hover { border-color: var(--realm-tone); }
+html[data-el] body .sch .sch-cell b { font: 600 15px/1.2 var(--font); color: var(--realm-text); }
+.sch-cell sup { font-size: 10px; line-height: 0; }
+.sch-cell small { font: inherit; color: inherit; }
+html[data-el] body .sch .sch-cell[class*="level"], html[data-el] body .sch .sch-cell[class*="level"] b { color: #24563a; }
+html[data-el] body .sch .sch-cell.missed, html[data-el] body .sch .sch-cell.missed b { color: #a14542; }
+html[data-el] body .sch .sch-cell.now { border: 2px solid var(--moc); }
+html[data-el] body .sch .sch-cell.on { outline: 2px solid var(--realm-tone); outline-offset: 1px; }
+html[data-el] body .sch .sch-cell.outside { border-style: dashed; opacity: 0.6; }
+.sch-cell-bar { position: absolute; right: 8px; bottom: 3px; left: 8px; height: 3px; border-radius: 3px; overflow: hidden; background: rgb(255 255 255 / 0.7); }
+.sch-cell-bar i { display: block; height: 100%; background: #3f8a57; }
+
+.sch-picked { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 13px; margin-top: 12px; padding: var(--card-pad-sub); }
+.sch-picked > div:nth-child(2) { flex: 1 1 180px; min-width: 0; }
+.sch-picked small { display: block; font: 500 13px/1.3 var(--font); color: var(--realm-ink); }
+.sch-picked b { display: block; font: 600 15.5px/1.35 var(--font); }
+.sch-picked b::first-letter { text-transform: uppercase; }
+.sch-picked-nums { display: flex; gap: 22px; }
+.sch-picked-nums > span { display: flex; align-items: baseline; gap: 6px; }
+.sch-picked-nums strong { font: 700 20px/1.2 var(--display); color: var(--realm-tone); font-variant-numeric: tabular-nums; }
+.sch-picked-nums em { font: 500 14px/1 var(--font); color: var(--realm-ink); }
+.sch-legend { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 16px; margin-top: 12px; font: 500 13px/1.3 var(--font); color: var(--realm-ink); }
+.sch-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sch-legend i { width: 13px; height: 13px; box-sizing: border-box; border: 1px solid var(--card-line); border-radius: 4px; }
+.sch-legend i.now { border: 2px solid var(--moc); }
+.sch-tip { position: fixed; z-index: 99; width: 240px; box-sizing: border-box; padding: 11px 13px; pointer-events: none; font: 500 13px/1.35 var(--font); color: var(--realm-ink); }
+.sch-tip b { font-weight: 600; font-size: 13.5px; color: var(--realm-text); }
+.sch-tip b::first-letter { text-transform: uppercase; }
+.sch-tip p { margin: 4px 0; }
+.sch-tip small { font: inherit; color: var(--realm-tone); }
+
+/* ---------- Kế hoạch trong ngày ---------- */
+.sch-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.sch-step { display: grid; grid-template-rows: auto auto 1fr auto auto; padding: 14px 16px 16px; }
+.sch-step-top { display: flex; align-items: center; gap: 10px; }
+.sch-step-top > b { font: 600 13.5px/1 var(--font); color: var(--realm-ink); font-variant-numeric: tabular-nums; }
+.sch-step-top > svg { margin-left: auto; color: #2f9e58; }
+html[data-el] body .sch .sch-step h3 { margin: 12px 0 0; font: 650 17px/1.3 var(--display); color: var(--realm-text); }
+.sch-step p { margin: 3px 0 0; font: 500 14px/1.45 var(--font); color: var(--realm-ink); }
+.sch-step-bar { display: flex; align-items: center; gap: 10px; margin: 12px 0 14px; }
+.sch-step-bar .realm-bar { flex: 1; margin: 0; }
+.sch-step-bar small { font: 600 13px/1 var(--font); color: var(--realm-ink); font-variant-numeric: tabular-nums; }
+.sch-words { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+html[data-el] body .sch .sch-words h3 { margin: 0; font: 650 16px/1.3 var(--display); color: var(--realm-text); }
+.sch-words h3 span { margin-left: 5px; font: 600 14px/1 var(--font); color: var(--realm-ink); }
+.sch-words > p { margin: 8px 0 0; color: var(--realm-ink); }
+.sch-word-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+html[data-el] body .sch .sch-word-list button {
+  gap: 6px; min-height: 34px; margin: 0; padding: 4px 11px; border: 1px solid var(--card-line); border-radius: 8px;
+  background: rgb(255 255 255 / 0.85); color: var(--realm-text); font: 500 14px/1.3 var(--font);
+}
+html[data-el] body .sch .sch-word-list button:hover { border-color: var(--realm-tone); background: #fff; }
+.sch-word-list svg { flex: none; color: var(--realm-ink); }
+.sch-words summary { width: fit-content; margin-top: 12px; font: 600 14px/1.4 var(--font); color: var(--realm-tone); cursor: pointer; }
+html[data-el] body .sch :is(.sch-today, .sch-cell, .sch-word-list button, summary):focus-visible { outline: 3px solid var(--action-ink); outline-offset: 2px; }
+
+@media (max-width: 1060px) { .sch-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .sch-steps { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .sch-fields { gap: 12px; }
+  .sch-plan-foot .primary { width: 100%; }
+  .sch-kpis { grid-template-columns: minmax(0, 1fr); }
+  .sch-months, .sch-weeks { grid-template-columns: 70px repeat(var(--week-count), minmax(60px, 1fr)); }
+  .sch-cal { min-width: calc(70px + var(--week-count) * 66px); }
+  .sch-weekdays, .sch-week { grid-template-rows: 26px repeat(7, 48px); }
+  html[data-el] body .sch .sch-cell { flex-direction: column; gap: 1px; }
+  .sch-weekdays { box-shadow: 6px 0 8px -6px color-mix(in srgb, var(--realm-ink) 45%, transparent) !important; }
+  .sch-legend { justify-content: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { .sch-picker summary svg, html[data-el] body .sch .sch-cell { transition: none; } }

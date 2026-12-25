@@ -1,20 +1,26 @@
-// Ngữ pháp · Cấu trúc · Cụm từ · Mẫu câu: bố cục hai cột thay cho lưới ô chủ đề phải bấm từng ô.
-// Trái: danh sách nhóm gọn (số mục + tiến độ minigame). Phải: nội dung nhóm đang chọn hiện ngay,
-// kèm các minigame ôn tập chơi tại chỗ. Điện thoại: danh sách nhóm thành hàng chip cuộn ngang.
+// Ngữ pháp · Cấu trúc · Cụm từ · Mẫu câu trên khung Hành Thổ (Realm.jsx).
+// Trên: chọn cách học + chủ đề, và nhiệm vụ (minigame của chủ đề). Dưới: quy tắc / danh sách, hoặc minigame đang chơi.
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { Swords, Shuffle, Puzzle, Search, Eye, EyeOff, Volume2, Lightbulb, ArrowRight, ChevronDown } from "lucide-react";
+import { Swords, Shuffle, Puzzle, Search, Eye, EyeOff, Volume2, Lightbulb, ArrowRight, ChevronDown, BookOpen, FileText, Play, ScrollText, Trophy } from "lucide-react";
 import { grammarData, shuffle, fold, orderable, stripHtml } from "./grammar-data.js";
 import { QuizGame, PairGame, OrderGame, readBest, groupBest } from "./GrammarGames.jsx";
 import { shortVi } from "./MatchGame.jsx";
 import { sayWord } from "./voice.js";
+import { RealmHead, RealmReward, RealmTabs, Seal, useElementPower } from "./Realm.jsx";
+import { ElementIcon } from "./ElementIcon.jsx";
 import "./grammar.css";
 
 const PAGE = 40;
 const META = {
-  grammar: { title: "Ngữ pháp" },
-  structures: { title: "Cấu trúc theo câu" },
-  phrases: { title: "Cụm từ & collocation" },
-  patterns: { title: "Mẫu câu email & thông báo" },
+  grammar: { title: "Ngữ pháp", note: "Quy tắc, ví dụ và câu thật trong đề theo từng chủ điểm" },
+  structures: { title: "Cấu trúc theo câu", note: "Cấu trúc đứng sau từng câu hỏi trong đề", unit: "cấu trúc" },
+  phrases: { title: "Cụm từ & collocation", note: "Cụm đi liền nhau, nhóm theo phần đứng sau", unit: "cụm từ" },
+  patterns: { title: "Mẫu câu email & thông báo", note: "Câu dùng lại được, nhóm theo mục đích viết", unit: "mẫu câu" },
+};
+// Tên ngắn cho ô chọn; tên đầy đủ hiện ở tiêu đề danh sách.
+const SHORT = {
+  "word-form": "Từ loại", adverb: "Trạng từ", "verb-form": "Thì & Thể", participle: "Phân từ", preposition: "Giới từ", conjunction: "Liên từ", pronoun: "Đại từ",
+  quantifier: "Lượng từ", relative: "Mệnh đề", comparison: "So sánh", "vocab-skill": "Từ vựng", "sentence-insert": "Part 6", part7: "Part 7",
 };
 const GAME_INFO = {
   quiz: { icon: Swords, name: "Thử thách" },
@@ -22,7 +28,6 @@ const GAME_INFO = {
   pair: { icon: Puzzle, name: "Ghép nghĩa" },
   order: { icon: Shuffle, name: "Xếp câu" },
 };
-const LABEL = { quiz: "Thử thách", fill: "Điền cụm", pair: "Ghép nghĩa", order: "Xếp câu" };
 
 const speak = (t) => sayWord(stripHtml(t).replace(/\.{3}|…/g, " "));
 const Spk = ({ text }) => (
@@ -123,51 +128,25 @@ function initialGroup(kind, groups) {
   return groups.some((g) => g.id === id) ? id : groups[0]?.id;
 }
 
-// Thổ: đồi giấy với một bậc ruộng cho mỗi nhóm (dưới rộng, trên hẹp). Bậc ≥80% vàng đậm,
-// bậc đang luyện ngả vàng theo điểm, bậc chưa làm màu đất nhạt.
-function Terraces({ scores }) {
-  const n = scores.length || 1, top = 6, base = 46, h = (base - top) / n;
-  const hill = "M2 46C10 40 16 22 26 12Q32 4 38 12C48 22 54 40 62 46Z";
-  return (
-    <svg className="gx-terrace" viewBox="0 0 64 48" aria-hidden="true">
-      <defs><clipPath id="gx-hill"><path d={hill} /></clipPath></defs>
-      <path d={hill} fill="#f3e8cf" />
-      <g clipPath="url(#gx-hill)">
-        {scores.map((s, i) => (
-          <rect key={i} x="0" width="64" y={base - (i + 1) * h + 0.5} height={h - 0.8}
-            fill={s >= 80 ? "#d39a35" : "#e2b45e"} opacity={s >= 80 ? 1 : (s / 100) * 0.75} />
-        ))}
-      </g>
-      <path d={hill} fill="none" stroke="#c99343" strokeOpacity=".45" strokeWidth=".8" />
-    </svg>
-  );
-}
 export function GrammarHub({ kind }) {
   const data = useMemo(grammarData, []);
   const meta = META[kind];
   const groups = useMemo(() => {
     if (kind === "grammar") return data.grammar;
     const d = data[kind];
-    return [{ id: "all", label: "Tất cả", items: d.all }, ...d.groups];
+    return [...d.groups, { id: "all", label: "Tất cả", items: d.all }];
   }, [kind, data]);
   const [gid, setGid] = useState(() => initialGroup(kind, groups));
+  const [tab, setTab] = useState("learn"); // learn · quiz · fill · pair · order
   const [game, setGame] = useState(null); // { type, items, seed }
   const [best, setBest] = useState(readBest);
+  const power = useElementPower("tho");
   const g = groups.find((x) => x.id === gid) || groups[0];
   const storeKey = `${kind}:${g?.id}`;
   const games = useMemo(() => (g ? gamesFor(kind, g, data) : {}), [kind, g, data]);
+  const sizes = useMemo(() => Object.fromEntries(Object.entries(games).map(([t, make]) => [t, make().length])), [games]);
+  const play = useRef(null);
 
-  // đưa nhóm đang chọn vào giữa thanh nhóm (chỉ cuộn thanh, không cuộn trang) — cần trên mobile khi thanh nằm ngang
-  const railRef = useRef(null);
-  useEffect(() => {
-    const rail = railRef.current,
-      el = rail?.querySelector(".gx-group.on");
-    if (!el) return;
-    const r = rail.getBoundingClientRect(),
-      e = el.getBoundingClientRect();
-    if (rail.scrollWidth > rail.clientWidth) rail.scrollLeft += e.left - r.left - (r.width - e.width) / 2;
-    if (rail.scrollHeight > rail.clientHeight) rail.scrollTop += e.top - r.top - (r.height - e.height) / 2;
-  }, [gid]);
   useEffect(() => {
     const f = () => setBest(readBest());
     addEventListener("ets-grammar-games", f);
@@ -178,103 +157,122 @@ export function GrammarHub({ kind }) {
     setGid(id);
     setGame(null);
     history.replaceState(null, "", kind === "grammar" ? `#/grammar/${id}` : `#/${kind}?g=${id}`);
-    document.querySelector(".gx-main")?.scrollIntoView({ block: "nearest" });
   };
   const start = (type) => {
     setGame({ type, items: games[type](), seed: Date.now() });
-    requestAnimationFrame(() => document.querySelector(".gx-main")?.scrollIntoView({ block: "start", behavior: "smooth" }));
+    requestAnimationFrame(() => play.current?.scrollIntoView({ block: "start", behavior: "smooth" }));
   };
 
   if (!groups.length || !g)
     return (
-      <div className="gx">
-        <header className="page-heading">
-          <h1>{meta.title}</h1>
-        </header>
-        <p className="gx-empty">Bộ nội dung này chưa có mục này. Chọn bộ ETS Reading 2026 ở bộ chọn nội dung trên thanh bên.</p>
+      <div className="gx rp">
+        <RealmHead el="tho" title={meta.title} power={power} />
+        <section className="realm-card rp-list">
+          <p className="rp-empty realm-sub">Bộ nội dung này chưa có mục này. Chọn bộ ETS Reading 2026 ở bộ chọn nội dung trên thanh bên.</p>
+        </section>
       </div>
     );
 
-  const count = (x) => (kind === "grammar" ? x.qs.filter((q) => q.part === 5).length : x.items.length);
-  // Thổ · nền móng: mỗi nhóm là một bậc ruộng trên đồi, sáng dần theo điểm minigame cao nhất.
+  const types = Object.keys(GAME_INFO).filter((t) => games[t]);
+  const now = games[tab] ? tab : "learn";
+  const next = now === "learn" ? types[0] : now; // minigame của nút bắt đầu
+  const bestOf = (t) => best[storeKey]?.[t === "fill" ? "quiz" : t]?.pct;
   const scores = groups.map((x) => groupBest(best, `${kind}:${x.id}`));
   const mastered = scores.filter((v) => v >= 80).length;
+  const full = kind === "grammar" ? g.full : g.label;
+  const facts =
+    kind === "grammar"
+      ? [[ScrollText, `${g.rules.length} quy tắc`], [BookOpen, `${g.ex.length} ví dụ`], g.qs.length > 0 && [FileText, `${g.qs.length} câu đề thật`]]
+      : [[ScrollText, `${g.items.length.toLocaleString("vi-VN")} ${meta.unit}`]];
   return (
-    <div className="gx" data-kind={kind}>
-      <header className="page-heading gx-heading">
-        <h1>{meta.title}</h1>
-        <span className="gx-pyr" title={`${mastered}/${groups.length} nhóm đạt từ 80%`}>
-          <Terraces scores={scores} />
-          <b>
-            {mastered}
-            <small>/{groups.length}</small>
-          </b>
-        </span>
-      </header>
-      <div className="gx-layout">
-        <nav className="gx-rail" aria-label="Nhóm" ref={railRef}>
-          {groups.map((x) => {
-            const pct = groupBest(best, `${kind}:${x.id}`);
-            return (
-              <button key={x.id} type="button" className={"gx-group" + (x.id === g.id ? " on" : "")} aria-current={x.id === g.id ? "true" : undefined} onClick={() => pick(x.id)}>
-                <span className="gx-group-name">{x.label}</span>
-                <small>{count(x) ? count(x).toLocaleString("vi-VN") : "–"}</small>
-                <i className="gx-group-bar" aria-hidden="true">
-                  <i style={{ width: `${pct}%` }} />
-                </i>
+    <div className="gx rp" data-kind={kind}>
+      <RealmHead el="tho" title={meta.title} power={power} note={meta.note} />
+      <div className="rp-top">
+        <section className="realm-card rp-pick" aria-label="Chọn chủ đề">
+          <RealmTabs
+            label="Cách học"
+            items={[
+              { key: "learn", label: kind === "grammar" ? "Lý thuyết & Quy tắc" : "Danh sách", icon: BookOpen, on: now === "learn", onClick: () => (setTab("learn"), setGame(null)) },
+              ...types.map((t) => ({ key: t, label: GAME_INFO[t].name, icon: GAME_INFO[t].icon, on: now === t, onClick: () => setTab(t) })),
+            ]}
+          />
+          <div className={"rp-cells wide" + (kind === "grammar" ? " five" : "")} role="group" aria-label="Chủ đề">
+            {groups.map((x, i) => (
+              <button key={x.id} type="button" className={"rp-cell" + (x.id === "all" ? " all" : "") + (x.id === g.id ? " on" : "")} aria-pressed={x.id === g.id} title={x.full || x.label} onClick={() => pick(x.id)}>
+                {x.id === g.id && <Seal el="tho" />}
+                {SHORT[x.id] || x.label}
+                {scores[i] > 0 && (
+                  <span className="rp-done" title={`Minigame tốt nhất: ${scores[i]}%`}>
+                    <i style={{ width: scores[i] + "%" }} />
+                  </span>
+                )}
               </button>
-            );
-          })}
-        </nav>
-        <section className="gx-main" aria-live="polite">
-          {game ? (
-            (() => {
-              const common = {
-                key: game.seed,
-                title: `${LABEL[game.type]} · ${g.label}`,
-                label: LABEL[game.type],
-                storeKey,
-                onExit: () => setGame(null),
-                onReplay: () => start(game.type),
-              };
-              if (game.type === "pair") return <PairGame {...common} pairs={game.items} />;
-              if (game.type === "order") return <OrderGame {...common} items={game.items} />;
-              return <QuizGame {...common} items={game.items} prompt={game.type === "fill" ? "Chọn cụm đúng" : "Chọn đáp án đúng"} />;
-            })()
-          ) : (
-            <>
-              <div className="gx-head">
-                <div>
-                  <h2>{kind === "grammar" ? g.full : g.label}</h2>
-                  {(g.sum || kind !== "grammar") && <p>{g.sum || `${g.items.length.toLocaleString("vi-VN")} mục`}</p>}
-                </div>
-              </div>
-              <div className="gx-games">
-                {Object.keys(GAME_INFO)
-                  .filter((t) => games[t])
-                  .map((t) => {
-                    const I = GAME_INFO[t].icon,
-                      b = best[storeKey]?.[t === "fill" ? "quiz" : t];
-                    return (
-                      <button key={t} type="button" className={"gx-game g-" + t} onClick={() => start(t)}>
-                        <span className="gx-game-ico">
-                          <I size={20} />
-                        </span>
-                        <span className="gx-game-txt">
-                          <b>{GAME_INFO[t].name}</b>
-                          {b && <small>{b.pct}%</small>}
-                        </span>
-                        <ArrowRight size={17} className="gx-game-go" />
-                      </button>
-                    );
-                  })}
-                {!Object.keys(games).length && <p className="gx-nogame">Nhóm này chưa đủ câu để tạo minigame.</p>}
-              </div>
-              {kind === "grammar" ? <Lesson g={g} /> : <ItemList key={g.id} kind={kind} items={g.items} tests={data.tests} />}
-            </>
-          )}
+            ))}
+          </div>
+          <p className="rp-foot">
+            <span>{groups.length} chủ đề</span>
+            <span title="Đạt từ 80% ở một minigame">
+              {mastered}/{groups.length} vững (từ 80%)
+            </span>
+          </p>
+        </section>
+
+        <section className="realm-card rp-mission" aria-labelledby="gx-mission">
+          <h2 id="gx-mission">
+            <ElementIcon element="tho" size={28} /> Nhiệm vụ Hành Thổ: {SHORT[g.id] || g.label}
+          </h2>
+          {g.sum && <p className="rp-lead">{g.sum}</p>}
+          <div className="rp-facts">
+            {facts.filter(Boolean).map(([Icon, text]) => (
+              <span key={text}>
+                <Icon size={15} /> {text}
+              </span>
+            ))}
+            {next && bestOf(next) != null && (
+              <span>
+                <Trophy size={15} /> {GAME_INFO[next].name} tốt nhất {bestOf(next)}%
+              </span>
+            )}
+          </div>
+          <button type="button" className="btn rp-go" disabled={!next} onClick={() => start(next)}>
+            {next ? (
+              <>
+                <Play size={18} fill="currentColor" /> Bắt đầu {GAME_INFO[next].name} — {sizes[next]} {next === "pair" ? "cặp" : "câu"}
+              </>
+            ) : (
+              "Nhóm này chưa đủ câu để tạo minigame"
+            )}
+          </button>
+          <RealmReward el="tho" power={power} questions={next ? sizes[next] : 0} />
         </section>
       </div>
+
+      <section className={"realm-card rp-list gx-main" + (game ? " is-plain" : "")} ref={play} aria-live="polite">
+        {game ? (
+          (() => {
+            const common = {
+              key: game.seed,
+              title: `${GAME_INFO[game.type].name} · ${g.label}`,
+              label: GAME_INFO[game.type].name,
+              storeKey,
+              onExit: () => setGame(null),
+              onReplay: () => start(game.type),
+            };
+            if (game.type === "pair") return <PairGame {...common} pairs={game.items} />;
+            if (game.type === "order") return <OrderGame {...common} items={game.items} />;
+            return <QuizGame {...common} items={game.items} prompt={game.type === "fill" ? "Chọn cụm đúng" : "Chọn đáp án đúng"} />;
+          })()
+        ) : kind === "grammar" ? (
+          <Lesson g={g} />
+        ) : (
+          <>
+            <h2>
+              <ScrollText size={21} /> {full}
+            </h2>
+            <ItemList key={g.id} kind={kind} items={g.items} tests={data.tests} />
+          </>
+        )}
+      </section>
     </div>
   );
 }
@@ -284,39 +282,43 @@ function Lesson({ g }) {
   const L = "ABCD";
   return (
     <div className="gx-lesson">
-      <h3>Quy tắc</h3>
-      <ol className="gx-rules">
+      <h2>
+        <ScrollText size={21} /> {g.full}
+      </h2>
+      <ol className="rp-rows gx-rules">
         {g.rules.map((r, i) => (
-          <li key={i} dangerouslySetInnerHTML={{ __html: r }} />
+          <li key={i} className="rp-row">
+            <b aria-hidden="true">{i + 1}</b>
+            <span dangerouslySetInnerHTML={{ __html: r }} />
+          </li>
         ))}
       </ol>
       {g.ex.length > 0 && (
         <>
-          <h3>Ví dụ</h3>
-          <ul className="gx-examples">
+          <h3>Ví dụ ứng dụng</h3>
+          <ul className="rp-rows gx-examples">
             {g.ex.map((e, i) => (
-              <li key={i}>
-                <p lang="en">
-                  <span dangerouslySetInnerHTML={{ __html: e[0] }} /> <Spk text={e[0]} />
-                </p>
+              <li key={i} className="rp-row">
+                <span lang="en" dangerouslySetInnerHTML={{ __html: e[0] }} />
                 <small>{e[1]}</small>
+                <Spk text={e[0]} />
               </li>
             ))}
           </ul>
         </>
       )}
       {g.tip && (
-        <p className="gx-tip">
+        <p className="gx-tip realm-sub is-warn">
           <Lightbulb size={16} /> <span dangerouslySetInnerHTML={{ __html: g.tip }} />
         </p>
       )}
       {sample.length > 0 && (
         <>
           <h3>Trong đề thật</h3>
-          <ul className="gx-examples">
+          <ul className="rp-rows gx-samples">
             {sample.map((q) => (
-              <li key={q.id}>
-                <p lang="en">
+              <li key={q.id} className="rp-row">
+                <span lang="en">
                   {String(q.q)
                     .split(/_{3,}/)
                     .map((p, i, a) => (
@@ -325,14 +327,14 @@ function Lesson({ g }) {
                         {i < a.length - 1 && <mark>{q.opts[q.ans]}</mark>}
                       </React.Fragment>
                     ))}
-                </p>
+                </span>
                 <small>
                   Test {q.test} · Câu {q.n} · Đáp án {L[q.ans]}. {q.exp}
                 </small>
               </li>
             ))}
           </ul>
-          <a className="gx-more" href={`#/practice?topic=${window.GRAMMAR?.find((x) => x.id === g.id)?.topic || ""}`}>
+          <a className="rp-row-go" href={`#/practice?topic=${window.GRAMMAR?.find((x) => x.id === g.id)?.topic || ""}`}>
             Luyện {g.qs.length} câu chủ điểm này trong Luyện đề <ArrowRight size={15} />
           </a>
         </>
@@ -368,7 +370,7 @@ function ItemList({ kind, items, tests }) {
     } catch {}
   };
   return (
-    <div className="gx-list-wrap">
+    <>
       <div className="gx-tools">
         <label className="gx-search">
           <Search size={16} />
@@ -391,13 +393,13 @@ function ItemList({ kind, items, tests }) {
         <span className="gx-count">{list.length.toLocaleString("vi-VN")} mục</span>
       </div>
       {!list.length ? (
-        <p className="gx-empty">Không có mục phù hợp.</p>
+        <p className="rp-empty realm-sub">Không có mục phù hợp.</p>
       ) : (
-        <ul className={"gx-list k-" + kind}>
+        <ul className={"rp-rows gx-list k-" + kind}>
           {list.slice(0, limit).map((x) => {
             const shown = !hide || open.has(x.k);
             return (
-              <li key={x.k} className="gx-item">
+              <li key={x.k} className="rp-row gx-item">
                 <div className="gx-en">
                   {kind === "structures" ? <span>{x.en}</span> : <En text={x.en} />}
                   {kind !== "structures" && <Spk text={x.en} />}
@@ -426,10 +428,10 @@ function ItemList({ kind, items, tests }) {
         </ul>
       )}
       {list.length > limit && (
-        <button type="button" className="gx-loadmore" onClick={() => setLimit(limit + PAGE)}>
+        <button type="button" className="rp-more" onClick={() => setLimit(limit + PAGE)}>
           Xem thêm {Math.min(PAGE, list.length - limit)} mục · {limit}/{list.length.toLocaleString("vi-VN")}
         </button>
       )}
-    </div>
+    </>
   );
 }

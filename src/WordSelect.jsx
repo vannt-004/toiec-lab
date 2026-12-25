@@ -6,7 +6,6 @@ import {
   LayoutGrid,
   List,
   Star,
-  Shapes,
   ChevronLeft,
   ChevronRight,
   Layers,
@@ -19,52 +18,22 @@ import {
   Layers3,
 } from "lucide-react";
 import { LEVELS, nextLevel } from "./exposure.js";
-import { ICONS } from "./Topics.jsx";
 import { RankCard, RankBadge } from "./RankCard.jsx";
 
 const nf = (n) => n.toLocaleString("vi-VN");
 // "Tuyển dụng & Nhân sự" → "Tuyển dụng": tên ngắn để vừa dưới biểu tượng.
 export const shortName = (t) => (t.key === "general" ? "Dùng chung" : t.name.split(/[,&]/)[0].trim());
 
-// Dải "vai trò" như màn chọn tướng: mỗi chủ đề là một biểu tượng tròn phát sáng.
-export function RoleStrip({ topics, counts, total, value, onChange }) {
-  const roles = [{ key: "", name: "Tất cả", hue: 236, Icon: LayoutGrid, n: total }].concat(
-    topics.map((t) => ({ key: t.key, name: shortName(t), full: t.name, hue: t.hue, Icon: ICONS[t.icon] || Shapes, n: counts[t.key] || 0 })),
-  );
-  return (
-    <div className="ws-roles" role="group" aria-label="Lọc theo chủ đề">
-      {roles.map(({ key, name, full, hue, Icon, n }) => (
-        <button
-          key={key || "all"}
-          type="button"
-          aria-pressed={value === key}
-          className={`ws-role ${value === key ? "on" : ""}`}
-          style={{ "--h": hue }}
-          disabled={!n}
-          title={`${full || "Tất cả chủ đề"} · ${nf(n)} từ`}
-          onClick={() => onChange(key)}
-        >
-          <span className="ws-role-ico">
-            <Icon size={22} />
-            <b>{nf(n)}</b>
-          </span>
-          <span className="ws-role-name">{name}</span>
-        </button>
-      ))}
-    </div>
-  );
-}
-
 // Lọc theo rank (rarity): huy hiệu + tên + số từ, màu theo từng hạng.
 export function RarityStrip({ counts, ready, value, onChange }) {
   return (
-    <div className="ws-rarity" role="group" aria-label="Lọc theo rank">
+    <div className="wl-ranks" role="group" aria-label="Lọc theo rank">
       <button
         type="button"
         aria-pressed={value === "all"}
         aria-label="Mọi rank"
         title="Mọi rank"
-        className={`ws-rar ${value === "all" ? "on" : ""}`}
+        className={"wl-rank" + (value === "all" ? " on" : "")}
         data-lv="all"
         onClick={() => onChange("all")}
       >
@@ -75,14 +44,14 @@ export function RarityStrip({ counts, ready, value, onChange }) {
           key={l.key}
           type="button"
           aria-pressed={value === l.key}
-          className={`ws-rar ${value === l.key ? "on" : ""}`}
+          className={"wl-rank" + (value === l.key ? " on" : "")}
           data-lv={l.key}
           title={`${l.label} · ${l.hint}`}
           aria-label={l.label}
           onClick={() => onChange(l.key)}
         >
           <RankBadge tier={l.key} />
-          <span className="ws-rar-name">{l.label}</span>
+          <span className="wl-rank-name">{l.label}</span>
           <b>{ready ? nf(counts[l.key] || 0) : "–"}</b>
         </button>
       ))}
@@ -93,17 +62,17 @@ export function RarityStrip({ counts, ready, value, onChange }) {
 export function SelectBar({ filter, setFilter, poses, tests }) {
   const set = (k, v) => setFilter({ ...filter, [k]: v });
   return (
-    <div className="ws-bar">
-      <label className="ws-search">
+    <div className="wl-bar">
+      <label className="realm-sub wl-search">
         <Search size={18} />
         <input aria-label="Tìm từ hoặc nghĩa" placeholder="Tìm từ hoặc nghĩa…" value={filter.q || ""} onChange={(e) => set("q", e.target.value)} />
         {filter.q && (
-          <button type="button" className="ws-clear" aria-label="Xóa nội dung tìm" onClick={() => set("q", "")}>
+          <button type="button" className="wl-clear" aria-label="Xóa nội dung tìm" onClick={() => set("q", "")}>
             <X size={14} />
           </button>
         )}
       </label>
-      <label className={"ws-pick" + (filter.test ? " on" : "")} title="Nguồn đề">
+      <label className={"realm-sub wl-select" + (filter.test ? " on" : "")} title="Nguồn đề">
         <FileText size={15} />
         <select aria-label="Nguồn đề" value={filter.test || ""} onChange={(e) => set("test", e.target.value)}>
           <option value="">Test</option>
@@ -114,7 +83,7 @@ export function SelectBar({ filter, setFilter, poses, tests }) {
           ))}
         </select>
       </label>
-      <label className={"ws-pick" + (filter.pos ? " on" : "")} title="Từ loại">
+      <label className={"realm-sub wl-select" + (filter.pos ? " on" : "")} title="Từ loại">
         <Tag size={15} />
         <select aria-label="Từ loại" value={filter.pos || ""} onChange={(e) => set("pos", e.target.value)}>
           <option value="">Loại</option>
@@ -123,7 +92,7 @@ export function SelectBar({ filter, setFilter, poses, tests }) {
           ))}
         </select>
       </label>
-      <label className={"ws-pick" + (filter.part ? " on" : "")} title="Part">
+      <label className={"realm-sub wl-select" + (filter.part ? " on" : "")} title="Part">
         <Layers3 size={15} />
         <select aria-label="Part" value={filter.part || ""} onChange={(e) => set("part", e.target.value)}>
           <option value="">Part</option>
@@ -140,7 +109,7 @@ export function SelectBar({ filter, setFilter, poses, tests }) {
 
 export function ViewToggle({ value, onChange }) {
   return (
-    <div className="ws-view" role="group" aria-label="Kiểu hiển thị">
+    <div className="realm-sub wl-view" role="group" aria-label="Kiểu hiển thị">
       <button type="button" aria-pressed={value === "cards"} aria-label="Dạng thẻ" title="Dạng thẻ" className={value === "cards" ? "on" : ""} onClick={() => onChange("cards")}>
         <LayoutGrid size={16} />
       </button>
@@ -155,8 +124,8 @@ export function Pager({ page, pages, total, size, sizes, onPage, onSize }) {
   const from = total ? page * size + 1 : 0,
     to = Math.min((page + 1) * size, total);
   return (
-    <div className="ws-pager">
-      <label title="Số từ mỗi trang">
+    <div className="wl-pager">
+      <label className="realm-sub wl-select" title="Số từ mỗi trang">
         <select aria-label="Số từ mỗi trang" value={size} onChange={(e) => onSize(+e.target.value)}>
           {sizes.map((n) => (
             <option key={n} value={n}>
@@ -165,17 +134,17 @@ export function Pager({ page, pages, total, size, sizes, onPage, onSize }) {
           ))}
         </select>
       </label>
-      <span className="ws-pager-info">
+      <span className="wl-pager-info">
         {nf(from)}–{nf(to)} / {nf(total)}
       </span>
-      <div className="ws-pager-nav">
-        <button type="button" disabled={page <= 0} onClick={() => onPage(page - 1)} aria-label="Trang trước">
+      <div className="wl-pager-nav">
+        <button type="button" className="realm-sub wl-tool" disabled={page <= 0} onClick={() => onPage(page - 1)} aria-label="Trang trước">
           <ChevronLeft size={16} />
         </button>
         <b>
           {page + 1} <i>/ {nf(pages)}</i>
         </b>
-        <button type="button" disabled={page + 1 >= pages} onClick={() => onPage(page + 1)} aria-label="Trang sau">
+        <button type="button" className="realm-sub wl-tool" disabled={page + 1 >= pages} onClick={() => onPage(page + 1)} aria-label="Trang sau">
           <ChevronRight size={16} />
         </button>
       </div>
@@ -231,7 +200,7 @@ export function SelectToggle({ on, onChange }) {
   return (
     <button
       type="button"
-      className={`ws-pick-toggle ${on ? "on" : ""}`}
+      className={"realm-sub wl-tool" + (on ? " on" : "")}
       aria-pressed={on}
       aria-label={on ? "Xong chọn" : "Chọn nhiều"}
       title={on ? "Xong chọn" : "Chọn nhiều"}
@@ -246,24 +215,24 @@ export function SelectToggle({ on, onChange }) {
 // Thanh thao tác khi đang chọn nhiều: dính ở đáy màn hình khi cuộn.
 export function SelectionBar({ count, pageCount, total, inTrash, onPage, onAll, onClear, onApply }) {
   return (
-    <div className="ws-selbar" role="region" aria-label="Thao tác với các từ đã chọn">
-      <span className="ws-selbar-n">
+    <div className="realm-pop wl-selbar" role="region" aria-label="Thao tác với các từ đã chọn">
+      <span className="wl-selbar-n">
         <b>{nf(count)}</b> từ đã chọn
       </span>
-      <div className="ws-selbar-tools">
-        <button type="button" onClick={onPage} disabled={!pageCount}>
+      <div className="wl-selbar-tools">
+        <button type="button" className="rp-row-go" onClick={onPage} disabled={!pageCount}>
           Chọn trang này ({pageCount})
         </button>
         {total > pageCount && (
-          <button type="button" onClick={onAll}>
+          <button type="button" className="rp-row-go" onClick={onAll}>
             Chọn tất cả {nf(total)} từ đang lọc
           </button>
         )}
-        <button type="button" onClick={onClear} disabled={!count}>
+        <button type="button" className="rp-row-go" onClick={onClear} disabled={!count}>
           Bỏ chọn
         </button>
       </div>
-      <button type="button" className={`ws-selbar-go ${inTrash ? "restore" : "dump"}`} disabled={!count} onClick={onApply}>
+      <button type="button" className={"btn" + (inTrash ? "" : " wl-dump")} disabled={!count} onClick={onApply}>
         {inTrash ? <Undo2 size={15} /> : <Trash2 size={15} />}
         {inTrash ? "Khôi phục " : "Chuyển vào thùng rác "}
         {count ? "(" + nf(count) + ")" : ""}

@@ -1,91 +1,16 @@
-/* Trang tổng Luyện nghe: thẻ Làm đề + chỉ số, thanh đề bên trái, Part/chủ đề/lưới bài bên phải. */
+/* Trang tổng Luyện nghe: phần danh sách bài trong khung Hành Thủy (realm-page.css). */
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.lh { gap: 16px; }
-
-/* ---------- thẻ làm đề + chỉ số ---------- */
-.lh-top { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 14px; align-items: stretch; }
-.lh-exam { position: relative; overflow: hidden; display: flex; align-items: center; gap: 18px; padding: 20px 22px; border-radius: 22px; border: 1px solid var(--accent-line, #cfe0ff);
-  background: radial-gradient(90% 160% at 100% 0%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 60%), linear-gradient(135deg, #fff 30%, color-mix(in srgb, var(--accent) 8%, #fff)); }
-.lh-exam::after { content: ""; position: absolute; right: -40px; bottom: -60px; width: 200px; height: 200px; border-radius: 50%; border: 22px solid color-mix(in srgb, var(--accent) 10%, transparent); pointer-events: none; }
-/* Thủy: hồ nước Lottie dâng theo số bài đã luyện */
-.lh-pool { flex: none; display: grid; justify-items: center; gap: 2px; width: 84px; }
-.lh-pool .lt { width: 84px; height: 84px; }
-.lh-pool b { font: 750 13px var(--font); color: var(--accent-ink); font-variant-numeric: tabular-nums; }
-.lh-exam-t { flex: 1; min-width: 0; display: grid; gap: 3px; }
-.lh-exam-t > small { font: 800 11.5px var(--font); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); }
-.lh-exam-t b { font: 800 22px/1.2 var(--display); color: var(--ls-ink); }
-.lh-exam-t > span { font-size: 13.5px; color: var(--ls-mute); line-height: 1.45; }
-.lh-exam-parts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.lh-exam-parts a { white-space: nowrap; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--ls-line); background: rgba(255, 255, 255, 0.85); color: #3a4150; font: 700 12px var(--font); text-decoration: none; }
-.lh-exam-parts a small { font-weight: 550; color: var(--ls-mute); }
-.lh-exam-parts a:hover { border-color: var(--accent); color: var(--accent-ink); }
-.lh-exam-go { position: relative; z-index: 1; flex: none; display: grid; justify-items: end; gap: 8px; }
-.lh-best { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; background: #fff7e0; color: #92400e; font: 750 12.5px var(--font); }
-.lh-kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-.lh-kpis > div { display: grid; align-content: center; gap: 2px; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--ls-line); background: #fff; }
-.lh-kpis b { font: 800 22px/1.1 var(--display); color: var(--ls-ink); font-variant-numeric: tabular-nums; }
-.lh-kpis span { font-size: 12px; color: var(--ls-mute); }
-
-/* ---------- bố cục chính ---------- */
-.lh-layout { display: grid; grid-template-columns: 184px minmax(0, 1fr); gap: 14px; align-items: start; }
-.lh-rail { position: sticky; top: 84px; display: grid; gap: 4px; padding: 8px; border-radius: 18px; border: 1px solid var(--ls-line); background: #fff; transition: opacity 0.2s; }
-.lh-rail.off { opacity: 0.55; }
-.lh-rail a { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 6px; padding: 9px 10px 10px 12px; border-radius: 12px; color: #3a4150; text-decoration: none; }
-.lh-rail a:hover { background: #f5f6fa; }
-.lh-rail a.on { background: var(--accent-soft); color: var(--accent-ink); }
-.lh-rail a.on::before { content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 3px; border-radius: 3px; background: var(--accent-ink); }
-.lh-rail-n { font: 700 14px var(--font); }
-.lh-rail small { font: 650 11px var(--font); color: var(--ls-mute); font-variant-numeric: tabular-nums; }
-.lh-rail-bar { grid-column: 1 / -1; display: block; height: 3px; border-radius: 99px; background: #eef0f4; overflow: hidden; }
-.lh-rail-bar i { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
-
-.lh-main { min-width: 0; display: grid; gap: 12px; padding: 16px 18px 18px; border-radius: 20px; border: 1px solid var(--ls-line); background: #fff; }
+.lh-items { scroll-margin-top: 90px; }
 .lh-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.lh-parts { display: flex; gap: 4px; padding: 4px; border-radius: 14px; background: #f2f3f7; }
-.lh-parts a { display: grid; gap: 0; padding: 6px 12px; border-radius: 10px; color: var(--ls-mute); text-decoration: none; line-height: 1.25; }
-.lh-parts a b { font: 750 13.5px var(--font); color: #3a4150; }
-.lh-parts a span { font-size: 11.5px; }
-.lh-parts a:hover b { color: var(--accent-ink); }
-.lh-parts a.on { background: #fff; border: 1px solid var(--ls-line); padding: 5px 11px; }
-.lh-parts a.on b { color: var(--accent-ink); }
-.lh-topic { position: relative; flex: 1 1 220px; display: flex; align-items: center; min-width: 0; }
-html body .edtech .lh-topic select { appearance: none; width: 100%; height: 44px; padding: 0 34px 0 14px; border-radius: 12px; border: 1px solid var(--ls-line); background: #fff; font: 600 13.5px var(--font); color: var(--ls-ink); cursor: pointer; text-overflow: ellipsis; }
-.lh-topic svg { position: absolute; right: 12px; pointer-events: none; color: var(--ls-mute); }
-html body .edtech .lh .lh-rand { display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--ls-line); background: #fff; color: #3a4150; font: 650 13px var(--font); }
-html body .edtech .lh .lh-rand:hover:not(:disabled) { border-color: var(--accent); color: var(--accent-ink); background: #fff; }
-.lh-resume { display: flex; align-items: center; gap: 6px; padding: 9px 12px; border-radius: 12px; background: #f5f8ff; color: #3a4150; font-size: 13px; text-decoration: none; }
-.lh-resume b { color: var(--accent-ink); }
-.lh-resume svg:last-child { margin-left: auto; color: var(--accent-ink); }
-.lh-resume:hover { background: var(--accent-soft); }
+.lh-topic { position: relative; flex: 1 1 250px; display: flex; align-items: center; min-width: 0; }
+html body .edtech .lh-topic select { appearance: none; width: 100%; height: 38px; padding: 0 34px 0 13px; border-radius: 8px; border: 1px solid var(--realm-line); background: #fff; font: 600 14px var(--font); color: var(--realm-text); cursor: pointer; }
+.lh-topic svg { position: absolute; right: 12px; pointer-events: none; color: var(--realm-ink); }
+.lh-tools .rp-row-go { min-height: 38px !important; }
+.lh-resume { display: flex; align-items: center; gap: 6px; padding: 10px 14px; color: var(--realm-text); font-size: 14px; text-decoration: none; }
+.lh-resume b { color: var(--realm-tone); }
+.lh-resume svg:last-child { margin-left: auto; color: var(--realm-tone); }
 
 /* lưới bài */
 .lh-grid.p1 { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
 .lh-grid.p2 { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
-.lh-grid .ls-item { position: relative; border-radius: 16px; }
-.lh-grid .ls-item img { border-radius: 11px; filter: saturate(0.9); }
-.lh-grid .ls-item.is-good { border-color: #bbe5c8; background: linear-gradient(180deg, #fff, #f5fcf7); }
-.lh-grid .ls-item.is-mid { border-color: #f1dfa6; }
-.lh-grid .ls-item.is-bad { border-color: #f6c9b4; }
-
-@media (max-width: 1100px) {
-  .lh-top { grid-template-columns: minmax(0, 1fr); }
-  .lh-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-@media (max-width: 860px) {
-  .lh-layout { grid-template-columns: minmax(0, 1fr); gap: 10px; }
-  .lh-rail { position: static; display: flex; overflow-x: auto; padding: 6px; scrollbar-width: none; }
-  .lh-rail::-webkit-scrollbar { display: none; }
-  .lh-rail a { flex: none; min-width: 92px; }
-  .lh-rail a.on::before { left: 12px; right: 12px; top: auto; bottom: 2px; width: auto; height: 2px; }
-  .lh-main { padding: 12px; border-radius: 16px; }
-  .lh-exam { flex-wrap: wrap; padding: 16px; gap: 12px; }
-  .lh-pool, .lh-pool .lt { width: 60px; }
-  .lh-pool .lt { height: 60px; }
-  .lh-exam-t { flex-basis: calc(100% - 60px); }
-  .lh-exam-go { flex-basis: 100%; grid-auto-flow: column; justify-content: space-between; align-items: center; }
-  .lh-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .lh-parts { width: 100%; }
-  .lh-parts a { flex: 1; text-align: center; padding: 6px 4px; }
-  .lh-parts a.on { padding: 5px 3px; }
-  .lh-parts a span { display: none; }
-}
+.lh-grid .ls-item img { filter: saturate(0.9); }

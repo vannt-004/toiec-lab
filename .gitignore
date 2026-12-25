@@ -10,3 +10,6 @@ __pycache__/
 .env*.local
 src/LISTENING/Audio.zip
 __MACOSX/
+# ETS 2027: app chỉ dùng audio cắt theo câu (t1…t10); bỏ audio gốc cả đề và audio nghe chép
+src/TOEIC 2027/Audio*/
+src/TOEIC 2027/*/2.*/

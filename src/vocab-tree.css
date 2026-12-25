@@ -1,6 +1,0 @@
-/* Minh hoạ Lottie dùng chung + Mộc: cây mọc trong ô biểu tượng của thẻ "Đã thuộc" (Vocabulary.jsx) */
-.lt { position: relative; }
-.lt > svg { display: block; }
-
-.hub-stat .stat-tree { position: relative; overflow: hidden; }
-.hub-stat .stat-tree .lt { position: absolute; inset: 3px 4px 2px; }

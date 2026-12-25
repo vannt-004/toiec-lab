@@ -12,20 +12,22 @@ export function parseItemId(id) {
 
 export const listenSrc = (info) => `Nghe · Test ${info.test} · Part ${info.part} · Câu ${info.label}`;
 
-// map: { itemId: [{ w, pos, vi, ex?, ipa? }] }
-export function listeningTests(map) {
+// map: { itemId: [{ w, pos, vi, ex?, exVi?, ipa?, dup?, skip? }] }
+// dup = từ đã có ở bộ đề khác, skip = từ không được chọn vào kho học (quá cơ bản hoặc ít gặp):
+// mặc định bỏ qua cả hai, hoặc chỉ lấy những từ đó khi onlyExtra = true.
+export function listeningTests(map, onlyExtra = false) {
   const byTest = new Map();
   for (const [id, list] of Object.entries(map || {})) {
     const info = parseItemId(id);
     if (!info) continue;
     const src = listenSrc(info);
     if (!byTest.has(info.test)) byTest.set(info.test, { test: info.test, vocab: [] });
-    for (const v of list)
-      byTest.get(info.test).vocab.push({
+    for (const { dup, ...v } of list)
+      if (!!(dup || v.skip) === onlyExtra) byTest.get(info.test).vocab.push({
         ...v,
         src,
         sourceParts: [info.part],
-        examples: v.ex ? [{ src, ex: v.ex }] : [],
+        examples: v.ex ? [{ src, ex: v.ex, ...(v.exVi && { vi: v.exVi }) }] : [],
       });
   }
   return [...byTest.values()].sort((a, b) => a.test - b.test);

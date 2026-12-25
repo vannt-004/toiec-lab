@@ -8,7 +8,7 @@ import { QuickNotes } from "./QuickNotes.jsx";
 import { VoiceStatus } from "./VoiceSettings.jsx";
 import { CloudSync } from "./CloudSync.jsx";
 import { TodayTime } from "./StudyLog.jsx";
-import { Ring, real } from "./shared.jsx";
+import { Ring, real, offLibrary } from "./shared.jsx";
 import { activeWords, viewState } from "./trash.js";
 const key = window.ETS_PROGRESS_KEY || "ets-reading-2026-v1";
 function stored() {
@@ -89,6 +89,7 @@ export function TopMotivationBar({ state, words, demo }) {
           <span className={"streak-pill" + (streak ? " lit" : "")} title={`${streak} ngày liên tiếp`} aria-label={`${streak} ngày liên tiếp`}>
             <Flame size={16} fill="currentColor" />
             <b>{streak}</b>
+            <i className="hb-unit">ngày</i>
           </span>
           <a
             className="daily-goal"
@@ -123,7 +124,7 @@ export function PersistentChrome({ area }) {
   // Từ trong thùng rác không tính vào số từ, lịch học và số từ đến hạn ôn.
   const fromStorage = () => {
     const st = stored();
-    return { state: viewState(st), words: activeWords(real, st), demo: false };
+    return { state: viewState(st, offLibrary), words: activeWords(real, st), demo: false };
   };
   const [snapshot, S] = useState(fromStorage);
   useEffect(() => {

@@ -147,7 +147,7 @@ export function DropdownLayer() {
   };
   return createPortal(
     <div
-      className="ets-dropdown-menu"
+      className="ets-dropdown-menu realm-pop"
       ref={menu}
       style={position}
       onKeyDown={handle}

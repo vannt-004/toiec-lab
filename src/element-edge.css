@@ -1,14 +1,11 @@
 /* =====================================================================
-   Viền màn hình Ngũ hành · Viewport Edge Aura + Flowing Rim Light
-   - .el-edge: lớp cố định phủ 4 cạnh, không bắt chuột, không che chữ
-     (ánh sáng chỉ nằm sát mép và tắt dần vào trong).
-   - Hệ biến thống nhất cho viền, nút đang chọn và điểm nhấn:
-       --el-edge-primary    sắc đậm của hành (viền, chữ nhấn, nút)
-       --el-edge-secondary  sắc sáng đi kèm (gradient, vệt sáng)
-       --el-edge-glow       ánh sáng rìa (đã có độ trong suốt)
-       --el-accent-text     chữ nhấn trên nền sáng
-       --el-accent-surface  nền nhấn rất nhạt
-   Chỉ animate transform / opacity. Chuyển hành: màu đổi mượt 600ms (@property).
+   Màu nhấn theo hành cho viền, nút đang chọn và điểm nhấn:
+     --el-edge-primary    sắc đậm (viền, chữ nhấn, nút)
+     --el-edge-secondary  sắc sáng đi kèm (gradient, vệt sáng)
+     --el-edge-glow       ánh sáng rìa (đã có độ trong suốt)
+     --el-accent-text     chữ nhấn trên nền sáng
+     --el-accent-surface  nền nhấn rất nhạt
+   Chuyển hành: màu đổi mượt 600ms (@property).
    ===================================================================== */
 
 @property --el-edge-primary { syntax: "<color>"; inherits: true; initial-value: #1d4ed8; }
@@ -39,109 +36,15 @@ html[data-el="kim"] {
 }
 
 
-/* ---------- Khung lớp viền ---------- */
-.el-edge {
-  position: fixed; inset: 0; z-index: 40; pointer-events: none;
-  overflow: hidden; contain: strict;
-}
-.el-edge > i { position: absolute; display: block; }
-
-/* Viền màn hình: một đường mảnh màu hành, đứng yên */
-.el-edge .ee-rim { overflow: hidden; }
-.el-edge .ee-rim.t, .el-edge .ee-rim.b { left: 0; right: 0; height: 10px; }
-.el-edge .ee-rim.l, .el-edge .ee-rim.r { top: 0; bottom: 0; width: 10px; }
-.el-edge .ee-rim.t { top: 0; }
-.el-edge .ee-rim.b { bottom: 0; }
-.el-edge .ee-rim.l { left: 0; }
-.el-edge .ee-rim.r { right: 0; }
-/* đường viền tĩnh 2px: sắc hành bão hoà, rực nhất ở góc, vẫn rõ ở giữa cạnh */
-.el-edge .ee-rim::before {
-  content: ""; position: absolute; opacity: 1;
-  --rim: linear-gradient(var(--rim-dir),
-    var(--el-edge-primary),
-    var(--el-edge-secondary) 22%,
-    color-mix(in srgb, var(--el-edge-secondary) 70%, transparent) 50%,
-    var(--el-edge-secondary) 78%,
-    var(--el-edge-primary));
-  background: var(--rim);
-}
-.el-edge .ee-rim.t::before, .el-edge .ee-rim.b::before { --rim-dir: 90deg; left: 0; right: 0; height: 2px; }
-.el-edge .ee-rim.l::before, .el-edge .ee-rim.r::before { --rim-dir: 180deg; top: 0; bottom: 0; width: 2px; }
-.el-edge .ee-rim.t::before { top: 0; }
-.el-edge .ee-rim.b::before { bottom: 0; }
-.el-edge .ee-rim.l::before { left: 0; }
-.el-edge .ee-rim.r::before { right: 0; }
 /* =====================================================================
    Độ "sang" cho chữ & bề mặt
    ===================================================================== */
 html[data-el] { --ink: #1a181d; --ink2: #575361; }
-html[data-el] body :is(h1, h2, h3, .xs-title, .home-title) { color: #1a181d; }
-
-/* ---------- Luyện đề: ô chọn đề 1–10 ---------- */
-html[data-el] body .xs-tests .xs-test {
-  /* kính sáng nhẹ: minh hoạ phía sau hắt qua rất mờ, không bị cắt rời */
-  background: rgba(255, 255, 255, 0.84); color: #1a181d;
-  -webkit-backdrop-filter: blur(10px) saturate(1.15); backdrop-filter: blur(10px) saturate(1.15);
-  border: 1px solid rgba(26, 24, 29, 0.1) !important;
-  transition: border-color 220ms ease, box-shadow 220ms ease, transform 180ms ease, color 220ms ease;
-}
-html[data-el] body .xs-tests .xs-test:hover {
-  border-color: color-mix(in srgb, var(--el-edge-primary) 38%, transparent) !important;
-  box-shadow: 0 8px 20px -14px color-mix(in srgb, var(--el-edge-primary) 55%, transparent) !important;
-}
-html[data-el] body .xs-tests .xs-test.on {
-  /* viền chuyển sắc 1px: nền trắng ở padding-box, gradient ở border-box */
-  background: linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.94)) padding-box,
-              linear-gradient(140deg, var(--el-edge-secondary), var(--el-edge-primary) 60%, color-mix(in srgb, var(--el-edge-primary) 40%, white)) border-box;
-  border: 1px solid transparent !important;
-  color: var(--el-accent-text);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--el-edge-secondary) 13%, transparent),
-              0 12px 26px -16px color-mix(in srgb, var(--el-edge-primary) 70%, transparent) !important;
-  animation: none;
-}
-html[data-el] body .xs-tests .xs-test.on:not(.all) .xs-test-n {
-  background: linear-gradient(160deg, var(--el-edge-secondary), var(--el-edge-primary) 70%);
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-}
-html[data-el] body .xs-tests .xs-test.on :is(.xs-best, .xs-done-l) { color: var(--el-accent-text); }
-html[data-el] body .xs-tests .xs-test.on .xs-done { background: color-mix(in srgb, var(--el-edge-primary) 14%, white); }
-html[data-el] body .xs-tests .xs-test.on .xs-done i { background: linear-gradient(90deg, var(--el-edge-secondary), var(--el-edge-primary)); }
-
-/* ---------- Luyện đề: card cấu hình ---------- */
-html[data-el] body .xs-config.card {
-  position: relative; background: rgba(255, 255, 255, 0.86);
-  -webkit-backdrop-filter: blur(14px) saturate(1.15); backdrop-filter: blur(14px) saturate(1.15);
-  border: 1px solid rgba(26, 24, 29, 0.1) !important;
-  box-shadow: 0 24px 48px -36px color-mix(in srgb, var(--el-edge-primary) 55%, transparent) !important;
-}
-/* sợi sáng mảnh trên đỉnh card, cùng sắc với viền màn hình */
-html[data-el] body .xs-config.card::before {
-  content: ""; position: absolute; top: -1px; left: 24px; right: 24px; height: 1px; pointer-events: none;
-  background: linear-gradient(90deg, transparent, var(--el-edge-secondary) 35%, var(--el-edge-primary) 65%, transparent);
-  opacity: 0.7;
-}
-html[data-el] body .xs-mode {
-  background: #f6f5f8; border: 1px solid rgba(26, 24, 29, 0.08) !important;
-}
-html[data-el] body .xs-mode > button { color: #575361; }
-html[data-el] body .xs-mode > button.on {
-  background: #fff; color: var(--el-accent-text);
-  border: 1px solid color-mix(in srgb, var(--el-edge-primary) 26%, transparent) !important;
-  box-shadow: 0 6px 14px -10px color-mix(in srgb, var(--el-edge-primary) 60%, transparent) !important;
-}
-html[data-el] body .xs-mode > button.on svg { color: var(--el-edge-primary); }
-html[data-el] body .xs-facts span {
-  background: #faf9fb; color: #575361;
-  border: 1px solid rgba(26, 24, 29, 0.08);
-}
-html[data-el] body .xs-facts b { color: #1a181d; }
-html[data-el] body .xs-facts svg { color: var(--el-edge-primary); }
-html[data-el] body .xs-config .xs-switch { color: #1a181d; }
+html[data-el] body :is(h1, h2, h3, .home-title) { color: #1a181d; }
 
 @media (prefers-reduced-motion: reduce) {
   html[data-el] body .btn { animation: none !important; }
 }
-@media print { .el-edge { display: none; } }
 
 /* ---------- Thẻ ghi nhớ: chờ đọc xong từ vừa lật rồi mới chuyển thẻ ---------- */
 html body .rating-grid.is-waiting { position: relative; }

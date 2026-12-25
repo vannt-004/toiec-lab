@@ -50,16 +50,10 @@ main {
   background: var(--accent);
 }
 .edtech .back,
-.edtech .icon-button,
-.edtech .word-link {
+.edtech .icon-button {
   border: 0;
   background: transparent;
   padding: 5px;
-}
-.edtech .word-link {
-  font-weight: 700;
-  color: #1c1f26;
-  text-align: left;
 }
 .edtech .icon-button {
   vertical-align: middle;
@@ -278,42 +272,6 @@ main {
 .rating-grid .primary small {
   color: hsl(214 85% 36%);
 }
-.quiz-panel {
-  max-width: 800px;
-  margin: auto;
-}
-.quiz-options {
-  display: grid;
-  gap: 12px;
-  margin-top: 25px;
-}
-.quiz-options button {
-  text-align: left;
-  justify-content: flex-start;
-  padding: 16px;
-}
-.quiz-options button span {
-  border: 1px solid #e4e7ee;
-  border-radius: 6px;
-  padding: 3px 9px;
-}
-.quiz-options .correct {
-  background: hsl(141 55% 95%);
-  border-color: #16a34a;
-  opacity: 1;
-}
-.quiz-options .incorrect {
-  background: hsl(0 56% 95%);
-  border-color: #dc2626;
-  opacity: 1;
-}
-.explanations {
-  background: #ffffff;
-  border-radius: 10px;
-  padding: 12px 18px;
-  margin: 14px 0;
-  font-size: 13px;
-}
 .kpi-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -342,10 +300,6 @@ main {
   font-size: 12px;
   color: #6b7280;
 }
-.heat-scroll {
-  overflow: auto;
-  padding: 4px 0 15px;
-}
 .heatmap {
   display: flex;
   gap: 5px;
@@ -368,18 +322,6 @@ main {
   color: #6b7280;
   white-space: nowrap;
 }
-.edtech .heat-cell {
-  display: block;
-  width: 22px;
-  height: 22px;
-  border-radius: 4px;
-  border: 1px solid transparent;
-  padding: 0;
-}
-.edtech .heat-cell:hover {
-  border-color: #e4e7ee;
-  transform: scale(1.1);
-}
 .future {
   background: #ffffff !important;
 }
@@ -401,10 +343,6 @@ main {
 }
 .level4 {
   background: #16a34a !important;
-}
-.edtech .heat-cell.selected {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
 }
 .legend {
   display: flex;
@@ -432,22 +370,6 @@ main {
   align-items: center;
   border-top: 1px solid #e4e7ee;
   padding: 18px 0;
-}
-.preview-words {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 14px;
-}
-.preview-words > span {
-  border: 1px solid #e4e7ee;
-  background: #ffffff;
-  border-radius: 8px;
-  padding: 7px 12px;
-  font-size: 12px;
-}
-.preview-words small {
-  font-size: 10px;
 }
 .edtech h3 {
   margin-top: 20px;

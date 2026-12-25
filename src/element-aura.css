@@ -38,70 +38,14 @@ html[data-el="kim"] {
 :root {
   --el-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
   --el-dur: 260ms;
-  /* viền gradient: primary → glow → tan dần, có vệt sáng lại ở góc đối diện */
-  --el-ring: linear-gradient(135deg, var(--el-secondary), var(--el-glow) 30%, transparent 55%, var(--el-border) 85%, var(--el-glow));
-  --el-halo: 0 10px 28px -14px color-mix(in srgb, var(--el-glow) 70%, transparent),
-             0 0 0 1px color-mix(in srgb, var(--el-glow) 22%, transparent);
 }
-
-/* ---------- Khung dùng chung: aura góc (::before) + viền gradient (::after) ---------- */
-html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item) {
-  position: relative;
-  isolation: isolate;
-  transition: transform var(--el-dur) var(--el-ease), box-shadow var(--el-dur) var(--el-ease), border-color var(--el-dur) var(--el-ease);
-}
-html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item)::before {
-  content: ""; position: absolute; z-index: -1; pointer-events: none;
-  inset: 0; border-radius: inherit;
-  background: radial-gradient(120% 95% at 100% 0%, color-mix(in srgb, var(--el-glow) 26%, transparent) 0%, var(--el-tint) 38%, transparent 68%);
-  opacity: 0.75; transform-origin: 100% 0;
-  transition: opacity var(--el-dur) var(--el-ease), transform 420ms var(--el-ease);
-}
-html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item)::after {
-  content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1px; pointer-events: none;
-  background: var(--el-ring); background-size: 220% 220%; background-position: 100% 100%;
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor; mask-composite: exclude;
-  opacity: 0.45;
-  transition: opacity var(--el-dur) var(--el-ease), background-position 700ms var(--el-ease);
-}
-html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item):hover::before { opacity: 1; transform: scale(1.12); }
-html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item):hover::after { opacity: 1; background-position: 0% 0%; }
-
-/* ---------- 1a. Thẻ thống kê ---------- */
-html[data-el] body .ls-stats > div { overflow: hidden; }
-html[data-el] body .ls-stats > div svg { color: var(--el-primary); transition: transform var(--el-dur) var(--el-ease); }
-html[data-el] body .ls-stats > div:hover svg { transform: scale(1.08); }
-html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat):hover {
-  transform: translateY(-2px);
-  box-shadow: var(--el-halo) !important;
-}
-
-/* ---------- 1c. Thẻ câu hỏi: viền sáng + hào quang quanh khung, ảnh zoom nhẹ ---------- */
-html[data-el] body .ls-item::before {
-  background: radial-gradient(110% 70% at 0% 0%, color-mix(in srgb, var(--el-glow) 16%, transparent), transparent 60%);
-  opacity: 0;
-}
-html[data-el] body .ls-item:hover {
-  border-color: transparent;
-  transform: translateY(-2px);
-  box-shadow:
-    0 14px 34px -16px color-mix(in srgb, var(--el-secondary) 60%, transparent),
-    0 0 22px -6px color-mix(in srgb, var(--el-glow) 45%, transparent) !important;
-}
-html[data-el] body .ls-item img { transition: transform 420ms var(--el-ease); transform-origin: 50% 60%; }
-html[data-el] body .ls-item:hover img { transform: scale(1.03); }
-/* chữ & tag luôn nằm trên mọi lớp hiệu ứng, không bị phủ màu */
-html[data-el] body .ls-item > :not(img) { position: relative; z-index: 1; }
-html[data-el] body .ls-item:hover .ls-item-h b { color: var(--el-primary); }
-html[data-el] body .ls-item:focus-visible { outline: 2px solid var(--el-secondary); outline-offset: 2px; }
 
 /* ---------- 1b. Nút đang active: nền chuyển sắc + viền/underline ánh sắc ---------- */
-html[data-el] body :is(.ls-tests a, .ls-parts a, .ls-chip, .ls-tabs a, .ls-seg button, .xs-test, .nav a) {
+html[data-el] body :is(.ls-tests a, .ls-parts a, .ls-chip, .ls-seg button, .nav a) {
   transition: background-color var(--el-dur) var(--el-ease), border-color var(--el-dur) var(--el-ease),
               color var(--el-dur) var(--el-ease), box-shadow var(--el-dur) var(--el-ease), transform 180ms var(--el-ease);
 }
-html[data-el] body :is(.ls-tests a.on, .ls-parts a.on, .ls-chip.on, .ls-seg button.on, .xs-test.on) {
+html[data-el] body :is(.ls-tests a.on, .ls-parts a.on, .ls-chip.on, .ls-seg button.on) {
   background-color: #fff;
   background-image: linear-gradient(115deg,
     color-mix(in srgb, var(--el-glow) 10%, white) 0%,
@@ -116,19 +60,8 @@ html[data-el] body .ls-parts a.on b, html[data-el] body .ls-chip.on small { colo
 html[data-el] body .ls-chip.on i { box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px color-mix(in srgb, var(--el-glow) 55%, transparent) !important; }
 html[data-el] body :is(.ls-tests a, .ls-parts a, .ls-chip):not(.on):hover { border-color: var(--el-border); color: var(--el-primary); }
 html[data-el] body .ls-tests a i { background: linear-gradient(90deg, var(--el-secondary), var(--el-glow)); }
-html[data-el] body .xs-test.on :is(.xs-best, .xs-done-l) { color: var(--el-primary); }
 
 /* tab: underline gradient sáng */
-html[data-el] body .ls-tabs a { position: relative; }
-html[data-el] body .ls-tabs a.on { color: var(--el-primary); border-bottom-color: transparent; }
-html[data-el] body .ls-tabs a::after {
-  content: ""; position: absolute; left: 10px; right: 10px; bottom: -1px; height: 2px; border-radius: 2px;
-  background: linear-gradient(90deg, var(--el-secondary), var(--el-glow));
-  box-shadow: 0 0 10px color-mix(in srgb, var(--el-glow) 70%, transparent) !important;
-  transform: scaleX(0); opacity: 0;
-  transition: transform var(--el-dur) var(--el-ease), opacity var(--el-dur) var(--el-ease);
-}
-html[data-el] body .ls-tabs a.on::after { transform: scaleX(1); opacity: 1; }
 
 /* menu sidebar: nền chuyển sắc + vạch sáng bên trái */
 html[data-el] body .side .nav a { position: relative; }
@@ -170,13 +103,10 @@ html[data-el] body .el-seal::after {
 
 /* ---------- Giảm chuyển động ---------- */
 @media (prefers-reduced-motion: reduce) {
-  html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item, .ls-item img, .ls-tests a, .ls-parts a, .ls-chip,
-    .ls-tabs a, .ls-seg button, .xs-test, .nav a, .el-seal),
-  html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item, .ls-tabs a, .side .nav a, .el-seal)::before,
-  html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item, .ls-tabs a)::after {
+  html[data-el] body :is(.ls-tests a, .ls-parts a, .ls-chip, .ls-seg button, .nav a, .el-seal),
+  html[data-el] body :is(.side .nav a, .el-seal)::before {
     animation: none !important; transition: none !important;
   }
-  html[data-el] body :is(.ls-stats > div, .ios-widget, .hub-stat, .ls-item):hover,
   html[data-el] body .ls-item:hover img { transform: none; }
   html[data-el] body .el-seal::before { display: none; }
 }

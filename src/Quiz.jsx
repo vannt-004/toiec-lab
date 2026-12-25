@@ -211,11 +211,11 @@ export function QuizArena({ words, pool, record, flag }) {
   }, [!q]);
   if (!q)
     return (
-      <section className="session-summary quiz-summary">
-        <span className="trophy-orbit">
-          <Trophy size={44} />
+      <section className="ses-end realm-card">
+        <span className="ses-cup">
+          <Trophy size={32} />
         </span>
-        <span className="section-kicker">CHALLENGE COMPLETE</span>
+        <span className="ses-kicker">CHALLENGE COMPLETE</span>
         <h1>
           {qs.length
             ? "Mỗi lần thử, bạn lại tiến xa hơn."
@@ -223,20 +223,20 @@ export function QuizArena({ words, pool, record, flag }) {
         </h1>
         {qs.length ? (
           <>
-            <div className="summary-stats">
-              <div>
+            <div className="ses-stats">
+              <div className="realm-sub">
                 <Target />
                 <b>
                   {score}/{qs.length}
                 </b>
                 <span>Câu trả lời đúng</span>
               </div>
-              <div>
+              <div className="realm-sub">
                 <CheckCircle2 />
                 <b>{Math.round((score / qs.length) * 100)}%</b>
                 <span>Độ chính xác</span>
               </div>
-              <div>
+              <div className="realm-sub">
                 <Zap />
                 <b>+{score * 10 + (qs.length - score) * 5}</b>
                 <span>XP nhận được</span>
@@ -245,7 +245,7 @@ export function QuizArena({ words, pool, record, flag }) {
             {wrong.length ? (
               <>
                 <p>{wrong.length} từ đã được chuyển vào Cần ôn tập:</p>
-                <div className="word-chips">
+                <div className="ses-chips">
                   {wrong.map((w, j) => (
                     <span key={j}>
                       {w.w} · {w.vi}
@@ -257,19 +257,19 @@ export function QuizArena({ words, pool, record, flag }) {
               <p>Toàn bộ câu trả lời đều chính xác. Giữ vững nhịp học nhé!</p>
             )}
             {allFlagged.size > 0 && (
-              <div className="warn-words">
+              <div className="realm-sub is-warn qz-warn">
                 <b>
                   ⚠ {allFlagged.size} từ trong các câu sai bị cảnh báo chưa
                   thuộc (xem ở Bộ sưu tập từ vựng):
                 </b>
-                <div className="word-chips">
+                <div className="ses-chips">
                   {[...allFlagged.values()].map((x) => (
                     <span key={x.id}>{x.w}</span>
                   ))}
                 </div>
               </div>
             )}
-            <a className="summary-link" href="#/flash">
+            <a className="btn ghost" href="#/flash">
               <RotateCcw size={16} /> Ôn lại bằng Flashcard
             </a>
           </>
@@ -306,25 +306,26 @@ export function QuizArena({ words, pool, record, flag }) {
     record(q.w, o.id === q.w.id ? 1 : 0, "quiz");
   };
   return (
-    <div className="quiz-arena">
-      <div className="arena-status">
+    <div className="ses qz">
+      <div className="ses-bar">
         <span>
           <Target size={18} /> QUIZ ARENA
         </span>
-        <b>
-          {i + 1}
-          <small> / {qs.length}</small>
-        </b>
-        <span className="arena-score">
+        <span className="ses-prog">
+          <span className="realm-bar">
+            <i style={{ width: `${(i / qs.length) * 100}%` }} />
+          </span>
+          <span>
+            <b>{i + 1}</b> / {qs.length}
+          </span>
+        </span>
+        <span className="qz-score">
           <CheckCircle2 size={16} />
           {score} đúng
         </span>
       </div>
-      <div className="progress-track session-progress">
-        <span style={{ width: `${(i / qs.length) * 100}%` }} />
-      </div>
-      <section className="panel quiz-panel">
-        <span className="question-label">
+      <section className="realm-card is-plain qz-card">
+        <span className="qz-label">
           {mode === "cloze" || mode === "sent"
             ? "CHỌN TỪ PHÙ HỢP NHẤT VỚI NGỮ CẢNH"
             : mode === "vi"
@@ -351,21 +352,22 @@ export function QuizArena({ words, pool, record, flag }) {
         <p className="kb-hint">
           <kbd>↑</kbd><kbd>↓</kbd> di chuyển · <kbd>Enter</kbd> chọn · <kbd>1</kbd>–<kbd>4</kbd> chọn nhanh
         </p>
-        <div className="quiz-options">
+        <div className="qz-opts">
           {q.options.map((o, k) => (
             <button
               key={o.id}
               disabled={picked !== null}
               className={
-                picked !== null
+                "realm-sub" +
+                (picked !== null
                   ? o.id === q.w.id
-                    ? "correct"
+                    ? " is-ok"
                     : o.id === picked
-                      ? "incorrect"
+                      ? " is-no"
                       : ""
                   : k === cur
-                    ? "kb-cur"
-                    : ""
+                    ? " cur"
+                    : "")
               }
               onClick={() => answer(o)}
             >
@@ -378,7 +380,7 @@ export function QuizArena({ words, pool, record, flag }) {
         {picked !== null && (
           <div
             aria-live="polite"
-            className={`answer-feedback ${picked === q.w.id ? "success" : "retry"}`}
+            className={`realm-sub qz-fb ${picked === q.w.id ? "is-ok" : "is-no"}`}
           >
             <b>
               {picked === q.w.id
@@ -392,9 +394,9 @@ export function QuizArena({ words, pool, record, flag }) {
               </p>
             )}
             {picked !== q.w.id && flagged[q.w.id]?.length > 0 && (
-              <div className="warn-words" role="status">
+              <div className="realm-sub is-warn qz-warn" role="status">
                 <b>⚠ Cảnh báo chưa thuộc — các từ trong câu này:</b>
-                <div className="word-chips">
+                <div className="ses-chips">
                   {flagged[q.w.id].map((x) => (
                     <span key={x.id}>
                       {x.w} · {x.vi}
@@ -403,7 +405,7 @@ export function QuizArena({ words, pool, record, flag }) {
                 </div>
               </div>
             )}
-            <div className="explanations">
+            <div className="qz-why">
               {q.options.map((o) => (
                 <p key={o.id}>
                   <strong>{o.w}</strong> <span>({o.pos})</span> — {o.vi}
@@ -412,7 +414,7 @@ export function QuizArena({ words, pool, record, flag }) {
             </div>
             <button
               type="button"
-              className="trash-btn"
+              className="ses-danger"
               disabled={dumped.has(q.w.id)}
               onClick={() => {
                 trashWords([q.w]);
@@ -422,7 +424,7 @@ export function QuizArena({ words, pool, record, flag }) {
               <Trash2 size={13} /> {dumped.has(q.w.id) ? "Đã chuyển vào thùng rác" : "Không ôn từ “" + q.w.w + "” nữa"}
             </button>
             <button
-              className="primary"
+              className="btn"
               onClick={next}
             >
               {i + 1 === qs.length ? "Xem kết quả" : "Câu tiếp theo"} <kbd>Enter</kbd>

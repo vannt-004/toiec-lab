@@ -11,11 +11,13 @@ import {
   Layers,
   CheckCircle2,
   Puzzle,
+  ListFilter,
 } from "lucide-react";
 import { pickMatchWords } from "./MatchGame.jsx";
 import { isDue } from "./model.js";
 import { shuffled, fitsAny, toggleMode } from "./Quiz.jsx";
 import { Title, Filters, filterWords, useKeys } from "./shared.jsx";
+import "./study.css";
 
 const QUIZ_MODES = [
   ["en", "Anh → Việt", "Nhận diện nghĩa của từ", Languages],
@@ -49,17 +51,19 @@ export function Study({ words, state, start }) {
     return false;
   });
   return (
-    <>
+    <div className="rp st">
       <Title title="Ôn tập">
         Học bằng thẻ ghi nhớ, rồi tự kiểm tra ngay — cùng một bộ lọc cho cả hai.
       </Title>
-      <section className="panel studio-controls">
-        <h3>Chọn bộ từ</h3>
+      <section className="realm-card st-card">
+        <h2>
+          <ListFilter size={21} /> Chọn bộ từ
+        </h2>
         <Filters filter={filter} setFilter={F} extra={false} />
-        <div className="session-size">
+        <div className="st-size">
           <span>Số từ / câu mỗi phiên</span>
           {[10, 20, 30].map((v) => (
-            <button key={v} className={+count === v ? "selected-size" : ""} onClick={() => C(v)}>
+            <button key={v} className={"realm-sub" + (+count === v ? " on" : "")} aria-pressed={+count === v} onClick={() => C(v)}>
               {v}
             </button>
           ))}
@@ -67,72 +71,72 @@ export function Study({ words, state, start }) {
           <span>{nf(pool.length)} từ phù hợp</span>
         </div>
       </section>
-      <section className="panel studio-controls">
-        <h3>
-          <Layers size={17} /> Thẻ ghi nhớ
-        </h3>
-        <div className="study-start-options">
-          <div>
-            <span className="stat-icon"><Sparkles size={20} /></span>
+      <section className="realm-card st-card">
+        <h2>
+          <Layers size={21} /> Thẻ ghi nhớ
+        </h2>
+        <div className="st-ways">
+          <div className="realm-sub st-way">
+            <span className="st-ico"><Sparkles size={20} /></span>
             <b>Khám phá từ mới</b>
             <p>{nf(fresh.length)} từ đang chờ bạn</p>
-            <button className="primary" disabled={!fresh.length} onClick={flash[0][1]}>
+            <button className="btn" disabled={!fresh.length} onClick={flash[0][1]}>
               Bắt đầu học <kbd>1</kbd> <ArrowRight size={16} />
             </button>
           </div>
-          <div>
-            <span className="stat-icon amber"><RotateCcw size={20} /></span>
+          <div className="realm-sub st-way">
+            <span className="st-ico"><RotateCcw size={20} /></span>
             <b>Đến lúc ôn tập</b>
             <p>{nf(due.length)} từ cần củng cố hôm nay</p>
-            <button disabled={!due.length} onClick={flash[1][1]}>
+            <button className="btn ghost" disabled={!due.length} onClick={flash[1][1]}>
               Ôn tập ngay <kbd>2</kbd> <ArrowRight size={16} />
             </button>
           </div>
-          <div>
-            <span className="stat-icon emerald"><Target size={20} /></span>
+          <div className="realm-sub st-way">
+            <span className="st-ico"><Target size={20} /></span>
             <b>Luyện thêm một chút</b>
             <p>Chủ động nhớ lại các từ quen thuộc</p>
-            <button disabled={!pool.length} onClick={flash[2][1]}>
+            <button className="btn ghost" disabled={!pool.length} onClick={flash[2][1]}>
               Luyện 20 từ <kbd>3</kbd> <ArrowRight size={16} />
             </button>
           </div>
         </div>
       </section>
-      <section className="panel mg-entry">
-        <span className="mg-entry-ico">
-          <Puzzle size={24} />
+      <section className="realm-card st-card st-match">
+        <span className="st-ico">
+          <Puzzle size={22} />
         </span>
         <div>
-          <b>Ghép đôi</b>
+          <h2>Ghép đôi</h2>
           <small>
             {Math.min(18, pool.length)} từ · {nf(due.length)} đến hạn
           </small>
         </div>
-        <button className="primary" disabled={pool.length < 2} onClick={() => start("match", pickMatchWords(pool, state))}>
+        <button className="btn" disabled={pool.length < 2} onClick={() => start("match", pickMatchWords(pool, state))}>
           <Puzzle size={16} /> Chơi
         </button>
       </section>
-      <section className="panel">
-        <h3>
-          <Target size={17} /> Kiểm tra từ
-        </h3>
-        <div className="quiz-mode-grid">
+      <section className="realm-card st-card">
+        <h2>
+          <Target size={21} /> Kiểm tra từ
+        </h2>
+        <div className="st-modes">
           {QUIZ_MODES.map(([id, title, desc, Icon]) => (
-            <button key={id} aria-pressed={sel.includes(id)} className={`quiz-mode ${sel.includes(id) ? "active" : ""}`} onClick={() => M((l) => toggleMode(l, id))}>
-              <span className="stat-icon"><Icon size={22} /></span>
+            <button key={id} aria-pressed={sel.includes(id)} className={"realm-sub st-mode" + (sel.includes(id) ? " on" : "")} onClick={() => M((l) => toggleMode(l, id))}>
+              <span className="st-ico"><Icon size={20} /></span>
               <b>{title}</b>
               <p>{desc}</p>
-              <span className="mode-check">{sel.includes(id) && <CheckCircle2 size={18} />}</span>
+              <span className="st-tick">{sel.includes(id) && <CheckCircle2 size={18} />}</span>
             </button>
           ))}
         </div>
-        <div className="quiz-setup-footer">
+        <div className="st-foot">
           <span>{nf(eligible.length)} từ{sel.length > 1 ? ` · trộn ${sel.length} dạng` : ""}</span>
-          <button className="primary" disabled={!eligible.length} onClick={goQuiz}>
+          <button className="btn" disabled={!eligible.length} onClick={goQuiz}>
             Bắt đầu kiểm tra {Math.min(50, n)} câu <ArrowRight size={16} />
           </button>
         </div>
       </section>
-    </>
+    </div>
   );
 }

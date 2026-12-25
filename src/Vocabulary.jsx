@@ -2,18 +2,14 @@ import React, { Suspense, useState, useEffect, useRef, useMemo } from "react";
 import {
   Star,
   X,
-  ChevronLeft,
-  ChevronRight,
   Layers,
   Sparkles,
   ArrowUpRight,
   EyeOff,
   Eye,
   Volume2,
-  ArrowRight,
   CheckCircle2,
   BookOpen,
-  Clock3,
   Trash2,
   Undo2,
   Check,
@@ -23,8 +19,14 @@ import {
   Copy as SharedIco,
   LayoutList as AllIco,
   Headphones,
+  Play,
+  Puzzle,
+  Repeat,
+  Sprout,
+  Target,
+  TrendingUp,
 } from "lucide-react";
-import { status, SAMPLE_WORDS } from "./model.js";
+import { dateKey, isDue, status, SAMPLE_WORDS } from "./model.js";
 import { useMastery } from "./use-mastery.js";
 import { SentenceList } from "./SentenceList.jsx";
 import { LEVELS } from "./exposure.js";
@@ -32,19 +34,20 @@ import { LEVELS } from "./exposure.js";
 const WordStage = React.lazy(() => import("./WordStage.jsx"));
 import { TOPICS, OTHER, groupByTopic, topicMeta } from "./topics.js";
 import { availableTests } from "./SourceSwitcher.jsx";
-import { RoleStrip, RarityStrip, SelectBar, ViewToggle, Pager, Roster, SelectToggle, SelectionBar } from "./WordSelect.jsx";
+import { shortName, RarityStrip, SelectBar, ViewToggle, Pager, Roster, SelectToggle, SelectionBar } from "./WordSelect.jsx";
 import { trashedWords, trashWords, restoreWords } from "./trash.js";
 import { parseItemId } from "./listen/vocab-merge.js";
 import { TopicPanel } from "./Topics.jsx";
 import { WatchPanel } from "./WatchPanel.jsx";
-import { Lottie } from "./lottie.jsx";
-import "./vocab-tree.css";
+import { ElementIcon } from "./ElementIcon.jsx";
+import { RealmHead, RealmReward, RealmTabs, Seal, useElementPower } from "./Realm.jsx";
+import { pickMatchWords } from "./MatchGame.jsx";
+import { shuffled } from "./Quiz.jsx";
 import {
   SharedWordBadge,
   say,
   labels,
   IconButton,
-  Title,
   Filters,
   filterWords,
   Example,
@@ -86,45 +89,141 @@ const store = {
   },
 };
 const PAGE_SIZES = { list: [8, 20, 40], cards: [24, 48, 96] };
-// Mộc: icon của thẻ "Đã thuộc" là cây Lottie mọc theo vốn từ (căn bậc hai để vài chục từ đầu đã thấy cây nhú).
-function Progress({ words, state }) {
-  const counts = { new: 0, review: 0, known: 0 };
-  words.forEach((w) => counts[status(state.srs[w.id])]++);
-  const grow = 0.5 + 0.5 * Math.sqrt((counts.known + 0.35 * counts.review) / (words.length || 1));
+const nf = (n) => n.toLocaleString("vi-VN");
+const SET = 20; // số từ của một lượt học
+const learnedOf = (c) => c.known + c.review;
+
+// Đầu màn theo khung Hành Mộc: chọn cách học + chủ đề, nhiệm vụ, tích lũy theo chủ đề.
+function Journey({ words, state, start, topic, onTopic }) {
+  const [tab, setTab] = useState("new"); // new · review
+  const [showAll, setShowAll] = useState(false);
+  const power = useElementPower("moc");
+  const topics = useMemo(() => {
+    const byTopic = groupByTopic(words);
+    return [...TOPICS, OTHER].map((t) => {
+      const list = byTopic.get(t.key) || [], c = { new: 0, review: 0, known: 0 };
+      for (const w of list) c[status(state.srs[w.id])]++;
+      return { t, list, c, done: learnedOf(c) / (list.length || 1) };
+    });
+  }, [words, state.srs]);
+  const picked = topics.find((x) => x.t.key === topic);
+  const pool = picked ? picked.list : words;
+  const sum = topics.reduce((a, { c }) => ({ review: a.review + c.review, known: a.known + c.known }), { review: 0, known: 0 });
+  const fresh = useMemo(() => pool.filter((w) => !state.srs[w.id]), [pool, state.srs]);
+  const due = useMemo(() => pool.filter((w) => isDue(w, state)), [pool, state]);
+  const learnedToday = new Set(state.activity?.[dateKey()]?.learned || []).size;
+  const review = tab === "review", set = (review ? due : fresh).slice(0, SET);
+  const rows = [...topics].filter((x) => x.list.length).sort((a, b) => b.done - a.done);
   return (
-    <section className="hub-stats">
-      {[
-        ["new", "Chưa học", BookOpen],
-        ["review", "Đang ôn tập", Clock3],
-        ["known", "Đã thuộc", null],
-      ].map(([key, title, Icon]) => (
-        <div className={`hub-stat ${key}-stat`} key={key}>
-          {Icon ? (
-            <span className="stat-icon">
-              <Icon size={20} />
-            </span>
-          ) : (
-            <span className="stat-icon stat-tree">
-              <Lottie name="tree" progress={grow} growMs={1800} viewBox="90 180 543 880" label="Cây từ vựng" />
-            </span>
-          )}
-          <div>
-            <span>{title}</span>
-            <strong>
-              {counts[key].toLocaleString("vi-VN")}
-              <small>từ</small>
-            </strong>
+    <>
+      <RealmHead el="moc" title="Hành trình Từ vựng" power={power} note={`${nf(words.length)} từ theo ${rows.length} chủ đề TOEIC · đã học ${nf(learnedOf(sum))} từ`} />
+      <div className="rp-top">
+        <section className="realm-card rp-pick" aria-label="Chọn chủ đề">
+          <RealmTabs
+            label="Cách học"
+            items={[
+              { key: "new", label: "Học từ mới", icon: Sprout, on: !review, onClick: () => setTab("new") },
+              { key: "review", label: due.length ? `Ôn tập (${nf(due.length)})` : "Ôn tập", icon: Repeat, on: review, onClick: () => setTab("review") },
+            ]}
+          />
+          <div className="rp-cells wide five" role="group" aria-label="Chủ đề">
+            {topics.map(({ t, list, c, done }) => (
+              <button key={t.key} type="button" className={"rp-cell" + (topic === t.key ? " on" : "")} aria-pressed={topic === t.key} disabled={!list.length} title={`${t.name} · đã học ${learnedOf(c)}/${nf(list.length)} từ`} onClick={() => onTopic(t.key)}>
+                {topic === t.key && <Seal el="moc" />}
+                {shortName(t)}
+                {done > 0 && (
+                  <span className="rp-done">
+                    <i style={{ width: Math.max(6, done * 100) + "%" }} />
+                  </span>
+                )}
+              </button>
+            ))}
+            <button type="button" className={"rp-cell all" + (topic ? "" : " on")} aria-pressed={!topic} onClick={() => onTopic("")}>
+              {!topic && <Seal el="moc" />}
+              Tất cả
+            </button>
           </div>
-          <div className="stat-bottom-line">
-            <i
-              style={{
-                width: `${words.length ? (counts[key] / words.length) * 100 : 0}%`,
-              }}
-            />
+          <hr className="rp-sep" />
+          <dl className="rp-figures">
+            {[
+              [words.length, "từ tổng"],
+              [learnedToday, "học hôm nay"],
+              [sum.review, "đang ôn"],
+              [sum.known, "đã thuộc"],
+            ].map(([n, text]) => (
+              <div key={text}>
+                <dd>{nf(n)}</dd>
+                <dt>{text}</dt>
+              </div>
+            ))}
+          </dl>
+        </section>
+
+        <section className="realm-card rp-mission" aria-labelledby="vb-mission">
+          <h2 id="vb-mission">
+            <ElementIcon element="moc" size={28} /> Nhiệm vụ Hành Mộc: {picked ? shortName(picked.t) : "mọi chủ đề"}
+          </h2>
+          {picked && <p className="rp-lead">{picked.t.desc}</p>}
+          <div className="rp-facts">
+            <span>
+              <BookOpen size={15} /> {review ? `${nf(due.length)} từ đến hạn` : `${nf(fresh.length)} từ chưa học`}
+            </span>
+            <span>
+              <Layers size={15} /> Thẻ ghi nhớ
+            </span>
+            <span>
+              <Volume2 size={15} /> Có phát âm
+            </span>
           </div>
-        </div>
-      ))}
-    </section>
+          <button type="button" className="btn rp-go" disabled={!set.length} onClick={() => start(review ? "review" : "flash", set)}>
+            {set.length ? (
+              <>
+                <Play size={18} fill="currentColor" /> {review ? "Ôn ngay" : "Bắt đầu học ngay"} — {set.length} từ
+              </>
+            ) : review ? (
+              "Chưa có từ nào đến hạn ôn"
+            ) : (
+              "Đã học hết từ của chủ đề này"
+            )}
+          </button>
+          <div className="rp-also">
+            <button type="button" disabled={pool.length < 4} onClick={() => start("quiz", Object.assign(shuffled(pool).slice(0, 15), { mode: "en" }))}>
+              <Target size={14} /> Kiểm tra nhanh
+            </button>
+            <button type="button" disabled={pool.length < 4} onClick={() => start("match", pickMatchWords(pool, state))}>
+              <Puzzle size={14} /> Ghép đôi
+            </button>
+          </div>
+          <RealmReward el="moc" power={power} questions={set.length} />
+        </section>
+      </div>
+
+      <section className="realm-card rp-list" aria-labelledby="vb-topics">
+        <h2 id="vb-topics">
+          <TrendingUp size={21} /> Tích lũy theo chủ đề
+        </h2>
+        <ul className="rp-rows vb-topics">
+          {(showAll ? rows : rows.slice(0, 4)).map(({ t, list, c, done }) => {
+            const again = list.filter((w) => isDue(w, state)), next = again.length ? again : list.filter((w) => !state.srs[w.id]);
+            return (
+              <li key={t.key} className="rp-row" style={{ "--p": done * 100 + "%" }}>
+                <b>{t.name}</b>
+                <span>
+                  Đã học {nf(learnedOf(c))}/{nf(list.length)} từ
+                </span>
+                <small>{nf(c.known)} đã thuộc</small>
+                <button type="button" className="rp-row-go" disabled={!next.length} onClick={() => start(again.length ? "review" : "flash", next.slice(0, SET))}>
+                  {again.length ? `Ôn lại ${Math.min(SET, again.length)} từ` : "Học tiếp"}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+        <button type="button" className="rp-more" onClick={() => setShowAll(!showAll)}>
+          {showAll ? "Thu gọn" : `Xem tất cả ${rows.length} chủ đề`}
+        </button>
+      </section>
+    </>
   );
 }
 export function VocabListView({ words, allWords = words, state, update, start }) {
@@ -148,7 +247,6 @@ export function VocabListView({ words, allWords = words, state, update, start })
   const trashList = useMemo(() => trashedWords(allWords, state), [allWords, state.trash]);
   const base = inTrash ? trashList : words;
   const groupsAll = useMemo(() => groupByTopic(allWords), [allWords]);
-  const topicList = useMemo(() => [...TOPICS, OTHER], []);
   const topicByWord = useMemo(() => {
     const m = new Map();
     for (const [k, arr] of groupsAll) {
@@ -157,14 +255,6 @@ export function VocabListView({ words, allWords = words, state, update, start })
     }
     return m;
   }, [groupsAll]);
-  const topicCounts = useMemo(() => {
-    const c = {};
-    for (const w of base) {
-      const k = topicByWord.get(w.id)?.key;
-      if (k) c[k] = (c[k] || 0) + 1;
-    }
-    return c;
-  }, [base, topicByWord]);
   const poses = useMemo(() => [...new Set(allWords.map((w) => w.pos).filter(Boolean))].sort(), [allWords]);
   const rankCounts = useMemo(() => {
     const c = Object.fromEntries(LEVELS.map((l) => [l.key, 0]));
@@ -229,43 +319,29 @@ export function VocabListView({ words, allWords = words, state, update, start })
     />
   );
   return (
-    <>
-      <div className="heading-with-action">
-        <Title title="Từ vựng" />
-        <button
-          className="primary"
-          disabled={!list.length || inTrash}
-          onClick={() => start("flash", list.slice(0, 20))}
-        >
-          <Layers size={17} /> Học nhanh {inTrash ? 0 : Math.min(20, list.length)} từ{" "}
-          <ArrowRight size={16} />
-        </button>
-      </div>
+    <div className="rp">
+      <Journey words={words} state={state} start={start} topic={topic} onTopic={T} />
       <WatchPanel words={words} start={start} onOpen={D} />
-      <Progress words={words} state={state} />
-      <section className="vocabulary-collection ws">
-        <div className="ws-head">
-          <div>
-            <h2>
-              Thư viện từ vựng <span className="ws-count">{words.length.toLocaleString("vi-VN")}</span>
-            </h2>
-          </div>
+      <section className="realm-card rp-list wl" aria-labelledby="vb-library">
+        <div className="rp-list-head">
+          <h2 id="vb-library">
+            <BookOpen size={21} /> Thư viện từ vựng <span className="wl-count">{words.length.toLocaleString("vi-VN")}</span>
+          </h2>
           <button
-            className={"focus-toggle " + (focus ? "active" : "")}
+            className={"realm-sub wl-tool" + (focus ? " on" : "")}
             aria-pressed={focus}
             onClick={() => H(!focus)}
           >
             {focus ? <EyeOff size={16} /> : <Eye size={16} />}
           </button>
         </div>
-        <RoleStrip topics={topicList} counts={topicCounts} total={base.length} value={topic} onChange={T} />
         {inTrash ? (
-          <div className="ws-trash-note">
+          <div className="realm-sub is-no wl-trash-note">
             <Trash2 size={18} />
             <p>
               <b>Thùng rác</b>
             </p>
-            <button type="button" disabled={!trashList.length} onClick={() => restoreWords(trashList)}>
+            <button type="button" className="rp-row-go" disabled={!trashList.length} onClick={() => restoreWords(trashList)}>
               <Undo2 size={14} /> Khôi phục tất cả ({trashList.length})
             </button>
           </div>
@@ -275,9 +351,9 @@ export function VocabListView({ words, allWords = words, state, update, start })
 null
         )}
         <SelectBar filter={filter} setFilter={F} poses={poses} tests={availableTests} />
-        <div className="ws-filters">
+        <div className="wl-filters">
           <RarityStrip counts={rankCounts} ready={meta.ready} value={rank} onChange={R} />
-          <div className="ws-right">
+          <div className="wl-right">
             <SelectToggle
               on={selecting}
               onChange={(v) => {
@@ -288,7 +364,7 @@ null
             <ViewToggle value={view} onChange={changeView} />
           </div>
         </div>
-        <div className="ws-status" role="group" aria-label="Trạng thái học">
+        <div className="wl-status" role="group" aria-label="Trạng thái học">
           {[
             ["all", "Tất cả", AllIco],
             ["new", "Chưa học", SparkIco],
@@ -302,7 +378,7 @@ null
               aria-pressed={kind === key}
               aria-label={label}
               title={label}
-              className={"ws-st " + (kind === key ? "on" : "")}
+              className={kind === key ? "on" : ""}
               onClick={() => K(key)}
             >
               <I size={15} />
@@ -310,7 +386,7 @@ null
             </button>
           ))}
           <button
-            className={"ws-trash-tab " + (inTrash ? "on" : "")}
+            className={"wl-trash-tab" + (inTrash ? " on" : "")}
             aria-pressed={inTrash}
             title="Thùng rác"
             aria-label="Thùng rác"
@@ -324,7 +400,7 @@ null
         </div>
         {pager}
         {inTrash && !trashList.length ? (
-          <div className="empty-state ws-trash-empty">
+          <div className="wl-empty">
             <Trash2 size={32} />
             <h3>Thùng rác đang trống</h3>
             
@@ -346,15 +422,10 @@ null
           />
         ) : (
           <>
-            <div className="word-row-list">
+            <div className="vr-list">
               {visible.map((w) => (
                 <article
-                  className={
-                    "vocabulary-row " +
-                    (w.sharedSources?.length > 1 ? "shared-word-row " : "") +
-                    (selecting ? "is-selecting " : "") +
-                    (picked.has(w.id) ? "is-picked" : "")
-                  }
+                  className={"realm-sub vr" + (selecting ? " is-selecting" : "") + (picked.has(w.id) ? " on" : "")}
                   key={w.id}
                   onClick={(e) => {
                     if (e.target.closest("button")) return;
@@ -362,15 +433,15 @@ null
                   }}
                 >
                   {selecting && (
-                    <span className="row-check" aria-hidden="true">
+                    <span className="vr-check" aria-hidden="true">
                       {picked.has(w.id) && <Check size={14} strokeWidth={3.2} />}
                     </span>
                   )}
-                  <div className="word-identity">
+                  <div className="vr-id">
                     <Ring value={meta(w).score} label size={45} />
                     <div>
-                      <div className="word-line">
-                        <button className="word-link" onClick={() => (selecting ? pick(w) : D(w))}>
+                      <div className="vr-line">
+                        <button className="vr-word" onClick={() => (selecting ? pick(w) : D(w))}>
                           {w.w}
                         </button>
                         <Pronounce word={w.w} />
@@ -379,18 +450,18 @@ null
                         </span>
                       </div>
                       <span className="ipa">{w.ipa || ""}</span>
-                      <small className="source-tag">
-                        Test {w.tests.join(", ")} <i /> Part {w.parts.join(", ")}
+                      <small>
+                        Test {w.tests.join(", ")} · Part {w.parts.join(", ")}
                       </small>
                     </div>
                   </div>
-                  <div className="word-meaning">
+                  <div className="vr-mean">
                     <SharedWordBadge word={w} />
                     <FocusMeaning meaning={w.vi} hidden={focus} />
                     <Example word={w} />
-                    {w.fam && <small className="family-preview">Họ từ: {w.fam}</small>}
+                    {w.fam && <small>Họ từ: {w.fam}</small>}
                   </div>
-                  <div className="word-actions">
+                  <div className="vr-act">
                     <IconButton
                       aria-label={"Gắn sao " + w.w}
                       aria-pressed={!!state.stars?.[w.id]}
@@ -404,17 +475,17 @@ null
                     </IconButton>
                     {inTrash ? (
                       <button
-                        className="restore-word"
+                        className="rp-row-go"
                         title="Khôi phục từ này"
                         aria-label={"Khôi phục " + w.w}
                         onClick={() => restoreWords([w])}
                       >
-                        <Undo2 size={14} /> <span className="rw-text">Khôi phục</span>
+                        <Undo2 size={14} /> <span>Khôi phục</span>
                       </button>
                     ) : (
                       <>
                         <button
-                          className="quick-word"
+                          className="icon-button"
                           title={"Học nhanh " + w.w}
                           aria-label={"Học nhanh " + w.w}
                           onClick={() => start("flash", [w])}
@@ -422,7 +493,7 @@ null
                           <ArrowUpRight size={17} />
                         </button>
                         <IconButton
-                          className="icon-button trash-word"
+                          className="icon-button vr-trash"
                           title="Không cần ôn từ này nữa"
                           aria-label={"Chuyển " + w.w + " vào thùng rác"}
                           onClick={() => trashWords([w])}
@@ -431,7 +502,7 @@ null
                         </IconButton>
                       </>
                     )}
-                    <span className={"word-status " + status(state.srs[w.id])}>
+                    <span className="vr-status" data-status={status(state.srs[w.id])}>
                       {labels[status(state.srs[w.id])]}
                     </span>
                   </div>
@@ -441,11 +512,12 @@ null
           </>
         )}
         {!list.length && !(inTrash && !trashList.length) && (
-          <div className="empty-state">
+          <div className="wl-empty">
             <SearchIcon />
             <h3>Chưa tìm thấy từ phù hợp</h3>
             <p>Thử thay đổi từ khóa hoặc bộ lọc của bạn.</p>
             <button
+              className="rp-row-go"
               onClick={() => {
                 F({});
                 K("all");
@@ -479,7 +551,7 @@ null
           close={() => D(null)}
         />
       )}
-    </>
+    </div>
   );
 }
 function SearchIcon() {
@@ -496,7 +568,7 @@ export function WordDetail({ word: w, state, update, close }) {
   return (
     <dialog
       ref={ref}
-      className="word-dialog"
+      className="realm-pop word-dialog"
       onCancel={close}
       onClick={(e) => {
         if (e.target === ref.current) close();
@@ -508,7 +580,7 @@ export function WordDetail({ word: w, state, update, close }) {
           {state.trash?.[w.id] ? (
             <button
               type="button"
-              className="dialog-trash restore"
+              className="rp-row-go"
               onClick={() => {
                 restoreWords([w]);
                 close();
@@ -519,7 +591,7 @@ export function WordDetail({ word: w, state, update, close }) {
           ) : (
             <button
               type="button"
-              className="dialog-trash"
+              className="ses-danger"
               title="Từ sẽ không xuất hiện trong thẻ ghi nhớ, kiểm tra và lịch học nữa"
               onClick={() => {
                 trashWords([w]);
@@ -592,6 +664,28 @@ export function WordDetail({ word: w, state, update, close }) {
       <p>{w.fam || "Chưa có dữ liệu họ từ."}</p>
       <h3>Đồng nghĩa TOEIC</h3>
       <p>{w.syn || "Chưa có dữ liệu đồng nghĩa."}</p>
+      {w.ant && (
+        <>
+          <h3>Trái nghĩa</h3>
+          <p>{w.ant}</p>
+        </>
+      )}
+      {w.col?.length > 0 && (
+        <>
+          <h3>Cụm hay gặp</h3>
+          {w.col.map(([en, vi]) => (
+            <p key={en}>
+              <b lang="en">{en}</b> · {vi}
+            </p>
+          ))}
+        </>
+      )}
+      {w.tip && (
+        <>
+          <h3>Mẹo dùng từ</h3>
+          <p>{w.tip}</p>
+        </>
+      )}
       <label className="block mt-5">
         Ghi chú cá nhân
         <textarea

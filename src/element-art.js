@@ -1,9 +1,6 @@
-// Minh hoạ Ngũ hành: mỗi hành có một cảnh giấy cắt riêng ở góc trên phải (paper-art.js)
-// và một glyph nhỏ dùng cho huy hiệu. Cảnh nằm sau nội dung (z-index -1), không bắt chuột,
-// đổi bằng hiệu ứng mờ dần khi html[data-el] thay đổi.
+// Cảnh nền Ngũ hành: mỗi hành một lớp màu nằm sau nội dung (z-index -1), không bắt chuột,
+// hoà mờ sang nhau khi html[data-el] thay đổi. Kèm tên hành và glyph nhỏ dùng cho huy hiệu.
 import "./element-art.css";
-import { paperMarkup } from "./paper-art.js";
-import "./paper-art.css";
 
 // name: tên nội bộ; sound: nhãn hiển thị cho âm; area: khu vực học tương ứng (hiển thị cho người dùng).
 export const EL_META = {
@@ -39,7 +36,6 @@ function render(el) {
   const layer = document.createElement("div");
   layer.className = "el-layer";
   layer.dataset.scene = el;
-  layer.innerHTML = `<div class="el-hero">${paperMarkup(el, { sky: false })}</div>`;
   for (const old of host.querySelectorAll(".el-layer:not(.out)")) {
     old.classList.add("out");
     setTimeout(() => old.remove(), 700);
@@ -49,7 +45,7 @@ function render(el) {
 }
 
 export function installElementArt() {
-  const sync = () => render(document.documentElement.dataset.el || "kim");
+  const sync = () => render(document.documentElement.dataset.scene || "kim");
   sync();
-  new MutationObserver(sync).observe(document.documentElement, { attributes: true, attributeFilter: ["data-el"] });
+  new MutationObserver(sync).observe(document.documentElement, { attributes: true, attributeFilter: ["data-scene"] });
 }

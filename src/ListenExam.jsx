@@ -3,12 +3,13 @@
 // từng đáp án kèm bản dịch, đáp án đúng / đã chọn và giải thích.
 // File audio ETS đã gồm lời dẫn, câu hỏi và khoảng dừng sau mỗi câu → chỉ cần nối các file với một quãng nghỉ ngắn.
 import React, { Fragment, useEffect, useMemo, useRef, useState } from "react";
-import { Play, Pause, RotateCcw, ChevronLeft, ChevronRight, ChevronDown, Send, Timer, Headphones, CheckCircle2, XCircle, MinusCircle, ArrowLeft, Trophy, ListChecks, Image as ImageIcon, Volume2, Flag, Languages, Lightbulb, ChevronsUpDown, ExternalLink } from "lucide-react";
+import { Play, Pause, RotateCcw, ChevronLeft, ChevronRight, ChevronDown, Send, Timer, Headphones, CheckCircle2, XCircle, MinusCircle, ArrowLeft, Trophy, ListChecks, Image as ImageIcon, Volume2, Flag, Languages, Lightbulb, ChevronsUpDown, ExternalLink, FileText, Layers, SlidersHorizontal, ScrollText } from "lucide-react";
 import { results as logResults } from "./study-log.js";
 import { celebrate } from "./sound.js";
+import { Seal } from "./Realm.jsx";
+import { AUDIO, IMG, viLoader } from "./listen/source.js";
 import "./listen-exam.css";
 
-const MEDIA = "listening/";
 export const PART_INFO = {
   1: ["Part 1", "Mô tả tranh", "Chọn câu mô tả đúng nhất bức tranh."],
   2: ["Part 2", "Hỏi – đáp", "Nghe câu hỏi và chọn câu đáp phù hợp nhất."],
@@ -30,14 +31,16 @@ export function bestExam(store, test) {
   return list.length ? list.reduce((a, b) => (b.ok > a.ok ? b : a)) : null;
 }
 
-export function ListenExam({ data, test, parts: partsParam, mode: modeParam, store, update }) {
+// at: mở lại kết quả của một lần làm cũ (thời điểm nộp trong lịch sử).
+export function ListenExam({ data, test, parts: partsParam, mode: modeParam, at, store, update }) {
   const t = data.find((d) => d.test === test) || data[0];
   const [parts, setParts] = useState(() => new Set(String(partsParam || "1234").split("").map(Number).filter((p) => p >= 1 && p <= 4)));
   const [mode, setMode] = useState(modeParam === "free" ? "free" : "real");
-  const [phase, setPhase] = useState("setup"); // setup · run · result
+  const past = at && store.exams?.[test]?.find((e) => String(e.at) === at && e.picks);
+  const [phase, setPhase] = useState(past ? "result" : "setup"); // setup · run · result
   const items = useMemo(() => t.items.filter((x) => parts.has(x.part)).sort((a, b) => (a.q || +a.group.split("-")[0]) - (b.q || +b.group.split("-")[0])), [t, parts]);
   const qs = useMemo(() => items.flatMap((x) => questionsOf(x).map((q) => ({ ...q, part: x.part, item: x }))), [items]);
-  const [result, setResult] = useState(null);
+  const [result, setResult] = useState(() => (past ? { ...grade(t, items, qs, past.picks, parts, past.mode, past.secs), at: past.at } : null));
 
   if (phase === "setup")
     return <Setup t={t} data={data} items={items} qs={qs} parts={parts} setParts={setParts} mode={mode} setMode={setMode} store={store} onStart={() => setPhase("run")} />;
@@ -71,11 +74,11 @@ function Setup({ t, data, items, qs, parts, setParts, mode, setMode, store, onSt
     setParts(n);
   };
   return (
-    <div className="lx">
+    <div className="lx rp">
       <a className="lx-back" href={`#/listening?t=${t.test}`}>
         <ArrowLeft size={15} /> Luyện nghe
       </a>
-      <header className="lx-hero">
+      <header className="realm-card lx-hero">
         <span className="lx-hero-ico">
           <Headphones size={26} />
         </span>
@@ -86,13 +89,16 @@ function Setup({ t, data, items, qs, parts, setParts, mode, setMode, store, onSt
         </div>
       </header>
 
-      <section className="lx-card">
-        <h2>Chọn đề</h2>
-        <div className="lx-tests" role="radiogroup" aria-label="Chọn đề">
+      <section className="realm-card rp-list">
+        <h2>
+          <FileText size={21} /> Chọn đề
+        </h2>
+        <div className="rp-cells lx-tests" role="radiogroup" aria-label="Chọn đề">
           {data.map((d) => {
-            const b = bestExam(store, d.test);
+            const b = bestExam(store, d.test), on = d.test === t.test;
             return (
-              <a key={d.test} role="radio" aria-checked={d.test === t.test} className={d.test === t.test ? "on" : ""} href={`#/listening?exam=${d.test}&parts=${[...parts].sort().join("")}&mode=${mode}`}>
+              <a key={d.test} role="radio" aria-checked={on} className={"rp-cell" + (on ? " on" : "")} href={`#/listening?exam=${d.test}&parts=${[...parts].sort().join("")}&mode=${mode}`}>
+                {on && <Seal el="thuy" />}
                 <b>{d.test}</b>
                 {b && <small>{b.ok}/100</small>}
               </a>
@@ -100,17 +106,21 @@ function Setup({ t, data, items, qs, parts, setParts, mode, setMode, store, onSt
           })}
         </div>
 
-        <h2>Phạm vi</h2>
-        <div className="lx-parts">
-          <button type="button" className={"lx-full" + (full ? " on" : "")} aria-pressed={full} onClick={() => setParts(new Set([1, 2, 3, 4]))}>
-            <b>Full test</b>
+        <h2>
+          <Layers size={21} /> Phạm vi
+        </h2>
+        <div className="rp-cells wide lx-parts">
+          <button type="button" className={"rp-cell" + (full ? " on" : "")} aria-pressed={full} onClick={() => setParts(new Set([1, 2, 3, 4]))}>
+            {full && <Seal el="thuy" />}
+            Full test
             <small>Part 1–4 · 100 câu</small>
           </button>
           {[1, 2, 3, 4].map((p) => {
-            const n = t.items.filter((x) => x.part === p).reduce((s, x) => s + questionsOf(x).length, 0);
+            const n = t.items.filter((x) => x.part === p).reduce((s, x) => s + questionsOf(x).length, 0), on = !full && parts.has(p);
             return (
-              <button key={p} type="button" className={!full && parts.has(p) ? "on" : ""} aria-pressed={!full && parts.has(p)} onClick={() => (full ? setParts(new Set([p])) : toggle(p))}>
-                <b>{PART_INFO[p][0]}</b>
+              <button key={p} type="button" className={"rp-cell" + (on ? " on" : "")} aria-pressed={on} onClick={() => (full ? setParts(new Set([p])) : toggle(p))}>
+                {on && <Seal el="thuy" />}
+                {PART_INFO[p][0]}
                 <small>
                   {PART_INFO[p][1]} · {n} câu
                 </small>
@@ -119,16 +129,18 @@ function Setup({ t, data, items, qs, parts, setParts, mode, setMode, store, onSt
           })}
         </div>
 
-        <h2>Cách làm</h2>
+        <h2>
+          <SlidersHorizontal size={21} /> Cách làm
+        </h2>
         <div className="lx-modes" role="radiogroup" aria-label="Cách làm">
-          <button type="button" role="radio" aria-checked={mode === "real"} className={mode === "real" ? "on" : ""} onClick={() => setMode("real")}>
+          <button type="button" role="radio" aria-checked={mode === "real"} className={"realm-sub" + (mode === "real" ? " on" : "")} onClick={() => setMode("real")}>
             <Flag size={18} />
             <span>
               <b>Như thi thật</b>
               <small>Audio tự chạy hết đề, không quay lại câu trước. Được tạm dừng khi cần.</small>
             </span>
           </button>
-          <button type="button" role="radio" aria-checked={mode === "free"} className={mode === "free" ? "on" : ""} onClick={() => setMode("free")}>
+          <button type="button" role="radio" aria-checked={mode === "free"} className={"realm-sub" + (mode === "free" ? " on" : "")} onClick={() => setMode("free")}>
             <ListChecks size={18} />
             <span>
               <b>Luyện tự do</b>
@@ -148,11 +160,13 @@ function Setup({ t, data, items, qs, parts, setParts, mode, setMode, store, onSt
       </section>
 
       {hist.length > 0 && (
-        <section className="lx-card">
-          <h2>Lần làm gần đây · Test {t.test}</h2>
-          <ul className="lx-hist">
+        <section className="realm-card rp-list">
+          <h2>
+            <ScrollText size={21} /> Lần làm gần đây · Test {t.test}
+          </h2>
+          <ul className="rp-rows lx-hist">
             {hist.map((e) => (
-              <li key={e.at}>
+              <li key={e.at} className="rp-row">
                 <span>{new Date(e.at).toLocaleString("vi-VN", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}</span>
                 <span>{e.parts === "1234" ? "Full test" : "Part " + e.parts.split("").join(", ")}</span>
                 <b>
@@ -226,13 +240,13 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
     setTime(0);
     setDur(0);
     setErr("");
-    a.src = MEDIA + "audio/" + it.audio;
+    a.src = AUDIO + it.audio;
     if (!pausedRef.current) a.play().catch(() => setNeedTap(true));
     const nx = items[i + 1];
     if (nx) {
       pre.current = new Audio();
       pre.current.preload = "auto";
-      pre.current.src = MEDIA + "audio/" + nx.audio;
+      pre.current.src = AUDIO + nx.audio;
     }
   }, [i]);
   // hết file → nghỉ ngắn rồi sang câu tiếp; hết đề → đếm ngược tự nộp
@@ -312,12 +326,12 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
   const L = it.part === 2 ? "ABC" : "ABCD";
   const byPart = [1, 2, 3, 4].map((p) => [p, qs.filter((q) => q.part === p)]).filter(([, l]) => l.length);
   return (
-    <div className="lx lx-run">
-      <div className="lx-bar">
+    <div className="lx rp lx-run">
+      <div className="realm-card is-plain lx-runbar">
         <button type="button" className="lx-ico" onClick={quit} aria-label="Thoát bài làm" title="Thoát">
           <ArrowLeft size={17} />
         </button>
-        <div className="lx-bar-t">
+        <div className="lx-runbar-t">
           <b>
             Test {t.test} · {PART_INFO[it.part][0]} <span>{PART_INFO[it.part][1]}</span>
           </b>
@@ -325,20 +339,22 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
             <i style={{ width: pct + "%" }} />
           </span>
         </div>
-        <span className="lx-chip" title="Thời gian làm bài">
-          <Timer size={14} /> {fmt(secs)}
+        <span className="rp-facts">
+          <span title="Thời gian làm bài">
+            <Timer size={15} /> {fmt(secs)}
+          </span>
+          <span>
+            <ListChecks size={15} /> {done}/{qs.length}
+          </span>
         </span>
-        <span className="lx-chip">
-          <ListChecks size={14} /> {done}/{qs.length}
-        </span>
-        <button type="button" className="lx-submit" onClick={submit}>
+        <button type="button" className="lx-primary" onClick={submit}>
           <Send size={15} /> Nộp bài
         </button>
       </div>
 
       <div className="lx-body">
         <main className="lx-stage" aria-live="polite">
-          <div className={"lx-audio" + (paused ? " paused" : ended ? " ended" : "")}>
+          <div className={"realm-card is-plain lx-audio" + (paused ? " paused" : ended ? " ended" : "")}>
             <button type="button" className="lx-play" onClick={needTap ? replay : togglePause} aria-label={paused || needTap ? "Phát" : "Tạm dừng"}>
               {paused || needTap ? <Play size={20} /> : <Pause size={20} />}
             </button>
@@ -368,44 +384,44 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
                 </button>
               </span>
             )}
+            {err && (
+              <p className="realm-sub is-no lx-notice">
+                <span>{err}</span>
+                {!last && (
+                  <button type="button" className="rp-row-go" onClick={() => goto(i + 1)}>
+                    Bỏ qua câu này
+                  </button>
+                )}
+              </p>
+            )}
+            {over != null && (
+              <div className="realm-sub is-warn lx-notice" role="status">
+                <Flag size={18} />
+                <span>
+                  Hết phần nghe. Tự nộp bài sau <b>{over}</b> giây.
+                </span>
+                <button type="button" className="lx-primary" onClick={() => onSubmit(ansRef.current, secs)}>
+                  <Send size={15} /> Nộp ngay
+                </button>
+              </div>
+            )}
             <span className="lx-audio-bar" aria-hidden="true">
               <i style={{ width: (dur ? (time / dur) * 100 : 0) + "%" }} />
             </span>
           </div>
-          {err && (
-            <p className="lx-err">
-              {err}{" "}
-              {!last && (
-                <button type="button" onClick={() => goto(i + 1)}>
-                  Bỏ qua câu này
-                </button>
-              )}
-            </p>
-          )}
-          {over != null && (
-            <div className="lx-over" role="status">
-              <Flag size={18} />
-              <span>
-                Hết phần nghe. Tự nộp bài sau <b>{over}</b> giây.
-              </span>
-              <button type="button" className="lx-primary" onClick={() => onSubmit(ansRef.current, secs)}>
-                <Send size={15} /> Nộp ngay
-              </button>
-            </div>
-          )}
 
-          <section key={it.id} className={"lx-item p" + it.part}>
-            {it.image && <img className="lx-photo" src={MEDIA + "img/" + it.image} alt={`Tranh câu ${it.q}`} />}
+          <section key={it.id} className={"realm-card is-plain lx-ask p" + it.part}>
+            {it.image && <img className="realm-sub lx-photo" src={IMG + it.image} alt={`Tranh câu ${it.q}`} />}
             {it.graphic && (
-              <figure className="lx-graphic">
-                <img src={MEDIA + "img/" + it.graphic} alt="Hình đi kèm" />
+              <figure className="realm-sub lx-graphic">
+                <img src={IMG + it.graphic} alt="Hình đi kèm" />
                 <figcaption>
                   <ImageIcon size={13} /> Hình đi kèm
                 </figcaption>
               </figure>
             )}
             <div className="lx-qs">
-              {it.part === 2 && <p className="lx-mark">Mark your answer on your answer sheet.</p>}
+              {it.part === 2 && <p className="realm-sub lx-mark">Mark your answer on your answer sheet.</p>}
               {questionsOf(it).map((q) => (
                 <fieldset key={q.q} className="lx-q">
                   <legend>
@@ -413,7 +429,7 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
                   </legend>
                   <div className={"lx-opts" + (it.part > 2 ? "" : " bubbles")}>
                     {L.split("").map((k) => (
-                      <button key={k} type="button" className={ans[q.q] === k ? "on" : ""} aria-pressed={ans[q.q] === k} onClick={() => pick(q.q, k)}>
+                      <button key={k} type="button" className={"realm-sub" + (ans[q.q] === k ? " on" : "")} aria-pressed={ans[q.q] === k} onClick={() => pick(q.q, k)}>
                         <span className="lx-bub">{k}</span>
                         {it.part > 2 && <span className="lx-otext">{q.options[k]}</span>}
                       </button>
@@ -423,13 +439,12 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
               ))}
             </div>
           </section>
-          <p className="lx-keys">
-            Phím tắt: <kbd>A</kbd>–<kbd>D</kbd> hoặc <kbd>1</kbd>–<kbd>4</kbd> tô đáp án · <kbd>Space</kbd> tạm dừng
-          </p>
         </main>
 
-        <aside className="lx-sheet" aria-label="Phiếu trả lời">
-          <h3>Phiếu trả lời</h3>
+        <aside className="realm-card is-plain lx-sheet" aria-label="Phiếu trả lời">
+          <h2>
+            <ListChecks size={21} /> Phiếu trả lời
+          </h2>
           {byPart.map(([p, list]) => (
             <div key={p} className="lx-sheet-part">
               <small>{PART_INFO[p][0]}</small>
@@ -447,6 +462,9 @@ function Run({ t, items, qs, mode, onSubmit, onQuit }) {
               </div>
             </div>
           ))}
+          <p className="lx-keys">
+            Phím tắt: <kbd>A</kbd>–<kbd>D</kbd> hoặc <kbd>1</kbd>–<kbd>4</kbd> tô đáp án · <kbd>Space</kbd> tạm dừng
+          </p>
         </aside>
       </div>
     </div>
@@ -498,11 +516,11 @@ function Result({ t, items, res, onAgain }) {
   const pct = Math.round((res.ok / res.total) * 100);
   const tone = pct >= 85 ? "good" : pct >= 60 ? "mid" : "bad";
   return (
-    <div className="lx">
+    <div className="lx rp">
       <a className="lx-back" href={`#/listening?t=${t.test}`}>
         <ArrowLeft size={15} /> Luyện nghe
       </a>
-      <section className={"lx-score " + tone}>
+      <section className={"realm-card lx-score " + tone}>
         <Trophy size={28} />
         <div className="lx-score-main">
           <small>
@@ -515,18 +533,20 @@ function Result({ t, items, res, onAgain }) {
           <span className="lx-pct">{pct}%</span>
         </div>
         {res.scaled != null && (
-          <div className="lx-scaled" title="Quy đổi ước tính, chỉ để tham khảo">
+          <div className="realm-sub lx-scaled" title="Quy đổi ước tính, chỉ để tham khảo">
             <b>{res.scaled}</b>
             <small>/495 · ước tính</small>
           </div>
         )}
       </section>
 
-      <section className="lx-card">
-        <h2>Theo từng Part</h2>
-        <ul className="lx-byp">
+      <section className="realm-card rp-list">
+        <h2>
+          <ListChecks size={21} /> Theo từng Part
+        </h2>
+        <ul className="rp-rows lx-byp">
           {Object.entries(res.byPart).map(([p, [ok, n]]) => (
-            <li key={p}>
+            <li key={p} className="rp-row">
               <span>
                 <b>{PART_INFO[p][0]}</b> {PART_INFO[p][1]}
               </span>
@@ -554,18 +574,17 @@ function Result({ t, items, res, onAgain }) {
 }
 
 /* ---------------- chữa đề: bài nghe + bản dịch + từng đáp án ---------------- */
-// Bản dịch tiếng Việt & giải thích: mỗi đề một file src/listen/vi/T01.json…, chỉ tải khi cần.
-const VI_FILES = import.meta.glob("./listen/vi/T*.json", { import: "default" });
+// Bản dịch tiếng Việt & giải thích: mỗi đề một file, chỉ tải khi cần (xem listen/source.js).
 const viCache = {};
 function useViTest(prefix) {
-  const path = `./listen/vi/${prefix}.json`;
+  const path = prefix;
   const [vi, setVi] = useState(() => viCache[path] || null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     if (viCache[path]) return setVi(viCache[path]);
-    if (!VI_FILES[path]) return setFailed(true);
+    if (!viLoader(path)) return setFailed(true);
     let alive = true;
-    VI_FILES[path]().then(
+    viLoader(path)().then(
       (d) => {
         viCache[path] = d;
         if (alive) setVi(d);
@@ -623,7 +642,7 @@ function Review({ items, res }) {
       a.pause();
       return setPlaying("");
     }
-    a.src = MEDIA + "audio/" + it.audio;
+    a.src = AUDIO + it.audio;
     a.onended = () => setPlaying("");
     a.play().then(
       () => setPlaying(it.id),
@@ -635,13 +654,15 @@ function Review({ items, res }) {
   const list = items.filter((x) => (!part || x.part === part) && (filter === "all" || questionsOf(x).some(isWrong)));
   const OPEN_FIRST = 3;
   return (
-    <section className="lx-card lx-rev">
+    <section className="realm-card rp-list">
       <div className="lx-rev-head">
-        <h2>Chữa đề</h2>
+        <h2>
+          <Lightbulb size={21} /> Chữa đề
+        </h2>
         <p>Bài nghe kèm bản dịch, từng đáp án kèm nghĩa tiếng Việt, đáp án đúng và giải thích.</p>
       </div>
       <div className="lx-rev-tools">
-        <div className="lx-seg" role="group" aria-label="Lọc câu">
+        <div className="ls-seg" role="group" aria-label="Lọc câu">
           <button type="button" className={filter === "wrong" ? "on" : ""} aria-pressed={filter === "wrong"} onClick={() => (setFilter("wrong"), setExpand(null))}>
             Câu sai & bỏ trống <b>{nWrong}</b>
           </button>
@@ -650,7 +671,7 @@ function Review({ items, res }) {
           </button>
         </div>
         {partsIn.length > 1 && (
-          <div className="lx-seg" role="group" aria-label="Lọc theo Part">
+          <div className="ls-seg" role="group" aria-label="Lọc theo Part">
             <button type="button" className={!part ? "on" : ""} aria-pressed={!part} onClick={() => setPart(0)}>
               Mọi Part
             </button>
@@ -662,10 +683,10 @@ function Review({ items, res }) {
           </div>
         )}
         <span className="lx-sp" />
-        <button type="button" className={"lx-chip" + (showVi ? " on" : "")} aria-pressed={showVi} onClick={toggleVi}>
+        <button type="button" className={"rp-row-go" + (showVi ? " on" : "")} aria-pressed={showVi} onClick={toggleVi}>
           <Languages size={14} /> Bản dịch
         </button>
-        <button type="button" className="lx-chip" onClick={() => setExpand(expand !== true)}>
+        <button type="button" className="rp-row-go" onClick={() => setExpand(expand !== true)}>
           <ChevronsUpDown size={14} /> {expand === true ? "Thu gọn hết" : "Mở hết"}
         </button>
       </div>
@@ -689,7 +710,7 @@ function ReviewItem({ it, v, picks, showVi, open, playing, onPlay }) {
   const qs = questionsOf(it);
   const solo = (it.speakers || []).length < 2;
   return (
-    <details className={"lx-rc p" + it.part} open={open}>
+    <details className={"realm-sub lx-rc p" + it.part} open={open}>
       <summary>
         <span className="lx-rc-part">P{it.part}</span>
         <b className="lx-rc-n">{qRange(it)}</b>
@@ -716,7 +737,7 @@ function ReviewItem({ it, v, picks, showVi, open, playing, onPlay }) {
       </summary>
       <div className="lx-rc-body">
         <div className="lx-rc-tools">
-          <button type="button" className={"lx-chip" + (playing ? " on" : "")} onClick={onPlay}>
+          <button type="button" className={"rp-row-go" + (playing ? " on" : "")} onClick={onPlay}>
             {playing ? <Pause size={14} /> : <Volume2 size={14} />} {playing ? "Dừng" : "Nghe lại"}
           </button>
           <a className="lx-rc-link" href={`#/listening?id=${it.id}&tab=dict`}>
@@ -725,26 +746,26 @@ function ReviewItem({ it, v, picks, showVi, open, playing, onPlay }) {
         </div>
         {it.image ? (
           <div className="lx-rc-p1">
-            <img className="lx-rc-photo" src={MEDIA + "img/" + it.image} alt={`Tranh câu ${it.q}`} loading="lazy" />
+            <img className="realm-sub lx-rc-photo" src={IMG + it.image} alt={`Tranh câu ${it.q}`} loading="lazy" />
             {qs.map((q) => (
               <QReview key={q.q} it={it} q={q} pick={picks[q.q]} vq={v?.qs?.[q.q]} showVi={showVi} />
             ))}
           </div>
         ) : null}
         {it.graphic && (
-          <figure className="lx-graphic">
-            <img src={MEDIA + "img/" + it.graphic} alt="Hình đi kèm" loading="lazy" />
+          <figure className="realm-sub lx-graphic">
+            <img src={IMG + it.graphic} alt="Hình đi kèm" loading="lazy" />
           </figure>
         )}
         {it.turns?.length > 0 && (
-          <div className="lx-script">
+          <div className="realm-sub lx-script">
             <h4>{it.part === 3 ? "Hội thoại" : "Bài nói"}</h4>
             {it.turns.map((tn, k) => (
               <p key={k} className={"lx-line" + (solo ? " solo" : "")}>
                 {!solo && <span className={"lx-spk " + String(tn.s || "")[0]}>{tn.s}</span>}
                 <span>
                   <span lang="en">{tn.t}</span>
-                  {showVi && v?.turns?.[k] && <span className="lx-vi">{v.turns[k]}</span>}
+                  {showVi && v?.turns?.[k] && <span className="lx-tr">{v.turns[k]}</span>}
                 </span>
               </p>
             ))}
@@ -770,7 +791,7 @@ function QReview({ it, q, pick, vq, showVi }) {
         ) : (
           <span>
             <span lang="en">{q.question}</span>
-            {showVi && vq?.question && <span className="lx-vi">{vq.question}</span>}
+            {showVi && vq?.question && <span className="lx-tr">{vq.question}</span>}
           </span>
         )}
       </p>
@@ -779,16 +800,16 @@ function QReview({ it, q, pick, vq, showVi }) {
           const ok = k === q.answer,
             mine = k === pick;
           return (
-            <li key={k} className={ok ? "ok" : mine ? "no" : ""}>
+            <li key={k} className={"realm-sub" + (ok ? " is-ok" : mine ? " is-no" : "")}>
               <span className="lx-bub">{k}</span>
               <span className="lx-ro-t">
                 <span lang="en">{q.options[k]}</span>
-                {showVi && vq?.options?.[k] && <span className="lx-vi">{vq.options[k]}</span>}
+                {showVi && vq?.options?.[k] && <span className="lx-tr">{vq.options[k]}</span>}
               </span>
               {(ok || mine) && (
-                <span className="lx-tags">
-                  {ok && <em className="lx-tag ok">Đáp án</em>}
-                  {mine && <em className={"lx-tag " + (ok ? "ok" : "no")}>Bạn chọn</em>}
+                <span className="lx-ans-list">
+                  {ok && <em className="lx-ans ok">Đáp án</em>}
+                  {mine && <em className={"lx-ans " + (ok ? "ok" : "no")}>Bạn chọn</em>}
                 </span>
               )}
             </li>
@@ -797,9 +818,9 @@ function QReview({ it, q, pick, vq, showVi }) {
       </ul>
       {st === "skip" && <p className="lx-rq-skip">Bạn bỏ trống câu này.</p>}
       {vq?.why && (
-        <details className="lx-why" open={st !== "ok"}>
+        <details className="realm-sub is-warn lx-why" open={st !== "ok"}>
           <summary>
-            <Lightbulb size={13} /> Giải thích
+            <Lightbulb size={13} /> Giải thích <ChevronDown size={14} className="lx-why-chev" />
           </summary>
           {vq.why
             .split("\n")

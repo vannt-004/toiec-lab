@@ -46,13 +46,13 @@ export function VoicePanel() {
           </button>
         ))}
       </div>
-      <label className="xs-switch" title="Từ đơn: phát bản ghi âm người thật từ từ điển mở (cần mạng). Cụm từ và câu dùng giọng máy.">
-        <Mic size={16} />
-        <span>Ưu tiên ghi âm người thật</span>
-        <input type="checkbox" role="switch" checked={p.human} onChange={(e) => set({ human: e.target.checked })} />
-        <i />
+      <label className="snd-row" title="Từ đơn: phát bản ghi âm người thật từ từ điển mở (cần mạng). Cụm từ và câu dùng giọng máy.">
+        <span className="snd-row-t">
+          <b>Ưu tiên ghi âm người thật</b>
+        </span>
+        <input type="checkbox" role="switch" className="snd-switch" checked={p.human} onChange={(e) => set({ human: e.target.checked })} />
       </label>
-      <ul className="vs-list" role="radiogroup" aria-label="Giọng máy">
+      <ul className="realm-sub vs-list" role="radiogroup" aria-label="Giọng máy">
         <li>
           <button
             role="radio"
@@ -165,7 +165,7 @@ export function VoiceStatus() {
   }, []);
   const word = String(s.word || "");
   return createPortal(
-    <div className={`vs-status ${show ? "show" : ""} is-${s.state}`} role="status" aria-live="polite">
+    <div className={`realm-pop vs-status ${show ? "show" : ""} is-${s.state}`} role="status" aria-live="polite">
       {s.state === "loading" ? (
         <Loader2 size={15} className="vs-spin" />
       ) : (

@@ -62,12 +62,12 @@ function Result({ title, score, ok, total, isBest, misses, onReplay, onExit, ren
       <h3>{pct >= 90 ? "Xuất sắc!" : pct >= 70 ? "Làm tốt lắm!" : pct >= 40 ? "Cố thêm chút nữa!" : "Ôn lại rồi thử tiếp nhé"}</h3>
       <p className="gg-sub">{title}</p>
       <div className="gg-score">
-        <div>
+        <div className="realm-sub">
           <span>Điểm</span>
           <b>{score.toLocaleString("vi-VN")}</b>
           {isBest && <em><Trophy size={13} /> Kỷ lục mới</em>}
         </div>
-        <div>
+        <div className="realm-sub">
           <span>Đúng</span>
           <b>
             {ok}/{total}
@@ -78,7 +78,7 @@ function Result({ title, score, ok, total, isBest, misses, onReplay, onExit, ren
       {misses.length > 0 && (
         <div className="gg-misses">
           <h4>Cần xem lại ({misses.length})</h4>
-          <ul>{misses.map((m, i) => <li key={i}>{renderMiss(m)}</li>)}</ul>
+          <ul>{misses.map((m, i) => <li key={i} className="realm-sub is-no">{renderMiss(m)}</li>)}</ul>
         </div>
       )}
       <div className="gg-actions">
@@ -216,7 +216,7 @@ export function QuizGame({ title, items, label, storeKey, onExit, onReplay, prom
             <button
               key={k}
               type="button"
-              className={"gg-opt" + (answered ? (k === q.answer ? " ok" : k === picked ? " no" : " dim") : "")}
+              className={"realm-sub gg-opt" + (answered ? (k === q.answer ? " is-ok" : k === picked ? " is-no" : " dim") : "")}
               onClick={() => choose(k)}
               disabled={answered}
             >
@@ -228,7 +228,7 @@ export function QuizGame({ title, items, label, storeKey, onExit, onReplay, prom
           ))}
         </div>
         {answered && (
-          <div className={"gg-feedback " + (picked === q.answer ? "ok" : "no")}>
+          <div className={"realm-sub gg-feedback " + (picked === q.answer ? "is-ok" : "is-no")}>
             <b>{picked === q.answer ? (combo >= 3 ? `Chuẩn! Combo x${combo} 🔥` : "Chính xác!") : lives === 0 ? "Hết tim rồi!" : "Chưa đúng"}</b>
             {q.explain && <p>{q.explain}</p>}
             <button type="button" className="gg-btn" onClick={next} autoFocus>
@@ -330,9 +330,9 @@ export function PairGame({ title, pairs, label, storeKey, onExit, onReplay }) {
     );
   const cell = (side, p) => {
     const id = p.id;
-    const st = done.has(id) ? " done" : bad && bad[side === "en" ? 0 : 1] === id ? " bad" : sel?.side === side && sel.id === id ? " sel" : "";
+    const st = done.has(id) ? " is-ok" : bad && bad[side === "en" ? 0 : 1] === id ? " is-no" : sel?.side === side && sel.id === id ? " on" : "";
     return (
-      <button key={side + id} type="button" className={"gg-pair " + side + st} onClick={() => pick(side, id)} disabled={done.has(id)} lang={side === "en" ? "en" : undefined}>
+      <button key={side + id} type="button" className={"realm-sub gg-pair " + side + st} onClick={() => pick(side, id)} disabled={done.has(id)} lang={side === "en" ? "en" : undefined}>
         {side === "en" ? p.en : p.vi}
       </button>
     );
@@ -468,17 +468,17 @@ export function OrderGame({ title, items, label, storeKey, onExit, onReplay }) {
       </Head>
       <div className="gg-card" key={it.id}>
         {it.vi && (
-          <p className="gg-vi">
+          <p className="gg-vi realm-sub is-warn">
             <Lightbulb size={15} /> {it.vi}
           </p>
         )}
-        <div className={"gg-line " + (state || "")} aria-label="Câu bạn đang xếp" lang="en">
+        <div className={"realm-sub gg-line" + (state ? { ok: " is-ok", no: " is-no", shown: " on" }[state] : "")} aria-label="Câu bạn đang xếp" lang="en">
           {placed.length ? (
             placed.map((x, j) => (
               <button
                 key={x.k}
                 type="button"
-                className={"gg-tok" + (state === "no" && x.w !== target[j] ? " wrong" : "")}
+                className={"realm-sub gg-tok" + (state === "no" && x.w !== target[j] ? " is-no" : "")}
                 onClick={() => back(x)}
               >
                 {x.w}
@@ -490,7 +490,7 @@ export function OrderGame({ title, items, label, storeKey, onExit, onReplay }) {
         </div>
         <div className="gg-pool" lang="en">
           {pool.map((x) => (
-            <button key={x.k} type="button" className="gg-tok" disabled={used.has(x)} onClick={() => put(x)}>
+            <button key={x.k} type="button" className="realm-sub gg-tok" disabled={used.has(x)} onClick={() => put(x)}>
               {x.w}
             </button>
           ))}

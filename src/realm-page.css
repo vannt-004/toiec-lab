@@ -1,0 +1,250 @@
+/* =====================================================================
+   Khung trang của từng hành (Realm.jsx): tiêu đề + linh vật, thẻ chọn, thẻ nhiệm vụ, thẻ danh sách.
+   Token --realm-* ở realm.css. Hoạ tiết chỉ nằm ở mép nút/thẻ, không nằm dưới chữ.
+   ===================================================================== */
+html[data-el] body .rp { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; max-width: 1180px; color: var(--realm-text); }
+
+/* ---------- Tiêu đề ---------- */
+.realm-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 92px; }
+.realm-title { min-width: 0; }
+html[data-el] body .realm-title h1 {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; margin: 0;
+  font: 700 clamp(23px, 2.2vw, 30px)/1.25 var(--display, var(--font)); letter-spacing: -0.022em; color: var(--realm-text);
+}
+html[data-el] body #view .realm-title h1::after { content: none; }
+.realm-title h1 em { font-style: normal; color: var(--realm-tone); }
+.realm-title h1 .ei { flex: none; }
+/* chỉ linh vật có quầng sáng và hạt; các icon cạnh chữ đứng gọn */
+.rp :is(h1, h2, .rp-seal) :is(ei-glow, ei-bit) { display: none; }
+.realm-title p { margin: 5px 0 0; font: 500 15px/1.45 var(--font); color: var(--realm-ink); }
+
+.realm-status { flex: none; display: flex; align-items: center; gap: 14px; }
+.realm-status > div { width: clamp(140px, 15vw, 196px); }
+.realm-status b { display: block; font: 650 16px/1.3 var(--font); color: var(--realm-text); }
+.realm-status small { font: 500 13px/1.3 var(--font); color: var(--realm-ink); font-variant-numeric: tabular-nums; }
+.realm-bar { display: block; height: 8px; margin: 6px 0 5px; border-radius: 9px; overflow: hidden; background: color-mix(in srgb, var(--realm-line) 62%, white); }
+.realm-bar i {
+  display: block; height: 100%; border-radius: inherit;
+  background: linear-gradient(90deg, var(--action-ink), var(--action-hi) 55%, var(--realm-lit)); animation: realm-fill 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes realm-fill { from { width: 0; } }
+
+.realm-totem { position: relative; flex: none; display: block; width: 88px; height: 88px; animation: totem-in 0.7s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+.realm-totem > * { position: absolute; display: block; }
+.realm-totem > .ei { width: 74px; left: 7px; top: -6px; }
+.realm-totem > .totem-base { left: 4px; bottom: 0; width: 80px; }
+.realm-totem > .totem-back { inset: 0; width: 100%; height: 100%; }
+.realm-totem[data-totem="thuy"] > .ei { width: 62px; left: 13px; top: -4px; }
+.realm-totem[data-totem="moc"] > .ei { width: 50px; left: 19px; top: 17px; }
+.realm-totem[data-totem="tho"] > .ei { width: 80px; left: 4px; top: -4px; }
+.realm-totem[data-totem="kim"] > .ei { width: 84px; left: 2px; top: 2px; }
+@keyframes totem-in { from { opacity: 0; transform: translateY(18px) scale(0.7); } }
+
+/* ---------- Hai thẻ trên ---------- */
+.rp-top { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1fr); gap: var(--card-gap); }
+.rp-pick, .rp-list { padding: 20px 22px 22px; }
+.rp-mission { display: flex; flex-direction: column; gap: 16px; padding: 18px 22px 0; }
+html[data-el] body .rp h2 {
+  display: flex; align-items: center; gap: 9px; margin: 0;
+  font: 650 19px/1.3 var(--display, var(--font)); letter-spacing: -0.012em; color: var(--realm-text);
+}
+.rp h2 > svg { flex: none; color: var(--realm-tone); }
+.rp h2 .ei { flex: none; }
+
+.rp-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 18px; border-bottom: 1px solid var(--realm-line); }
+html[data-el] body .rp .rp-tabs > :is(button, a) {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 40px; margin: 0 0 -1px; padding: 0 12px;
+  border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; color: var(--realm-ink);
+  font: 600 15.5px/1.2 var(--font); text-decoration: none; cursor: pointer; transition: color 0.18s, border-color 0.18s;
+}
+html[data-el] body .rp .rp-tabs > :is(button, a):hover { color: var(--realm-tone); }
+html[data-el] body .rp .rp-tabs > .on { color: var(--realm-tone); border-bottom-color: var(--realm-tone); }
+
+/* Ô chọn: đề, Part, chủ đề */
+.rp-cells { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.rp-cells.wide { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+html[data-el] body .rp .rp-cell {
+  position: relative; display: grid; align-content: center; justify-items: center; gap: 6px; box-sizing: border-box;
+  min-width: 0; min-height: 62px; margin: 0; padding: 7px 5px; border: 1px solid var(--realm-line); border-radius: 10px;
+  background: linear-gradient(180deg, #fff, color-mix(in srgb, var(--realm-1) 72%, white)); color: var(--realm-text);
+  font: 600 13px/1.25 var(--font); text-align: center; text-decoration: none; cursor: pointer;
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--realm-ink) 14%, transparent) !important;
+  transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s;
+}
+html[data-el] body .rp .rp-cell.all { grid-column: span 2; font: 650 18px/1.2 var(--font); }
+html[data-el] body .rp .rp-cells.five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+html[data-el] body .rp .wide .rp-cell { min-height: 48px; font-size: 14.5px; }
+html[data-el] body .rp .wide .rp-cell.all { grid-column: auto; font-size: 14.5px; }
+html[data-el] body .rp .five .rp-cell { min-height: 46px; font-size: 13.5px; }
+html[data-el] body .rp .five .rp-cell.all { grid-column: span 2; font-size: 14.5px; }
+html[data-el] body .rp .rp-cell:disabled { opacity: 0.5; cursor: default; }
+.rp-cell > b { font: 650 21px/1 var(--display, var(--font)); font-variant-numeric: tabular-nums; }
+.rp-cell > small { display: inline-flex; align-items: center; gap: 3px; font: 600 11.5px/1 var(--font); color: var(--realm-ink); }
+.rp-done { display: block; width: 34px; height: 4px; border-radius: 9px; overflow: hidden; background: color-mix(in srgb, var(--realm-3) 45%, white); }
+.rp-done i { display: block; height: 100%; border-radius: inherit; background: var(--action-hi); }
+@media (hover: hover) {
+  html[data-el] body .rp .rp-cell:not(.on):hover {
+    border-color: var(--realm-lit); transform: translateY(-2px);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--realm-lit) 50%, transparent), 0 6px 14px -8px var(--realm-lit) !important;
+  }
+}
+html[data-el] body .rp .rp-cell.on {
+  color: #fff; border: 2px solid color-mix(in srgb, var(--realm-lit) 72%, white);
+  background: linear-gradient(165deg, var(--action-hi), var(--action-ink) 78%);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--action-ink) 55%, transparent), 0 0 14px 1px color-mix(in srgb, var(--realm-lit) 70%, transparent) !important;
+}
+.rp-cell.on > small { color: #fff; }
+.rp-cell.on .rp-done { background: rgb(255 255 255 / 0.38); }
+.rp-cell.on .rp-done i { background: #fff; }
+.rp-seal {
+  position: absolute; top: -9px; right: -8px; display: grid; place-items: center; width: 21px; height: 21px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, #fff, color-mix(in srgb, var(--realm-lit) 45%, white)); border: 1.5px solid var(--realm-lit);
+}
+.rp-seal .ei { width: 15px; }
+.rp-sep { height: 1px; margin: 18px 0; border: 0; background: var(--realm-line); }
+
+/* Hàng số liệu dưới ô chọn */
+.rp-figures { display: flex; margin: 0; }
+.rp-figures > div { flex: 1; min-width: 0; padding: 0 6px; text-align: center; }
+.rp-figures > div + div { border-left: 1px solid var(--realm-line); }
+.rp-figures dd { margin: 0; font: 700 20px/1.2 var(--display, var(--font)); color: var(--realm-tone); font-variant-numeric: tabular-nums; }
+.rp-figures dt { margin-top: 2px; font: 500 13px/1.3 var(--font); color: var(--realm-ink); }
+
+.rp-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin: 14px 0 0; font: 500 14px/1.4 var(--font); color: var(--realm-ink); }
+
+/* ---------- Thẻ nhiệm vụ ---------- */
+.rp-lead { margin: -8px 0 0; font: 500 14.5px/1.5 var(--font); color: var(--realm-ink); }
+.rp-facts { display: flex; flex-wrap: wrap; gap: 7px; }
+.rp-facts > * {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 28px; padding: 3px 9px; border: 1px solid var(--realm-line); border-radius: 7px;
+  background: color-mix(in srgb, var(--realm-2) 62%, white); color: var(--realm-text); font: 500 13px/1.2 var(--font);
+}
+.rp-facts svg { flex: none; color: var(--realm-ink); }
+/* tùy chọn Part / dạng câu / thời gian của Luyện tập */
+html[data-el] body .rp .xs-part { border: 1px solid var(--realm-line); border-radius: 10px; background: rgb(255 255 255 / 0.6); }
+html[data-el] body .rp .xs-part.on { border-color: var(--realm-tone); background: color-mix(in srgb, var(--realm-lit) 16%, white); box-shadow: inset 0 0 0 1px var(--realm-tone) !important; }
+html[data-el] body .rp .xs-part.on b { color: var(--realm-tone); }
+html[data-el] body .rp .xs-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+html[data-el] body .rp .xs-fields label:last-child:nth-child(odd) { grid-column: 1 / -1; }
+html[data-el] body .rp .xs-fields select { padding: 0 24px 0 33px; border: 1px solid var(--realm-line); border-radius: 9px; background-color: rgb(255 255 255 / 0.8); font-size: 13.5px; text-overflow: ellipsis; }
+html[data-el] body .rp .xs-fields label svg { left: 11px; color: var(--realm-ink); }
+.rp-lookup { cursor: pointer; }
+.rp-lookup input { position: absolute; opacity: 0; pointer-events: none; }
+.rp-lookup i { position: relative; width: 30px; height: 17px; margin-left: 3px; border-radius: 9px; background: color-mix(in srgb, var(--realm-ink) 34%, white); transition: background-color 0.2s; }
+.rp-lookup i::after { content: ""; position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: #fff; transition: transform 0.2s; }
+.rp-lookup input:checked + i { background: var(--action-ink); }
+.rp-lookup input:checked + i::after { transform: translateX(13px); }
+.rp-lookup:has(input:focus-visible) { outline: 3px solid var(--action-ink); outline-offset: 2px; }
+
+html[data-el] body #view .rp .rp-go {
+  position: relative; width: 100%; min-height: 52px; padding: 10px 20px; border: 2px solid color-mix(in srgb, var(--realm-lit) 78%, white) !important;
+  border-radius: 10px; font: 650 17px/1.3 var(--font);
+  background: linear-gradient(180deg, var(--action-hi), var(--action-ink) 80%);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--action-ink) 45%, transparent), 0 0 18px 1px color-mix(in srgb, var(--realm-lit) 62%, transparent) !important;
+}
+html[data-el] body #view .rp .rp-go:disabled { border-color: var(--realm-line) !important; background: #eef0f2; box-shadow: none !important; }
+.rp-go:not(:disabled)::before, .rp-go:not(:disabled)::after {
+  content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 24%; border-radius: inherit; pointer-events: none;
+  background: var(--realm-end) right bottom / auto 100% no-repeat;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 45%); mask: linear-gradient(90deg, transparent, #000 45%);
+}
+.rp-go:not(:disabled)::before { right: auto; left: 0; transform: scaleX(-1); }
+
+/* việc phụ của nhiệm vụ: hàng nút nhỏ dưới nút chính */
+.rp-also { display: flex; flex-wrap: wrap; gap: 10px; }
+html[data-el] body .rp .rp-also > * {
+  flex: 1 1 140px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 40px; margin: 0; padding: 5px 12px;
+  border: 1px solid var(--realm-line); border-radius: 9px; background: rgb(255 255 255 / 0.8); color: var(--realm-tone); font: 600 14.5px/1.2 var(--font); text-decoration: none; cursor: pointer;
+}
+html[data-el] body .rp .rp-also > :not(:disabled):hover { border-color: var(--realm-tone); background: #fff; }
+html[data-el] body .rp .rp-also > :disabled { opacity: 0.55; cursor: default; }
+
+.rp-reward {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: auto -22px 0; padding: 12px 22px;
+  border-top: 1px solid color-mix(in srgb, var(--realm-line) 60%, transparent); border-radius: 0 0 13px 13px;
+  background: color-mix(in srgb, var(--realm-3) 26%, transparent);
+}
+html[data-el] body .rp .rp-reward > span {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 28px; margin: 0; padding: 3px 11px; border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--realm-lit) 65%, var(--realm-line)); background: color-mix(in srgb, var(--realm-1) 55%, white);
+  color: var(--realm-tone); font: 600 13px/1.2 var(--font);
+}
+html[data-el] body .rp .rp-reward > .gold { border-color: #e6bd62; background: #fff8e3; color: #7d5608; }
+
+/* ---------- Danh sách / lịch sử ---------- */
+.rp-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.rp-list-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.rp-table { border: 1px solid var(--realm-line); border-radius: 10px; overflow: hidden; background: rgb(255 255 255 / 0.5); }
+html[data-el] body .rp table { width: 100%; margin: 0; border-collapse: collapse; background: none; font: 500 15px/1.35 var(--font); }
+html[data-el] body .rp th {
+  padding: 9px 14px; border: 0; background: color-mix(in srgb, var(--realm-3) 30%, transparent); color: var(--realm-ink);
+  font: 600 13.5px/1.3 var(--font); text-align: left; text-transform: none; letter-spacing: 0;
+}
+html[data-el] body .rp td { padding: 10px 14px; border: 0; border-top: 1px solid color-mix(in srgb, var(--realm-line) 65%, transparent); color: var(--realm-text); font-variant-numeric: tabular-nums; }
+.rp tbody tr { cursor: pointer; transition: background-color 0.15s; }
+.rp tbody tr:hover { background: rgb(255 255 255 / 0.75); }
+.rp td small { margin-left: 8px; color: var(--realm-ink); font: 500 13px/1 var(--font); white-space: nowrap; }
+.rp td small svg { vertical-align: -1px; }
+.rp td:nth-child(2) { white-space: nowrap; }
+.rp td:last-child { text-align: right; white-space: nowrap; }
+.rp-dot { display: inline-block; width: 9px; height: 9px; margin-right: 8px; border-radius: 50%; background: #e2953a; }
+.rp-dot.good { background: #2f9e58; }
+.rp-dot.low { background: #cf4a35; }
+html[data-el] body .rp :is(.rp-review, .rp-del, .rp-more) { margin: 0; border: 0; background: none; color: var(--realm-tone); font: 600 14.5px/1.2 var(--font); cursor: pointer; }
+html[data-el] body .rp .rp-review { min-height: 32px; padding: 4px 6px; text-decoration: none; }
+html[data-el] body .rp .rp-review:hover { text-decoration: underline; text-underline-offset: 3px; }
+html[data-el] body .rp .rp-del { width: 30px; height: 30px; padding: 0; color: var(--realm-ink); opacity: 0.6; vertical-align: middle; }
+html[data-el] body .rp .rp-del:hover { opacity: 1; color: #b3261e; }
+html[data-el] body .rp .rp-more { justify-self: center; min-height: 36px; padding: 4px 14px; }
+.rp-empty { margin: 0; padding: 14px 16px; font: 500 15px/1.5 var(--font); color: var(--realm-ink); }
+
+/* Hàng rời: chủ đề từ vựng, quy tắc ngữ pháp. --p: phần đã xong, tô nền từ trái sang. */
+.rp-rows { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.rp-row {
+  position: relative; display: grid; align-items: center; gap: 6px 18px; min-height: 52px; box-sizing: border-box; padding: 8px 12px 8px 16px;
+  border: 1px solid var(--realm-line); border-radius: 10px; font: 500 15px/1.45 var(--font); color: var(--realm-text);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--realm-3) 34%, transparent) var(--p, 0%), transparent var(--p, 0%)), rgb(255 255 255 / 0.62);
+}
+.vb-topics .rp-row { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 0.7fr) auto; font-variant-numeric: tabular-nums; }
+.vb-topics .rp-row > b { font-weight: 600; }
+html[data-el] body .rp .rp-row small { margin: 0; font: 500 14px/1.4 var(--font); color: var(--realm-ink); }
+html[data-el] body .rp .rp-row-go {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 34px; margin: 0; padding: 4px 12px; white-space: nowrap;
+  border: 1px solid var(--realm-line); border-radius: 8px; background: rgb(255 255 255 / 0.85); color: var(--realm-tone); font: 600 14px/1.2 var(--font); text-decoration: none; cursor: pointer;
+}
+html[data-el] body .rp .rp-row-go:disabled { opacity: 0.55; cursor: default; }
+html[data-el] body .rp .rp-row-go:not(:disabled):hover { border-color: var(--realm-tone); background: #fff; }
+
+.rp :is(.rp-cell, .rp-tabs > *, .rp-row-go, .rp-review, .rp-del, .rp-more, .rp-also > *):focus-visible { outline: 3px solid var(--action-ink); outline-offset: 2px; }
+
+/* ---------- Màn hẹp ---------- */
+@media (max-width: 1060px) {
+  .rp-top { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  html[data-el] body .rp { gap: 14px; }
+  .realm-head { flex-wrap: wrap; gap: 6px 16px; }
+  .realm-status { width: 100%; }
+  .realm-status > div { flex: 1; }
+  .realm-totem { width: 64px; height: 64px; }
+  .realm-totem > * { zoom: 0.727; }
+  .realm-totem > .totem-back { zoom: 1; }
+  .rp-pick, .rp-list { padding: 14px 14px 16px; }
+  .rp-mission { padding: 14px 14px 0; }
+  .rp-reward { margin-inline: -14px; padding-inline: 14px; }
+  .rp-cells { gap: 9px; }
+  .rp-cells.wide { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  html[data-el] body .rp .rp-cells.five { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  html[data-el] body .rp .rp-tabs > :is(button, a) { padding: 0 8px; font-size: 14.5px; }
+  html[data-el] body .rp :is(th, td) { padding-inline: 9px; }
+  .rp .rp-wide { display: none; }
+  .vb-topics .rp-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .vb-topics .rp-row > b { grid-column: 1 / -1; }
+  .vb-topics .rp-row > small { display: none; }
+  .rp-go:not(:disabled)::before, .rp-go:not(:disabled)::after { width: 15%; }
+  html[data-el] body #view .rp .rp-go { padding-inline: 8px; font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .realm-totem, .realm-bar i { animation: none; }
+  html[data-el] body .rp .rp-cell { transition: none; transform: none !important; }
+}

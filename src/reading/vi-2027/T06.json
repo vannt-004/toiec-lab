@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Số bệnh nhân đến khám lần đầu tăng lên gần đây đã khiến Phòng khám Nha khoa Faye kéo dài giờ hoạt động.",
+   "opts": [
+    "(adj sở hữu) của nó",
+    "(pron) chúng tôi (đại từ tân ngữ)",
+    "(pron sở hữu) cái của bạn",
+    "(pron) những cái, những người"
+   ]
+  },
+  "102": {
+   "q": "Các diễn giả tại hội nghị nhà văn rất am hiểu.",
+   "opts": [
+    "(n, số nhiều) phiên họp, buổi học",
+    "(n, số nhiều) diễn giả",
+    "(n, số nhiều) địa điểm tổ chức",
+    "(n, số nhiều) đối thủ"
+   ]
+  },
+  "103": {
+   "q": "Nếu được hướng dẫn đúng cách, nhân viên mới có thể dễ dàng nắm vững hệ thống nhập dữ liệu.",
+   "opts": [
+    "(n, v) sự dễ dàng; làm dịu bớt",
+    "(V-ing) làm dịu bớt",
+    "(adj, so sánh nhất) dễ nhất",
+    "(adv) một cách dễ dàng"
+   ]
+  },
+  "104": {
+   "q": "Trong các cuộc họp ban quản lý, thư ký ghi chép chi tiết.",
+   "opts": [
+    "(prep) phía trên; trong khoảng",
+    "(prep) trong lúc, trong suốt",
+    "(prep) từ",
+    "(prep) dưới"
+   ]
+  },
+  "105": {
+   "q": "Headphone Safe là thiết bị hữu ích giúp cất giữ và sạc tai nghe không dây một cách an toàn và nhanh chóng.",
+   "opts": [
+    "(adj) đã qua sử dụng",
+    "(V-ing) sử dụng",
+    "(adj) hữu ích",
+    "(v số ít, n số nhiều) sử dụng; các công dụng"
+   ]
+  },
+  "106": {
+   "q": "Brandwell Foods khuyến khích nhân viên theo dõi công ty trên mạng xã hội.",
+   "opts": [
+    "(v, số ít) hứa",
+    "(v, số ít) nhận",
+    "(v, số ít) mở rộng",
+    "(v, số ít) khuyến khích"
+   ]
+  },
+  "107": {
+   "q": "Tất cả các chuyến tham quan do Cityside Explorers tổ chức đều có phần ghé thăm vườn bách thảo.",
+   "opts": [
+    "(n, v) chuyến tham quan; đi tham quan",
+    "(n, số nhiều) các chuyến tham quan",
+    "(V2, V3) đã đi tham quan",
+    "(n, số nhiều) khách du lịch"
+   ]
+  },
+  "108": {
+   "q": "Idunn Wireless đang cung cấp gói dữ liệu cơ bản với giá 8,99 euro một tháng.",
+   "opts": [
+    "(adj) sạch",
+    "(adj) nhẹ nhàng, dịu dàng",
+    "(adj) cẩn thận",
+    "(adj) cơ bản"
+   ]
+  },
+  "109": {
+   "q": "Các kiến trúc sư của Srisati Partners đã gặp khách hàng của mình để thảo luận về bản vẽ thiết kế quán cà phê.",
+   "opts": [
+    "(pron) họ (đại từ tân ngữ)",
+    "(pron phản thân) chính họ",
+    "(pron) họ (đại từ chủ ngữ)",
+    "(adj sở hữu) của họ"
+   ]
+  },
+  "110": {
+   "q": "Thực tập sinh phải hoàn thành khoá đào tạo bắt buộc về bảo mật thông tin trước khi bắt đầu làm việc.",
+   "opts": [
+    "(adj) bắt buộc",
+    "(adj) bi thảm",
+    "(adj) xa",
+    "(adj) nhiều"
+   ]
+  },
+  "111": {
+   "q": "Ben Sumatso đã thành lập Sumatso Engineering cùng hai người em trai.",
+   "opts": [
+    "(v, quá khứ đơn) đã thành lập",
+    "(to V) để thành lập",
+    "(V-ing) thành lập",
+    "(n, số nhiều) những người sáng lập"
+   ]
+  },
+  "112": {
+   "q": "Các cửa hàng Speclefleck đang chạy một chiến dịch đặc biệt để quảng bá dòng sản phẩm sơn mới.",
+   "opts": [
+    "(n) mẫu mã, kiểu",
+    "(n) giải thưởng",
+    "(n) doanh nghiệp, việc kinh doanh",
+    "(n) chiến dịch"
+   ]
+  },
+  "113": {
+   "q": "Giáo sư Lupu ban đầu định phát biểu tại hội nghị năm nay, nhưng ông bị trùng lịch vào phút chót.",
+   "opts": [
+    "(adv) ban đầu",
+    "(adj, n) ban đầu, gốc; bản gốc",
+    "(n) nguồn gốc",
+    "(n) sự khởi nguồn"
+   ]
+  },
+  "114": {
+   "q": "Công việc cải tạo sẽ được hoàn thành sớm, nhưng tiếc là dự án vẫn tốn nhiều chi phí hơn dự kiến.",
+   "opts": [
+    "(conj) vì",
+    "(conj) hoặc",
+    "(conj) nhưng, tuy vậy",
+    "(conj) cũng không"
+   ]
+  },
+  "115": {
+   "q": "Giám đốc tài chính đã xem lại báo cáo doanh thu để đảm bảo mọi số liệu đều chính xác.",
+   "opts": [
+    "(adj) chính xác",
+    "(adv) một cách chính xác",
+    "(n) độ chính xác",
+    "(n, số nhiều) các mức độ chính xác"
+   ]
+  },
+  "116": {
+   "q": "Ban quản lý khách sạn yêu cầu toàn bộ nhân viên lễ tân mặc trang phục công sở trang trọng.",
+   "opts": [
+    "(v, số ít) yêu cầu, mong đợi",
+    "(v, số ít) dự đoán",
+    "(v, số ít) tin",
+    "(v, số ít) cung cấp"
+   ]
+  },
+  "117": {
+   "q": "Công ty Sunify Energy đã đều đặn nâng cao hiệu suất của các tấm lợp mái năng lượng mặt trời.",
+   "opts": [
+    "(v, số ít) giữ vững",
+    "(adj, v) đều đặn, ổn định; giữ vững",
+    "(n) sự ổn định",
+    "(adv) một cách đều đặn"
+   ]
+  },
+  "118": {
+   "q": "Hãy xác nhận lịch hẹn của bạn trên mạng bằng cách nhấp vào đường liên kết ở cuối e-mail.",
+   "opts": [
+    "(prep, conj) với vai trò là; khi",
+    "(prep) tới; để",
+    "(prep) bằng cách",
+    "(prep) trên; ngay khi"
+   ]
+  },
+  "119": {
+   "q": "Với nhiều trung tâm hậu cần trên toàn cầu, Kurier có thể sắp xếp giao vi mạch tới bất cứ nơi nào trên thế giới.",
+   "opts": [
+    "(prep) khắp, trong suốt",
+    "(adv) luôn luôn",
+    "(adv) bất cứ nơi nào",
+    "(adv) cùng nhau"
+   ]
+  },
+  "120": {
+   "q": "Jazjon Tech dự định dời cơ sở sản xuất của mình tới Colleyville gần đó trong năm nay.",
+   "opts": [
+    "(n) danh tiếng",
+    "(n) sự tiến triển",
+    "(n) sự sản xuất",
+    "(n) sự hoàn thành"
+   ]
+  },
+  "121": {
+   "q": "Những câu được hỏi nhiều nhất về chế độ hưu trí được trả lời trên trang web nội bộ của ARNL Technology.",
+   "opts": [
+    "(conj) bất cứ khi nào",
+    "(prep) trong số",
+    "(adv, prep) xuống",
+    "(adv) nhất"
+   ]
+  },
+  "122": {
+   "q": "Năm nay, khách hàng của Kirby Sporting Goods chi nhiều hơn đáng kể cho các mặt hàng quần áo.",
+   "opts": [
+    "(adv) hoàn toàn",
+    "(adv) cực kỳ",
+    "(adv) hoàn toàn, tuyệt đối",
+    "(adv) đáng kể"
+   ]
+  },
+  "123": {
+   "q": "Mọi người đến dự trận đấu sẽ được tặng một chiếc áo phông miễn phí.",
+   "opts": [
+    "(pron, số nhiều) những người khác",
+    "(pron, det) mỗi (người, cái)",
+    "(pron) mọi người",
+    "(pron, det) nhiều người"
+   ]
+  },
+  "124": {
+   "q": "Nhằm nâng cao năng suất làm việc, cô Muhakwa đã đưa vào áp dụng chương trình kèm cặp cho nhân viên mới.",
+   "opts": [
+    "(n) khu vực",
+    "(n) nỗ lực",
+    "(n) khoảnh khắc",
+    "(n) dịp"
+   ]
+  },
+  "125": {
+   "q": "Dù bạn thuê Amarknee Construction xây một cái hiên nhỏ hay một nhà kho khổng lồ, chúng tôi đều sẽ hoàn thành đúng tiến độ.",
+   "opts": [
+    "(pron) cái gì, điều mà",
+    "(det, pron) cả hai",
+    "(adv) bất kể",
+    "(conj) dù; liệu"
+   ]
+  },
+  "126": {
+   "q": "Sau nhiều tháng doanh số trì trệ, chiến lược tiếp thị của Fukayama Electric cuối cùng cũng bắt đầu làm tăng lợi nhuận.",
+   "opts": [
+    "(adv) cuối cùng",
+    "(adv) chính xác",
+    "(adv) một cách đáng ngờ",
+    "(adv) một cách thực tế"
+   ]
+  },
+  "127": {
+   "q": "Phòng nghiên cứu của Đại học Vorux là phần mở rộng của sứ mệnh học thuật mà trường theo đuổi.",
+   "opts": [
+    "(n) phần mở rộng, sự mở rộng",
+    "(V3, adj) được kéo dài",
+    "(adj) rộng, sâu rộng",
+    "(adv) một cách rộng rãi"
+   ]
+  },
+  "128": {
+   "q": "Mặc dù các hạn mức chi tiêu cụ thể được liệt kê trong văn bản chính sách của chúng tôi, vẫn có thể có ngoại lệ trong một số trường hợp.",
+   "opts": [
+    "(adv) hơn nữa",
+    "(prep, adv) ngoài ra",
+    "(conj) mặc dù",
+    "(prep) không giống như"
+   ]
+  },
+  "129": {
+   "q": "Chỉ những ứng viên có động lực học các kỹ năng khó mới được tuyển.",
+   "opts": [
+    "(to V) để thúc đẩy",
+    "(v, bị động hiện tại) có động lực, được thúc đẩy",
+    "(V-ing) thúc đẩy",
+    "(n) động lực"
+   ]
+  },
+  "130": {
+   "q": "Bản ghi hình cuộc họp cổ đông của Valdava Bank sẽ sớm được cung cấp.",
+   "opts": [
+    "(adv) sớm, ngay sau đây",
+    "(adv) nghiêm trọng",
+    "(adv) bằng nhau, như nhau",
+    "(adv) chủ yếu"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Quảng cáo tuyển dụng",
+   "text": "Khách sạn Stayplace\nKhách sạn Stayplace đang tuyển một số nhân viên buồng phòng toàn thời gian cho cơ sở tại Ardland.\nCông việc [131] bao gồm dọn phòng cho khách, dọn các khu vực chung và xếp đồ dùng vào kho vật dụng.\nKhông yêu cầu đã từng làm việc trong ngành. [132] Tuy nhiên, ứng viên đã có một chút kinh nghiệm dọn buồng phòng sẽ được ưu tiên. Ứng viên trúng tuyển phải lao động chân tay được tới tám tiếng [133] mà không ngồi nghỉ, trừ giờ giải lao. Họ cũng phải nâng được đồ vật nặng tới 7 ki-lô-gam. [134] Bản mô tả công việc chi tiết có trên trang web của chúng tôi. Hãy ghé www.stayplace.ardland.com/jobs và nộp đơn ngay hôm nay!",
+   "qs": {
+    "131": {
+     "opts": [
+      "đã bao gồm",
+      "được bao gồm (nguyên mẫu có to)",
+      "được bao gồm (hiện tại)",
+      "bao gồm"
+     ]
+    },
+    "132": {
+     "opts": [
+      "Tương tự",
+      "Nếu không thì",
+      "Tuy nhiên",
+      "Hơn nữa"
+     ]
+    },
+    "133": {
+     "opts": [
+      "xung quanh, khoảng",
+      "mà không",
+      "một mình",
+      "khi"
+     ]
+    },
+    "134": {
+     "opts": [
+      "Một số vị trí đã có người nhận.",
+      "Bản mô tả công việc chi tiết có trên trang web của chúng tôi.",
+      "Đồ vật phải luôn được đặt xuống cẩn thận.",
+      "Dự kiến sắp có thêm một số ca làm được đăng lên."
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "E-mail",
+   "text": "To: Ocean Serenity Kitchen and Serving Staff\nFrom: Ocean Serenity Food Manager\nDate: August 26\nChủ đề: Thay đổi về phục vụ\n\n[135] Lịch phục vụ bữa trưa và bữa tối của chúng ta sẽ có một số điều chỉnh, bắt đầu từ các chuyến du thuyền tháng 10.\nTiệc trưa tự chọn sẽ bắt đầu sớm hơn 30 phút, vào 11 giờ sáng giờ EDT, tại nhà hàng Lido Deck và kết thúc lúc 2 giờ chiều. Xin đảm bảo bày biện đúng giờ và thường xuyên bổ sung món trong khung giờ này để phục vụ những hành khách đang đói bụng. Bữa tối sẽ được chia thành hai đợt: 5 giờ đến 6 giờ 30 và 7 giờ 30 đến 9 giờ tối. [138] Đội A sẽ phụ trách lượt khách đầu và Đội B phụ trách lượt thứ hai.\nCứ liên hệ với tôi nếu các bạn có thắc mắc hay băn khoăn gì.",
+   "qs": {
+    "135": {
+     "opts": [
+      "thực đơn",
+      "ngân sách",
+      "cuộc họp",
+      "lịch, lịch trình"
+     ]
+    },
+    "136": {
+     "opts": [
+      "mệt mỏi",
+      "tò mò",
+      "đói bụng",
+      "còn lại"
+     ]
+    },
+    "137": {
+     "opts": [
+      "từng, bao giờ",
+      "bất kỳ",
+      "thành, vào trong",
+      "một lần, ngay khi"
+     ]
+    },
+    "138": {
+     "opts": [
+      "Đội A sẽ phụ trách lượt khách đầu và Đội B phụ trách lượt thứ hai.",
+      "Bếp trưởng cảm ơn nhân viên đã góp ý về các món đặc biệt tối nay.",
+      "Khách cần ăn mặc phù hợp khi dùng bữa tối.",
+      "Đơn sẽ được nhận đến nửa đêm ngày mai."
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "E-mail",
+   "text": "To: Fiscal Flex Staff\nFrom: Will Burgess\nDate: June 14\nChủ đề: Khoá học\n\nChào buổi sáng. Toàn bộ nhân viên phải hoàn thành khoá đào tạo trực tuyến có tên Keeping Confidential Information Safe (Giữ an toàn thông tin mật). Để [139] vào khoá học, hãy đăng nhập vào hệ thống quản lý học tập nội bộ.\nVào mục \"Courses\" để xem phần học được giao cho bạn. [140] Sau đó, hãy đọc tài liệu được cung cấp, xem một số đoạn video ngắn và trả lời các câu hỏi trong phần kiểm tra mức độ hiểu bài. [141] Khi kết thúc khoá học, bạn sẽ nhận được chứng chỉ điện tử. Chứng chỉ này sẽ thể hiện cam kết của bạn đối với việc bảo mật dữ liệu.\nXin hãy ưu tiên hoàn thành khoá học trong vài tuần tới. [142] Hạn chót là ngày 15 tháng 7.\nXin cảm ơn trước vì các bạn đã góp phần bảo vệ dữ liệu của Fiscal Flex!\nWill Burgess\nGiám đốc Nhân sự",
+   "qs": {
+    "139": {
+     "opts": [
+      "đã truy cập",
+      "truy cập (chủ ngữ số ít)",
+      "truy cập, vào",
+      "việc truy cập"
+     ]
+    },
+    "140": {
+     "opts": [
+      "Vì vậy",
+      "Sau đó",
+      "Trước tiên",
+      "Nhìn chung"
+     ]
+    },
+    "141": {
+     "opts": [
+      "Vì lý do này, bạn có thể cần liên hệ với người giám sát của mình.",
+      "Năm ngoái, hàng triệu khách hàng đã bị ảnh hưởng bởi vấn đề này.",
+      "Hệ thống quản lý học tập là một công cụ phát triển chuyên môn hữu ích.",
+      "Khi kết thúc khoá học, bạn sẽ nhận được chứng chỉ điện tử."
+     ]
+    },
+    "142": {
+     "opts": [
+      "hạn chót",
+      "ngày nghỉ lễ",
+      "buổi học, lớp học",
+      "sự kiện"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thông cáo báo chí",
+   "text": "Compton Chocolates thông báo thay đổi lãnh đạo\nREADING, Pennsylvania (10 tháng 7) — Sau 20 năm giữ vai trò lãnh đạo tại Compton Chocolates, Giám đốc Tiếp thị Catherine Xie thông báo bà sẽ nghỉ hưu vào ngày 31 tháng 8. \"Bà Xie là một động lực chính trong thành công của công ty, giúp lợi nhuận tăng đáng kể nhờ những nỗ lực tiếp thị của mình,\" Giám đốc điều hành Travis Compton nói.\nKamiko Fujiyama, currently the marketing manager at Frankfort Fudge, has been hired as Ms. Xie's\nKamiko Fujiyama, hiện là trưởng phòng tiếp thị tại Frankfort Fudge, đã được tuyển làm [144] người thay thế bà Xie. Bà Fujiyama là một nhà điều hành rất được kính trọng, có hơn mười năm kinh nghiệm xây dựng các chương trình quảng cáo quy mô lớn. \"Tôi có một số ý tưởng rất hay và mong được gia nhập đại gia đình Compton,\" bà nói. [146] Bà bắt đầu đảm nhận vị trí mới vào ngày 1 tháng 9.",
+   "qs": {
+    "143": {
+     "opts": [
+      "người, vật thúc đẩy",
+      "làm tăng (dạng V-ing)",
+      "đã làm tăng",
+      "làm tăng (chủ ngữ số ít)"
+     ]
+    },
+    "144": {
+     "opts": [
+      "người giám sát",
+      "huấn luyện viên",
+      "trợ lý",
+      "người thay thế"
+     ]
+    },
+    "145": {
+     "opts": [
+      "cao nhất",
+      "cao",
+      "chiều cao",
+      "rất, hết sức"
+     ]
+    },
+    "146": {
+     "opts": [
+      "Quảng cáo đầu tiên của bà đã được phát hành vào tháng trước.",
+      "Bà bắt đầu đảm nhận vị trí mới vào ngày 1 tháng 9.",
+      "Sự kiện này sẽ vinh danh bà Xie vì những đóng góp cho công ty.",
+      "Hội đồng quản trị sẽ đưa ra quyết định cuối cùng."
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Tài liệu",
+     "text": "Ayesha's Virtual Boutique — Hợp đồng làm việc tự do\nHợp đồng làm việc này được ký giữa Ayesha Picard, chủ cửa hàng Ayesha's Virtual Boutique, và Steven Lu, biên tập viên web tự do.\nPhạm vi công việc: Anh Lu sẽ viết các mục giới thiệu sản phẩm mới trong danh mục để đi kèm ảnh do chị Picard cung cấp. Anh Lu cũng sẽ viết và đăng nội dung tiếp thị lên mạng xã hội, bảo đảm sự nhất quán giữa các nền tảng.\nGiờ làm việc: Anh Lu sẽ làm việc từ 8:00 sáng đến 11:30 sáng vào các ngày thứ Ba và thứ Năm, và từ 12 giờ trưa đến 2:00 chiều vào các ngày thứ Bảy.\nThù lao: Chị Picard sẽ trả anh Lu £27.00 mỗi giờ bằng chuyển khoản ngân hàng điện tử vào thứ Hai đầu tiên của tháng.\nChủ cửa hàng: Ayesha Picard (Ngày: 12 tháng 7)\nFreelancer: Steven Lu (\nNgười làm tự do: Steven Lu (Ngày: 12 tháng 7)"
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Có thể suy ra điều gì về chị Picard?",
+     "opts": [
+      "Chị đến chi nhánh ngân hàng gần nhà vào mỗi thứ Hai.",
+      "Chị quản lý một trung tâm mua sắm nhỏ.",
+      "Chị dạy thiết kế thời trang.",
+      "Chị điều hành một cơ sở kinh doanh trực tuyến."
+     ]
+    },
+    "148": {
+     "q": "Một trong những trách nhiệm của anh Lu là gì?",
+     "opts": [
+      "Viết phần mô tả các mặt hàng",
+      "Tuyển người có ảnh hưởng trên mạng xã hội",
+      "Xử lý đơn hàng của khách",
+      "Chụp ảnh hàng hoá của cửa hàng"
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "From: Gita Swati\nTo: All Staff\nDate: April 3\nChủ đề: Thông điệp từ giám đốc điều hành\n\nKính gửi mọi người,\nNhư mọi người đã biết, bãi đỗ xe của chúng ta sẽ bị thu hẹp để nhường chỗ cho khu nhà mới của toà nhà. Vì chỗ đỗ xe sẽ trở nên hạn chế hơn, chúng tôi vừa triển khai một chương trình có tên Ecopooler. Chương trình Ecopooler được vận hành trên một trang web được thiết kế để hỗ trợ nhân viên lập và quản lý các nhóm đi chung xe. Mỗi nhóm đi chung xe chính thức sẽ được cấp một chỗ đỗ xe dành riêng ở khu vực tốt nhất của bãi đỗ. Chúng tôi sẽ cung cấp thẻ và thẻ này phải được treo ở gương chiếu hậu của mọi xe được chỉ định đi chung. Tất cả những người tham gia tích cực sẽ được nhận khoản tiền khuyến khích $40 mỗi tháng.\nThân mến,\nGita Swati, giám đốc điều hành\nTechnique Telecom, Inc."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Mục đích của e-mail là gì?",
+     "opts": [
+      "Để báo cho nhân viên về việc đóng các tuyến đường trong vùng",
+      "Để khuyến khích nhân viên dùng phương tiện công cộng",
+      "Để giải thích sự chậm trễ của một dự án xây dựng",
+      "Để mời nhân viên tham gia một chương trình"
+     ]
+    },
+    "150": {
+     "q": "Công ty dành cho nhân viên điều gì?",
+     "opts": [
+      "Các chuyến xe đưa đón miễn phí",
+      "Một khoản tiền chi trả đều đặn",
+      "Hoàn lại phí đỗ xe",
+      "Quyền sử dụng xe của công ty"
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Thông cáo báo chí",
+     "text": "THÔNG CÁO PHÁT HÀNH NGAY\nLIÊN HỆ: Brandon Smythe, bsmythe@angiergov.ca, 416-555-0144\nANGIER (4 tháng 2)—Dân số ngày càng tăng của Angier đã làm tăng nhu cầu về các cơ sở giải trí tại địa phương. Vì lý do này, tối qua các thành viên Hội đồng Thành phố Angier đã bỏ phiếu thông qua việc chi $1.5 triệu từ quỹ chung của thành phố để nâng cấp hồ bơi cộng đồng của công viên Zeller và mở rộng sân chơi tại đây. Số tiền này cũng sẽ chi trả cho một điểm thu hút nữa ở công viên—một đường mòn thiên nhiên. \"Chúng tôi mong đường mòn thiên nhiên sẽ giúp khách tham quan thêm trân trọng các loài cây bản địa và động vật hoang dã tại địa phương,\" Chủ tịch Hội đồng Susan Chen cho biết.\nĐường mòn thiên nhiên dài 10 kilômét sẽ bắt đầu và kết thúc tại bãi đỗ xe chính. Phần lớn đường vòng này sẽ chạy dọc bờ hồ Ontario. Ngày khởi công và các chi tiết khác sẽ được thông báo khi có thông tin."
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Điều nào KHÔNG được nhắc đến là một phần của đề xuất nâng cấp?",
+     "opts": [
+      "Một lối đi bộ",
+      "Việc cải thiện một cơ sở bơi lội",
+      "Vườn hoa",
+      "Việc mở rộng một sân chơi"
+     ]
+    },
+    "152": {
+     "q": "Có điều gì được nêu về hạng mục mới của công viên?",
+     "opts": [
+      "Nó sẽ nằm gần một hồ nước.",
+      "Nó sẽ do các tình nguyện viên làm.",
+      "Nó sẽ có lối cho xe đạp.",
+      "Nó được dành riêng cho người chạy bộ."
+     ]
+    }
+   }
+  },
+  "153-154": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Sylvie Jung (10:57 sáng): Tôi không tìm thấy e-mail liệt kê chương trình của cuộc họp chiều nay.\nSylvie Jung (11:00 sáng): Sáng nay tôi quay lại làm việc thì hộp thư đã đầy ắp.\nJean-Paul Laurent (11:03 sáng): Tôi nghỉ hôm thứ Tư tuần trước. Tôi cũng gặp đúng vấn đề đó!"
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Vì sao chị Jung liên hệ với anh Laurent?",
+     "opts": [
+      "Để hỏi về một tài liệu",
+      "Để xin địa chỉ e-mail của ai đó",
+      "Để bàn xem nên họp lúc nào",
+      "Để nhờ giúp một dự án"
+     ]
+    },
+    "154": {
+     "q": "Lúc 11:03 sáng, nhiều khả năng anh Laurent có ý gì khi viết \"I had the same issue\"?",
+     "opts": [
+      "Anh đã quên một cuộc hẹn.",
+      "Anh gặp trục trặc với máy tính.",
+      "Anh có rất nhiều e-mail phải đọc.",
+      "Anh không có thời gian xem một video."
+     ]
+    }
+   }
+  },
+  "155-157": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "EPSILON FLOORING PROS\nBạn đang định nâng cấp sàn cho nhà ở hoặc văn phòng? Epsilon Flooring Pros có thứ bạn cần! [1] Hãy đến phòng trưng bày của chúng tôi và chọn thảm, gạch men, gỗ tự nhiên, gỗ công nghiệp hoặc sàn vinyl, tất cả đều có đủ mọi tông màu bạn có thể nghĩ tới. [2] Nhân viên bán hàng của chúng tôi được đào tạo để giúp bạn quyết định loại nào hợp nhất với không gian của mình.\nMọi khâu trong việc cải tạo sàn của bạn đều được thực hiện với một mức giá thấp trọn gói, bao gồm giao hàng, di chuyển đồ đạc và lắp đặt. [3]\nChúng tôi mở cửa từ thứ Ba đến thứ Sáu, từ 9 giờ sáng đến 9 giờ tối, và thứ Bảy từ 10 giờ sáng đến 4 giờ chiều. [4] Hãy gọi (718) 555-0101 để đặt lịch tư vấn tận nơi ngay hôm nay. Chúng tôi sẵn lòng mang mẫu sàn đến nhà hoặc nơi làm việc của bạn, đo diện tích và báo giá cho bạn ngay tại chỗ. Hãy sở hữu sàn đẹp cùng Epsilon!"
+    }
+   ],
+   "qs": {
+    "155": {
+     "q": "Điều gì được nhắc đến về các sản phẩm sàn?",
+     "opts": [
+      "Có thể xem chúng trên mạng.",
+      "Chúng dễ lắp đặt.",
+      "Chúng đang được bán giảm giá.",
+      "Chúng có rất nhiều màu sắc."
+     ]
+    },
+    "156": {
+     "q": "Có điều gì được nêu về các buổi tư vấn?",
+     "opts": [
+      "Chúng dựa vào số đo do khách tự lấy.",
+      "Chúng phải được đặt lịch trước ít nhất hai tuần.",
+      "Chúng có kèm báo giá.",
+      "Chúng được thực hiện bảy ngày một tuần."
+     ]
+    },
+    "157": {
+     "q": "Câu sau phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? \"Chúng tôi thậm chí có thể xử lý bỏ sàn cũ của bạn.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: All Staff\nFrom: Rocco McKinney <rmckinney@counterpushradio.com>\nDate: October 4\nChủ đề: Thông tin cập nhật\n\nNhư mọi người đã biết, chúng ta thiếu nhân sự sau khi một số đồng nghiệp nghỉ việc gần đây. Và bắt đầu từ ngày mai, hai nhân viên sẽ phải chuyển sang tập trung đào tạo các nhân viên mới. Để đài phát thanh của chúng ta tiếp tục hoạt động, tôi tạm thời phân công lại một số công việc. Bắt đầu từ ngày mai,\nRaj Tripathy sẽ phụ trách toàn bộ việc đặt lịch khách mời và phỏng vấn sơ bộ cho chương trình buổi sáng. Anh ấy cũng sẽ duy trì cơ sở dữ liệu về các khách mời đã và sẽ tham gia của chúng ta.\nAya Inoue sẽ quản lý mọi hoạt động trên các trang mạng xã hội của chúng ta, bao gồm cả việc trả lời câu hỏi của thính giả. Nếu có thông báo của đài cần gửi đi, vui lòng phối hợp với Aya. Peter Rubio sẽ giải quyết mọi sự cố kỹ thuật và túc trực trong các chương trình phỏng vấn trực tiếp và các bản tin.\nCảm ơn,\nRocco McKinney, giám đốc đài, Counterpush Radio"
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Điều nào đúng về Counterpush Radio?",
+     "opts": [
+      "Giám đốc đài từng là phát thanh viên thời sự.",
+      "Các chương trình buổi sáng của đài phát nhạc cổ điển.",
+      "Đài đang chuẩn bị ra mắt một chương trình phỏng vấn trực tiếp.",
+      "Đài đã có một số thay đổi về nhân sự."
+     ]
+    },
+    "159": {
+     "q": "Có điều gì được nêu về cô Inoue?",
+     "opts": [
+      "Cô làm cho một công ty mạng xã hội.",
+      "Cô sẽ đăng thông báo lên mạng.",
+      "Cô là quản lý ở bộ phận IT.",
+      "Cô sẽ nhận điện thoại của thính giả trong một chương trình trực tiếp."
+     ]
+    },
+    "160": {
+     "q": "Anh Rubio nhiều khả năng sẽ hỗ trợ Counterpush Radio bằng cách nào?",
+     "opts": [
+      "Bằng cách thay người dẫn chương trình",
+      "Bằng cách viết bản mô tả công việc",
+      "Bằng cách sửa thiết bị âm thanh",
+      "Bằng cách đào tạo nhân viên mới"
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Fong Improvements LLC — www.fongimprovements.com.au\nXin chào,\nTôi tên là Len Fong. Tôi sống ở Guildford, và sáu tháng trước tôi đã mở Fong Improvements LLC, một công ty chuyên sửa sang và sửa chữa nhà ở. Chúng tôi làm mọi việc, từ sửa sang toàn bộ nhà bếp và phòng tắm đến những sửa chữa nhỏ trong khắp ngôi nhà, kể cả gác mái.\nTôi đã làm trong ngành xây dựng nhà ở mười năm, xây nhà mới ở khu vực Perth, trước khi chuyển sang bán bất động sản cách đây ba năm. Nhưng tôi nhớ cuộc sống của một người thợ xây, nên tôi đã nghỉ công việc bán hàng và thành lập công ty mới của mình. Tính gộp lại, các thành viên trong đội và tôi có thể tự hào với hơn 75 năm kinh nghiệm làm mộc, sửa sang và sửa chữa nhà ở. Tuy chúng tôi không làm phần ống nước hay điện, tôi có thể giới thiệu những thợ có tay nghề làm việc đó.\nTôi biết việc tìm được những nhà thầu lành nghề và đáng tin cậy, nhận các công trình cải tạo nhà cả lớn lẫn nhỏ, có thể khó đến mức nào. Đó là lý do tôi mở công ty này. Vì vậy, lần tới khi nhà của quý vị cần sửa chữa, hãy liên hệ với tôi qua điện thoại hoặc e-mail để đặt lịch báo giá miễn phí.\nTrân trọng,\nLen Fong, chủ công ty\nFong Improvements LLC\n(08) 7010 0189 / len@fongimprovements.com.au"
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Mục đích chính của bức thư là gì?",
+     "opts": [
+      "Để thông báo việc mở rộng một doanh nghiệp nhỏ",
+      "Để quảng bá dịch vụ tới các chủ nhà",
+      "Để giải thích quy trình bán một ngôi nhà",
+      "Để tuyển nhân viên cho một đội xây dựng"
+     ]
+    },
+    "162": {
+     "q": "Có thể suy ra điều gì về ông Fong?",
+     "opts": [
+      "Ông thành lập một công ty cách đây mười năm.",
+      "Gần đây ông rao bán nhà của mình.",
+      "Ông đã quay lại nghề cũ.",
+      "Gần đây ông đã bán một toà nhà lớn ở Perth."
+     ]
+    },
+    "163": {
+     "q": "Ông Fong sẽ giới thiệu thợ khác cho công việc nào?",
+     "opts": [
+      "Lát lại sàn phòng tắm",
+      "Sửa và sơn lại tường phòng ngủ",
+      "Thay dây điện trên gác mái",
+      "Làm mới bề mặt tủ bếp cũ"
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Khảo sát",
+     "text": "Khảo sát mức độ hài lòng của khách hàng Hikari Café\nCảm ơn quý khách đã ủng hộ quán! Xin quý khách dành ít phút điền phiếu khảo sát này và bỏ vào hộp ở quầy thu ngân. Hãy trả lời từng câu hỏi dựa trên ấn tượng chung của quý khách. Khi ghi tên và địa chỉ e-mail, quý khách sẽ đủ điều kiện tham gia đợt rút thăm tiếp theo của chúng tôi. Mỗi tháng, hai người may mắn trúng thưởng sẽ nhận một phiếu giảm giá 15% cho bữa ăn tiếp theo!\nNgày hôm nay: thứ Tư, 13 tháng 5\nGiá cả: (X) Thấp hơn mong đợi () Đúng như mong đợi () Cao hơn mong đợi\nHương vị: () Xuất sắc (X) Ngon () Trung bình\nPhục vụ: (X) Trên trung bình () Trung bình () Cần cải thiện\nKhẩu phần: () Đầy đặn (X) Vừa đủ () Quá ít\nHôm nay quý khách đã gọi món gì? Bánh mì kẹp thịt kiểu French-dip, salad, kem hạt dẻ cười\nQuý khách muốn thêm món nào vào thực đơn, nếu có? Mục món tráng miệng của quán khá ít lựa chọn. Tôi là chủ tiệm bánh Yum Yum Bakery, nằm ngay trên cùng con đường, cách cơ sở Millville của quán một đoạn ngắn. Chúng tôi có rất nhiều loại bánh nướng nhân ngọt, bánh kem đặc biệt và những món khác được khách ưa chuộng. Nếu quán muốn bàn về hợp đồng cung cấp, hãy gọi số 602-555-0188. Danh sách nhà hàng đối tác của chúng tôi đang tăng nhanh.\nTên (không bắt buộc): Justin Sato\nE-mail (không bắt buộc): j.sato@yumyumbakery.com"
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Điều gì đúng về phiếu khảo sát?",
+     "opts": [
+      "Phiếu chỉ dành cho khách hàng mới.",
+      "Có thể gửi phiếu qua fax cho Hikari Café.",
+      "Có thể tải phiếu từ một trang web.",
+      "Phiếu xin ý kiến về khẩu phần."
+     ]
+    },
+    "165": {
+     "q": "Từ \"impression\" ở đoạn 1, dòng 3, gần nghĩa nhất với",
+     "opts": [
+      "sự bắt chước",
+      "sự tác động",
+      "sự đánh giá",
+      "sự giống nhau"
+     ]
+    },
+    "166": {
+     "q": "Ông Sato đề xuất điều gì?",
+     "opts": [
+      "Thuê một chuyên viên tư vấn thiết kế thực đơn",
+      "Hợp tác với Yum Yum Bakery",
+      "Có thêm nhiều loại xốt salad",
+      "Thêm phô mai vào bánh mì kẹp thịt kiểu French-dip"
+     ]
+    },
+    "167": {
+     "q": "Điều gì nhiều khả năng đúng về ông Sato?",
+     "opts": [
+      "Ông là chủ một cơ sở kinh doanh gần Hikari Café.",
+      "Ông sẽ dùng phiếu giảm giá của mình tại Yum Yum Bakery.",
+      "Ông cho rằng đồ ăn ở Hikari Café quá đắt.",
+      "Ông điền phiếu khảo sát vào cuối tuần."
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Boss Courier Service trở nên thân thiện hơn với môi trường\nDRUNEN (9 tháng 6)—Trong vòng ba năm, Boss Courier Service (BCS) sẽ chỉ giao hàng bằng xe tải điện, công ty thông báo hôm qua. [1]\n\"Xe tải điện có tầm chạy ngắn hơn xe chạy xăng của chúng tôi, nhưng đó sẽ không phải là vấn đề với chúng tôi\", Giám đốc điều hành BCS Jon Yamamoto nói. \"Chúng tôi chuyên giao hàng chặng ngắn trong phạm vi thành phố, nên tài xế sẽ không bao giờ ở quá xa trụ sở điều hành, nơi họ có thể sạc lại xe.\" [2]\nHiện nay BCS chứa nhiên liệu cho xe trong nhiều bồn đặt trên mặt đất, chiếm rất nhiều chỗ bên cạnh trung tâm điều hành. Khi toàn bộ đội xe tải đã chạy điện, các bồn nhiên liệu sẽ được dỡ bỏ. [3]\n\"Từ khi tôi thành lập công ty này cách đây 25 năm, BCS đã luôn nỗ lực để hoạt động của mình thân thiện với môi trường hết mức có thể\", ông Yamamoto nói, đồng thời cho biết năm năm trước ông đã chuyển công ty sang dùng phong bì và hộp bìa cứng làm từ giấy tái chế. \"Chuyển sang xe điện là một bước tiến còn lớn hơn nữa trong việc giảm tối đa lượng khí thải carbon của chúng tôi.\" [4]"
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Chủ đề của bài báo là gì?",
+     "opts": [
+      "Một thay đổi sắp tới đối với đội xe tải",
+      "Việc bổ nhiệm một giám đốc điều hành",
+      "Việc ra mắt một dịch vụ giao hàng địa phương",
+      "Những tiến bộ về pin xe điện"
+     ]
+    },
+    "169": {
+     "q": "Có thể suy ra điều gì về BCS?",
+     "opts": [
+      "Công ty giao hàng quốc tế.",
+      "Công ty sẽ lắp đặt các trạm sạc xe.",
+      "Công ty dự định mở một trạm hàng thứ hai.",
+      "Công ty cần tuyển thêm tài xế."
+     ]
+    },
+    "170": {
+     "q": "Theo bài báo, ông Yamamoto đã làm gì năm năm trước?",
+     "opts": [
+      "Ông nhận giải thưởng của một nhóm bảo vệ môi trường.",
+      "Ông đưa vật liệu đóng gói tái chế vào sử dụng.",
+      "Ông tăng nhẹ phí giao hàng.",
+      "Ông lắp thêm trạm sạc tại công ty mình."
+     ]
+    },
+    "171": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? \"Khoảng trống có thêm này sẽ giúp xe tải di chuyển, quay trở dễ dàng hơn.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Trao đổi trực tuyến",
+     "text": "Mia Jeong (10:42 sáng): Chúc mọi người buổi sáng thứ Sáu vui vẻ. Chúng ta có thể rà lại việc chuẩn bị cho cuộc họp cổ đông thường niên, dự kiến diễn ra sau đúng một tuần kể từ hôm nay, được không? Về phần tôi, tôi đã xác nhận với các diễn giả và nhận được chương trình họp đã chốt từ Giám đốc điều hành.\nSean Fellows (10:43 sáng): Chị gửi cho tôi chương trình họp được không? Tôi sẽ in 50 bản cho những người dự trực tiếp. Tôi cũng đang chờ bên cung cấp đồ ăn báo chính xác chi phí là bao nhiêu, để tôi xin giám đốc tài chính phê duyệt lần cuối khoản chi này.\nJacqueline Moss (10:44 sáng): Tôi sẽ tải chương trình họp lên trang web của cuộc họp cổ đông để người tham dự truy cập. Tôi đã tải lên đó báo cáo tài chính, báo cáo thường niên và phiếu biểu quyết.\nMia Jeong (10:46 sáng): Một trong hai bạn có thể kiểm tra micrô và màn hình hiển thị trong phòng họp ở tầng một để chắc chắn mọi thứ hoạt động bình thường được không? Đến thứ Năm tôi mới trở lại văn phòng.\nSean Fellows (10:47 sáng): Tôi có thể làm việc đó vào sáng sớm thứ Ba. Như vậy, chúng ta còn thứ Tư và thứ Năm để điều chỉnh những gì cần thiết.\nJacqueline Moss (10:48 sáng): Sean, khi nào anh ở phòng họp vào tuần sau thì báo tôi nhé. Tôi sẽ đăng nhập như một người dự từ xa để chắc chắn mình nhìn và nghe được mọi thứ từ máy tính của tôi.\nMia Jeong (10:50 sáng): Cảm ơn cả hai bạn. Chúc hai bạn cuối tuần vui vẻ."
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Cuộc họp cổ đông sẽ diễn ra vào ngày nào trong tuần?",
+     "opts": [
+      "Vào thứ Ba",
+      "Vào thứ Tư",
+      "Vào thứ Năm",
+      "Vào thứ Sáu"
+     ]
+    },
+    "173": {
+     "q": "Anh Fellows cần được phê duyệt điều gì?",
+     "opts": [
+      "Chương trình họp được đề xuất",
+      "Số người tham dự",
+      "Số tiền của một khoản chi",
+      "Các diễn giả của hội nghị"
+     ]
+    },
+    "174": {
+     "q": "Một việc mà chị Moss đề nghị làm là gì?",
+     "opts": [
+      "In một số bản báo cáo thường niên",
+      "Đưa chương trình họp lên một trang web",
+      "Sắp xếp chỗ ngồi trong phòng họp",
+      "Gửi e-mail cho những người dự từ xa"
+     ]
+    },
+    "175": {
+     "q": "Lúc 10:46 sáng, chị Jeong ngụ ý gì khi viết \"I won't be back in the office until Thursday\"?",
+     "opts": [
+      "Chị muốn thiết bị nghe nhìn được kiểm tra sớm.",
+      "Chị sẽ quá bận để xử lý phiếu biểu quyết.",
+      "Chị đã không thể đổi lịch nghỉ phép.",
+      "Chị cần người giúp chuẩn bị một số tài liệu."
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: chloe.jones@downtowncurls.com\nFrom: chowdhury@charismacoiffures.com\nDate: December 27\nChủ đề: Yêu cầu của cô\n\nKính gửi cô Jones,\nTôi rất vui được làm người giới thiệu cho Linh Nguyen. Cô ấy đã làm việc tại Charisma Coiffures năm năm trước khi chuyển sang bang khác cách đây vài tuần để ở gần gia đình hơn. Trong thời gian ở đây, cô Nguyen đã phát huy tài làm tóc xuất sắc và kỹ năng lãnh đạo của mình. Cô ấy đặc biệt được khách tìm đến khi cần dịch vụ nối tóc và nhuộm tóc.\nCô Nguyen được thăng chức làm thợ tạo mẫu tóc trưởng hai năm sau khi được tuyển. Cùng tháng được thăng chức, cô ấy nhận giải Nhân viên của tháng. Ở vị trí thợ tạo mẫu tóc trưởng, cô Nguyen đã kèm cặp nhân viên mới, xếp lịch làm việc hằng tuần và phụ trách quan hệ khách hàng. Tôi chắc chắn cô ấy sẽ làm rất tốt ở bất kỳ vị trí quản lý nào tại tiệm của cô.\nTrân trọng, Anika Chowdhury, Đồng chủ tiệm, Charisma Coiffures"
+    },
+    {
+     "title": "Phiếu chứng nhận",
+     "text": "Charisma Coiffures\nNhân viên của tháng 4\nTrao tặng cho Linh Nguyen\nvì dịch vụ khách hàng xuất sắc và kỹ năng tạo mẫu tóc trình độ cao\nAnika Chowdhury, Đồng chủ tiệm / Alan Eastman, Đồng chủ tiệm"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Mục đích của e-mail là gì?",
+     "opts": [
+      "Để đặt lịch hẹn với một khách hàng",
+      "Để cảm ơn một đồng nghiệp đã giúp một việc",
+      "Để hỏi về một vị trí đang tuyển",
+      "Để giới thiệu một nhân viên cũ"
+     ]
+    },
+    "177": {
+     "q": "Có thể suy ra điều gì về dịch vụ nối tóc?",
+     "opts": [
+      "Dịch vụ này hiếm khi được yêu cầu ở Charisma Coiffures.",
+      "Đây là một trong những thế mạnh của cô Nguyen.",
+      "Dịch vụ này rẻ hơn khi làm cùng một dịch vụ khác.",
+      "Dịch vụ này cần nhiều buổi hẹn."
+     ]
+    },
+    "178": {
+     "q": "Trong e-mail, từ \"handled\" ở đoạn 2, dòng 3, gần nghĩa nhất với",
+     "opts": [
+      "chạm vào",
+      "chấp nhận",
+      "quản lý",
+      "nghiên cứu"
+     ]
+    },
+    "179": {
+     "q": "Điều gì nhiều khả năng đúng về cô Nguyen?",
+     "opts": [
+      "Cô được thăng chức vào tháng 4.",
+      "Cô đã kèm cặp ông Eastman.",
+      "Cô đã dùng thử một dòng sản phẩm chăm sóc tóc mới.",
+      "Cô đã giới thiệu một ứng dụng xếp lịch."
+     ]
+    },
+    "180": {
+     "q": "Có thể kết luận điều gì về giấy chứng nhận?",
+     "opts": [
+      "Giấy được trao vì khả năng lãnh đạo nhóm xuất sắc.",
+      "Giấy do các chủ tiệm Charisma Coiffures trao tặng.",
+      "Giấy được trao kèm một khoản tiền thưởng hậu hĩnh.",
+      "Giấy được trao cho cô Jones vì sự phục vụ của cô."
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Trang web 1",
+     "text": "Meridian Door – Giới thiệu về chúng tôi\nMeridian Door chuyên về các loại cửa nâng mở theo chiều thẳng đứng. Cửa của chúng tôi rất phù hợp với nhiều loại cơ sở thương mại. Chúng tôi chỉ phục vụ các doanh nghiệp trong khu vực Nam California. Chúng tôi tự lắp đặt, sửa chữa và kiểm tra bảo trì mà không cần nhờ đến nhà thầu phụ. Chúng tôi cung cấp nhiều kiểu cửa, bao gồm cửa nâng ghép từ nhiều tấm và cửa cuốn. Sản phẩm của chúng tôi được làm từ thép hoặc nhôm. Dịch vụ sửa chữa khẩn cấp có 24/7 với một khoản phụ phí. Để được báo giá miễn phí, hãy gọi số 310-555-0123 hoặc dùng mẫu đơn trong mục Yêu cầu báo giá."
+    },
+    {
+     "title": "Trang web 2",
+     "text": "Meridian Door – Yêu cầu báo giá\nHọ tên: Sanjay Bannerjee\nTôi là nhà thầu xây dựng, và tôi cần thuê một công ty có thể lắp bốn cửa nâng cho các khoang dịch vụ tại công trường Gimbal Service Center của tôi. Bạn tôi, Ikuko Shikamura, năm ngoái đã thuê Meridian Door cho một công trình mà cô ấy giám sát, và cô ấy rất hài lòng với kết quả. Tôi muốn có báo giá cho dự án Gimbal của mình càng sớm càng tốt, và có thể cho quý công ty xem bản vẽ cũng như dẫn đi xem công trường. Khách hàng của tôi và tôi sẵn sàng nghe gợi ý về loại vật liệu phù hợp nhất cho dự án này."
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Trang web thứ nhất cho biết điều gì về các loại cửa?",
+     "opts": [
+      "Cửa có bảo hành giới hạn.",
+      "Cửa do nhân viên của Meridian Door lắp đặt và bảo dưỡng.",
+      "Mọi mẫu cửa đều có động cơ để đóng mở.",
+      "Cửa nâng ghép từ nhiều tấm đắt hơn cửa cuốn."
+     ]
+    },
+    "182": {
+     "q": "Trong trang web thứ nhất, từ \"provide\" ở đoạn 1, dòng 4, gần nghĩa nhất với",
+     "opts": [
+      "xác định",
+      "bảo vệ",
+      "trao tay",
+      "cung cấp"
+     ]
+    },
+    "183": {
+     "q": "Theo trang web thứ nhất, Meridian Door mang đến cho khách hàng điều gì?",
+     "opts": [
+      "Giá cả cạnh tranh",
+      "Tính năng khoá an toàn",
+      "Vật liệu ngăn được nhiệt độ khắc nghiệt",
+      "Sửa chữa khẩn cấp vào bất cứ lúc nào"
+     ]
+    },
+    "184": {
+     "q": "Có thể suy ra điều gì về cô Shikamura?",
+     "opts": [
+      "Cô là chủ của Gimbal Service Center.",
+      "Cô tìm thấy Meridian Door nhờ tìm kiếm trên mạng.",
+      "Cô đã giám sát một công trình ở Nam California.",
+      "Cô từng làm cùng công ty với ông Bannerjee."
+     ]
+    },
+    "185": {
+     "q": "Ông Bannerjee yêu cầu điều gì?",
+     "opts": [
+      "Một lời khuyên",
+      "Địa chỉ của một công trường",
+      "Một khoản giảm giá",
+      "Ngày hoàn thành dự kiến"
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Thông cáo báo chí",
+     "text": "THÔNG CÁO BÁO CHÍ PHÁT HÀNH NGAY\nHôm nay, Wyndcraft Aviation, nhà sản xuất linh kiện hàng không vũ trụ lớn nhất ở Kansas, thông báo công ty đang mở rộng và cần tuyển thêm ít nhất 180 người.\nĐể được xem xét phỏng vấn trong hội chợ việc làm, hãy gửi sơ yếu lý lịch qua e-mail cho Zendaya Davis theo địa chỉ careers@wyndcraftaviation.com chậm nhất vào ngày 21 tháng 8."
+    },
+    {
+     "title": "Lịch trình",
+     "text": "Lịch hội thảo tại Hội chợ việc làm ngành sản xuất miền Đông Kansas\nThời gian | Hội thảo\n9:00-9:50 sáng | Sơ yếu lý lịch gây ấn tượng (Bo Fan, Đại học Wellam)\n10:00-10:50 sáng | Lãnh đạo và quản lý (Adrian Simms, Wyndcraft Aviation)\n1:00-1:50 chiều | Sử dụng tài nguyên bền vững (Bina Mitra, Nova Luna Equipment)\n2:00-2:50 chiều | Sức khoẻ và an toàn tại nơi làm việc (Erika Ikeda, Codiforge Manufacturing)\n3:00-3:50 chiều | Chiến lược phỏng vấn (Garry Leight, Dịch vụ giới thiệu việc làm Sky Reach)"
+    },
+    {
+     "title": "Phiếu góp ý",
+     "text": "Phiếu góp ý\nHọ tên: Devin Khan\nBạn thích điều gì ở những hội thảo bạn đã tham dự? Tôi thích được tìm hiểu về việc giảm rác thải và cách sử dụng vật liệu thân thiện với môi trường trong hội thảo tôi đã dự.\nBuổi phỏng vấn của tôi với Wyndcraft Aviation tại hội chợ việc làm diễn ra tốt đẹp, và sự kiện có rất đông người tham dự. Thật ra, nếu có gì chưa ổn thì đó là có quá nhiều người tham dự nên trung tâm hội nghị quá ồn, và rất khó nghe khi nói chuyện với các nhà tuyển dụng."
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Mục đích của thông cáo báo chí là gì?",
+     "opts": [
+      "Để thu hút người xin việc",
+      "Để giới thiệu chân dung một lãnh đạo doanh nghiệp",
+      "Để thông báo cho công chúng về việc đổi ngày",
+      "Để thông báo khai trương một doanh nghiệp mới"
+     ]
+    },
+    "187": {
+     "q": "Lịch trình cho thấy điều gì về các hội thảo?",
+     "opts": [
+      "Các hội thảo có thời lượng khác nhau.",
+      "Các hội thảo được tổ chức ở nhiều phòng.",
+      "Các hội thảo yêu cầu người tham gia đăng ký trước.",
+      "Các hội thảo do diễn giả từ nhiều ngành khác nhau trình bày."
+     ]
+    },
+    "188": {
+     "q": "Có thể hiểu điều gì về anh Khan?",
+     "opts": [
+      "Anh được phỏng vấn ở Sảnh Đông của trung tâm hội nghị.",
+      "Anh đã nộp sơ yếu lý lịch cho cô Davis.",
+      "Anh làm tình nguyện cho một nhóm môi trường.",
+      "Anh vừa chuyển đến Lawrence, Kansas."
+     ]
+    },
+    "189": {
+     "q": "Ai đã dẫn dắt hội thảo mà anh Khan tham dự?",
+     "opts": [
+      "Ông Simms",
+      "Cô Mitra",
+      "Cô Ikeda",
+      "Ông Leight"
+     ]
+    },
+    "190": {
+     "q": "Anh Khan đã nêu vấn đề gì trong phiếu góp ý?",
+     "opts": [
+      "Vị trí của trung tâm hội nghị",
+      "Số nhà tuyển dụng có mặt quá ít",
+      "Ít lựa chọn đỗ xe",
+      "Mức độ ồn tại một sự kiện"
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: k.tanaka@tanakafurnituremart.co.jp\nFrom: lilys@seoulofficesolutions.co.kr\nChủ đề: Trang web mới của anh\nDate: 1 June\n\nChào Ken,\nTôi rất vui được gặp anh tại hội nghị của các nhà sản xuất nội thất Đông Á tuần trước. Bài thuyết trình của anh về trang web được thiết kế lại của Tanaka Furniture Mart thật tuyệt. Giống như trang của anh, trang của Seoul Office Solutions cũng hiển thị huy hiệu tin cậy trên màn hình nơi người mua sắm trực tuyến điền thông tin thanh toán khi mua hàng. Các cuộc khảo sát khách hàng của chúng tôi xác nhận rằng điều này làm họ yên tâm hơn rằng giao dịch của mình an toàn.\nTôi muốn cải thiện hơn nữa trải nghiệm của người mua sắm trực tuyến, và tôi rất mong việc thiết kế lại được hoàn thành chậm nhất vào ngày 1 tháng 8. Đó là lúc chúng tôi sẽ bổ sung một dòng ghế làm việc mới với nhiều mẫu mã vào danh mục bán hàng. Tôi muốn trang của chúng tôi dẫn người mua sắm một cách trực quan hơn đến những bức ảnh chất lượng cao có mô tả sản phẩm bật lên, như trang của anh. Anh đã nhắc đến công ty thiết kế web mà anh thuê, nhưng tôi quên ghi lại. Anh có thể nhắc lại giúp tôi được không?\nLily Seung, Giám đốc Vận hành, Seoul Office Solutions"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: lilys@seoulofficesolutions.co.kr\nFrom: k.tanaka@tanakafurnituremart.co.jp\nChủ đề: RE: Trang web mới của anh\nDate: 2 June\n\nChào Lily,\nTôi cũng rất vui được gặp bạn ở Gwangju. Như tôi đã nói, những cải tiến trên trang web đã làm doanh thu bán hàng trực tuyến của chúng tôi tăng gần như chỉ sau một đêm! Chúng tôi đã thuê Hokkaido Digital Services, một công ty Nhật Bản cũng nhận các dự án ở Hàn Quốc và Philippines. Thông tin liên hệ rất dễ tìm trên trang của họ, www.hokkaidodigitalservices.co.jp. Họ trả lời các thắc mắc của chúng tôi rất nhanh, thường chỉ trong vài phút. Lưu ý rằng vì làm việc với khách quốc tế nên họ tính phí bằng đô la Mỹ.\nChúc việc thiết kế lại của bạn diễn ra suôn sẻ!\nKen Tanaka, Tanaka Furniture Mart"
+    },
+    {
+     "title": "Hoá đơn",
+     "text": "Hokkaido Digital Services\nSố hoá đơn: 87724-81\nTên dự án: Thiết kế lại trang web của Seoul Office Solutions\nNgày bắt đầu: 5 tháng 7\nFinish\nNgày hoàn thành: 31 tháng 7\nChi tiết công việc | Giá theo giờ | Tổng số giờ | Chi phí\nThiết kế lại 55 trang | $100.00 | 15 | $1,500.00\nThêm công cụ tính thuế và phí vận chuyển vào bước thanh toán | $75.00 | 3 | $225.00"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Mục đích chính của e-mail thứ nhất là gì?",
+     "opts": [
+      "Để hỏi tên một nhà cung cấp dịch vụ",
+      "Để đề xuất một cải tiến cho trang web",
+      "Để góp ý về một số đồ nội thất",
+      "Để mời làm diễn giả của một sự kiện"
+     ]
+    },
+    "192": {
+     "q": "Seoul Office Solutions dự kiến làm gì vào tháng 8?",
+     "opts": [
+      "Đóng một cửa hàng bán lẻ",
+      "Bắt đầu bán một dòng hàng mới",
+      "Phân tích kết quả một cuộc khảo sát khách hàng",
+      "Nhận ảnh sản phẩm từ một nhiếp ảnh gia"
+     ]
+    },
+    "193": {
+     "q": "Có thể hiểu điều gì về hội nghị của các nhà sản xuất nội thất Đông Á?",
+     "opts": [
+      "Hội nghị do anh Tanaka tổ chức.",
+      "Hội nghị có đông người tham dự.",
+      "Hội nghị được tổ chức ở Gwangju.",
+      "Hội nghị diễn ra vào tháng 6."
+     ]
+    },
+    "194": {
+     "q": "Điều gì đúng về Hokkaido Digital Services?",
+     "opts": [
+      "Hệ thống của công ty có thể rút ngắn thời gian giao hàng.",
+      "Công ty làm việc cho khách hàng ở nhiều nước.",
+      "Nhân viên công ty sẵn sàng đi công tác để gặp khách hàng.",
+      "Công ty đã cử một nhóm nhân viên đến một sự kiện."
+     ]
+    },
+    "195": {
+     "q": "Có điều gì được nêu về việc thiết kế lại trang web của Seoul Office Solutions?",
+     "opts": [
+      "Một huy hiệu tin cậy đã được đặt trên một trong các trang.",
+      "Giá đã được giảm.",
+      "Việc thiết kế lại đã hoàn thành trong khung thời gian mong muốn.",
+      "Việc thiết kế lại bắt đầu vào đầu tháng 6."
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Trích tờ giới thiệu du lịch",
+     "text": "Nordic Boat Adventures\nNordic Boat Adventures có nhiều tour đi thuyền tôn vinh lịch sử hàng hải phong phú của Oslo, thủ đô đẹp như tranh của Na Uy. Các tour chèo kayak có hướng dẫn viên, khởi hành từ các bến thuyền địa phương và phù hợp với nhiều mức kinh nghiệm cũng như thể lực khác nhau. Ví dụ, bạn có thể đi một chuyến kayak dài một tiếng, phù hợp cho gia đình, trên làn nước êm của sông Akerselva, một cách tuyệt vời để ngắm thành phố. Các gói chèo kayak dài hơn có điểm dừng để đi bộ đường dài và đạp xe. Nhớ mặc trang phục phù hợp với thời tiết! Thời gian đi thuyền được ưa chuộng nhất là từ tháng 6 đến hết tháng 8, và chúng tôi có các chuyến đi thuyền buồm dài thêm một tiếng trong những tháng đó. Các chuyến này dừng ở một số hòn đảo và mang đến cơ hội ngắm phong cảnh tuyệt đẹp cùng động vật hoang dã của Oslo."
+    },
+    {
+     "title": "Tin nhắn",
+     "text": "Thuyền trưởng Hansen [Chủ nhật, 7 tháng 4 [6:00 tối]]\nXin chào Marvin Peck. Đây là thuyền trưởng Hansen của Nordic Boat Adventures. Rất tiếc, do dự báo thời tiết không thuận lợi, chúng tôi phải huỷ chuyến đi thuyền mà bạn đã đăng ký vào ngày mai, 8 tháng 4. Sự an toàn và thoải mái của hành khách là ưu tiên hàng đầu của Nordic Boat Adventures! Theo chính sách của chúng tôi, bạn có thể chọn một ngày khác cho tour hoặc yêu cầu hoàn tiền toàn bộ. Thông tin đặt chỗ cho biết bạn chỉ ở Oslo vài ngày. Chúng tôi còn chỗ trên chuyến khởi hành ngày 9 tháng 4 lúc 11:00 sáng, nhưng chuyến ngày 10 tháng 4 đã kín chỗ. Nếu bạn có thể đi vào ngày 9 tháng 4, chỉ cần trả lời YES cho tin nhắn này và chúng tôi sẽ liên hệ để cung cấp chi tiết. Nếu bạn muốn được hoàn tiền hoặc chọn ngày khác, hãy gửi e-mail đến info@nordicboatadventures.no."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: info@nordicboatadventures.no\nFrom: mpeck@myemail.com\nDate: 15 April\nChủ đề: Chuyến đi thuyền\n\nKính gửi quý công ty,\nCảm ơn quý công ty về dịch vụ xuất sắc mà tôi đã nhận được khi gia đình tôi đến thăm Oslo gần đây. Trời đã mưa vào ngày chúng tôi chọn đi tour, nên chúng tôi rất cảm kích khi có thể dễ dàng đổi sang ngày hôm sau.\nThời tiết vào ngày chúng tôi đi thuyền buồm thật tuyệt vời, và chúng tôi đã thấy rất nhiều động vật hoang dã trước khi mặt trời lặn hẳn. Con thuyền thoải mái, cảnh vật tuyệt đẹp, và thuyền trưởng am hiểu về lịch sử và văn hoá Oslo. Chúng tôi đã giới thiệu chính chuyến tham quan này cho những người bạn sẽ đến Oslo vào tháng 8, và họ đã đặt đúng chuyến mà chúng tôi từng đi.\nXin cảm ơn một lần nữa!\nMarvin Peck"
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Đoạn trích tờ giới thiệu cho biết điều gì về các chuyến kayak ở Oslo?",
+     "opts": [
+      "Một số chuyến bắt đầu lúc mặt trời mọc.",
+      "Một số chuyến khó hơn những chuyến khác.",
+      "Các chuyến kayak được ưa chuộng hơn các chuyến đạp xe.",
+      "Các chuyến kayak chỉ có vào những tháng hè."
+     ]
+    },
+    "197": {
+     "q": "Vì sao anh Peck nhận được tin nhắn?",
+     "opts": [
+      "Để xác nhận việc đặt chỗ của anh",
+      "Để giải thích chính sách hoàn tiền",
+      "Để gợi ý những món đồ nên mang theo",
+      "Để báo cho anh biết một chuyến đi bị huỷ"
+     ]
+    },
+    "198": {
+     "q": "Nhiều khả năng anh Peck đã đi tour thuyền ở Oslo khi nào?",
+     "opts": [
+      "Vào ngày 7 tháng 4",
+      "Vào ngày 8 tháng 4",
+      "Vào ngày 9 tháng 4",
+      "Vào ngày 10 tháng 4"
+     ]
+    },
+    "199": {
+     "q": "Anh Peck cho biết điều gì về tour thuyền anh đã đi?",
+     "opts": [
+      "Tour do một giáo sư lịch sử thuyết minh.",
+      "Tour giúp anh được thấy nhiều động vật.",
+      "Thời tiết thay đổi trong chuyến đi.",
+      "Con thuyền kém thoải mái hơn anh mong đợi."
+     ]
+    },
+    "200": {
+     "q": "Điều gì có thể đúng về những người bạn của anh Peck?",
+     "opts": [
+      "Tour thuyền của họ sẽ dài hơn tour của anh.",
+      "Tour thuyền của họ sẽ có điểm dừng để câu cá.",
+      "Họ đã đổi lịch chuyến bay đến Na Uy.",
+      "Họ sẽ thăm gia đình ở Oslo."
+     ]
+    }
+   }
+  }
+ }
+}

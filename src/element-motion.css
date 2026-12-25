@@ -1,0 +1,4 @@
+/* Hạt bắn ra khi bấm nút chính (ElementMotion.jsx). */
+el-motion { position: fixed; z-index: 2147483000; display: block; pointer-events: none; }
+el-motion el-lt { position: absolute; inset: 0; display: block; }
+el-motion el-lt svg { display: block; width: 100% !important; height: 100% !important; max-width: none !important; margin: 0 !important; }

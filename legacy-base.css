@@ -145,5 +145,4 @@ mark{background:var(--hi);padding:0 2px;border-radius:3px}
 .tr-extra{color:var(--bad);text-decoration:line-through;text-decoration-thickness:1px}
 .tr-miss{background:hsl(45 68% 95%);border-radius:4px;padding:0 3px}
 .tr-note{display:block;margin-top:10px;color:var(--ink2)}
-.tr-card{margin-top:14px}
 .tr-ans{background:var(--blue-soft);color:var(--blue);border-radius:4px;padding:0 3px}

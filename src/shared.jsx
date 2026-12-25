@@ -1,6 +1,7 @@
 import { sharedWordIndex, wordIdentity } from "./collections-model.js";
 import { sayWord, sayWordUntilDone } from "./voice.js";
-import { availableTests, activeSource } from "./SourceSwitcher.jsx";
+import { availableTests, activeSource, progressKey } from "./SourceSwitcher.jsx";
+import { KEEP_2026 } from "./vocab-keep-2026.js";
 import React, { useState, useEffect, useRef } from "react";
 import { Search, Volume2 } from "lucide-react";
 import {
@@ -10,17 +11,27 @@ import {
   maskExample,
   SAMPLE_WORDS,
 } from "./model.js";
-import LISTEN_VOCAB from "./listen/vocab.json";
+import { hasListening, LISTEN_VOCAB } from "./listen/source.js";
 import { listeningTests, listeningIndex } from "./listen/vocab-merge.js";
 import { audioSettings } from "./sound.js";
 export const today = dateKey();
 const sharedIndex = sharedWordIndex(window.ETS_SOURCES || []);
-// Từ vựng phần nghe chỉ thuộc bộ ETS 2026 (cùng bộ đề với audio trong src/LISTENING).
-export const hasListening = activeSource.id === "ets-2026";
+// Phần nghe có ở bộ ETS 2026 và ETS 2027 (xem listen/source.js).
+export { hasListening };
 const listenIndex = hasListening ? listeningIndex(LISTEN_VOCAB) : new Map();
 export const PARTS = hasListening ? [1, 2, 3, 4, 5, 6, 7] : [5, 6, 7];
 const baseTests = window.DATA?.tests || [];
-export const real = normalize(hasListening ? [...baseTests, ...listeningTests(LISTEN_VOCAB)] : baseTests).map((original) => {
+// Kho học ETS 2026 chỉ gồm các từ chọn tay (vocab-keep-2026.js) + từ người học đã tự gắn sao / ghi chú.
+const marked = (() => {
+  try {
+    const s = JSON.parse(localStorage.getItem(progressKey) || "null") || {};
+    return (id) => !!(s.stars?.[id] || s.notes?.[id]);
+  } catch {
+    return () => false;
+  }
+})();
+const kept = activeSource.id === "ets-2026" ? (id) => KEEP_2026.has(id) || marked(id) : () => true;
+const allWords = normalize(hasListening ? [...baseTests, ...listeningTests(LISTEN_VOCAB)] : baseTests).map((original) => {
   const w = {
     ...original,
     sharedSources: sharedIndex.get(wordIdentity(original.w)) || [],
@@ -40,6 +51,21 @@ export const real = normalize(hasListening ? [...baseTests, ...listeningTests(LI
       }
     : w;
 });
+export const real = allWords.filter((w) => kept(w.id));
+const offIds = new Set(allWords.filter((w) => !kept(w.id)).map((w) => w.id));
+export const offLibrary = offIds.size ? (id) => offIds.has(id) : null;
+// Tra từ: ngoài kho học còn tìm được các từ của bộ này không nằm trong kho học: đã có ở ETS 2026, hoặc quá cơ bản / ít gặp.
+const ownIds = new Set(real.map((w) => w.id));
+export const lookupWords = [
+  ...real,
+  ...allWords.filter((w) => offIds.has(w.id)),
+  ...normalize([
+    ...baseTests.map((t) => ({ test: t.test, vocab: t.known || [] })),
+    ...(hasListening ? listeningTests(LISTEN_VOCAB, true) : []),
+  ])
+    .filter((w) => !ownIds.has(w.id))
+    .map((w) => ({ ...w, tests: w.tests.sort((a, b) => a - b), parts: w.parts.sort((a, b) => a - b), elsewhere: !w.skip, sharedSources: [] })),
+];
 // Phát âm một từ: bản ghi âm người thật nếu có, không thì giọng máy tốt nhất (xem voice.js).
 export const say = (w, accent) => {
   sayWord(w, accent);

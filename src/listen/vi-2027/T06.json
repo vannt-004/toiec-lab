@@ -1,0 +1,1377 @@
+{
+ "T06-01": {
+  "qs": {
+   "1": {
+    "options": {
+     "A": "Người đàn ông đang kéo một thùng chứa có bánh xe.",
+     "B": "Người đàn ông đang di chuyển một cọc tiêu giao thông.",
+     "C": "Người đàn ông đang thay vài viên gạch trên lối đi.",
+     "D": "Người đàn ông đang tựa vào một cái cây."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-02": {
+  "qs": {
+   "2": {
+    "options": {
+     "A": "Một trong những người phụ nữ đang đóng cửa xe ô tô.",
+     "B": "Một trong những người phụ nữ đang cầm một chiếc túi xách.",
+     "C": "Một chiếc vali đang được nhấc lên phía sau xe.",
+     "D": "Một chiếc ba lô đang nằm cạnh một chiếc vali."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-03": {
+  "qs": {
+   "3": {
+    "options": {
+     "A": "Vài người đang chờ băng qua đường.",
+     "B": "Vài người đang bước vào ngân hàng.",
+     "C": "Một số món đồ được trưng bày trong tủ kính cửa hàng.",
+     "D": "Một người mua sắm đang rời khỏi cửa hàng."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-04": {
+  "qs": {
+   "4": {
+    "options": {
+     "A": "Một chiếc xe đẩy đang được đẩy lên dốc.",
+     "B": "Một công nhân đang mở tủ treo trên cao.",
+     "C": "Vài chiếc thùng đã được chất lên xe đẩy.",
+     "D": "Vài tấm thảm đã được đặt ở ô cửa."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-05": {
+  "qs": {
+   "5": {
+    "options": {
+     "A": "Cô ấy đang lấy một chồng đĩa ra khỏi tủ chén.",
+     "B": "Cô ấy đang phết bơ lên một lát bánh mì.",
+     "C": "Cô ấy đang xếp bánh mì kẹp lên khay lớn.",
+     "D": "Cô ấy đang tự lấy thức ăn từ quầy buffet."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-06": {
+  "qs": {
+   "6": {
+    "options": {
+     "A": "Có một hàng rào gỗ chạy dọc con đường.",
+     "B": "Có vài chiếc ô tô đỗ trên lối xe vào nhà.",
+     "C": "Một biển tên đường bị đổ xuống lối đi bộ.",
+     "D": "Một chiếc ô tô đang chạy ra khỏi nhà để xe nhiều tầng."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-07": {
+  "qs": {
+   "7": {
+    "question": "Chuyến tham quan bảo tàng lúc 10 giờ tập trung ở đâu?",
+    "options": {
+     "A": "Trước cửa hàng quà lưu niệm.",
+     "B": "Một cuộc triển lãm điêu khắc.",
+     "C": "Tôi cũng rất vui được gặp bạn."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-08": {
+  "qs": {
+   "8": {
+    "question": "Ai sẽ đạo diễn video tiếp thị của chúng ta?",
+    "options": {
+     "A": "Lễ hội âm nhạc diễn ra vào tháng Bảy.",
+     "B": "Ivan Klein được thuê làm việc đó rồi.",
+     "C": "Chỉ một thẻ tín dụng thôi."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-09": {
+  "qs": {
+   "9": {
+    "question": "Tôi giúp bạn sắp xếp mấy tập hồ sơ đó nhé?",
+    "options": {
+     "A": "Ở cửa sau.",
+     "B": "Chúng tôi có một ít rồi.",
+     "C": "Cảm ơn, vậy thì tốt quá."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-10": {
+  "qs": {
+   "10": {
+    "question": "Lần gần nhất thanh tra y tế đến nhà máy của chúng ta là khi nào?",
+    "options": {
+     "A": "Khoảng một tháng trước.",
+     "B": "Họ nói chuyện với nhau thường xuyên.",
+     "C": "Tôi không ngại làm giấy tờ đâu."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-11": {
+  "qs": {
+   "11": {
+    "question": "Chẳng phải buổi họp gắn kết đội nhóm được xếp lịch lúc 1 giờ sao?",
+    "options": {
+     "A": "Không, lúc 11 giờ 30 cơ.",
+     "B": "Toà nhà ở bên trái.",
+     "C": "Tôi sẵn lòng ăn ở đó."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-12": {
+  "qs": {
+   "12": {
+    "question": "Vui lòng đặt trước hai ghế ở hàng số 7 nhé.",
+    "options": {
+     "A": "Tối nay họ phục vụ món gà.",
+     "B": "Được, tôi làm ngay đây.",
+     "C": "Không, nó không đắt đến thế."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-13": {
+  "qs": {
+   "13": {
+    "question": "Ai đang lên chương trình cho cuộc họp ngày mai vậy?",
+    "options": {
+     "A": "Giám đốc mới.",
+     "B": "Bối cảnh phim đó thú vị thật.",
+     "C": "Trong phòng họp chính."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-14": {
+  "qs": {
+   "14": {
+    "question": "Bao lâu bạn phải gia hạn thẻ đỗ xe một lần?",
+    "options": {
+     "A": "Công viên dưới chân cầu.",
+     "B": "Lát nữa tôi sẽ đi ngang qua bảo tàng.",
+     "C": "Hai lần một năm."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-15": {
+  "qs": {
+   "15": {
+    "question": "Sao mình không gửi báo cáo này cho cô Jong nhỉ?",
+    "options": {
+     "A": "Chuyến phà ở Port Jefferson.",
+     "B": "Ừ, ý hay đấy.",
+     "C": "Xe tải chở thực phẩm đang đến trễ."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-16": {
+  "qs": {
+   "16": {
+    "question": "Nhóm thiết kế của chúng tôi đang làm một sản phẩm mới.",
+    "options": {
+     "A": "Một khu trưng bày sản phẩm lớn.",
+     "B": "Các đội đang ở trên sân.",
+     "C": "Khi nào tôi được xem nó?"
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-17": {
+  "qs": {
+   "17": {
+    "question": "Bác sĩ Sugiyama thường có lịch hẹn vào thứ Hai hay thứ Tư?",
+    "options": {
+     "A": "Vài tuần.",
+     "B": "Nó ở sân ga số 6.",
+     "C": "Thứ Tư nào bác ấy cũng rảnh."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-18": {
+  "qs": {
+   "18": {
+    "question": "Bạn vẫn đang làm bản đề xuất kinh doanh à?",
+    "options": {
+     "A": "Cảm ơn bạn đã đặt nhà hàng.",
+     "B": "Đúng vậy, việc này mất nhiều thời gian quá.",
+     "C": "Một văn phòng khác."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-19": {
+  "qs": {
+   "19": {
+    "question": "Mua cà phê số lượng lớn thì mình tiết kiệm được bao nhiêu?",
+    "options": {
+     "A": "Sáng nay tôi uống một ly rồi.",
+     "B": "Bạn đã đặt bàn chưa?",
+     "C": "Trên trang web của họ có bảng so sánh đấy."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-20": {
+  "qs": {
+   "20": {
+    "question": "Nhà hàng nào có sushi ngon nhất thành phố này?",
+    "options": {
+     "A": "Khoảng 20 mét.",
+     "B": "Tất cả chúng tôi đã có một bữa ăn tuyệt vời.",
+     "C": "Tôi mới chuyển đến đây."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-21": {
+  "qs": {
+   "21": {
+    "question": "Làm sao mình kiểm kê hàng xong kịp giờ đây?",
+    "options": {
+     "A": "Mấy cái kệ đó treo trên tường kia trông đẹp đấy.",
+     "B": "Ngày mai tôi ở lại muộn được.",
+     "C": "Cảm ơn gợi ý của bạn."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-22": {
+  "qs": {
+   "22": {
+    "question": "Có trạm xe buýt ngay bên ngoài văn phòng, đúng không?",
+    "options": {
+     "A": "Tôi thường ghé mua cà phê.",
+     "B": "Một khu phức hợp văn phòng lớn.",
+     "C": "Không, nó ở cuối phố cơ."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-23": {
+  "qs": {
+   "23": {
+    "question": "Bạn giúp tôi lắp cái bàn này được không?",
+    "options": {
+     "A": "Được chứ, 5 giờ tôi rảnh.",
+     "B": "Giờ phục vụ kết thúc lúc 10 giờ tối.",
+     "C": "Cách một tuần họ lại đi một lần."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-24": {
+  "qs": {
+   "24": {
+    "question": "Tôi tưởng sáng nay ông Patel ăn sáng cùng chúng ta.",
+    "options": {
+     "A": "Thật ra cũng không nhiều.",
+     "B": "Ông ấy sắp ra sân bay rồi.",
+     "C": "Tôi gặp ông ấy lần đầu hồi còn học đại học."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-25": {
+  "qs": {
+   "25": {
+    "question": "Bao lâu tôi nên đi khám sức khoẻ tổng quát một lần?",
+    "options": {
+     "A": "Bác sĩ sẽ trả lời mọi câu hỏi của bạn.",
+     "B": "Không, chúng tôi không cần chữ ký.",
+     "C": "Tôi trả tiền thuê nhà vào ngày đầu mỗi tháng."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-26": {
+  "qs": {
+   "26": {
+    "question": "Tôi nên xuống tàu ở đâu để đi bộ tới toà thị chính?",
+    "options": {
+     "A": "Một vé xe buýt.",
+     "B": "Thật ra tôi chở bạn đi được mà.",
+     "C": "Họ ngừng phục vụ bữa trưa lúc 3 giờ."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-27": {
+  "qs": {
+   "27": {
+    "question": "Bên trong sẽ không có chỗ treo áo khoác sao?",
+    "options": {
+     "A": "Ví của tôi ở đằng kia.",
+     "B": "Tôi thích mấy món đồ trang trí mới.",
+     "C": "Địa điểm đó không rộng lắm đâu."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-28": {
+  "qs": {
+   "28": {
+    "question": "Sao hôm nay hiệu thuốc đóng cửa vậy?",
+    "options": {
+     "A": "Nhân viên chỉ đang nghỉ trưa thôi.",
+     "B": "Cách đây khoảng 10 ki-lô-mét.",
+     "C": "Có thể có chỗ đỗ xe ở gần đây."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-29": {
+  "qs": {
+   "29": {
+    "question": "Mấy văn phòng này cần được cải tạo.",
+    "options": {
+     "A": "Không, cảm ơn, tôi có một cái rồi.",
+     "B": "Chúng ta không có ngân sách cho việc đó.",
+     "C": "Xem đồng hồ trên tường ấy."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-30": {
+  "qs": {
+   "30": {
+    "question": "Tôi có nên xếp lịch kiểm toán tài chính vào tuần sau không?",
+    "options": {
+     "A": "Lịch dọn dẹp được dán trên tường.",
+     "B": "Mấy cục pin đó tái chế được.",
+     "C": "Chúng tôi vẫn đang thu thập đủ tài liệu."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-31": {
+  "qs": {
+   "31": {
+    "question": "Mình không dùng dụng cụ này để trồng củ hoa tulip được sao?",
+    "options": {
+     "A": "Thông tin cập nhật cho ban kế hoạch.",
+     "B": "Vui lòng đặt 10 bóng đèn LED.",
+     "C": "Đội mình được điều sang cào lá rồi."
+    },
+    "why": null
+   }
+  }
+ },
+ "T06-32-34": {
+  "turns": [
+   "Chào buổi sáng, chào mừng chị đến với Metro Fitness.",
+   "Tháng trước tôi có mua gói hội viên câu lạc bộ, và tôi rất thích các buổi tập sức mạnh một kèm một với Ayaka vào 6 giờ sáng thứ Tư.",
+   "Nghe vậy tôi mừng quá.",
+   "Tôi muốn tập thêm vài buổi với Ayaka trong tháng này. Cô ấy có rảnh không?",
+   "Để tôi xem lịch của cô ấy. Ồ, tháng này các buổi sáng cô ấy kín lịch hết rồi.",
+   "Thế còn lịch buổi chiều thì sao?",
+   "Cô ấy rảnh lúc 4 giờ chiều thứ Năm.",
+   "Tôi muốn đăng ký khung giờ đó."
+  ],
+  "qs": {
+   "32": {
+    "question": "Tháng trước người phụ nữ đã tham gia loại tổ chức nào?",
+    "options": {
+     "A": "Một câu lạc bộ thể hình",
+     "B": "Một câu lạc bộ sách",
+     "C": "Một tổ chức từ thiện địa phương",
+     "D": "Một hội cư dân khu phố"
+    },
+    "why": "Chọn (A) “A fitness club”.\nDẫn chứng: “I purchased a club membership last month, and I've been enjoying the one-on-one strength training sessions with Ayaka on Wednesday mornings at 6:00 A.M.” (Tháng trước tôi có mua gói hội viên câu lạc bộ, và tôi rất thích các buổi tập sức mạnh một kèm một với Ayaka vào 6 giờ sáng thứ Tư.)\nParaphrase: strength training sessions (các buổi tập sức mạnh) = A fitness club (một câu lạc bộ thể hình)."
+   },
+   "33": {
+    "question": "Người phụ nữ nói muốn làm gì?",
+    "options": {
+     "A": "Xem lịch lớp học",
+     "B": "Huỷ một khoản thanh toán",
+     "C": "Làm tình nguyện cho một sự kiện",
+     "D": "Đăng ký thêm buổi tập"
+    },
+    "why": "Chọn (D) “Sign up for additional sessions”.\nDẫn chứng: “I was hoping to have more sessions with Ayaka this month.” (Tôi muốn tập thêm vài buổi với Ayaka trong tháng này.)\nParaphrase: have more sessions (tập thêm vài buổi) = Sign up for additional sessions (đăng ký thêm buổi tập)."
+   },
+   "34": {
+    "question": "Người đàn ông nói gì về Ayaka?",
+    "options": {
+     "A": "Lịch của cô ấy có trên mạng.",
+     "B": "Các buổi sáng của cô ấy đã kín lịch.",
+     "C": "Cô ấy không còn làm việc ở đó nữa.",
+     "D": "Hôm nay cô ấy nghỉ phép."
+    },
+    "why": "Chọn (B) “Her mornings are fully booked.”.\nDẫn chứng: “Oh, she doesn't have any availability in the mornings this month.” (Ồ, tháng này các buổi sáng cô ấy kín lịch hết rồi.)\nParaphrase: doesn't have any availability in the mornings (không còn buổi sáng nào trống) = Her mornings are fully booked (các buổi sáng của cô ấy đã kín lịch)."
+   }
+  }
+ },
+ "T06-35-37": {
+  "turns": [
+   "Chào mừng anh đến với Artisan Woodworks. Anh cần giúp gì thì cứ nói chúng tôi nhé.",
+   "Vâng, gần đây tôi có thấy một tờ rơi về lễ khai trương của cửa hàng. Tôi tò mò muốn biết ở đây mình làm những gì.",
+   "Chúng tôi bán đồ nội thất làm thủ công và còn mở nhiều lớp dạy nghề mộc nữa.",
+   "Ồ, tôi rất muốn nghe thêm về mấy lớp đó.",
+   "Được chứ ạ. Anh cần nói chuyện với Saskia Ross, giáo viên hướng dẫn của chúng tôi. Cô ấy sẽ cho anh biết chi tiết. Saskia, có người muốn học đây này.",
+   "Tuyệt quá. Trước giờ anh đã làm đồ mộc bao giờ chưa?",
+   "Chưa, nhưng tôi muốn học.",
+   "Vậy để tôi dẫn anh đi xem một vòng. Phía sau có khu lớp học, ở đó trưng bày vài sản phẩm mẫu do học viên làm."
+  ],
+  "qs": {
+   "35": {
+    "question": "Người đàn ông biết đến cửa hàng bằng cách nào?",
+    "options": {
+     "A": "Qua một người bạn",
+     "B": "Qua quảng cáo trên đài phát thanh",
+     "C": "Qua một bài đăng trên mạng xã hội",
+     "D": "Qua một tờ rơi"
+    },
+    "why": "Chọn (D) “From a flyer”.\nDẫn chứng: “Yes, recently I saw a printed flyer about your grand opening.” (Vâng, gần đây tôi có thấy một tờ rơi về lễ khai trương của cửa hàng.)\nParaphrase: saw a printed flyer (thấy một tờ rơi) = From a flyer (qua một tờ rơi)."
+   },
+   "36": {
+    "question": "Saskia Ross là ai?",
+    "options": {
+     "A": "Người dẫn chương trình podcast",
+     "B": "Chuyên viên quảng bá",
+     "C": "Giáo viên hướng dẫn",
+     "D": "Nhà đầu tư"
+    },
+    "why": "Chọn (C) “An instructor”.\nDẫn chứng: “You'll need to speak with Saskia Ross, our instructor.” (Anh cần nói chuyện với Saskia Ross, giáo viên hướng dẫn của chúng tôi.)\nParaphrase: our instructor (giáo viên hướng dẫn của chúng tôi) = An instructor (một giáo viên hướng dẫn)."
+   },
+   "37": {
+    "question": "Người đàn ông nhiều khả năng sẽ làm gì tiếp theo?",
+    "options": {
+     "A": "Đi tham quan một cơ sở",
+     "B": "Chuyển một số đồ nội thất",
+     "C": "Xem qua một cuốn danh mục",
+     "D": "Điền một lá đơn"
+    },
+    "why": "Chọn (A) “Take a tour of a facility”.\nDẫn chứng: “Well, let me show you around.” (Vậy để tôi dẫn anh đi xem một vòng.)\nParaphrase: show you around (dẫn anh đi xem một vòng) = Take a tour of a facility (đi tham quan một cơ sở)."
+   }
+  }
+ },
+ "T06-38-40": {
+  "turns": [
+   "Chào anh. Tôi có thể giúp gì cho anh?",
+   "Tôi có lịch hẹn vật lý trị liệu với Sylvia lúc 4 giờ.",
+   "Vâng. Tôi đã làm thủ tục cho anh rồi. Cô ấy đang bận với một khách khác, nên mời anh ngồi ở phòng chờ. Chắc lát nữa là cô ấy tiếp anh được.",
+   "Cảm ơn chị. À, tôi còn một lịch hẹn nữa vào thứ Năm tuần sau, nhưng lúc đó tôi đi công tác.",
+   "Vâng, cảm ơn anh đã báo. Nhân tiện, anh điền giúp tôi hai mẫu đơn này, mẫu mới chúng tôi vừa bổ sung, được không?"
+  ],
+  "qs": {
+   "38": {
+    "question": "Người phụ nữ nhiều khả năng làm nghề gì?",
+    "options": {
+     "A": "Dược sĩ",
+     "B": "Lễ tân",
+     "C": "Chuyên viên phân tích dữ liệu",
+     "D": "Thợ làm tóc"
+    },
+    "why": "Chọn (B) “Receptionist”.\nDẫn chứng: “I've checked you in.” (Tôi đã làm thủ tục cho anh rồi.)\nParaphrase: checked you in (làm thủ tục cho anh) = Receptionist (lễ tân)."
+   },
+   "39": {
+    "question": "Người đàn ông hàm ý gì khi nói \"I'll be traveling for work\"?",
+    "options": {
+     "A": "Anh ấy háo hức về một công việc mới.",
+     "B": "Anh ấy đã hiểu nhầm mục đích của một chuyến đi.",
+     "C": "Anh ấy muốn mua một số đồ dùng đi đường.",
+     "D": "Anh ấy cần huỷ một lịch hẹn."
+    },
+    "why": "Chọn (D) “He needs to cancel an appointment.”.\nDẫn chứng: “Oh, and I have another appointment scheduled for next Thursday, but I'll be traveling for work.” (À, tôi còn một lịch hẹn nữa vào thứ Năm tuần sau, nhưng lúc đó tôi đi công tác.)\nParaphrase: another appointment scheduled for next Thursday (một lịch hẹn nữa vào thứ Năm tuần sau) = He needs to cancel an appointment (anh ấy cần huỷ một lịch hẹn)."
+   },
+   "40": {
+    "question": "Người đàn ông nhiều khả năng sẽ làm gì tiếp theo?",
+    "options": {
+     "A": "Nói chuyện với quản lý",
+     "B": "Điền một số giấy tờ",
+     "C": "Tải một ứng dụng di động",
+     "D": "Thanh toán"
+    },
+    "why": "Chọn (B) “Complete some paperwork”.\nDẫn chứng: “By the way, would you mind filling out these two forms, the new ones we just added?” (Nhân tiện, anh điền giúp tôi hai mẫu đơn này, mẫu mới chúng tôi vừa bổ sung, được không?)\nParaphrase: filling out these two forms (điền hai mẫu đơn này) = Complete some paperwork (điền một số giấy tờ)."
+   }
+  }
+ },
+ "T06-41-43": {
+  "turns": [
+   "Tôi gọi về vị trí nhà thiết kế sân khấu tại Nhà hát Mayfield mà anh mới ứng tuyển gần đây. Anh còn quan tâm không?",
+   "Có chứ, tôi rất háo hức với cơ hội này.",
+   "Tốt quá. Anh biết không, hôm qua tôi gọi cho các đồng nghiệp cũ của anh, ai cũng hết lời khen anh.",
+   "Làm việc với họ thích lắm.",
+   "Vậy thứ Sáu này anh đến phỏng vấn được không?",
+   "Ừm, e là không được. Xin lỗi chị, tuần này gia đình tôi từ xa đến chơi.",
+   "Tôi hiểu. Thế còn thứ Hai tuần sau thì sao?",
+   "Được chứ, mấy giờ ạ?"
+  ],
+  "qs": {
+   "41": {
+    "question": "Người đàn ông quan tâm đến công việc nào?",
+    "options": {
+     "A": "Người viết kịch bản",
+     "B": "Đạo diễn",
+     "C": "Nhà thiết kế sân khấu",
+     "D": "Quản lý phục trang"
+    },
+    "why": "Chọn (C) “Set designer”.\nDẫn chứng: “I'm calling about the position of set designer at Mayfield Theater that you recently applied for.” (Tôi gọi về vị trí nhà thiết kế sân khấu tại Nhà hát Mayfield mà anh mới ứng tuyển gần đây.)\nParaphrase: the position of set designer (vị trí nhà thiết kế sân khấu) = Set designer (nhà thiết kế sân khấu)."
+   },
+   "42": {
+    "question": "Hôm qua người phụ nữ đã làm gì?",
+    "options": {
+     "A": "Gọi một số cuộc điện thoại",
+     "B": "Chỉnh sửa một đơn xin việc",
+     "C": "Xem lại một kịch bản sân khấu",
+     "D": "Gửi một hợp đồng qua email"
+    },
+    "why": "Chọn (A) “She made some phone calls.”.\nDẫn chứng: “You know, all your former colleagues spoke very highly of you when I called them yesterday.” (Anh biết không, hôm qua tôi gọi cho các đồng nghiệp cũ của anh, ai cũng hết lời khen anh.)\nParaphrase: I called them yesterday (hôm qua tôi gọi cho họ) = She made some phone calls (cô ấy đã gọi một số cuộc điện thoại)."
+   },
+   "43": {
+    "question": "Vì sao thứ Sáu này người đàn ông không rảnh?",
+    "options": {
+     "A": "Anh ấy đi du lịch.",
+     "B": "Anh ấy sẽ dự một hội chợ thương mại.",
+     "C": "Xe của anh ấy sẽ ở tiệm sửa.",
+     "D": "Gia đình anh ấy đến chơi."
+    },
+    "why": "Chọn (D) “His family is visiting.”.\nDẫn chứng: “Sorry, my family's here from out of town this week.” (Xin lỗi chị, tuần này gia đình tôi từ xa đến chơi.)\nParaphrase: my family's here from out of town (gia đình tôi từ xa đến chơi) = His family is visiting (gia đình anh ấy đến chơi)."
+   }
+  }
+ },
+ "T06-44-46": {
+  "turns": [
+   "Cảm ơn anh đã gọi đến Hillside Apartments. Tôi có thể giúp gì cho anh?",
+   "Chào chị. Tôi vừa dọn vào căn hộ 112 và có vài viên gạch lát sàn bếp bị nứt.",
+   "Tôi xin lỗi. Hôm qua nhà thầu của chúng tôi có mặt ở đây và đã định thay chúng. Sáng mai anh ấy sẽ quay lại.",
+   "Lúc anh ấy đến tôi có cần ở nhà không? Sáng mai tôi có lịch khám bác sĩ.",
+   "Không cần đâu, anh chỉ cần ký giấy đồng ý ở văn phòng cho thuê bên này là được.",
+   "Được thôi. Trong một tiếng nữa tôi sẽ ghé qua đó.",
+   "Tốt quá."
+  ],
+  "qs": {
+   "44": {
+    "question": "Vì sao người đàn ông gọi điện?",
+    "options": {
+     "A": "Để hỏi về một số vị trí tuyển dụng",
+     "B": "Để báo về hư hỏng",
+     "C": "Để xác nhận một khoản thanh toán",
+     "D": "Để xin đi tham quan toà nhà"
+    },
+    "why": "Chọn (B) “To report some damage”.\nDẫn chứng: “I just moved into apartment 112 and a few tiles on the kitchen floor are cracked.” (Tôi vừa dọn vào căn hộ 112 và có vài viên gạch lát sàn bếp bị nứt.)\nParaphrase: a few tiles on the kitchen floor are cracked (vài viên gạch lát sàn bếp bị nứt) = To report some damage (để báo về hư hỏng)."
+   },
+   "45": {
+    "question": "Sáng mai người đàn ông sẽ đi đâu?",
+    "options": {
+     "A": "Đến một cửa hàng quà tặng",
+     "B": "Đến bưu điện",
+     "C": "Đến một phòng khám",
+     "D": "Đến một cửa hàng vật liệu sửa nhà"
+    },
+    "why": "Chọn (C) “To a medical clinic”.\nDẫn chứng: “I have a doctor's appointment in the morning.” (Sáng mai tôi có lịch khám bác sĩ.)\nParaphrase: a doctor's appointment (lịch khám bác sĩ) = To a medical clinic (đến một phòng khám)."
+   },
+   "46": {
+    "question": "Người đàn ông nhiều khả năng sẽ làm gì trong vòng một tiếng nữa?",
+    "options": {
+     "A": "Dọn dẹp căn hộ",
+     "B": "Nói chuyện với bạn cùng phòng",
+     "C": "Dự một buổi hội thảo",
+     "D": "Ký tên"
+    },
+    "why": "Chọn (D) “Provide a signature”.\nDẫn chứng: “You'll just need to sign a release form here in the rental office.” (Anh chỉ cần ký giấy đồng ý ở văn phòng cho thuê bên này là được.)\nParaphrase: sign a release form (ký giấy đồng ý) = Provide a signature (ký tên)."
+   }
+  }
+ },
+ "T06-47-49": {
+  "turns": [
+   "Sushma, cô đã nhận được bản nháp chương trình tôi gửi cho chuyến nghỉ của công ty tuần sau chưa?",
+   "Rồi, tôi thấy các hoạt động gắn kết đội nhóm rất hay, nhưng mình nên thêm một buổi để lên kế hoạch cho các dự án kỹ thuật mới mà mình sắp làm.",
+   "Ý hay đấy. Tôi sẽ chỉnh lại chương trình để có thời gian xem xét các dự án sắp tới. Cô nghĩ một tiếng có đủ không?",
+   "Ừm, mình có năm dự án mới lận.",
+   "À, được rồi. Vậy tôi sẽ để hai tiếng."
+  ],
+  "qs": {
+   "47": {
+    "question": "Những người nói nhiều khả năng làm việc ở đâu?",
+    "options": {
+     "A": "Ở một công ty kỹ thuật",
+     "B": "Ở một công ty luật",
+     "C": "Ở một công ty du lịch",
+     "D": "Ở một công ty quảng cáo"
+    },
+    "why": "Chọn (A) “At an engineering company”.\nDẫn chứng: “Yes, I think the team building activities are great, but we should add a session to plan for the new engineering projects we'll be working on.” (Rồi, tôi thấy các hoạt động gắn kết đội nhóm rất hay, nhưng mình nên thêm một buổi để lên kế hoạch cho các dự án kỹ thuật mới mà mình sắp làm.)\nParaphrase: the new engineering projects we'll be working on (các dự án kỹ thuật mới mà mình sắp làm) = At an engineering company (ở một công ty kỹ thuật)."
+   },
+   "48": {
+    "question": "Người đàn ông nói sẽ cập nhật gì?",
+    "options": {
+     "A": "Một trang trình chiếu",
+     "B": "Chương trình của chuyến nghỉ",
+     "C": "Một cuốn tài liệu đào tạo",
+     "D": "Một bản khảo sát nhân viên"
+    },
+    "why": "Chọn (B) “A retreat agenda”.\nDẫn chứng: “I'll adjust the agenda to give us time to review upcoming projects.” (Tôi sẽ chỉnh lại chương trình để có thời gian xem xét các dự án sắp tới.)\nParaphrase: adjust the agenda (chỉnh lại chương trình) = A retreat agenda (chương trình của chuyến nghỉ)."
+   },
+   "49": {
+    "question": "Người phụ nữ hàm ý gì khi nói \"we have five new projects\"?",
+    "options": {
+     "A": "Nên huỷ một sự kiện.",
+     "B": "Một mục tiêu chưa đạt được.",
+     "C": "Nên tuyển thêm nhân viên.",
+     "D": "Sẽ cần thêm thời gian."
+    },
+    "why": "Chọn (D) “More time will be needed.”.\nDẫn chứng: “I'll make it two hours then.” (Vậy tôi sẽ để hai tiếng.)\nParaphrase: make it two hours (để hai tiếng) = More time will be needed (sẽ cần thêm thời gian)."
+   }
+  }
+ },
+ "T06-50-52": {
+  "turns": [
+   "Takanori, cảm ơn anh đã gặp tôi để bàn về việc thiết kế lại trang web của công ty mình.",
+   "Có gì đâu. Tôi giúp được gì đây?",
+   "Tôi muốn khách hàng có thể tự thiết kế không gian sống của họ trên mạng khi mua đồ nội thất trực tuyến của chúng ta.",
+   "Làm được, nhưng sẽ mất kha khá thời gian. Sao chị lại muốn thêm tính năng này?",
+   "Theo một cuộc khảo sát chúng tôi đã thực hiện, đây chính là kiểu tính năng mà khách hàng muốn có nhất."
+  ],
+  "qs": {
+   "50": {
+    "question": "Người đàn ông làm mảng công việc gì cho công ty?",
+    "options": {
+     "A": "Tiếp thị",
+     "B": "Giao sản phẩm",
+     "C": "Tuyển dụng",
+     "D": "Phát triển web"
+    },
+    "why": "Chọn (D) “Web development”.\nDẫn chứng: “Takanori, thank you for meeting with me about redesigning our company's website.” (Takanori, cảm ơn anh đã gặp tôi để bàn về việc thiết kế lại trang web của công ty mình.)\nParaphrase: redesigning our company's website (thiết kế lại trang web của công ty mình) = Web development (phát triển web)."
+   },
+   "51": {
+    "question": "Người đàn ông nói gì về một yêu cầu?",
+    "options": {
+     "A": "Cần thêm thành viên trong nhóm.",
+     "B": "Sẽ mất một thời gian để hoàn thành.",
+     "C": "Anh ấy không có quyền phê duyệt.",
+     "D": "Anh ấy sẽ tìm hiểu trước."
+    },
+    "why": "Chọn (B) “It will take some time to complete.”.\nDẫn chứng: “It can be done, but it'll take a while.” (Làm được, nhưng sẽ mất kha khá thời gian.)\nParaphrase: it'll take a while (sẽ mất kha khá thời gian) = It will take some time to complete (sẽ mất một thời gian để hoàn thành)."
+   },
+   "52": {
+    "question": "Vì sao người phụ nữ muốn thay đổi?",
+    "options": {
+     "A": "Để đáp ứng mong muốn của khách hàng",
+     "B": "Để tăng cường bảo mật dữ liệu",
+     "C": "Để giảm giấy tờ",
+     "D": "Để cải thiện hiệu quả quy trình làm việc"
+    },
+    "why": "Chọn (A) “To accommodate customer preferences”.\nDẫn chứng: “According to a survey we conducted, this kind of feature is what our customers want the most.” (Theo một cuộc khảo sát chúng tôi đã thực hiện, đây chính là kiểu tính năng mà khách hàng muốn có nhất.)\nParaphrase: what our customers want the most (điều khách hàng muốn có nhất) = To accommodate customer preferences (để đáp ứng mong muốn của khách hàng)."
+   }
+  }
+ },
+ "T06-53-55": {
+  "turns": [
+   "Xin chào, đây là công ty đặt tiệc Lakeside Catering. Cho tôi gặp chị Nisreen Sen được không ạ?",
+   "Tôi là Nisreen đây. Tôi có thể giúp gì cho anh?",
+   "Tôi gọi để xác nhận lại thông tin về bữa tiệc mừng nghỉ hưu mà bên tôi sẽ phục vụ ở nhà văn hoá cộng đồng. Theo thông tin tôi có ở đây thì chị dự kiến có 40 người tham dự. Đúng không ạ?",
+   "Đúng rồi.",
+   "Tuyệt quá. Gói chị chọn đủ cho tối đa 50 khách ăn, nên như vậy là ổn.",
+   "Tốt quá. Mà giờ thêm món tráng miệng vào gói đặt tiệc có còn kịp không anh?",
+   "Được chứ ạ. Tôi sẽ gửi email thực đơn để chị xem qua.",
+   "Vậy được. Lát nữa trong hôm nay tôi sẽ gọi lại cho anh để chốt."
+  ],
+  "qs": {
+   "53": {
+    "question": "Vì sao người đàn ông gọi điện?",
+    "options": {
+     "A": "Để thu một khoản thanh toán",
+     "B": "Để xác nhận một số chi tiết đơn hàng",
+     "C": "Để hỏi đường đi",
+     "D": "Để giải quyết khiếu nại của khách hàng"
+    },
+    "why": "Chọn (B) “To confirm some order details”.\nDẫn chứng: “I'm calling to verify the details for the retirement party we're catering at the community center.” (Tôi gọi để xác nhận lại thông tin về bữa tiệc mừng nghỉ hưu mà bên tôi sẽ phục vụ ở nhà văn hoá cộng đồng.)\nParaphrase: verify the details for the retirement party (xác nhận lại thông tin về bữa tiệc mừng nghỉ hưu) = To confirm some order details (để xác nhận một số chi tiết đơn hàng)."
+   },
+   "54": {
+    "question": "Người phụ nữ hỏi về điều gì?",
+    "options": {
+     "A": "Việc chọn món tráng miệng",
+     "B": "Một ban nhạc sống",
+     "C": "Một số đồ trang trí",
+     "D": "Bàn kê thêm"
+    },
+    "why": "Chọn (A) “A dessert selection”.\nDẫn chứng: “And is it still possible to add desserts to our catering package?” (Mà giờ thêm món tráng miệng vào gói đặt tiệc có còn kịp không anh?)\nParaphrase: add desserts to our catering package (thêm món tráng miệng vào gói đặt tiệc) = A dessert selection (việc chọn món tráng miệng)."
+   },
+   "55": {
+    "question": "Người phụ nữ nói lát nữa trong hôm nay cô ấy sẽ làm gì?",
+    "options": {
+     "A": "Gửi danh sách khách mời",
+     "B": "Đi lấy một số vật dụng",
+     "C": "Chốt thực đơn",
+     "D": "Ghé thăm một nhà văn hoá cộng đồng"
+    },
+    "why": "Chọn (C) “Finalize a menu”.\nDẫn chứng: “I'll call you later today to finalize.” (Lát nữa trong hôm nay tôi sẽ gọi lại cho anh để chốt.)\nParaphrase: to finalize (để chốt) = Finalize a menu (chốt thực đơn)."
+   }
+  }
+ },
+ "T06-56-58": {
+  "turns": [
+   "Chào anh. Tôi và đồng nghiệp là người của bộ phận bảo trì. Nhân viên lễ tân nói anh báo điều hoà trong phòng có vấn đề phải không ạ?",
+   "Đúng rồi. Tôi nhận phòng ba tiếng trước và đã bật điều hoà, nhưng phòng vẫn rất nóng.",
+   "Mona, cô kiểm tra bộ điều nhiệt nhé, còn tôi sẽ xem bộ lọc không khí.",
+   "Được, để tôi xem, Yasushi.",
+   "Bộ lọc có vẻ vẫn ổn.",
+   "À, bộ điều nhiệt hình như đang để ở chế độ sưởi chứ không phải chế độ làm mát.",
+   "Ồ, tôi không để ý.",
+   "Cái này dễ nhầm lắm. Nút bật tắt chuyển lần lượt qua ba chế độ: bật, sưởi và làm mát. Nên khi máy đang tắt, anh phải nhấn nút ba lần mới chuyển sang chế độ làm mát."
+  ],
+  "qs": {
+   "56": {
+    "question": "Cuộc trò chuyện nhiều khả năng đang diễn ra ở đâu?",
+    "options": {
+     "A": "Ở một khách sạn",
+     "B": "Ở một nhà hàng",
+     "C": "Ở một trung tâm hội nghị",
+     "D": "Ở một toà chung cư"
+    },
+    "why": "Chọn (A) “At a hotel”.\nDẫn chứng: “The clerk at the front desk said you reported a problem with the air conditioning in your room?” (Nhân viên lễ tân nói anh báo điều hoà trong phòng có vấn đề phải không ạ?)\nParaphrase: The clerk at the front desk (nhân viên ở quầy lễ tân) = At a hotel (ở một khách sạn)."
+   },
+   "57": {
+    "question": "Yasushi nói anh ấy sẽ làm gì?",
+    "options": {
+     "A": "Kiểm tra một bộ lọc không khí",
+     "B": "Đo chất lượng không khí",
+     "C": "Đặt mua một linh kiện thay thế",
+     "D": "Gọi cho quầy lễ tân"
+    },
+    "why": "Chọn (A) “Check an air filter”.\nDẫn chứng: “Mona, if you check the thermostat, I'll look at the air filter.” (Mona, cô kiểm tra bộ điều nhiệt nhé, còn tôi sẽ xem bộ lọc không khí.)\nParaphrase: I'll look at the air filter (tôi sẽ xem bộ lọc không khí) = Check an air filter (kiểm tra một bộ lọc không khí)."
+   },
+   "58": {
+    "question": "Vì sao căn phòng bị nóng?",
+    "options": {
+     "A": "Một lỗ thông gió trên trần bị bít.",
+     "B": "Một lò nướng đang làm nóng trước.",
+     "C": "Một bộ điều nhiệt bị hỏng.",
+     "D": "Chế độ sưởi đang bật."
+    },
+    "why": "Chọn (D) “The heat is turned on.”.\nDẫn chứng: “Well, the thermostat seems to be set on heat mode, not cool mode.” (À, bộ điều nhiệt hình như đang để ở chế độ sưởi chứ không phải chế độ làm mát.)\nParaphrase: set on heat mode (đang để ở chế độ sưởi) = The heat is turned on (chế độ sưởi đang bật)."
+   }
+  }
+ },
+ "T06-59-61": {
+  "turns": [
+   "Cảm ơn anh Alamri đã dành thời gian cho buổi phỏng vấn hôm nay.",
+   "Có gì đâu chị. Tôi rất vinh dự khi chị chọn giới thiệu cửa hàng nhỏ ở địa phương của tôi trên số báo tuần này.",
+   "Rất hân hạnh. Vậy điều gì đã thôi thúc anh mở cửa hàng thực phẩm này?",
+   "À, suốt mười năm qua, cộng đồng người Trung Đông ở thị trấn mình tăng đều, nhưng những nguyên liệu mà nhiều người chúng tôi cần để nấu các món yêu thích thì ở đây lại không bán. Tôi muốn có một nơi để mọi người mua được những thứ đó.",
+   "Hay quá. À, tôi nhớ anh có nhắc tới một chương trình khuyến mãi.",
+   "Đúng rồi. Khách nào đăng bài đánh giá cửa hàng chúng tôi trên mạng xã hội sẽ được tặng một chiếc túi vải."
+  ],
+  "qs": {
+   "59": {
+    "question": "Người phụ nữ nhiều khả năng làm trong lĩnh vực nào?",
+    "options": {
+     "A": "Xây dựng",
+     "B": "Chăm sóc sức khoẻ",
+     "C": "Công nghệ",
+     "D": "Báo chí"
+    },
+    "why": "Chọn (D) “Journalism”.\nDẫn chứng: “I'm honored you chose my local business to highlight in this week's newspaper.” (Tôi rất vinh dự khi chị chọn giới thiệu cửa hàng nhỏ ở địa phương của tôi trên số báo tuần này.)\nParaphrase: highlight in this week's newspaper (giới thiệu trên số báo tuần này) = Journalism (báo chí)."
+   },
+   "60": {
+    "question": "Người đàn ông đã mở loại hình kinh doanh nào?",
+    "options": {
+     "A": "Một cửa hàng thực phẩm",
+     "B": "Một tiệm bánh",
+     "C": "Một nhà hàng",
+     "D": "Một công ty đặt tiệc"
+    },
+    "why": "Chọn (A) “A grocery store”.\nDẫn chứng: “So what inspired you to open this grocery store?” (Vậy điều gì đã thôi thúc anh mở cửa hàng thực phẩm này?)\nParaphrase: open this grocery store (mở cửa hàng thực phẩm này) = A grocery store (một cửa hàng thực phẩm)."
+   },
+   "61": {
+    "question": "Khách hàng có thể nhận túi vải miễn phí bằng cách nào?",
+    "options": {
+     "A": "Dùng một mã khuyến mãi",
+     "B": "Mua một số mặt hàng được chọn",
+     "C": "Viết bài đánh giá trên mạng xã hội",
+     "D": "Dẫn theo một người bạn"
+    },
+    "why": "Chọn (C) “By writing a review on social media”.\nDẫn chứng: “Customers who post a review of our store on social media will receive a free tote bag.” (Khách nào đăng bài đánh giá cửa hàng chúng tôi trên mạng xã hội sẽ được tặng một chiếc túi vải.)\nParaphrase: post a review of our store on social media (đăng bài đánh giá cửa hàng trên mạng xã hội) = By writing a review on social media (viết bài đánh giá trên mạng xã hội)."
+   }
+  }
+ },
+ "T06-62-64": {
+  "turns": [
+   "Tôi vừa xuống chuyến bay của hãng Alpha Airlines, và một nhân viên ở cửa ra máy bay thông báo là có thể một số hành lý đã bị chất nhầm chuyến lúc khởi hành. Chúng tôi được hướng dẫn đến quầy dịch vụ khách hàng để được hỗ trợ.",
+   "Vâng, chúng tôi đã được báo. Tôi xin lỗi về sự bất tiện này. Chị cho tôi xem thẻ lên máy bay được không ạ?",
+   "Được chứ, đây anh.",
+   "Vâng, chị chờ tôi một chút. Hệ thống báo toàn bộ hành lý từ Chicago hiện đã có ở khu nhận hành lý B. Có vẻ chuyến bay của chị không bị ảnh hưởng.",
+   "Tốt quá. Cảm ơn anh."
+  ],
+  "qs": {
+   "62": {
+    "question": "Mục đích của cuộc trò chuyện là gì?",
+    "options": {
+     "A": "Để hỏi về các khách sạn trong khu vực",
+     "B": "Để xử lý thông tin thanh toán",
+     "C": "Để yêu cầu nâng hạng ghế",
+     "D": "Để hỏi về hành lý thất lạc"
+    },
+    "why": "Chọn (D) “To inquire about missing baggage”.\nDẫn chứng: “I just got off an Alpha Airlines flight, and a gate agent announced that some bags may have been loaded onto the wrong flight at departure.” (Tôi vừa xuống chuyến bay của hãng Alpha Airlines, và một nhân viên ở cửa ra máy bay thông báo là có thể một số hành lý đã bị chất nhầm chuyến lúc khởi hành.)\nParaphrase: some bags may have been loaded onto the wrong flight (có thể một số hành lý đã bị chất nhầm chuyến) = To inquire about missing baggage (để hỏi về hành lý thất lạc)."
+   },
+   "63": {
+    "question": "Người đàn ông yêu cầu cho xem gì?",
+    "options": {
+     "A": "Một biên lai",
+     "B": "Một thẻ lên máy bay",
+     "C": "Một giấy xác nhận đặt chỗ",
+     "D": "Một giấy tờ tuỳ thân"
+    },
+    "why": "Chọn (B) “A boarding pass”.\nDẫn chứng: “Could I please see your boarding pass?” (Chị cho tôi xem thẻ lên máy bay được không ạ?)\nParaphrase: see your boarding pass (xem thẻ lên máy bay của chị) = A boarding pass (một thẻ lên máy bay)."
+   },
+   "64": {
+    "question": "Nhìn vào hình. Người phụ nữ đã đi chuyến bay nào?",
+    "options": {
+     "A": "Chuyến bay 121",
+     "B": "Chuyến bay 44",
+     "C": "Chuyến bay 89",
+     "D": "Chuyến bay 110"
+    },
+    "why": "Chọn (B) “Flight 44”.\nDẫn chứng: “The system says that all bags from Chicago are currently available at claim area B.” (Hệ thống báo toàn bộ hành lý từ Chicago hiện đã có ở khu nhận hành lý B.)\nParaphrase: all bags from Chicago (toàn bộ hành lý từ Chicago) = Flight 44 (chuyến bay 44 khởi hành từ Chicago)."
+   }
+  }
+ },
+ "T06-65-67": {
+  "turns": [
+   "Xin chào ông Popov. Tôi là thư ký của ông Espinoza ở Allied Consulting. Ông Espinoza rất mong được gặp ông, nhưng tiếc là lịch của ông ấy vừa có thay đổi đột xuất.",
+   "Ừm, tôi hiểu rồi.",
+   "Tôi đang có lịch hẹn ngay trước mặt đây. Lịch hẹn của ông là 11 giờ sáng. Mình dời sang muộn hơn trong ngày được không ạ?",
+   "Được, có sao đâu. Buổi chiều tôi không bận.",
+   "1 giờ chiều có tiện cho ông không ạ? Giờ đó ông Espinoza rảnh.",
+   "Được, giờ đó ổn. Cô nhắc lại giúp tôi đường đến văn phòng bên cô được không?",
+   "À, chúng tôi ở ngay trên phố Main. Tôi sẽ gửi email chỉ đường cho ông kèm thư xác nhận cuộc hẹn."
+  ],
+  "qs": {
+   "65": {
+    "question": "Người phụ nữ là ai?",
+    "options": {
+     "A": "Một trợ lý hành chính",
+     "B": "Một giám đốc điều hành công ty",
+     "C": "Một nhà đầu tư",
+     "D": "Một chuyên gia tư vấn"
+    },
+    "why": "Chọn (A) “An administrative assistant”.\nDẫn chứng: “I'm Mr. Espinoza's secretary at Allied Consulting.” (Tôi là thư ký của ông Espinoza ở Allied Consulting.)\nParaphrase: Mr. Espinoza's secretary (thư ký của ông Espinoza) = An administrative assistant (một trợ lý hành chính)."
+   },
+   "66": {
+    "question": "Nhìn vào hình. Người đàn ông làm việc cho công ty nào?",
+    "options": {
+     "A": "Eco-Plastic Lab",
+     "B": "Fiber Optic, Inc.",
+     "C": "The Hamilton Group",
+     "D": "Ngân hàng Equity Trust"
+    },
+    "why": "Chọn (C) “The Hamilton Group”.\nDẫn chứng: “Your appointment is for 11:00 A.M.” (Lịch hẹn của ông là 11 giờ sáng.)\nParaphrase: for 11:00 A.M. (lúc 11 giờ sáng) = The Hamilton Group (công ty có lịch hẹn lúc 11 giờ sáng)."
+   },
+   "67": {
+    "question": "Người đàn ông hỏi xin điều gì?",
+    "options": {
+     "A": "Số điện thoại của ông Espinoza",
+     "B": "Chỉ dẫn đường đến một văn phòng",
+     "C": "Lý do của một thay đổi",
+     "D": "Địa chỉ email của người phụ nữ"
+    },
+    "why": "Chọn (B) “The directions to an office”.\nDẫn chứng: “Can you remind me how to get to your office?” (Cô nhắc lại giúp tôi đường đến văn phòng bên cô được không?)\nParaphrase: how to get to your office (đường đến văn phòng bên cô) = The directions to an office (chỉ dẫn đường đến một văn phòng)."
+   }
+  }
+ },
+ "T06-68-70": {
+  "turns": [
+   "Edwards Electronics xin nghe, tôi có thể giúp gì cho chị?",
+   "Đáng lẽ hôm nay có một chiếc máy tính xách tay được giao đến nhà tôi, nhưng giờ vẫn chưa thấy.",
+   "Vâng. Chị cho tôi xin mã vận đơn được không ạ?",
+   "Mã là ML352.",
+   "Vâng. Tôi tìm thấy đơn hàng của chị rồi. Địa chỉ là số 312 đường Holmpatrick ở Brenton phải không ạ?",
+   "Ồ, nhà tôi ở Blacksfield.",
+   "À, vâng. Vậy là vướng ở chỗ đó. Tôi sẽ sửa lại địa chỉ và cho gửi một chiếc khác. Chắc ngày mai hàng sẽ tới. Chị tiện nhận lúc mấy giờ ạ?",
+   "Mai tôi làm việc ở nhà nên giờ nào cũng được."
+  ],
+  "qs": {
+   "68": {
+    "question": "Mục đích cuộc gọi của người phụ nữ là gì?",
+    "options": {
+     "A": "Để hỏi về một kiện hàng được gửi",
+     "B": "Để yêu cầu giao hàng sớm",
+     "C": "Để yêu cầu hoàn tiền",
+     "D": "Để báo có hư hỏng"
+    },
+    "why": "Chọn (A) “To inquire about a shipment”.\nDẫn chứng: “I was expecting a laptop computer to be delivered to my home today, but it hasn't arrived.” (Đáng lẽ hôm nay có một chiếc máy tính xách tay được giao đến nhà tôi, nhưng giờ vẫn chưa thấy.)\nParaphrase: it hasn't arrived (hàng vẫn chưa tới) = To inquire about a shipment (để hỏi về một kiện hàng được gửi)."
+   },
+   "69": {
+    "question": "Nhìn vào hình. Dòng nào trong phiếu đặt hàng bị sai?",
+    "options": {
+     "A": "Dòng 1",
+     "B": "Dòng 2",
+     "C": "Dòng 3",
+     "D": "Dòng 4"
+    },
+    "why": "Chọn (B) “Line 2”.\nDẫn chứng: “Oh, it's in Blacksfield.” (Ồ, nhà tôi ở Blacksfield.)\nParaphrase: in Blacksfield (ở Blacksfield) = Line 2 (dòng 2 đang ghi nhầm là Brenton)."
+   },
+   "70": {
+    "question": "Người phụ nữ nói ngày mai cô ấy sẽ làm gì?",
+    "options": {
+     "A": "Làm việc ở nhà",
+     "B": "Đến bưu điện",
+     "C": "Lên đường đi công tác",
+     "D": "Chuyển đến một căn hộ mới"
+    },
+    "why": "Chọn (A) “Working from home”.\nDẫn chứng: “I work from home tomorrow, so anytime is okay.” (Mai tôi làm việc ở nhà nên giờ nào cũng được.)\nParaphrase: I work from home tomorrow (mai tôi làm việc ở nhà) = Working from home (làm việc ở nhà)."
+   }
+  }
+ },
+ "T06-71-73": {
+  "turns": [
+   "Xin quý khách chú ý, đây là thông báo dành cho hành khách đang chờ lên tàu Express Train 2128 đi Washington D.C. Tàu hiện đã chạy đúng giờ trở lại, sau khi bị chậm do trục trặc thiết bị trước đó.",
+   "Mọi sửa chữa cần thiết đã được thực hiện để đảm bảo chuyến đi an toàn.",
+   "Mời hành khách đã có vé di chuyển ngay đến đường ray số 11, vì tàu sẽ vào ga chỉ trong vài phút nữa.",
+   "Hành khách có hành lý nặng có thể đến quầy vé để được hỗ trợ hành lý.",
+   "Thông báo gọi lên tàu lần cuối sẽ được phát ngay trước giờ khởi hành."
+  ],
+  "qs": {
+   "71": {
+    "question": "Người nói nhiều khả năng làm việc cho loại doanh nghiệp nào?",
+    "options": {
+     "A": "Một dịch vụ taxi",
+     "B": "Một công ty du lịch",
+     "C": "Một hãng hàng không",
+     "D": "Một công ty đường sắt"
+    },
+    "why": "Chọn (D) “A railway company”.\nDẫn chứng: “Attention, this is an announcement for passengers waiting to board Express Train 2128 to Washington D.C.” (Xin quý khách chú ý, đây là thông báo dành cho hành khách đang chờ lên tàu Express Train 2128 đi Washington D.C.)\nParaphrase: passengers waiting to board Express Train 2128 (hành khách đang chờ lên tàu Express Train 2128) = A railway company (một công ty đường sắt)."
+   },
+   "72": {
+    "question": "Điều gì đã gây ra sự chậm trễ?",
+    "options": {
+     "A": "Thiếu nhân viên",
+     "B": "Thiết bị hỏng",
+     "C": "Tắc đường",
+     "D": "Thời tiết xấu"
+    },
+    "why": "Chọn (B) “Broken equipment”.\nDẫn chứng: “The train is now operating on time, after an earlier equipment malfunction caused a delay.” (Tàu hiện đã chạy đúng giờ trở lại, sau khi bị chậm do trục trặc thiết bị trước đó.)\nParaphrase: an earlier equipment malfunction (trục trặc thiết bị trước đó) = Broken equipment (thiết bị hỏng)."
+   },
+   "73": {
+    "question": "Theo người nói, một số hành khách có thể nhận hỗ trợ đặc biệt bằng cách nào?",
+    "options": {
+     "A": "Xem một trang web",
+     "B": "Tải một ứng dụng di động",
+     "C": "Đến một quầy vé",
+     "D": "Gọi số chăm sóc khách hàng"
+    },
+    "why": "Chọn (C) “By visiting a ticket booth”.\nDẫn chứng: “Passengers with heavy baggage may report to the ticket booth for baggage assistance services.” (Hành khách có hành lý nặng có thể đến quầy vé để được hỗ trợ hành lý.)\nParaphrase: report to the ticket booth (đến quầy vé) = By visiting a ticket booth (bằng cách đến một quầy vé)."
+   }
+  }
+ },
+ "T06-74-76": {
+  "turns": [
+   "Như mọi người đều biết, phiên chợ nông sản cuối tuần mà chúng ta tổ chức lúc nào cũng đông khách.",
+   "Mọi người rất thích các loại rau quả tươi trồng tại địa phương và những món bánh nướng thơm ngon mà người bán bày ở đó.",
+   "Tuy vậy, tôi tin chúng ta có thể làm cho sự kiện này hay hơn nữa và thu hút thêm người tham dự.",
+   "Gần đây tôi có ghé chợ nông sản ở Greenville, và đó là một trải nghiệm tuyệt vời.",
+   "Có một ban nhạc chơi nhạc trực tiếp ở đó.",
+   "Thế nên tôi nghĩ, em trai tôi là một nhạc công tài năng, lại sống gần đây.",
+   "Tôi định gọi điện cho em ấy sau cuộc họp này."
+  ],
+  "qs": {
+   "74": {
+    "question": "Người nói đang bàn về loại sự kiện nào?",
+    "options": {
+     "A": "Một phiên chợ nông sản",
+     "B": "Một buổi mừng ngày lễ",
+     "C": "Một cuộc đua xe đạp",
+     "D": "Một lễ khai trương"
+    },
+    "why": "Chọn (A) “A farmers market”.\nDẫn chứng: “As you all know, the weekend farmers market that we organize is always well attended.” (Như mọi người đều biết, phiên chợ nông sản cuối tuần mà chúng ta tổ chức lúc nào cũng đông khách.)\nParaphrase: the weekend farmers market (phiên chợ nông sản cuối tuần) = A farmers market (một phiên chợ nông sản)."
+   },
+   "75": {
+    "question": "Vì sao người nói nói \"A live band was playing music\"?",
+    "options": {
+     "A": "Để hỏi cho rõ",
+     "B": "Để đưa ra một gợi ý",
+     "C": "Để gửi lời mời",
+     "D": "Để đính chính một giả định"
+    },
+    "why": "Chọn (B) “To make a suggestion”.\nDẫn chứng: “So I was thinking, my brother is a talented musician, and he lives nearby.” (Thế nên tôi nghĩ, em trai tôi là một nhạc công tài năng, lại sống gần đây.)\nParaphrase: my brother is a talented musician (em trai tôi là một nhạc công tài năng) = To make a suggestion (để đưa ra một gợi ý)."
+   },
+   "76": {
+    "question": "Người nói cho biết sẽ làm gì sau đó?",
+    "options": {
+     "A": "Xem lại một chính sách",
+     "B": "Phát tờ rơi",
+     "C": "Đăng bài lên mạng xã hội",
+     "D": "Gọi điện thoại"
+    },
+    "why": "Chọn (D) “Make a phone call”.\nDẫn chứng: “I plan to give him a call after this meeting.” (Tôi định gọi điện cho em ấy sau cuộc họp này.)\nParaphrase: give him a call (gọi điện cho em ấy) = Make a phone call (gọi điện thoại)."
+   }
+  }
+ },
+ "T06-77-79": {
+  "turns": [
+   "Chào buổi sáng, cảm ơn các bạn đã tham gia buổi đào tạo hôm nay về hệ thống mới dùng để theo dõi hoạt động sản xuất trong nhà xưởng.",
+   "Kể từ thứ Hai, mọi công nhân dây chuyền lắp ráp sẽ có một thiết bị thông minh được lắp tại chỗ làm việc.",
+   "Phương pháp mới này cho các bạn biết sắp có gì đi xuống dây chuyền và khi nào dây chuyền bị ùn, nhờ đó các bạn có thể xử lý cho phù hợp.",
+   "Ta hãy bắt đầu bằng việc bật thiết bị mẫu này lên.",
+   "Các bạn sẽ dùng mã số nhân viên của mình để đăng nhập vào hệ thống."
+  ],
+  "qs": {
+   "77": {
+    "question": "Thứ gì đang được đưa vào sử dụng?",
+    "options": {
+     "A": "Một mẫu thiết kế sản phẩm mới",
+     "B": "Một hệ thống theo dõi",
+     "C": "Một chiến dịch quảng cáo",
+     "D": "Một khoá học lấy chứng chỉ trực tuyến"
+    },
+    "why": "Chọn (B) “A monitoring system”.\nDẫn chứng: “Good morning, and thank you for participating in today's training on a new system to monitor factory floor production.” (Chào buổi sáng, cảm ơn các bạn đã tham gia buổi đào tạo hôm nay về hệ thống mới dùng để theo dõi hoạt động sản xuất trong nhà xưởng.)\nParaphrase: a new system to monitor factory floor production (hệ thống mới để theo dõi sản xuất trong nhà xưởng) = A monitoring system (một hệ thống theo dõi)."
+   },
+   "78": {
+    "question": "Theo người nói, thiết bị sẽ được đặt ở đâu?",
+    "options": {
+     "A": "Tại chỗ làm việc",
+     "B": "Trong căng tin",
+     "C": "Trên khung cửa",
+     "D": "Trong tủ đựng thiết bị"
+    },
+    "why": "Chọn (A) “At workstations”.\nDẫn chứng: “As of Monday, all assembly line workers will have a smart device installed at their workstations.” (Kể từ thứ Hai, mọi công nhân dây chuyền lắp ráp sẽ có một thiết bị thông minh được lắp tại chỗ làm việc.)\nParaphrase: installed at their workstations (được lắp tại chỗ làm việc của họ) = At workstations (tại chỗ làm việc)."
+   },
+   "79": {
+    "question": "Người nghe nhiều khả năng sẽ làm gì tiếp theo?",
+    "options": {
+     "A": "Ký một số phiếu đặt hàng",
+     "B": "Kiểm tra e-mail",
+     "C": "Nhập mã số nhân viên",
+     "D": "Tạo mật khẩu mới"
+    },
+    "why": "Chọn (C) “Enter their employee numbers”.\nDẫn chứng: “You will use your employee ID number to log into the system.” (Các bạn sẽ dùng mã số nhân viên của mình để đăng nhập vào hệ thống.)\nParaphrase: use your employee ID number to log into the system (dùng mã số nhân viên để đăng nhập vào hệ thống) = Enter their employee numbers (nhập mã số nhân viên)."
+   }
+  }
+ },
+ "T06-80-82": {
+  "turns": [
+   "Sứ mệnh của Modern Office Solutions là bảo vệ doanh nghiệp của bạn trước các rủi ro an ninh trên mạng.",
+   "Hãy tăng cường an ninh mạng ngay hôm nay để giữ an toàn cho hoạt động của bạn cũng như của khách hàng bạn.",
+   "Các kỹ thuật viên của chúng tôi thường xuyên tham gia đào tạo chuyên sâu để luôn cập nhật kiến thức và sẵn sàng giám sát mạng của bạn.",
+   "Nhưng đừng chỉ nghe chúng tôi nói.",
+   "Hãy vào trang web của chúng tôi và đọc cảm nhận từ những khách hàng hài lòng.",
+   "Và nhân lúc ở đó, hãy đăng ký một buổi tư vấn miễn phí với chuyên gia của chúng tôi."
+  ],
+  "qs": {
+   "80": {
+    "question": "Modern Office Solutions là gì?",
+    "options": {
+     "A": "Một nhà sản xuất đồ nội thất",
+     "B": "Một nhà cung cấp dịch vụ an ninh mạng",
+     "C": "Một cửa hàng văn phòng phẩm",
+     "D": "Một công ty tiếp thị trực tuyến"
+    },
+    "why": "Chọn (B) “A cybersecurity provider”.\nDẫn chứng: “Modern Office Solutions' mission is to protect your business from online security risks.” (Sứ mệnh của Modern Office Solutions là bảo vệ doanh nghiệp của bạn trước các rủi ro an ninh trên mạng.)\nParaphrase: protect your business from online security risks (bảo vệ doanh nghiệp của bạn trước các rủi ro an ninh trên mạng) = A cybersecurity provider (một nhà cung cấp dịch vụ an ninh mạng)."
+   },
+   "81": {
+    "question": "Người nói cho biết gì về một số nhân viên?",
+    "options": {
+     "A": "Họ làm việc tại nhà.",
+     "B": "Có thể liên hệ trực tiếp với họ.",
+     "C": "Họ luôn cập nhật các diễn biến trong ngành.",
+     "D": "Họ phục vụ 24 giờ mỗi ngày."
+    },
+    "why": "Chọn (C) “They stay current on industry developments.”.\nDẫn chứng: “Our technicians regularly attend specialized training to ensure they are up to date and ready to monitor your network.” (Các kỹ thuật viên của chúng tôi thường xuyên tham gia đào tạo chuyên sâu để luôn cập nhật kiến thức và sẵn sàng giám sát mạng của bạn.)\nParaphrase: ensure they are up to date (đảm bảo họ luôn cập nhật kiến thức) = They stay current on industry developments (họ luôn cập nhật các diễn biến trong ngành)."
+   },
+   "82": {
+    "question": "Người nghe có thể đăng ký để nhận gì?",
+    "options": {
+     "A": "Một buổi tư vấn miễn phí",
+     "B": "Bản dùng thử phần mềm",
+     "C": "Danh mục sản phẩm",
+     "D": "Một buổi hội thảo đào tạo"
+    },
+    "why": "Chọn (A) “A free consultation”.\nDẫn chứng: “And while you're there, sign up for a free consultation with one of our experts.” (Và nhân lúc ở đó, hãy đăng ký một buổi tư vấn miễn phí với chuyên gia của chúng tôi.)\nParaphrase: sign up for a free consultation (đăng ký một buổi tư vấn miễn phí) = A free consultation (một buổi tư vấn miễn phí)."
+   }
+  }
+ },
+ "T06-83-85": {
+  "turns": [
+   "Xin chào, tôi là Luis Molina, giám đốc kinh doanh của công ty mình.",
+   "Tháng trước, tôi đi dự một hội nghị về bán hàng ở New York.",
+   "Ngay khi về, tôi đã nộp bảng kê chi phí để được hoàn lại tiền đi lại, ăn uống và khách sạn.",
+   "Tôi đã nhớ gửi kèm ảnh chụp tất cả biên lai.",
+   "Bình thường tôi được hoàn tiền ngay, nhưng tôi đã nộp bảng kê từ hai tuần trước rồi.",
+   "Bạn gọi lại cho tôi được thì tốt quá.",
+   "Chiều nay tôi phải đào tạo mấy nhân viên mới, nên tôi muốn nói chuyện với bạn trong sáng nay hơn."
+  ],
+  "qs": {
+   "83": {
+    "question": "Người nói làm việc ở phòng ban nào?",
+    "options": {
+     "A": "Phát triển sản phẩm",
+     "B": "Nhân sự",
+     "C": "Bảo trì",
+     "D": "Kinh doanh"
+    },
+    "why": "Chọn (D) “Sales”.\nDẫn chứng: “Hello, this is Luis Molina, the director of sales here at the company.” (Xin chào, tôi là Luis Molina, giám đốc kinh doanh của công ty mình.)\nParaphrase: the director of sales (giám đốc kinh doanh) = Sales (kinh doanh)."
+   },
+   "84": {
+    "question": "Vì sao người nói nói \"I submitted the report two weeks ago\"?",
+    "options": {
+     "A": "Để trấn an",
+     "B": "Để chỉ ra một vấn đề",
+     "C": "Để đưa ra lý do bào chữa",
+     "D": "Để bày tỏ sự đồng tình"
+    },
+    "why": "Chọn (B) “To point out a problem”.\nDẫn chứng: “I'm usually reimbursed right away, but I submitted the report two weeks ago.” (Bình thường tôi được hoàn tiền ngay, nhưng tôi đã nộp bảng kê từ hai tuần trước rồi.)\nParaphrase: I'm usually reimbursed right away (bình thường tôi được hoàn tiền ngay) = To point out a problem (để chỉ ra một vấn đề)."
+   },
+   "85": {
+    "question": "Người nói sẽ làm gì vào buổi chiều?",
+    "options": {
+     "A": "Hướng dẫn một buổi đào tạo",
+     "B": "Họp với ban lãnh đạo cấp cao",
+     "C": "Đến gặp khách hàng",
+     "D": "Phỏng vấn xin việc một ứng viên"
+    },
+    "why": "Chọn (A) “Leading a training session”.\nDẫn chứng: “I'll be training some new employees this afternoon, so I'd prefer to talk to you this morning.” (Chiều nay tôi phải đào tạo mấy nhân viên mới, nên tôi muốn nói chuyện với bạn trong sáng nay hơn.)\nParaphrase: training some new employees (đào tạo mấy nhân viên mới) = Leading a training session (hướng dẫn một buổi đào tạo)."
+   }
+  }
+ },
+ "T06-86-88": {
+  "turns": [
+   "Chào mừng quý vị đến với hội chợ thời trang nam Dappas Summit tại Paris.",
+   "Trong vài ngày tới, quý vị sẽ được xem các mẫu của hàng trăm nhà thiết kế.",
+   "Gian triển lãm nổi bật sẽ giới thiệu những mẫu mới nhất của hãng thiết kế Trendsetter, cái tên gây tiếng vang lớn mùa này nhờ hoạ tiết và màu sắc táo bạo.",
+   "Tôi cũng xin mời quý vị cùng dự buổi thuyết giảng của Kota Adachi, giáo sư ngành thời trang, vào 6 giờ tối nay.",
+   "Hy vọng được gặp quý vị ở đó."
+  ],
+  "qs": {
+   "86": {
+    "question": "Hội chợ tập trung vào lĩnh vực gì?",
+    "options": {
+     "A": "Ô tô",
+     "B": "Quần áo",
+     "C": "Dụng cụ thể thao",
+     "D": "Hành lý"
+    },
+    "why": "Chọn (B) “Clothing”.\nDẫn chứng: “Welcome to the Dappas Summit Men's fashion trade show here in Paris.” (Chào mừng quý vị đến với hội chợ thời trang nam Dappas Summit tại Paris.)\nParaphrase: Men's fashion trade show (hội chợ thời trang nam) = Clothing (quần áo)."
+   },
+   "87": {
+    "question": "Người nói cho biết gì về Trendsetter?",
+    "options": {
+     "A": "Hãng đã tạo ra những thiết kế táo bạo.",
+     "B": "Hãng đang tuyển nhân viên mới.",
+     "C": "Hãng có văn phòng ở châu Âu.",
+     "D": "Hãng bán hàng chậm."
+    },
+    "why": "Chọn (A) “It has created bold designs.”.\nDẫn chứng: “The featured exhibit will showcase the latest from the design firm Trendsetter, which has made quite a splash this season with bold patterns and colors.” (Gian triển lãm nổi bật sẽ giới thiệu những mẫu mới nhất của hãng thiết kế Trendsetter, cái tên gây tiếng vang lớn mùa này nhờ hoạ tiết và màu sắc táo bạo.)\nParaphrase: bold patterns and colors (hoạ tiết và màu sắc táo bạo) = It has created bold designs (hãng đã tạo ra những thiết kế táo bạo)."
+   },
+   "88": {
+    "question": "Người nói mời người nghe làm gì vào buổi tối?",
+    "options": {
+     "A": "Mua một số món hàng",
+     "B": "Dùng thử một số sản phẩm",
+     "C": "Nghe một buổi thuyết giảng",
+     "D": "Xem một buổi trình diễn mẫu"
+    },
+    "why": "Chọn (C) “Listen to a lecture”.\nDẫn chứng: “I'd also like to invite you to join us for a lecture by Kota Adachi, professor of fashion, this evening at 6:00 p.m.” (Tôi cũng xin mời quý vị cùng dự buổi thuyết giảng của Kota Adachi, giáo sư ngành thời trang, vào 6 giờ tối nay.)\nParaphrase: join us for a lecture (cùng dự buổi thuyết giảng) = Listen to a lecture (nghe một buổi thuyết giảng)."
+   }
+  }
+ },
+ "T06-89-91": {
+  "turns": [
+   "Cảm ơn mọi người đã đến dự cuộc họp này.",
+   "Tôi đã mời tất cả quản lý ở khu vực phía nam đến đây hôm nay để cùng xem qua kết quả khảo sát khách hàng.",
+   "Tôi sẽ bắt đầu với những điểm chính quan trọng nhất.",
+   "Theo kết quả, khách hàng ở mọi địa điểm đều đánh giá rất cao các cơ sở của chúng ta về chất lượng món ăn, sự đa dạng của thực đơn và dịch vụ khách hàng.",
+   "Thực tế, điểm đánh giá của chúng ta ở ba hạng mục này cao nhất từ trước đến nay.",
+   "Để khen thưởng, mỗi quản lý sẽ được thêm một ngày nghỉ phép trong tháng này."
+  ],
+  "qs": {
+   "89": {
+    "question": "Mục đích của cuộc họp là gì?",
+    "options": {
+     "A": "Thu thập phản hồi của nhân viên",
+     "B": "Xem lại kết quả khảo sát khách hàng",
+     "C": "Bàn về việc mở rộng một địa điểm",
+     "D": "Thay đổi lịch làm việc"
+    },
+    "why": "Chọn (B) “To review customer-survey results”.\nDẫn chứng: “I've asked all managers from our southern region to be here today to go over the results of our customer survey.” (Tôi đã mời tất cả quản lý ở khu vực phía nam đến đây hôm nay để cùng xem qua kết quả khảo sát khách hàng.)\nParaphrase: go over the results of our customer survey (xem qua kết quả khảo sát khách hàng) = To review customer-survey results (để xem lại kết quả khảo sát khách hàng)."
+   },
+   "90": {
+    "question": "Người nghe nhiều khả năng làm việc cho loại doanh nghiệp nào?",
+    "options": {
+     "A": "Một địa điểm tổ chức hoà nhạc",
+     "B": "Một chuỗi nhà hàng",
+     "C": "Một khách sạn",
+     "D": "Một hãng hàng không"
+    },
+    "why": "Chọn (B) “A restaurant chain”.\nDẫn chứng: “According to the results, customers at all locations rated our establishments very highly for food quality, menu variety, and customer service.” (Theo kết quả, khách hàng ở mọi địa điểm đều đánh giá rất cao các cơ sở của chúng ta về chất lượng món ăn, sự đa dạng của thực đơn và dịch vụ khách hàng.)\nParaphrase: food quality, menu variety (chất lượng món ăn, sự đa dạng của thực đơn) = A restaurant chain (một chuỗi nhà hàng)."
+   },
+   "91": {
+    "question": "Theo người nói, người nghe sẽ được thưởng gì?",
+    "options": {
+     "A": "Thêm một ngày nghỉ phép",
+     "B": "Tăng lương",
+     "C": "Một bữa trưa đặt sẵn",
+     "D": "Một giấy khen thành tích"
+    },
+    "why": "Chọn (A) “An extra day of vacation”.\nDẫn chứng: “As a reward, each manager will receive an extra day of vacation this month.” (Để khen thưởng, mỗi quản lý sẽ được thêm một ngày nghỉ phép trong tháng này.)\nParaphrase: an extra day of vacation (thêm một ngày nghỉ phép) = An extra day of vacation (thêm một ngày nghỉ phép)."
+   }
+  }
+ },
+ "T06-92-94": {
+  "turns": [
+   "Chào mọi người. Tôi là giám đốc an ninh của Ngân hàng Emerson.",
+   "Tôi muốn thông báo với các bạn về một thay đổi sắp tới trong cách ra vào toà nhà.",
+   "Hiện tại, để mở khoá cửa trước, các bạn cần quẹt thẻ nhân viên.",
+   "Với quy trình mới, các bạn chỉ cần ấn ngón cái lên một thiết bị quét vân tay.",
+   "Có thể một số bạn đang nghĩ rằng mình thích giữ hệ thống hiện tại hơn, nhưng hãy cân nhắc điều này: năm ngoái có mười chín thẻ nhân viên bị mất.",
+   "Ngày mai, các thiết bị mới sẽ được lắp đặt, và chúng ta sẽ bắt đầu sử dụng vào tuần sau."
+  ],
+  "qs": {
+   "92": {
+    "question": "Người nói làm việc ở đâu?",
+    "options": {
+     "A": "Ở một cửa hàng bán lẻ",
+     "B": "Ở một ngân hàng",
+     "C": "Ở một bệnh viện",
+     "D": "Ở một hãng thông tấn"
+    },
+    "why": "Chọn (B) “At a bank”.\nDẫn chứng: “I'm the security director here at Emerson Bank.” (Tôi là giám đốc an ninh của Ngân hàng Emerson.)\nParaphrase: the security director here at Emerson Bank (giám đốc an ninh của Ngân hàng Emerson) = At a bank (ở một ngân hàng)."
+   },
+   "93": {
+    "question": "Vì sao người nói nói \"nineteen ID badges were lost last year\"?",
+    "options": {
+     "A": "Để giải thích lý do cho một thay đổi",
+     "B": "Để bày tỏ sự thất vọng",
+     "C": "Để xin lỗi về một sai sót",
+     "D": "Để hỏi xin góp ý"
+    },
+    "why": "Chọn (A) “To justify a change”.\nDẫn chứng: “Now, some of you might be thinking that you'd prefer to keep our current system, but consider this: nineteen ID badges were lost last year.” (Có thể một số bạn đang nghĩ rằng mình thích giữ hệ thống hiện tại hơn, nhưng hãy cân nhắc điều này: năm ngoái có mười chín thẻ nhân viên bị mất.)\nParaphrase: you'd prefer to keep our current system, but consider this (các bạn thích giữ hệ thống hiện tại hơn, nhưng hãy cân nhắc điều này) = To justify a change (để giải thích lý do cho một thay đổi)."
+   },
+   "94": {
+    "question": "Người nói cho biết điều gì sẽ diễn ra vào ngày mai?",
+    "options": {
+     "A": "Một số khách hàng sẽ đến.",
+     "B": "Một số buổi thảo luận nhóm sẽ được tổ chức.",
+     "C": "Một số thiết bị sẽ được lắp đặt.",
+     "D": "Một số phiếu khảo sát sẽ được thu lại."
+    },
+    "why": "Chọn (C) “Some equipment will be set up.”.\nDẫn chứng: “Tomorrow, the new devices will be installed, and we'll begin using them next week.” (Ngày mai, các thiết bị mới sẽ được lắp đặt, và chúng ta sẽ bắt đầu sử dụng vào tuần sau.)\nParaphrase: the new devices will be installed (các thiết bị mới sẽ được lắp đặt) = Some equipment will be set up (một số thiết bị sẽ được lắp đặt)."
+   }
+  }
+ },
+ "T06-95-97": {
+  "turns": [
+   "Magali, Lorenzo đây. Mình gọi về chiến dịch quảng cáo mà Astrava Industries đã thuê chúng ta làm.",
+   "Mình nghĩ chúng ta nên thay đổi kế hoạch ban đầu và chỉ tập trung vào báo in, vì ngân sách họ đưa sẽ không đủ để làm cả quảng cáo in lẫn quảng cáo truyền hình.",
+   "Dù sao thì mai là thứ Sáu và buổi sáng mình có vài việc đã hẹn, nhưng mình không nghĩ cuộc họp lúc 9 giờ sáng sẽ kéo dài trọn một tiếng, nên có lẽ chúng ta tranh thủ bàn chuyện này trước 10 giờ sáng được."
+  ],
+  "qs": {
+   "95": {
+    "question": "Người nói nhiều khả năng đang gọi cho ai?",
+    "options": {
+     "A": "Một khách hàng",
+     "B": "Một đồng nghiệp",
+     "C": "Một người xin việc",
+     "D": "Một nhà đầu tư tiềm năng"
+    },
+    "why": "Chọn (B) “A colleague”.\nDẫn chứng: “I'm calling about the advertising campaign Astrava Industries has hired us to do.” (Mình gọi về chiến dịch quảng cáo mà Astrava Industries đã thuê chúng ta làm.)\nParaphrase: has hired us to do (đã thuê chúng ta làm) = A colleague (một đồng nghiệp)."
+   },
+   "96": {
+    "question": "Vì sao người nói muốn thay đổi?",
+    "options": {
+     "A": "Ngân sách có hạn.",
+     "B": "Một diễn viên không tham gia được.",
+     "C": "Một địa điểm không thuận tiện.",
+     "D": "Đợt ra mắt sản phẩm bị hoãn."
+    },
+    "why": "Chọn (A) “A budget is limited.”.\nDẫn chứng: “I think we should make a change to our original plan and focus only on print media, because the budget they gave us just won't be enough to create both print and television ads.” (Mình nghĩ chúng ta nên thay đổi kế hoạch ban đầu và chỉ tập trung vào báo in, vì ngân sách họ đưa sẽ không đủ để làm cả quảng cáo in lẫn quảng cáo truyền hình.)\nParaphrase: the budget they gave us just won't be enough (ngân sách họ đưa sẽ không đủ) = A budget is limited (ngân sách có hạn)."
+   },
+   "97": {
+    "question": "Hãy nhìn vào hình. Người nói nghĩ sự kiện nào sẽ kéo dài chưa đến một giờ?",
+    "options": {
+     "A": "Buổi xét duyệt hồ sơ",
+     "B": "Cuộc họp với giám đốc tài chính",
+     "C": "Buổi thuyết trình cho khách hàng mới",
+     "D": "Buổi trình chiếu cho tiệc trưa thường niên"
+    },
+    "why": "Chọn (B) “A meeting with a finance manager”.\nDẫn chứng: “Anyway, tomorrow is Friday and I have some morning commitments, but I don't think my 9 a.m. meeting will take the full hour, so perhaps we can find time to discuss this before 10 a.m.” (Dù sao thì mai là thứ Sáu và buổi sáng mình có vài việc đã hẹn, nhưng mình không nghĩ cuộc họp lúc 9 giờ sáng sẽ kéo dài trọn một tiếng, nên có lẽ chúng ta tranh thủ bàn chuyện này trước 10 giờ sáng được.)\nParaphrase: my 9 a.m. meeting (cuộc họp lúc 9 giờ sáng của mình) = A meeting with a finance manager (cuộc họp với giám đốc tài chính, mục 9 giờ sáng trên hình)."
+   }
+  }
+ },
+ "T06-98-100": {
+  "turns": [
+   "Đây là WOAC, đài phát thanh yêu thích của bạn.",
+   "Đã đến giờ dự báo thời tiết địa phương.",
+   "Đầu tuần trời se lạnh và có mưa, nhưng sẽ nắng lên vừa kịp trận thứ tư trong loạt trận tranh chức vô địch của đội Midville Buccaneers.",
+   "Đội bóng quê nhà của chúng ta đến giờ đã chơi bóng chày rất tuyệt vời.",
+   "Tôi hy vọng sự thay đổi thời tiết này sẽ mang về cho chúng ta một chiến thắng lớn.",
+   "Nếu bạn không có vé xem trận đấu, hãy cùng đội ngũ WOAC đến nhà vòm chính ở Công viên Oak Street, nơi chúng tôi sẽ phát trực tiếp trận đấu trên ba màn hình lớn, bắt đầu lúc 2 giờ chiều."
+  ],
+  "qs": {
+   "98": {
+    "question": "Hãy nhìn vào hình. Trận thứ tư sẽ diễn ra khi nào?",
+    "options": {
+     "A": "Vào thứ Ba",
+     "B": "Vào thứ Tư",
+     "C": "Vào thứ Năm",
+     "D": "Vào thứ Sáu"
+    },
+    "why": "Chọn (C) “On Thursday”.\nDẫn chứng: “The week starts off cool and rainy, but becomes sunny just in time for game four of the Midville Buccaneers championship series.” (Đầu tuần trời se lạnh và có mưa, nhưng sẽ nắng lên vừa kịp trận thứ tư trong loạt trận tranh chức vô địch của đội Midville Buccaneers.)\nParaphrase: becomes sunny just in time for game four (nắng lên vừa kịp trận thứ tư) = On Thursday (vào thứ Năm, ngày nắng trên hình)."
+   },
+   "99": {
+    "question": "Người nói đang nói về môn thể thao nào?",
+    "options": {
+     "A": "Bóng chuyền",
+     "B": "Bóng bầu dục",
+     "C": "Bóng chày",
+     "D": "Bóng rổ"
+    },
+    "why": "Chọn (C) “Baseball”.\nDẫn chứng: “Our hometown team has played some fabulous baseball so far.” (Đội bóng quê nhà của chúng ta đến giờ đã chơi bóng chày rất tuyệt vời.)\nParaphrase: played some fabulous baseball (chơi bóng chày rất tuyệt vời) = Baseball (bóng chày)."
+   },
+   "100": {
+    "question": "Người nói gợi ý một số người nghe làm gì?",
+    "options": {
+     "A": "Đến một công viên",
+     "B": "Mang theo ô",
+     "C": "Dùng phương tiện công cộng",
+     "D": "Tải vé về điện thoại"
+    },
+    "why": "Chọn (A) “Go to a park”.\nDẫn chứng: “If you don't have tickets to the game, join the WOAC crew at the main pavilion in Oak Street Park, where we will live stream the game on three large screens, starting at 2:00 P.M.” (Nếu bạn không có vé xem trận đấu, hãy cùng đội ngũ WOAC đến nhà vòm chính ở Công viên Oak Street, nơi chúng tôi sẽ phát trực tiếp trận đấu trên ba màn hình lớn, bắt đầu lúc 2 giờ chiều.)\nParaphrase: join the WOAC crew at the main pavilion in Oak Street Park (cùng đội ngũ WOAC đến nhà vòm chính ở Công viên Oak Street) = Go to a park (đến một công viên)."
+   }
+  }
+ }
+}

@@ -43,7 +43,7 @@ export function AiSetup({ compact = false, onDone }) {
   };
   if (conf.key)
     return (
-      <div className={"wa-setup on" + (compact ? " compact" : "")}>
+      <div className="wa-setup">
         <div className="wa-setup-row">
           <span className="wa-dot" aria-hidden="true" />
           <b>Đã kết nối Gemini</b>
@@ -61,11 +61,12 @@ export function AiSetup({ compact = false, onDone }) {
           </select>
         </label>
         <div className="wa-setup-btns">
-          <button type="button" disabled={busy} onClick={() => run(conf.key)}>
+          <button type="button" className="wt-btn realm-sub" disabled={busy} onClick={() => run(conf.key)}>
             {busy ? <Loader2 size={14} className="wa-spin" /> : <RefreshCw size={14} />} Kiểm tra lại
           </button>
           <button
             type="button"
+            className="wt-btn realm-sub"
             onClick={() =>
               confirm(conf.synced ? "Gỡ API key khỏi máy này và khỏi Google Drive?\nCác máy khác đã nhận key qua Drive cũng sẽ tự gỡ ở lần đồng bộ sau." : "Gỡ API key khỏi máy này?") &&
               removeKey()
@@ -81,7 +82,7 @@ export function AiSetup({ compact = false, onDone }) {
       </div>
     );
   return (
-    <div className={"wa-setup" + (compact ? " compact" : "")}>
+    <div className="wa-setup">
       {!compact && (
         <ol className="wa-steps">
           <li>
@@ -95,7 +96,7 @@ export function AiSetup({ compact = false, onDone }) {
         </ol>
       )}
       <form
-        className="wa-keyrow"
+        className="wa-keyrow realm-sub"
         onSubmit={(e) => {
           e.preventDefault();
           run(key);
@@ -143,7 +144,7 @@ function KeySync() {
     else if (confirm("Xoá key khỏi Google Drive?\nMáy này vẫn giữ key. Các máy khác đã nhận key qua Drive sẽ tự gỡ ở lần đồng bộ sau.")) disableKeySync().catch(() => {});
   };
   return (
-    <div className={"wa-sync" + (ks.on ? " on" : "")}>
+    <div className={"wa-sync realm-sub" + (ks.on ? " on" : "")}>
       <label className="wa-sync-row">
         <span className="wa-sync-t">
           <b>Đồng bộ key qua Google Drive</b>
@@ -188,7 +189,7 @@ function FromDrive({ onDone }) {
   if (!ks.available || !ks.signedIn) return ks.note ? <SyncStatus ks={{ ...ks, on: false }} /> : null;
   return (
     <div className="wa-fromdrive">
-      <button type="button" disabled={ks.busy} onClick={() => fetchKeyFromDrive().then(() => onDone?.(), () => {})}>
+      <button type="button" className="wt-btn realm-sub" disabled={ks.busy} onClick={() => fetchKeyFromDrive().then(() => onDone?.(), () => {})}>
         {ks.busy ? <Loader2 size={14} className="wa-spin" /> : <CloudDownload size={14} />} Lấy key đã lưu trên Google Drive
       </button>
       <SyncStatus ks={{ ...ks, on: false }} />
@@ -200,7 +201,7 @@ function FromDrive({ onDone }) {
 export function AiStatus({ open, onToggle }) {
   const conf = useAiConf();
   return (
-    <button type="button" className={"wa-status" + (conf.key ? " on" : "") + (open ? " open" : "")} aria-expanded={open} onClick={onToggle}>
+    <button type="button" className={"wa-status wt-btn realm-sub" + (conf.key || open ? " on" : "")} aria-expanded={open} onClick={onToggle}>
       <Sparkles size={15} />
       <span>{conf.key ? <>AI chữa bài · <b>{modelName(conf)}</b></> : <>Kết nối AI chữa bài</>}</span>
     </button>
@@ -247,31 +248,31 @@ export function useAiReview({ id, text, build, onResult, label = "Chữa bằng 
   };
   const stale = entry && entry.text.trim() !== text.trim();
   const button = (
-    <button type="button" className="wa-run" disabled={busy || !text.trim()} onClick={run}>
+    <button type="button" className="btn ghost" disabled={busy || !text.trim()} onClick={run}>
       {busy ? <Loader2 size={15} className="wa-spin" /> : <Sparkles size={15} />} {busy ? "Đang chữa…" : entry && !stale ? "Chữa lại" : label}
     </button>
   );
   const panel = (
     <>
       {busy && (
-        <div className="wa-busy" role="status">
+        <div className="wa-busy realm-card is-plain" role="status">
           <Loader2 size={16} className="wa-spin" /> Gemini đang đọc bài của bạn…
-          <button type="button" onClick={() => ctl.current?.abort()}>
+          <button type="button" className="wt-btn realm-sub" onClick={() => ctl.current?.abort()}>
             Hủy
           </button>
         </div>
       )}
       {err && (err.code === "nokey" || err.code === "key") ? (
-        <div className="wa-need">
+        <div className="wa-need realm-card is-plain">
           <p>
             <Sparkles size={15} /> {err.message}
           </p>
           <AiSetup compact onDone={() => (setErr(null), setTimeout(run, 0))} />
         </div>
       ) : err ? (
-        <p className="wa-err wa-err-box" role="alert">
+        <p className="wa-err wa-err-box realm-card is-plain" role="alert">
           <AlertTriangle size={15} /> {err.message}{" "}
-          <button type="button" onClick={run}>
+          <button type="button" className="wt-btn realm-sub" onClick={run}>
             Thử lại
           </button>
         </p>
@@ -284,10 +285,11 @@ export function useAiReview({ id, text, build, onResult, label = "Chữa bằng 
 
 function ScoreBadge({ score, max }) {
   const r = score / max,
-    tone = r >= 0.85 ? "good" : r >= 0.5 ? "warn" : "bad";
+    tone = r >= 0.85 ? "good" : r >= 0.5 ? "warn" : "bad",
+    card = { good: "is-ok", warn: "is-warn", bad: "is-no" }[tone];
   const word = { good: "Tốt", warn: "Khá", bad: "Cần sửa" }[tone];
   return (
-    <div className={"wa-score " + tone} aria-label={`Điểm ${score} trên ${max}`}>
+    <div className={"wa-score realm-sub " + card} aria-label={`Điểm ${score} trên ${max}`}>
       <b>
         {score}
         <small>/{max}</small>
@@ -300,7 +302,7 @@ function ScoreBadge({ score, max }) {
 export function Diff({ a, b }) {
   const parts = wordDiff(a, b);
   return (
-    <p className="wa-diff" lang="en">
+    <p className="wa-diff realm-sub" lang="en">
       {parts.map((p, i) => {
         const sp = i > 0 && !/^[\n.,!?;:%)\]}]/.test(p.s) && !/\n$/.test(parts[i - 1].s) ? " " : "";
         const body = p.s.split(/(\n+)/).map((x, k) => (/^\n/.test(x) ? <br key={k} /> : x));
@@ -318,13 +320,13 @@ export function Diff({ a, b }) {
 function CopyBtn({ text }) {
   const [done, setDone] = useState(false);
   return (
-    <button type="button" className="wa-mini" onClick={() => navigator.clipboard?.writeText(text).then(() => (setDone(true), setTimeout(() => setDone(false), 1500)))} aria-label="Sao chép">
+    <button type="button" className="wa-mini realm-sub" onClick={() => navigator.clipboard?.writeText(text).then(() => (setDone(true), setTimeout(() => setDone(false), 1500)))} aria-label="Sao chép">
       {done ? <Check size={13} /> : <Copy size={13} />}
     </button>
   );
 }
 const SpeakBtn = ({ text }) => (
-  <button type="button" className="wa-mini" onClick={() => say(text)} aria-label="Nghe">
+  <button type="button" className="wa-mini realm-sub" onClick={() => say(text)} aria-label="Nghe">
     <Volume2 size={13} />
   </button>
 );
@@ -332,7 +334,7 @@ const SpeakBtn = ({ text }) => (
 export function AiResult({ res, text, stale, onRerun }) {
   const same = res.corrected.trim() === text.trim() || !res.corrected.trim();
   return (
-    <section className="wa-res" aria-label="Kết quả AI chữa bài">
+    <section className="wa-res realm-card is-plain" aria-label="Kết quả AI chữa bài">
       <header>
         <ScoreBadge score={res.score} max={res.max} />
         <div>
@@ -343,9 +345,9 @@ export function AiResult({ res, text, stale, onRerun }) {
         </div>
       </header>
       {stale && (
-        <p className="wa-stale">
+        <p className="wa-stale realm-sub is-warn">
           Bài đã sửa sau lần chữa này.{" "}
-          <button type="button" onClick={onRerun}>
+          <button type="button" className="wt-btn realm-sub" onClick={onRerun}>
             <Wand2 size={13} /> Chữa bản mới
           </button>
         </p>
@@ -354,12 +356,12 @@ export function AiResult({ res, text, stale, onRerun }) {
         <h5>
           Bản sửa của bạn <CopyBtn text={same ? text : res.corrected} />
         </h5>
-        {same ? <p className="wa-clean"><Check size={14} /> Không có lỗi cần sửa.</p> : <Diff a={text} b={res.corrected} />}
+        {same ? <p className="wa-clean realm-sub is-ok"><Check size={14} /> Không có lỗi cần sửa.</p> : <Diff a={text} b={res.corrected} />}
       </div>
       {res.edits.length > 0 && (
         <ul className="wa-edits">
           {res.edits.map((e, i) => (
-            <li key={i}>
+            <li key={i} className="realm-sub">
               <span className={"wa-kind k-" + e.kind}>{KIND[e.kind] || "Sửa"}</span>
               <span className="wa-fix" lang="en">
                 {e.from && <del>{e.from}</del>}
@@ -387,7 +389,7 @@ export function AiResult({ res, text, stale, onRerun }) {
           <h5>
             Viết tự nhiên hơn <SpeakBtn text={res.better} /> <CopyBtn text={res.better} />
           </h5>
-          <p lang="en">{res.better}</p>
+          <p className="realm-sub" lang="en">{res.better}</p>
         </div>
       )}
       {res.alternatives.length > 0 && (
@@ -403,7 +405,7 @@ export function AiResult({ res, text, stale, onRerun }) {
         </div>
       )}
       {res.tips.length > 0 && (
-        <ul className="wa-tips">
+        <ul className="wa-tips realm-sub is-warn">
           {res.tips.map((t, i) => (
             <li key={i}>
               <Lightbulb size={14} /> {t}
@@ -436,13 +438,17 @@ export function AiHint({ id, build }) {
   };
   return (
     <div className="wa-hint">
-      <button type="button" className="wa-run ghost" disabled={busy} onClick={run}>
+      <button type="button" className="wt-btn realm-sub" disabled={busy} onClick={run}>
         {busy ? <Loader2 size={14} className="wa-spin" /> : <Lightbulb size={14} />} {res ? "Gợi ý khác" : "AI gợi ý ý tưởng"}
       </button>
-      {setup && !hasAi() && <AiSetup compact onDone={() => (setSetup(false), run())} />}
+      {setup && !hasAi() && (
+        <div className="wa-hint-body realm-sub">
+          <AiSetup compact onDone={() => (setSetup(false), run())} />
+        </div>
+      )}
       {err && <p className="wa-err">{err}</p>}
       {res && (
-        <div className="wa-hint-body">
+        <div className="wa-hint-body realm-sub">
           {res.ideas.length > 0 && (
             <ul className="wa-ideas">
               {res.ideas.map((x, i) => (
@@ -453,7 +459,7 @@ export function AiHint({ id, build }) {
           {res.starters.length > 0 && (
             <ul className="wa-starters">
               {res.starters.map((s, i) => (
-                <li key={i}>
+                <li key={i} className="realm-sub">
                   <b lang="en">{s.en}</b>
                   <span>{s.vi}</span>
                 </li>

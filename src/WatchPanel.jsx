@@ -34,19 +34,19 @@ export function WatchPanel({ words, start, onOpen }) {
   return (
     <section className="watch-panel" aria-label="Từ cần chú ý">
       {weak.length > 0 && (
-        <div className="watch-block warn">
+        <div className="realm-card watch-block">
           <header>
-            <b>
-              <AlertTriangle size={16} /> Chưa thuộc · {weak.length}
-            </b>
-            <button onClick={() => start("flash", weak.map((x) => x.w))}>
+            <h2>
+              <AlertTriangle size={20} className="watch-warn" /> Chưa thuộc · {weak.length}
+            </h2>
+            <button className="rp-row-go" onClick={() => start("flash", weak.map((x) => x.w))}>
               <Target size={14} /> Ôn
             </button>
-            <button onClick={clearAllWeak} title="Xóa hết cảnh báo" aria-label="Xóa hết cảnh báo"><X size={14} /></button>
+            <button className="rp-row-go" onClick={clearAllWeak} title="Xóa hết cảnh báo" aria-label="Xóa hết cảnh báo"><X size={14} /></button>
           </header>
           <ul>
             {weak.slice(0, 40).map(({ w, n, ctx }) => (
-              <li key={w.id}>
+              <li key={w.id} className="realm-sub">
                 <button className="watch-word" onClick={() => onOpen(w)}>
                   <b>{w.w}</b>
                   <small>{w.vi}</small>
@@ -67,18 +67,18 @@ export function WatchPanel({ words, start, onOpen }) {
         </div>
       )}
       {often.length > 0 && (
-        <div className="watch-block often">
+        <div className="realm-card watch-block">
           <header>
-            <b>
-              <Search size={16} /> Hay tra · {often.length}
-            </b>
-            <button onClick={() => start("flash", often.map((x) => x.w))}>
+            <h2>
+              <Search size={20} /> Hay tra · {often.length}
+            </h2>
+            <button className="rp-row-go" onClick={() => start("flash", often.map((x) => x.w))}>
               <Target size={14} /> Ôn
             </button>
           </header>
           <ul>
             {often.slice(0, 40).map(({ w, n }) => (
-              <li key={w.id}>
+              <li key={w.id} className="realm-sub">
                 <button className="watch-word" onClick={() => onOpen(w)}>
                   <b>{w.w}</b>
                   <small>{w.vi}</small>

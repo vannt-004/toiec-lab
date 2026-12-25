@@ -2,6 +2,7 @@
 // - DialogueMode "Nhập vai hội thoại": hội thoại của Bài đọc và Part 3 Luyện nghe; người học viết lời của một vai.
 // - ExpressionMode "Viết với cụm từ": đặt câu với cụm từ, mẫu câu email/thông báo, cấu trúc ngữ pháp trong đề.
 // Cả hai dùng AI (Gemini) để chữa; không có AI vẫn luyện được (so với câu gốc / kiểm tra cục bộ).
+import { loadListen as loadListenData, viLoader } from "./listen/source.js";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Volume2, Eye, EyeOff, ChevronLeft, ChevronRight, RefreshCw, Check, Languages, MessagesSquare, RotateCcw, Shuffle, Repeat2, BookOpenText, Headphones } from "lucide-react";
 import { TOPIC_LIB } from "./topic-library.js";
@@ -55,17 +56,16 @@ const READ_DLG = Object.entries(TOPIC_LIB).flatMap(([topic, lib]) =>
 );
 let listenP = null;
 const loadListen = () =>
-  (listenP ??= import("./listen/data.json").then((m) =>
-    m.default.flatMap((t) =>
+  (listenP ??= loadListenData().then((data) =>
+    data.flatMap((t) =>
       t.items
         .filter((it) => it.part === 3 && it.turns?.length >= 3)
         .map((it) => ({ id: `l.${it.id}`, src: "listen", topic: it.topic || "other", title: `Test ${t.test} · Câu ${String(it.group || it.q).replace("-", "–")}`, item: it, lines: it.turns.map((x) => ({ s: x.s, en: x.t, vi: "" })) })),
     ),
   ));
-const VI_FILES = import.meta.glob("./listen/vi/T*.json", { import: "default" });
 async function withVi(conv) {
   if (conv.src !== "listen") return conv;
-  const f = VI_FILES[`./listen/vi/${conv.item.id.slice(0, 3)}.json`];
+  const f = viLoader(conv.item.id.slice(0, 3));
   if (!f) return conv;
   const v = (await f())?.[conv.item.id];
   return v?.turns ? { ...conv, lines: conv.lines.map((l, i) => ({ ...l, vi: v.turns[i] || "" })) } : conv;
@@ -167,25 +167,25 @@ export function DialogueMode() {
 
   const visible = conv ? conv.lines.slice(0, finished ? conv.lines.length : cur + 1) : [];
   return (
-    <div className="wr-grid">
-      <aside className="wr-side">
-        <div className="wr-seg wd-src" role="tablist" aria-label="Nguồn hội thoại">
-          <button type="button" role="tab" aria-selected={src === "read"} className={src === "read" ? "on" : ""} onClick={() => (setSrc("read"), setTopic(""), setCid(READ_DLG[0]?.id))}>
+    <div className="wt-grid">
+      <aside className="wt-side realm-card is-plain">
+        <div className="wt-seg wd-src" role="tablist" aria-label="Nguồn hội thoại">
+          <button type="button" role="tab" aria-selected={src === "read"} className={"wt-btn realm-sub" + (src === "read" ? " on" : "")} onClick={() => (setSrc("read"), setTopic(""), setCid(READ_DLG[0]?.id))}>
             <BookOpenText size={14} /> Bài đọc
           </button>
-          <button type="button" role="tab" aria-selected={src === "listen"} className={src === "listen" ? "on" : ""} onClick={() => (setSrc("listen"), setTopic(""), setCid(null))}>
+          <button type="button" role="tab" aria-selected={src === "listen"} className={"wt-btn realm-sub" + (src === "listen" ? " on" : "")} onClick={() => (setSrc("listen"), setTopic(""), setCid(null))}>
             <Headphones size={14} /> Part 3
           </button>
         </div>
         <TopicChips value={topic} onChange={(t) => (setTopic(t), setCid((t ? list.find((c) => c.topic === t) : list[0])?.id))} counts={counts} />
-        <p className="wr-hint">
+        <p className="wt-hint">
           Đã hoàn thành {list.filter((c) => store.done["dlg:" + c.id]).length}/{list.length} hội thoại
         </p>
-        <ul className="wr-tasks">
-          {src === "listen" && !listen && <li className="wr-hint">Đang tải hội thoại Part 3…</li>}
+        <ul className="wt-tasks">
+          {src === "listen" && !listen && <li className="wt-hint">Đang tải hội thoại Part 3…</li>}
           {shown.map((c) => (
             <li key={c.id}>
-              <button type="button" className={`${c.id === base?.id ? "on" : ""} ${store.done["dlg:" + c.id] ? "done" : ""}`} style={{ "--h": topicMeta(c.topic)?.hue }} onClick={() => pickConv(c.id)}>
+              <button type="button" className={`realm-sub ${c.id === base?.id ? "on" : ""} ${store.done["dlg:" + c.id] ? "done" : ""}`} style={{ "--h": topicMeta(c.topic)?.hue }} onClick={() => pickConv(c.id)}>
                 <i aria-hidden="true" />
                 <span>{c.title}</span>
                 {store.done["dlg:" + c.id] && <Check size={14} />}
@@ -195,12 +195,12 @@ export function DialogueMode() {
         </ul>
       </aside>
 
-      <section className="wr-main">
+      <section className="wt-main">
         {!conv ? (
-          <p className="wr-empty">Đang tải hội thoại…</p>
+          <p className="wt-empty realm-card">Đang tải hội thoại…</p>
         ) : (
           <>
-            <div className="wr-prompt wd-head" style={{ "--h": topicMeta(conv.topic)?.hue }}>
+            <div className="wt-prompt realm-card is-plain" style={{ "--h": topicMeta(conv.topic)?.hue }}>
               <small>
                 {conv.src === "listen" ? "Hội thoại Part 3" : "Hội thoại"} · {topicMeta(conv.topic)?.name || "Chủ đề khác"}
               </small>
@@ -208,7 +208,7 @@ export function DialogueMode() {
               <div className="wd-roles" role="radiogroup" aria-label="Chọn vai">
                 <span>Bạn nhập vai:</span>
                 {speakers.map((s) => (
-                  <button key={s} type="button" role="radio" aria-checked={role === s} className={role === s ? "on" : ""} onClick={() => setRole(s)}>
+                  <button key={s} type="button" role="radio" aria-checked={role === s} className={"wt-btn realm-sub" + (role === s ? " on" : "")} onClick={() => setRole(s)}>
                     {who(s).vi}
                   </button>
                 ))}
@@ -228,14 +228,14 @@ export function DialogueMode() {
               </div>
             </div>
 
-            <ol className="wd-chat" aria-label="Hội thoại">
+            <ol className="wd-chat realm-card is-plain" aria-label="Hội thoại">
               {visible.map((l, i) => {
                 const me = l.s === role;
                 if (!me)
                   return (
                     <li key={i} className="wd-line them">
                       <span className="wd-who">{who(l.s).vi}</span>
-                      <div className="wd-bubble">
+                      <div className="wd-bubble realm-sub">
                         <p lang="en">
                           {l.en}{" "}
                           <button type="button" className="wd-spk" onClick={() => say(l.en)} aria-label="Nghe câu này">
@@ -250,7 +250,7 @@ export function DialogueMode() {
                   return (
                     <li key={i} className="wd-line me now">
                       <span className="wd-who">Bạn · {who(l.s).vi}</span>
-                      <div className="wd-bubble">
+                      <div className="wd-bubble realm-sub">
                         {revealed[i] ? (
                           <p className="wd-orig" lang="en">
                             <small>Câu gốc</small> {l.en}{" "}
@@ -282,7 +282,7 @@ export function DialogueMode() {
                 return (
                   <li key={i} className="wd-line me">
                     <span className="wd-who">Bạn · {who(l.s).vi}</span>
-                    <div className="wd-bubble">
+                    <div className="wd-bubble realm-sub">
                       <p lang="en">{drafts[i]?.trim() || <em>(bỏ qua)</em>}</p>
                       <p className="wd-orig" lang="en">
                         <small>Câu gốc</small> {l.en}
@@ -295,13 +295,13 @@ export function DialogueMode() {
             </ol>
 
             {finished ? (
-              <div className="wd-done">
+              <div className="wd-done realm-card is-plain">
                 <MessagesSquare size={20} />
                 <div>
                   <b>Xong hội thoại!</b>
                   <small>Thử đổi vai để viết lời của người kia, hoặc chọn hội thoại khác.</small>
                 </div>
-                <button type="button" onClick={restart}>
+                <button type="button" className="btn ghost" onClick={restart}>
                   <RotateCcw size={14} /> Viết lại
                 </button>
                 {speakers.length > 1 && (
@@ -323,25 +323,26 @@ export function DialogueMode() {
                   extra={
                     <>
                       {!revealed[cur] && (
-                        <button type="button" onClick={reveal}>
+                        <button type="button" className="btn ghost" onClick={reveal}>
                           <Eye size={14} /> Xem câu gốc
                         </button>
                       )}
                       {ai.button}
                     </>
                   }
-                />
-                {revealed[cur] && !ai.entry && !ai.busy && text.trim() && self[cur] === undefined && (
-                  <div className="wd-self" role="group" aria-label="Tự đánh giá">
-                    <span>So với câu gốc, bạn đã nói đúng ý chưa?</span>
-                    <button type="button" onClick={() => judge(true)}>
-                      <Check size={14} /> Đúng ý
-                    </button>
-                    <button type="button" onClick={() => judge(false)}>
-                      Chưa đúng
-                    </button>
-                  </div>
-                )}
+                >
+                  {revealed[cur] && !ai.entry && !ai.busy && text.trim() && self[cur] === undefined && (
+                    <div className="wd-self realm-sub" role="group" aria-label="Tự đánh giá">
+                      <span>So với câu gốc, bạn đã nói đúng ý chưa?</span>
+                      <button type="button" className="wt-btn realm-sub" onClick={() => judge(true)}>
+                        <Check size={14} /> Đúng ý
+                      </button>
+                      <button type="button" className="wt-btn realm-sub" onClick={() => judge(false)}>
+                        Chưa đúng
+                      </button>
+                    </div>
+                  )}
+                </Editor>
                 {ai.panel}
               </>
             )}
@@ -447,7 +448,7 @@ export function ExpressionMode() {
     }),
     onResult: (r, ok) => logOnce("expr:" + key + ":" + seed, ok, "Viết với cụm từ"),
   });
-  if (!g) return <p className="wr-empty">Bộ nội dung này chưa có cụm từ, mẫu câu hay cấu trúc.</p>;
+  if (!g) return <p className="wt-empty realm-card">Bộ nội dung này chưa có cụm từ, mẫu câu hay cấu trúc.</p>;
   const check = () => {
     const c = checkExpression(value, src, x);
     setRes((r) => ({ ...r, [key]: c }));
@@ -455,19 +456,19 @@ export function ExpressionMode() {
   };
   const done = round.filter((it) => res[`${src}:${it.k}`] && passed(res[`${src}:${it.k}`])).length;
   return (
-    <div className="wr-grid">
-      <aside className="wr-side">
-        <div className="wr-seg wx-src" role="tablist" aria-label="Loại ngữ liệu">
+    <div className="wt-grid">
+      <aside className="wt-side realm-card is-plain">
+        <div className="wt-seg wx-src" role="tablist" aria-label="Loại ngữ liệu">
           {SOURCES.map(([k, l]) => (
-            <button key={k} type="button" role="tab" aria-selected={src === k} className={src === k ? "on" : ""} onClick={() => (setSrc(k), setGid(data[k].groups[0]?.id))}>
+            <button key={k} type="button" role="tab" aria-selected={src === k} className={"wt-btn realm-sub" + (src === k ? " on" : "")} onClick={() => (setSrc(k), setGid(data[k].groups[0]?.id))}>
               {l}
             </button>
           ))}
         </div>
-        <ul className="wr-tasks">
+        <ul className="wt-tasks">
           {groups.map((x) => (
             <li key={x.id}>
-              <button type="button" className={x.id === g.id ? "on" : ""} onClick={() => setGid(x.id)}>
+              <button type="button" className={"realm-sub" + (x.id === g.id ? " on" : "")} onClick={() => setGid(x.id)}>
                 <span>{x.label}</span>
                 <small>{x.items.filter(usable(src)).length}</small>
               </button>
@@ -476,26 +477,26 @@ export function ExpressionMode() {
         </ul>
       </aside>
 
-      <section className="wr-main">
-        <div className="wr-dots" role="tablist" aria-label="Các câu trong bộ">
+      <section className="wt-main">
+        <div className="wt-dots realm-card is-plain" role="tablist" aria-label="Các câu trong bộ">
           {round.map((it, i) => {
             const r = res[`${src}:${it.k}`];
             return (
-              <button key={it.k} type="button" role="tab" aria-selected={i === idx} className={`${i === idx ? "on" : ""} ${r ? (passed(r) ? "pass" : "fail") : ""}`} onClick={() => setIdx(i)}>
+              <button key={it.k} type="button" role="tab" aria-selected={i === idx} className={`realm-sub ${i === idx ? "on" : ""} ${r ? (passed(r) ? "is-ok" : "is-no") : ""}`} onClick={() => setIdx(i)}>
                 {i + 1}
               </button>
             );
           })}
-          <span className="wr-hint wx-score">
+          <span className="wt-hint wx-score">
             Đạt {done}/{round.length}
           </span>
-          <button type="button" className="wr-ghost" onClick={() => setSeed((s) => s + 1)} title="Lấy 5 mục khác trong nhóm">
+          <button type="button" className="wt-btn realm-sub" onClick={() => setSeed((s) => s + 1)} title="Lấy 5 mục khác trong nhóm">
             <RefreshCw size={14} /> Bộ mới
           </button>
         </div>
         {x && (
           <>
-            <div className="wr-prompt wx-card">
+            <div className="wt-prompt realm-card is-plain">
               <small>
                 {SOURCES.find((s) => s[0] === src)[1]} · {g.label}
               </small>
@@ -509,17 +510,17 @@ export function ExpressionMode() {
                 <span>
                   Gợi ý bối cảnh: <b>{topic?.name}</b>
                 </span>
-                <button type="button" className="wa-mini" onClick={() => setCtx((c) => c + 1)} aria-label="Đổi bối cảnh gợi ý">
+                <button type="button" className="wa-mini realm-sub" onClick={() => setCtx((c) => c + 1)} aria-label="Đổi bối cảnh gợi ý">
                   <Shuffle size={13} />
                 </button>
                 {x.ex && (
-                  <button type="button" className="wx-ex-btn" onClick={() => setEx(!ex)}>
+                  <button type="button" className="wt-btn realm-sub" onClick={() => setEx(!ex)}>
                     {ex ? <EyeOff size={13} /> : <Eye size={13} />} {ex ? "Ẩn ví dụ" : "Xem ví dụ trong đề"}
                   </button>
                 )}
               </div>
               {ex && x.ex && (
-                <p className="wx-ex" lang="en">
+                <p className="wx-ex realm-sub" lang="en">
                   {stripHtml(x.ex)}{" "}
                   <button type="button" className="wd-spk" onClick={() => say(stripHtml(x.ex))} aria-label="Nghe ví dụ">
                     <Volume2 size={13} />
@@ -527,11 +528,12 @@ export function ExpressionMode() {
                 </p>
               )}
             </div>
-            <Editor key={key} value={value} onChange={(v) => setText((t) => ({ ...t, [key]: v }))} rows={3} placeholder="Viết câu của bạn tại đây…" onCheck={check} extra={ai.button} />
-            {res[key] && <Feedback checks={res[key]} note="Máy chỉ kiểm tra cụm/khung câu, độ dài và dấu câu. Bấm “Chữa bằng AI” để biết câu đã đúng ngữ pháp và tự nhiên chưa." />}
+            <Editor key={key} value={value} onChange={(v) => setText((t) => ({ ...t, [key]: v }))} rows={3} placeholder="Viết câu của bạn tại đây…" onCheck={check} extra={ai.button}>
+              {res[key] && <Feedback checks={res[key]} note="Máy chỉ kiểm tra cụm/khung câu, độ dài và dấu câu. Bấm “Chữa bằng AI” để biết câu đã đúng ngữ pháp và tự nhiên chưa." />}
+            </Editor>
             {ai.panel}
-            <div className="wr-nav">
-              <button type="button" disabled={idx === 0} onClick={() => setIdx(idx - 1)}>
+            <div className="wt-nav realm-card is-plain">
+              <button type="button" className="btn ghost" disabled={idx === 0} onClick={() => setIdx(idx - 1)}>
                 <ChevronLeft size={15} /> Câu trước
               </button>
               <button type="button" className="wr-primary" disabled={idx === round.length - 1} onClick={() => setIdx(idx + 1)}>

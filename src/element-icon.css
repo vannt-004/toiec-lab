@@ -1,0 +1,53 @@
+/* Icon Ngũ hành (element-icon.js). Đơn vị cqw: hạt và quãng bay co giãn theo cỡ icon. */
+.ei { position: relative; display: block; width: 100%; aspect-ratio: 1; container-type: inline-size; pointer-events: none; }
+.ei .ei-art { position: absolute; inset: 0; display: block; width: 100%; height: 100%; overflow: visible; }
+ei-glow, ei-bit { position: absolute; display: block; pointer-events: none; }
+
+ei-glow { inset: -14%; border-radius: 50%; background: radial-gradient(closest-side, var(--ei-glow), transparent); opacity: 0.6; }
+.ei[data-ei="hoa"]  { --ei-glow: rgb(255 150 40 / 0.5); }
+.ei[data-ei="thuy"] { --ei-glow: rgb(72 180 240 / 0.42); }
+.ei[data-ei="moc"]  { --ei-glow: rgb(110 222 138 / 0.34); }
+.ei[data-ei="kim"]  { --ei-glow: rgb(170 195 230 / 0.42); }
+.ei[data-ei="tho"]  { --ei-glow: rgb(244 190 97 / 0.4); }
+/* Thủy: quầng dẹt dưới đáy như bóng đổ xanh. */
+.ei[data-ei="thuy"] ei-glow { inset: 62% 8% -10%; }
+
+ei-bit { width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); border-radius: 50%; opacity: 0; }
+.ei[data-ei="hoa"] ei-bit { background: #ff8a1f; }
+.ei[data-ei="hoa"] ei-bit:nth-of-type(even) { background: #ffc42e; }
+.ei[data-ei="thuy"] ei-bit { box-sizing: border-box; border: 0.9cqw solid rgb(255 255 255 / 0.9); background: rgb(202 240 248 / 0.45); }
+.ei[data-ei="moc"] ei-bit { background: #c5dc4a; }
+.ei[data-ei="tho"] ei-bit { background: #e9b949; }
+.ei[data-ei="kim"] ei-bit { border-radius: 0; background: #f2cf5b; opacity: 0.85; clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%); }
+
+@media (prefers-reduced-motion: no-preference) {
+  ei-glow { animation: ei-breathe 3.2s ease-in-out infinite; }
+  ei-bit { animation: ei-rise var(--t) ease-out var(--d) infinite; }
+  .ei[data-ei="kim"] ei-bit { opacity: 0; animation: ei-twinkle 3s ease-in-out var(--d) infinite; }
+
+  .ei .ei-out { transform-box: fill-box; transform-origin: 50% 100%; animation: ei-flicker 2.8s ease-in-out infinite; }
+  .ei .ei-mid, .ei .ei-core { transform-box: fill-box; transform-origin: 50% 100%; animation: ei-lick 2.2s ease-in-out infinite; }
+  .ei .ei-core { animation-duration: 1.7s; animation-direction: reverse; }
+  .ei .ei-w1 { animation: ei-wave 4.6s ease-in-out infinite alternate; }
+  .ei .ei-w2 { animation: ei-wave 3.6s ease-in-out infinite alternate-reverse; }
+  .ei .ei-sheen { animation: ei-sheen 3s ease-in-out infinite; }
+  .ei .ei-amber { transform-box: fill-box; transform-origin: center; animation: ei-pulse 3.4s ease-in-out infinite; }
+  .ei[data-ei="moc"] .ei-art { transform-origin: 48.5% 90%; animation: ei-sway 5s ease-in-out infinite; }
+  .ei[data-ei="tho"] .ei-art { transform-origin: 50% 87%; animation: ei-stand 5s ease-in-out infinite; }
+}
+@keyframes ei-breathe { 0%, 100% { opacity: 0.5; transform: scale(0.94); } 50% { opacity: 1; transform: scale(1.04); } }
+@keyframes ei-rise {
+  0% { opacity: 0; transform: none; }
+  20% { opacity: 0.95; }
+  35% { transform: translate(var(--sway), calc(var(--up) * 0.35)); }
+  70% { opacity: 0.6; transform: translate(calc(var(--sway) * -0.7), calc(var(--up) * 0.7)) scale(0.85); }
+  100% { opacity: 0; transform: translate(calc(var(--sway) * 0.5), var(--up)) scale(0.5); }
+}
+@keyframes ei-twinkle { 0%, 45%, 100% { opacity: 0; transform: scale(0.2) rotate(0); } 20% { opacity: 1; transform: scale(1) rotate(45deg); } }
+@keyframes ei-flicker { 0%, 100% { transform: skewX(-1.6deg); } 50% { transform: skewX(1.6deg) scaleY(1.025); } }
+@keyframes ei-lick { 50% { transform: scale(0.96, 1.06); } }
+@keyframes ei-wave { from { transform: translateX(-26px); } to { transform: translateX(22px); } }
+@keyframes ei-sheen { 0%, 25% { transform: translateX(-150px); } 75%, 100% { transform: translateX(150px); } }
+@keyframes ei-pulse { 0%, 100% { opacity: 0.55; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.15); } }
+@keyframes ei-sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+@keyframes ei-stand { 50% { transform: scale(1.022); } }

@@ -6,14 +6,13 @@
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --test src/model.test.js src/listen/model.test.js src/listen/vocab.test.js src/listen/vi.test.js src/ai-key-plan.test.js src/reading/vi.test.js",
+    "test": "node --test src/model.test.js src/listen/model.test.js src/listen/vocab.test.js src/listen/vi.test.js src/ai-key-plan.test.js src/reading/vi.test.js src/realm-power.test.js src/ets2027.test.js",
     "data": "node build.cjs",
     "import:collections": "node tools/import-collections.cjs"
   },
   "dependencies": {
-    "lottie-web": "^5.13.0",
+    "lottie-react": "^3.1.2",
     "lucide-react": "^0.468.0",
-    "pixi.js": "^8.24.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "two.js": "^0.8.26"

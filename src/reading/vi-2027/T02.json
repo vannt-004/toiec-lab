@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Để bảo đảm sự riêng tư của khách hàng, Lucentia Technologies lưu trữ dữ liệu tài khoản trong một cơ sở dữ liệu được mã hoá.",
+   "opts": [
+    "(v, số ít) lưu trữ",
+    "(V-ing) đang lưu trữ",
+    "(n) sự lưu trữ, chỗ chứa",
+    "(adj) có thể cất trữ"
+   ]
+  },
+  "102": {
+   "q": "Sau khi ông Ito hoàn thành bản phân tích thị trường, giám đốc điều hành đã yêu cầu ông trình bày các kết quả.",
+   "opts": [
+    "(pron) ông ấy (chủ ngữ)",
+    "(adj sở hữu) của ông ấy",
+    "(pron) ông ấy (tân ngữ)",
+    "(pron phản thân) chính ông ấy"
+   ]
+  },
+  "103": {
+   "q": "Bà Ueno sẽ phỏng vấn từng ứng viên trong danh sách rút gọn, mỗi người 30 phút, vào chiều thứ Sáu.",
+   "opts": [
+    "(v) bổ nhiệm",
+    "(v) thăng chức; quảng bá",
+    "(v) phỏng vấn",
+    "(v) giới thiệu, đề xuất"
+   ]
+  },
+  "104": {
+   "q": "Bà Lopez đã nộp cả biên lai khách sạn bản gốc và đơn xin hoàn tiền.",
+   "opts": [
+    "(conj) hoặc",
+    "(conj) nhưng",
+    "(conj) cũng không",
+    "(conj) và"
+   ]
+  },
+  "105": {
+   "q": "Tansora Foods đã lập trình cho hệ thống theo dõi của mình cập nhật mức hàng tồn kho mỗi giờ.",
+   "opts": [
+    "(V2/V3) đã cập nhật; được cập nhật",
+    "(v, số ít) cập nhật",
+    "(to V) để cập nhật",
+    "(v, hiện tại tiếp diễn) đang cập nhật"
+   ]
+  },
+  "106": {
+   "q": "Tất cả hồ sơ bệnh nhân tại phòng khám của bác sĩ Cho đã được số hoá thành công vào tuần trước.",
+   "opts": [
+    "(v, bị động hiện tại, số ít) được số hoá",
+    "(v, bị động tương lai) sẽ được số hoá",
+    "(to V, bị động) để được số hoá",
+    "(v, bị động quá khứ, số nhiều) đã được số hoá"
+   ]
+  },
+  "107": {
+   "q": "Để đáp ứng nhu cầu ngày càng tăng, ông Verma quyết định mua thêm trà có hương vị để dự trữ cho quán cà phê.",
+   "opts": [
+    "(v) mua",
+    "(v) tiến hành",
+    "(v) giải thích",
+    "(v) tuân theo"
+   ]
+  },
+  "108": {
+   "q": "Màn hình thông báo chuyến khởi hành đã được chỉnh sửa nhanh chóng để thể hiện giờ bay bị trễ.",
+   "opts": [
+    "(adj) nhanh",
+    "(adv) nhanh chóng",
+    "(adj, so sánh hơn) nhanh hơn",
+    "(n) sự nhanh nhẹn"
+   ]
+  },
+  "109": {
+   "q": "Bà Fujimoto đã chọn cách phối màu tươi sáng cho đồ trang trí sự kiện hằng năm của công ty.",
+   "opts": [
+    "(adj) còn trống",
+    "(adj) tươi sáng",
+    "(adj) lớn, quan trọng",
+    "(adj) bền"
+   ]
+  },
+  "110": {
+   "q": "Ông Qureshi đã sắp xếp hồ sơ nhân viên theo thứ tự chữ cái trong tập hồ sơ nhân sự.",
+   "opts": [
+    "(n) bảng chữ cái",
+    "(adj) theo thứ tự chữ cái",
+    "(adv) theo thứ tự chữ cái",
+    "(v) xếp theo thứ tự chữ cái"
+   ]
+  },
+  "111": {
+   "q": "Các nhân viên bảo trì đã sửa cửa tự động và kiểm tra chúng trước khi mở lại lối vào.",
+   "opts": [
+    "(pron) chúng, họ (chủ ngữ)",
+    "(pron) chúng, họ (tân ngữ)",
+    "(adj sở hữu) của chúng, của họ",
+    "(pron sở hữu) cái của họ"
+   ]
+  },
+  "112": {
+   "q": "Đơn hàng của khách không thể được xử lý nếu chưa thanh toán toàn bộ.",
+   "opts": [
+    "(prep) vào trong",
+    "(prep) dọc theo",
+    "(prep) vượt quá",
+    "(prep) không có"
+   ]
+  },
+  "113": {
+   "q": "Nuvexa Manufacturing đã chuyển sang dùng loại nhãn có thể chịu được nhiệt độ quá nóng hoặc quá lạnh.",
+   "opts": [
+    "(adj) cực độ, khắc nghiệt",
+    "(n) phần đầu mút",
+    "(n, số nhiều) các thái cực",
+    "(adv) cực kỳ"
+   ]
+  },
+  "114": {
+   "q": "Xe đưa đón sân bay của khách sạn chạy đều đặn vào các khung giờ sáng và tối, cả bảy ngày trong tuần.",
+   "opts": [
+    "(adv) nồng nhiệt",
+    "(adv) cẩn thận",
+    "(adv) trước đây",
+    "(adv) đều đặn, thường xuyên"
+   ]
+  },
+  "115": {
+   "q": "Không chắc phải làm tiếp như thế nào, bà Moreno đã xin giải thích rõ về yêu cầu đào tạo mới.",
+   "opts": [
+    "(n) sự giải thích rõ",
+    "(V2/V3) đã làm rõ",
+    "(v, số ít) làm rõ",
+    "(v) làm rõ"
+   ]
+  },
+  "116": {
+   "q": "Mỗi ống tiêu chuẩn do Vivaria Glassworks sản xuất dài đúng 25 xăng-ti-mét.",
+   "opts": [
+    "(adj) chính xác",
+    "(n) độ chính xác",
+    "(adv) đúng, một cách chính xác",
+    "(n) sự chính xác"
+   ]
+  },
+  "117": {
+   "q": "Nhân viên được yêu cầu liên hệ bà Wilson để tìm cách giải quyết bất cứ khi nào bị trùng lịch.",
+   "opts": [
+    "(adv) sau đó",
+    "(adv) như thế nào",
+    "(adv) do đó",
+    "(conj) bất cứ khi nào"
+   ]
+  },
+  "118": {
+   "q": "Ông Orvanta đã hỏi liệu người bán hàng có thể giao các màn hình máy tính mới chậm nhất vào thứ Sáu hay không.",
+   "opts": [
+    "(v khuyết thiếu) sẽ",
+    "(prep) với",
+    "(pron) cái gì, điều mà",
+    "(conj) liệu có … hay không"
+   ]
+  },
+  "119": {
+   "q": "Morentis Tours đã tiếp cận khách hàng mục tiêu của mình qua quảng cáo trên các tạp chí du lịch.",
+   "opts": [
+    "(adj) nhẹ",
+    "(n, dùng như adj) mục tiêu, được nhắm tới",
+    "(adj) dễ đọc",
+    "(adj) được định dạng"
+   ]
+  },
+  "120": {
+   "q": "Phòng khám Pelora dự kiến việc cải tạo phòng thí nghiệm sẽ mất từ hai đến ba tuần.",
+   "opts": [
+    "(prep) bên cạnh",
+    "(prep) giữa, trong khoảng từ",
+    "(prep) ngoại trừ",
+    "(prep) mặc dù"
+   ]
+  },
+  "121": {
+   "q": "Phòng tài chính cần có sự cho phép bằng văn bản trước khi xuất khoản thanh toán cuối cùng.",
+   "opts": [
+    "(v) cho phép, uỷ quyền",
+    "(adj, V3) được uỷ quyền",
+    "(to V) để cho phép",
+    "(n) sự cho phép, sự uỷ quyền"
+   ]
+  },
+  "122": {
+   "q": "Framelith đã cho dùng thử miễn phí phần mềm hoạt hình mới trước ngày ra mắt chính thức.",
+   "opts": [
+    "(n) dịch vụ",
+    "(n) sự dùng thử",
+    "(n) việc trả hàng; sự trở lại",
+    "(n) báo giá"
+   ]
+  },
+  "123": {
+   "q": "Bà Im đã đề nghị một cách bố trí linh hoạt hơn cho không gian làm việc chung trong toà nhà mới.",
+   "opts": [
+    "(V-ing) gập, co giãn",
+    "(adv) một cách linh hoạt",
+    "(adj) linh hoạt",
+    "(n) sự linh hoạt"
+   ]
+  },
+  "124": {
+   "q": "Tại triển lãm thương mại, Dalmont Appliances đã phát tờ quảng cáo giới thiệu các sản phẩm nhà bếp mới nhất của mình.",
+   "opts": [
+    "(n) hợp đồng",
+    "(n) gian hàng",
+    "(n) năng lượng; quyền lực",
+    "(n) tờ quảng cáo"
+   ]
+  },
+  "125": {
+   "q": "Nhân viên lễ tân tại khách sạn Cambria phải kiên nhẫn trả lời các câu hỏi của khách trong lúc làm thủ tục nhận phòng.",
+   "opts": [
+    "(adv) như nhiều người đã biết",
+    "(adv) có thể, có lẽ",
+    "(adv) nặng, nhiều",
+    "(adv) kiên nhẫn"
+   ]
+  },
+  "126": {
+   "q": "Trung tâm mua sắm Crystal thu hút nhiều khách hàng, mặc dù khu đỗ xe của nơi này khá nhỏ.",
+   "opts": [
+    "(conj) mặc dù",
+    "(prep) về",
+    "(conj) trừ khi",
+    "(phrase) sắp, sẽ"
+   ]
+  },
+  "127": {
+   "q": "Các kỹ sư của Krythos Automotive đã chế tạo một nguyên mẫu của mẫu xe điện mới trước khi bắt đầu sản xuất hàng loạt.",
+   "opts": [
+    "(n) nguyên mẫu",
+    "(n) quan hệ đối tác",
+    "(n) nguyên tắc",
+    "(n) tiền phạt, hình phạt"
+   ]
+  },
+  "128": {
+   "q": "Ứng dụng di động của Seldon Transit tự động tạo biên lai tiền vé sau mỗi chuyến đi hoàn tất.",
+   "opts": [
+    "(V-ing) đang tạo ra",
+    "(n) sự tạo ra; thế hệ",
+    "(v, số nhiều) tạo ra",
+    "(v, số ít) tạo ra"
+   ]
+  },
+  "129": {
+   "q": "Elaro Property Group đã lên lịch tháo dỡ một số vách ngăn văn phòng vào thứ Ba.",
+   "opts": [
+    "(v) tháo dỡ",
+    "(n) việc tháo dỡ",
+    "(V2/V3) đã tháo dỡ, được tháo dỡ",
+    "(adv) theo cách có thể tháo rời"
+   ]
+  },
+  "130": {
+   "q": "Bà Mehta đã đưa ra câu trả lời ngắn gọn vì mẫu đơn có ít chỗ trống để viết.",
+   "opts": [
+    "(adj) ngắn gọn, súc tích",
+    "(adj) trùng lặp, giống hệt",
+    "(adj) bảo mật",
+    "(adj) mang tính hợp tác"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Thông cáo báo chí",
+   "text": "Reimagine Supply ra mắt dòng ba lô làm từ vải tái chế\nBRISBANE (30 tháng 5) – Reimagine Supply, nhà sản xuất hàng hoá bền vững, đang ra mắt một dòng ba lô có chất vải làm từ chai nhựa tái chế. Bộ sưu tập có hai mẫu: một phiên bản nhỏ gọn và một phiên bản cỡ lớn. [131] Cả hai sẽ có ba màu để lựa chọn.\nGiám đốc điều hành Keith Madler cho biết dòng sản phẩm mới sẽ tạo nền tảng cho [132] sự đổi mới trong tương lai của công ty. Madler nói: \"Loại vải tái chế này bền, nhẹ và phù hợp để dùng hằng ngày.\n[133] Vải này cũng có thể được điều chỉnh cho hợp với mọi kiểu ba lô phổ biến. Vì vậy, không cần phải đánh đổi về kiểu dáng hay hiệu quả sử dụng.\"\nBa lô sẽ được bán trên mạng từ ngày 1 tháng 6. Khách hàng nên [134] đặt mua càng sớm càng tốt. Bộ sưu tập đầu tiên dự kiến sẽ nhanh chóng bán hết.",
+   "qs": {
+    "131": {
+     "opts": [
+      "Cả hai",
+      "Cái của tôi",
+      "Nhiều (cái)",
+      "Một cái khác"
+     ]
+    },
+    "132": {
+     "opts": [
+      "đổi mới",
+      "có tính đổi mới",
+      "sự đổi mới",
+      "một cách đổi mới"
+     ]
+    },
+    "133": {
+     "opts": [
+      "Chúng tôi sẽ chuyển những thứ này tới các cửa hàng vào tuần tới.",
+      "Vải này cũng có thể được điều chỉnh cho hợp với mọi kiểu ba lô phổ biến.",
+      "Văn phòng phẩm của chúng tôi được làm từ vật liệu thân thiện với môi trường.",
+      "Vải này hiếm khi được dùng để may quần áo."
+     ]
+    },
+    "134": {
+     "opts": [
+      "đặt mua",
+      "đến nơi",
+      "phản hồi",
+      "quảng cáo"
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Trích bản tin",
+   "text": "Chương trình cố vấn\nTháng tới, nhà xuất bản Dyndiva Publishing sẽ triển khai một chương trình cố vấn nội bộ nhằm tăng sự gắn kết của nhân viên và khuyến khích hợp tác giữa các phòng ban. Các biên tập viên, nhân viên sản xuất và chuyên viên tiếp thị giàu kinh nghiệm đã tình nguyện làm người cố vấn và sẽ chia sẻ chuyên môn của mình. Trong những tuần tới, [136] những người này sẽ được ghép cặp với các nhân viên đăng ký tham gia chương trình. Trong bốn tháng, người cố vấn sẽ giúp người tham gia phát triển kỹ năng nghề nghiệp và hiểu rõ hơn về các mảng khác nhau của công ty. Người tham gia sẽ được mời góp ý cho ban chỉ đạo chương trình cố vấn. Ban chỉ đạo sẽ xem xét góp ý của người tham gia. Sau đó, ban sẽ đề xuất những điểm cần cải thiện cho chương trình. [138] Một e-mail với thông tin chi tiết hơn sẽ được gửi vào tuần tới.",
+   "qs": {
+    "135": {
+     "opts": [
+      "tăng",
+      "sẽ tăng",
+      "để tăng",
+      "đã tăng (tính đến nay)"
+     ]
+    },
+    "136": {
+     "opts": [
+      "các yêu cầu",
+      "các công việc",
+      "các địa điểm",
+      "những người, cá nhân"
+     ]
+    },
+    "137": {
+     "opts": [
+      "cô ấy, bà ấy",
+      "nó (thay cho ban chỉ đạo)",
+      "chúng tôi (tân ngữ)",
+      "bạn, các bạn"
+     ]
+    },
+    "138": {
+     "opts": [
+      "Khảo sát nhân viên hằng năm hiện đã có.",
+      "Hạn nộp đơn thực tập đã kết thúc vào thứ Sáu.",
+      "Có thể thanh toán làm bốn đợt.",
+      "Một e-mail với thông tin chi tiết hơn sẽ được gửi vào tuần tới."
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Thông tin",
+   "text": "Thông tin về việc bỏ đồ điện tử\nĐồ điện tử cần được xử lý theo quy trình riêng và không nên bỏ lẫn với rác sinh hoạt thông thường. Cư dân Bridgefield có thể bỏ đồ điện tử cũ [139] một cách có trách nhiệm và miễn phí tại các điểm thu gom được chỉ định trên khắp thành phố. Một số điểm chỉ nhận đồ nhỏ như điện thoại di động và máy tính bảng. [140] Những điểm khác có thể xử lý đồ lớn hơn như ti vi và máy tính. Thông tin chi tiết về từng điểm có tại www.bridgefieldcity.com/e-waste.\nTrước khi mang [141] bất cứ thứ gì đến bỏ, vui lòng chắc chắn rằng thứ quý vị định bỏ thật sự là rác. Nếu thiết bị vẫn còn dùng được, quý vị hãy cân nhắc tặng nó cho một tổ chức từ thiện địa phương. Tốt hơn hết là kéo dài [142] tuổi thọ của đồ điện tử và giảm rác thải bất cứ khi nào có thể.",
+   "qs": {
+    "139": {
+     "opts": [
+      "một cách có trách nhiệm",
+      "có trách nhiệm",
+      "các trách nhiệm",
+      "trách nhiệm"
+     ]
+    },
+    "140": {
+     "opts": [
+      "Những đồ này nhìn chung vẫn hoạt động tốt.",
+      "Những điểm khác có thể xử lý đồ lớn hơn như ti vi và máy tính.",
+      "Kiểu sắp xếp này chỉ có khi hẹn trước.",
+      "Luôn kiểm tra số kiểu máy để chắc chắn thiết bị tương thích."
+     ]
+    },
+    "141": {
+     "opts": [
+      "mỗi, mọi (đứng trước danh từ)",
+      "xung quanh",
+      "ở gần",
+      "bất cứ thứ gì"
+     ]
+    },
+    "142": {
+     "opts": [
+      "tuổi thọ",
+      "bảo hành",
+      "hoạt động tiếp thị",
+      "sự phát triển"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "E-mail",
+   "text": "To: All staff\nFrom: Frank Carrilho\nDate: October 5\nChủ đề: Thực đơn mới\n\nDoanh số của Carrilho's Bistro đã giảm trong quý vừa qua. [143] Vì vậy, chúng tôi đã quyết định điều chỉnh thực đơn bữa trưa. Những thay đổi đáng kể mà các bạn cần biết gồm có việc thêm bánh mì kẹp thuần chay, bánh mì kẹp cá hồi nướng và một món tráng miệng đặc biệt mỗi ngày. [145] Chúng tôi cũng đã bỏ món bánh mì kẹp gà và món salad tôm.\nChúng tôi hy vọng những thay đổi này sẽ giúp cải thiện doanh số. Các bạn hãy dành chút thời gian làm quen với các món mới trong thực đơn trước ca làm tiếp theo. Chúng tôi muốn các bạn sẵn sàng trả lời mọi câu hỏi mà [146] khách hàng có thể đặt ra. Cảm ơn các bạn đã hợp tác và tận tâm trong lúc chúng ta thực hiện những thay đổi này.",
+   "qs": {
+    "143": {
+     "opts": [
+      "Trong khi đó",
+      "Vì vậy",
+      "Tuy nhiên, dù vậy",
+      "Ngược lại"
+     ]
+    },
+    "144": {
+     "opts": [
+      "của (chỉ thứ được thêm)",
+      "vì vậy",
+      "nơi mà",
+      "có (dạng V-ing)"
+     ]
+    },
+    "145": {
+     "opts": [
+      "Thời gian chờ sẽ ngắn hơn nếu bạn đặt bàn trên mạng.",
+      "Cà phê và trà hiện có tại quầy tự phục vụ cạnh khu buffet.",
+      "Có chỗ ngồi bên ngoài nếu phòng ăn hết chỗ.",
+      "Chúng tôi cũng đã bỏ món bánh mì kẹp gà và món salad tôm."
+     ]
+    },
+    "146": {
+     "opts": [
+      "sinh viên, học viên",
+      "khách hàng",
+      "nhân viên",
+      "ban quản lý"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Ingrid Meyer <imeyer@tanfield.de>\nFrom: Paolo Ferraro <paolo.ferraro@ansaldotextiles.it>\nDate: 6 May\nChủ đề: Sản phẩm mẫu\n\nKính gửi bà Meyer,\nCảm ơn bà đã yêu cầu các mẫu vải mới nhất cho dự án bọc nệm nội thất mà bà đang thực hiện cho trụ sở chính của Richter Automotive Manufacturing ở Munich. Chúng tôi đã gửi mẫu vải của ba màu bà chọn trong cuộc gọi tuần trước: xanh đá phiến, vàng cát nhạt và xanh rêu. Mỗi mẫu vải có một nhãn dán ở mặt sau ghi tên vải, hướng dẫn làm sạch và khổ vải hiện có.\nTrong hộp có kèm một bảng giá in sẵn để bà tham khảo. Xin lưu ý rằng bảng giá này thể hiện giá sỉ cho các đơn hàng số lượng lớn từ 120 mét trở lên. Nếu bà cần mẫu của màu nào khác hoặc có thắc mắc gì, vui lòng cho tôi biết.\nTrân trọng,\nPaolo Ferraro\nChuyên viên phụ trách khách hàng\nAnsaldo Textiles"
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Bà Meyer nhiều khả năng là ai?",
+     "opts": [
+      "Một tài xế giao hàng",
+      "Một nhà thiết kế nội thất",
+      "Một thợ sửa ô tô",
+      "Chủ một cơ sở giặt khô"
+     ]
+    },
+    "148": {
+     "q": "Điều gì được nêu về giá?",
+     "opts": [
+      "Giá có thể thương lượng.",
+      "Giá có hiệu lực trong một tuần.",
+      "Giá chỉ dành cho các đơn hàng lớn.",
+      "Giá được in trên từng mẫu."
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "Hoá đơn",
+     "text": "Valemont Enterprises\n1010 đường Atlantic\nLakeland, FL 33805\nSố hoá đơn: 55326\nDate: June 21\nBên thanh toán:\nBà Tala Morgan\nVăn phòng Quản lý Bất động sản\nBrookfield Apartments\n2118 Sylvester Court\nLakeland, FL 33816\nMô tả | Số lượng | Đơn giá | Thành tiền\nCây hoa | 18 units | $25.00 | $450.00\nViền bồn hoa | 25 pieces | $5.00 | $125.00\nĐá trang trí | 4 bao lớn | $70.00 | $280.00\nTạm tính | $855.00\nTư vấn tại chỗ | $40/giờ | $80.00\nGiảm giá cho khách hàng quay lại | -$35.00\nTổng tiền phải trả | $900.00\nGhi chú:\nHoá đơn này bao gồm chi phí cho một buổi tư vấn tại chỗ được tiến hành vào ngày 18 tháng 6.\nViệc giao hàng được lên lịch vào ngày 24 tháng 6, không tính thêm phí.\nHạn thanh toán là trong vòng 15 ngày kể từ ngày ghi trên hoá đơn."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Có thể suy ra điều gì về bà Morgan?",
+     "opts": [
+      "Bà là khách hàng lần đầu của Valemont Enterprises.",
+      "Bà nhận dịch vụ tư vấn vào ngày 21 tháng 6.",
+      "Bà đã đặt một đơn hàng cho Brookfield Apartments.",
+      "Bà đang thay sàn trong một toà nhà chung cư."
+     ]
+    },
+    "150": {
+     "q": "Điều gì được nêu về việc giao hàng?",
+     "opts": [
+      "Phí giao hàng là $35.",
+      "Việc giao hàng bị hoãn mười lăm ngày.",
+      "Đợt giao hàng kèm sản phẩm mẫu miễn phí.",
+      "Việc giao hàng sẽ diễn ra vào ngày 24 tháng 6."
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Trao đổi trực tuyến",
+     "text": "Cuộc trò chuyện trực tuyến\nEmma Kim (11:15 sáng): Chào Neha. Số áo thun in theo yêu cầu mà chúng ta sẽ phát tại gian hàng ở hội chợ thành phố đã về chưa?\nNeha Fernando (11:17 sáng): Tôi vừa nói chuyện với nhà cung cấp. Áo vẫn đang được in.\nEmma Kim (11:18 sáng): Sự kiện diễn ra vào thứ Bảy này đấy.\nNeha Fernando (11:20 sáng): Đúng vậy. Và chúng ta còn phải sắp xếp áo theo cỡ trước ít nhất một ngày.\nEmma Kim (11:22 sáng): Có tin gì nhớ báo tôi nhé. Chúng ta thật sự cần có áo chậm nhất là ngày mai.\nNeha Fernando (11:23 sáng): Tôi sẽ báo."
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Khách ghé gian hàng nhiều khả năng sẽ có thể làm gì?",
+     "opts": [
+      "Chơi một trò chơi",
+      "Nhận một món đồ miễn phí",
+      "Đăng ký vào danh sách nhận thư",
+      "Xem trình diễn sản phẩm"
+     ]
+    },
+    "152": {
+     "q": "Lúc 11:18 sáng, chị Kim ngụ ý gì khi viết \"The event is happening this Saturday\"?",
+     "opts": [
+      "Chị sắp đi công tác.",
+      "Chị không có thời gian gặp chị Fernando.",
+      "Chị chưa chốt danh sách hoạt động.",
+      "Chị lo ngại về sự chậm trễ."
+     ]
+    }
+   }
+  },
+  "153-154": {
+   "docs": [
+    {
+     "title": "Biên nhận",
+     "text": "Mainland Creek Supply\n275 đại lộ Ember\nDenver, CO 80202\n(303) 555-0128\nSố cửa hàng: 215\nSố quầy thu ngân: 02\nThu ngân: Lindsey Halls\nSố giao dịch: 423056\nDate: May 5\nMã sản phẩm | Mô tả | Số lượng | Thành tiền\n47381-A7 | Bộ lọc nước | 40 | $120.00\n88264-C3 | Kẹp ống | 50 | $85.00\n15608-B8 | Đầu nối bằng đồng thau | 15 | $195.00\n74022-F1 | Vòi sen cao cấp, hàng đặt chờ | 20 | $800.00\nPhí vận chuyển hàng đặt chờ | $50.00\nTạm tính | $1,250.00\nThuế | $112.50\nTổng tiền phải trả | $1,362.50\nSố thẻ tín dụng | ****5527\nSố tiền đã trừ | $1,362.50\nĐược trả hàng trong vòng 90 ngày kể từ ngày mua nếu có biên lai.\nChúng tôi phục vụ thế nào? Hãy làm khảo sát mức độ hài lòng của khách hàng tại www.mainlandcreeksupply.com/survey và nhận một phiếu giảm giá 10% gửi đến địa chỉ e-mail của bạn."
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Biên lai cho biết điều gì?",
+     "opts": [
+      "Các món hàng do cô Halls mua.",
+      "Kẹp ống được bán với giá giảm.",
+      "Một món hàng hiện không có sẵn trong kho.",
+      "Một số món hàng không được phép trả lại."
+     ]
+    },
+    "154": {
+     "q": "Khách hàng được đề nghị làm gì?",
+     "opts": [
+      "Đưa ra ý kiến phản hồi",
+      "Nói chuyện với quản lý",
+      "Dùng thử một sản phẩm mới",
+      "Gửi e-mail"
+     ]
+    }
+   }
+  },
+  "155-157": {
+   "docs": [
+    {
+     "title": "Bài đánh giá",
+     "text": "Đánh giá nhà hàng của cộng đồng\nKohu Corner\n★★★★★ (5 trên 5 sao)\nĐây là lần đầu tôi đến Kohu Corner, và tôi rất khuyên mọi người nên ghé quán. Ngay từ lúc tôi bước vào, cách bài trí đã khiến quán cà phê như một thế giới khác. Không gian bên trong là bản mô phỏng chân thực của một quán cà phê Nhật Bản đầu thế kỷ hai mươi. Những chi tiết được chăm chút khiến tôi dễ dàng quên mất mình đang ngồi trong một trung tâm mua sắm ở California.\nTuy thực đơn tập trung vào các món cà phê kiểu Nhật, các lựa chọn phong phú hơn nhiều so với những gì tôi mong đợi ở một quán nhỏ. Tôi đến ăn trưa cùng ba người bạn, và mỗi người gọi một món khác nhau. Ai cũng hài lòng với món mình chọn. Đồ uống gồm những loại quen thuộc ở quán cà phê, nhưng ly nào cũng được pha chế đặc biệt ngon.\nMột người bạn của tôi còn gọi món tráng miệng và thích nó không kém gì các món chính. Mọi thứ nhóm chúng tôi thử đều có chất lượng đồng đều. Tôi hết lòng khuyên mọi người đến Kohu Corner, và tôi mong được quay lại để nếm thử những món khác trong thực đơn.\n—Andrea Tran, 26 tháng 9"
+    }
+   ],
+   "qs": {
+    "155": {
+     "q": "Từ \"model\" ở đoạn 1, dòng 3, gần nghĩa nhất với",
+     "opts": [
+      "bản sao",
+      "hình dáng, con số",
+      "phương pháp",
+      "tiêu chuẩn"
+     ]
+    },
+    "156": {
+     "q": "Có thể suy ra điều gì về Kohu Corner?",
+     "opts": [
+      "Quán có trụ sở chính ở Nhật Bản.",
+      "Quán thuộc một chuỗi nhà hàng.",
+      "Quán nằm trong một trung tâm mua sắm.",
+      "Quán chỉ phục vụ bữa sáng và bữa trưa."
+     ]
+    },
+    "157": {
+     "q": "Có thể suy ra điều gì về thực đơn?",
+     "opts": [
+      "Thực đơn thay đổi hằng tuần.",
+      "Có thể xem thực đơn trên mạng.",
+      "Thực đơn có nhiều món để chọn.",
+      "Thực đơn có món ăn từ nhiều quốc gia."
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Thông cáo báo chí",
+     "text": "THÔNG CÁO PHÁT HÀNH NGAY\nLiên hệ: Andrew Scudd, andrewscudd@detmeyer.com\nATLANTA (9 tháng 5)—Detmeyer Media, nhà xuất bản tạp chí kỹ thuật số cho ngành dịch vụ ăn uống, đã ra mắt ấn phẩm trực tuyến đầu tiên dành riêng cho các cơ sở kinh doanh xe bán đồ ăn. Tờ tạp chí mới ra hằng tháng, Truck Scenes, gia nhập loạt ấn phẩm kỹ thuật số của công ty dành cho chủ cơ sở và người điều hành trong ngành dịch vụ ăn uống. [1]\nTruck Scenes sẽ đưa ra lời khuyên thiết thực về việc cải thiện dịch vụ và thu hút khách hàng. [2] Mỗi số báo cũng sẽ có một bài giới thiệu chuyên sâu về một cơ sở xe bán đồ ăn đã tạo được sự khác biệt so với các đối thủ. [3] Bài giới thiệu sẽ giải thích những ý tưởng và cách làm đứng sau thành công của người điều hành.\nNgười đăng ký cũng sẽ được dùng một diễn đàn trực tuyến dễ sử dụng, nơi chủ xe bán đồ ăn và khách hàng có thể trao đổi theo thời gian thực. [4] Để biết thêm thông tin, hãy truy cập trang web của chúng tôi tại www.detmeyer.com/truckscenes."
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Detmeyer Media chuyên về lĩnh vực gì?",
+     "opts": [
+      "Làm video quảng bá",
+      "Thiết kế chương trình đào tạo",
+      "Sản xuất ấn phẩm trực tuyến",
+      "Phát triển ứng dụng phần mềm"
+     ]
+    },
+    "159": {
+     "q": "Thông cáo báo chí nhắc đến nội dung nào có trong Truck Scenes?",
+     "opts": [
+      "Danh sách xe tải cũ đang rao bán",
+      "Bài giới thiệu các cơ sở ăn uống thành công",
+      "Công thức các món ăn đường phố được ưa chuộng",
+      "Bài phỏng vấn các tác giả nổi tiếng"
+     ]
+    },
+    "160": {
+     "q": "Câu sau phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? \"Đây là nơi lý tưởng để trao đổi thông tin về các xu hướng ăn uống và văn hoá xe bán đồ ăn.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.takehomesmiles.com/products\nTrang chủ – Giới thiệu – Sản phẩm – Đặt hàng\nTúi quà tặng của Take Home Smiles\nHãy giúp mỗi lần đến phòng khám kết thúc trong niềm vui với một trong ba loại túi quà tặng của chúng tôi, chắc chắn sẽ nâng cao trải nghiệm của bệnh nhân và hỗ trợ sức khoẻ răng miệng.\nTúi cao cấp: Mỗi túi gồm hai bàn chải đánh răng có thiết kế công thái học giúp cầm thoải mái, một tuýp kem đánh răng cỡ du lịch và một tuýp son dưỡng môi nhỏ. Có ngăn bên trong để đựng danh thiếp và có thể in riêng tối đa hai dòng chữ đen. Đơn hàng tối thiểu: 250 túi.\nTúi cho trẻ em: Được thiết kế cho trẻ từ 8 tuổi trở xuống. Mỗi túi gồm hai bàn chải đánh răng có cán to và một tuýp kem đánh răng. Có chỗ in nội dung theo yêu cầu, tối đa 72 ký tự. Đơn hàng tối thiểu: 250 túi.\nTúi đơn giản: Túi khoá kéo trong suốt, có nhiều kích cỡ. Được bán không kèm đồ bên trong để quý khách tự thêm món đồ của mình. Có ngăn bên ngoài để đựng danh thiếp và chỗ in năm dòng chữ riêng. Đơn hàng tối thiểu: 500 túi.\nChưa chắc loại túi nào đáp ứng tốt nhất nhu cầu của mình? Hãy gọi cho nhân viên chăm sóc khách hàng của chúng tôi theo số 708-555-0173."
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Loại cơ sở nào nhiều khả năng sẽ mua các sản phẩm được quảng cáo?",
+     "opts": [
+      "Một khách sạn",
+      "Một hiệu thuốc",
+      "Một phòng khám nha khoa",
+      "Một cửa hàng thực phẩm"
+     ]
+    },
+    "162": {
+     "q": "Các loại túi có điểm gì chung?",
+     "opts": [
+      "Chúng có kèm son dưỡng môi.",
+      "Chúng có thể được in chữ theo yêu cầu.",
+      "Chúng được thiết kế cho trẻ em.",
+      "Chúng có đơn hàng tối thiểu là 500 túi."
+     ]
+    },
+    "163": {
+     "q": "Vì sao người đọc nên gọi cho nhân viên hỗ trợ khách hàng?",
+     "opts": [
+      "Để làm thủ tục trả hàng",
+      "Để đặt hàng",
+      "Để trao đổi về các lựa chọn sản phẩm",
+      "Để hẹn một buổi tư vấn"
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.thrillix.com/who_we_are\nGiới thiệu – Đặt chỗ – Bảng vinh danh – Hỏi đáp\nTrải nghiệm những phòng thoát hiểm hay nhất thành phố tại Thrillix\nThrillix có những phòng thoát hiểm độc đáo, nơi bạn có thể thu thập manh mối, khám phá các căn phòng theo chủ đề và chạy đua với thời gian để giải bí ẩn.\nHãy chọn trong nhiều chủ đề khác nhau, gồm truy tìm kho báu, phòng thí nghiệm hoá học và nhiệm vụ thám hiểm vũ trụ. [1] Khi đặt ngày và giờ, bạn có thể tự chọn một chủ đề hoặc để chúng tôi chọn giúp. Chúng tôi cũng cho thuê trang phục theo chủ đề với phụ phí $5 mỗi người.\nVới các phòng ở cấp độ người mới, trung bình và chuyên gia, ai cũng có thử thách phù hợp với mình. [2] Bạn có thể tham gia một mình, theo nhóm nhỏ từ năm người trở xuống hoặc theo nhóm lớn từ sáu người trở lên. Trước khi vào phòng, người dẫn trò thân thiện sẽ giới thiệu câu chuyện, giải thích luật chơi và bật đồng hồ tính giờ. [3]\nLiệu bạn có nằm trong số những người thoát ra nhanh nhất tháng này không? Nếu có, bạn sẽ được nêu tên trên Bảng vinh danh trực tuyến của chúng tôi và được tặng một chiếc áo thun Thrillix. [4]\nHãy vào thẻ Đặt chỗ để giữ chỗ ngay hôm nay!"
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Có điều gì được nêu về Thrillix?",
+     "opts": [
+      "Nơi này tặng quà miễn phí cho mọi khách.",
+      "Nơi này mở cửa bảy ngày một tuần.",
+      "Nơi này tính thêm phí cho trang phục.",
+      "Nơi này giảm giá cho nhóm lớn."
+     ]
+    },
+    "165": {
+     "q": "Điều gì KHÔNG được nhắc đến như một phần công việc của người dẫn trò?",
+     "opts": [
+      "Trình bày hướng dẫn",
+      "Báo hiệu thời điểm bắt đầu",
+      "Kể một câu chuyện",
+      "Đưa ra gợi ý"
+     ]
+    },
+    "166": {
+     "q": "Có thể suy ra điều gì về Bảng vinh danh?",
+     "opts": [
+      "Bảng chỉ dành cho những người hoàn thành thử thách cấp chuyên gia.",
+      "Bảng có các hạng mục cho cá nhân, nhóm nhỏ và nhóm lớn.",
+      "Bảng được cập nhật hằng tháng.",
+      "Bảng mới được thêm gần đây."
+     ]
+    },
+    "167": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? \"Ngoài ra còn có các chủ đề đặc biệt được luân phiên thay đổi.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.oakmerepress.com/publishwithus\nXuất bản tác phẩm của bạn cùng Oakmere Press\nOakmere Press là bộ phận tự xuất bản của Oakmere Bookstore, được lập ra dành riêng cho các tác giả độc lập. Nền tảng này giúp cả người viết giàu kinh nghiệm lẫn người viết lần đầu xuất bản và phân phối sách qua một quy trình đơn giản, minh bạch. Tác giả có thể chọn trong nhiều định dạng sách in và sách điện tử, cùng một số hình thức phân phối, nhờ đó tiếp cận độc giả qua các nhà bán lẻ trực tuyến, hiệu sách và những kênh bán hàng khác.\nOakmere Press áp dụng hợp đồng xuất bản không độc quyền, cho phép tác giả làm việc với các nhà xuất bản khác nếu muốn. Tác giả giữ toàn quyền quyết định nội dung và giá bán, đồng thời được hưởng một phần doanh thu bán sách, trong đó có 70 phần trăm tiền bản quyền trên doanh số trực tuyến. Nền tảng cũng cung cấp thông tin chi tiết về doanh số và thu nhập, giúp tác giả hoàn thiện chiến lược quảng bá và bán sách của mình.\nĐể giúp những người muốn trở thành tác giả hiểu rõ hơn về quy trình xuất bản, Oakmere Press mở quyền tham gia Cộng đồng Oakmere Press, nơi những người viết đã xuất bản qua nền tảng này chia sẻ trải nghiệm thực tế và hiểu biết của mình. Để tham gia, hãy điền vào mẫu yêu cầu thông tin tại www.oakmerepress.com/community. Một điều phối viên cộng đồng sẽ liên hệ để cung cấp thêm thông tin và giúp kết nối người muốn trở thành tác giả với các thành viên tham gia cộng đồng."
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Có điều gì được nêu về Oakmere Press?",
+     "opts": [
+      "Đơn vị này do các tác giả nổi tiếng thành lập.",
+      "Đơn vị này phân phối sách qua nhiều kênh.",
+      "Đơn vị này dành cho những người viết giàu kinh nghiệm.",
+      "Đơn vị này chỉ xuất bản sách in."
+     ]
+    },
+    "169": {
+     "q": "Từ \"range\" ở đoạn 1, dòng 4, gần nghĩa nhất với",
+     "opts": [
+      "khoảng cách",
+      "sự đa dạng, nhiều loại",
+      "bếp lò",
+      "môi trường sống"
+     ]
+    },
+    "170": {
+     "q": "Oakmere Press KHÔNG mang lại lợi ích nào cho tác giả?",
+     "opts": [
+      "Sự linh hoạt để hợp tác với các nhà xuất bản khác",
+      "Được nhận một phần thu nhập từ doanh số",
+      "Dữ liệu về doanh số và thu nhập",
+      "Sự kiện ra mắt sách miễn phí"
+     ]
+    },
+    "171": {
+     "q": "Người viết có thể tham gia Cộng đồng Oakmere Press bằng cách nào?",
+     "opts": [
+      "Bằng cách tạo tài khoản trực tuyến",
+      "Bằng cách gửi e-mail cho một điều phối viên",
+      "Bằng cách điền vào mẫu trực tuyến",
+      "Bằng cách gọi cho đội hỗ trợ"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Trao đổi trực tuyến",
+     "text": "June Rogerly (10:03 sáng): Chào Jacques và Tom! Bài thuyết trình bán hàng cho các đại diện của Homeline Equipment tiến triển đến đâu rồi? Chúng ta rất muốn họ nhập bán dòng thiết bị chăm sóc cỏ của mình.\nJacques D'Albignon (10:07 sáng): Chào June. Chúng tôi sắp xong rồi. Xin lỗi vì chậm trễ—chúng tôi cần ít thời gian để làm quen với phần mềm thuyết trình.\nJune Rogerly (10:09 sáng): Không sao. Chúng ta hãy chạy thử bài thuyết trình trong phòng họp lúc 10 giờ sáng mai nhé. Như vậy chúng ta sẽ có thời gian điều chỉnh những chỗ cần thiết.\nTom Gromek (10:11 sáng): Tập dượt chắc chắn sẽ có ích, nhưng sáng mai việc đầu tiên của tôi là đi khám nha khoa theo lịch hẹn. Nếu gặp nhau lúc 12 giờ trưa thì chúng ta có đủ thời gian không?\nJune Rogerly (10:14 sáng): Được, 12 giờ trưa là ổn. Chúng ta vẫn còn hai tiếng trước buổi thuyết trình. Để bài thuyết trình có trọng tâm, chúng ta nên trình diễn một sản phẩm. Jacques, bạn mang một sản phẩm mẫu từ kho đến được không?\nJacques D'Albignon (10:15 sáng): Máy cắt cỏ Blitz Mower thu hút nhiều sự quan tâm nhất tại hội chợ thương mại tháng trước.\nJune Rogerly (10:16 sáng): Có lý. Vậy chọn mẫu đó nhé. Hẹn gặp hai bạn ngày mai!"
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Nhiều khả năng những người tham gia trò chuyện làm việc cho loại tổ chức nào?",
+     "opts": [
+      "Một công ty quảng cáo",
+      "Một công ty xây dựng",
+      "Một công ty sản xuất",
+      "Một công ty phát triển phần mềm"
+     ]
+    },
+    "173": {
+     "q": "Có thể suy ra điều gì về phần mềm cần cho bài thuyết trình?",
+     "opts": [
+      "Các thành viên trong nhóm chưa quen với phần mềm này.",
+      "Homeline sẽ mua phần mềm này.",
+      "Phần mềm sẽ không dùng được cho đến khi có thông báo mới.",
+      "Phần mềm được phát triển cho các nhà bán lẻ đồ chăm sóc cỏ."
+     ]
+    },
+    "174": {
+     "q": "Vì sao ông Gromek không thể gặp vào giờ cô Rogerly đề nghị?",
+     "opts": [
+      "Ông sẽ đi nghỉ.",
+      "Ông phải làm xong một bài thuyết trình.",
+      "Ông cần đến một nhà kho.",
+      "Ông đã có lịch hẹn."
+     ]
+    },
+    "175": {
+     "q": "Lúc 10:15 sáng, ông D'Albignon ngụ ý gì khi viết \"The Blitz Mower attracted the most interest at last month's trade show\"?",
+     "opts": [
+      "Hội chợ thương mại tháng trước có đông người tham dự.",
+      "Blitz Mower là sản phẩm bán chạy nhất của công ty.",
+      "Năm sau công ty nên đặt gian hàng lớn hơn.",
+      "Blitz Mower sẽ phù hợp để trình diễn sản phẩm."
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Eun-Mi Jung <e.jung@saffronmail.com>\nFrom: David Claude <david.claude@saybrookcommunitycenter.org>\nDate: May 13\nChủ đề: Công việc cho ngày mai\n\nChào chị Eun-Mi,\nCảm ơn chị đã ngỏ ý giúp chăm sóc khu vườn của trung tâm cộng đồng. Rất tiếc, ngày mai tôi không thể cùng chị và cả nhóm trồng hoa. Mọi người sẽ cần trồng hoa quanh cột cờ, dưới các cửa sổ và dọc lối đi. Vì chị là người làm vườn dày dạn kinh nghiệm nhất của chúng tôi, tôi mong chị có thể đứng ra dẫn dắt. Tất cả dụng cụ làm vườn đều ở trong nhà kho nhỏ. Chị vui lòng lấy chìa khoá ở quầy lễ tân trước khi bắt đầu.\nTôi đã đặt mua vài loại hoa. Có một giống đặc biệt hợp với chậu trang trí ngoài trời. Chị hãy tìm thẻ thông tin ghi tên giống đó rồi trồng dọc lối đi, nơi chúng tôi đã đặt sẵn các chậu lớn. Còn ở những chỗ khác trồng loại nào thì chị cứ tự cân nhắc quyết định. Quanh cột cờ và dưới các cửa sổ có những luống đất đắp cao.\nNgoài ra, xin báo để chị biết là trung tâm dự định đăng ảnh khu vườn sau khi hoàn thành lên mạng xã hội. Chúng tôi hy vọng các bài đăng sẽ khuyến khích cư dân địa phương quyên góp cho các hoạt động làm vườn sắp tới.\nTrân trọng,\nDavid"
+    },
+    {
+     "title": "Thẻ nhãn",
+     "text": "Loài hoa | Mô tả\nHoa mai địa thảo | Ra hoa rực rỡ suốt mùa hè. Phát triển tốt nhất ở nơi có bóng râm một phần.\nCúc vạn thọ | Ra hoa từ mùa hè sang mùa thu. Phát triển tốt nhất khi có ánh nắng trực tiếp cả ngày.\nHoa violet | Hoa nhỏ có năm cánh. Nở vào đầu mùa xuân. Ưa đất ẩm, thoát nước tốt.\nHoa lạc tân phụ | Ra những chùm hoa giống lông vũ. Nở vào mùa hè. Phát triển tốt nhất trong đất ẩm, giàu dinh dưỡng.\nThu hải đường | Cho sắc màu suốt mùa hè. Hợp nhất với chậu ngoài trời và giỏ treo."
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Vì sao ông Claude cảm ơn cô Jung?",
+     "opts": [
+      "Vì đã tình nguyện giúp một dự án",
+      "Vì đã cho mượn chỗ tổ chức sự kiện",
+      "Vì đã chia sẻ hình ảnh trên mạng xã hội",
+      "Vì đã quyên tiền cho một chương trình"
+     ]
+    },
+    "177": {
+     "q": "Có điều gì được nêu về cô Jung?",
+     "opts": [
+      "Cô là nhiếp ảnh gia thiên nhiên.",
+      "Cô dẫn khách tham quan một trung tâm cộng đồng.",
+      "Cô có kinh nghiệm làm việc với cây trồng.",
+      "Cô điều hành một cơ sở bán hoa."
+     ]
+    },
+    "178": {
+     "q": "Cô Jung được yêu cầu làm gì?",
+     "opts": [
+      "Chuẩn bị cho một buổi lễ",
+      "Mua dụng cụ làm vườn",
+      "Giao một món hàng",
+      "Lấy một chiếc chìa khoá"
+     ]
+    },
+    "179": {
+     "q": "Thẻ thông tin nhắc đến điều gì về cúc vạn thọ?",
+     "opts": [
+      "Hoa có màu vàng.",
+      "Hoa nở vào cuối mùa xuân.",
+      "Hoa cần nắng cả ngày.",
+      "Hoa phát triển tốt trong đất ẩm."
+     ]
+    },
+    "180": {
+     "q": "Nhiều khả năng loài hoa nào sẽ được trồng dọc lối đi?",
+     "opts": [
+      "Hoa mai địa thảo",
+      "Hoa violet",
+      "Hoa lạc tân phụ",
+      "Thu hải đường"
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.theknottyloom.com/ourworkshops\nGiới thiệu – Các khoá học – Đăng ký – Liên hệ\nThe Knotty Loom: Các khoá học làm thảm\nHãy học những kỹ thuật làm thảm thiết yếu và hoàn thành một thiết kế mang dấu ấn riêng dưới sự hướng dẫn của các giảng viên giàu kinh nghiệm. Không cần có kinh nghiệm từ trước. Lớp ít người giúp mỗi học viên được chỉ dẫn và hỗ trợ riêng trong suốt khoá học.\nForm and Pattern (Hình khối và hoạ tiết): Học những kỹ thuật làm thảm cơ bản trong khi tạo ra một tấm thảm đương đại với hoạ tiết hình học và trừu tượng. Các buổi học diễn ra vào hai thứ Năm liên tiếp, từ 10:00 sáng đến 2:00 chiều. Học phí: $150\nThe Nature Motif (Hoạ tiết thiên nhiên): Tạo ra một tấm thảm lấy cảm hứng từ hoa lá và cảnh quan thiên nhiên, đồng thời tìm hiểu các cách tạo kết cấu bề mặt, chiều sâu và độ nổi khối. Các buổi học diễn ra vào hai thứ Sáu liên tiếp, từ 6:00 tối đến 9:00 tối. Học phí: $165\nGraphic Revival (Hoạ tiết hồi sinh): Thiết kế một tấm thảm rực rỡ với hoạ tiết mang hơi hướng cổ điển và những cách phối màu táo bạo. Các buổi học diễn ra vào hai thứ Bảy liên tiếp, từ 5:30 chiều đến 9:30 tối. Học phí: $175\nPortraits in Fiber (Chân dung bằng sợi): Biến một bức ảnh bạn trân quý thành tấm thảm sống động làm riêng cho mình. Học các kỹ thuật pha màu, tạo bóng và thiết kế chân dung. Cần gửi ảnh trước một tuần. Các buổi học diễn ra vào hai Chủ nhật liên tiếp, từ 11:00 sáng đến 4:00 chiều. Học phí: $220\nHãy biến khoá học thành một buổi đi chơi sáng tạo cùng bạn bè và được giảm 15 phần trăm khi đăng ký theo nhóm năm người. Học phí đã bao gồm toàn bộ nguyên liệu, dụng cụ và một tấm thảm hoàn chỉnh để mang về nhà."
+    },
+    {
+     "title": "Bài đánh giá",
+     "text": "Đánh giá các cơ sở kinh doanh khu vực Elmwood\nThe Knotty Loom\n★★★★★ (5 trên 5 sao)\nTôi đã tìm một lớp học theo sở thích để khám phá điều gì đó sáng tạo trong thời gian rảnh. Khi lướt mạng tìm ý tưởng, tôi tình cờ thấy một khoá học làm thảm của The Knotty Loom. Khoá học đã biến hai ngày thứ Sáu bình thường thành những trải nghiệm đáng nhớ, mang lại cho tôi kỹ năng mới, một tấm thảm thủ công tuyệt đẹp và những kỷ niệm lâu bền. Khoá học được tổ chức tốt và cho tôi trải nghiệm thực hành quý giá. Tôi đã học được cách màu sắc, kết cấu và hoạ tiết kết hợp với nhau trong thiết kế, và các hoạt động đã khuyến khích tôi suy nghĩ sáng tạo hơn. Nhìn chung, đó là một trải nghiệm bổ ích giúp tôi phát triển một kỹ năng mới.\n—Abhik Sen, ngày 23 tháng 6"
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Có điều gì được nêu về các khoá học?",
+     "opts": [
+      "Các khoá học diễn ra vào buổi tối.",
+      "Các khoá học đòi hỏi kinh nghiệm làm thảm từ trước.",
+      "Các khoá học kéo dài qua hai tuần.",
+      "Các khoá học thu thêm phí nguyên liệu."
+     ]
+    },
+    "182": {
+     "q": "Người tham gia có thể được giảm giá khoá học bằng cách nào?",
+     "opts": [
+      "Bằng cách đăng ký theo nhóm",
+      "Bằng cách đăng ký lần đầu",
+      "Bằng cách tham dự cả bốn khoá học",
+      "Bằng cách đăng ký trước một tháng"
+     ]
+    },
+    "183": {
+     "q": "Trong bài đánh giá, từ \"spare\" ở đoạn 1, dòng 1, gần nghĩa nhất với",
+     "opts": [
+      "mỏng, gầy",
+      "nhẹ",
+      "dư ra, còn trống",
+      "dự phòng"
+     ]
+    },
+    "184": {
+     "q": "Ông Sen biết đến khoá học từ đâu?",
+     "opts": [
+      "Trên một bảng thông báo",
+      "Trong một tờ quảng cáo",
+      "Từ một người bạn",
+      "Trên một trang web"
+     ]
+    },
+    "185": {
+     "q": "Nhiều khả năng ông Sen đã tham dự khoá học nào?",
+     "opts": [
+      "Form and Pattern",
+      "The Nature Motif",
+      "Graphic Revival",
+      "Portraits in Fiber"
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Tờ rơi",
+     "text": "Nay đã có mặt tại khu vực của bạn!\nTrusty Burro Transport\nChuyên gia vận chuyển LTL\nCông ty chúng tôi, Trusty Burro Transport, chuyên về dịch vụ vận chuyển LTL, còn gọi là vận chuyển hàng lẻ không đầy xe tải. LTL là cách tiết kiệm chi phí để chở những lô hàng quá lớn so với dịch vụ giao bưu kiện nhưng không cần đến cả một chiếc xe tải. Trusty Burro đã cung cấp dịch vụ LTL hơn mười tám năm.\nTôi nên dùng LTL cho những loại hàng nào?\nVận chuyển LTL rất phù hợp khi gửi những lô hàng tương đối nhỏ, không cần dùng đến cả một thùng xe. Để đủ điều kiện, lô hàng phải được xếp trên pallet có trọng lượng từ 150 đến 3.000 pound.\nTrusty Burro giúp tôi tiết kiệm tiền như thế nào?\nTrusty Burro gộp lô hàng của bạn với các lô hàng khác cùng đi đến điểm đến của bạn. Vì hàng của bạn đi chung xe tải với hàng của các khách hàng khác, bạn chỉ trả một phần chi phí vận chuyển.\nLàm sao để biết Trusty Burro có phù hợp với tôi hay không?\nLiên hệ Mike Warren tại mwarren@trustyburro.com hoặc gọi 303-555-0112."
+    },
+    {
+     "title": "Bài blog",
+     "text": "Góc nhìn của Taylor\nKhi cước vận chuyển hàng hoá tăng, nhiều nhà sản xuất đang tìm phương án thay thế cho hình thức vận chuyển nguyên xe (FTL). Suy cho cùng, sao phải trả tiền cho khoảng trống không dùng đến khi lô hàng của bạn không lấp đầy cả xe tải? Vận chuyển LTL có thể là một giải pháp tuyệt vời khi gửi những lô hàng nhỏ. Tuy nhiên, hình thức này không phải là không có hạn chế.\nThời gian giao hàng lâu hơn: Xe tải LTL nhận và giao hàng ở nhiều nơi, nên hàng của bạn có thể mất nhiều thời gian hơn để đến nơi.\nThời gian đến dự kiến thay đổi: Ngày giờ giao hàng dự kiến của bạn có thể bị sai lệch nếu các khách hàng khác dùng chung xe gây ra chậm trễ.\nNguy cơ thất lạc hoặc nhầm lẫn: Do có nhiều điểm dừng hơn, hàng của bạn dễ bị thất lạc trên đường đi, bị để lại ở nhầm điểm dừng hoặc bị nhầm với một lô hàng khác.\nNguy cơ hư hỏng: Các món hàng của bạn có thể bị dỡ khỏi xe nhiều lần để xếp hoặc lấy hàng khác, nên khả năng chúng bị hư hỏng tăng lên.\nLời khuyên của tôi là gì? Hãy mở tài khoản với nhiều hãng vận chuyển, và chọn phương án tốt nhất mỗi lần bạn gửi hàng. Tránh phụ thuộc vào một công ty duy nhất cho mọi lô hàng. Ngoài ra, hãy dùng công nghệ theo dõi để biết hàng của bạn đi đến đâu trên hành trình. Tôi sẽ nói thêm về điều đó trong bài đăng tiếp theo.\n—Đăng bởi Taylor Gibb ngày 23 tháng 6"
+    },
+    {
+     "title": "E-mail",
+     "text": "To: Mike Warren <mwarren@trustyburro.com>\nFrom: Samuel Ortega <sortega@bellanzybooks.com>\nDate: July 2\nChủ đề: Các lô sách gửi định kỳ\n\nKính gửi ông Warren,\nBellanzy Books đang tìm một hãng vận chuyển để đảm nhận các lô hàng định kỳ của chúng tôi. Bắt đầu từ tháng 8, chúng tôi dự kiến gửi bốn hoặc năm lô sách xếp trên pallet mỗi tháng. Các lô hàng này đáp ứng yêu cầu về trọng lượng tối thiểu của dịch vụ LTL và sẽ chủ yếu đi đến ba thành phố.\nTrước khi mở tài khoản, tôi muốn biết quý công ty có hệ thống theo dõi điện tử cho phép khách hàng theo dõi từng lô hàng trong suốt chuyến đi hay không. Tôi lo rằng một thùng hàng nào đó của chúng tôi có thể bị để lại ở nhầm điểm dừng hoặc bị nhầm với một lô hàng khác. Quý công ty dùng những quy trình nào để ngăn điều đó xảy ra?\nTôi cũng muốn có thông tin về việc đến lấy hàng hằng tuần tại kho của chúng tôi. Các buổi chiều thứ Ba sẽ thuận tiện nhất cho nhân viên của chúng tôi.\nTrân trọng,\nSamuel Ortega\nQuản lý Phân phối\nBellanzy Books"
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Theo tờ rơi, Trusty Burro giảm chi phí vận chuyển bằng cách nào?",
+     "opts": [
+      "Bằng cách gộp hàng của các khách hàng",
+      "Bằng cách giới hạn các điểm giao hàng",
+      "Bằng cách chở hàng có hình dạng tiêu chuẩn",
+      "Bằng cách dùng nhiều tài xế xe tải"
+     ]
+    },
+    "187": {
+     "q": "Anh Gibb khuyên các doanh nghiệp làm gì khi thu xếp gửi hàng?",
+     "opts": [
+      "Tìm dịch vụ vận chuyển FTL",
+      "So sánh nhiều hãng vận chuyển",
+      "Dùng mã giảm giá trên blog của anh",
+      "Chọn hãng vận chuyển rẻ nhất"
+     ]
+    },
+    "188": {
+     "q": "Có thể kết luận điều gì về các lô hàng do Bellanzy Books gửi?",
+     "opts": [
+      "Chúng nặng ít nhất 150 pound.",
+      "Mỗi lô cần cả một chiếc xe tải.",
+      "Chúng có thể được theo dõi bằng điện tử.",
+      "Chúng gồm hàng chục pallet."
+     ]
+    },
+    "189": {
+     "q": "Cả anh Gibb và anh Ortega đều nhắc đến mối lo nào về vận chuyển LTL?",
+     "opts": [
+      "Giao hàng chậm trễ",
+      "Thay đổi lịch trình",
+      "Nhầm lẫn lô hàng",
+      "Hàng hoá bị hư hỏng"
+     ]
+    },
+    "190": {
+     "q": "Anh Ortega yêu cầu điều gì cho các lô hàng sau này?",
+     "opts": [
+      "Nguồn cung cấp thùng đóng hàng",
+      "Giao hàng đến một thành phố mỗi tháng",
+      "Chỗ chứa hàng tại một nhà kho địa phương",
+      "Dịch vụ đến lấy hàng vào các buổi chiều thứ Ba"
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Tờ giới thiệu",
+     "text": "Biến niềm đam mê những câu chuyện của bạn thành sức ảnh hưởng\nChương trình học bổng báo chí kéo dài ba tháng của Dorian News Collective mang đến cho những người muốn trở thành nhà báo cơ hội phát triển kỹ năng bằng cách làm việc với các nhà báo giàu kinh nghiệm để đồng viết và biên tập câu chữ cho những bài báo sẽ xuất hiện trên các tờ báo và tạp chí của Dorian News Collective.\nMỗi học viên sẽ nhận tổng trợ cấp $4.500, được chi trả thành ba đợt bằng nhau hằng tháng. Hạn nộp đơn là ngày 25 tháng 3, và chương trình bắt đầu vào ngày 1 tháng 5.\nQuy trình nộp đơn\nỨng viên nộp đơn.\nĐơn được xét duyệt.\nHai mươi ứng viên được mời đến trụ sở chính của Dorian News Collective để phỏng vấn.\nỨng viên được thông báo mình có được chọn hay không."
+    },
+    {
+     "title": "E-mail 1",
+     "text": "To: Diego Kleinam\nFrom: Hasna Sharif\nDate: March 28\nChủ đề: Re: Phỏng vấn\n\nChào Diego,\nTôi đã nhận được danh sách các ứng viên mà anh chọn để phỏng vấn cho chương trình học bổng. Tuy nhiên, tôi từng làm việc với một người trong số họ ở chỗ làm trước đây. Vì lý do đó, tôi không chắc mình có nên tham gia hội đồng phỏng vấn hay không. Tôi muốn quy trình này luôn công tâm nhất có thể.\nNếu anh đồng ý, tôi sẵn lòng tiếp nhận việc liên lạc qua e-mail từ Lucas Ryan khi các học viên đã được chọn.\nCảm ơn,\nHasna Sharif\nBiên tập viên Cấp cao, Dorian News Collective"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Michele Easly <michele.easly@sunmail.com>\nFrom: Hasna Sharif <hsharif@doriannewscollective.org>\nDate: April 11\nChủ đề: Chúc mừng và chào mừng!\n\nChào Michele,\nChào mừng cô đến với Chương trình học bổng của Dorian News Collective! Các thành viên hội đồng phỏng vấn đã chia sẻ nhận xét của họ với tôi, và họ rất ấn tượng với năng lực và kinh nghiệm chuyên môn của cô. Chúng tôi rất vui khi có cô tham gia chương trình.\nTôi sẽ là đầu mối liên hệ của cô trước khi chương trình bắt đầu. Trong vài ngày tới, cô sẽ nhận được một e-mail gửi cho cả nhóm. Tôi sẽ đề nghị mỗi người trả lời tất cả và tự giới thiệu bản thân. Cô có thể chuẩn bị trước một đoạn tiểu sử 100 từ.\nTôi cũng muốn gặp riêng cô trước khi chương trình bắt đầu. Vui lòng truy cập www.doriannewscollective.org/fellows, mở bảng tính có tên \"Các buổi gặp riêng,\" và ghi tên cô bên cạnh giờ gặp mà cô chọn.\nCảm ơn và chào mừng cô!\nHasna Sharif\nBiên tập viên Cấp cao, Dorian News Collective"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Tờ giới thiệu nhắc đến điều gì là nhiệm vụ của các học viên?",
+     "opts": [
+      "Trả lời e-mail của độc giả",
+      "Tham dự các sự kiện của ngành báo chí",
+      "Sửa lỗi chính tả và ngữ pháp",
+      "Phỏng vấn người dân trong khu vực"
+     ]
+    },
+    "192": {
+     "q": "E-mail thứ nhất ngụ ý điều gì về anh Kleinam?",
+     "opts": [
+      "Anh đã xét duyệt đơn xin tham gia chương trình học bổng.",
+      "Anh đã quyết định mức chi trả cho các học viên.",
+      "Anh đã gửi e-mail cho tất cả người nộp đơn.",
+      "Anh đã phỏng vấn cho chương trình học bổng vào năm ngoái."
+     ]
+    },
+    "193": {
+     "q": "Có thể kết luận điều gì về cô Easly?",
+     "opts": [
+      "Cô đã đến trụ sở chính của Dorian News Collective.",
+      "Cô sẽ nhận một khoản chi trả duy nhất khi chương trình kết thúc.",
+      "Bài viết của cô từng được đăng trên một tạp chí của Dorian News Collective.",
+      "Đơn của cô được nộp sau hạn chót 25 tháng 3."
+     ]
+    },
+    "194": {
+     "q": "Điều gì nhiều khả năng đúng về cô Sharif?",
+     "opts": [
+      "Cô vừa được thăng chức lên biên tập viên cấp cao.",
+      "Cô đã khuyên cô Easly nộp đơn vào chương trình học bổng.",
+      "Cô sẽ gửi tiểu sử của anh Ryan cho các học viên.",
+      "Cô được miễn tham gia phỏng vấn."
+     ]
+    },
+    "195": {
+     "q": "Theo e-mail thứ hai, các học viên cần làm gì?",
+     "opts": [
+      "Điền một biểu mẫu",
+      "Tạo một tài khoản trực tuyến",
+      "Đăng ký một buổi hẹn",
+      "Gửi một danh sách câu hỏi"
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Bạn đã sẵn sàng tiến thêm một bước tới lối sống lành mạnh hơn?\nOrva Fitness sẵn sàng giúp bạn. Mỗi người có những nhu cầu riêng, và các huấn luyện viên cá nhân của chúng tôi sẽ đánh giá tình trạng của bạn và hỗ trợ bạn đạt được những mục tiêu cụ thể. Trong chương trình huấn luyện cá nhân, các chuyên gia của chúng tôi không chỉ hướng dẫn bạn những bài tập hiệu quả mà còn đưa ra gợi ý về cách lên thực đơn lành mạnh.\nNgoài ra, hội viên Orva Fitness có thể tham gia nhiều lớp thể dục nhóm, gồm yoga, đạp xe và các bài tập rèn sức mạnh. Để việc duy trì vận động thuận tiện hơn, Orva Fitness mở cửa bảy ngày một tuần, riêng phòng tập của các lớp thể dục vẫn mở vào buổi tối cho những người có gói hội viên bao gồm lớp học. Hội viên cũng có thể sử dụng phòng thay đồ rộng rãi, chỗ đỗ xe miễn phí và phòng chờ thoải mái.\nĐể đăng ký, chỉ cần mang giấy tờ tuỳ thân có ảnh và khoản phí tháng đầu tiên đến quầy lễ tân!"
+    },
+    {
+     "title": "Bảng",
+     "text": "Các gói hội viên Orva Fitness\nGói | Giá hằng tháng | Bao gồm\nBlast | $59 | Quyền hội viên phòng tập và một buổi huấn luyện cá nhân mỗi tháng\nSummit | $99 | Quyền hội viên phòng tập và hai buổi huấn luyện cá nhân mỗi tháng\nHorizon | $149 | Quyền hội viên phòng tập, bốn lớp thể dục và bốn buổi huấn luyện cá nhân mỗi tháng\nElevate | $199 | Quyền hội viên phòng tập, các lớp thể dục nhóm không giới hạn và bốn buổi huấn luyện cá nhân mỗi tháng\nApex | $269 | Quyền hội viên phòng tập, các lớp thể dục nhóm không giới hạn, tám buổi huấn luyện cá nhân mỗi tháng, ưu tiên xếp lịch các buổi huấn luyện và một vé khách mời mỗi tháng. Lưu ý rằng vé khách mời không bao gồm buổi huấn luyện hay lớp thể dục nào."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: Membership <membership@orvafitness.com>\nFrom: Carlos Enders <carlosenders@mymail.com>\nDate: January 18\nChủ đề: Yêu cầu thông tin\n\nKính gửi Bộ phận Hội viên Orva Fitness,\nTôi đã tập tại Orva Fitness được bốn tháng, và việc này đã cải thiện đáng kể sức khoẻ tổng thể của tôi. Gói hiện tại của tôi có hai buổi huấn luyện cá nhân một tháng, nhưng tôi muốn tăng lên bốn buổi mỗi tháng. Tôi cũng muốn tham gia các lớp thể dục nhóm hằng ngày. Tôi đã đóng phí cho sáu tháng tới để được giảm giá 10 phần trăm, nhưng tôi muốn nâng cấp ngay bây giờ và trả phần chênh lệch. Có thể làm vậy được không?\nCảm ơn,\nCarlos Enders"
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Theo quảng cáo, người muốn trở thành hội viên có thể đăng ký bằng cách nào?",
+     "opts": [
+      "Bằng cách gửi tin nhắn",
+      "Bằng cách gửi đơn qua bưu điện",
+      "Bằng cách đến trung tâm thể hình",
+      "Bằng cách điền biểu mẫu trực tuyến"
+     ]
+    },
+    "197": {
+     "q": "Hội viên dùng gói Blast có thể làm gì?",
+     "opts": [
+      "Nhận tư vấn dinh dưỡng",
+      "Tham gia lớp đạp xe",
+      "Đến tập vào buổi tối",
+      "Tham gia các buổi tập trực tuyến"
+     ]
+    },
+    "198": {
+     "q": "Bảng cho biết điều gì về vé khách mời?",
+     "opts": [
+      "Có thể mua thêm với một khoản phụ phí.",
+      "Chỉ có ở một gói duy nhất.",
+      "Bao gồm hai lớp thể dục nhóm.",
+      "Bao gồm một buổi huấn luyện cá nhân."
+     ]
+    },
+    "199": {
+     "q": "E-mail cho thấy điều gì về anh Enders?",
+     "opts": [
+      "Anh muốn gia hạn tư cách hội viên thêm sáu tháng.",
+      "Anh muốn tập với một huấn luyện viên cá nhân khác.",
+      "Anh đã viết một bài đánh giá trực tuyến về trung tâm thể hình.",
+      "Anh đã tận dụng một ưu đãi khuyến mãi."
+     ]
+    },
+    "200": {
+     "q": "Nhiều khả năng anh Enders muốn nâng cấp lên gói hội viên nào?",
+     "opts": [
+      "Summit",
+      "Horizon",
+      "Elevate",
+      "Apex"
+     ]
+    }
+   }
+  }
+ }
+}

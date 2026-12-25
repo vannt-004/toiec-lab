@@ -22,17 +22,20 @@ import {
   LayoutGrid,
   Languages,
   FileText,
-  History,
   Trash2,
   Lock,
   Eye,
   Target,
   Shuffle,
+  Flame,
+  ScrollText,
 } from "lucide-react";
 import { play, celebrate } from "./sound.js";
 import { flagWords, wordsInSentence } from "./watch.js";
 import { real } from "./shared.jsx";
-import { FireBed, heatLevel } from "./FireBed.jsx";
+import "./exam-fire.css";
+import { RealmHead, RealmReward, RealmTabs, Seal, useElementPower } from "./Realm.jsx";
+import { ElementIcon } from "./ElementIcon.jsx";
 
 const L = "ABCD";
 const data = () => window.ETS_EXAM_DATA || { QS: [], TOPIC: {}, tests: [] };
@@ -80,10 +83,11 @@ const readHistory = () => readJSON(HKEY, []);
 const readDraft = () => readJSON(DKEY, null);
 
 /* ---------------- tiện ích hiển thị ---------------- */
-/* Bản dịch tiếng Việt khi xem lại: mỗi đề một file src/reading/vi/T01.json…, chỉ tải khi chữa bài. */
-const RVI = import.meta.glob("./reading/vi/T*.json", { import: "default" });
+/* Bản dịch tiếng Việt khi xem lại: mỗi đề một file src/reading/vi/T01.json… (ETS 2027: vi-2027), chỉ tải khi chữa bài. */
+const IS_2027 = window.ETS_ACTIVE_SOURCE?.id === "ets-2027";
+const RVI = IS_2027 ? import.meta.glob("./reading/vi-2027/T*.json", { import: "default" }) : import.meta.glob("./reading/vi/T*.json", { import: "default" });
 const rviCache = {};
-const rviPath = (t) => `./reading/vi/T${pad(t)}.json`;
+const rviPath = (t) => `./reading/${IS_2027 ? "vi-2027" : "vi"}/T${pad(t)}.json`;
 const hasReadingVi = (tests) => tests.some((t) => RVI[rviPath(t)]);
 function useReadingVi(tests, on) {
   const [, bump] = useState(0);
@@ -180,7 +184,7 @@ function Sheet({ icon: Icon, tone = "", title, children, actions, onClose }) {
   return (
     <dialog
       ref={ref}
-      className={"xm-sheet " + tone}
+      className={"realm-pop xm-sheet " + tone}
       onCancel={(e) => {
         e.preventDefault();
         onClose();
@@ -276,107 +280,115 @@ function Setup({ params, onStart, onResume, onOpen }) {
   const toggle = (p) => setParts((ps) => (ps.includes(p) ? (ps.length > 1 ? ps.filter((x) => x !== p) : ps) : [...ps, p].sort()));
   const count = (p) => inTest.filter((q) => q.part === p).length;
   const shown = showAll ? hist : hist.slice(0, 6);
+  const power = useElementPower("hoa");
+  // Số câu đã làm của từng đề.
+  const progress = useMemo(() => {
+    const p = Object.fromEntries(tests.map((t) => [t, { done: 0, total: 0 }]));
+    for (const q of QS) if (p[q.test]) (p[q.test].total++, ans[q.id] && p[q.test].done++);
+    for (const t of tests) p[t].total ||= 1;
+    return p;
+  }, [QS, tests]);
+  const doneAll = tests.reduce((n, t) => n + progress[t].done, 0);
   return (
-    <div className="xs">
-      <h1 className="xs-title">Luyện đề</h1>
+    <div className="xs rp">
+      <RealmHead el="hoa" title="Luyện đề" power={power} note={`${tests.length} đề · đã làm ${doneAll.toLocaleString("vi-VN")}/${QS.length.toLocaleString("vi-VN")} câu`} />
       {draft && (
-        <div className="xs-resume card">
-          <span className="xs-resume-ico">
-            <Timer size={20} />
-          </span>
-          <div>
-            <b>{draft.title}</b>
-            <small>
-              <Check size={12} /> {Object.keys(draft.answers || {}).length}/{draft.qids.length} · <Clock size={12} />{" "}
-              {draft.limit ? fmt(draft.limit - draft.elapsed) : fmt(draft.elapsed)}
-            </small>
+        <div className="realm-card xs-resume">
+          <h2>
+            <Timer size={21} /> {draft.title}
+          </h2>
+          <div className="rp-facts">
+            <span>
+              <Check size={15} /> {Object.keys(draft.answers || {}).length}/{draft.qids.length}
+            </span>
+            <span>
+              <Clock size={15} /> {draft.limit ? fmt(draft.limit - draft.elapsed) : fmt(draft.elapsed)}
+            </span>
           </div>
-          <button className="btn" onClick={() => onResume(draft)}>
-            <Play size={15} /> Tiếp tục
-          </button>
-          <button
-            className="icon-btn"
-            title="Bỏ bài đang làm"
-            aria-label="Bỏ bài đang làm"
-            onClick={() => {
-              writeJSON(DKEY, null);
-              setDraft(null);
-              play("delete");
-            }}
-          >
-            <Trash2 size={16} />
-          </button>
+          <div className="xs-resume-go">
+            <button className="btn" onClick={() => onResume(draft)}>
+              <Play size={16} fill="currentColor" /> Tiếp tục
+            </button>
+            <button
+              className="icon-btn"
+              title="Bỏ bài đang làm"
+              aria-label="Bỏ bài đang làm"
+              onClick={() => {
+                writeJSON(DKEY, null);
+                setDraft(null);
+                play("delete");
+              }}
+            >
+              <Trash2 size={16} />
+            </button>
+          </div>
         </div>
       )}
 
-      <div className="xs-tests" role="listbox" aria-multiselectable="true" aria-label="Chọn đề (chọn nhiều được)">
-        {tests.map((t) => {
-          const done = QS.filter((q) => q.test === t && ans[q.id]).length;
-          const total = QS.filter((q) => q.test === t).length || 1;
-          return (
-            <button key={t} role="option" aria-selected={sel.includes(t)} className={"xs-test" + (sel.includes(t) ? " on" : "")} onClick={() => pickTest(t)}>
-              {isAll && sel.includes(t) && (
-                <span className="xs-tick" aria-hidden="true">
-                  <Check size={11} strokeWidth={3} />
-                </span>
-              )}
-              <span className="xs-test-n">{t}</span>
-              {best[t] ? (
-                <span className="xs-best" title="Điểm cao nhất (ước tính)">
-                  <Trophy size={12} /> {best[t].score}
-                </span>
-              ) : (
-                <span className="xs-done" title={`Đã làm ${done}/${total} câu`}>
-                  <i style={{ width: (done / total) * 100 + "%" }} />
-                </span>
-              )}
+      <div className="rp-top">
+        <section className="realm-card rp-pick" aria-label="Chọn đề">
+          <RealmTabs
+            label="Kiểu làm bài"
+            items={[
+              {
+                key: "full",
+                label: "Full test (100 câu)",
+                icon: Flame,
+                on: m === "full",
+                title: isAll ? "Full test làm từng đề một: sẽ giữ lại đề đầu tiên đang chọn" : undefined,
+                onClick: () => {
+                  if (isAll) setSel([sel[0]]);
+                  setMode("full");
+                },
+              },
+              { key: "practice", label: "Luyện tập", icon: Target, on: m === "practice", onClick: () => setMode("practice") },
+            ]}
+          />
+          <div className="rp-cells" role="listbox" aria-multiselectable="true" aria-label="Chọn đề (chọn nhiều được)">
+            {tests.map((t) => {
+              const { done, total } = progress[t];
+              const on = sel.includes(t);
+              return (
+                <button key={t} role="option" aria-selected={on} aria-label={`Đề ${t}, đã làm ${done}/${total} câu`} className={"rp-cell" + (on ? " on" : "")} onClick={() => pickTest(t)}>
+                  {on && <Seal el="hoa" />}
+                  <b>{t}</b>
+                  {best[t] ? (
+                    <small title="Điểm cao nhất (ước tính)">
+                      <Trophy size={11} /> {best[t].score}
+                    </small>
+                  ) : (
+                    <span className="rp-done" title={`Đã làm ${done}/${total} câu`}>
+                      <i style={{ width: (done / total) * 100 + "%" }} />
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+            <button role="option" aria-selected={allTests} className={"rp-cell all" + (allTests ? " on" : "")} onClick={() => setSel(allTests ? [tests[0]] : [...tests])} title={allTests ? "Bỏ chọn tất cả" : "Chọn tất cả đề"}>
+              Tất cả
             </button>
-          );
-        })}
-        <button role="option" aria-selected={allTests} className={"xs-test all" + (allTests ? " on" : "")} onClick={() => setSel(allTests ? [tests[0]] : [...tests])} title={allTests ? "Bỏ chọn tất cả" : "Chọn tất cả đề"}>
-          <span className="xs-test-n">
-            <Shuffle size={18} />
-          </span>
-          <span className="xs-done-l">{allTests ? "Tất cả" : isAll ? sel.length + " đề" : "Tất cả"}</span>
-        </button>
-      </div>
+          </div>
+          {m === "practice" && (
+            <>
+              <hr className="rp-sep" />
+              <div className="xs-parts" role="group" aria-label="Phần thi">
+                {[5, 6, 7].map((p) => (
+                  <label key={p} className={"xs-part" + (parts.includes(p) ? " on" : "")}>
+                    <input type="checkbox" checked={parts.includes(p)} disabled={!count(p)} onChange={() => toggle(p)} />
+                    <b>Part {p}</b>
+                    <small>{count(p)}</small>
+                  </label>
+                ))}
+              </div>
+            </>
+          )}
+        </section>
 
-      <section className="xs-config card">
-        {!isAll && (
-          <div className="seg xs-mode" role="tablist">
-            <button role="tab" aria-selected={m === "full"} className={m === "full" ? "on" : ""} onClick={() => setMode("full")}>
-              <Timer size={16} /> Full test
-            </button>
-            <button role="tab" aria-selected={m === "practice"} className={m === "practice" ? "on" : ""} onClick={() => setMode("practice")}>
-              <Target size={16} /> Luyện tập
-            </button>
-          </div>
-        )}
-        {m === "full" ? (
-          <div className="xs-rows">
-            <div className="xs-facts">
-              <span>
-                <FileText size={16} /> <b>{inTest.length}</b> câu
-              </span>
-              <span>
-                <Clock size={16} /> <b>75</b> phút
-              </span>
-              <span>
-                <Eye size={16} /> chấm khi nộp
-              </span>
-            </div>
-          </div>
-        ) : (
-          <div className="xs-rows">
-            <div className="xs-parts" role="group" aria-label="Phần thi">
-              {[5, 6, 7].map((p) => (
-                <label key={p} className={"xs-part" + (parts.includes(p) ? " on" : "")}>
-                  <input type="checkbox" checked={parts.includes(p)} disabled={!count(p)} onChange={() => toggle(p)} />
-                  <b>Part {p}</b>
-                  <small>{count(p)}</small>
-                </label>
-              ))}
-            </div>
+        <section className="realm-card rp-mission" aria-labelledby="rp-mission">
+          <h2 id="rp-mission">
+            <ElementIcon element="hoa" size={26} /> Nhiệm vụ Hành Hỏa: {allTests ? "tất cả đề" : `Test ${sel.join(", ")}`}
+          </h2>
+          {m === "practice" && (
             <div className="xs-fields">
               <label title="Dạng câu">
                 <Target size={15} />
@@ -409,87 +421,120 @@ function Setup({ params, onStart, onResume, onOpen }) {
                 </select>
               </label>
             </div>
+          )}
+          <div className="rp-facts">
+            <span>
+              <FileText size={15} /> {scope.length} câu
+            </span>
+            {secs > 0 && (
+              <span>
+                <Clock size={15} /> {Math.round(secs / 60)} phút
+              </span>
+            )}
+            <span>
+              <Eye size={15} /> Chấm khi nộp
+            </span>
+            <label className="rp-lookup" title="Cho phép tra từ trong lúc làm bài (mọi lượt tra đều được ghi lại)">
+              <Search size={15} /> Cho tra từ
+              <input
+                type="checkbox"
+                role="switch"
+                checked={m === "full" ? lookupFull : lookupPractice}
+                onChange={(e) => (m === "full" ? setLookupFull : setLookupPractice)(e.target.checked)}
+              />
+              <i aria-hidden="true" />
+            </label>
           </div>
-        )}
-        <label className="xs-switch" title="Cho phép tra từ trong lúc làm bài (mọi lượt tra đều được ghi lại)">
-          <Search size={16} />
-          <span>Tra từ khi làm bài</span>
-          <input
-            type="checkbox"
-            role="switch"
-            checked={m === "full" ? lookupFull : lookupPractice}
-            onChange={(e) => (m === "full" ? setLookupFull : setLookupPractice)(e.target.checked)}
-          />
-          <i aria-hidden="true" />
-        </label>
-        <div className="xs-actions">
-          <button className="btn xs-go" disabled={!scope.length} onClick={() => start(scope, m)}>
-            <Play size={16} fill="currentColor" /> Bắt đầu · {scope.length}
-            {secs ? (
-              <small>
-                <Clock size={12} /> {Math.round(secs / 60)}′
-              </small>
-            ) : null}
+          <button className="btn rp-go" disabled={!scope.length} onClick={() => start(scope, m)}>
+            <Play size={18} fill="currentColor" /> Bắt đầu ngay — {scope.length} câu{secs ? ` · ${Math.round(secs / 60)}′` : ""}
           </button>
           {wrong.length > 0 && (
-            <button className="btn ghost" onClick={() => start(wrong, "mistakes")} title="Làm lại các câu đã sai trong phạm vi">
-              <RotateCcw size={15} /> {wrong.length}
-            </button>
+            <div className="rp-also">
+              <button type="button" onClick={() => start(wrong, "mistakes")} title="Làm lại các câu đã sai trong phạm vi đang chọn">
+                <RotateCcw size={14} /> Làm lại {wrong.length} câu sai
+              </button>
+            </div>
           )}
-        </div>
-      </section>
-
-      {hist.length > 0 && (
-        <section className="xs-history">
-          <h2>
-            <History size={18} /> Lịch sử
-          </h2>
-          <ul className="card">
-            {shown.map((h) => (
-              <li key={h.id}>
-                <button className="xs-hrow" onClick={() => onOpen(h)}>
-                  <span className={"xs-hico " + h.mode}>{h.mode === "full" ? <Timer size={15} /> : h.mode === "mistakes" ? <RotateCcw size={15} /> : <Target size={15} />}</span>
-                  <span className="xs-hmain">
-                    <b>{h.title}</b>
-                    <small>
-                      {new Date(h.at).toLocaleString("vi-VN", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })} · {fmt(h.secs)}
-                      {h.lookups ? (
-                        <>
-                          {" "}
-                          · <Search size={11} /> {h.lookups}
-                        </>
-                      ) : null}
-                    </small>
-                  </span>
-                  <span className="xs-hscore">
-                    {h.score != null && <b>{h.score}</b>}
-                    <small>
-                      {h.correct}/{h.total}
-                    </small>
-                  </span>
-                </button>
-                <button
-                  className="icon-btn"
-                  aria-label="Xóa lần làm này"
-                  onClick={() => {
-                    const next = readHistory().filter((x) => x.id !== h.id);
-                    writeJSON(HKEY, next);
-                    setHist(next);
-                    play("delete");
-                  }}
-                >
-                  <X size={14} />
-                </button>
-              </li>
-            ))}
-          </ul>
-          {hist.length > 6 && (
-            <button className="btn ghost xs-more" onClick={() => setShowAll(!showAll)}>
-              {showAll ? "Thu gọn" : `+${hist.length - 6}`}
-            </button>
-          )}
+          <RealmReward el="hoa" power={power} questions={scope.length} />
         </section>
-      )}
+      </div>
+
+      <section className="realm-card rp-list" aria-labelledby="rp-history">
+        <h2 id="rp-history">
+          <ScrollText size={21} /> Lịch sử luyện đề
+        </h2>
+        {hist.length ? (
+          <div className="rp-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Đề</th>
+                <th>Kết quả</th>
+                <th>Thời điểm</th>
+                <th className="rp-wide">Làm trong</th>
+                <th>
+                  <span className="sr-only">Thao tác</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {shown.map((h) => {
+                const rate = h.total ? h.correct / h.total : 0;
+                return (
+                  <tr key={h.id} onClick={() => onOpen(h)}>
+                    <td>{h.title}</td>
+                    <td>
+                      <i className={"rp-dot " + (rate >= 0.8 ? "good" : rate >= 0.5 ? "mid" : "low")} aria-hidden="true" />
+                      {h.correct}/{h.total}
+                      {h.score != null && <small>{h.score} điểm</small>}
+                    </td>
+                    <td>{new Date(h.at).toLocaleString("vi-VN", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })}</td>
+                    <td className="rp-wide">
+                      {fmt(h.secs)}
+                      {h.lookups ? <small title="Số lần tra từ"><Search size={11} /> {h.lookups}</small> : null}
+                    </td>
+                    <td>
+                      <button
+                        type="button"
+                        className="rp-review"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onOpen(h);
+                        }}
+                      >
+                        Xem lại
+                      </button>
+                      <button
+                        type="button"
+                        className="rp-del"
+                        aria-label={`Xóa lần làm ${h.title}`}
+                        title="Xóa lần làm này"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          const next = readHistory().filter((x) => x.id !== h.id);
+                          writeJSON(HKEY, next);
+                          setHist(next);
+                          play("delete");
+                        }}
+                      >
+                        <X size={14} />
+                      </button>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+          </div>
+        ) : (
+          <p className="rp-empty realm-sub">Chưa có bài nào. Kết quả sẽ hiện ở đây sau khi bạn nộp bài đầu tiên.</p>
+        )}
+        {hist.length > 6 && (
+          <button className="rp-more" onClick={() => setShowAll(!showAll)}>
+            {showAll ? "Thu gọn" : `Xem thêm ${hist.length - 6} lần làm`}
+          </button>
+        )}
+      </section>
     </div>
   );
 }
@@ -560,7 +605,6 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
   const answers = review ? Object.fromEntries(Object.entries(review).map(([k, v]) => [k, v.sel])) : session.answers;
   const answered = qs.filter((q) => answers[q.id] != null).length;
   const flagged = qs.filter((q) => session.flags[q.id]).length;
-  const heat = qs.length ? answered / qs.length : 0;
   const low = remaining != null && remaining <= 300;
   const state = (q) => (review ? (review[q.id]?.sel == null ? "skip" : review[q.id].ok ? "ok" : "no") : answers[q.id] != null ? "done" : "");
   return (
@@ -620,7 +664,7 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
             const v7 = viOn && f.part === 7 ? viOf(f.test)?.p7?.[f.range] : null;
             const passage =
               f.part === 6 ? (
-                <div className="xm-doc">
+                <div className="realm-sub xm-doc">
                   {f.ptitle && (
                     <h4>
                       {f.ptitle}
@@ -633,7 +677,7 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
                 </div>
               ) : f.part === 7 ? (
                 f.docs.map((d, i) => (
-                  <div className="xm-doc" key={i}>
+                  <div className="realm-sub xm-doc" key={i}>
                     {d.title && (
                       <h4>
                         {d.title}
@@ -647,7 +691,7 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
                 ))
               ) : null;
             return (
-              <section key={groupKey(f)} className={"xm-group" + (passage ? " has-passage" : "")}>
+              <section key={groupKey(f)} className={"realm-card is-plain xm-group" + (passage ? " has-passage" : "")}>
                 {passage && (
                   <div className="xm-passage">
                     {f.part === 7 && <span className="xm-range">{f.range}</span>}
@@ -682,9 +726,9 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
                         )}
                         <div className="xm-opts" role="radiogroup" aria-label={"Câu " + q.n}>
                           {q.opts.map((o, k) => {
-                            const cls = review ? (L[k] === q.ans ? " ok" : k === sel ? " no" : "") : k === sel ? " sel" : "";
+                            const cls = review ? (L[k] === q.ans ? " is-ok" : k === sel ? " is-no" : "") : k === sel ? " on" : "";
                             return (
-                              <label key={k} className={"xm-opt" + cls}>
+                              <label key={k} className={"realm-sub xm-opt" + cls}>
                                 <input type="radio" name={"q-" + q.id} checked={k === sel} disabled={!!review} onChange={() => onAnswer(q.id, k)} />
                                 <span className="xm-bub">{L[k]}</span>
                                 <span className="xm-opt-t">
@@ -702,7 +746,7 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
                           })}
                         </div>
                         {review && q.exp && (
-                          <details className="xm-exp" open={st !== "ok"}>
+                          <details className="realm-sub xm-exp" open={st !== "ok"}>
                             <summary>
                               {st === "ok" ? <Check size={14} /> : st === "skip" ? <Minus size={14} /> : <X size={14} />} Đáp án {q.ans}
                             </summary>
@@ -717,7 +761,7 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
             );
           })}
           {!groups.length && (
-            <div className="xm-empty">
+            <div className="realm-card is-plain xm-empty">
               <Check size={28} />
             </div>
           )}
@@ -737,10 +781,8 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
         </div>
 
         <aside
-          className={"xm-nav" + (navOpen ? " open" : "") + (review ? "" : " xm-fire")}
+          className={"realm-card is-plain xm-nav" + (navOpen ? " open" : "") + (review ? "" : " xm-fire")}
           aria-label="Bảng câu hỏi"
-          style={review ? undefined : { "--heat": heat }}
-          data-heat={review ? undefined : heatLevel(heat)}
         >
           <div className="xm-nav-head">
             {review ? (
@@ -770,7 +812,9 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
             </button>
           </div>
           <div className="xm-progress">
-            <i style={{ width: (answered / (qs.length || 1)) * 100 + "%" }} />
+            <i style={review ? { width: (answered / (qs.length || 1)) * 100 + "%" } : { "--done": answered ? answered / qs.length : 0 }}>
+              {!review && answered > 0 && <ElementIcon key={answered} element="hoa" />}
+            </i>
           </div>
           <div className="xm-nav-scroll">
           {partList.map((p) => (
@@ -794,7 +838,6 @@ function Paper({ session, review, onAnswer, onFlag, onSubmit, onExit, remaining,
             </section>
           ))}
           </div>
-          {!review && <FireBed heat={heat} count={answered} />}
           {!review && (
             <button className="btn xm-submit-side" onClick={onSubmit}>
               <Send size={15} /> Nộp bài
@@ -830,8 +873,8 @@ function Result({ entry, onReview, onRetry, onBack }) {
   const pct = entry.total ? Math.round((entry.correct / entry.total) * 100) : 0;
   const wrongIds = qs.filter((q) => !r(q).ok).map((q) => q.id);
   return (
-    <div className="xr">
-      <div className="xr-hero card">
+    <div className="xr rp">
+      <div className="realm-card xr-hero">
         <div className="xr-ring" style={{ "--p": pct }}>
           <div>
             {entry.score != null ? (
@@ -851,7 +894,7 @@ function Result({ entry, onReview, onRetry, onBack }) {
         </div>
         <div className="xr-head">
           <h1>{entry.title}</h1>
-          <div className="xr-stats">
+          <div className="rp-facts xr-stats">
             <span className="ok" title="Đúng">
               <Check size={16} /> {entry.correct}
             </span>
@@ -892,7 +935,7 @@ function Result({ entry, onReview, onRetry, onBack }) {
       </div>
 
       <div className="xr-cols">
-        <section className="card xr-parts">
+        <section className="realm-card rp-list xr-parts">
           {byPart.map((x) => (
             <div key={x.p} className="xr-bar">
               <b>Part {x.p}</b>
@@ -904,34 +947,40 @@ function Result({ entry, onReview, onRetry, onBack }) {
               </span>
             </div>
           ))}
-          <h3>Dạng câu</h3>
-          <table className="xr-topics">
-            <tbody>
-              {byTopic.map(({ t, l, ok }) => (
-                <tr key={t}>
-                  <td>{TOPIC[t] || t}</td>
-                  <td className="num">
-                    {ok}/{l.length}
-                  </td>
-                  <td className="cells">
-                    {l.map((q) => (
-                      <button key={q.id} className={"xm-cell sm " + (r(q).sel == null ? "skip" : r(q).ok ? "ok" : "no")} onClick={() => onReview(q.id)} data-sound="tick">
-                        {q.n}
-                      </button>
-                    ))}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <h2>
+            <Target size={21} /> Dạng câu
+          </h2>
+          <div className="rp-table">
+            <table className="xr-topics">
+              <tbody>
+                {byTopic.map(({ t, l, ok }) => (
+                  <tr key={t}>
+                    <td>{TOPIC[t] || t}</td>
+                    <td className="num">
+                      {ok}/{l.length}
+                    </td>
+                    <td className="cells">
+                      {l.map((q) => (
+                        <button key={q.id} className={"xm-cell sm " + (r(q).sel == null ? "skip" : r(q).ok ? "ok" : "no")} onClick={() => onReview(q.id)} data-sound="tick">
+                          {q.n}
+                        </button>
+                      ))}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
-        <section className="card xr-key">
-          <h3>Đáp án</h3>
+        <section className="realm-card rp-list xr-key">
+          <h2>
+            <Check size={21} /> Đáp án
+          </h2>
           <div className="xr-keygrid">
             {qs.map((q) => {
               const x = r(q);
               return (
-                <button key={q.id} className={"xr-k " + (x.sel == null ? "skip" : x.ok ? "ok" : "no")} onClick={() => onReview(q.id)} data-sound="tick">
+                <button key={q.id} className={"realm-sub xr-k" + (x.sel == null ? "" : x.ok ? " is-ok" : " is-no")} onClick={() => onReview(q.id)} data-sound="tick">
                   <b>{q.n}</b>
                   <span>{q.ans}</span>
                   <small>{x.sel == null ? "–" : x.ok ? <Check size={12} /> : L[x.sel]}</small>
@@ -1186,7 +1235,7 @@ export function Exam({ query = "" }) {
         </Sheet>
       )}
       {toast && (
-        <div className="xm-toast" role="status">
+        <div className="realm-pop xm-toast" role="status">
           <Timer size={15} /> {toast}
         </div>
       )}

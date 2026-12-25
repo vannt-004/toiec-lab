@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Ông Manyeneng đã bỏ lỡ buổi đào tạo hôm qua, nhưng đã có thể tham dự buổi sáng nay.",
+   "opts": [
+    "(v, hiện tại tiếp diễn) đang bỏ lỡ",
+    "(v, tương lai đơn) sẽ bỏ lỡ",
+    "(v, quá khứ đơn) đã bỏ lỡ",
+    "(to V) để bỏ lỡ"
+   ]
+  },
+  "102": {
+   "q": "Mặc dù Martinson Publishers đã chuyển địa điểm, số điện thoại chính của công ty vẫn giữ nguyên.",
+   "opts": [
+    "(conj) và",
+    "(det, pron, conj) không cái nào trong hai",
+    "(conj) mặc dù",
+    "(adv) cũng"
+   ]
+  },
+  "103": {
+   "q": "Hober Learning chuyên sản xuất các video đào tạo dành cho người làm việc trong ngành vận tải.",
+   "opts": [
+    "(v) giáo dục, đào tạo",
+    "(adj) có tính giáo dục",
+    "(adv) về mặt giáo dục",
+    "(n, số nhiều) nền giáo dục, quá trình học"
+   ]
+  },
+  "104": {
+   "q": "Nhân viên biên tập phải duyệt tất cả các chỗ sửa trước hạn chót 7 giờ tối.",
+   "opts": [
+    "(prep, conj) trước",
+    "(prep) từ",
+    "(prep, conj) kể từ",
+    "(prep, adv) ở dưới"
+   ]
+  },
+  "105": {
+   "q": "Nhân viên nên thường xuyên kiểm tra e-mail để xem các thông báo quan trọng từ ban quản lý.",
+   "opts": [
+    "(adj) thường xuyên, đều đặn",
+    "(adv) thường xuyên",
+    "(v) làm cho hợp lệ, chuẩn hoá",
+    "(n) sự đều đặn"
+   ]
+  },
+  "106": {
+   "q": "Ông Arndt sẽ liên hệ với chúng tôi ngay khi đến sân bay.",
+   "opts": [
+    "(pron) chúng tôi (tân ngữ)",
+    "(pron) chúng tôi (chủ ngữ)",
+    "(adj sở hữu) của chúng tôi",
+    "(pron phản thân) chính chúng tôi"
+   ]
+  },
+  "107": {
+   "q": "Tất cả thành viên nhóm đồ hoạ sẽ nhận chứng chỉ vì đã hoàn thành tốt chương trình đào tạo trực tuyến.",
+   "opts": [
+    "(v, adj) hoàn thành; đầy đủ",
+    "(v, V2/V3) đã hoàn thành, được hoàn thành",
+    "(v, hiện tại đơn số ít) hoàn thành",
+    "(n) sự hoàn thành"
+   ]
+  },
+  "108": {
+   "q": "Hệ thống trực tuyến của khách sạn sẽ không cho phép khách đặt phòng nếu không có thẻ tín dụng.",
+   "opts": [
+    "(prep) không có",
+    "(prep) vượt quá, ở phía bên kia",
+    "(prep, adv) dọc theo",
+    "(prep, adv) ở phía trên"
+   ]
+  },
+  "109": {
+   "q": "Cô Zhang đã mượn máy chiếu ở phòng họp để dùng trong cuộc họp buổi chiều.",
+   "opts": [
+    "(v, V2) kết thúc, kết luận",
+    "(v, V2) trưng bày, hiển thị",
+    "(v, V2) gặp phải",
+    "(v, V2) mượn"
+   ]
+  },
+  "110": {
+   "q": "Những nỗ lực của thị trưởng nhằm thu hút các nhà bán lẻ đến thành phố là nguyên nhân chủ yếu giúp khu kinh doanh hồi phục.",
+   "opts": [
+    "(adj) lớn",
+    "(adj, so sánh hơn) lớn hơn",
+    "(adv) phần lớn, chủ yếu",
+    "(adj, so sánh nhất) lớn nhất"
+   ]
+  },
+  "111": {
+   "q": "Tintar là nhãn hiệu sơn bán chạy nhất của chúng tôi vì sơn rất bền và dễ quét.",
+   "opts": [
+    "(adv) thay vào đó",
+    "(prep, conj) ngoại trừ",
+    "(conj) phòng khi",
+    "(conj) bởi vì"
+   ]
+  },
+  "112": {
+   "q": "Ông Philippe, trưởng phòng kinh doanh, có tiếng là rất nhanh chóng trong việc giải quyết vấn đề.",
+   "opts": [
+    "(adj) nhanh chóng, kịp thời",
+    "(adj) trưởng thành",
+    "(adj) gần, thân thiết",
+    "(adj) nhẹ, không đáng kể"
+   ]
+  },
+  "113": {
+   "q": "Hammercore đã tạo ra một quy trình sử dụng vật liệu thừa để làm ra những sản phẩm có thể bán được.",
+   "opts": [
+    "(v, n) sử dụng; việc sử dụng",
+    "(v, V2/V3; adj) đã dùng, đã qua sử dụng",
+    "(V-ing) việc sử dụng",
+    "(adj) hữu ích"
+   ]
+  },
+  "114": {
+   "q": "Dựa trên tình hình thị trường hiện tại, giá nhà dự kiến sẽ giảm vào năm sau.",
+   "opts": [
+    "(adj) hiện có, hiện tại",
+    "(adj, V3) được hoàn tiền",
+    "(adj) không thành thật",
+    "(V-ing) đang khăng khăng"
+   ]
+  },
+  "115": {
+   "q": "Tất cả bài dự thi sẽ được nhóm của cô Ekpo xem xét trước khi công bố người thắng cuộc.",
+   "opts": [
+    "(n, số nhiều) bài dự thi",
+    "(v) tham gia, đi vào",
+    "(V-ing) việc tham gia",
+    "(v, V2/V3) đã tham gia"
+   ]
+  },
+  "116": {
+   "q": "Các thành viên ban nhạc thất vọng khi khán giả không hưởng ứng những bài hát mới hơn của họ.",
+   "opts": [
+    "(n, số nhiều) câu trả lời, phản hồi",
+    "(adj) hưởng ứng, có phản hồi",
+    "(adv) một cách hưởng ứng",
+    "(v, V2/V3) đã phản hồi"
+   ]
+  },
+  "117": {
+   "q": "Một trong những mục tiêu quan trọng nhất ở Springley Enterprises là luôn minh bạch với khách hàng.",
+   "opts": [
+    "(adv) sau đó, lúc đó",
+    "(adv) sớm, chẳng bao lâu nữa",
+    "(adv) luôn luôn",
+    "(adv) sau đó"
+   ]
+  },
+  "118": {
+   "q": "Cô Bok đang xem lại chính sách quyền riêng tư để bảo đảm thông tin mật của khách hàng được bảo vệ.",
+   "opts": [
+    "(v) bảo vệ",
+    "(n) sự bảo vệ",
+    "(n) người bảo vệ, vật bảo vệ",
+    "(v, V3) được bảo vệ"
+   ]
+  },
+  "119": {
+   "q": "Những người đón khách cho hội nghị năm nay sẽ được chọn ngẫu nhiên từ một danh sách tình nguyện viên.",
+   "opts": [
+    "(adv) rất, ở mức cao",
+    "(adv) một cách ngẫu nhiên",
+    "(adv) một cách mơ hồ",
+    "(adv) mạnh, đột ngột"
+   ]
+  },
+  "120": {
+   "q": "Buổi hội thảo tiếp theo về cách dùng phần mềm phân tích dữ liệu mới sẽ được tổ chức ngay khi cô Adern từ Hy Lạp trở về.",
+   "opts": [
+    "(prep, adv) xung quanh, khoảng",
+    "(conj) ngay khi",
+    "(prep) trước (thời điểm)",
+    "(adv) dù vậy"
+   ]
+  },
+  "121": {
+   "q": "Sách hướng dẫn đào tạo dành hẳn một chương nói về cách sử dụng hiệu quả các công cụ quản lý dự án để tinh gọn quy trình làm việc.",
+   "opts": [
+    "(adj) vâng lời",
+    "(adj) bằng nhau",
+    "(adj) toàn bộ, cả",
+    "(adj) đối diện, trái ngược"
+   ]
+  },
+  "122": {
+   "q": "Đại lộ Upland, đoạn giữa đường First và đường Third, cấm xe cộ lưu thông cho đến ngày 4 tháng 2 để trải lại mặt đường.",
+   "opts": [
+    "(prep, adv) băng qua",
+    "(prep) mặc dù",
+    "(prep, conj) cộng với",
+    "(prep, conj) cho đến"
+   ]
+  },
+  "123": {
+   "q": "Tạp chí Mondecom đăng bài về nhiều chủ đề kinh doanh khác nhau, bao gồm tài chính, truyền thông và công nghệ.",
+   "opts": [
+    "(n, số nhiều) chủ sở hữu",
+    "(n, số nhiều) chủ đề",
+    "(n, số nhiều) phương pháp",
+    "(n, số nhiều) nhà tài trợ"
+   ]
+  },
+  "124": {
+   "q": "Chuỗi siêu thị McHenry's đã mua rau từ những người trồng địa phương trong nhiều năm, và chưa thấy có thay đổi nào trong kế hoạch.",
+   "opts": [
+    "(v, hiện tại hoàn thành tiếp diễn) đã và đang mua",
+    "(v, bị động hiện tại) được mua",
+    "(to V) để mua",
+    "(V-ing) đang mua"
+   ]
+  },
+  "125": {
+   "q": "Các nhà thầu sẽ bắt đầu cải tạo trung tâm thương mại vào tháng sau, thay lối vào cũ bằng một lối vào mới trên đường Harbour.",
+   "opts": [
+    "(V-ing) bắt đầu",
+    "(V-ing) kiểm tra",
+    "(V-ing) xoay, rẽ, biến thành",
+    "(V-ing) thay thế"
+   ]
+  },
+  "126": {
+   "q": "Báo cáo thường niên của Gosselar Enterprises cho thấy khả năng sinh lời của bộ phận xây dựng đã tăng đáng kể.",
+   "opts": [
+    "(adj, so sánh nhất) mạnh nhất",
+    "(adj, so sánh hơn) mạnh hơn",
+    "(n, V-ing) sự tăng mạnh, sự củng cố",
+    "(n, số nhiều) điểm mạnh"
+   ]
+  },
+  "127": {
+   "q": "Kết quả hoạt động của công ty trong quý vừa qua vượt kỳ vọng, giúp doanh thu tăng và thị phần được cải thiện.",
+   "opts": [
+    "(n) mức độ, cấp độ",
+    "(n) doanh thu",
+    "(n) vật liệu, tài liệu",
+    "(n) sự phản đối, sức đề kháng"
+   ]
+  },
+  "128": {
+   "q": "Mỗi khách của Trung tâm Hội nghị Laurel đều được phát miễn phí một cuốn cẩm nang về khu vực.",
+   "opts": [
+    "(det) mỗi, mọi",
+    "(adv) thường",
+    "(det, pron) những cái này",
+    "(pron sở hữu) cái của chúng tôi"
+   ]
+  },
+  "129": {
+   "q": "Khảo sát của Digiton cho thấy những người đọc báo hằng ngày có nhiều khả năng quan tâm đến thời sự hơn.",
+   "opts": [
+    "(pron) những người, những cái đó",
+    "(pron) họ (tân ngữ)",
+    "(pron quan hệ) cái mà",
+    "(pron, det) cái này"
+   ]
+  },
+  "130": {
+   "q": "Nếu làm thất lạc chìa khoá văn phòng, vui lòng liên hệ ông Goto, người sẽ sắp xếp để bạn ra vào được cho đến khi bạn nhận chìa khoá thay thế.",
+   "opts": [
+    "(n) đơn hàng, thứ tự",
+    "(n) lịch trình",
+    "(n) phương hướng, sự chỉ dẫn",
+    "(n) quyền ra vào"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Chính sách",
+   "text": "Carnation Publishing, QUY ĐỊNH 14 – Đặt mua văn phòng phẩm\nMọi yêu cầu về văn phòng phẩm trước tiên phải được cấp trên phê duyệt, sau đó mới đặt mua từ một nhà cung cấp ưu tiên. Cách làm này giúp quy trình gọn hơn và bảo đảm không có đơn hàng nào bị đặt trùng. Để yêu cầu một món, trước tiên bạn hãy điền phiếu đặt vật tư, có trên ổ đĩa dùng chung của Carnation Publishing, rồi gửi qua e-mail cho cấp trên của mình. [133] Bạn sẽ nhận được phản hồi trong vòng hai ngày làm việc. Nếu việc mua hàng được duyệt, hãy dùng danh sách Nhà cung cấp ưu tiên để xác định bạn nên đặt hàng từ nhà cung cấp nào. Nếu bạn cần hướng dẫn, hãy liên hệ Susie White ở bộ phận Kế toán phải trả.",
+   "qs": {
+    "131": {
+     "opts": [
+      "các bản sao",
+      "để sao chép",
+      "trùng lặp",
+      "sự trùng lặp"
+     ]
+    },
+    "132": {
+     "opts": [
+      "điền đầy đủ",
+      "để ý thấy",
+      "định nghĩa",
+      "giải thích"
+     ]
+    },
+    "133": {
+     "opts": [
+      "Đồ dùng được giao tới quầy lễ tân.",
+      "Bạn sẽ nhận được phản hồi trong vòng hai ngày làm việc.",
+      "Phải thanh toán ngay lúc mua hàng.",
+      "Các nhà cung cấp thường giảm giá cho khách quen."
+     ]
+    },
+    "134": {
+     "opts": [
+      "dữ liệu",
+      "các bộ sưu tập, việc thu tiền",
+      "thư giới thiệu, tài liệu tham khảo",
+      "sự hướng dẫn"
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Bài báo",
+   "text": "Tin kinh doanh\nPORT TALBOT (ngày 17 tháng 5) – Hometown Bakery, một cơ sở kinh doanh gia đình, sẽ mở cửa hàng thứ hai trên đường Dune ở Swansea vào thứ Hai, ngày 20 tháng 5. Việc mở rộng này trùng với dịp [135] kỷ niệm một trăm năm của tiệm bánh.\nRose Griffiths, chủ đời thứ tư của Hometown Bakery, bày tỏ niềm tự hào về lịch sử phong phú của tiệm. \"Ông bà cố của tôi bắt đầu công việc kinh doanh này cách đây 100 năm, bán bánh nướng scone, bánh tart và bánh pie làm ngay trong bếp nhà mình,\" cô Griffiths nói. Sau vài năm, Hometown Bakery chuyển tới địa điểm hiện nay trên phố Hatch. [137] Về sau, tiệm mở rộng thực đơn, có thêm sa lát mang đi và bánh quiche rau củ.\nLễ khai trương cửa hàng ở Swansea sẽ có nghi thức cắt băng lúc 10 giờ sáng. [138] Sẽ có bánh ăn thử miễn phí suốt cả ngày. Giờ mở cửa sẽ là từ 8 giờ sáng đến 3 giờ chiều hằng ngày.",
+   "qs": {
+    "135": {
+     "opts": [
+      "theo mùa",
+      "truyền thống",
+      "kỷ niệm một trăm năm",
+      "ngoài trời"
+     ]
+    },
+    "136": {
+     "opts": [
+      "nông dân",
+      "chủ sở hữu",
+      "cư dân",
+      "đầu bếp"
+     ]
+    },
+    "137": {
+     "opts": [
+      "sau cùng",
+      "tình huống có thể xảy ra",
+      "về sau, rốt cuộc",
+      "các sự kiện"
+     ]
+    },
+    "138": {
+     "opts": [
+      "Sẽ có bánh ăn thử miễn phí suốt cả ngày.",
+      "Bánh vòng và bánh mì cũng được làm tại chỗ.",
+      "Thị trưởng Swansea đã không thể tham dự.",
+      "Khoản giảm giá này chỉ áp dụng cho các loại bánh nướng."
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Phiếu kèm hàng gửi",
+   "text": "PHIẾU KÈM THEO HÀNG GỬI\nCảm ơn quý khách đã mua một đôi giày chạy bộ Riverside 23. Mẫu giày này luôn được khen ngợi nhờ cấu tạo bền chắc và thiết kế thời trang. Người dùng Riverside 23 rất thích [139] độ nâng đỡ mà đôi giày mang lại. Họ đặc biệt đánh giá cao lớp đệm trong giày, giúp giảm tối đa áp lực lên xương khớp.\nĐể bày tỏ sự trân trọng với quý khách, chúng tôi gửi kèm giày một bình nước dùng nhiều lần.\n[141] Bình sẽ giúp quý khách giải khát ở bất cứ nơi nào quý khách đến. Hãy mang theo bình khi đến văn phòng, phòng tập hay cửa hàng thực phẩm.\nMột lần nữa, cảm ơn quý khách đã mua hàng. Chúng tôi mong sẽ được chia sẻ thông tin cập nhật về các sản phẩm mới với quý khách trong thời gian tới.",
+   "qs": {
+    "139": {
+     "opts": [
+      "độ nâng đỡ",
+      "sự chú ý",
+      "thu nhập",
+      "sự hướng dẫn"
+     ]
+    },
+    "140": {
+     "opts": [
+      "bởi vì",
+      "ở đây",
+      "mà (đại từ quan hệ)",
+      "rất"
+     ]
+    },
+    "141": {
+     "opts": [
+      "Bình sẽ giúp quý khách giải khát ở bất cứ nơi nào quý khách đến.",
+      "Chúng tôi bán nhiều loại bình trên trang web.",
+      "Nó sẽ giữ lạnh thức ăn của quý khách trong vài tiếng.",
+      "Hãy nhớ đem tái chế chiếc bình quà tặng sau khi dùng."
+     ]
+    },
+    "142": {
+     "opts": [
+      "chia sẻ (nguyên mẫu)",
+      "chia sẻ (chủ ngữ số ít)",
+      "đã chia sẻ",
+      "việc chia sẻ (dạng V-ing)"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thông báo",
+   "text": "KÍNH GỬI: Khách hàng của Bloemfontein Equipment\nChúng tôi rất vui vì đã được đáp ứng nhu cầu nông nghiệp của quý khách suốt 50 năm qua. Tuy nhiên, cửa hàng [143] sẽ đóng cửa lần cuối vào ngày 31 tháng 12. Như quý khách có thể đã biết, chúng tôi đã ngừng nhận đơn đặt hàng riêng từ ngày 1 tháng 11.\n[144] Trong thời gian này, giá mọi mặt hàng trong cửa hàng đã được giảm một nửa. Hàng tồn kho còn lại sau khi hết năm sẽ được bán qua một phiên đấu giá trực tuyến. [145] Số này bao gồm cả kệ và các đồ lắp đặt khác của cửa hàng. Để trả giá cho những món cụ thể, quý khách vui lòng truy cập www.southafricaliquidators.co.za sau ngày 10 tháng 1.\nCảm ơn quý khách vì năm thập kỷ tuyệt vời ở Bloemfontein. Được phục vụ các nông dân của Hợp tác xã Ubuntu Harvest suốt những năm qua là một trải nghiệm [146] thật sự đáng quý.\nNtando Ngwenya, Chủ cửa hàng",
+   "qs": {
+    "143": {
+     "opts": [
+      "sẽ đóng cửa",
+      "đã đóng cửa",
+      "được đóng (nguyên mẫu có to)",
+      "đang đóng (dạng V-ing)"
+     ]
+    },
+    "144": {
+     "opts": [
+      "Tóm lại",
+      "Trong thời gian đó",
+      "Ví dụ",
+      "Hoặc là"
+     ]
+    },
+    "145": {
+     "opts": [
+      "Kết quả là máy móc nông nghiệp đã trở nên tiết kiệm nhiên liệu hơn.",
+      "Nếu thời tiết xấu, một số sự kiện sẽ được tổ chức trong nhà.",
+      "Số này bao gồm cả kệ và các đồ lắp đặt khác của cửa hàng.",
+      "Việc lập kế hoạch dài hạn rất quan trọng với mọi nông dân."
+     ]
+    },
+    "146": {
+     "opts": [
+      "một cách an toàn",
+      "một cách khôn ngoan",
+      "chậm rãi",
+      "thật sự"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Tờ rơi",
+     "text": "Khám phá điều kỳ diệu của máy xay tại Cooper Appliance Store\nMời quý khách đến với chúng tôi vào ngày 1 tháng 6 để xem máy xay hiệu suất cao Ambimix 9500 của Eluxo Corp. hoạt động. Các buổi trình diễn sẽ diễn ra tại cửa hàng vào đầu mỗi giờ, từ 11:00 sáng đến 4:00 chiều.\nMột đại diện của Eluxo sẽ có mặt để xay súp, nước xốt và sinh tố, rồi mời khách nếm thử thành phẩm. Người đại diện cũng sẽ chia sẻ công thức nấu ăn và mẹo vệ sinh máy. Người đến xem được nhận phiếu giảm 10 phần trăm giá máy Ambimix 9500, có giá bán lẻ $229. Đến ngày 15 tháng 6 máy xay mới có bán tại cửa hàng. Tuy nhiên, khách có thể đặt trước bất cứ lúc nào."
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Có điều gì được nêu về các buổi trình diễn?",
+     "opts": [
+      "Chúng sẽ diễn ra vào buổi tối.",
+      "Chúng sẽ được lặp lại hai lần mỗi giờ.",
+      "Chúng sẽ có đồ ăn dùng thử.",
+      "Chúng sẽ do nhân viên bán hàng của Cooper Appliance thực hiện."
+     ]
+    },
+    "148": {
+     "q": "Điều gì được nêu về máy Ambimix 9500?",
+     "opts": [
+      "Đây là máy xay được đánh giá cao nhất trên thị trường.",
+      "Có thể đặt trước máy trước ngày 15 tháng 6.",
+      "Máy có kèm một cuốn sách công thức.",
+      "Máy rất dễ vệ sinh."
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "Thông tin",
+     "text": "Chương trình khách hàng thân thiết của khách sạn Rose Ribbon\nChương trình khách hàng thân thiết của khách sạn Rose Ribbon mang đến những quyền lợi giúp kỳ lưu trú của quý khách thêm trọn vẹn, dù là đi công tác, đi nghỉ cùng gia đình hay đi chơi cuối tuần. Khi đã đăng ký, quý khách sẽ tích điểm cho mỗi đô la chi cho phòng ở, ăn uống và các dịch vụ khác của khách sạn. Số điểm này có thể đổi lấy những đêm nghỉ miễn phí, giúp các chuyến đi của quý khách đỡ tốn kém hơn.\nKhi tham gia chương trình tích điểm, quý khách được nhận quà chào mừng, bữa sáng miễn phí và giờ trả phòng linh hoạt nếu cần ngủ thêm trước khi rời đi. Ngoài ra, với ứng dụng di động dễ dùng của chúng tôi, việc chọn phần thưởng và đặt phòng cho lần lưu trú tiếp theo thật dễ dàng. Hãy tham gia chương trình ngay hôm nay và bắt đầu tận hưởng lợi ích của việc đi lại thông minh hơn!"
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Người tham gia chương trình khách hàng thân thiết của khách sạn Rose Ribbon KHÔNG được hưởng điều gì?",
+     "opts": [
+      "Một bữa sáng miễn phí",
+      "Trả phòng muộn",
+      "Nâng hạng phòng",
+      "Một món quà chào mừng"
+     ]
+    },
+    "150": {
+     "q": "Điều gì được nhắc đến về điểm thưởng?",
+     "opts": [
+      "Điểm hết hạn sau một năm.",
+      "Điểm chỉ áp dụng cho đặt phòng trong nước.",
+      "Điểm có thể chuyển cho người thân trong gia đình.",
+      "Điểm có thể được quản lý qua một ứng dụng."
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Làm mới ngôi nhà của bạn cùng Westwood Windows\nChúng tôi tại Westwood Windows tin rằng ngôi nhà của bạn xứng đáng với những gì tốt nhất. Được các biên tập viên của Canadian Homescape Magazine bình chọn là công ty cửa sổ hàng đầu của British Columbia, chúng tôi cung cấp những sản phẩm giúp ngôi nhà của bạn đẹp hơn và đồng thời tiết kiệm năng lượng hơn. Điều đó có nghĩa là hoá đơn điện nước sẽ thấp hơn!\nWestwood Windows nằm ở miền bắc British Columbia. Đội sản xuất lành nghề của chúng tôi làm ra những cửa sổ khung nhựa vinyl hoặc khung gỗ chất lượng cao, vừa chắc chắn vừa tuyệt đẹp. Hãy tận dụng ưu đãi đặc biệt của chúng tôi—mua hai cửa sổ được tặng cửa sổ thứ ba—trước ngày 31 tháng 10. Ngoài ra, chúng tôi cam kết thay cửa sổ nhanh chóng, nghĩa là bạn được giảm thêm 5 phần trăm nếu đội phục vụ tại nhà của chúng tôi mất hơn một ngày để làm xong việc.\nHãy truy cập www.westwoodwindows.ca hoặc gọi (604) 555-0199 ngay hôm nay!"
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Có thể suy ra điều gì về khách hàng của Westwood Windows?",
+     "opts": [
+      "Họ tiết kiệm được chi phí năng lượng hằng tháng.",
+      "Họ được đặt miễn phí Canadian Homescape Magazine.",
+      "Họ được giảm giá mọi đơn hàng trước ngày 31 tháng 10.",
+      "Họ đánh giá công ty là tốt nhất ở British Columbia."
+     ]
+    },
+    "152": {
+     "q": "Quảng cáo cho biết điều gì về Westwood Windows?",
+     "opts": [
+      "Công ty bán cửa sổ khung nhựa vinyl nhiều hơn khung gỗ.",
+      "Công ty phục vụ cả nhà ở lẫn cơ sở kinh doanh.",
+      "Công ty vừa sản xuất vừa lắp đặt cửa sổ.",
+      "Công ty chỉ có ưu đãi đặc biệt hai lần mỗi năm."
+     ]
+    }
+   }
+  },
+  "153-154": {
+   "docs": [
+    {
+     "title": "Trao đổi trực tuyến",
+     "text": "Intira Saelim (2:01 chiều): Về buổi sinh hoạt gắn kết đội nhóm dự kiến từ 3:00 đến 5:00 chiều thứ Năm tuần sau, Joo-Hee này, chị đã chốt xong mọi thứ với bên cung cấp tiệc cho buổi tiệc sau sự kiện chưa?\nJoo-Hee Sung (2:05 chiều): Rồi, họ sẽ mang đồ ăn đến vào khoảng 4:30 chiều.\nIntira Saelim (2:07 chiều): Được rồi. Tôi sẽ rời buổi sinh hoạt sớm rồi lái xe đến địa điểm tổ chức tiệc để gặp họ và phụ bày biện.\nCurtis Sharpe (2:10 chiều): Tôi tưởng buổi tiệc sẽ được tổ chức ngay trong toà nhà của chúng ta.\nJoo-Hee Sung (2:15 chiều): Giờ thì không nữa. Khá nhiều người ở các văn phòng chi nhánh đăng ký vào phút chót. Ông Fitzpatrick đã duyệt việc thuê một phòng lớn ở Trung tâm Cộng đồng Eastview để tổ chức tiệc.\nCurtis Sharpe (2:16 chiều): Vâng. Nếu tôi giúp được gì thì cứ cho tôi biết nhé."
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Nhiều khả năng ai sẽ nhận đồ ăn được giao đến?",
+     "opts": [
+      "Chị Saelim",
+      "Chị Sung",
+      "Anh Sharpe",
+      "Ông Fitzpatrick"
+     ]
+    },
+    "154": {
+     "q": "Lúc 2:15 chiều, nhiều khả năng chị Sung có ý gì khi viết \"Not anymore\"?",
+     "opts": [
+      "Chị không dự buổi sinh hoạt gắn kết đội nhóm được nữa.",
+      "Địa điểm tổ chức tiệc sau sự kiện đã thay đổi.",
+      "Buổi sinh hoạt gắn kết đội nhóm cần được hoãn lại.",
+      "Văn phòng sẽ đóng cửa vào thứ Năm tuần sau."
+     ]
+    }
+   }
+  },
+  "155-157": {
+   "docs": [
+    {
+     "title": "Thông tin sản phẩm",
+     "text": "Thông tin sản phẩm của Saga Cookware\nChúc mừng quý khách đã mua nồi gang tráng men có nắp của Saga Cookware. Chiếc nồi đa năng này có nắp đậy kín để nấu chậm ở nhiệt độ thấp, được làm từ vật liệu bền và sẽ dùng được nhiều năm nếu được chăm sóc đúng cách.\nTrước khi dùng nồi lần đầu, hãy gỡ bỏ toàn bộ vật liệu đóng gói và nhãn dán. Sau đó rửa nồi bằng nước xà phòng nóng, tráng sạch và lau thật khô.\nSau mỗi lần dùng, hãy đổ đầy nước nóng vào nồi, thêm vài giọt nước rửa bát và một ít muối nở, rồi ngâm mười lăm phút. Sau đó đổ nước đi và dùng miếng bọt biển cọ sạch cặn thức ăn còn sót lại. Cuối cùng, tráng bằng nước ấm và lau khô bằng khăn.\nTuy nồi gang tráng men của chúng tôi dùng được với máy rửa bát, chúng tôi đặc biệt khuyên quý khách nên rửa bằng tay để tránh nguy cơ làm mẻ hoặc nứt lớp men.\nNồi của Saga Cookware được bảo hành trọn đời có giới hạn, áp dụng cho các bộ phận bị lỗi khi sử dụng bình thường trong gia đình. Chế độ bảo hành không áp dụng cho hư hỏng do dùng vào mục đích kinh doanh, tai nạn, sử dụng sai cách hoặc để quá nhiệt."
+    }
+   ],
+   "qs": {
+    "155": {
+     "q": "Từ \"materials\" ở đoạn 1, dòng 3, gần nghĩa nhất với",
+     "opts": [
+      "vải",
+      "chủ đề",
+      "chất liệu",
+      "tài liệu"
+     ]
+    },
+    "156": {
+     "q": "Người mua được dặn làm gì trước khi dùng nồi lần đầu?",
+     "opts": [
+      "Kiểm tra xem nồi có hư hỏng không",
+      "Rửa nồi bằng muối nở",
+      "Đọc hướng dẫn của nhà sản xuất",
+      "Gỡ nhãn dán khỏi nồi"
+     ]
+    },
+    "157": {
+     "q": "Điều nào KHÔNG đúng về chiếc nồi của Saga Cookware?",
+     "opts": [
+      "Nồi được làm ra để dùng trong kinh doanh.",
+      "Nồi có thể rửa bằng máy rửa bát.",
+      "Nồi được bảo hành trọn đời có giới hạn.",
+      "Nồi nên được lau khô bằng khăn sau khi rửa."
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Thông báo nội bộ",
+     "text": "THÔNG BÁO NỘI BỘ\nTo: Technowiser employees\nFrom: Management\nChủ đề: Hội nghị AIT\nDate: 10 November\nNhư các bạn đã biết, hội nghị thường niên của Hiệp hội Đổi mới Công nghệ (AIT) sẽ được tổ chức tại Khách sạn và Trung tâm Hội nghị Mileway vào ngày 16 tháng 11 ngay tại Arbour Grove. Vào buổi sáng ngày hội nghị, các tình nguyện viên của Technowiser sẽ cùng nhân viên AIT đón tiếp người tham dự. Tình nguyện viên phải có mặt tại bàn của AIT ở sảnh khách sạn chậm nhất vào 8:00 sáng.\nKhi người tham dự bắt đầu đến vào khoảng 8:15 sáng, các bạn sẽ dùng máy tính xách tay được cấp để đối chiếu giấy tờ có ảnh của họ với tên trong danh sách đăng ký. Sau khi xác minh phí đăng ký đã được thanh toán, các bạn sẽ đưa cho họ thẻ tên và lịch chương trình. Lúc này sẽ có cà phê và đồ ăn nhẹ. Những người tham dự có đặt phòng thì được hướng dẫn đến quầy lễ tân của khách sạn. Vui lòng nhắc mọi người ổn định chỗ ngồi trong khán phòng trước đúng 9:00 sáng để nghe diễn văn chào mừng."
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Tình nguyện viên của Technowiser được nhắc làm gì trước khi hội nghị bắt đầu?",
+     "opts": [
+      "Tham gia một cuộc họp trên máy tính xách tay",
+      "Lấy thẻ tên ở quầy lễ tân",
+      "Gặp nhau uống cà phê ở sảnh",
+      "Hỗ trợ nhân viên tổ chức sự kiện của AIT"
+     ]
+    },
+    "159": {
+     "q": "Từ \"light\" ở đoạn 2, dòng 4, gần nghĩa nhất với",
+     "opts": [
+      "đơn giản",
+      "sáng",
+      "miễn phí",
+      "lỏng"
+     ]
+    },
+    "160": {
+     "q": "Theo thông báo, một số người tham dự hội nghị dự định làm gì?",
+     "opts": [
+      "Bày gian trưng bày sản phẩm ở sảnh",
+      "Ở lại qua đêm trong phòng khách sạn",
+      "Chụp ảnh tập thể",
+      "Xin biên lai phí đăng ký"
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "NEW YORK (12 tháng 9)\nKatie Kasongo, người gốc Kinshasa, nổi tiếng ở quê nhà nhờ những ngôi trường cô lập ra cho các vũ công trẻ. [1] Giờ đây, cô đang được biết đến rộng rãi hơn khi đến New York và các thành phố Bắc Mỹ khác để tổ chức hội thảo và các buổi biểu diễn múa châu Phi trước công chúng.\nĐi cùng cô Kasongo trong chuyến đi là một số học trò tuổi thiếu niên của cô. [2] \"Chúng tôi sẽ cùng nhau hướng dẫn các buổi hội thảo cho những vũ công bằng tuổi các em. Ở những thành phố chúng tôi ghé qua, các vũ công trẻ này sẽ có thể tiếp tục giao lưu văn hoá với bạn bè cùng trang lứa ngay tại nhà của những gia đình địa phương đón tiếp các em,\" cô nói.\n[3] Múa châu Phi ngày nay bắt nguồn từ những điệu múa truyền thống được lưu truyền qua nhiều thế hệ ở vùng châu Phi hạ Sahara. \"Những điệu múa này là cách chúng tôi kể chuyện, dạy các giá trị xã hội và chào mừng những dịp đặc biệt. Giờ đây, chúng tôi hy vọng được chia sẻ truyền thống thừa hưởng từ gia đình và cộng đồng mình với các vũ công thuộc những nền văn hoá khác,\" cô Kasongo nói.\nCác điệu múa châu Phi truyền thống cũng là nền tảng của Afro dance. [4] \"Afro dance có các yếu tố từ những phong cách nhảy ra đời ở nước khác, như hip-hop và dancehall,\" cô Kasongo cho biết. \"Trong các buổi hội thảo và biểu diễn, các vũ công của tôi sẽ cho thấy múa châu Phi không ngừng phát triển và vẫn có chỗ đứng trong thế giới rộng lớn ngày nay ra sao.\""
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Bài báo chủ yếu nói về điều gì?",
+     "opts": [
+      "Việc lập các trường múa ở nước ngoài",
+      "Việc giới thiệu cho mọi người về một loại hình múa",
+      "Cách kể chuyện qua điệu múa",
+      "Cách trở thành vũ công chuyên nghiệp"
+     ]
+    },
+    "162": {
+     "q": "Cô Kasongo dự định làm gì?",
+     "opts": [
+      "Ra nước ngoài cùng một số học trò",
+      "Mời học viên đến học ở trường của cô tại Kinshasa",
+      "Tuyển người mới cho đoàn múa của cô",
+      "Thăm bạn bè của gia đình ở Bắc Mỹ"
+     ]
+    },
+    "163": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? \"Đây là một phong cách nhảy gần đây đã trở nên phổ biến trên toàn cầu.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Colette Gostin\nFrom: Clifford Yong\nDate: 7 August\nChủ đề: Wallaby Plaza\n\nChào Colette,\nTheo gợi ý của cô, hôm qua tôi đã đi xem mặt bằng trống ở Wallaby Plaza. Chủ nhà đưa ra điều khoản thuê rất có lợi, đồng thời chỉ cho tôi thấy ánh sáng tự nhiên dồi dào và tầm nhìn rộng ra thành phố từ các văn phòng. Mặt bằng này chứa được 28 chỗ làm việc của chúng ta nhưng không thêm được bao nhiêu nữa. Nếu năm sau cần tuyển thêm kỹ sư, chúng ta sẽ lại phải chuyển đi. Ngoài ra, phòng nghỉ chỉ có một cái bàn và bốn cái ghế.\nTôi biết cô muốn ở lại khu trung tâm, nơi phần lớn nhân viên của chúng ta sinh sống. Nhưng tôi nghĩ chúng ta vẫn nên cân nhắc mặt bằng ở Warra Towers. Nơi đó nằm trên một tuyến xe buýt chính, và diện tích của nó sẽ cho phép chúng ta tăng gấp đôi nhân sự mà không phải chuyển chỗ. Tiền thuê cũng xấp xỉ Wallaby Plaza.\nHoặc chúng ta có thể nhờ cô Thomas dẫn đi xem hai mặt bằng cuối cùng trong danh sách cô ấy đã đưa. Hai chỗ đó đắt hơn, nhưng cô ấy khẳng định chỗ nào cũng rất hợp với một công ty công nghệ như chúng ta. May là hợp đồng thuê hiện tại của chúng ta còn hiệu lực đến ngày 31 tháng 12, nên chúng ta có nhiều thời gian để quyết định.\nThân mến, Clifford"
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Một mục đích của e-mail là gì?",
+     "opts": [
+      "Để khuyên không nên tăng ngân sách",
+      "Để đề xuất cách phòng tránh tình trạng thiếu nhân sự",
+      "Để chia sẻ ý kiến về nơi nên chuyển đến",
+      "Để khuyên mua thêm nội thất văn phòng"
+     ]
+    },
+    "165": {
+     "q": "Điều gì KHÔNG được gợi ý về mặt bằng trống ở Wallaby Plaza?",
+     "opts": [
+      "Cửa sổ ở đó lớn.",
+      "Chỗ làm việc ở đó thiếu ánh sáng.",
+      "Phòng nghỉ ở đó quá nhỏ.",
+      "Vị trí của nó thuận tiện."
+     ]
+    },
+    "166": {
+     "q": "Cô Thomas nhiều khả năng là ai?",
+     "opts": [
+      "Một kỹ sư phần mềm",
+      "Một đồng nghiệp của cô Gostin",
+      "Một khách thuê ở Warra Towers",
+      "Một nhân viên môi giới cho thuê mặt bằng"
+     ]
+    },
+    "167": {
+     "q": "Từ \"good\" ở đoạn 3, dòng 3 gần nghĩa nhất với",
+     "opts": [
+      "còn hiệu lực",
+      "chấp nhận được",
+      "chính xác",
+      "ngoan ngoãn"
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Trao đổi trực tuyến",
+     "text": "Sandy Wong (10:17 sáng): Chào Garry và Avani. Ông Dunlop muốn chúng ta bắt đầu lên kế hoạch cho tiệc cuối năm của nhân viên. Có lẽ lần này chúng ta nên chọn một địa điểm trong nhà. Dự báo thời tiết dài hạn không được tốt.\nAvani Mehta (10:19 sáng): Tiếc thật. Nhân viên rất thích vườn bách thảo ở Palmerston City hồi tháng 12 năm ngoái.\nGarry Conroy (10:21 sáng): Đồng ý. Các chuyên gia dự báo mùa mưa năm nay sẽ dữ dội khác thường.\nSandy Wong (10:23 sáng): Trung tâm Hội nghị Tangarima thì sao? Nơi đó cũng ở Palmerston City. Tôi nghĩ khu đón tiếp chính ở đó chứa được 400 người.\nGarry Conroy (10:25 sáng): Ý hay đấy, Sandy, nhưng tôi nghĩ ở đó phải đặt chỗ trước mười đến mười hai tháng, mà giờ đã là tháng 8 rồi. Chúng ta nên có ít nhất một phương án dự phòng.\nSandy Wong (10:27 sáng): Gần đây tôi có dự một đám cưới ở sảnh tiệc Rioli tại Tiwi. Chỗ đó rất đẹp, nhưng khoảng 200 khách đã gần như lấp kín toàn bộ không gian.\nGarry Conroy (10:30 sáng): Tôi vừa xem trang web của Rioli. Phòng tiệc ở đó nối với một sân hiên rất rộng có lều che ở phía sau toà nhà. Có lẽ chúng ta có thể thuê thêm cả khu đó.\nSandy Wong (10:32 sáng): Ý hay! Nhưng chúng ta vẫn nên liên hệ cả hai nơi.\nAvani Mehta (10:33 sáng): Tôi sẽ gọi cho họ ngay và báo lại cho mọi người những gì tôi hỏi được."
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Những người viết đang bàn về điều gì?",
+     "opts": [
+      "Có nên dời lịch một sự kiện hay không",
+      "Những nơi có thể tổ chức một sự kiện",
+      "Chi phí của các không gian tổ chức sự kiện khác nhau",
+      "Cách tăng số người tham dự một sự kiện"
+     ]
+    },
+    "169": {
+     "q": "Lúc 10:21 sáng, nhiều khả năng vì sao anh Conroy viết \"Agreed\"?",
+     "opts": [
+      "Anh có cùng mối lo về thời tiết với cô Wong.",
+      "Anh muốn thay đổi quy mô của một buổi họp mặt.",
+      "Anh nghĩ Trung tâm Hội nghị Tangarima đã kín chỗ.",
+      "Anh cũng thích chuyến đi vườn bách thảo."
+     ]
+    },
+    "170": {
+     "q": "Cô Wong cho biết điều gì về sảnh tiệc Rioli?",
+     "opts": [
+      "Nơi đó quá xa văn phòng.",
+      "Nơi đó quá nhỏ.",
+      "Nơi đó có thể đóng cửa vào tháng 12.",
+      "Nơi đó chỉ tổ chức đám cưới."
+     ]
+    },
+    "171": {
+     "q": "Tiếp theo cô Mehta nhiều khả năng sẽ làm gì?",
+     "opts": [
+      "Xem một trang web",
+      "Đến xem một khu đón tiếp",
+      "Gọi cho ông Dunlop",
+      "Hỏi một số thông tin"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Bản tin Santa Barbara\nBài của Jae-Jun Ahn\nSANTA BARBARA (7 tháng 8)—Một công ty mới trong thành phố đặt mục tiêu tạo ảnh hưởng lớn đến ngành nhà ở địa phương. Connolly Homes làm những căn nhà siêu nhỏ có diện tích từ 20 đến 40 mét vuông. \"Đây không phải là nhà lắp ghép làm sẵn mà là nhà xây theo yêu cầu,\" chủ công ty Jan Connolly cho biết. [1] \"Mỗi căn đều là độc nhất.\"\nCông ty có nhiều mẫu mặt bằng để khách hàng chọn làm cơ sở thiết kế căn nhà của mình. Sau đó, các kiến trúc sư của dự án dùng ý tưởng sáng tạo của khách hàng để thiết kế một căn nhà siêu nhỏ được làm sao cho hợp với gu và nhu cầu của từng chủ nhà. [2]\nVậy nhà siêu nhỏ có tồn tại lâu dài không? Liệu chúng có trở nên phổ biến hơn trong những thập kỷ tới? Theo Frances Plebani, chủ khu Frances Farms Tiny Home Village (FFTHV), có vẻ là như vậy. \"Khu nhà siêu nhỏ của tôi đã kín chỗ,\" bà nói. \"Hơn một năm nay tôi không còn lô trống nào, và tôi nghe nói khu ở San Diego cũng vậy. [3] Cư dân không dùng những căn nhà này làm nhà nghỉ dưỡng. Họ sống ở đây quanh năm.\"\nMột trong những người dẫn đầu ngành nhà siêu nhỏ là Richard Montrose của công ty Simply Homes ở Oxnard. Suốt bốn mươi năm, công ty của ông chuyên xây nhà chất lượng cao với thiết bị gia dụng tiết kiệm năng lượng, đèn gắn cố định kiểu hiện đại và vật liệu xây dựng tái chế với giá phải chăng. [4] Ông Montrose nói: \"Tôi có nhiều khách hàng đã nghỉ hưu hoặc sắp nghỉ hưu và muốn thu gọn, đơn giản hoá cuộc sống. Họ muốn bớt tiền cho nhà cửa và dành nhiều thời gian hơn để tận hưởng cuộc sống,\" ông nói. \"Tôi thấy rất hợp lý!\""
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Mục đích chính của bài báo là gì?",
+     "opts": [
+      "Để quảng cáo một khu nhà ở mới xây",
+      "Để quảng bá lợi ích của việc thuê nhà siêu nhỏ",
+      "Để giới thiệu chân dung chủ một công ty xây dựng",
+      "Để bàn về một mảng đang phát triển của ngành nhà ở"
+     ]
+    },
+    "173": {
+     "q": "Có điều gì được nêu về Connolly Homes?",
+     "opts": [
+      "Đây là một doanh nghiệp mới ở Santa Barbara.",
+      "Đây là công ty xây nhà trong khu FFTHV.",
+      "Công ty làm những căn nhà nhỏ hơn hai mươi mét vuông.",
+      "Công ty thiết kế mọi căn nhà theo cùng một mẫu mặt bằng."
+     ]
+    },
+    "174": {
+     "q": "Điều gì được nhắc đến về ông Montrose?",
+     "opts": [
+      "Ông sống trong một căn nhà siêu nhỏ ở Oxnard.",
+      "Ông xây những căn nhà rẻ nhất trong vùng.",
+      "Ông chuyên phát triển các khu dưỡng lão.",
+      "Ông làm những căn nhà có các đặc điểm thân thiện với môi trường."
+     ]
+    },
+    "175": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? \"Mọi người đến với những khu nhà này, và họ ở lại.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "TAMVILLE (15 tháng 6)\nPacific Ecorestoration, Inc. (PEI) thông báo đã gần hoàn thành việc phục hồi khu vực Hồ chứa sông Yarmen. Kể từ khi đập sông Yarmen được dỡ bỏ hai năm trước, nhân viên và tình nguyện viên của PEI đã cần mẫn làm việc để biến lòng hồ cũ thành một công viên ven sông mới. Con đập được Owings Company xây cách đây một thế kỷ để phát điện cho nhà máy gần đó của công ty. Nó nằm ở vị trí của một bánh xe nước bỏ hoang từng thuộc về một cối xay ngũ cốc thế kỷ mười chín. Công ty đã sản xuất đồ gia dụng ở đó cho đến khi ngừng kinh doanh cách đây năm mươi năm, và máy phát thuỷ điện gắn trong đập không được dùng đến kể từ đó. Khi đập đã được dỡ bỏ, PEI đặt mục tiêu khôi phục một hệ sinh thái tự nhiên ở thung lũng Yarmen, bao gồm việc đưa các quần thể cá và côn trùng thuỷ sinh bản địa trở lại khu vực.\nThị trưởng Gene Aspinwall cho biết thành phố đang lên kế hoạch cho một lễ hội mừng ngày mở cửa công viên. Sự kiện sẽ có các tiết mục âm nhạc, xe bán đồ ăn và hoạt động thủ công mỹ thuật cho trẻ em. Dự kiến diễn ra vào ngày 15 tháng 8, lễ hội còn có các gian hàng do thành viên của những tổ chức phi lợi nhuận địa phương phụ trách, những người dự định chia sẻ với khách tham dự về sứ mệnh của tổ chức mình và phát tờ gấp quảng bá. Các gian hàng sẽ được dựng quanh nhà biểu diễn ban nhạc mới xây bên bờ sông Yarmen đã được phục hồi. Những đường mòn thiên nhiên cũng đang được làm gần sông và sẽ mở cho công chúng vào ngày diễn ra lễ hội."
+    },
+    {
+     "title": "Thông báo nội bộ",
+     "text": "PACIFIC ECORESTORATION\nTo: Enrique Gutierrez\nFrom: Melissa Arai\nDate: June 21\nChủ đề: Thung lũng Yarmen\nĐây là báo cáo hằng tháng của nhóm chúng tôi về dự án công viên ven sông. Chúng tôi dự kiến sẽ hoàn thành dự án đúng hạn. Các biển báo chúng ta đặt hồi tháng 5 cho đường mòn thiên nhiên cuối cùng đã đến vào hôm qua, nhờ đó chúng tôi có thể lắp chúng vào tuần sau. Bức tường chắn bờ sông mà chúng tôi đang xây để bảo vệ nhà biểu diễn ban nhạc đã gần xong; chúng tôi dự định trát xi măng gắn những khối cuối cùng vào tường trước cuối tháng này. Tuy nhiên, tôi chưa rõ Sở Công viên Thành phố muốn chúng ta trồng loại hoa hay cây bụi nào quanh nhà biểu diễn; tôi đã gửi e-mail hỏi cô Bakalian, nhưng cô ấy chưa trả lời. Ngoài ra, Thị trưởng Gene Aspinwall đã xác nhận rằng ông sẽ dự lễ khai trương cùng uỷ viên Hội đồng Thành phố Marcy Rynkiewicz. Cuối cùng, tôi dự định đại diện cho tổ chức phi lợi nhuận của chúng ta tại một trong các gian hàng trong lễ hội ngày khai trương."
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Bài báo cho biết điều gì về con đập?",
+     "opts": [
+      "Đó từng là nguồn điện cho Owings Company.",
+      "Đập từng được dùng để trữ nước ngọt cho Tamville.",
+      "Đó là con đập đầu tiên được xây trên sông Yarmen.",
+      "Đập được xây cách đây gần nửa thế kỷ."
+     ]
+    },
+    "177": {
+     "q": "Theo bài báo, PEI muốn làm gì?",
+     "opts": [
+      "Xử lý đồ gia dụng bị bỏ lại",
+      "Sửa một máy phát thuỷ điện",
+      "Đưa các loài bản địa trở lại một khu vực",
+      "Phục chế một bánh xe nước cũ"
+     ]
+    },
+    "178": {
+     "q": "Mục đích của bản ghi nhớ là gì?",
+     "opts": [
+      "Để xác nhận khả năng bị chậm do thời tiết",
+      "Để cho biết tình hình hiện tại của một dự án",
+      "Để nhờ giúp một số việc",
+      "Để báo một thay đổi về lịch"
+     ]
+    },
+    "179": {
+     "q": "Nhiều khả năng ai sẽ chọn loại cây trồng quanh nhà biểu diễn ban nhạc?",
+     "opts": [
+      "Ông Aspinwall",
+      "Cô Bakalian",
+      "Anh Gutierrez",
+      "Cô Rynkiewicz"
+     ]
+    },
+    "180": {
+     "q": "Nhiều khả năng cô Arai sẽ làm gì vào ngày 15 tháng 8?",
+     "opts": [
+      "Lắp biển báo trên một đường mòn thiên nhiên",
+      "Hướng dẫn các hoạt động giáo dục cho trẻ em",
+      "Kiểm tra nền móng của một nhà biểu diễn",
+      "Phát tài liệu quảng bá"
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.johanssonproducts.com/products\nTrang chủ – Giới thiệu – Sản phẩm – Liên hệ\nMáy cắt cỏ tự động của Johansson Products\nChăm sóc bãi cỏ, dù lớn hay nhỏ, sẽ hiệu quả hơn khi bạn dùng máy cắt cỏ tự động chạy pin. Hệ dẫn động tất cả các bánh của máy cắt cỏ tự động chúng tôi có thể dễ dàng di chuyển trên bãi cỏ và cắt cỏ trên bề mặt gồ ghề, hoạt động ổn định trên mọi địa hình. Cảm biến tiên tiến giúp máy tự động dừng hoặc đổi hướng để bám theo đường viền bãi cỏ và tránh chướng ngại vật.\nChúng tôi có bốn mẫu máy cắt cỏ tự động. Model 100, mẫu nhỏ nhất, có thể cắt đến 1.000 mét vuông sau một lần sạc. Mẫu lớn hơn kế tiếp, Model 250, cắt được 3.000 mét vuông mỗi lần sạc. Model 400, mẫu được ưa chuộng nhất, cắt được đến 4.000 mét vuông mà không cần sạc lại. Mẫu lớn nhất của chúng tôi, Model 550, có thể cắt đến 8.000 mét vuông. Xin lưu ý rằng Model 400 thường xuyên bán hết—khi hết hàng, thời gian chờ có thể lên đến hai tháng."
+    },
+    {
+     "title": "Bài đánh giá",
+     "text": "https://www.allproductreviews.com/13345\nĐánh giá về: Máy cắt cỏ tự động Uba Land\nNgười đăng: Mike Hirai, Callaghan, Michigan\nDate: June 1\nGần đây tôi quyết định mua một chiếc máy cắt cỏ tự động. Hàng xóm của tôi có một chiếc do Johansson Products sản xuất, và anh ấy rất thích nó. Tiếc là mẫu tôi quan tâm, Model 400, đã hết hàng và phải hai tháng nữa mới có lại. Tôi có một bãi cỏ sân sau rộng ở vùng nông thôn Michigan và không muốn trải qua thêm một mùa hè đẩy chiếc máy cắt cỏ chạy xăng cũ quanh bãi, nên tôi chọn một chiếc máy cắt cỏ tự động do Uba Land sản xuất, tương tự máy của Johansson. Hệ dẫn động tất cả các bánh của nó rất ấn tượng. Máy di chuyển và đổi hướng nhanh hơn tôi tưởng, và thời lượng pin cũng khá tốt, dùng được khoảng 90 phút sau một lần sạc. Tuy nhiên, tôi thấy khả năng định hướng của máy không chính xác lắm. Máy bỏ sót vài chỗ trên bãi cỏ của tôi, nhất là quanh một cái cây to ở giữa sân sau."
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Trang web nhiều khả năng nhắm đến ai?",
+     "opts": [
+      "Chủ nhà ở",
+      "Nhân viên của Johansson Products",
+      "Nhân viên bảo trì toà nhà",
+      "Nhà thiết kế cảnh quan"
+     ]
+    },
+    "182": {
+     "q": "Điều gì KHÔNG được nhắc đến về máy cắt cỏ tự động của Johansson Products?",
+     "opts": [
+      "Máy cắt được cỏ trên bề mặt không bằng phẳng.",
+      "Máy có thể điều chỉnh độ cao cắt.",
+      "Máy tự lái tránh các vật thể.",
+      "Máy có nhiều cỡ."
+     ]
+    },
+    "183": {
+     "q": "Bãi cỏ của anh Hirai nhiều khả năng rộng tối đa bao nhiêu?",
+     "opts": [
+      "1.000 mét vuông",
+      "3.000 mét vuông",
+      "4.000 mét vuông",
+      "8.000 mét vuông"
+     ]
+    },
+    "184": {
+     "q": "Trong bài đánh giá, từ \"spend\" ở đoạn 1, dòng 4, gần nghĩa nhất với",
+     "opts": [
+      "chi trả",
+      "cho thấy",
+      "trải qua",
+      "làm mòn"
+     ]
+    },
+    "185": {
+     "q": "Anh Hirai thất vọng về điểm nào của chiếc máy cắt cỏ Uba Land?",
+     "opts": [
+      "Tốc độ",
+      "Hệ dẫn động tất cả các bánh",
+      "Dung lượng pin",
+      "Khả năng định hướng"
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Nâng cấp cầu Winderman\nLINVILLE (9 tháng 1)—Phí qua cầu Winderman đối với hầu hết các loại xe sẽ tăng 20 phần trăm trong năm nay, Cơ quan Quản lý Cảng Sông Fitzwalter (FRPA) thông báo hôm qua. Lần tăng này nằm trong một loạt đợt tăng phí đã được cử tri thông qua nhằm cấp kinh phí cho việc bảo trì hạ tầng cầu đang xuống cấp của khu vực.\nDự án trị giá $3 triệu sẽ bao gồm việc tẩy gỉ và sơn lại nhịp cầu dài nửa dặm. Ngoài ra, các trạm thu phí sẽ được hiện đại hoá, và toàn bộ đèn trên cầu sẽ được thay bằng bóng LED có tuổi thọ cao.\nMức phí mới sẽ có hiệu lực vào ngày 1 tháng 12, thời điểm dự án cầu dự kiến hoàn thành."
+    },
+    {
+     "title": "Biểu đồ",
+     "text": "Phí qua cầu Winderman, có hiệu lực từ ngày 1 tháng 12\nLoại xe | Giờ cao điểm ngày thường (7:00–9:00 sáng, 5:00–7:00 tối) | Giờ thấp điểm ngày thường | Cuối tuần\nÔ tô con | $4 | $3 | $2\nXe buýt | $6 | $5 | $3\nXe tải 2 trục | $8 | $7 | $4\nXe tải 3 trục | $10 | $9 | $5"
+    },
+    {
+     "title": "Biên nhận",
+     "text": "Biên lai thanh toán điện tử cầu Winderman của Cơ quan Quản lý Cảng Sông Fitzwalter (FRPA)\nNgày đi: thứ Ba, 27 tháng 12\nGiờ: 7:00 sáng\nĐịa điểm: Trạm thu phí cầu Winderman\nHướng đi: Về phía nam\nMã giao dịch: FR8904\nBiển số xe: 5YU T55R\nSố tiền phí: $8,00"
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Theo bài báo, vì sao phí qua cầu Winderman sẽ tăng?",
+     "opts": [
+      "Để đáp ứng yêu cầu của cử tri về việc mở thêm làn đường",
+      "Để chi trả chi phí bảo trì",
+      "Để khuyến khích giao thông công cộng",
+      "Để bù đắp cho lượng xe giảm"
+     ]
+    },
+    "187": {
+     "q": "Bài báo nhắc đến ưu điểm nào của bóng đèn mới?",
+     "opts": [
+      "Chúng ít phải thay hơn.",
+      "Chúng hoạt động tốt hơn khi trời mưa.",
+      "Chúng dễ lắp hơn bóng đèn truyền thống.",
+      "Chúng khó vỡ hơn bóng đèn của các nhãn hiệu khác."
+     ]
+    },
+    "188": {
+     "q": "Có thể suy ra điều gì về dự án cầu?",
+     "opts": [
+      "Dự án ảnh hưởng đến mức phí của mọi loại xe.",
+      "Dự án bao gồm việc thi công trên sáu cây cầu bắc qua sông Fitzwalter.",
+      "Dự án tốn kém hơn dự kiến ban đầu.",
+      "Dự án hoàn thành đúng tiến độ."
+     ]
+    },
+    "189": {
+     "q": "Biên lai cho biết điều gì về giao dịch FR8904?",
+     "opts": [
+      "Giao dịch cho một lượt qua cầu vào ngày lễ.",
+      "Giao dịch cho khoản phí trả bằng tiền mặt.",
+      "Giao dịch cho một chiếc xe đi về phía bắc.",
+      "Giao dịch cho một chuyến đi vào buổi sáng."
+     ]
+    },
+    "190": {
+     "q": "Giao dịch FR8904 gắn với loại xe nào?",
+     "opts": [
+      "Ô tô con",
+      "Xe buýt",
+      "Xe tải hai trục",
+      "Xe tải ba trục"
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Sự bùng nổ của công nghệ y tế thúc đẩy phát triển nhà ở mới\nMORTON (23 tháng 1)—Trong những năm gần đây, sự tăng trưởng của ngành công nghệ y tế và dược phẩm ở vùng Philadelphia mở rộng đã gây thêm áp lực lên nguồn nhà ở hiện có tại các cộng đồng bị ảnh hưởng. Tuy nhiên, các công ty phát triển nhà ở dân cư có trụ sở tại Philadelphia, như Hai Builders, Inc., (HB) coi đây là cơ hội và đã sẵn sàng đón nhận thử thách. Trong một cuộc phỏng vấn gần đây, ông Deng Hai, chủ của HB, đã nói về hợp đồng giữa công ty ông với cộng đồng Morton lân cận để xây hai khu nhà ở lớn, khu đầu tiên trong số đó dự kiến hoàn thành vào tháng 10. Theo ông Hai, \"Quản lý các dự án ở quy mô này sẽ phức tạp và tốn nhiều nhân lực. Để công việc thuận lợi hơn, chúng tôi đã mở một văn phòng vệ tinh ở Morton. Việc này cũng giúp chúng tôi có vị thế tốt để cạnh tranh giành thêm các dự án ở Morton và những nơi khác trong tương lai.\"\nTrước làn sóng cư dân mới được dự đoán sẽ đổ về, các công ty phát triển bất động sản thương mại cũng đang bày tỏ sự quan tâm đến khu vực này. Hiện có một số công ty đang cạnh tranh để giành hợp đồng xây một trung tâm mua sắm mới và nâng cấp khu ăn uống, giải trí ở trung tâm thành phố."
+    },
+    {
+     "title": "Tin tuyển dụng",
+     "text": "Carreira Healthcare Solutions (CHS) – Trưởng nhóm Hoá học Kiểm soát Chất lượng\nChúng tôi đang tìm một nhà hoá học kiểm soát chất lượng giàu kinh nghiệm cho vị trí toàn thời gian, hưởng lương cố định tại cơ sở mới mở của chúng tôi ở Morton. Trách nhiệm chính của vị trí này là thực hiện kiểm nghiệm định kỳ đối với nguyên liệu thô, mẫu đang trong quá trình sản xuất và thành phẩm của tất cả thực phẩm bổ sung và thuốc đang được phát triển. Các trách nhiệm khác gồm lưu giữ hồ sơ phòng thí nghiệm, theo dõi hoạt động của thiết bị kiểm nghiệm và chỉ đạo công việc của các nhà nghiên cứu trong bộ phận Hoá phân tích. Vui lòng xem tin tuyển dụng đầy đủ trên trang web của chúng tôi tại www.carreirahealthcaresolutions.com/jobs. Hạn nộp hồ sơ: 30 tháng 11\nYêu cầu:\nBằng đại học ngành hoá học hoặc kỹ thuật hoá học\nTối thiểu năm năm kinh nghiệm trong môi trường phòng thí nghiệm với trách nhiệm tăng dần\nKỹ năng giao tiếp tốt bằng lời nói và văn bản\nĐã chứng tỏ được khả năng điều hành cuộc họp và thuyết trình"
+    },
+    {
+     "title": "Quảng cáo",
+     "text": "Khu nhà ở Elm Woods\nCó nhà sẵn từ tháng 12. Văn phòng tại dự án: 677 đường Tarlane\nElm Woods là khu nhà ở đầu tiên được phát triển bởi Hai Builders, Inc. Khu này nằm ngay gần đường Tarlane, cách thị trấn Morton vài ki-lô-mét về phía nam. Toàn bộ 70 căn nhà trong khu sẽ hoàn thiện và sẵn sàng để vào ở từ ngày 28 tháng 12. Các căn nhà có diện tích từ 200 đến 250 mét vuông và nằm trên những lô đất rộng từ 1.000 đến 1.500 mét vuông. Việc xây dựng Elm Grove, khu nhà ở cùng hệ thống với Elm Woods ở phía bắc thị trấn, sẽ bắt đầu vào năm sau.\nElm Woods có trung tâm thể dục kèm hồ bơi và những lối đi dạo đẹp như tranh ngay trong khuôn viên. Khu nhà ở có vị trí thuận tiện, gần trường học, trung tâm mua sắm và nhà hàng.\nHãy ghé văn phòng tại dự án của chúng tôi từ 9 giờ sáng đến 6 giờ chiều, mỗi ngày, và nhân viên sẽ đưa bạn đi xem một trong những căn nhà mẫu đầy đủ nội thất của chúng tôi. Truy cập www.elmwoods.com để biết thêm thông tin."
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Có điều gì được cho biết về Hai Builders?",
+     "opts": [
+      "Công ty có hơn một văn phòng.",
+      "Công ty chuyên xây trung tâm mua sắm.",
+      "Công ty đang tuyển quản lý dự án.",
+      "Công ty sẽ cải tạo khu trung tâm Morton."
+     ]
+    },
+    "192": {
+     "q": "Một yêu cầu của công việc tại CHS là gì?",
+     "opts": [
+      "Khả năng quản lý một nhóm nhà khoa học",
+      "Mười năm kinh nghiệm trong phòng thí nghiệm",
+      "Bằng kỹ sư cơ khí",
+      "Có thể bắt đầu làm việc vào tháng 11"
+     ]
+    },
+    "193": {
+     "q": "Có thể suy ra điều gì về CHS?",
+     "opts": [
+      "Công ty hỗ trợ nhân viên mới chi phí chuyển chỗ ở.",
+      "Công ty là nhà sản xuất thực phẩm bổ sung lớn nhất.",
+      "Công ty gần đây đã thay đổi quy trình nộp hồ sơ xin việc.",
+      "Công ty có một cơ sở mới ở ngoại ô Philadelphia."
+     ]
+    },
+    "194": {
+     "q": "Có điều gì được cho biết về các căn nhà ở Elm Woods?",
+     "opts": [
+      "Chúng ở xa trường trung học địa phương.",
+      "Chúng được hoàn thành muộn hơn dự kiến.",
+      "Chúng có kích thước đồng đều.",
+      "Chúng có lô đất rộng hơn các lô đất ở Elm Grove."
+     ]
+    },
+    "195": {
+     "q": "Elm Woods có tiện ích nào?",
+     "opts": [
+      "Một nhà hàng",
+      "Một hồ nước",
+      "Một phòng tập ngay trong khu",
+      "Một làn đường dành cho xe đạp"
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Biển báo",
+     "text": "Chào mừng đến với Bảo tàng Lịch sử North Star!\nVé vào cửa thông thường €30; sinh viên, học sinh €15; trẻ em dưới 5 tuổi miễn phí\nGiờ mở cửa: Hằng ngày từ 9:00 sáng đến 7:00 tối\nCác chuyến tham quan có hướng dẫn kéo dài một tiếng bắt đầu lúc 10:00 sáng và 2:00 chiều—các chuyến xuất phát từ sảnh chính và quay về sảnh chính.\nNgày trong tuần | Chuyến buổi sáng | Chuyến buổi chiều\nThứ Hai, thứ Tư | Phòng trưng bày Các nền văn minh cổ đại | Phòng trưng bày Thời Phục hưng\nThứ Ba, thứ Năm | Phòng trưng bày Thời Trung cổ | Khu trưng bày Các phát minh hiện đại\nThứ Sáu, thứ Bảy | Khu trưng bày Các phát minh hiện đại | Phòng trưng bày Các nền văn minh cổ đại\nChủ Nhật | Kỳ quan thời tiền sử | Phòng trưng bày Thời Trung cổ\nĐể đặt lịch chuyến tham quan riêng cho từ năm khách trở lên, hãy gửi e-mail đến info@northstarmuseum.ie."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: Miranda Bloomstein <miranda@northstarmuseum.ie>\nFrom: Alyssa Perez Salcedo <a.perezsalcedo@mailhost.com>\nDate: 7 July\nChủ đề: Thay đổi lịch\n\nChào Miranda,\nBắt đầu từ tháng sau, tôi không thể dẫn các chuyến tham quan vào sáng thứ Sáu và sáng thứ Bảy nữa do vướng việc khác, nên tôi muốn chuyển sang chiều thứ Sáu và chiều thứ Bảy. Nếu được, xin cho tôi biết tôi cần được đào tạo thêm những gì để dẫn các chuyến đó.\nNhân tiện, tôi vô cùng yêu thích vai trò hướng dẫn viên tình nguyện của mình. Cảm ơn chị đã giúp trải nghiệm của tôi tại Bảo tàng Lịch sử North Star vừa bổ ích vừa vui!\nAlyssa Perez Salcedo"
+    },
+    {
+     "title": "Biểu mẫu",
+     "text": "Phiếu góp ý của khách tham quan Bảo tàng Lịch sử North Star\nCảm ơn quý khách đã ghé thăm! Chúng tôi rất trân trọng ý kiến phản hồi của quý khách. Vui lòng nộp lại phiếu góp ý tại quầy Dịch vụ Khách hàng.\nDate: 13 October\nTên (không bắt buộc): Tristin Li\nGóp ý: Tôi đang học một khoá về Lịch sử châu Âu thời Trung cổ tại Đại học Graham, và giáo sư của tôi gợi ý chúng tôi đến xem Phòng trưng bày Thời Trung cổ của bảo tàng để lấy ý tưởng cho dự án cuối khoá. Thật may, tôi đến ngay trước khi chuyến tham quan Phòng trưng bày Thời Trung cổ chiều nay bắt đầu. Chuyến tham quan vừa giàu thông tin vừa thú vị. Đây là lần đầu tôi đến, nhưng chắc chắn tôi sẽ quay lại để khám phá các phòng trưng bày khác."
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Biển thông báo cho biết điều gì về Bảo tàng Lịch sử North Star?",
+     "opts": [
+      "Bảo tàng thu thêm một khoản phí nhỏ cho chuyến tham quan có hướng dẫn.",
+      "Bảo tàng có các chuyến tham quan bắt đầu và kết thúc ở cùng một nơi.",
+      "Bảo tàng có các chuyến tham quan với thời lượng khác nhau.",
+      "Bảo tàng mở cửa lúc 10:00 sáng."
+     ]
+    },
+    "197": {
+     "q": "Khách có thể tham gia chuyến tham quan có hướng dẫn ở Khu trưng bày Các phát minh hiện đại khi nào?",
+     "opts": [
+      "Sáng thứ Ba",
+      "Chiều thứ Tư",
+      "Sáng thứ Sáu",
+      "Chiều Chủ Nhật"
+     ]
+    },
+    "198": {
+     "q": "Công việc của chị Bloomstein nhiều khả năng là gì?",
+     "opts": [
+      "Nhân viên quầy lễ tân",
+      "Quản lý cửa hàng quà lưu niệm",
+      "Điều phối viên tình nguyện",
+      "Nhà thiết kế khu trưng bày"
+     ]
+    },
+    "199": {
+     "q": "Cô Perez Salcedo muốn dẫn chuyến tham quan nào từ tháng 8?",
+     "opts": [
+      "Chuyến tham quan Phòng trưng bày Thời Phục hưng",
+      "Chuyến tham quan Kỳ quan thời tiền sử",
+      "Chuyến tham quan Phòng trưng bày Các nền văn minh cổ đại",
+      "Chuyến tham quan Phòng trưng bày Thời Trung cổ"
+     ]
+    },
+    "200": {
+     "q": "Có thể suy ra điều gì về anh Li?",
+     "opts": [
+      "Anh đã đặt lịch một chuyến tham quan riêng có hướng dẫn tại bảo tàng.",
+      "Anh đến bảo tàng sau 2:00 chiều.",
+      "Anh gặp vài người bạn ở bảo tàng.",
+      "Anh trả €15,00 để vào bảo tàng."
+     ]
+    }
+   }
+  }
+ }
+}

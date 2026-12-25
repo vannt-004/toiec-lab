@@ -32,7 +32,7 @@ export function Feedback({ checks, note = "Máy chỉ kiểm tra từ khóa, đ�
   const Icon = { ok: CheckCircle2, warn: AlertTriangle, bad: XCircle };
   const good = allGood(checks);
   return (
-    <div className={`wr-feedback ${good ? "all" : passed(checks) ? "mostly" : "fail"}`} role="status">
+    <div className={`wt-feedback realm-sub ${good ? "is-ok" : passed(checks) ? "is-warn" : "is-no"}`} role="status">
       <strong>
         {good ? "Rất tốt! Đạt mọi tiêu chí tự động." : passed(checks) ? "Gần xong, còn vài điểm nên cải thiện." : "Chưa đạt, hãy xem các mục đỏ."}
       </strong>
@@ -50,15 +50,16 @@ export function Feedback({ checks, note = "Máy chỉ kiểm tra từ khóa, đ�
           );
         })}
       </ul>
-      {note && <small className="wr-note">{note}</small>}
+      {note && <small className="wt-note">{note}</small>}
     </div>
   );
 }
 
-export function Editor({ value, onChange, min, rows = 8, placeholder, onCheck, disabled, extra, checkLabel = "Kiểm tra bài viết" }) {
+// children: phần gắn với bài đang viết (lưu/sao chép, kết quả kiểm tra), nằm chung thẻ với ô viết.
+export function Editor({ value, onChange, min, rows = 8, placeholder, onCheck, disabled, extra, checkLabel = "Kiểm tra bài viết", children }) {
   const n = countWords(value);
   return (
-    <div className="wr-editor">
+    <div className="wt-editor realm-card is-plain">
       <textarea
         value={value}
         rows={rows}
@@ -69,11 +70,11 @@ export function Editor({ value, onChange, min, rows = 8, placeholder, onCheck, d
         onKeyDown={(e) => (e.ctrlKey || e.metaKey) && e.key === "Enter" && (e.preventDefault(), onCheck?.())}
         aria-label="Bài viết của bạn"
       />
-      <div className="wr-editor-foot">
+      <div className="wt-editor-foot">
         <span className={min && n >= min ? "ok" : ""}>
           {nf(n)} từ{min ? ` / tối thiểu ${min}` : ""}
         </span>
-        <div className="wr-editor-btns">
+        <div className="wt-editor-btns">
           {extra}
           {onCheck && (
             <button type="button" className="wr-primary" disabled={disabled || !value.trim()} onClick={onCheck}>
@@ -82,18 +83,19 @@ export function Editor({ value, onChange, min, rows = 8, placeholder, onCheck, d
           )}
         </div>
       </div>
+      {children}
     </div>
   );
 }
 
 export function TopicChips({ value, onChange, counts }) {
   return (
-    <div className="wr-chips" role="group" aria-label="Lọc theo chủ đề">
-      <button type="button" className={!value ? "on" : ""} onClick={() => onChange("")}>
+    <div className="wt-chips" role="group" aria-label="Lọc theo chủ đề">
+      <button type="button" className={"realm-sub" + (!value ? " on" : "")} onClick={() => onChange("")}>
         Tất cả
       </button>
       {TOPICS.filter((t) => !counts || counts[t.key]).map((t) => (
-        <button key={t.key} type="button" className={value === t.key ? "on" : ""} style={{ "--h": t.hue }} onClick={() => onChange(t.key)}>
+        <button key={t.key} type="button" className={"realm-sub" + (value === t.key ? " on" : "")} onClick={() => onChange(t.key)}>
           {t.name.split(/[,&]/)[0].trim()}
           {counts && <b>{counts[t.key]}</b>}
         </button>

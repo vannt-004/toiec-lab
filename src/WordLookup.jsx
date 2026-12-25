@@ -19,7 +19,7 @@ import {
   Lock,
   CalendarDays,
 } from "lucide-react";
-import { real, say, SharedWordBadge } from "./shared.jsx";
+import { lookupWords, real, say, SharedWordBadge } from "./shared.jsx";
 import { searchLibrary, lookupTerm, translateOnline } from "./lookup-model.js";
 import { bumpLookup } from "./watch.js";
 import {
@@ -124,7 +124,7 @@ function HistoryTab({ onPick }) {
         </span>
       </div>
       {!log.enabled && (
-        <p className="lk-paused">
+        <p className="realm-sub is-warn lk-paused">
           <Pause size={13} /> Đang tạm dừng ghi
         </p>
       )}
@@ -151,7 +151,7 @@ function HistoryTab({ onPick }) {
           groups.map(([day, items]) => (
             <section key={day}>
               <h4>{day}</h4>
-              <ul>
+              <ul className="realm-sub">
                 {items.map((e) => {
                   const Icon = SRC_ICON[e.src] || Search;
                   return (
@@ -215,7 +215,7 @@ export function WordLookup() {
     else play("open");
     setTab("search");
     Q(text);
-    R(text ? { ...searchLibrary(text, real), source: "local-search" } : null);
+    R(text ? { ...searchLibrary(text, lookupWords), source: "local-search" } : null);
     E("");
     S(null);
     setRecent(readLog().entries.slice(0, 10));
@@ -272,7 +272,7 @@ export function WordLookup() {
     abort.current?.abort();
     abort.current = null;
     Q(value);
-    R(value ? { ...searchLibrary(value, real), source: "local-search" } : null);
+    R(value ? { ...searchLibrary(value, lookupWords), source: "local-search" } : null);
     L(false);
     E("");
   };
@@ -290,7 +290,7 @@ export function WordLookup() {
     E("");
     const timer = setTimeout(() => controller.abort(), 12000);
     try {
-      const found = await lookupTerm(query, real, {
+      const found = await lookupTerm(query, lookupWords, {
         translate: translateOnline,
         signal: controller.signal,
       });
@@ -324,7 +324,7 @@ export function WordLookup() {
   }, [open, word?.id]);
   const submit = (e) => {
     e.preventDefault();
-    const r = { ...searchLibrary(query, real), source: "local-search" };
+    const r = { ...searchLibrary(query, lookupWords), source: "local-search" };
     R(r);
     if (!r.exact.length && query.trim()) logLookup({ q: query, src: "missing" });
   };
@@ -333,7 +333,7 @@ export function WordLookup() {
       {selection &&
         createPortal(
           <button
-            className="selection-lookup"
+            className="selection-lookup realm-pop"
             style={{
               left: selection.x,
               top: Math.min(selection.y, innerHeight - 50),
@@ -350,7 +350,7 @@ export function WordLookup() {
         createPortal(
           <dialog
             ref={dialog}
-            className="lookup-dialog lk"
+            className="realm-pop lookup-dialog lk"
             onCancel={(e) => {
               e.preventDefault();
               close();
@@ -443,7 +443,7 @@ export function WordLookup() {
                       {word.ipa && <p className="lookup-ipa">{word.ipa}</p>}
                       <SharedWordBadge word={word} />
                       <p className="lookup-meaning">{word.vi}</p>
-                      {word.ex && <blockquote>{word.ex}</blockquote>}
+                      {word.ex && <blockquote className="realm-sub">{word.ex}</blockquote>}
                       {word.fam && (
                         <p>
                           <b>Họ từ</b> {word.fam}
@@ -456,12 +456,13 @@ export function WordLookup() {
                       )}
                       <small className="lk-meta">
                         Test {word.tests.join(", ")} · Part {word.parts.join(", ")}
+                        {word.elsewhere && " · Đã có trong kho ETS 2026"}
                       </small>
                     </>
                   ) : (
                     <>
                       {result?.related?.length > 0 && (
-                        <div className="lookup-related">
+                        <div className="realm-sub lookup-related">
                           {result.related.map((w) => (
                             <button key={w.id} onClick={() => localSearch(w.w)}>
                               <BookOpen size={13} />
@@ -473,7 +474,7 @@ export function WordLookup() {
                         </div>
                       )}
                       {result?.source === "translation" ? (
-                        <div className="online-translation">
+                        <div className="realm-sub online-translation">
                           <span>
                             <Globe size={14} /> {query.trim()}
                           </span>
@@ -493,7 +494,7 @@ export function WordLookup() {
                     </>
                   )}
                   {error && (
-                    <p role="alert" className="lookup-error">
+                    <p role="alert" className="realm-sub is-no lookup-error">
                       {error}
                     </p>
                   )}

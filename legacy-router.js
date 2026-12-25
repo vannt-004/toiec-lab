@@ -51,19 +51,10 @@ const vocabDue=l=>l.filter(v=>!trashed(v.id)&&srs(v.id).b>0&&srs(v.id).d<=day())
 const vocabNew=l=>l.filter(v=>!S.srs[v.id]);
 
 /* ---------- trang chủ ---------- */
+// Xoá tiến độ (nút ở trang Cài đặt)
+window.ETS_RESET_PROGRESS=()=>{if(!confirm('Xoá toàn bộ tiến độ học?'))return false;S={srs:{},ans:{},days:{}};save();dispatchEvent(new Event('storage'));return true};
 function home(){
- if(!T.length)return set(`<h1>${esc(window.ETS_ACTIVE_SOURCE?.label||'ETS Reading 2026')}</h1>${emptyData()}`);
- const ans=Object.values(S.ans),ok=ans.filter(a=>a.ok).length;
- const byTopic={};Object.entries(S.ans).forEach(([id,a])=>{const q=QBY[id];if(!q)return;const k=q.topic;(byTopic[k]=byTopic[k]||{n:0,ok:0});byTopic[k].n++;if(a.ok)byTopic[k].ok++});
- const weak=Object.entries(byTopic).filter(([,v])=>v.n>=3).sort((a,b)=>a[1].ok/a[1].n-b[1].ok/b[1].n).slice(0,3);
- let best=null;try{(JSON.parse(localStorage.getItem(KEY+':exams'))||[]).forEach(h=>{if(h.score!=null&&(best==null||h.score>best))best=h.score})}catch(e){}
  set('<div id="home-root"></div>');
- document.getElementById('home-root').homeData={
-   state:S, best,
-   accuracy:ans.length?Math.round(ok/ans.length*100):null, answers:ans.length,
-   weak:weak.map(([id,v])=>({id,label:TOPIC[id]||id,...v})),
-   reset:()=>{if(confirm('Xoá toàn bộ tiến độ học?')){S={srs:{},ans:{},days:{}};save();home();dispatchEvent(new Event('storage'))}},
- };
  window.ETS_REACT?.render();
 }
 
@@ -160,23 +151,24 @@ function runVQ(qs){let i=0,sc=0;const wrong=[];
 /* Pagination preserves the full filtered collection, with reachable page controls. */
 function pagedList(host,items,render,size=6){
  let page=0;
- const draw=()=>{const pages=Math.max(1,Math.ceil(items.length/size));page=Math.min(page,pages-1);host.innerHTML=`<div class="legacy-page-info"><span>${items.length? page*size+1:0}–${Math.min((page+1)*size,items.length)} / ${items.length} mục</span><div><button class="btn ghost sm" data-page="-1" ${page?'':'disabled'}>← Trước</button><span>Trang ${page+1} / ${pages}</span><button class="btn ghost sm" data-page="1" ${page+1<pages?'':'disabled'}>Sau →</button></div></div>${render(items.slice(page*size,(page+1)*size))}`;host.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{page+=+b.dataset.page;draw();host.scrollIntoView({block:'nearest'})})};draw();
+ const draw=()=>{const pages=Math.max(1,Math.ceil(items.length/size));page=Math.min(page,pages-1);host.innerHTML=`<div class="p7-pages"><span>${items.length? page*size+1:0}–${Math.min((page+1)*size,items.length)} / ${items.length} mục</span><div><button class="rp-row-go" data-page="-1" ${page?'':'disabled'}>← Trước</button><span>Trang ${page+1} / ${pages}</span><button class="rp-row-go" data-page="1" ${page+1<pages?'':'disabled'}>Sau →</button></div></div>${render(items.slice(page*size,(page+1)*size))}`;host.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{page+=+b.dataset.page;draw();host.scrollIntoView({block:'nearest'})})};draw();
 }
 /* cụm từ · mẫu câu · cấu trúc · ngữ pháp: đã chuyển sang React (src/GrammarHub.jsx) */
 /* ---------- Part 7: từ đồng nghĩa ---------- */
 function p7(){
- set(`<h1>Đồng nghĩa trong ngữ cảnh</h1><div class="row legacy-filter"><input id="p7q" type="search" aria-label="Tìm từ đồng nghĩa" placeholder="Tìm từ hoặc nghĩa…">${testSel('p7test')}</div><div id="p7-list"></div>`);
- const draw=()=>{const q=$('#p7q').value.toLowerCase(),t=$('#p7test').value;const list=P7.filter(x=>(t==='all'||x.test===+t)&&(!q||(x.w+' '+x.syn+' '+x.note).toLowerCase().includes(q)));pagedList($('#p7-list'),list,chunk=>`<table class="t"><thead><tr><th>Đề / câu</th><th>Từ</th><th>Nghĩa trong ngữ cảnh</th><th>Ghi chú</th></tr></thead><tbody>${chunk.map(x=>`<tr><td>Test ${x.test} · ${x.n}</td><td><b>${esc(x.w)}</b> ${spk(x.w)}</td><td>${esc(x.syn)}</td><td class="muted">${esc(x.note||'')}</td></tr>`).join('')}</tbody></table>${!list.length?'<p>Không có mục phù hợp.</p>':''}`,6)};
+ set(`<h1>Đồng nghĩa trong ngữ cảnh</h1><div class="rp"><section class="realm-card rp-list"><div class="p7-tools"><input id="p7q" type="search" aria-label="Tìm từ đồng nghĩa" placeholder="Tìm từ hoặc nghĩa…">${testSel('p7test')}</div><div id="p7-list"></div></section></div>`);
+ const draw=()=>{const q=$('#p7q').value.toLowerCase(),t=$('#p7test').value;const list=P7.filter(x=>(t==='all'||x.test===+t)&&(!q||(x.w+' '+x.syn+' '+x.note).toLowerCase().includes(q)));pagedList($('#p7-list'),list,chunk=>`<div class="rp-table"><table><thead><tr><th>Đề / câu</th><th>Từ</th><th>Nghĩa trong ngữ cảnh</th><th>Ghi chú</th></tr></thead><tbody>${chunk.map(x=>`<tr><td>Test ${x.test} · ${x.n}</td><td><b>${esc(x.w)}</b> ${spk(x.w)}</td><td>${esc(x.syn)}</td><td>${esc(x.note||'')}</td></tr>`).join('')}</tbody></table></div>${!list.length?'<p class="rp-empty">Không có mục phù hợp.</p>':''}`,6)};
  $('#p7q').oninput=draw;$('#p7test').onchange=draw;draw();
 }
 
 /* ---------- luyện dịch ---------- */
 const TR=window.ETS_TRANSLATE;
 const refCache=new Map();
-const trRef=q=>{if(!TR)return null;if(!refCache.has(q.id))refCache.set(q.id,TR.buildReference(q,window.ETS_ACTIVE_SOURCE?.id==='ets-2026'?(q.part===6?window.ETS_P6_VI:window.ETS_P5_VI||{})?.[q.id]:null));return refCache.get(q.id)};
-const trResult=(r,ref,text)=>`${r?`<div class="tr-score ${r.tone}"><strong>${r.score}%</strong><div><b>${r.label}</b><small>Thứ tự từ ${Math.round(r.lcsF*100)}% · Đủ ý ${Math.round(r.bagF*100)}% · Cụm từ ${Math.round(r.biF*100)}%</small></div></div>
- <div class="tr-cmp"><div><small>Bản dịch của bạn <i>(đỏ = thừa/sai)</i></small><p>${TR.markup(text,r.user,r.userHit,esc,'tr-extra')}</p></div>
- <div><small>Bản dịch chuẩn <i>(vàng = bạn chưa dịch)</i></small><p>${TR.markup(ref.vi,r.ref,r.refHit,esc,'tr-miss')}</p></div></div>`:`<div class="tr-cmp"><div><small>Bản dịch chuẩn</small><p>${esc(ref.vi)}</p></div></div>`}
+const trRef=q=>{if(!TR)return null;if(!refCache.has(q.id))refCache.set(q.id,TR.buildReference(q,window.ETS_ACTIVE_SOURCE?.id==='ets-2026'?(q.part===6?window.ETS_P6_VI:window.ETS_P5_VI||{})?.[q.id]:window.ETS_ACTIVE_SOURCE?.trVi?.[q.id]));return refCache.get(q.id)};
+const TR_CARD={ok:'is-ok',mid:'is-warn',bad:'is-no'};
+const trResult=(r,ref,text)=>`${r?`<div class="tr-score realm-sub ${r.tone} ${TR_CARD[r.tone]||''}"><strong>${r.score}%</strong><div><b>${r.label}</b><small>Thứ tự từ ${Math.round(r.lcsF*100)}% · Đủ ý ${Math.round(r.bagF*100)}% · Cụm từ ${Math.round(r.biF*100)}%</small></div></div>
+ <div class="tr-cmp"><div class="realm-sub"><small>Bản dịch của bạn <i>(đỏ = thừa/sai)</i></small><p>${TR.markup(text,r.user,r.userHit,esc,'tr-extra')}</p></div>
+ <div class="realm-sub"><small>Bản dịch chuẩn <i>(vàng = bạn chưa dịch)</i></small><p>${TR.markup(ref.vi,r.ref,r.refHit,esc,'tr-miss')}</p></div></div>`:`<div class="tr-cmp"><div class="realm-sub"><small>Bản dịch chuẩn</small><p>${esc(ref.vi)}</p></div></div>`}
  <small class="tr-note">So khớp theo từ, thứ tự và cụm từ — câu dịch đúng nghĩa nhưng dùng từ khác vẫn có thể bị điểm thấp. Dùng như gợi ý, không phải đáp án tuyệt đối.</small>`;
 
 /* ---------- trang Luyện dịch (tách biệt với Luyện đề) ---------- */
@@ -184,17 +176,17 @@ let trun=null;
 const trPool=()=>QS.filter(q=>q.part<7&&trRef(q)).sort((a,b)=>a.test-b.test||a.n-b.n);
 function translateSetup(params){
  const pool=trPool();
- const notice=window.ETS_ACTIVE_SOURCE?.partial?`<div class="source-notice partial-source"><b>${esc(window.ETS_ACTIVE_SOURCE.label)}</b> · ${esc(window.ETS_ACTIVE_SOURCE.description)}.</div>`:'';
- if(!pool.length)return set(`${notice}<div class="practice-setup-heading"><h1>Luyện dịch</h1></div><section class="card"><h2>Bộ nội dung này chưa có bản dịch chuẩn</h2><p class="lead">Luyện dịch cần bản dịch tiếng Việt của từng câu để so khớp. Hãy chọn bộ <b>TOEIC LR Collection 1</b> ở bộ chọn BỘ NỘI DUNG đầu sidebar.</p></section>`);
+ const notice=window.ETS_ACTIVE_SOURCE?.partial?`<div class="tr-notice realm-sub is-warn"><b>${esc(window.ETS_ACTIVE_SOURCE.label)}</b> · ${esc(window.ETS_ACTIVE_SOURCE.description)}.</div>`:'';
+ if(!pool.length)return set(`${notice}<h1>Luyện dịch</h1><section class="card tr-setup"><h2>Bộ nội dung này chưa có bản dịch chuẩn</h2><p class="lead">Luyện dịch cần bản dịch tiếng Việt của từng câu để so khớp. Hãy chọn bộ <b>TOEIC LR Collection 1</b> ở bộ chọn BỘ NỘI DUNG đầu sidebar.</p></section>`);
  const tests=[...new Set(pool.map(q=>q.test))];
- set(`${notice}<div class="practice-setup-heading"><h1>Luyện dịch</h1></div>
- <section class="practice-config card"><div class="practice-config-fields">
+ set(`${notice}<h1>Luyện dịch</h1>
+ <section class="card tr-setup"><div class="tr-fields">
  <label class="f">Đề thi<select id="t-test"><option value="all">Tất cả Test có bản dịch</option>${tests.map(t=>`<option value="${t}">Test ${t}</option>`).join('')}</select></label>
  <label class="f">Phần thi<select id="t-part"><option value="all">Part 5 + Part 6</option><option value="5">Part 5</option><option value="6">Part 6 (câu chứa chỗ trống)</option></select></label>
  <label class="f">Phạm vi<select id="t-scope"><option value="all">Tất cả câu</option><option value="new">Chưa dịch lần nào</option><option value="weak">Đã dịch, điểm tốt nhất dưới 65%</option></select></label>
  <label class="f">Số câu<input id="t-n" type="number" min="1" max="1000" placeholder="Toàn bộ"></label>
  <label class="f">Thứ tự<select id="t-ord"><option value="seq">Theo thứ tự đề gốc</option><option value="rand">Xáo trộn</option></select></label></div>
- <div class="practice-scope-preview" id="t-prev" role="status"></div><div class="practice-config-actions"><button class="btn blue" id="t-go"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m6 3 15 9-15 9z"/></svg>Bắt đầu luyện dịch</button></div></section>`);
+ <div class="tr-scope realm-sub" id="t-prev" role="status"></div><div class="row"><button class="btn blue" id="t-go"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m6 3 15 9-15 9z"/></svg>Bắt đầu luyện dịch</button></div></section>`);
  if(params.test&&tests.includes(+params.test))$('#t-test').value=params.test;
  const scope=()=>{const t=$('#t-test').value,p=$('#t-part').value,sc=$('#t-scope').value;let l=pool.filter(q=>(t==='all'||q.test===+t)&&(p==='all'||q.part===+p));
   const rec=q=>(S.tr||{})[q.id];if(sc==='new')l=l.filter(q=>!rec(q));if(sc==='weak')l=l.filter(q=>rec(q)&&rec(q).best<65);
@@ -207,13 +199,12 @@ function translateQuestion(){
  const q=trun.qs[trun.i],ref=trRef(q),st=trun.res[q.id],rec=(S.tr||{})[q.id];
  const dots=trun.qs.map((x,k)=>`<i class="${k===trun.i?'cur ':''}${trun.res[x.id]?.r?(trun.res[x.id].r.score>=65?'ok':'no'):''}"></i>`).join('');
  const en=esc(ref.en).replace(esc(ref.answer),m=>`<mark class="tr-ans">${m}</mark>`);
- set(`<div class="row"><span class="chip">Test ${q.test} · Part ${q.part} · câu ${q.n}</span><span class="chip g">${esc(TOPIC[q.topic]||q.topic)}</span>${rec?`<span class="chip g">Tốt nhất ${rec.best}% · ${rec.n} lần</span>`:''}<span class="sp"></span><span class="muted">${trun.i+1} / ${trun.qs.length}</span></div>
- <div class="practice-inline-tools"><span>Dịch nguyên câu, không cần chọn đáp án.</span><button class="btn ghost sm" id="lookup-word">🔎 Tra từ · Ctrl / ⌘ + K</button></div>
- <div class="prog" style="margin-top:12px">${dots}</div>
- <div class="card practice-answer tr-card"><small class="muted">Dịch sang tiếng Việt (đáp án đúng được tô sáng)</small><p class="tr-en" lang="en">${en}</p>
+ set(`<section class="card is-plain tr-status"><div class="row"><div class="rp-facts"><span>Test ${q.test} · Part ${q.part} · câu ${q.n}</span><span>${esc(TOPIC[q.topic]||q.topic)}</span>${rec?`<span>Tốt nhất ${rec.best}% · ${rec.n} lần</span>`:''}</div><span class="sp"></span><button class="realm-sub" id="lookup-word">🔎 Tra từ · Ctrl / ⌘ + K</button><b>${trun.i+1} / ${trun.qs.length}</b></div>
+ <div class="prog">${dots}</div></section>
+ <div class="card is-plain tr-work"><small>Dịch sang tiếng Việt (đáp án đúng được tô sáng)</small><p class="tr-en" lang="en">${en}</p>
  <textarea id="tr-in" rows="4" placeholder="Nhập bản dịch tiếng Việt… (Ctrl/⌘ + Enter để chấm)" spellcheck="false">${esc(st?st.text:'')}</textarea>
  <div class="row"><button class="btn" id="tr-go">Chấm bản dịch</button><button class="btn ghost" id="tr-show">Xem bản dịch chuẩn</button></div><div id="tr-out"></div></div>
- <div class="row practice-navigation" style="margin-top:14px"><button class="btn ghost" id="prev" ${trun.i?'':'disabled'}>Câu trước</button><span class="sp"></span><button class="btn ghost sm" id="setup">Chọn lại phạm vi</button><button class="btn ghost sm" id="quit">Kết thúc</button><button class="btn" id="next">${trun.i+1<trun.qs.length?(st?.r?'Câu tiếp':'Bỏ qua'):'Xem kết quả'}</button></div>`);
+ <div class="row card is-plain tr-nav"><button class="btn ghost" id="prev" ${trun.i?'':'disabled'}>Câu trước</button><span class="sp"></span><button class="btn ghost sm" id="setup">Chọn lại phạm vi</button><button class="btn ghost sm" id="quit">Kết thúc</button><button class="btn" id="next">${trun.i+1<trun.qs.length?(st?.r?'Câu tiếp':'Bỏ qua'):'Xem kết quả'}</button></div>`);
  const out=$('#tr-out'),inp=$('#tr-in');
  const draw=()=>{const s=trun.res[q.id];out.innerHTML=s&&s.shown?trResult(s.r,ref,s.text):''};
  const grade=()=>{const text=inp.value.trim();if(!text){inp.focus();return}
@@ -236,10 +227,10 @@ function translateResult(){
  const done=trun.qs.filter(q=>trun.res[q.id]?.r),avg=done.length?Math.round(done.reduce((a,q)=>a+trun.res[q.id].r.score,0)/done.length):0;
  const weak=done.filter(q=>trun.res[q.id].r.score<65).sort((a,b)=>trun.res[a.id].r.score-trun.res[b.id].r.score);
  const mins=Math.max(1,Math.round((Date.now()-trun.t0)/6e4));
- set(`<h1>Luyện dịch: ${done.length} / ${trun.qs.length} câu</h1><p class="lead">Điểm khớp trung bình <b>${avg}%</b> · ${mins} phút</p>
- <div class="card"><div class="bar"><i style="width:${avg}%"></i></div></div>
- ${weak.length?`<h2>Các câu cần dịch lại</h2>${weak.map(q=>{const ref=trRef(q),r=trun.res[q.id];return `<div class="card" style="margin-bottom:10px"><span class="chip">Test ${q.test} · câu ${q.n}</span> <span class="chip g">${r.r.score}%</span><p class="tr-en" lang="en">${esc(ref.en)}</p>${trResult(r.r,ref,r.text)}</div>`}).join('')}`:(done.length?'<p>Tất cả các câu đã dịch đều đạt từ 65% trở lên.</p>':'<p>Bạn chưa chấm câu nào.</p>')}
- <div class="row" style="margin-top:16px"><a class="btn" href="#/translate">Luyện dịch tiếp</a><a class="btn ghost" href="#/practice">Luyện đề</a></div>`);
+ set(`<h1>Luyện dịch: ${done.length} / ${trun.qs.length} câu</h1>
+ <div class="card tr-sum"><p>Điểm khớp trung bình <b>${avg}%</b> · ${mins} phút</p><span class="realm-bar"><i style="width:${avg}%"></i></span></div>
+ ${weak.length?`<h2>Các câu cần dịch lại</h2>${weak.map(q=>{const ref=trRef(q),r=trun.res[q.id];return `<div class="card is-plain tr-work"><div class="rp-facts"><span>Test ${q.test} · câu ${q.n}</span><span>${r.r.score}%</span></div><p class="tr-en" lang="en">${esc(ref.en)}</p>${trResult(r.r,ref,r.text)}</div>`}).join('')}`:(done.length?'<p class="card tr-setup">Tất cả các câu đã dịch đều đạt từ 65% trở lên.</p>':'<p class="card tr-setup">Bạn chưa chấm câu nào.</p>')}
+ <div class="row card is-plain tr-nav"><a class="btn" href="#/translate">Luyện dịch tiếp</a><a class="btn ghost" href="#/practice">Luyện đề</a></div>`);
 }
 
 /* ---------- luyện đề ---------- */
@@ -282,7 +273,7 @@ function question(){
  $('#lookup-word').onclick=()=>window.dispatchEvent(new CustomEvent('ets-lookup'));
  const reveal=()=>{const r=run.res[q.id];
   document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;const k=+x.dataset.k;if('ABCD'[k]===q.ans)x.classList.add('ok');else if(k===r.sel)x.classList.add('no')});
-  $('#fb').innerHTML=`<div class="exp"><b>${r.ok?'Chính xác.':'Chưa đúng. Đáp án: '+q.ans+'.'}</b><br>${esc(q.exp||'')}</div>`;
+  $('#fb').innerHTML=`<div class="exp"><b>${r.ok?'Chính xác.':'Chưa đúng. Đáp án: '+q.ans+'.'}</b><br>${esc(q.exp||'').replace(/\n/g,'<br>')}</div>`;
   if(q.q)$('#stem').innerHTML=q.n+'. '+fillBlank(q.q,q.opts['ABCD'.indexOf(q.ans)]);
   $('#next').hidden=false;$('#next').focus()};
  if(r)reveal();
@@ -303,7 +294,7 @@ function result(){
  <div class="card"><div class="bar"><i style="width:${done.length?ok/done.length*100:0}%"></i></div></div>
  ${bad.length?`<h2>Các câu cần xem lại</h2>${bad.map(q=>`<div class="card" style="margin-bottom:10px"><span class="chip">Test ${q.test} · câu ${q.n}</span> <span class="chip g">${esc(TOPIC[q.topic]||q.topic)}</span>
   <div class="q" style="font-size:16.5px;margin-top:8px">${q.q?fillBlank(q.q,q.opts['ABCD'.indexOf(q.ans)]):'Part 6 – chỗ trống '+q.n+': <b>'+esc(q.opts['ABCD'.indexOf(q.ans)])+'</b>'}</div>
-  <div class="muted">Bạn chọn <b>${'ABCD'[run.res[q.id].sel]}</b>, đáp án <b>${q.ans}</b>. ${esc(q.exp||'')}</div></div>`).join('')}`:'<p>Không sai câu nào.</p>'}
+  <div class="muted">Bạn chọn <b>${'ABCD'[run.res[q.id].sel]}</b>, đáp án <b>${q.ans}</b>. ${esc(q.exp||'').replace(/\n/g,'<br>')}</div></div>`).join('')}`:'<p>Không sai câu nào.</p>'}
  <div class="row" style="margin-top:16px"><a class="btn" href="#/practice">Luyện tiếp</a><a class="btn ghost" href="#/">Trang chủ</a></div>`);
 }
 

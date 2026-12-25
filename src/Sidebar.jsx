@@ -21,31 +21,33 @@ import {
   Settings,
 } from "lucide-react";
 import { soundOn, setSound } from "./sound.js";
+import { ElementIcon } from "./ElementIcon.jsx";
+import { EL_META } from "./element-art.js";
 
-// Nhóm theo Ngũ hành; mỗi mục: [url, nhãn, icon, hành, alias]
+// Mỗi hành một nhóm: [hành, các mục]; mỗi mục: [url, nhãn, icon, alias]
 const groups = [
-  [
-    ["/", "Tổng quan", LayoutDashboard, "kim"],
-    ["/schedule", "Lịch học", CalendarDays, "kim"],
-  ],
-  [
-    ["/vocab", "Từ vựng", Library, "moc", ["/vocab", "/topics", "/mastery"]],
-    ["/reading", "Bài đọc", BookOpenText, "moc"],
-    ["/flash", "Ôn tập", Layers, "moc", ["/flash", "/vquiz"]],
-    ["/p7", "Đồng nghĩa", ArrowLeftRight, "moc"],
-  ],
-  [
-    ["/grammar", "Ngữ pháp", GraduationCap, "tho"],
-    ["/structures", "Cấu trúc", ListTree, "tho"],
-    ["/phrases", "Cụm từ", Link2, "tho"],
-    ["/patterns", "Mẫu câu", NotebookPen, "tho"],
-  ],
-  [
-    ["/practice", "Luyện đề", Timer, "hoa"],
-    ["/listening", "Luyện nghe", Headphones, "thuy"],
-    ["/translate", "Dịch & viết", Languages, "thuy", ["/translate", "/writing"]],
-  ],
-  [["/settings", "Cài đặt", Settings, "kim", ["/settings", "/sound"]]],
+  ["kim", [
+    ["/", "Tổng quan", LayoutDashboard],
+    ["/schedule", "Lịch học", CalendarDays],
+    ["/settings", "Cài đặt", Settings, ["/settings", "/sound"]],
+  ]],
+  ["moc", [
+    ["/vocab", "Từ vựng", Library, ["/vocab", "/topics", "/mastery"]],
+    ["/reading", "Bài đọc", BookOpenText],
+    ["/flash", "Ôn tập", Layers, ["/flash", "/vquiz"]],
+    ["/p7", "Đồng nghĩa", ArrowLeftRight],
+  ]],
+  ["tho", [
+    ["/grammar", "Ngữ pháp", GraduationCap],
+    ["/structures", "Cấu trúc", ListTree],
+    ["/phrases", "Cụm từ", Link2],
+    ["/patterns", "Mẫu câu", NotebookPen],
+  ]],
+  ["hoa", [["/practice", "Luyện đề", Timer]]],
+  ["thuy", [
+    ["/listening", "Luyện nghe", Headphones],
+    ["/translate", "Dịch & viết", Languages, ["/translate", "/writing"]],
+  ]],
 ];
 
 // Logo TOEIC Lab: hoa năm cánh; cánh ứng với khu vực đang học sáng lên.
@@ -94,9 +96,12 @@ export function Sidebar({ due = 0 }) {
         </a>
       </div>
       <nav className="nav" aria-label="Chính">
-        {groups.map((links, gi) => (
-          <div className="nav-group" key={gi}>
-            {links.map(([url, name, Icon, el, alias]) => {
+        {groups.map(([el, links]) => (
+          <div className="nav-group" key={el} data-realm={el} role="group" aria-labelledby={"nav-" + el}>
+            <h6 id={"nav-" + el}>
+              <ElementIcon element={el} size={18} /> {EL_META[el].name}
+            </h6>
+            {links.map(([url, name, Icon, alias]) => {
               const on = url === "/" ? path === "#/" : (alias || [url]).some((u) => path.startsWith("#" + u));
               return (
                 <a key={url} href={"#" + url} className={on ? "on" : ""} title={name} data-el={el} aria-current={on ? "page" : undefined}>

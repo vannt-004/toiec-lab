@@ -1,6 +1,6 @@
 import { installElementArt } from "./element-art.js";
 import { installElementFx } from "./element-fx.js";
-import { installElementDrift } from "./element-drift.js";
+import { installElementWave } from "./element-wave.js";
 // Ngũ hành: mỗi khu vực học mang một hành, quyết định màu nhấn (--accent) của trang.
 //  Kim  – tổng quan, thành tích   (bạc ánh kim)
 //  Mộc  – từ vựng, sinh trưởng    (xanh lá)
@@ -38,10 +38,15 @@ const ROUTES = {
 export const elementOf = (hash = location.hash) => ROUTES[(hash.replace(/^#\/?/, "").split(/[/?]/)[0]) || ""] || "kim";
 
 export function installElement() {
-  const apply = () => (document.documentElement.dataset.el = elementOf());
+  // Cảnh nền theo hành; trang Tổng quan (chung cho năm hành) có cảnh riêng.
+  const apply = () => {
+    const root = document.documentElement.dataset, el = elementOf();
+    root.scene = /^#?\/?(\?|$)/.test(location.hash) ? "home" : el;
+    root.el = el;
+  };
   apply();
   addEventListener("hashchange", apply);
   installElementArt();
   installElementFx();
-  installElementDrift();
+  installElementWave();
 }

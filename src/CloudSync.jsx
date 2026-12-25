@@ -81,7 +81,7 @@ export function CloudSync() {
       {open &&
         pos &&
         createPortal(
-          <div ref={panel} className="cloud-pop" role="dialog" aria-label="Đồng bộ dữ liệu" style={{ top: pos.top, right: pos.right }}>
+          <div ref={panel} className="realm-pop cloud-pop" role="dialog" aria-label="Đồng bộ dữ liệu" style={{ top: pos.top, right: pos.right }}>
             {!st.user ? (
               <>
                 <strong>Đồng bộ với Google Drive</strong>
@@ -101,7 +101,7 @@ export function CloudSync() {
                   </div>
                 </div>
                 {pending && (
-                  <div className="cloud-pending" role="status">
+                  <div className="realm-sub is-warn cloud-pending" role="status">
                     {st.phase === "update" ? (
                       <>
                         <p>
@@ -127,7 +127,7 @@ export function CloudSync() {
                     )}
                   </div>
                 )}
-                <p className={"cloud-state" + (warn ? " warn" : "")}>
+                <p className={"realm-sub cloud-state" + (warn ? " is-warn" : "")}>
                   {st.phase === "reauth"
                     ? "Phiên Google đã hết hạn. Đăng nhập lại để tiếp tục đồng bộ."
                     : st.phase === "error"

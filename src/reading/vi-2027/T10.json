@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Một nhiệm vụ của các quản lý ở Beeson Technologies là phê duyệt bảng chấm công hằng tuần của từng nhân viên.",
+   "opts": [
+    "(n) nhiệm vụ, chức năng",
+    "(adj) thiết thực, hoạt động được",
+    "(adv) về mặt chức năng",
+    "(adj) không có chức năng"
+   ]
+  },
+  "102": {
+   "q": "Bà Saito được thăng chức làm trợ lý giám đốc ngay sau khi hoàn thành khoá đào tạo.",
+   "opts": [
+    "(conj, adv) ngay sau khi; một lần",
+    "(conj) cũng không",
+    "(adv) sau đó",
+    "(conj) trong khi"
+   ]
+  },
+  "103": {
+   "q": "Bauerhuber Electronics đang tích cực tuyển người cho hai vị trí còn trống ở phòng kinh doanh.",
+   "opts": [
+    "(n) hoạt động",
+    "(adv) một cách tích cực",
+    "(n) nhà hoạt động",
+    "(v, hiện tại đơn số ít) kích hoạt"
+   ]
+  },
+  "104": {
+   "q": "Các khoản chi ăn uống trên 400 đô la được chấp nhận nếu có chữ ký của trưởng phòng.",
+   "opts": [
+    "(v) cho phép",
+    "(V-ing) đang cho phép",
+    "(v, V3) được cho phép",
+    "(n) khoản trợ cấp, mức cho phép"
+   ]
+  },
+  "105": {
+   "q": "Khách hàng mua ti vi của chúng tôi sẽ được dùng thử miễn phí 90 ngày một dịch vụ xem video trực tuyến.",
+   "opts": [
+    "(adj) được sưởi ấm, gay gắt",
+    "(adj) được gấp lại",
+    "(adj) lâm sàng",
+    "(adj) miễn phí"
+   ]
+  },
+  "106": {
+   "q": "Mặc dù các buổi dạ tiệc năm nay được quảng cáo trên mạng, chúng thu hút ít người hơn so với trước đây.",
+   "opts": [
+    "(pron) chúng, họ (chủ ngữ)",
+    "(pron) chúng, họ (tân ngữ)",
+    "(adj sở hữu) của chúng, của họ",
+    "(pron sở hữu) cái của họ"
+   ]
+  },
+  "107": {
+   "q": "Nhóm tuyển dụng đã chọn một ứng viên mà về sau hoá ra có vai trò rất quan trọng đối với thành công của dự án.",
+   "opts": [
+    "(v, hiện tại hoàn thành số nhiều) đã chọn",
+    "(to V) để chọn",
+    "(V-ing) đang chọn",
+    "(v, quá khứ đơn) đã chọn"
+   ]
+  },
+  "108": {
+   "q": "Mức chi để bảo trì đường và cầu địa phương khác nhau giữa các hạt.",
+   "opts": [
+    "(v) nhìn thấy",
+    "(v) thay đổi, khác nhau",
+    "(v) phê duyệt",
+    "(v) thách thức"
+   ]
+  },
+  "109": {
+   "q": "Kiến trúc sư đã thêm các cửa sổ cao từ sàn đến trần để đón được nhiều ánh sáng tự nhiên nhất có thể.",
+   "opts": [
+    "(cụm từ + V nguyên mẫu) để",
+    "(conj) chỉ khi",
+    "(prep) do, vì",
+    "(adv) do đó"
+   ]
+  },
+  "110": {
+   "q": "Kế hoạch sáp nhập đang tiến triển chậm nhưng dự kiến được chốt xong trước cuối năm.",
+   "opts": [
+    "(v, hiện tại đơn số ít) làm chậm, chậm lại",
+    "(adv) một cách chậm chạp",
+    "(adj, so sánh nhất) chậm nhất",
+    "(v, V2/V3) đã chậm lại"
+   ]
+  },
+  "111": {
+   "q": "Người đi biển ở Sandy Shoals không được xuống nước khi không có nhân viên cứu hộ đang trực.",
+   "opts": [
+    "(adj, adv) tiếp theo",
+    "(prep) trong suốt (khoảng thời gian)",
+    "(adv) ở phía trước, trước",
+    "(prep) không có"
+   ]
+  },
+  "112": {
+   "q": "Giám đốc điều hành của Ajanta Works đã triển khai các chiến lược để duy trì lợi thế cạnh tranh của công ty trong ngành công nghệ không ngừng thay đổi.",
+   "opts": [
+    "(v) cạnh tranh",
+    "(adj) có tính cạnh tranh",
+    "(n) đối thủ cạnh tranh",
+    "(adv) một cách cạnh tranh"
+   ]
+  },
+  "113": {
+   "q": "Các kỹ thuật viên đã hoàn thành công việc điện bên ngoài trường học bất chấp mưa và gió.",
+   "opts": [
+    "(prep) mặc dù",
+    "(conj) mặc dù",
+    "(conj) để mà",
+    "(adv) trên thực tế, có hiệu lực"
+   ]
+  },
+  "114": {
+   "q": "Johnny's Café có nhiều món sáng tạo, vừa độc đáo vừa ngon miệng.",
+   "opts": [
+    "(v) tạo ra",
+    "(n) người sáng tạo",
+    "(adj) sáng tạo",
+    "(n) sự sáng tạo, tác phẩm"
+   ]
+  },
+  "115": {
+   "q": "Hội đồng quản trị quyết định rằng công ty chúng ta nên tiếp tục hoạt động độc lập thay vì sáp nhập với một đối thủ cạnh tranh.",
+   "opts": [
+    "(adv) một cách độc lập",
+    "(adv) đặc biệt là",
+    "(adv) đặc biệt, cụ thể",
+    "(adv) cuối cùng"
+   ]
+  },
+  "116": {
+   "q": "Ông Antoni thường có mặt ở văn phòng vào hầu hết các ngày trong tuần, trừ các ngày thứ Tư, khi ông làm việc tại nhà.",
+   "opts": [
+    "(prep) ngoại trừ",
+    "(conj, adv) nhưng; vẫn chưa",
+    "(conj) trừ khi",
+    "(prep) cùng với"
+   ]
+  },
+  "117": {
+   "q": "Logo mới của Spiremart chẳng bao lâu nữa sẽ được trưng bày trên tất cả mặt tiền cửa hàng của công ty trên toàn quốc.",
+   "opts": [
+    "(adv) về phía trước",
+    "(adj, adv) rõ ràng; tránh xa",
+    "(adv) sớm, chẳng bao lâu nữa",
+    "(adv) rất"
+   ]
+  },
+  "118": {
+   "q": "Những người tổ chức hội nghị báo chí dự định chú trọng ngang nhau vào truyền thông in và truyền thông số.",
+   "opts": [
+    "(v, V2/V3) đã tổ chức, được tổ chức",
+    "(v, hiện tại đơn số ít) tổ chức",
+    "(V-ing) việc tổ chức",
+    "(n, số nhiều) người tổ chức"
+   ]
+  },
+  "119": {
+   "q": "Giám đốc quan hệ công chúng có trách nhiệm bảo đảm sự nhất quán của thương hiệu trong các tài liệu tiếp thị của chúng tôi.",
+   "opts": [
+    "(v, V3) được chia sẻ",
+    "(v, V3) được kỳ vọng, có trách nhiệm",
+    "(v, V3) được chỉnh sửa",
+    "(v, V3) bị kiểm soát"
+   ]
+  },
+  "120": {
+   "q": "Ông Ramos vẫn đang cân nhắc nên tuyển người nào trong hai ứng viên hàng đầu.",
+   "opts": [
+    "(pron quan hệ, det) của ai, mà … của người đó",
+    "(conj) liệu có … hay không",
+    "(pron, det) người nào, cái nào",
+    "(pron, số nhiều) những người, những cái"
+   ]
+  },
+  "121": {
+   "q": "Trước khi ra về, vui lòng cất giữ an toàn mọi tài liệu mật tại chỗ làm việc của bạn.",
+   "opts": [
+    "(prep, adv) gần",
+    "(prep, conj) trước khi",
+    "(prep, conj) kể từ khi, vì",
+    "(prep) bằng cách, trước (hạn chót)"
+   ]
+  },
+  "122": {
+   "q": "Nếu bạn thấy bất cứ điều gì khiến ứng dụng mới khó sử dụng, hãy cho các lập trình viên biết.",
+   "opts": [
+    "(det, pron) mỗi",
+    "(det, pron) không cái nào trong hai",
+    "(pron phản thân) chính nó",
+    "(pron) bất cứ điều gì"
+   ]
+  },
+  "123": {
+   "q": "Finax, Inc. cung cấp nhiều loại dịch vụ, bao gồm phân tích thị trường, lập kế hoạch chiến lược và tư vấn tài chính.",
+   "opts": [
+    "(prep, conj) cho đến",
+    "(prep) sau, tiếp theo",
+    "(prep) bao gồm",
+    "(prep, adv) dọc theo"
+   ]
+  },
+  "124": {
+   "q": "Mindstone Quantum sẽ dùng vòng vốn đầu tư mạo hiểm đầu tiên để tinh gọn quy trình phát triển sản phẩm.",
+   "opts": [
+    "(v, hiện tại đơn số ít) tinh gọn",
+    "(v, hiện tại hoàn thành) đã tinh gọn",
+    "(to V) để tinh gọn",
+    "(v, V2/V3) đã tinh gọn, được tinh gọn"
+   ]
+  },
+  "125": {
+   "q": "Lò nướng kỹ thuật số Fudu 24Z sẽ phát ra tiếng bíp để báo hiệu rằng lò đã đạt nhiệt độ mong muốn.",
+   "opts": [
+    "(v) giữ vững, ủng hộ",
+    "(v) báo hiệu",
+    "(v) đăng ký (dịch vụ định kỳ)",
+    "(v) dựa vào"
+   ]
+  },
+  "126": {
+   "q": "Loughman Software đã phát triển một chương trình giúp nhà tuyển dụng đánh giá mức độ phù hợp của ứng viên với một vị trí nhất định.",
+   "opts": [
+    "(n) bài đăng, vị trí công việc",
+    "(n) sự phù hợp",
+    "(n) trung tâm",
+    "(n) khoản vay"
+   ]
+  },
+  "127": {
+   "q": "Uỷ ban đề nghị mời một số ứng viên đến phỏng vấn.",
+   "opts": [
+    "(v, V2) hoàn thành, đáp ứng",
+    "(v, V2) điều chỉnh",
+    "(v, V2) đề nghị, khuyến nghị",
+    "(v, V2) triệu tập, họp"
+   ]
+  },
+  "128": {
+   "q": "Vui lòng thông báo cho trưởng phòng về mọi vấn đề có thể phát sinh khi thực hiện dự án.",
+   "opts": [
+    "(pron) bạn",
+    "(pron quan hệ) cái mà",
+    "(conj, trạng từ quan hệ) khi",
+    "(det, pron) những cái này"
+   ]
+  },
+  "129": {
+   "q": "Derban Supplies sẽ triển khai sáng kiến xếp lịch làm việc linh hoạt cho nhân viên vào tháng sau.",
+   "opts": [
+    "(n) người đại diện",
+    "(n) hội đồng",
+    "(n) sáng kiến, chương trình mới",
+    "(n) người thuyết trình"
+   ]
+  },
+  "130": {
+   "q": "Các văn phòng điều hành nằm ở tầng bốn, nơi khách không có thẻ khách còn hiệu lực thì không vào được.",
+   "opts": [
+    "(adj) không đủ",
+    "(adj) không liên quan",
+    "(adj) không vào được",
+    "(adj) chưa xác định"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "E-mail",
+   "text": "To: Luka Griffiths <lukagriffiths@saffronmail.ca>\nFrom: Vistamore Events <events@vistamore.ca>\nDate: 4 May\nChủ đề: Xác nhận đơn hàng 589113\n\nKính gửi quý khách,\nCảm ơn quý khách đã mua vé xem buổi hoà nhạc của Calgary Jazz Quartet vào ngày 5 tháng 6. Vì quý khách đã chọn hình thức vé trên điện thoại, quý khách sẽ không nhận được vé in qua đường bưu điện. Để [132] truy cập vé trên điện thoại, quý khách hãy tải ứng dụng Vistamore Events về điện thoại, sau đó đăng nhập bằng tên người dùng và mật khẩu gắn với tài khoản Vistamore của mình rồi chọn My Tickets (Vé của tôi). [133] Cuối cùng, hãy chạm vào tên sự kiện để xem vé. [134] Số hàng và số ghế của quý khách sẽ được hiển thị rõ ràng. Quý khách sẽ cần cho xem vé trên điện thoại khi vào địa điểm tổ chức buổi hoà nhạc. Chúc quý khách thưởng thức buổi diễn vui vẻ!\nJane Lipinski\nNhân viên kinh doanh\nVistamore Events",
+   "qs": {
+    "131": {
+     "opts": [
+      "in (chủ ngữ số ít), các bản in",
+      "được in ra",
+      "việc in",
+      "máy in"
+     ]
+    },
+    "132": {
+     "opts": [
+      "truy cập",
+      "ghi có, cộng tiền vào",
+      "hoàn trả tiền",
+      "gặp phải"
+     ]
+    },
+    "133": {
+     "opts": [
+      "Ngược lại",
+      "Tương tự",
+      "Đặc biệt là",
+      "Cuối cùng"
+     ]
+    },
+    "134": {
+     "opts": [
+      "Vé cho buổi diễn hiện đã bán hết.",
+      "Số hàng và số ghế của quý khách sẽ được hiển thị rõ ràng.",
+      "Cảm ơn quý khách đã góp ý về dịch vụ của chúng tôi.",
+      "Có thể xem nhiều buổi diễn trên trang web của chúng tôi."
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Thông cáo báo chí",
+   "text": "THÔNG CÁO PHÁT HÀNH NGAY\nLIÊN HỆ: Grace Choi, gchoi@bountymarseafood.com\nMILLPORT (ngày 12 tháng 6) – Chuỗi nhà hàng Bountymar Seafood ăn mừng việc mới khai trương một nhà hàng tại số 2167 đại lộ Fairview, trung tâm Millport. Nhà hàng vừa mở cửa đón khách hôm thứ Bảy tuần trước, là nhà hàng Bountymar Seafood đầu tiên nằm bên bờ vịnh Mexico. Và để bảo đảm khởi đầu thuận lợi, ban điều hành công ty đã mời đầu bếp kỳ cựu Matthew Loomis đứng đầu dự án kinh doanh mới này. [137] Vị đầu bếp rất háo hức đảm nhận thử thách này. \"Không có lý do gì mà chúng tôi không thành công được. Khách hàng sẽ thấy khung cảnh vịnh tuyệt đẹp nhìn từ phòng ăn của chúng tôi thật khó quên. Việc của tôi là mang đến cho họ một trải nghiệm ẩm thực cũng [138] đáng nhớ như vậy,\" Loomis nói.",
+   "qs": {
+    "135": {
+     "opts": [
+      "việc khai trương, ra mắt",
+      "việc bán",
+      "việc cải tạo",
+      "việc đóng cửa"
+     ]
+    },
+    "136": {
+     "opts": [
+      "đã được đặt ở",
+      "có thể được đặt ở",
+      "sẽ định vị xong",
+      "nằm ở (nguyên mẫu có to, bị động)"
+     ]
+    },
+    "137": {
+     "opts": [
+      "Nhà hàng hy vọng tuyển thêm người phục vụ.",
+      "Thị trường dịch vụ ăn uống đã sụt giảm.",
+      "Hiện có tổng cộng chín nhà hàng Bountymar.",
+      "Vị đầu bếp rất háo hức đảm nhận thử thách này."
+     ]
+    },
+    "138": {
+     "opts": [
+      "cay",
+      "bổ dưỡng",
+      "đáng nhớ",
+      "khác thường"
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "E-mail",
+   "text": "To: Gayle Envers <g.envers_rentals@masowstreetapartments.com>\nFrom: Trinh Vo <trinh.vo@sapphiremail.com>\nDate: May 25\nChủ đề: Kết thúc hợp đồng thuê\n\nKính gửi bà Envers,\nTôi viết e-mail này để báo trước bốn tuần rằng tôi sẽ chấm dứt hợp đồng thuê tại Masow Street Apartments vào ngày 30 tháng 6. Tôi [140] sẽ dọn xong đồ đạc của mình khỏi căn hộ trước 5 giờ chiều hôm đó.\n[141] Tôi đã rất vui khi sống ở đây suốt ba năm qua. Hành lang và sảnh lúc nào cũng sạch sẽ, còn khuôn viên và các mảng xanh thì được chăm sóc tốt và đẹp mắt. [142] Ngoài ra, tôi luôn thấy các nhân viên nhiệt tình và thân thiện. Tôi sẽ nhớ sự chuyên nghiệp của họ.\nTrân trọng, Trinh Vo, Căn hộ 8C",
+   "qs": {
+    "139": {
+     "opts": [
+      "ý kiến",
+      "sự đồng ý",
+      "sự quan tâm, lòng kính trọng",
+      "sự báo trước"
+     ]
+    },
+    "140": {
+     "opts": [
+      "dọn đi",
+      "đang dọn đi (dạng V-ing)",
+      "đã dọn xong",
+      "sẽ dọn xong (trước một mốc)"
+     ]
+    },
+    "141": {
+     "opts": [
+      "Xin cho tôi biết khi nào tôi có thể nhận lại tiền đặt cọc.",
+      "Tôi đã rất vui khi sống ở đây suốt ba năm qua.",
+      "Tôi hy vọng bà sẽ cân nhắc mở rộng bãi đỗ xe.",
+      "Chuyển nhà là một quá trình căng thẳng với hầu hết mọi người."
+     ]
+    },
+    "142": {
+     "opts": [
+      "Ngoài ra",
+      "Ví dụ",
+      "Vì vậy",
+      "Tuy nhiên"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thông báo",
+   "text": "Thay đổi tuyến xe buýt H-02 của North City\nKể từ bây giờ, xe buýt thành phố H-02 sẽ dừng thêm một trạm. [143] Từ nay xe sẽ dừng tại Trung tâm mua sắm Megan ở khu trung tâm. Tuyến mới [144] đã được thiết kế để người mua sắm và người đi làm đến và rời trung tâm thành phố dễ dàng hơn. [145] Thay đổi này sẽ áp dụng cho cả chuyến H-02 thường lẫn chuyến H-02 tốc hành. Nó cũng sẽ góp phần giảm ùn tắc giao thông nhờ khuyến khích mọi người dùng phương tiện công cộng. Chúng tôi hy vọng quý khách sẽ thấy phần bổ sung này trong [146] dịch vụ của chúng tôi rất thuận tiện.\n– Đăng ngày 4 tháng 8",
+   "qs": {
+    "143": {
+     "opts": [
+      "vẫn",
+      "sau đó",
+      "thường xuyên",
+      "từ nay, bây giờ"
+     ]
+    },
+    "144": {
+     "opts": [
+      "đã được",
+      "sẽ được",
+      "đang được",
+      "đã có thể được"
+     ]
+    },
+    "145": {
+     "opts": [
+      "Không được ăn uống trên xe buýt của chúng tôi.",
+      "Thay đổi này sẽ áp dụng cho cả chuyến H-02 thường lẫn chuyến H-02 tốc hành.",
+      "Có phiếu giảm giá cho chuyến xe buýt đầu tiên của quý khách.",
+      "Xin kiên nhẫn ngồi chờ đến trạm của quý khách."
+     ]
+    },
+    "146": {
+     "opts": [
+      "buổi diễn",
+      "tài sản, đất đai",
+      "dịch vụ",
+      "hướng dẫn"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Biển báo",
+     "text": "Chào mừng đến với Vườn quốc gia Garfield Meadows\nĐược chính thức đặt theo tên Tổng thống James A. Garfield, Vườn quốc gia Garfield Meadows mở cửa vào ngày 3 tháng 11 năm 1882. Vườn rộng 310.442 mẫu Anh, gồm đồng bằng, rừng và đất đầm lầy.\nChỉ được cắm trại ở những khu vực quy định. Bản đồ các khu cắm trại và đường mòn đi bộ có tại bất kỳ trạm kiểm lâm nào trong mười trạm. Hãy tận hưởng những điều kỳ diệu của thiên nhiên một cách có trách nhiệm."
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Tấm biển có thông tin gì?",
+     "opts": [
+      "Diện tích của một vườn quốc gia",
+      "Số khách đến một vườn quốc gia mỗi năm",
+      "Ngày một tổng thống đắc cử",
+      "Tên những người hiến đất để lập vườn quốc gia"
+     ]
+    },
+    "148": {
+     "q": "Có điều gì được nêu về việc cắm trại tại Vườn quốc gia Garfield Meadows?",
+     "opts": [
+      "Phải trả một khoản phí nhỏ.",
+      "Phải đặt chỗ trước.",
+      "Chỉ được phép ở một số khu vực nhất định.",
+      "Chỉ được phép vào mùa hè."
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Afaar Singh <asingh@lindenmail.com>\nFrom: Mi-Sun Ryu <misun.ryu@hardingbank.com>\nDate: August 18\nChủ đề: Đơn xin vay của ông\n\nKính gửi ông Singh,\nTôi viết thư này về đơn xin vay của ông để cấp vốn cho việc cải tạo phòng trưng bày bán xe và xưởng sửa chữa ô tô của ông. Mọi giấy tờ ông nộp đều ổn, nhưng chúng tôi cần thêm thông tin về việc tu sửa.\nVui lòng mang bảng dự toán chi tiết từng hạng mục của nhà thầu cho việc cải tạo dự kiến đến buổi gặp của chúng ta vào thứ Hai, 23 tháng 8. Hoặc nếu muốn, ông có thể gửi thông tin đó trên trang web bảo mật của chúng tôi trước buổi gặp.\nTôi muốn nhấn mạnh rằng mọi việc đều đang thuận lợi để duyệt khoản vay của ông. Chúng ta có thể chốt các điều khoản trong buổi gặp ăn trưa vào thứ Hai.\nMi-Sun Ryu, Chuyên viên cho vay doanh nghiệp nhỏ, Harding Bank"
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Nhiều khả năng ông Singh làm việc ở đâu?",
+     "opts": [
+      "Tại một đại lý ô tô",
+      "Tại một ngân hàng thương mại",
+      "Tại một nhà cung cấp Internet",
+      "Tại một công ty xây dựng"
+     ]
+    },
+    "150": {
+     "q": "Ông Singh được đề nghị làm gì?",
+     "opts": [
+      "Đưa một đồng nghiệp đến bữa trưa",
+      "Mua một số hàng hoá",
+      "Cung cấp thêm thông tin",
+      "Trả lời một e-mail"
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Dịch vụ dọn vệ sinh Eldy\nChào mừng bạn đến với khu phố! Bạn cần người giúp dọn dẹp nhà cửa? Hãy thử Dịch vụ dọn vệ sinh Eldy. Chúng tôi giúp bạn có một ngôi nhà sạch sẽ thật dễ dàng với giá phải chăng. Chúng tôi phục vụ mọi người trong khu vực, bất kể nhà lớn hay nhỏ.\nTrong lần đặt đầu tiên, bạn sẽ được giảm 20 phần trăm phí dọn vệ sinh. Chúng tôi còn có giá trọn gói đặc biệt cho những ai cần dọn định kỳ hằng tuần, hai tuần một lần hoặc hằng tháng.\nHãy liên hệ với chúng tôi qua số 813-555-0131 nếu có câu hỏi hoặc để đặt dịch vụ."
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Nhiều khả năng quảng cáo dành cho ai?",
+     "opts": [
+      "Người làm nghề dọn vệ sinh",
+      "Chủ các cơ sở kinh doanh",
+      "Cư dân mới của một khu dân cư",
+      "Người tìm việc"
+     ]
+    },
+    "152": {
+     "q": "Theo quảng cáo, Dịch vụ dọn vệ sinh Eldy có gì?",
+     "opts": [
+      "Giảm giá cho khách lần đầu",
+      "Báo giá miễn phí",
+      "Bảng kê hằng tháng",
+      "Các gói trả góp"
+     ]
+    }
+   }
+  },
+  "153-154": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Shihoka Kubota (11:21 sáng): Chào anh Yasser. Tôi e là cả tuần sau anh Deng Hoang sẽ phải đi xa.\nYasser Abdalla (11:22 sáng): Tôi hiểu rồi. Việc đó ảnh hưởng đến chúng ta thế nào?\nShihoka Kubota (11:24 sáng): Một trong hai chúng ta cần có mặt ở công trường khách sạn Clark vài tiếng mỗi sáng. Tôi định làm việc này vào thứ Hai, thứ Tư và thứ Sáu. Thứ Ba và thứ Năm, tôi có các cuộc họp với khách hàng khác bắt đầu từ sớm.\nYasser Abdalla (11:25 sáng): Tôi nhận hai ngày đó được.\nShihoka Kubota (11:26 sáng): Tuyệt quá. Riêng với dự án này, chúng ta cần đến trước 6:30 sáng. Anh Deng bảo tôi là sẽ có một quản lý thi công ở công trường để cung cấp thông tin cập nhật và theo dõi tiến độ.\nYasser Abdalla (11:27 sáng): Đến vào giờ đó thì không thành vấn đề.\nShihoka Kubota (11:27 sáng): Tốt quá. Cảm ơn anh đã giúp."
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Lúc 11:25 sáng, nhiều khả năng anh Abdalla có ý gì khi viết \"I can take those days\"?",
+     "opts": [
+      "Anh đang định đi nghỉ.",
+      "Anh có thể đến công trường của dự án.",
+      "Anh sẽ đến gặp một số khách hàng của chị Kubota.",
+      "Anh có thể chở chị Kubota đến khách sạn Clark."
+     ]
+    },
+    "154": {
+     "q": "Có thể suy ra điều gì về anh Hoang?",
+     "opts": [
+      "Lâu nay anh vẫn đến công trường khách sạn Clark lúc 6:30 sáng.",
+      "Gần đây anh trở lại sau một thời gian dài vắng mặt.",
+      "Anh không thường xuyên đến văn phòng.",
+      "Anh là cấp trên của anh Abdalla."
+     ]
+    }
+   }
+  },
+  "155-157": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.gallowayuniversity.bm/announcements\nThông báo – Chương trình – Giới thiệu – Lịch\nBạn đang hướng tới sự nghiệp trong ngành tài chính? Sau khi tốt nghiệp, bạn muốn làm việc trong nước hay ở nước ngoài? Để giúp bạn đưa ra quyết định sáng suốt dựa trên triển vọng nghề nghiệp của mình, Đại học Galloway tổ chức Ngày hội Nghề nghiệp ngành Dịch vụ Tài chính (FSCE) vào thứ Năm, 12 tháng 3, từ 9:00 sáng đến 2:00 chiều tại sảnh lớn của toà nhà Ferringer.\nĐại diện của các công ty trong nước, quốc tế và nhiều cơ quan chính phủ sẽ có mặt để trò chuyện với người tham dự và trao đổi về những cơ hội việc làm tiềm năng. Có cả việc làm mùa hè lẫn vị trí chính thức toàn thời gian.\nĐể biết thêm thông tin và đăng ký tham dự sự kiện miễn phí, vui lòng truy cập www.gallowayuniversity.bm/calendar/fsce. Sau đó bạn sẽ có thể tải sơ yếu lý lịch lên và đặt lịch phỏng vấn. Bạn cũng nhớ tải cẩm nang phỏng vấn của chúng tôi ở đó. Tập tài liệu hữu ích này đưa ra những lời khuyên quý giá cho người tìm việc, trong đó có những cách làm tốt nhất cho mọi buổi phỏng vấn."
+    }
+   ],
+   "qs": {
+    "155": {
+     "q": "Thông tin này dành cho ai?",
+     "opts": [
+      "Các công ty quốc tế",
+      "Các cơ quan chính phủ",
+      "Chuyên viên tư vấn nghề nghiệp",
+      "Sinh viên đại học"
+     ]
+    },
+    "156": {
+     "q": "Có điều gì được nêu về Ngày hội Nghề nghiệp ngành Dịch vụ Tài chính?",
+     "opts": [
+      "Sự kiện được tổ chức hằng năm.",
+      "Sự kiện miễn phí.",
+      "Phải có bằng sau đại học mới đăng ký được.",
+      "Sự kiện chỉ có các vị trí ngắn hạn."
+     ]
+    },
+    "157": {
+     "q": "Người tham dự có thể tải sơ yếu lý lịch lên khi nào?",
+     "opts": [
+      "Sau khi liên hệ với đại diện một công ty",
+      "Sau khi đọc một tập tài liệu",
+      "Sau khi phỏng vấn",
+      "Sau khi đăng ký"
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Trung tâm Cộng đồng Morrison\nHãy giúp chúng tôi giữ cho thư viện địa phương vững mạnh\nThư viện địa phương là một nguồn lực công cộng quan trọng, và cuối năm là lúc lý tưởng để ủng hộ thư viện! Đến hết ngày 15 tháng 12, Trung tâm Cộng đồng Morrison sẽ nhận sách, tạp chí, đĩa DVD và đĩa than đã qua sử dụng còn tốt, sau đó chúng tôi sẽ phân loại và gửi đến chi nhánh Ballamore của Thư viện Morrison. Hãy mang đồ đến quầy lễ tân của chúng tôi trong giờ làm việc từ 7:00 sáng đến 7:00 tối, thứ Hai đến thứ Sáu. Ngoài giờ này, bạn có thể bỏ đồ vào thùng màu xanh dương bên ngoài lối vào. Xin nhắc lại, địa điểm của chúng tôi gần đây đã thay đổi. Vui lòng dùng địa chỉ sau.\n83 đường Main, Blackburn, Melbourne, VIC 3130\nTại Trung tâm Cộng đồng Morrison, chúng tôi hỗ trợ cộng đồng bằng nhiều cách, và lòng hảo tâm của bạn sẽ được ghi nhận. Khi mang đồ quyên góp đến quầy lễ tân, bạn sẽ nhận được một vé vào miễn phí một trong các lớp tập thể dục, khiêu vũ hoặc làm mộc của chúng tôi. Để biết thêm thông tin, hãy liên hệ Iseul Bang theo địa chỉ iseul_bang@morrisoncc.org.au."
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Người dân trong cộng đồng được mời làm gì?",
+     "opts": [
+      "Đọc truyện cho trẻ em",
+      "Quyên góp đồ",
+      "Xếp sách lên kệ ở thư viện",
+      "Trưng bày tác phẩm nghệ thuật cho công chúng"
+     ]
+    },
+    "159": {
+     "q": "Có điều gì được nêu về Trung tâm Cộng đồng Morrison?",
+     "opts": [
+      "Các lớp học miễn phí cho bất kỳ ai sống gần đó.",
+      "Trung tâm mở cửa đến 7:00 tối các ngày trong tuần.",
+      "Trung tâm nằm cạnh một thư viện.",
+      "Toàn bộ nhân viên là tình nguyện viên."
+     ]
+    },
+    "160": {
+     "q": "Có điều gì được nêu về một chiếc thùng màu xanh dương?",
+     "opts": [
+      "Trước đây nó là thùng góp ý.",
+      "Nó sẽ được dùng để đựng quần áo bán lại.",
+      "Hiện nó đựng đồ dùng mỹ thuật và làm mộc.",
+      "Có thể dùng thùng khi trung tâm đóng cửa."
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "Đánh giá sản phẩm",
+     "text": "Đánh giá sản phẩm: Occutrax\nOccutrax là một trong những phần mềm quản lý dự án tốt nhất hiện có. [1] Được phát triển bởi Sittardia Dataworks B.V., một công ty có trụ sở tại Hà Lan, phần mềm có nhiều tính năng như theo dõi ngân sách và tạo báo cáo. Việc thiết lập những tính năng này và các tính năng khác rất dễ dàng. Tuy vậy, đội hỗ trợ khách hàng phản hồi rất nhanh và am hiểu. [2] Các thành viên của đội hỗ trợ khách hàng túc trực 24 giờ mỗi ngày, từ thứ Hai đến thứ Sáu.\nOccutrax tích hợp trơn tru với các công cụ khác và đáng tin cậy, người dùng cho biết rất ít khi bị gián đoạn hay trục trặc. Hơn nữa, thiết kế trực quan giúp việc tuỳ chỉnh theo ý riêng nhanh chóng và dễ dàng. [3] Tuy nhiên, phần mềm còn hạn chế về khả năng xử lý dữ liệu và nên được nâng cấp để xử lý được nhiều dữ liệu hơn.\nĐể đáp ứng các doanh nghiệp có quy mô và ngân sách khác nhau, Occutrax có ba phiên bản: Essentials, Business và Enterprise. Tất cả đều có giá phải chăng. [4] Trong khi Essentials có các ứng dụng cơ bản, hai gói còn lại có những tính năng mạnh hơn.\nNhìn chung, Occutrax là một lựa chọn vững vàng cho bất kỳ doanh nghiệp nào muốn tinh gọn quy trình quản lý dự án."
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Điều gì được nêu về Sittardia Dataworks B.V.?",
+     "opts": [
+      "Quy trình sản xuất của công ty được tổ chức tốt.",
+      "Các gói Occutrax của công ty bán chạy.",
+      "Công ty có trụ sở chính tại Hà Lan.",
+      "Công ty hỗ trợ bảy ngày mỗi tuần."
+     ]
+    },
+    "162": {
+     "q": "Điều nào KHÔNG đúng về Occutrax?",
+     "opts": [
+      "Việc thiết lập ban đầu đơn giản.",
+      "Phần mềm xử lý được lượng dữ liệu rất lớn.",
+      "Phần mềm tương thích với các phần mềm khác.",
+      "Phần mềm dành cho doanh nghiệp thuộc mọi quy mô."
+     ]
+    },
+    "163": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? \"Bạn có thể dễ dàng đưa bộ nhận diện thương hiệu và logo của công ty mình vào.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Nghiên cứu cho thấy nho có lợi cho thị lực\nSAN FRANCISCO (13 tháng 11)—Một nghiên cứu gần đây của các nhà nghiên cứu tại Đại học Brookstone đã xem xét tác động của việc ăn nho đối với sức khoẻ mắt. Các nhà nghiên cứu của trường y thuộc đại học này đã theo dõi 100 người trưởng thành trong suốt sáu tháng. Một nửa số người tham gia nghiên cứu ăn 150 gram nho mỗi ngày, và nửa còn lại ăn 150 gram một món ăn vặt không phải trái cây. Khi nghiên cứu kết thúc, kết quả cho thấy mối liên hệ rõ ràng giữa việc ăn nho và một số chỉ số sức khoẻ mắt.\n\"Nghiên cứu này đã đưa ra bằng chứng rằng ăn nho có thể giúp cải thiện sức khoẻ mắt,\" Tiến sĩ Li Zhou, người đã làm việc tại Đại học Brookstone 27 năm, cho biết. Tiến sĩ Zhou từ lâu đã quan tâm đến việc tìm hiểu một số loại thực phẩm có lợi cho sức khoẻ như thế nào, và ông lạc quan về kết quả của nghiên cứu.\n\"Mặc dù ai cũng biết cà rốt có lợi cho mắt, không phải ai cũng thích cà rốt,\" Tiến sĩ Zhou nói. \"Bất kỳ cách nào giúp nâng cao sức khoẻ mắt cho toàn thể người dân đều đáng được hoan nghênh.\nViệc khuyên mọi người ăn một món ăn vặt ngọt như nho, vốn có lợi cho thị lực, có thể làm được đúng điều đó.\""
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Có điều gì được nêu về nghiên cứu được mô tả trong bài báo?",
+     "opts": [
+      "Nghiên cứu có một bảng câu hỏi trực tuyến.",
+      "Nghiên cứu diễn ra trong khoảng thời gian 100 ngày.",
+      "Nghiên cứu được thực hiện tại Đại học Brookstone.",
+      "Nghiên cứu yêu cầu người tham gia tập thể dục mỗi ngày."
+     ]
+    },
+    "165": {
+     "q": "Từ \"consumption\" ở đoạn 1, dòng 11, gần nghĩa nhất với",
+     "opts": [
+      "việc mua",
+      "việc dùng hết",
+      "việc đếm",
+      "việc ăn"
+     ]
+    },
+    "166": {
+     "q": "Tiến sĩ Zhou nhiều khả năng là ai?",
+     "opts": [
+      "Một bác sĩ gia đình",
+      "Một nhà nghiên cứu y khoa",
+      "Một hiệu trưởng đại học",
+      "Một người tạo ứng dụng điện thoại"
+     ]
+    },
+    "167": {
+     "q": "Bài hàm ý điều gì về cà rốt?",
+     "opts": [
+      "Cà rốt tốt cho sức khoẻ tổng thể.",
+      "Cà rốt ít được ưa chuộng hơn nho.",
+      "Cà rốt dễ chế biến cho các gia đình.",
+      "Cà rốt là một trong những món ăn vặt yêu thích của Tiến sĩ Zhou."
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Scott Ambrose (2:18 chiều): Chào cả nhóm — chúng ta gặp rắc rối rồi. Erica Nishino vẫn chưa có mặt ở nhà hàng, mà ca của cô ấy bắt đầu từ 2:00 chiều. Có ai biết số điện thoại của cô ấy không?\nJohn Frasier (2:19 chiều): Có một danh sách liên lạc trên cửa phòng làm việc của cô Martin. Danh sách đó mới được cập nhật gần đây.\nJessica Weinberg (2:21 chiều): Này, Miguel Fortunado đang tìm thêm ca làm, và số của anh ấy cũng có ở đó. Anh ấy sống cách nhà hàng một dãy phố và có thể đến được dù báo gấp.\nScott Ambrose (2:24 chiều): Thôi khỏi cần nữa. Cô ấy đến rồi. Muộn còn hơn không!\nJessica Weinberg (2:25 chiều): Ồ, tốt quá!\nScott Ambrose (2:26 chiều): May là chúng ta chưa đông khách lắm, nên Erica có thể bắt tay vào việc ngay. Cảm ơn mọi người!"
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Vì sao anh Ambrose nhắn tin cho đồng nghiệp?",
+     "opts": [
+      "Để hỏi thông tin về một nhân viên",
+      "Để xin thêm một ca làm",
+      "Để huỷ một cuộc hẹn",
+      "Để phàn nàn về một bữa ăn ở nhà hàng"
+     ]
+    },
+    "169": {
+     "q": "Có điều gì được nêu về một danh sách liên lạc?",
+     "opts": [
+      "Danh sách ghi các ca làm của nhân viên.",
+      "Danh sách có địa chỉ e-mail của nhân viên.",
+      "Danh sách do cô Weinberg viết.",
+      "Thông tin trong danh sách là mới nhất."
+     ]
+    },
+    "170": {
+     "q": "Có điều gì được nêu về anh Fortunado?",
+     "opts": [
+      "Anh đến ca làm muộn.",
+      "Anh sống gần một nhà hàng.",
+      "Anh là nhân viên mới.",
+      "Anh làm nhiều ca."
+     ]
+    },
+    "171": {
+     "q": "Lúc 2:24 chiều, nhiều khả năng anh Ambrose có ý gì khi viết \"She's here\"?",
+     "opts": [
+      "Anh sẽ lập một lịch mới.",
+      "Anh sẽ nói chuyện với cô Weinberg.",
+      "Cô Nishino đã đến.",
+      "Cô Martin được xếp vào ca muộn hơn."
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Thư",
+     "text": "Motu Health Care Group\nKyoko Ehara, 14 phố Upland, Wellington Central, Wellington 6011, k.ehara@motuhealthcare.co.nz\n18 January\nAllyna Taimana, 87 phố Gleam, Gray Lynn, Auckland 1021\nKính gửi cô Taimana:\nRất vui được gặp cô. Cảm ơn cô đã sẵn lòng đến Wellington để phỏng vấn. [1] Như tôi đã nêu trong e-mail, cô đã gây ấn tượng với cả nhóm nhờ sự chú ý đến chi tiết, kỹ năng giao tiếp xuất sắc và những lá thư giới thiệu hết lời khen ngợi của các cơ sở y tế nơi cô từng làm việc. Xin hãy xem đây là lời mời chính thức để cô gia nhập với chúng tôi ở vị trí kỹ thuật viên phòng xét nghiệm, bắt đầu từ ngày 15 tháng 2. [2] Tôi đã gửi kèm thông tin chi tiết về phúc lợi và thang lương của vị trí này.\nMột chương trình đào tạo hai tuần có trả lương sẽ được tổ chức tại phòng khám của chúng tôi trên phố Fairview. Giờ làm của cô trong thời gian đào tạo sẽ là từ thứ Hai đến thứ Sáu, 8:30 sáng đến 4:30 chiều. [3] Thỉnh thoảng cô có thể phải làm việc tại một trong các địa điểm khác của chúng tôi ở Wellington. [4]\nTôi mong được gặp lại cô vào ngày 15 tháng 2. Chúc việc chuyển nhà của cô diễn ra suôn sẻ.\nTrân trọng, Kyoko Ehara, Giám đốc Nhân sự"
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Mục đích của lá thư là gì?",
+     "opts": [
+      "Để đưa ra lời mời làm việc",
+      "Để sắp xếp một buổi phỏng vấn",
+      "Để giới thiệu đồng nghiệp mới",
+      "Để xin một lá thư giới thiệu"
+     ]
+    },
+    "173": {
+     "q": "Lá thư gợi ý điều gì về cô Taimana?",
+     "opts": [
+      "Cô đã hoàn thành tốt một chương trình đào tạo.",
+      "Cô thường xuyên đến Wellington.",
+      "Cô đã gặp cô Ehara tại một hội nghị.",
+      "Cô đã có kinh nghiệm trong ngành y tế."
+     ]
+    },
+    "174": {
+     "q": "Cô Ehara gửi kèm gì với lá thư?",
+     "opts": [
+      "Bản mô tả công việc",
+      "Lịch đã chỉnh sửa",
+      "Thông tin về tiền lương",
+      "Tên các công ty chuyển nhà"
+     ]
+    },
+    "175": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? \"Sau khi hoàn thành, cô sẽ được đưa vào lịch trực buổi tối và cuối tuần của chúng tôi.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.jaysrentalsolutions.com/about_us\nTrang chủ – Giới thiệu – Dịch vụ – Nhận xét của khách hàng\nJay's Rental Solutions giúp những người kinh doanh cửa hàng pop-up—tức cửa hàng bán lẻ tạm thời—tìm mặt bằng thuê ngắn hạn phù hợp. Chúng tôi kết nối các nhà bán lẻ với mặt bằng cho thuê đủ loại, từ những quầy nhỏ đến những địa điểm rộng bằng cả nhà kho. Có mặt bằng cho mọi mức ngân sách, và chúng tôi không thu phí người thuê khi dùng dịch vụ. Chúng tôi đăng mặt bằng mới mỗi ngày, nên việc tìm một chỗ lý tưởng cho công việc kinh doanh của bạn rất dễ dàng. Nền tảng của chúng tôi có các tính năng sau.\n(1) Sự tiện lợi khi liên hệ trực tiếp với chủ của bất kỳ mặt bằng nào qua nền tảng của chúng tôi\n(2) Quyền sử dụng dịch vụ tuyển dụng để giúp bạn tìm đúng nhân viên cho cửa hàng pop-up của mình\n(3) Báo cáo về chính xác những ngày và giờ mặt bằng cho thuê có đông người qua lại nhất\n(4) Đội ngũ hỗ trợ trình độ cao sẵn sàng giúp bạn bảy ngày trong tuần"
+    },
+    {
+     "title": "Bài đánh giá",
+     "text": "Jay's Rental Solutions\nTôi biết đến Jay's Rental Solutions qua một người bạn làm trang sức. Tôi đã tìm thuê một gian hàng mặt tiền trong trung tâm mua sắm trong vài tháng để trưng bày và bán áo thun thủ công cùng các loại quần áo khác của mình, nhưng rất khó tìm được hợp đồng thuê ngắn hạn. Sau khi tìm nhanh trên trang web của Jay's Rental Solutions, tôi đã thấy một mặt bằng đầy hứa hẹn ở Shercroft Mall. Qua nền tảng của Jay's Rental Solutions, tôi liên lạc được với ban quản lý trung tâm mua sắm và khoảng hai giờ sau đã ký hợp đồng thuê ba tháng.\nMặt bằng này, nằm gần lối vào trung tâm mua sắm, sạch sẽ và đủ ánh sáng. Ban đầu, tôi định đóng cửa lúc 5 giờ chiều hằng ngày, nhưng dựa trên thông tin hữu ích do nền tảng cung cấp, tôi quyết định kéo dài giờ mở cửa đến 9 giờ tối vào các ngày thứ Năm. Quyết định của tôi đã mang lại kết quả tốt! Tạp chí do Jay's Rental Solutions phát hành cũng rất hữu ích. Đó là một tạp chí trực tuyến đầy ắp lời khuyên kinh doanh, nên tôi khuyên bạn đăng ký nhận miễn phí.\n—Carol Lund đăng ngày 26 tháng 4"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Có điều gì được nêu về các mặt bằng thuê qua Jay's Rental Solutions?",
+     "opts": [
+      "Chúng chủ yếu nằm trong các nhà kho.",
+      "Chúng thường được dùng cho tiệc công ty.",
+      "Chúng có thể đòi hỏi thời gian thuê dài.",
+      "Chúng có rất nhiều kích cỡ khác nhau."
+     ]
+    },
+    "177": {
+     "q": "Trên trang web, từ \"match\" ở đoạn 1, dòng 2, gần nghĩa nhất với",
+     "opts": [
+      "kết nối",
+      "điều chỉnh",
+      "coi là ngang nhau",
+      "phản đối"
+     ]
+    },
+    "178": {
+     "q": "Cô Lund kinh doanh loại hình nào?",
+     "opts": [
+      "Cửa hàng trang sức",
+      "Cửa hàng quần áo",
+      "Quán cà phê",
+      "Công ty bất động sản"
+     ]
+    },
+    "179": {
+     "q": "Tính năng nào của nền tảng nhiều khả năng đã ảnh hưởng đến quyết định kéo dài giờ mở cửa của cô Lund?",
+     "opts": [
+      "Tính năng 1",
+      "Tính năng 2",
+      "Tính năng 3",
+      "Tính năng 4"
+     ]
+    },
+    "180": {
+     "q": "Cô Lund đưa ra gợi ý gì trong bài đánh giá?",
+     "opts": [
+      "Nghe lời khuyên từ bạn bè.",
+      "Ký hợp đồng thuê thật nhanh.",
+      "Đăng ký nhận một ấn phẩm trực tuyến.",
+      "Đến tận nơi xem các mặt bằng định thuê."
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: Glenview Resort Management Team\nFrom: Saul Rowan\nDate: August 7\nChủ đề: Tiệc chia tay thực tập sinh hè\n\nKính gửi các quản lý:\nKhi mùa hè sắp kết thúc, tôi muốn cảm ơn các thực tập sinh từ chương trình quản trị nhà hàng khách sạn của Morganville College bằng một buổi chia tay thật đẹp. Các bạn ấy đã làm việc rất chăm chỉ trong tám tuần qua, và các bạn xứng đáng được ghi nhận. Chúng ta hãy bày tỏ lòng biết ơn một cách xứng đáng bằng sự hiếu khách của Glenview Resort! Vì mục đích đó, tôi muốn tổ chức một sự kiện cho các bạn ấy sau đúng ba tuần nữa, vào ngày 28 tháng 8, tại phòng khiêu vũ tầng hai của toà nhà chính. Dưới đây là lịch trình đề xuất.\n5:00 chiều. Nước ngọt và món khai vị\n6:00 chiều. Phát biểu chào mừng của Saul Rowan, Giám đốc Vận hành\n6:30 tối. Tiệc tối tự chọn\n7:30 tối. Lời cảm ơn và phần trao những món quà nhỏ của các trưởng bộ phận\n8:00 tối. Phát biểu bế mạc của Marcia Halloran, Tổng Giám đốc\nVui lòng cho tôi biết ý kiến của các bạn về tính khả thi của những ý tưởng này càng sớm càng tốt. Chúng ta có rất nhiều việc phải chuẩn bị mà thời gian lại khá ngắn.\nXin cảm ơn trước rất nhiều,\nSaul Rowan, Giám đốc Vận hành Glenview Resort"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Saul Rowan\nFrom: Ross Waverly\nDate: August 7\nChủ đề: TRẢ LỜI: Tiệc chia tay thực tập sinh hè\n\nChào Saul,\nTôi có một ý về địa điểm cho sự kiện dành cho thực tập sinh. Như anh biết, trong đợt tu sửa gần đây, khu sân hiên trong vườn đã được mở rộng, và kết quả rất đẹp. Sự kiện này sẽ là dịp tuyệt vời để khai trương không gian tuyệt đẹp đó. Cuối tháng 8 thường có thời tiết tốt cho các sự kiện ngoài trời, nên tôi nghĩ có thể yên tâm xếp phần đầu của sự kiện ở ngoài sân hiên. Sau đó chúng ta có thể chuyển vào phòng tiếp khách tầng một để dùng tiệc tối tự chọn và nghe phát biểu.\nRoss Waverly"
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Mục đích của e-mail thứ nhất là gì?",
+     "opts": [
+      "Để mời nhân viên dự một hội nghị",
+      "Để xin ý kiến của đồng nghiệp",
+      "Để xác nhận việc tham dự một cuộc họp",
+      "Để thông báo một nhân viên nghỉ hưu"
+     ]
+    },
+    "182": {
+     "q": "Có thể biết điều gì về sự kiện do anh Rowan đề xuất?",
+     "opts": [
+      "Sự kiện sẽ được tổ chức ở nơi khác, ngoài khu nghỉ dưỡng.",
+      "Sự kiện sẽ mở cửa cho công chúng.",
+      "Sự kiện sẽ có biểu diễn trực tiếp.",
+      "Sự kiện sẽ tôn vinh công sức của các thực tập sinh."
+     ]
+    },
+    "183": {
+     "q": "Có thể kết luận điều gì về Glenview Resort?",
+     "opts": [
+      "Khu nghỉ dưỡng đóng cửa vào cuối tháng 8.",
+      "Khu nghỉ dưỡng mới được tu sửa gần đây.",
+      "Khu nghỉ dưỡng sắp tổ chức một đám cưới.",
+      "Khu nghỉ dưỡng có một nhà hàng từng đoạt giải."
+     ]
+    },
+    "184": {
+     "q": "Anh Waverly nhiều khả năng là ai?",
+     "opts": [
+      "Một quản lý",
+      "Một người phục vụ tiệc tại địa phương",
+      "Một người lên kế hoạch hội họp",
+      "Một trợ lý hành chính"
+     ]
+    },
+    "185": {
+     "q": "Anh Waverly gợi ý phần nào nên diễn ra ngoài trời?",
+     "opts": [
+      "Phục vụ tiệc tối tự chọn",
+      "Phát biểu bế mạc",
+      "Phục vụ đồ uống và món khai vị",
+      "Phần trao quà của các trưởng bộ phận"
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: Craig Liu\nFrom: Shelly Martino\nDate: March 10\nChủ đề: Nhân viên làm việc từ xa\n\nChào Craig,\nGần đây tôi đã duyệt cho Elise Echeverria, một trong những nhân viên chăm sóc khách hàng của chúng ta, làm việc toàn thời gian tại nhà. Cô Echeverria hỏi liệu có thể bố trí xong chỗ làm việc tại nhà chậm nhất vào ngày 17 tháng 3 để cô bắt đầu làm việc từ xa vào ngày đó không. Tôi viết thư này để kiểm tra xem chúng ta có tai nghe kèm micro, màn hình rời và các thiết bị thiết yếu khác mà cô ấy có thể đến lấy trong vài ngày tới hay không. Tôi đã cấp cho cô ấy một máy tính xách tay của công ty có cài sẵn phần mềm tiêu chuẩn.\nCảm ơn anh trước,\nShelly"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Shelly Martino\nFrom: Craig Liu\nDate: March 11\nChủ đề: RE: Nhân viên làm việc từ xa\n\nChào Shelly,\nTôi vừa kiểm tra kho và có thể xác nhận rằng chúng ta có đủ thiết bị mà cô Echeverria sẽ cần. Tôi có thể mang các món đồ đến ô làm việc hiện tại của cô ấy ở công ty. Nhờ chị nhắc cô ấy liên hệ phòng CNTT để được giúp cấu hình làm việc từ xa và mọi yêu cầu hỗ trợ CNTT khác. Như chị biết, cô Echeverria sẽ cần đến phòng nhân sự để ký Thoả thuận làm việc từ xa. Thoả thuận có nói rằng cô ấy có thể xin một khoản phụ cấp hằng tháng để trang trải chi phí vật dụng phục vụ công việc cho chỗ làm việc tại nhà.\nTrân trọng,\nCraig"
+    },
+    {
+     "title": "Tài liệu",
+     "text": "Thoả thuận làm việc từ xa của Bradbent, Inc.\nNhân viên: Elise Echeverria\nPhòng ban: Chăm sóc khách hàng\nNgười quản lý: Shelly Martino\nNgày bắt đầu: 25 tháng 3\nLà nhân viên đã làm việc ít nhất mười hai tháng, và đã được người quản lý của mình chấp thuận, bạn đồng ý với các điều kiện làm việc từ xa sau đây.\nLịch làm việc: Bạn đồng ý giữ lịch làm việc giống hệt giờ làm tại công ty trước đây của bạn.\nCông việc: Bạn đồng ý đảm nhận cùng những chức năng và thực hiện cùng những nhiệm vụ như các thành viên làm việc tại công ty.\nLiên lạc: Bạn đồng ý tham dự tất cả các cuộc họp qua hội nghị truyền hình.\nNhân viên làm việc từ xa có thể nộp biên lai mua văn phòng phẩm. Các chi phí này sẽ được hoàn lại vào cuối mỗi quý."
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Mục đích của e-mail thứ nhất là gì?",
+     "opts": [
+      "Để lấy thiết bị cho một nhân viên",
+      "Để hướng dẫn quy trình theo dõi hàng tồn kho",
+      "Để nhờ hỗ trợ cài đặt phần mềm",
+      "Để hỗ trợ các hoạt động định hướng nhân viên"
+     ]
+    },
+    "187": {
+     "q": "Có thể kết luận gì về yêu cầu của cô Echeverria?",
+     "opts": [
+      "Yêu cầu nghỉ phép của cô bị từ chối.",
+      "Ngày bắt đầu của cô muộn hơn ngày cô đề nghị.",
+      "Vị trí ô làm việc của cô không thay đổi.",
+      "Yêu cầu làm bán thời gian của cô bị từ chối."
+     ]
+    },
+    "188": {
+     "q": "Có điều gì được cho biết về Bradbent, Inc.?",
+     "opts": [
+      "Công ty trả lương cao hơn các công ty tương tự.",
+      "Công ty đang tăng số nhân viên chăm sóc khách hàng.",
+      "Công ty có hình thức làm việc khác cho một số nhân viên.",
+      "Công ty có ban lãnh đạo mới."
+     ]
+    },
+    "189": {
+     "q": "Cô Echeverria đã đồng ý với điều kiện làm việc nào?",
+     "opts": [
+      "Cô sẽ không đủ điều kiện được thăng chức.",
+      "Trách nhiệm công việc của cô sẽ giữ nguyên.",
+      "Cô sẽ dự họp trực tiếp mỗi tháng một lần.",
+      "Chỗ làm việc tại nhà của cô sẽ được kiểm tra."
+     ]
+    },
+    "190": {
+     "q": "Phát biểu nào của anh Liu trong e-mail của anh là không chính xác?",
+     "opts": [
+      "Tất cả các món đồ cô Echeverria cần đều có sẵn.",
+      "Cô Echeverria có thể xin một khoản phụ cấp hằng tháng.",
+      "Phòng CNTT có thể giúp cô Echeverria thiết lập máy tính.",
+      "Cô Echeverria phải ký một văn bản."
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Bưu thiếp",
+     "text": "Bưu thiếp\nCảm ơn quý khách đã mua sắm tại Elzo Fashion.\nQuý khách đã tích được $15 có thể dùng khi mua hàng từ $50 trở lên.\nĐể sử dụng khoản tín dụng này, hãy dùng mã khuyến mãi XHSF052467.\nƯu đãi này áp dụng đến hết ngày 30 tháng 9 và chỉ có hiệu lực tại www.elzofashion.com khi quý khách đăng nhập vào tài khoản Elzo Fashion cá nhân của mình."
+    },
+    {
+     "title": "E-mail 1",
+     "text": "To: Customer Service <customerservice@elzofashion.com>\nFrom: Rose Chang <rchang@jademail.com>\nDate: September 25\nChủ đề: Đơn hàng gần đây của tôi\n\nKính gửi nhân viên Chăm sóc khách hàng:\nTôi đã đặt mua trên trang web của quý công ty một chiếc áo len và hai chiếc quần jean (đơn hàng L92638) vào ngày 23 tháng 9. Tuy nhiên, sau khi đặt hàng, tôi nhận ra mình đã quên nhập mã khuyến mãi để dùng khoản tín dụng mua hàng. Bây giờ có thể áp dụng khoản tín dụng $15 vào đơn hàng của tôi được không? Tôi thường xuyên mua sắm tại Elzo Fashion, cả trên mạng lẫn trực tiếp tại cửa hàng ở Washington Mall.\nRose Chang"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Rose Chang <rchang@jademail.com>\nFrom: Customer Service <customerservice@elzofashion.com>\nDate: September 26\nChủ đề: RE: Đơn hàng gần đây của tôi\n\nKính gửi cô Chang:\nCảm ơn cô đã liên hệ với Elzo Fashion. Tôi đã áp dụng được khoản tín dụng vào đơn hàng của cô, và đơn hàng sẽ sớm được gửi đến cô. Để tri ân cô vì là một khách hàng trung thành như vậy, tôi gửi kèm một tệp có mã QR dùng để đổi lấy một món quà. Trước đây, quà tặng của chúng tôi từng có những món như bộ trang điểm và túi vải. Để nhận quà, cô phải mang mã QR đến quét tại cửa hàng Elzo Fashion mà cô yêu thích.\nElzo Fashion luôn không chỉ là một nơi mua sắm tuyệt vời. Suốt hai mươi năm qua, chúng tôi còn tự hào là nhà tài trợ của tổ chức từ thiện Kids Love Books. Hãy giúp trẻ em trong vùng học đọc bằng cách truy cập www.elzofashion.com/kidsbooks để quyên góp.\nAudrey Mason"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Có điều gì được cho biết về mã khuyến mãi trên bưu thiếp?",
+     "opts": [
+      "Mã phải được dùng trên mạng.",
+      "Mã không hết hạn.",
+      "Mã có thể dùng nhiều lần.",
+      "Mã dành cho khách hàng mới."
+     ]
+    },
+    "192": {
+     "q": "Mục đích e-mail của cô Chang là gì?",
+     "opts": [
+      "Để phản hồi về mức độ hài lòng của khách hàng",
+      "Để hỏi về việc trả lại một món hàng",
+      "Để kiểm tra tình trạng giao hàng",
+      "Để đề nghị áp dụng khoản tín dụng vào một đơn hàng"
+     ]
+    },
+    "193": {
+     "q": "Điều gì nhiều khả năng đúng về lần mua hàng gần đây của cô Chang?",
+     "opts": [
+      "Cô đã chi ít nhất $50.",
+      "Cô đã mua hàng trực tiếp.",
+      "Cô đã đặt hàng vào ngày 25 tháng 9.",
+      "Cô đã cung cấp sai địa chỉ giao hàng."
+     ]
+    },
+    "194": {
+     "q": "Cô Mason gợi ý điều gì về mã QR trong tệp đính kèm?",
+     "opts": [
+      "Mã có thể dùng để được giảm giá một bộ trang điểm.",
+      "Mã có thể được quét để mua hàng từ điện thoại thông minh.",
+      "Cô Chang có thể dùng mã tại cửa hàng ở Washington Mall.",
+      "Cô Chang có thể tặng mã cho một người bạn."
+     ]
+    },
+    "195": {
+     "q": "Khách hàng của Elzo Fashion được đề nghị làm gì?",
+     "opts": [
+      "Mua một cuốn sách",
+      "Ủng hộ một tổ chức từ thiện",
+      "Làm tình nguyện tại một trường học",
+      "Quyên góp cho một thư viện"
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Thông báo nội bộ",
+     "text": "BẢN GHI NHỚ\nTo: All Nelzco Staff\nFrom: Janice Kiernan\nDate: March 10\nChủ đề: Cơ sở trụ sở chính\nTrong tuần từ ngày 2 đến ngày 6 tháng 4, chúng tôi sẽ thay cửa sổ và thảm ở tầng hai của toà nhà Trụ sở chính Nelzco. Trong khi thi công, toàn bộ tầng hai sẽ đóng cửa đối với nhân viên Nelzco, kể cả phòng hội nghị C. Phòng hội nghị A ở tầng một sẽ là phòng họp duy nhất dùng được trong tuần này. Xin hãy linh hoạt và cân nhắc phương án thay thế nếu việc dùng phòng A theo kế hoạch của bạn không thật sự cần thiết. Xin nhớ rằng lịch đặt phòng A mới nhất có trên trang web của công ty. Hãy liên hệ với tôi ngay nếu bạn muốn thay đổi lịch này. Ngoài ra, vui lòng báo cho tôi nếu bạn muốn chuyên gia công nghệ Cedric Lee hỗ trợ thiết lập hệ thống nghe nhìn mới của phòng A, vì những người chưa quen với hệ thống có thể thấy khó sử dụng."
+    },
+    {
+     "title": "Lịch trình",
+     "text": "Lịch phòng A (2–6 tháng 4)\nThứ Hai | Thứ Ba | Thứ Tư | Thứ Năm | Thứ Sáu\nTiếp thị | Thiết kế sản phẩm | Định hướng thực tập sinh | — | Quan hệ công chúng\nDịch vụ khách hàng | — | Định hướng thực tập sinh | Thiết kế web | Dịch vụ khách hàng\nBan quản lý | — | Định hướng thực tập sinh | Mạng xã hội | Tài chính\n— | — | Định hướng thực tập sinh | — | Tài chính"
+    },
+    {
+     "title": "E-mail",
+     "text": "To: Janice Kiernan <jkiernan@nelzco.com>\nFrom: Ian Novak <inovak@nelzco.com>\nDate: March 12\nChủ đề: Giờ họp\n\nChào Janice,\nTin vui đây! Tôi có thể giúp lịch phòng A trống bớt trong tuần đầu tháng 4. Chị có thể xoá giúp các khung giờ đã đặt của nhóm tài chính chúng tôi không? Chúng tôi đã sắp xếp họp tại một nhà hàng để thay thế.\nÀ, và nếu chị cũng có thể báo giúp cho Cedric biết là không cần anh ấy đến nữa thì tôi rất cảm ơn.\nCảm ơn chị, Ian"
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Mục đích chính của bản ghi nhớ là gì?",
+     "opts": [
+      "Để giới thiệu hệ thống đặt lịch phòng hội nghị mới",
+      "Để hỏi nhân viên có muốn làm việc tại nhà không",
+      "Để báo cho nhân viên về đợt sửa chữa sắp tới",
+      "Để thông báo cho nhân viên về việc thi công chậm trễ"
+     ]
+    },
+    "197": {
+     "q": "Có điều gì được nhắc đến về tuần từ ngày 2 đến ngày 6 tháng 4?",
+     "opts": [
+      "Một số phòng sẽ không dùng được cho các buổi họp nhóm.",
+      "Các buổi đào tạo đặc biệt sẽ được tổ chức.",
+      "Toàn bộ nhân viên Nelzco phải làm việc tại nhà.",
+      "Các phòng hội nghị sẽ được sơn lại."
+     ]
+    },
+    "198": {
+     "q": "Chị Kiernan khuyến khích nhân viên làm gì?",
+     "opts": [
+      "Cân nhắc dùng một phòng hội nghị ở tầng hai",
+      "Nghĩ đến việc hạn chế dùng phòng A",
+      "Nhanh chóng rời phòng hội nghị khi họp xong",
+      "Tránh làm phiền đồng nghiệp khi họp ở phòng B"
+     ]
+    },
+    "199": {
+     "q": "Ngày nào trong lịch sẽ bị ảnh hưởng bởi đề nghị của anh Novak?",
+     "opts": [
+      "Thứ Hai",
+      "Thứ Ba",
+      "Thứ Năm",
+      "Thứ Sáu"
+     ]
+    },
+    "200": {
+     "q": "Có thể kết luận gì về anh Novak?",
+     "opts": [
+      "Anh không tự tin về cách dùng một số thiết bị.",
+      "Anh dự định cho nhóm mình ăn trưa ở phòng A.",
+      "Anh cho rằng phòng hội nghị quá nhỏ so với nhu cầu của mình.",
+      "Anh sẵn lòng họp hoàn toàn trên mạng."
+     ]
+    }
+   }
+  }
+ }
+}

@@ -270,7 +270,6 @@ html body .page-heading h1 { margin: 0; }
 html body .qn-trigger { padding: 0 10px; }
 html body .qn-trigger b { font: 700 11px var(--font); background: var(--tho); color: var(--tho-ink); border-radius: 99px; padding: 0 6px; }
 /* lưới đề 1 hàng; ô chọn bộ nội dung không bị cắt */
-.xs-tests { grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); }
 html body .source-switcher select { appearance: none; -webkit-appearance: none; background-image: none; text-overflow: ellipsis; }
 
 /* ---------- Tổng quan: widget + lưới app ---------- */

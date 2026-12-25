@@ -23,12 +23,12 @@ import {
   isDue,
 } from "./model.js";
 import { Title, say } from "./shared.jsx";
-import { StudyLog } from "./StudyLog.jsx";
+import "./schedule.css";
 function HeatmapTooltip({ value }) {
   if (!value) return null;
   return (
     <div
-      className="heat-tooltip"
+      className="realm-pop sch-tip"
       role="tooltip"
       style={{
         left: Math.max(12, Math.min(value.x, window.innerWidth - 252)),
@@ -44,7 +44,6 @@ function HeatmapTooltip({ value }) {
         })}
       </b>
       <p>
-        <span className="tooltip-dot" />
         {value.count} / {value.target} từ đã học{" "}
         <span>· {value.reviews} ôn tập</span>
       </p>
@@ -184,24 +183,15 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
       ? dates(today > plan.start ? today : plan.start, plan.end).length
       : 0;
   return (
-    <>
-      <div className="heading-with-action">
-        <Title title="Lịch học">
-          Một kế hoạch vừa sức. Một nhịp học bền vững. Một mục tiêu trong tầm
-          tay.
-        </Title>
-      </div>
-      <StudyLog />
-      <section className="planner-banner">
-        <div className="planner-title">
-          <span className="planner-icon">
-            <CalendarDays size={24} />
-          </span>
-          <div>
-            <h2>Lộ trình đến ngày thi</h2>
-          </div>
-        </div>
-        <div className="planner-fields">
+    <div className="sch">
+      <Title title="Lịch học">
+        Một kế hoạch vừa sức. Một nhịp học bền vững. Một mục tiêu trong tầm tay.
+      </Title>
+      <section className="realm-card sch-plan">
+        <h2>
+          <CalendarDays size={20} /> Lộ trình đến ngày thi
+        </h2>
+        <div className="sch-fields">
           <label>
             Ngày bắt đầu
             <input
@@ -218,7 +208,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
               onChange={(e) => E(e.target.value)}
             />
           </label>
-          <div className="test-picker">
+          <div className="sch-picker">
             <label>Phạm vi</label>
             <details>
               <summary>
@@ -227,7 +217,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                   : `Tất cả ${words.length.toLocaleString("vi-VN")} từ`}
                 <ChevronRight size={13} />
               </summary>
-              <div className="test-picker-options">
+              <div className="realm-pop sch-picker-list">
                 <label>
                   <input
                     type="checkbox"
@@ -263,7 +253,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             </select>
           </label>
         </div>
-        <div className="planner-footer">
+        <div className="sch-plan-foot">
           <span>
             <CheckCircle2 size={15} />{" "}
             {valid
@@ -275,20 +265,20 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
           </button>
         </div>
         {err && (
-          <p role="alert" className="planner-error">
+          <p role="alert" className="realm-sub is-no sch-msg">
             {err}
           </p>
         )}
         {message && (
-          <p role="status" className="planner-success">
+          <p role="status" className="realm-sub is-ok sch-msg">
             <Check size={15} />
             {message}
           </p>
         )}
       </section>
-      <section className="roadmap-kpis">
-        <div className="panel">
-          <span className="stat-icon">
+      <section className="sch-kpis">
+        <div className="realm-card is-plain">
+          <span className="sch-ico">
             <Clock3 size={20} />
           </span>
           <div>
@@ -299,8 +289,8 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             </strong>
           </div>
         </div>
-        <div className="panel">
-          <span className="stat-icon amber">
+        <div className="realm-card is-plain">
+          <span className="sch-ico">
             <BookOpen size={20} />
           </span>
           <div>
@@ -319,62 +309,56 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             </p>
           </div>
         </div>
-        <div className="panel">
-          <span className="stat-icon emerald">
+        <div className="realm-card is-plain">
+          <span className="sch-ico">
             <Flag size={20} />
           </span>
           <div>
             <span>Hoàn thành</span>
-            <strong className="finish-date">
+            <strong>
               {valid ? parseDate(end).toLocaleDateString("vi-VN") : "—"}
             </strong>
           </div>
         </div>
       </section>
-      <section className="panel heatmap-panel">
-        <div className="heatmap-heading">
+      <section className="realm-card sch-map">
+        <div className="sch-head">
           <div>
-            <h2>Tiến độ</h2>
+            <h2>
+              <CheckCircle2 size={20} /> Tiến độ
+            </h2>
             <p>
               {completed.toLocaleString("vi-VN")} /{" "}
               {plannedCount.toLocaleString("vi-VN")} từ
             </p>
           </div>
-          <div className="heatmap-period">
-            <CalendarDays size={14} />
+          <div className="sch-period">
+            <CalendarDays size={15} />
             {parseDate(plan.start).toLocaleDateString("vi-VN")} –{" "}
             {parseDate(plan.end).toLocaleDateString("vi-VN")}
           </div>
-        </div>
-        <div className="calendar-guide">
-          <span />
-          <button className="back" onClick={() => D(today)}>
-            Hôm nay <ArrowUpRight size={14} />
+          <button className="sch-today" onClick={() => D(today)}>
+            Hôm nay <ArrowUpRight size={15} />
           </button>
         </div>
-        <div className="heat-scroll expanded-calendar-scroll">
-          <div
-            className="expanded-calendar"
-            style={{ "--week-count": weeks.length }}
-          >
-            <div className="calendar-months">
-              <span className="calendar-month-spacer" />
+        <div className="sch-cal-scroll">
+          <div className="sch-cal" style={{ "--week-count": weeks.length }}>
+            <div className="sch-months">
+              <span />
               {monthGroups.map((group) => (
                 <div
-                  className="calendar-month-band"
                   key={group.key}
                   style={{
                     gridColumn: `${group.index + 2} / span ${group.span}`,
                   }}
                 >
-                  <CalendarDays size={14} />
                   <b>{group.label}</b>
                 </div>
               ))}
             </div>
-            <div className="heatmap dated-heatmap">
-              <div className="weekday">
-                <span className="week-caption">THỨ</span>
+            <div className="sch-weeks">
+              <div className="sch-weekdays">
+                <span>Thứ</span>
                 {[
                   "Thứ Hai",
                   "Thứ Ba",
@@ -383,18 +367,16 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                   "Thứ Sáu",
                   "Thứ Bảy",
                   "Chủ Nhật",
-                ].map((label, i) => (
-                  <span className={i > 4 ? "weekend-label" : ""} key={label}>
-                    {label}
-                  </span>
+                ].map((label) => (
+                  <span key={label}>{label}</span>
                 ))}
               </div>
               {weeks.map((week, i) => {
                 const first = week.find(Boolean),
                   last = week.findLast(Boolean);
                 return (
-                  <div className="week" key={i}>
-                    <span className="week-date">
+                  <div className="sch-week" key={i}>
+                    <span className="sch-week-date">
                       {parseDate(first).getDate()}–{parseDate(last).getDate()}
                       <small>/{parseDate(last).getMonth() + 1}</small>
                     </span>
@@ -402,7 +384,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                       d ? (
                         <button
                           key={d}
-                          className={`heat-cell ${level(d)} ${d === today ? "today-pulse" : ""} ${d === selected ? "selected" : ""} ${parseDate(d).getDate() === 1 ? "month-start" : ""}`}
+                          className={`sch-cell ${level(d)} ${d === today ? "now" : ""} ${d === selected ? "on" : ""}`}
                           aria-label={`${parseDate(d).toLocaleDateString("vi-VN", { weekday: "long", day: "numeric", month: "long", year: "numeric" })}: ${countFor(d)} trên ${(plan.days[d] || []).length} từ, ${state.activity?.[d]?.reviews || 0} ôn tập`}
                           aria-pressed={d === selected}
                           onMouseEnter={(e) => showTooltip(e, d)}
@@ -414,20 +396,19 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                             H(null);
                           }}
                         >
-                          <span className="cell-date">
+                          <b>
                             {String(parseDate(d).getDate()).padStart(2, "0")}
                             {parseDate(d).getDate() === 1 && (
                               <sup>/{parseDate(d).getMonth() + 1}</sup>
                             )}
-                          </span>
-                          <span className="cell-target">
+                          </b>
+                          <small>
                             {countFor(d) > 0
                               ? `${countFor(d)}/${(plan.days[d] || []).length}`
                               : `${(plan.days[d] || []).length} từ`}
-                          </span>
-                          {d === today && <span className="cell-today-dot" />}
+                          </small>
                           {countFor(d) > 0 && (
-                            <span className="cell-progress">
+                            <span className="sch-cell-bar">
                               <i
                                 style={{
                                   width: `${Math.min(100, (countFor(d) / Math.max(1, (plan.days[d] || []).length)) * 100)}%`,
@@ -437,7 +418,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
                           )}
                         </button>
                       ) : (
-                        <span className="heat-cell calendar-outside" key={j} />
+                        <span className="sch-cell outside" key={j} />
                       ),
                     )}
                   </div>
@@ -446,9 +427,9 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             </div>
           </div>
         </div>
-        <div className="selected-date-summary">
-          <span className="selected-date-icon">
-            <CalendarDays size={23} />
+        <div className="realm-sub sch-picked">
+          <span className="sch-ico">
+            <CalendarDays size={20} />
           </span>
           <div>
             <small>
@@ -458,7 +439,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             </small>
             <b>{selectedDateLabel}</b>
           </div>
-          <div className="selected-date-numbers">
+          <div className="sch-picked-nums">
             <span>
               <strong>
                 {countFor(selected)}
@@ -472,34 +453,32 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             </span>
           </div>
         </div>
-        <div className="heatmap-bottom">
-          <span />
-          <div className="legend">
-            <span>
-              <i className="missed" />
-              Bỏ lỡ
-            </span>
-            <span>
-              <i className="future" />
-              Chưa học
-            </span>
-            <span>
-              Ít{" "}
-              {[1, 2, 3, 4].map((n) => (
-                <i key={n} className={`level${n}`} title={`${n * 25}%`} />
-              ))}{" "}
-              Nhiều
-            </span>
-            <span>
-              <i className="today-outline" /> Hôm nay
-            </span>
-          </div>
+        <div className="sch-legend">
+          <span>
+            <i className="missed" />
+            Bỏ lỡ
+          </span>
+          <span>
+            <i className="future" />
+            Chưa học
+          </span>
+          <span>
+            Ít{" "}
+            {[1, 2, 3, 4].map((n) => (
+              <i key={n} className={`level${n}`} title={`${n * 25}%`} />
+            ))}{" "}
+            Nhiều
+          </span>
+          <span>
+            <i className="now" /> Hôm nay
+          </span>
         </div>
       </section>
-      <section className="daily-deck">
-        <div className="daily-heading">
+      <section className="realm-card sch-day">
+        <div className="sch-head">
           <div>
             <h2>
+              <BookOpen size={20} />
               {selected === today
                 ? "Kế hoạch hôm nay"
                 : `Nhiệm vụ ${parseDate(selected).toLocaleDateString("vi-VN", { day: "numeric", month: "long" })}`}
@@ -510,11 +489,11 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
               </span>
             </h2>
           </div>
-          <button className="back" onClick={() => D(today)}>
-            Về hôm nay <ArrowUpRight size={14} />
+          <button className="sch-today" onClick={() => D(today)}>
+            Về hôm nay <ArrowUpRight size={15} />
           </button>
         </div>
-        <div className="step-cards">
+        <div className="sch-steps">
           {[
             [
               "01",
@@ -561,24 +540,24 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
               Target,
             ],
           ].map(([num, name, desc, cta, kind, list, pct, Icon]) => (
-            <article className={`step-card step-${kind}`} key={kind}>
-              <div className="step-card-top">
-                <span className="step-icon">
-                  <Icon size={21} />
+            <article className="realm-sub sch-step" key={kind}>
+              <div className="sch-step-top">
+                <span className="sch-ico">
+                  <Icon size={20} />
                 </span>
                 <b>{num}</b>
                 {pct >= 100 && <CheckCircle2 size={17} />}
               </div>
               <h3>{name}</h3>
               <p>{desc}</p>
-              <div className="step-progress">
-                <div className="progress-track">
-                  <span style={{ width: `${pct}%` }} />
-                </div>
+              <div className="sch-step-bar">
+                <span className="realm-bar">
+                  <i style={{ width: `${pct}%` }} />
+                </span>
                 <small>{Math.round(pct)}%</small>
               </div>
               <button
-                className={kind === "flash" ? "primary" : ""}
+                className={kind === "flash" ? "primary" : "btn ghost"}
                 disabled={!list.length}
                 onClick={() => start(kind, list)}
               >
@@ -590,13 +569,11 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
             </article>
           ))}
         </div>
-        <div className="panel assigned-preview">
-          <div>
-            <h3>
-              Từ của ngày <span>{assigned.length}</span>
-            </h3>
-          </div>
-          <div className="preview-words">
+        <div className="sch-words">
+          <h3>
+            Từ của ngày <span>{assigned.length}</span>
+          </h3>
+          <div className="sch-word-list">
             {assigned.slice(0, 16).map((w) => (
               <button key={w.id} onClick={() => say(w.w)} title={w.vi}>
                 <Volume2 size={12} />
@@ -607,7 +584,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
           {assigned.length > 16 && (
             <details>
               <summary>+ {assigned.length - 16} từ khác</summary>
-              <div className="preview-words">
+              <div className="sch-word-list">
                 {assigned.slice(16).map((w) => (
                   <button key={w.id} onClick={() => say(w.w)} title={w.vi}>
                     <Volume2 size={12} />
@@ -623,7 +600,7 @@ export function StudyHeatmapView({ words, state, update, start, demo }) {
         </div>
       </section>
       <HeatmapTooltip value={hover} />
-    </>
+    </div>
   );
 }
 export const Schedule = StudyHeatmapView;

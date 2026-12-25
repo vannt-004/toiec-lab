@@ -7,50 +7,35 @@
 @media (prefers-reduced-motion: reduce) { .cloud-trigger.busy svg { animation: none; } }
 
 .cloud-pop {
-  position: fixed; z-index: 560; width: min(320px, calc(100vw - 16px)); padding: 16px; display: grid; gap: 10px;
-  background: #fff; color: #1c1f26; border: 1px solid #e4e7ee; border-radius: 16px;
-  box-shadow: 0 18px 48px -12px rgba(17, 24, 39, 0.22); font-size: 13.5px; line-height: 1.45;
+  position: fixed; z-index: 560; width: min(320px, calc(100vw - 16px)); box-sizing: border-box; padding: 16px; display: grid; gap: 12px;
+  color: var(--realm-text); font: 500 14px/1.45 var(--font);
 }
-.cloud-pop strong { font-weight: 700; font-size: 15px; }
-.cloud-pop p { margin: 0; color: #4b5563; }
-.cloud-pop .cloud-fine { font-size: 12px; color: #6b7280; }
+.cloud-pop strong { font: 650 16px/1.3 var(--display); }
+.cloud-pop p { margin: 0; color: var(--realm-ink); }
+.cloud-pop .cloud-fine { font-size: 13px; }
 .cloud-pop button { font: inherit; cursor: pointer; }
 .cloud-pop button:disabled { opacity: 0.5; cursor: progress; }
 .cloud-google {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 9px 14px;
-  border: 1px solid #dadce0; border-radius: 10px; background: #fff; color: #1f1f1f; font-weight: 600;
+  min-height: 40px; border: 1px solid var(--card-line); border-radius: 9px; background: #fff; color: #1f1f1f; font-weight: 600;
 }
-.cloud-google:hover:not(:disabled) { background: #f8f9fb; }
+.cloud-google:hover:not(:disabled) { border-color: var(--realm-tone); }
 .cloud-user { display: flex; align-items: center; gap: 10px; }
 .cloud-user img { width: 36px; height: 36px; border-radius: 50%; }
 .cloud-user > div { min-width: 0; }
 .cloud-user strong, .cloud-user small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.cloud-user small { color: #6b7280; font-size: 12px; }
-.cloud-state { padding: 8px 10px; border-radius: 10px; background: #f5f6f9; font-size: 12.5px; }
-.cloud-state.warn { background: #fef3c7; color: #92400e; }
-.cloud-actions { display: grid; gap: 6px; }
-.cloud-actions button {
-  display: flex; align-items: center; gap: 8px; padding: 8px 10px; border: 1px solid #e4e7ee; border-radius: 10px;
-  background: #fff; color: #1c1f26; text-align: left;
-}
-.cloud-actions button:hover:not(:disabled) { border-color: var(--accent, #6366f1); }
-.cloud-out { display: flex; align-items: center; gap: 6px; padding: 6px 0 0; border: 0; border-top: 1px solid #eef0f4; background: none; color: #6b7280; font-size: 12.5px !important; }
+.cloud-user small { color: var(--realm-ink); font-size: 13px; }
+.cloud-pop .cloud-state { padding: 9px 12px; }
+.cloud-pop .cloud-state.is-warn { color: #92400e; }
+.cloud-actions { display: grid; gap: 8px; }
+.cloud-out { display: flex; align-items: center; gap: 7px; padding: 10px 0 0; border: 0; border-top: 1px solid var(--line); background: none; color: var(--realm-ink); text-align: left; }
 .cloud-out:hover { color: #b91c1c; }
-.cloud-links { display: flex; gap: 6px; }
-.cloud-links a {
-  flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 7px 10px;
-  border-radius: 10px; background: #eef4ff; color: #1a56db; font-size: 12.5px; font-weight: 600; text-decoration: none;
-}
-.cloud-links a:hover { background: #e0ebff; }
+.cloud-links { display: flex; gap: 8px; }
+.cloud-links a { flex: 1; }
 .cloud-links a + a { flex: 0 0 auto; }
 .cloud-dot.new { background: #2563eb; }
 .cloud-trigger.pending { border-color: #93b4f5 !important; }
-.cloud-state small { display: block; margin-top: 2px; color: #6b7280; font-size: 11.5px; }
-.cloud-pending { display: grid; gap: 6px; padding: 10px; border-radius: 12px; background: #eef4ff; border: 1px solid #c9dafd; }
-.cloud-pending p { color: #1e3a8a; font-size: 12.5px; }
-.cloud-pending button {
-  display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 10px; border-radius: 10px;
-  border: 1px solid #c9dafd; background: #fff; color: #1e3a8a; font-weight: 600;
-}
-.cloud-pending button.primary { background: #2563eb; border-color: #2563eb; color: #fff; }
-.cloud-pending button:hover:not(:disabled) { filter: brightness(1.05); }
+.cloud-state small { display: block; margin-top: 2px; font-size: 13px; }
+.cloud-pending { display: grid; gap: 8px; padding: 11px 12px; }
+.cloud-pop .cloud-pending p { color: #713f12; }
+.cloud-pop :is(button, a):focus-visible { outline: 3px solid var(--action-ink); outline-offset: 2px; }

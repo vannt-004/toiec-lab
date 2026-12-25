@@ -15,11 +15,12 @@ export function trashedWords(words, state) {
 
 // State dùng để hiển thị: bỏ từ trong thùng rác khỏi lịch học (plan.days) để mục tiêu ngày, bản đồ nhiệt khớp số từ còn ôn.
 // activity (chuỗi ngày học, từ đã học) cố ý không đụng tới: bỏ từ vào thùng rác không được làm mất chuỗi ngày.
-export function viewState(state) {
-  if (!trashCount(state) || !state.plan?.days) return state;
-  const t = state.trash;
+// off(id): từ đã bị loại khỏi kho học (vocab-keep-2026.js) cũng được bỏ khỏi lịch như vậy.
+export function viewState(state, off) {
+  if ((!trashCount(state) && !off) || !state.plan?.days) return state;
+  const t = state.trash || {};
   const days = {};
-  for (const [d, ids] of Object.entries(state.plan.days)) days[d] = ids.filter((id) => !t[id]);
+  for (const [d, ids] of Object.entries(state.plan.days)) days[d] = ids.filter((id) => !t[id] && !off?.(id));
   return { ...state, plan: { ...state.plan, days } };
 }
 

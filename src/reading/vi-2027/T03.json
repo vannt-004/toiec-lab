@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Trà Charlotte có nhiều hương vị tự nhiên, êm dịu.",
+   "opts": [
+    "(adj) thường lệ",
+    "(adj) dễ",
+    "(adj) tự nhiên",
+    "(adj) thân thiện"
+   ]
+  },
+  "102": {
+   "q": "Capital Motors đã sản xuất hai triệu ô tô trên toàn thế giới từ đầu năm đến nay.",
+   "opts": [
+    "(v) sản xuất",
+    "(V-ing) đang sản xuất",
+    "(V2/V3) đã sản xuất",
+    "(n) sự sản xuất"
+   ]
+  },
+  "103": {
+   "q": "Phòng nghỉ mới của nhân viên được thiết kế để tạo cảm giác thoải mái và thư giãn cho mọi người.",
+   "opts": [
+    "(n, v) sự thoải mái; an ủi",
+    "(adj) thoải mái",
+    "(adv) một cách thoải mái",
+    "(n) sự thoải mái"
+   ]
+  },
+  "104": {
+   "q": "Hiện tại, phòng thí nghiệm đang thử nghiệm một số hợp chất mới về độ an toàn và tính hiệu quả.",
+   "opts": [
+    "(V-ing) dẫn dắt",
+    "(V-ing) liệt kê",
+    "(V-ing) xoay, chuyển",
+    "(V-ing) thử nghiệm"
+   ]
+  },
+  "105": {
+   "q": "Ông Chen thường thích liên hệ với khách hàng qua e-mail hơn là qua điện thoại.",
+   "opts": [
+    "(n) sự khái quát hoá",
+    "(adv) thường, nhìn chung",
+    "(adj, n) chung; vị tướng",
+    "(v) khái quát hoá"
+   ]
+  },
+  "106": {
+   "q": "Hãy đặt chuyến đi ngay hôm nay với Wallerby Bus Tours để có giá vé thấp nhất mùa này.",
+   "opts": [
+    "(v) đặt trước",
+    "(V-ing) việc đặt trước",
+    "(n) sự đặt chỗ",
+    "(V2/V3) đã đặt trước"
+   ]
+  },
+  "107": {
+   "q": "Bác sĩ John Wright đã phát minh ra một phương pháp điều trị mới chữa khỏi một số chứng dị ứng thực vật.",
+   "opts": [
+    "(pron quan hệ) mà",
+    "(conj) khi",
+    "(conj) bởi vì",
+    "(adv) sau đó"
+   ]
+  },
+  "108": {
+   "q": "Tất cả các quản lý đội xe sẽ tham gia đợt kiểm kê số xe cho thuê của chúng ta.",
+   "opts": [
+    "(prep) trong, vào",
+    "(prep) từ",
+    "(pron quan hệ) cái mà",
+    "(adv) một cách tích cực"
+   ]
+  },
+  "109": {
+   "q": "Du khách đến Burkdale luôn thích những khoảng không gian rộng mở và phong cảnh ấn tượng của vùng này.",
+   "opts": [
+    "(adj) cảm thấy ấn tượng",
+    "(V-ing) đang gây ấn tượng",
+    "(adj) gây ấn tượng",
+    "(n) ấn tượng"
+   ]
+  },
+  "110": {
+   "q": "Tất cả trưởng phòng phải nộp báo cáo thống kê hằng quý chậm nhất lúc 4 giờ chiều hôm nay.",
+   "opts": [
+    "(adv, prep) ra ngoài",
+    "(prep) chậm nhất vào",
+    "(prep) vào (ngày); trên",
+    "(prep) quá, qua"
+   ]
+  },
+  "111": {
+   "q": "Trưởng dự án dự định giải đáp ngắn gọn các câu hỏi vào đầu cuộc họp.",
+   "opts": [
+    "(adj, v) ngắn gọn; phổ biến thông tin cho",
+    "(adv) một cách ngắn gọn",
+    "(V2/V3) đã phổ biến, được phổ biến thông tin",
+    "(n, V-ing) buổi phổ biến thông tin"
+   ]
+  },
+  "112": {
+   "q": "Một thông báo khẩn qua loa nội bộ yêu cầu bà Arai đến quầy lễ tân ngay lập tức.",
+   "opts": [
+    "(adv) có điều kiện",
+    "(adv) khoảng, xấp xỉ",
+    "(adv) chủ yếu",
+    "(adv) ngay lập tức"
+   ]
+  },
+  "113": {
+   "q": "Doug Grapler là kỹ sư âm thanh cho album mới nhất của nhóm Bellmeads.",
+   "opts": [
+    "(n) động cơ",
+    "(V2/V3) đã thiết kế, được thiết kế",
+    "(n) ngành kỹ thuật",
+    "(n) kỹ sư"
+   ]
+  },
+  "114": {
+   "q": "Quán ăn Millie's Eatery ở Jefferson Village vui mừng được đề cử giải Nhà hàng mới xuất sắc nhất.",
+   "opts": [
+    "(adj) đơn giản",
+    "(V3) được điều hành",
+    "(adj) vui mừng, hài lòng",
+    "(adj) duyên dáng"
+   ]
+  },
+  "115": {
+   "q": "Hãy hỏi ý kiến chuyên viên công nghệ thông tin trước khi cài bất kỳ phần mềm nào của bên thứ ba lên máy tính xách tay của công ty.",
+   "opts": [
+    "(n) hành động",
+    "(n) an ninh, sự bảo mật",
+    "(n) chuyên viên",
+    "(n) máy tính"
+   ]
+  },
+  "116": {
+   "q": "Hiệp hội Nhà ở Warsham xác định rằng đơn khiếu nại nằm ngoài thẩm quyền của mình.",
+   "opts": [
+    "(adj sở hữu) của nó",
+    "(pron phản thân) chính nó",
+    "(pron sở hữu) cái của chúng tôi",
+    "(pron phản thân) chính chúng tôi"
+   ]
+  },
+  "117": {
+   "q": "Nhờ những tiến bộ trong công nghệ thương mại điện tử, Helkenn Manufacturing đã quyết định bán sản phẩm trực tiếp cho người tiêu dùng.",
+   "opts": [
+    "(adv) quá mức",
+    "(adv) trực tiếp",
+    "(adv) chính xác",
+    "(adv) lẫn nhau"
+   ]
+  },
+  "118": {
+   "q": "Buổi họp mặt tri ân khách hàng có một ban nhạc địa phương nổi tiếng biểu diễn giải trí trong buổi tối.",
+   "opts": [
+    "(n, số nhiều) những người nổi tiếng",
+    "(adj) nổi tiếng",
+    "(n, số nhiều) các lễ kỷ niệm",
+    "(n) lễ kỷ niệm"
+   ]
+  },
+  "119": {
+   "q": "Trường dạy lái xe Twin Bays sẽ cấp giấy chứng nhận hoàn thành khoá học để bạn nộp kèm đơn xin cấp bằng lái xe tải.",
+   "opts": [
+    "(v, adj) hoàn thành; đầy đủ",
+    "(v, số ít) hoàn thành",
+    "(adv) hoàn toàn",
+    "(n) sự hoàn thành"
+   ]
+  },
+  "120": {
+   "q": "Thông thường, việc buôn bán vào Chủ nhật khá chậm, nhưng hội chợ ẩm thực đường phố hôm qua đã thu hút rất đông người mua sắm vào các cửa hàng ở trung tâm thành phố.",
+   "opts": [
+    "(adv) thông thường",
+    "(adv) sau đó",
+    "(phrase) cuối cùng; một cách dài dòng",
+    "(phrase) trên hết"
+   ]
+  },
+  "121": {
+   "q": "Người nộp đơn xin giấy phép bán thực phẩm phải chịu sự kiểm tra cơ sở của mình do Sở Y tế thực hiện.",
+   "opts": [
+    "(adj sở hữu) của họ",
+    "(pron) họ (tân ngữ)",
+    "(pron) họ (chủ ngữ)",
+    "(pron phản thân) chính họ"
+   ]
+  },
+  "122": {
+   "q": "Hội chợ Doanh nghiệp Kenosha là nơi tuyệt vời để có thêm hiểu biết sâu và khơi gợi những ý tưởng sáng tạo.",
+   "opts": [
+    "(V-ing) đổ lỗi",
+    "(V-ing) khơi gợi",
+    "(V-ing) hy vọng",
+    "(V-ing) hỏi, yêu cầu"
+   ]
+  },
+  "123": {
+   "q": "Công ty đã có sự cải thiện rõ rệt về doanh số nhờ tăng cường các nỗ lực tiếp thị.",
+   "opts": [
+    "(prep) nhờ, do",
+    "(conj) ở chỗ, vì",
+    "(conj) trừ khi",
+    "(prep) về phía, hướng tới"
+   ]
+  },
+  "124": {
+   "q": "Bà Han đã kiểm kê kho hàng rất bài bản, nhờ vậy công việc được hoàn thành chính xác và đúng hạn.",
+   "opts": [
+    "(adv) yếu ớt",
+    "(adv) giống hệt nhau",
+    "(adv) một cách phổ biến",
+    "(adv) có phương pháp, bài bản"
+   ]
+  },
+  "125": {
+   "q": "Khách sạn sau khi cải tạo có nhiều tiện nghi hiện đại, chẳng hạn như phòng tập thể dục hiện đại nhất.",
+   "opts": [
+    "(n, số nhiều) kỹ thuật",
+    "(n, số nhiều) khám phá",
+    "(n, số nhiều) tiện nghi",
+    "(n, số nhiều) phiên bản"
+   ]
+  },
+  "126": {
+   "q": "Bà Marquez đã giải quyết được tình huống tài khoản của một khách hàng biến mất một cách bí ẩn.",
+   "opts": [
+    "(n) điều bí ẩn",
+    "(adj) bí ẩn",
+    "(adv) một cách bí ẩn",
+    "(adj, so sánh hơn) bí ẩn hơn"
+   ]
+  },
+  "127": {
+   "q": "Công ty giới thiệu việc làm Bryan sẽ chuyển sang dùng phần mềm nhập sơ yếu lý lịch mới vào thứ Ba.",
+   "opts": [
+    "(prep) cho, vì",
+    "(prep, adv) xuống",
+    "(prep) tại, vào lúc",
+    "(prep) sang, tới"
+   ]
+  },
+  "128": {
+   "q": "Linhedge Financial Advisers Ltd. đã dành tám năm qua để xây dựng một danh mục gồm các khoản đầu tư quốc tế được chọn lọc kỹ càng.",
+   "opts": [
+    "(v, adj) chọn; chọn lọc",
+    "(V3, adj) được chọn",
+    "(n) sự lựa chọn",
+    "(n, số nhiều) người tuyển chọn"
+   ]
+  },
+  "129": {
+   "q": "Những người đạt doanh số cao nhất trong quý một gồm có Maria Hastings và Jean Chevelle thuộc văn phòng Calgary.",
+   "opts": [
+    "(v) gồm có, bao gồm",
+    "(v) xuất hiện",
+    "(v) cung cấp",
+    "(v) cho là, giả sử"
+   ]
+  },
+  "130": {
+   "q": "Mặc dù các chuyến ngắm động vật hoang dã của chúng tôi theo một lịch trình định sẵn, mỗi chuyến đi có thể hơi khác nhau tuỳ vào thời tiết.",
+   "opts": [
+    "(adv) một chút, hơi",
+    "(adv) hầu như không",
+    "(adv) đều",
+    "(adv) từ xa"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Quảng cáo tuyển dụng",
+   "text": "Pedro's Pet Spa\nPedro's Pet Spa đang tuyển một số nhân viên dắt chó đi dạo làm bán thời gian cho mùa hè. Chúng tôi đã chăm sóc thú cưng hơn một thập kỷ nay. Nhiều khách hàng đã [131] sử dụng dịch vụ của chúng tôi từ khi chúng tôi mới thành lập vì chúng tôi luôn chú trọng chất lượng xuất sắc. [132] Chúng tôi mong nhân viên mới sẽ tiếp nối truyền thống này. Ứng viên cần thật sự yêu thích làm việc với động vật. Không cần có kinh nghiệm thú y [133] chuyên nghiệp. [134] Tuy nhiên, ứng viên cần có kỹ năng giao tiếp rất tốt và có thể lực tốt. Nhân viên dắt chó phải làm việc vào mọi buổi chiều các ngày trong tuần. Vui lòng gọi cho chúng tôi theo số 555-0170 để hẹn lịch phỏng vấn.",
+   "qs": {
+    "131": {
+     "opts": [
+      "sử dụng",
+      "tập thể dục, vận dụng (quyền)",
+      "luyện tập, hành nghề",
+      "áp dụng, nộp đơn"
+     ]
+    },
+    "132": {
+     "opts": [
+      "Phần lớn ứng viên hiện đang học đại học.",
+      "Chúng tôi mong nhân viên mới sẽ tiếp nối truyền thống này.",
+      "Hằng năm có một số sự kiện nhận nuôi thú cưng.",
+      "Số cửa hàng thú cưng trong khu vực đang tăng."
+     ]
+    },
+    "133": {
+     "opts": [
+      "nghề nghiệp",
+      "tự nhận",
+      "chuyên nghiệp",
+      "đang tuyên bố"
+     ]
+    },
+    "134": {
+     "opts": [
+      "Vì vậy",
+      "Ví dụ",
+      "Trong trường hợp đó",
+      "Tuy nhiên"
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Thông báo",
+   "text": "Thông báo gửi toàn thể nhân viên\nBerges Communications sắp thay đổi quy trình xử lý chi phí công tác.\n[136] Trước đây, nhân viên nộp toàn bộ hoá đơn chi phí đi lại sau khi trở về văn phòng.\nSau đó, nhân viên sẽ được hoàn tiền trong vòng 45 ngày làm việc. Ngược lại, từ ngày 1 tháng 4, bất cứ nhân viên nào đi công tác sẽ được cấp một khoản tiền cố định để chi trả mọi chi phí liên quan đến chuyến đi. Nhân viên sẽ nhận được tiền công tác chuyển vào tài khoản ngân hàng năm ngày trước khi khởi hành. [138] Thay đổi này sẽ giảm bớt khối lượng công việc cần làm cho tất cả những người liên quan. Xin cảm ơn.",
+   "qs": {
+    "135": {
+     "opts": [
+      "để xử lý",
+      "được xử lý (dạng to be + phân từ)",
+      "đã được xử lý (trước một mốc quá khứ)",
+      "khỏi việc xử lý"
+     ]
+    },
+    "136": {
+     "opts": [
+      "Nếu không thì",
+      "Thế nhưng",
+      "Trước đây",
+      "Hơn nữa"
+     ]
+    },
+    "137": {
+     "opts": [
+      "bất cứ ai",
+      "người mà (đại từ quan hệ chỉ người)",
+      "cái mà (đại từ quan hệ chỉ vật)",
+      "bất cứ nơi nào"
+     ]
+    },
+    "138": {
+     "opts": [
+      "Những mẫu đơn này có thể nộp bất cứ lúc nào.",
+      "Ngân hàng thường cung cấp nhiều loại dịch vụ tài khoản.",
+      "Có thể mua vé hạng thương gia trên trang web của hãng hàng không.",
+      "Thay đổi này sẽ giảm bớt khối lượng công việc cần làm cho tất cả những người liên quan."
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "E-mail",
+   "text": "To: c.torres@mymail.com\nFrom: customerservice@tulipsfashions.com\nDate: November 2\nChủ đề: Đơn hàng gần đây của quý khách\n\nNgày 29 tháng 10, quý khách đã đặt một chiếc áo thun nữ dài tay màu xanh nước biển cỡ vừa.\n[139] Rất tiếc, do trục trặc trong khâu sản xuất, chúng tôi không thể gửi cho quý khách chiếc áo màu xanh này. Chúng tôi xin lỗi vì sự bất tiện này. Chúng tôi có thể gửi quý khách [140] món đồ này với màu khác, chẳng hạn màu hồng đào hoặc xanh lá đậm. [141] Chúng tôi sẽ giảm giá 20 phần trăm nếu quý khách chọn màu khác. Chúng tôi hiểu rằng quý khách có thể muốn huỷ đơn hàng. [142] Trong trường hợp đó, chúng tôi sẽ hoàn lại toàn bộ số tiền mua hàng ban đầu vào thẻ tín dụng của quý khách. Quý khách vui lòng trả lời e-mail này sớm nhất có thể để cho chúng tôi biết quý khách muốn giải quyết việc này như thế nào.",
+   "qs": {
+    "139": {
+     "opts": [
+      "những điều hối tiếc, hối tiếc (chủ ngữ số ít)",
+      "đã hối tiếc",
+      "cảm thấy hối tiếc",
+      "rất tiếc"
+     ]
+    },
+    "140": {
+     "opts": [
+      "cơ hội",
+      "món đồ",
+      "khả năng",
+      "cách thức"
+     ]
+    },
+    "141": {
+     "opts": [
+      "Chúng tôi sẽ giảm giá 20 phần trăm nếu quý khách chọn màu khác.",
+      "Mọi đơn đặt trên cửa hàng trực tuyến của chúng tôi đều không được thay đổi hay huỷ.",
+      "Chiếc áo này đã xuất hiện trên một số tạp chí thời trang.",
+      "Ngoài quần áo, chúng tôi còn có nhiều loại phụ kiện."
+     ]
+    },
+    "142": {
+     "opts": [
+      "Ngoài ra",
+      "Tổng cộng",
+      "Trong trường hợp đó",
+      "Nhìn chung"
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thư",
+   "text": "Khu căn hộ Skyline Apartments\nCảm ơn quý khách đã [143] đến thăm Skyline Apartments. Tôi rất vui được gặp và đưa quý khách đi xem khu căn hộ. Khi chúng ta nói chuyện hôm thứ Ba, quý khách cho biết muốn tìm một căn hộ hai phòng ngủ tương tự căn chúng ta đã xem, nhưng ở tầng một. Quý khách cũng cho biết sẽ bắt đầu công việc mới ở Brady trong vài tháng nữa và phải dọn vào chậm nhất là ngày 1 tháng 3. Xin quý khách lưu ý rằng tuy hiện giờ chúng tôi chưa có căn nào, nhưng vẫn [145] đều đặn có căn hộ trống.\n[146] Tôi sẽ báo cho quý khách nếu có căn trống. Trong lúc chờ đợi, quý khách đừng ngần ngại gọi cho tôi nếu có bất cứ câu hỏi nào.",
+   "qs": {
+    "143": {
+     "opts": [
+      "thuê",
+      "đề xuất",
+      "đến thăm",
+      "giới thiệu nổi bật"
+     ]
+    },
+    "144": {
+     "opts": [
+      "hạn chót",
+      "thông báo",
+      "sự đăng ký",
+      "cuộc hẹn"
+     ]
+    },
+    "145": {
+     "opts": [
+      "cơ quan quản lý, bộ điều chỉnh",
+      "quy định",
+      "điều chỉnh, quản lý",
+      "đều đặn"
+     ]
+    },
+    "146": {
+     "opts": [
+      "Chúng tôi chúc quý khách nhiều may mắn với công việc mới.",
+      "Tôi sẽ báo cho quý khách nếu có căn trống.",
+      "Việc cải tạo căn hộ số 12 đã vượt ngân sách.",
+      "Đội ngũ của chúng tôi chào mừng quý khách đến với cộng đồng cư dân."
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Kính gửi toàn thể khách hàng của Shimamura Japanese Restaurant\nNhà hàng của chúng tôi sẽ được cải tạo trong tháng 6 và tháng 7. Vì lý do này, chúng tôi sẽ đóng cửa trong hai tháng đó.\nNhà bếp của chúng tôi sẽ được đại tu hoàn toàn với các thiết bị hiện đại nhất để chúng tôi có thể tiếp tục phục vụ quý khách những món ăn chất lượng cao mà nhà hàng luôn tự hào. Chúng tôi cũng sẽ làm mới khu vực ăn uống với thảm và nội thất mới. Ngoài ra, các đầu bếp từng đoạt giải thưởng của chúng tôi sẽ dùng thời gian này để sáng tạo những món mới thơm ngon, bổ sung cho các món hiện có.\nVào tháng 8, chúng tôi sẽ hoạt động trở lại theo giờ bình thường. Chúng tôi trân trọng sự ủng hộ và việc quý khách tiếp tục lui tới nhà hàng."
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Vì sao nhà hàng sẽ đóng cửa?",
+     "opts": [
+      "Nhà hàng sẽ chuyển đến địa điểm khác.",
+      "Nhà hàng sẽ được bán cho chủ mới.",
+      "Nhà hàng sẽ không có đủ nhân viên.",
+      "Nhà hàng sẽ được sửa sang lại."
+     ]
+    },
+    "148": {
+     "q": "Thông báo gợi ý rằng sẽ có gì vào tháng 8?",
+     "opts": [
+      "Một thực đơn được mở rộng",
+      "Dịch vụ bán mang đi",
+      "Một buổi học nấu ăn với đầu bếp",
+      "Thêm một không gian ăn uống"
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "Biển báo",
+     "text": "Bảng thông báo\nNếu quý khách đang lên kế hoạch lát gạch cho nhà mình, chúng tôi đặc biệt khuyên quý khách mua đủ số gạch cần dùng trước khi bắt đầu. Điều quan trọng là phải chọn gạch thuộc cùng một lô sản xuất. Số lô sản xuất được ghi trên từng hộp gạch. Chọn gạch cùng lô giúp bảo đảm số gạch đã mua đồng đều về màu sắc, vì màu có thể khác nhau giữa các lô. Xin lưu ý rằng nếu quý khách hết gạch trước khi làm xong, có thể sẽ khó tìm thêm gạch thuộc cùng lô sản xuất. Kết quả là gạch mua sau có thể trông hơi khác so với gạch mua lúc đầu. Hãy trao đổi với nhân viên bán hàng nếu quý khách có thắc mắc."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Bảng thông báo nhiều khả năng được đặt ở đâu?",
+     "opts": [
+      "Trong một khu đỗ xe",
+      "Tại một cửa hàng vật tư sửa sang nhà cửa",
+      "Tại một công trường xây dựng",
+      "Trong bếp của một nhà hàng"
+     ]
+    },
+    "150": {
+     "q": "Người đọc được cảnh báo về điều gì?",
+     "opts": [
+      "Khả năng khó tìm mua thêm hàng",
+      "Thay đổi đột ngột trong lịch sản xuất",
+      "Việc nhân viên bị yêu cầu làm thêm giờ",
+      "Một chính sách của công ty không thể sửa đổi"
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Jae-Jun.Byon@customeyewear.co.uk\nFrom: m.dumond@superiorprintservices.co.uk\nDate: 26 February\nChủ đề: Đổi lịch dịch vụ bảo trì\n\nKính gửi ông Byon,\nRất tiếc, tôi không thể tiến hành đợt bảo trì hằng năm cho các máy in 3-D của ông vào ngày 1 tháng 3 theo lịch ban đầu nữa. Tôi vừa được giao một việc sửa chữa khẩn cấp cho một khách hàng khác. Đồng nghiệp của tôi là Adriana Phillips đã được phân công làm việc này cho ông. Tôi e rằng cô ấy cũng có việc khác vào ngày 1 tháng 3. Cô Phillips sẽ sớm liên hệ với ông để đổi lịch dịch vụ bảo trì. Nếu đến trưa mai ông vẫn chưa nhận được tin từ cô Phillips, vui lòng gọi cho cô theo số 020 7946 0153.\nTrân trọng,\nMaxwell Dumond, Superior Print Services"
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Vì sao ông Dumond không thể đến cơ sở của ông Byon vào ngày 1 tháng 3?",
+     "opts": [
+      "Ông không được đào tạo để sửa máy in 3-D.",
+      "Ông đã quyết định rời công ty.",
+      "Ông sẽ đi nghỉ.",
+      "Ông sẽ làm việc với một khách hàng khác."
+     ]
+    },
+    "152": {
+     "q": "Ông Byon nhiều khả năng sẽ đổi lịch hẹn bảo trì bằng cách nào?",
+     "opts": [
+      "Gọi cho quản lý của ông Dumond",
+      "Trả lời e-mail của ông Dumond",
+      "Nói chuyện với một nhân viên khác của Superior Print Services",
+      "Điền biểu mẫu trên trang web của Superior Print Services"
+     ]
+    }
+   }
+  },
+  "153-154": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Ernestine Cook (1:40 chiều): Chào Zach. Anh đã đặt hàng ở Geraldine's chưa?\nZach Tamura (1:43 chiều): Rồi, nhưng tôi có thể thêm bất cứ thứ gì chị cần vào đơn đặt trực tuyến.\nErnestine Cook (1:45 chiều): Tuyệt. Phòng tôi hết giấy in rồi. Anh đặt giúp chúng tôi 5 hộp được không?\nZach Tamura (1:47 chiều): Tất nhiên rồi. Chị còn cần gì nữa không?\nErnestine Cook (1:50 chiều): Có. Sheryl Pham cần một cái dập ghim. Chúng tôi không còn cái dư nào cho cô ấy.\nZach Tamura (1:52 chiều): Ồ. Có vẻ họ hết hàng rồi. Chị xem thử có ai bên phòng kế toán có không nhé?\nErnestine Cook (1:53 chiều): Được. Tôi sẽ hỏi một trong các kế toán viên. Cảm ơn anh!"
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "Chủ đề chính đang được trao đổi là gì?",
+     "opts": [
+      "Mối lo về ngân sách",
+      "Văn phòng phẩm",
+      "Một lỗi máy tính",
+      "Một giờ họp"
+     ]
+    },
+    "154": {
+     "q": "Lúc 1:52 chiều, nhiều khả năng anh Tamura có ý gì khi viết \"It looks like they are out\"?",
+     "opts": [
+      "Một số đồng nghiệp không có ở văn phòng.",
+      "Vài món đồ đã được đặt trên bàn.",
+      "Một cửa hàng không có sẵn một món hàng.",
+      "Hiện có một phòng họp còn trống."
+     ]
+    }
+   }
+  },
+  "155-157": {
+   "docs": [
+    {
+     "title": "Quảng cáo",
+     "text": "Bendale Bookshop\nCửa hàng ở Old Town sẽ chỉ rộng bằng khoảng một nửa địa điểm hiện tại của chúng tôi, vì vậy chúng tôi vui mừng mang đến cho khách hàng mức giá thấp nhất từ trước đến nay trong tháng trước đợt chuyển địa điểm lớn này.\nĐừng quên tận dụng những ưu đãi hấp dẫn cho toàn bộ hàng trong kho của cửa hàng.\n1-7 tháng 2: Giảm 40% cho đĩa CD nhạc và đĩa than\n8-14 tháng 2: Giảm 40% cho sách hư cấu\n15-21 tháng 2: Giảm 40% cho sách du lịch và sách phi hư cấu\n22-28 tháng 2: Giảm 40% cho trò chơi cờ bàn và văn phòng phẩm"
+    }
+   ],
+   "qs": {
+    "155": {
+     "q": "Vì sao Bendale Bookshop giảm giá?",
+     "opts": [
+      "Cửa hàng đặt quá nhiều sách.",
+      "Cửa hàng đang mừng ngày kỷ niệm.",
+      "Cửa hàng sắp ngừng kinh doanh.",
+      "Cửa hàng sắp chuyển đến một địa điểm nhỏ hơn."
+     ]
+    },
+    "156": {
+     "q": "Từ \"deals\" ở đoạn 2, dòng 3, gần nghĩa nhất với",
+     "opts": [
+      "số lượng",
+      "món hời",
+      "hàng trưng bày",
+      "hợp đồng"
+     ]
+    },
+    "157": {
+     "q": "Khi nào sách hướng dẫn du lịch được giảm giá?",
+     "opts": [
+      "Từ ngày 1 đến ngày 7 tháng 2",
+      "Từ ngày 8 đến ngày 14 tháng 2",
+      "Từ ngày 15 đến ngày 21 tháng 2",
+      "Từ ngày 22 đến ngày 28 tháng 2"
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.financialenterprises.com/summer\nTrang chủ – Sản phẩm\nFinancial Enterprises, công ty về sản phẩm và dịch vụ tài chính có văn phòng trên khắp thế giới, đang lên kế hoạch tuyển mười thực tập sinh trong mùa hè này. [1] Kỳ thực tập sẽ diễn ra tại văn phòng của chúng tôi ở Baltimore, Maryland, U.S.A., và kéo dài tám tuần trong tháng 7 và tháng 8. Ứng viên trúng tuyển sẽ có cơ hội tìm hiểu chuyên sâu về ngành dịch vụ tài chính bằng cách luân chuyển qua các nhóm để học từng mảng. [2] Ngoài ra, thực tập sinh sẽ được tham gia các hoạt động phát triển nghề nghiệp, bao gồm việc được một thành viên ban lãnh đạo hướng dẫn.\nSinh viên đại học đã hoàn thành ít nhất ba năm học ngành tài chính được khuyến khích ứng tuyển. [3] Ứng viên trúng tuyển phải là người đã thể hiện kỹ năng học thuật, kỹ năng ứng xử và kỹ năng giao tiếp vượt trội. Kỹ năng máy tính cũng là một điểm cộng. Những ai quan tâm vui lòng gửi thư xin việc, sơ yếu lý lịch và bảng điểm đến m.kwon@financialenterprises.com. [4]"
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Mục đích của trang web là gì?",
+     "opts": [
+      "Để tiếp thị một dịch vụ tài chính mới",
+      "Để thông báo thay đổi trong ban lãnh đạo",
+      "Để quảng cáo các vị trí thực tập",
+      "Để chào đón nhân viên mới tuyển"
+     ]
+    },
+    "159": {
+     "q": "Điều gì được nêu về các thành viên ban lãnh đạo?",
+     "opts": [
+      "Họ sẽ phát biểu tại một cuộc họp toàn thể nhân viên.",
+      "Họ phát triển nhiều loại sản phẩm tài chính.",
+      "Họ đi khắp thế giới thường xuyên.",
+      "Họ sẽ làm người hướng dẫn."
+     ]
+    },
+    "160": {
+     "q": "Câu sau phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? \"Công việc được giao sẽ thay đổi thường xuyên.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: members@baas.org.uk\nFrom: j.basher@baas.org.uk\nDate: 29 August\nChủ đề: Mưa sao băng tháng 11\n\nChào mọi người, tôi rất háo hức vì tháng 11 này sẽ là dịp ngắm sao băng tuyệt đẹp. Như mọi người đều biết, mưa sao băng Leonid sẽ diễn ra trong suốt tháng 11. [1] Trận mưa sao băng dự kiến đạt đỉnh vào ngày 15 và 16 tháng 11. Các nhà thiên văn dự đoán mỗi giờ sẽ có hàng trăm sao băng vụt qua bầu trời, bắt đầu từ 11:00 tối ngày mười lăm và kéo dài suốt đêm. [2]\nNhư đã hứa, tôi đang thu xếp để chúng ta ngắm màn trình diễn ánh sáng tuyệt vời này tại Eldinbridge Farm Camping ở ngoại ô thành phố. [3] Tôi có gửi kèm một bản đồ khu đất, trong đó có cả chỉ dẫn đường đến khu cắm trại. Trong buổi họp trước, nhiều người trong số các bạn đã bày tỏ mong muốn tham dự sự kiện này. Các bạn vui lòng xác nhận tham dự bằng cách trả lời e-mail này nhé? [4] Chúng ta sẽ bàn về toàn bộ việc chuẩn bị cho chuyến đi tại buổi họp ngày 19 tháng 9."
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Tệp đính kèm e-mail có nội dung gì?",
+     "opts": [
+      "Giá khu cắm trại",
+      "Chỉ dẫn đường đi",
+      "Một khảo sát về du lịch",
+      "Một báo cáo về trang trại"
+     ]
+    },
+    "162": {
+     "q": "Điều gì sẽ diễn ra tại một buổi họp sắp tới?",
+     "opts": [
+      "Một màn trình diễn ánh sáng sẽ được lên kế hoạch.",
+      "Một e-mail sẽ được soạn.",
+      "Một chuyến đi sẽ được chốt lại.",
+      "Một nhà thiên văn sẽ được phỏng vấn."
+     ]
+    },
+    "163": {
+     "q": "Câu sau phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? \"Tôi muốn có con số cuối cùng chậm nhất vào thứ Sáu này.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Thông tin",
+     "text": "Air Adelaide\nAir Adelaide là hãng hàng không tăng trưởng nhanh nhất nước Úc. Mỗi tháng, chúng tôi phục vụ nhiều hành khách trên các đường bay nội địa hơn bất kỳ hãng nào khác. Một yếu tố then chốt làm nên thành công của chúng tôi là thái độ thân thiện và tích cực của các tiếp viên. Để tri ân sự chăm chỉ của họ, hằng năm chúng tôi mời các tiếp viên xuất sắc nhất đi nghỉ trọn gói miễn phí tại khu nghỉ dưỡng ven biển của chính hãng, trên một hòn đảo ngoài khơi Cairns. Xin hãy giúp chúng tôi tìm ra những tiếp viên xuất sắc bằng cách đề cử một người ngay hôm nay.\nĐể đề cử một tiếp viên, hãy điền vào mẫu đơn ngắn có trong túi ghế phía trước bạn. Nếu không có sẵn mẫu đơn, vui lòng hỏi xin bất kỳ tiếp viên nào. Bạn chỉ cần ghi tên tiếp viên mình muốn đề cử và mô tả ngắn gọn người đó đã đặc biệt giúp ích cho bạn ra sao trên chuyến bay hôm nay. Sau đó, hãy cho mẫu đơn vào phong bì có sẵn, dán kín rồi đưa cho bất kỳ tiếp viên nào trên chuyến bay. Chúng tôi sẽ tổng hợp kết quả đề cử vào cuối năm. Sau đó, vào tháng 1, ba tiếp viên đứng đầu sẽ được trao giải thưởng kỳ nghỉ và phiếu quà tặng. Xin chân thành cảm ơn bạn đã giúp chúng tôi tôn vinh những nhân viên xuất sắc nhất!"
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Nhiều khả năng thông tin này dành cho ai?",
+     "opts": [
+      "Hành khách đi máy bay",
+      "Phi công của hãng hàng không",
+      "Nhân viên đại lý du lịch",
+      "Nhân viên khu nghỉ dưỡng"
+     ]
+    },
+    "165": {
+     "q": "Từ \"key\" ở đoạn 1, dòng 2, gần nghĩa nhất với",
+     "opts": [
+      "công tắc",
+      "giọng điệu",
+      "yếu tố",
+      "manh mối"
+     ]
+    },
+    "166": {
+     "q": "Người đọc có thể nhận mẫu đơn bằng cách nào?",
+     "opts": [
+      "Bằng cách truy cập một trang web",
+      "Bằng cách tải một ứng dụng di động",
+      "Bằng cách nói với một nhân viên",
+      "Bằng cách gửi thư"
+     ]
+    },
+    "167": {
+     "q": "Theo thông tin này, điều gì sẽ diễn ra vào tháng 1?",
+     "opts": [
+      "Công ty sẽ tổ chức lễ kỷ niệm thành lập.",
+      "Một số nhân viên sẽ được trao giải.",
+      "Kết quả đề cử sẽ được tổng hợp.",
+      "Một số nhân viên sẽ được giới thiệu trên bản tin."
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "https://www.erlcc.co.za/speakerbiography\nTrang chủ – Sản phẩm\nAmbrus Varga là tác giả truyện khoa học viễn tưởng kiêm diễn giả đến từ Budapest, Hungary. Ông đã xuất bản hơn 30 tiểu thuyết và tập truyện ngắn. Một số tác phẩm của ông đã được dựng thành phim bom tấn. Mười năm trước, ông sáng lập Next Generation Writers, một chương trình mà ở đó ông dốc sức giúp các tác giả trẻ đạt được mục tiêu sáng tác của mình. Công việc của ông Varga với Next Generation Writers đã thu hút nhiều sự chú ý vào năm ngoái, khi một đoạn video quay cảnh ông nói chuyện với một nhóm thiếu niên lan truyền mạnh trên mạng xã hội. Kể từ đó, ông Varga đã được vinh danh bằng nhiều giải thưởng và được mời phát biểu tại các diễn đàn học thuật và chuyên ngành trên khắp thế giới.\nBài phát biểu chính trực tiếp của ông Varga sẽ diễn ra vào 6:30 tối thứ Sáu, ngày 21 tháng 4, ngay sau tiệc khai mạc. Sau bài nói chuyện của ông là phần hỏi đáp có người điều phối. Vui lòng gửi câu hỏi dành cho ông Varga đến đội điều hành tại ops@erlcc.co.za. Để xem danh sách đầy đủ các diễn giả, người tham gia toạ đàm và người thuyết trình của sự kiện, vui lòng xem trang chính của sự kiện."
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Một trọng tâm trong công việc của ông Varga là gì?",
+     "opts": [
+      "Sản xuất phim giáo dục",
+      "Hướng dẫn các cây bút trẻ",
+      "Viết bài cho các tạp chí khoa học",
+      "Giảng dạy tại các cơ sở học thuật"
+     ]
+    },
+    "169": {
+     "q": "Gần đây công việc của ông Varga được chú ý nhờ đâu?",
+     "opts": [
+      "Nhờ một tiểu thuyết đã xuất bản",
+      "Nhờ một bộ phim ăn khách",
+      "Nhờ một bài báo trên tạp chí",
+      "Nhờ một video đăng trên mạng xã hội"
+     ]
+    },
+    "170": {
+     "q": "Ông Varga sẽ phát biểu ở đâu vào thứ Sáu?",
+     "opts": [
+      "Tại một trường quay truyền hình",
+      "Tại một lễ trao giải",
+      "Tại một hội nghị chuyên ngành",
+      "Tại một lễ kỷ niệm"
+     ]
+    },
+    "171": {
+     "q": "Nhiều khả năng một số người đọc sẽ làm gì trước ngày 21 tháng 4?",
+     "opts": [
+      "Họ sẽ gửi câu hỏi.",
+      "Họ sẽ liên hệ với một người thuyết trình.",
+      "Họ sẽ cập nhật một trang web.",
+      "Họ sẽ lập một danh sách."
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "Trao đổi trực tuyến",
+     "text": "Liza Shepherd (9:32 sáng): Chào mọi người. Không biết mọi người đã xem bản nháp báo cáo tôi viết cho bản tin cổ đông tháng 2 chưa. Mọi người có nhận xét hay gợi ý gì không?\nTetsuo Shimizu (9:33 sáng): Tôi gần xem xong rồi. Tôi chỉ cần một hai phút nữa thôi.\nJin-Ah Park (9:34 sáng): Tôi thấy cách bạn làm nổi bật sự tăng trưởng trong năm qua của Greenville Textiles rất ổn. Nó cho thấy việc mua lại một số công ty nhỏ hơn đã thực sự có lợi cho chúng ta.\nTetsuo Shimizu (9:35 sáng): Thông tin bạn đưa ra về các loại vải khác nhau của chúng ta rất hay. Tuy nhiên, có thể nên thêm hình ảnh để báo cáo ấn tượng hơn về mặt thị giác.\nLiza Shepherd (9:36 sáng): Ý đó hay đấy, Tetsuo.\nWilliam Becker (9:37 sáng): Tôi có sẵn vài hình ảnh đây. Đó là hình các loại vải bán chạy nhất của chúng ta. Chúng sẽ giúp cổ đông hình dung được năng lực của công ty mình.\nLiza Shepherd (9:38 sáng): Tuyệt vời. Bạn gửi e-mail cho tôi các hình đó được không, William?\nWilliam Becker (9:40 sáng): Được chứ. Lát nữa trong sáng nay tôi sẽ gửi.\nJin-Ah Park (9:41 sáng): Bạn cũng có thể thêm vài lời phát biểu của cư dân địa phương để cho thấy tác động tích cực của công ty đối với cộng đồng.\nTetsuo Shimizu (9:42 sáng): Hongtai Tong ở bộ phận quan hệ công chúng hẳn có một số thông tin hay mà bạn có thể dùng.\nLiza Shepherd (9:43 sáng): Cảm ơn Tetsuo. Tôi sẽ liên hệ với anh ấy về việc này."
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Nhiều khả năng những người viết tin nhắn làm việc ở đâu?",
+     "opts": [
+      "Tại một công ty thiết kế đồ hoạ",
+      "Tại một cửa hàng quần áo",
+      "Tại một nhà xuất bản tạp chí",
+      "Tại một công ty sản xuất hàng dệt"
+     ]
+    },
+    "173": {
+     "q": "Cô Park nhắc đến điều gì về công ty?",
+     "opts": [
+      "Gần đây công ty đã mua lại các doanh nghiệp khác.",
+      "Công ty sắp ra mắt sản phẩm mới.",
+      "Công ty đã thông báo thay đổi lãnh đạo.",
+      "Công ty sẽ tổ chức cuộc họp cổ đông vào tháng 2."
+     ]
+    },
+    "174": {
+     "q": "Lúc 9:37 sáng, vì sao ông Becker viết \"I have some images ready\"?",
+     "opts": [
+      "Để nhắc cô Park về một quy trình",
+      "Để giải thích khả năng bị chậm trễ",
+      "Để ngỏ ý giúp cô Shepherd",
+      "Để xác nhận đã hoàn thành một công việc"
+     ]
+    },
+    "175": {
+     "q": "Nhiều khả năng cô Shepherd sẽ làm gì tiếp theo?",
+     "opts": [
+      "Cô sẽ đi lấy vài mẫu hàng.",
+      "Cô sẽ liên hệ với một đồng nghiệp khác.",
+      "Cô sẽ phỏng vấn một cư dân địa phương.",
+      "Cô sẽ sắp xếp một buổi tham quan cơ sở."
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: kmeyers@onlineshoppersclub.com\nFrom: ryan.sanchez@freemail.com\nDate: May 30\nChủ đề: Vấn đề với lô hàng\n\nKính gửi cô Meyers,\nTôi đã mua sắm ở Online Shopper's Club nhiều năm nay và rất hài lòng với các món hàng cũng như dịch vụ khách hàng. Tuy nhiên, lần này tôi hơi thất vọng. Tuần trước, tôi đặt mua một chiếc máy in Ink Master trên trang web của quý công ty, nhưng khi giao đến thì máy đã bị hỏng. Vì chiếc hộp bị móp, tôi cho rằng có thể sự cố đã xảy ra trong lúc vận chuyển.\nTôi nhất thiết phải luôn có một chiếc máy in hoạt động được ở nhà vì tôi dùng nó cho việc kinh doanh tại nhà. Vì sự cố này, tôi không thể cung cấp hoá đơn in cho khách hàng của mình. Tôi không thể dùng máy in cũ để in hoá đơn vì máy đã hết mực. Dòng thông báo ở đầu trang web của quý công ty nói rằng hàng bị hỏng sẽ được đổi và giao nhanh. Cô có thể nhanh chóng gửi cho tôi một chiếc thay thế không? Hoặc tôi cũng chấp nhận được hoàn tiền để có thể đặt mua máy in ở nơi khác. Tôi sẵn lòng gửi trả chiếc máy in bị hỏng nếu quý công ty cần.\nCảm ơn cô đã xem xét,\nRyan Sanchez"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: ryan.sanchez@freemail.com\nFrom: kmeyers@onlineshoppersclub.com\nDate: June 2\nChủ đề: Trả lời: Vấn đề với lô hàng\nAttachment: Coupon\n\nKính gửi ông Sanchez,\nTrước hết, tôi xin lỗi vì sự bất tiện mà ông đã gặp phải. Chúng tôi trân trọng việc ông mua hàng và sẽ làm hết sức để ông được hài lòng. Rất tiếc, khi tôi gửi yêu cầu đến bộ phận bán hàng để sắp xếp đổi máy, tôi được báo rằng chúng tôi không còn mặt hàng đó trong kho. Vì vậy, tôi đã làm thủ tục hoàn lại số tiền ông đã trả cho món hàng. Tôi cũng đính kèm một phiếu giảm giá 20 phần trăm cho lần mua tiếp theo của ông. Phiếu dùng được cho mọi mặt hàng, trừ sách. Chúng tôi quý trọng ông với tư cách khách hàng và cảm kích sự gắn bó của ông.\nTrân trọng,\nKristina Meyers, Bộ phận Hỗ trợ Khách hàng, Online Shopper's Club"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Vì sao ông Sanchez viết thư cho cô Meyers?",
+     "opts": [
+      "Ông đã đặt nhầm một đơn hàng.",
+      "Ông muốn đặt mua mực in.",
+      "Ông cần một chiếc hộp để gửi hàng.",
+      "Ông nhận được một món hàng bị hỏng."
+     ]
+    },
+    "177": {
+     "q": "Điều gì đúng về Online Shopper's Club?",
+     "opts": [
+      "Công ty không thể hoàn tiền.",
+      "Công ty đã ngừng dịch vụ giao hàng nhanh.",
+      "Công ty đã bán hết máy in Ink Master.",
+      "Công ty xuất bản tài liệu về công nghệ."
+     ]
+    },
+    "178": {
+     "q": "Ông Sanchez cần in gì?",
+     "opts": [
+      "Một bài tập ở đại học",
+      "Hoá đơn cho khách hàng",
+      "Vé sự kiện",
+      "Một băng rôn cho buổi lễ"
+     ]
+    },
+    "179": {
+     "q": "Ông Sanchez KHÔNG nhắc đến điều gì như một giải pháp khả thi?",
+     "opts": [
+      "Dùng máy in của một người bạn",
+      "Chấp nhận hoàn tiền",
+      "Gửi trả món hàng",
+      "Mua ở một cửa hàng khác"
+     ]
+    },
+    "180": {
+     "q": "Không thể dùng phiếu giảm giá 20 phần trăm để mua gì?",
+     "opts": [
+      "Văn phòng phẩm",
+      "Đồ điện tử",
+      "Sách",
+      "Mực in"
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Tờ rơi",
+     "text": "TESSA CHAN'S TOURS—ƯU ĐÃI MÙA XUÂN\nGói 1 Trải nghiệm vẻ đẹp kỳ diệu của Campuchia! Khởi đầu ở Siem Reap tại một khách sạn bốn sao. Sau đó tham quan Angkor Wat nổi tiếng thế giới và những địa điểm đẹp khác, trong đó có Dinh thự Hoàng gia. Đi xe khách hạng sang đến Phnom Penh, có dừng chân ở làng nổi Tonle Sap. Tại Phnom Penh, thưởng ngoạn những khu chợ, cung điện và đài tưởng niệm làm nên tên tuổi của thành phố. 8 đêm, 9 ngày.\nGói 2 Nhật Bản ở nét đẹp nhất. Bắt đầu ở Tokyo, nơi bạn có thể tận mắt thấy sự tương phản giữa văn hoá cổ xưa và siêu hiện đại, đồng thời tận hưởng cuộc sống về đêm sôi động của thành phố. Sau đó đi tàu cao tốc đến Kyoto, thủ phủ văn hoá của Nhật Bản, nơi bạn sẽ được ngắm những đền, chùa tuyệt đẹp và các con phố lịch sử. Cuối cùng là Osaka, nổi tiếng với món ăn ngon và người dân thân thiện. 6 đêm, 7 ngày.\nGói 3 Đôi khi bạn chỉ muốn thư giãn! Hãy đến Fiji xinh đẹp để nghỉ ngơi bên bãi biển mà vẫn được linh hoạt chọn một chuyến tham quan, chẳng hạn như du thuyền ngắm cảnh trong ngày, thăm những khu vườn sang trọng hoặc thử lặn với ống thở. Mọi bữa ăn tại nhà hàng của khu nghỉ dưỡng đều đã bao gồm, kèm một phiếu cho chuyến tham quan bạn chọn. 5 đêm, 6 ngày.\nGói 4 Để có một chuyến phiêu lưu đầy ắp hoạt động, hãy khám phá những thành phố hàng đầu của New Zealand và Úc. Bay đến thành phố ven biển Auckland để tận hưởng không khí quốc tế của nơi này. Tiếp theo là Christchurch đẹp như tranh, nơi có vô số lựa chọn hoạt động ngoài trời. Sau đó bay đến thành phố biểu tượng Sydney và thưởng ngoạn nhiều cảnh đẹp ở đây. Cuối cùng, ghé thăm Melbourne đầy màu sắc với nhiều điểm tham quan. 10 đêm, 11 ngày."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: Tessa Chan <t.chan@tessachanstours.com>\nFrom: Saleema Mervez <smervez@mailcrate.com>\nDate: February 11\nChủ đề: Cần bạn giúp\n\nTessa thân mến,\nMình rất vui vì chúng ta đã tình cờ gặp nhau trên chuyến bay đến Seoul. Đã lâu lắm rồi chúng ta mới gặp lại. Mình không ngờ lại gặp bạn học cũ trên đường đi dự hội nghị! Cảm ơn bạn đã đưa mình tờ quảng cáo. Mình rất muốn được bạn tư vấn về việc đặt một gói tour du lịch. Mình phải gói gọn chuyến đi trong một tuần, và mình thích đi thăm những thành phố nhộn nhịp hơn là ngồi trên bãi biển ở một khu nghỉ dưỡng nào đó. Tuần sau, mình sẽ gọi điện cho bạn. Chúng ta có thể trò chuyện thêm, và mình sẽ đặt chỗ theo gợi ý của bạn.\nThân mến,\nSaleema"
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Cô Chan làm công việc gì?",
+     "opts": [
+      "Nhân viên khách sạn",
+      "Tiếp viên hàng không",
+      "Nhân viên tư vấn du lịch",
+      "Người tổ chức hội nghị"
+     ]
+    },
+    "182": {
+     "q": "Theo tờ quảng cáo, Gói 4 bao gồm những gì?",
+     "opts": [
+      "Đi đến hai quốc gia",
+      "Phiếu cho một chuyến tham quan",
+      "Lưu trú tại khách sạn bốn sao",
+      "Di chuyển bằng tàu cao tốc"
+     ]
+    },
+    "183": {
+     "q": "E-mail cho biết điều gì về cô Mervez và cô Chan?",
+     "opts": [
+      "Họ đã ở cùng một khách sạn.",
+      "Họ từng làm cùng một công ty.",
+      "Họ sống trong cùng một khu phố.",
+      "Họ đã học cùng trường."
+     ]
+    },
+    "184": {
+     "q": "Nhiều khả năng cô Mervez sẽ chọn gói tour nào?",
+     "opts": [
+      "Gói 1",
+      "Gói 2",
+      "Gói 3",
+      "Gói 4"
+     ]
+    },
+    "185": {
+     "q": "Cô Mervez dự định làm gì vào tuần sau?",
+     "opts": [
+      "Trả lời e-mail của cô Chan",
+      "Liên hệ với cô Chan qua điện thoại",
+      "In một số tờ quảng cáo",
+      "Đến một bãi biển địa phương"
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Trang web",
+     "text": "Nhà nghỉ Denley's Bed and Breakfast\nDenley's Bed and Breakfast là một cơ sở kinh doanh gia đình do Russ và Marlene Denley làm chủ và điều hành, với mong muốn được làm quen với từng vị khách và giúp họ cảm thấy như ở nhà. Nhà nghỉ có những căn nhà gỗ xinh xắn cho thuê với giá phải chăng và được ưa chuộng nhờ nét mộc mạc.\nCăn nhà gỗ đầu tiên do Thomas và Kate Denley xây vào những năm 1820 và đến nay vẫn là nơi ở của gia đình. Một toà nhà riêng có bếp và phòng ăn đã được xây thêm bên cạnh căn nhà gỗ khi nhà nghỉ mở cửa kinh doanh.\nTrong khuôn viên có bốn căn nhà gỗ dành cho khách.\nThe Creekside ($95 mỗi đêm): Một phòng ngủ có giường cỡ queen và sân hiên ngoài trời\nThe Backwoods ($110 mỗi đêm): Một phòng ngủ có giường cỡ king và sân hiên ngoài trời\nThe Overlook ($125 mỗi đêm): Một phòng ngủ có giường cỡ king, sàn hiên riêng và tầm nhìn ngắm hoàng hôn\nThe Chalet ($125 mỗi đêm): Căn hai phòng ngủ, ở được tối đa 8 người và phù hợp với gia đình. Một phòng có giường cỡ king, phòng kia có hai giường đơn, và phòng khách có hai ghế sofa giường. Có thêm giường xếp khi quý khách yêu cầu.\nGiá thuê đã bao gồm bữa sáng nấu tại nhà, phục vụ trong phòng ăn. Thành viên Hội Lịch sử Tiểu bang được giảm giá 20 phần trăm. Khách ở từ 3 đêm trở lên được giảm giá 15 phần trăm."
+    },
+    {
+     "title": "E-mail 1",
+     "text": "To: Marlene Denley <m.denley@denleysbedandbreakfast.com>\nFrom: Naoko Hirota <nhirota@xmail.com>\nDate: January 10\nChủ đề: Chuyến nghỉ sắp tới\n\nKính gửi bà Denley,\nĐại gia đình tôi gần đây đã ở tại một trong những căn nhà gỗ xinh đẹp của bà và thấy đó là một nơi nghỉ ngơi vô cùng thư thái. Khi ở đó, chúng tôi được tặng một phiếu giảm giá đặc biệt 10 phần trăm cho lần quay lại, và tôi đã định đặt chỗ cho lần đó khi trả phòng. Tuy nhiên, lúc đó tôi lại quên đặt chỗ. Chúng tôi muốn quay lại vào tháng 6 tới, và tôi muốn hỏi liệu bà có thể vẫn áp dụng khoản giảm giá đó không. Tôi cứ nghĩ mình còn giữ phiếu ở đâu đó, nhưng tôi không tìm thấy. Chúng tôi thật sự thích kỳ nghỉ vừa rồi và dự định sẽ quay lại thường xuyên.\nTrân trọng,\nNaoko Hirota"
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Naoko Hirota <nhirota@xmail.com>\nFrom: Marlene Denley <m.denley@denleysbedandbreakfast.com>\nDate: January 11\nChủ đề: Re: Chuyến nghỉ sắp tới\n\nKính gửi cô Hirota,\nTôi nhớ đã trò chuyện với cô khi cô ở đây, và chúng tôi rất sẵn lòng áp dụng khoản giảm giá cho chuyến nghỉ tháng 6 của cô. Khi cô sẵn sàng đặt nhà, hãy gọi hoặc gửi e-mail cho tôi, và tôi sẽ đảm bảo khoản giảm giá được áp dụng. Ngoài ra, cô sẽ được giảm 20 phần trăm giá thuê giống như lần trước, tổng cộng là giảm 30 phần trăm. Chúng tôi mong được gặp lại cô!\nThân mến,\nMarlene Denley, Denley's Bed and Breakfast"
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Trang web cho biết điều gì về căn nhà gỗ đầu tiên?",
+     "opts": [
+      "Có thể thuê căn nhà cho các sự kiện đặc biệt.",
+      "Gia đình Denley đang ở căn nhà này.",
+      "Đây là căn nhà cho thuê lớn nhất.",
+      "Căn nhà nằm ở một khuôn viên khác."
+     ]
+    },
+    "187": {
+     "q": "Nhiều khả năng gần đây cô Hirota đã ở căn nhà gỗ nào?",
+     "opts": [
+      "The Creekside",
+      "The Backwoods",
+      "The Overlook",
+      "The Chalet"
+     ]
+    },
+    "188": {
+     "q": "Mục đích của e-mail thứ nhất là gì?",
+     "opts": [
+      "Để hỏi về một khoản giảm giá",
+      "Để hỏi về một món đồ thất lạc",
+      "Để thay đổi một đặt chỗ",
+      "Để yêu cầu hoàn tiền"
+     ]
+    },
+    "189": {
+     "q": "Cô Hirota nói mình đã quên làm việc gì?",
+     "opts": [
+      "Hoàn thành giấy tờ trả phòng",
+      "Ký vào sổ lưu bút của khách",
+      "Lấy bản đồ khu vực",
+      "Đặt chỗ"
+     ]
+    },
+    "190": {
+     "q": "Nhiều khả năng vì sao cô Hirota được giảm giá cho kỳ nghỉ vừa rồi?",
+     "opts": [
+      "Cô đã ở hơn ba đêm.",
+      "Cô đã tải phiếu giảm giá từ một trang web.",
+      "Cô là thành viên Hội Lịch sử Tiểu bang.",
+      "Cô là khách quen của nhà nghỉ."
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "RIVERVIEW (1 tháng 5)\nSau 90 năm mang các chương trình biểu diễn trực tiếp đến Riverview, mùa hè này Nhà hát Country Mouse sẽ có sàn sân khấu mới, ghế ngồi khán phòng được đổi mới và thiết bị chiếu sáng được nâng cấp. Việc thi công sẽ không ảnh hưởng đến các buổi diễn Rapunzel đã lên lịch, vở này công diễn vào thứ Sáu tuần này và sẽ diễn đến hết ngày 26 tháng 6.\n\"Chúng tôi đặc biệt biết ơn vì được hợp tác với Hội Lịch sử Riverview để đảm bảo các bản thiết kế nội thất nhà hát tôn trọng di sản lịch sử của nơi này,\" thành viên hội đồng quản trị Jorge Robles nói. \"Vào tháng 6, chủ tịch của hội, Tiến sĩ Rita Garrett, sẽ chủ trì một buổi toạ đàm để thu thập ý kiến cộng đồng về dự án. Chúng tôi rất mong chờ sự kiện đó.\"\nVào tháng 3, Nhà hát Country Mouse đã được trao một khoản tài trợ phát triển cộng đồng của bang Pennsylvania để cấp vốn cho nỗ lực đầy tham vọng nhưng rất cần thiết này. Tìm hiểu thêm về việc cải tạo và xem lịch các buổi diễn mùa thu tại www.countrymousetheater.com."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: board@countrymousetheater.com\nFrom: ronan@oneillgroup.com\nChủ đề: Tiến độ cải tạo Nhà hát Country Mouse\nDate: May 3\n\nKính gửi Hội đồng Quản trị Nhà hát Country Mouse:\nTôi và nhóm của mình rất hào hứng được làm việc với một công trình biểu tượng của địa phương! Như đã trao đổi, nhóm của tôi đã lập một lịch cải tạo cho phép phòng vé mở cửa trở lại vào ngày 27 tháng 8. Nhân viên làm việc ở các văn phòng trên lầu cũng có thể trở lại toà nhà vào ngày đó. Tất cả nhân viên khác có thể trở lại vào ngày 1 tháng 9. Bảng sau đây liệt kê toàn bộ tiến độ:\nCột mốc | Ngày\nNộp bản đánh giá kết cấu và nội thất | 6 tháng 5\nTrình bày đề xuất thiết kế | 3 tháng 6\nBuổi toạ đàm cộng đồng do chủ tịch Hội Lịch sử Riverview chủ trì | 10 tháng 6\nHọp chốt thiết kế và ngân sách | 17 tháng 6\nNhân viên nhà hát dọn trống sảnh, khán phòng và hậu trường trước cuối ngày | 30 tháng 6\nTháo dỡ sân khấu và khán phòng | 1-15 tháng 7\nLắp đặt sân khấu và ánh sáng, cải tạo khán phòng | 18 tháng 7-26 tháng 8\nDọn dẹp; phòng vé mở cửa trở lại | 27 tháng 8\nLễ khánh thành mở cho công chúng, vinh danh nhà viết kịch Lu Solomon | 3 tháng 9\nRonan O'Neill, Giám đốc Điều hành, O'Neill Group"
+    },
+    {
+     "title": "Thông báo",
+     "text": "Gửi toàn thể nhân viên Nhà hát Country Mouse,\nDo việc cải tạo sắp diễn ra, toàn bộ nhân viên phải có mặt tại nhà hát trong khoảng từ ngày 27 đến 30 tháng 6 để chuẩn bị mặt bằng cho việc thi công và tạm đóng cửa. Bảng sau đây cho biết các công việc mà từng nhóm chịu trách nhiệm hoàn thành chậm nhất vào ngày 30 tháng 6.\nKhu vực | Nhân viên | Việc ưu tiên\nPhòng vé và sảnh | Nhân viên bán hàng và vệ sinh | Đóng gói hàng ăn uống ở quầy và đồ trang trí; Lau sạch và che phủ các thiết bị cố định ở sảnh; Sắp xếp giấy tờ và cất giữ an toàn\nKhán phòng | Nhân viên ánh sáng và âm thanh | Tháo hết đèn trên giàn chiếu sáng; Tháo hệ thống loa khỏi sân khấu; Chuyển đèn và thiết bị đến kho bên ngoài\nHậu trường | Nhân viên sân khấu và phục trang | Tháo các bộ phận của sân khấu; Tháo rời và cất giữ toàn bộ thiết bị hậu trường; Đóng gói đạo cụ và trang phục; chuyển đến kho bên ngoài\nVăn phòng hậu trường | Các giám đốc kỹ thuật | Đóng gói tài liệu cần để làm việc từ xa; Đóng và khoá cửa văn phòng; Hỗ trợ công việc ở khán phòng và hậu trường\nVăn phòng trên lầu | Quản lý nhà hát, giám đốc nghệ thuật, giám đốc âm nhạc | Đóng gói tài liệu cần để làm việc từ xa; Đóng và khoá cửa văn phòng; Hỗ trợ công việc ở phòng vé và sảnh"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Bài báo cho biết điều gì về nguồn vốn cho việc cải tạo?",
+     "opts": [
+      "Một nhà hảo tâm địa phương sẽ chi trả toàn bộ chi phí.",
+      "Một hội lịch sử sẽ quyên góp tiền từ cộng đồng.",
+      "Nhà hát gần đây đã nhận được một khoản tài trợ của chính quyền.",
+      "Tiền bán vé vở Rapunzel sẽ được dùng cho dự án."
+     ]
+    },
+    "192": {
+     "q": "Khi nào Tiến sĩ Garrett sẽ chủ trì một buổi thảo luận về các bản thiết kế?",
+     "opts": [
+      "Vào ngày 3 tháng 6",
+      "Vào ngày 10 tháng 6",
+      "Vào ngày 17 tháng 6",
+      "Vào ngày 27 tháng 6"
+     ]
+    },
+    "193": {
+     "q": "Theo e-mail, nhiều khả năng O'Neill Group là loại hình doanh nghiệp nào?",
+     "opts": [
+      "Một nhà cung cấp thiết bị",
+      "Một đoàn diễn viên",
+      "Một công ty kế toán",
+      "Một công ty xây dựng"
+     ]
+    },
+    "194": {
+     "q": "Một công việc mà nhân viên ánh sáng và âm thanh sẽ hoàn thành chậm nhất vào ngày 30 tháng 6 là gì?",
+     "opts": [
+      "Tháo hệ thống loa của sân khấu",
+      "Đóng gói đồ đạc và lau dọn sảnh nhà hát",
+      "Chuyển đạo cụ đến kho bên ngoài",
+      "Tháo rời thiết bị hậu trường"
+     ]
+    },
+    "195": {
+     "q": "Nhiều khả năng khi nào các giám đốc kỹ thuật sẽ trở lại nhà hát?",
+     "opts": [
+      "Vào ngày 27 tháng 8",
+      "Vào ngày 31 tháng 8",
+      "Vào ngày 1 tháng 9",
+      "Vào ngày 3 tháng 9"
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Giao thông Công cộng Littleburg sắp có thay đổi\nLITTLEBURG (1 tháng 3)—Trong hai tháng tới, cư dân Littleburg có thể chờ đón những thay đổi đáng kể về dịch vụ xe buýt trên toàn thành phố. Tuyến xe buýt 73, chạy dọc đường High, sẽ bắt đầu chạy thường xuyên hơn. Xe buýt trên tuyến này sẽ khởi hành bảy phút một chuyến thay vì mười phút như hiện nay. Xe buýt cũng sẽ chạy muộn hơn trong ngày, với những chuyến cuối đi về hướng nam từ Trung tâm Vận tải Littleburg và về hướng bắc từ bến xe buýt đường Front lúc 11:30 đêm.\n“Những thay đổi lịch trình này nhằm giúp giảm bớt tình trạng quá tải trên xe buýt,” Deena Hall, chủ tịch Giao thông Công cộng Littleburg, cho biết. “Mục tiêu của chúng tôi là mang đến chuyến đi thoải mái cho mọi hành khách trên tuyến này.”\nĐể đáp ứng những thay đổi ở tuyến 73, xe buýt và tài xế sẽ được điều chuyển từ tuyến xe buýt 18, chạy dọc đường Newton. Xe buýt tuyến 18 cũng sẽ bắt đầu khởi hành hai mươi phút một chuyến. Hiện tại, những xe đó khởi hành mười phút một chuyến; tuy nhiên, nhiều xe trong số đó gần như trống không."
+    },
+    {
+     "title": "Thư 1",
+     "text": "Kính gửi Ban Biên tập:\nTôi viết thư này để phản hồi bài báo gần đây của quý báo về những thay đổi trong hệ thống Giao thông Công cộng Littleburg. Tôi sống ở phía tây Littleburg, và tôi phụ thuộc vào xe buýt tuyến 18 để đến chỗ làm ở phía đông thành phố. Tuy tôi hiểu nhu cầu tăng chuyến trên đường High, tôi tha thiết đề nghị Giao thông Công cộng Littleburg cân nhắc lại những thay đổi ở tuyến xe buýt 18. Việc giảm tần suất của những chuyến xe này có thể khiến nhiều cư dân thành phố, trong đó có tôi, khó đi làm đúng giờ. Tôi rất cảm kích sự quan tâm của quý vị.\nTrân trọng, Philip Matsumoto"
+    },
+    {
+     "title": "Thư 2",
+     "text": "Kính gửi Ban Biên tập:\nTôi đã đọc với sự quan tâm lớn lá thư trong số báo hôm qua về những thay đổi được đề xuất cho tuyến xe buýt 18. Tôi hiểu các ý kiến trong thư, và tôi muốn cam đoan với độc giả của quý báo rằng Giao thông Công cộng Littleburg đang cố gắng hết sức để phục vụ mọi thành viên trong cộng đồng. Tôi mời tất cả cư dân đến dự một cuộc họp tại toà thị chính vào ngày 15 tháng 3 để bàn thêm về những lo ngại này. Chúng tôi hy vọng diễn đàn này sẽ cho chúng tôi cơ hội tìm hiểu thêm về nhu cầu của mọi người, điều mà chúng tôi sẽ xem xét khi chốt kế hoạch.\nTrân trọng, Deena Hall, Chủ tịch, Giao thông Công cộng Littleburg"
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Theo bài báo, vì sao tuyến xe buýt 73 được thay đổi?",
+     "opts": [
+      "Để giảm số người trên mỗi xe buýt",
+      "Để tăng doanh thu bán vé cho một công ty xe buýt",
+      "Để phục vụ các doanh nghiệp mới trong thành phố",
+      "Để kết nối thêm nhiều khu vực trong thành phố"
+     ]
+    },
+    "197": {
+     "q": "Có thể kết luận điều gì về đường Newton?",
+     "opts": [
+      "Con đường mới được xây gần đây.",
+      "Con đường chạy theo hướng đông tây.",
+      "Con đường hay bị ùn tắc giao thông.",
+      "Con đường có một tuyến xe buýt đông khách."
+     ]
+    },
+    "198": {
+     "q": "Anh Matsumoto lo lắng về điều gì?",
+     "opts": [
+      "Tiết kiệm chi phí đi lại",
+      "Ô nhiễm không khí gia tăng trong thành phố",
+      "Đến chỗ làm đúng giờ",
+      "Nhận khiếu nại từ cư dân"
+     ]
+    },
+    "199": {
+     "q": "Nhiều khả năng anh Matsumoto sẽ làm gì vào ngày 15 tháng 3?",
+     "opts": [
+      "Anh sẽ đi bỏ phiếu trong một cuộc bầu cử của thành phố.",
+      "Anh sẽ phát biểu tại một buổi họp báo.",
+      "Anh sẽ tham gia một cuộc tranh luận trực tuyến.",
+      "Anh sẽ dự một cuộc họp công khai."
+     ]
+    },
+    "200": {
+     "q": "Cô Hall đã đọc một lá thư ở đâu?",
+     "opts": [
+      "Trên một tờ báo",
+      "Trên một diễn đàn trực tuyến",
+      "Trên một trang mạng xã hội",
+      "Trên một tạp chí"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -17,7 +17,7 @@ html[data-el] body .motivation-bar::after {
 
 /* ---- Glyph hành cạnh tiêu đề trang ---- */
 #view h1::after, main > h1::after, .page-heading h1::after, .home-title::after {
-  content: ""; display: inline-block; width: 1.05em; height: 1.05em; margin-left: 0.32em; vertical-align: -0.1em;
+  content: ""; display: inline-block; width: 1.2em; height: 1.2em; margin-left: 0.28em; vertical-align: -0.2em;
   background: var(--el-anim) center / contain no-repeat;
   animation: el-pop 0.6s cubic-bezier(.3, 1.6, .5, 1) both;
 }

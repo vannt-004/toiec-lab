@@ -163,7 +163,7 @@ export function Setup({ words, state, start }) {
 }
 function WordChips({ value, onPick }) {
   return (
-    <div className="word-chips">
+    <div className="ses-chips">
       {(value || "")
         .split(/[,;•]/)
         .filter(Boolean)
@@ -183,7 +183,7 @@ function Summary({ words, grades, next, dumped = 0 }) {
     if (grades.length) celebrate(grades.reduce((s, g) => s + g / 2, 0) / grades.length);
   }, []);
   return (
-    <section className="session-summary">
+    <section className="ses-end realm-card">
       <div className="confetti" aria-hidden="true">
         {Array.from({ length: 24 }, (_, i) => (
           <i
@@ -196,40 +196,40 @@ function Summary({ words, grades, next, dumped = 0 }) {
           />
         ))}
       </div>
-      <span className="trophy-orbit">
-        <Trophy size={44} />
+      <span className="ses-cup">
+        <Trophy size={32} />
       </span>
-      <span className="section-kicker">SMALL STEPS, BIG PROGRESS</span>
+      <span className="ses-kicker">SMALL STEPS, BIG PROGRESS</span>
       <h1>Thêm một phiên học đáng tự hào!</h1>
       <p>Bạn vừa dành thời gian cho phiên bản tốt hơn của mình.</p>
-      <div className="summary-stats">
-        <div>
+      <div className="ses-stats">
+        <div className="realm-sub">
           <CheckCircle2 />
           <b>{words.length - dumped}</b>
           <span>Thẻ đã hoàn thành</span>
         </div>
-        <div>
+        <div className="realm-sub">
           <Target />
           <b>
             {grades.length ? Math.round((correct / grades.length) * 100) : 0}%
           </b>
           <span>Tự đánh giá đã thuộc</span>
         </div>
-        <div>
+        <div className="realm-sub">
           <Zap />
           <b>+{xp}</b>
           <span>XP nhận được</span>
         </div>
       </div>
-      <p className="summary-detail">
+      <p>
         {grades.filter((g) => g === 0).length} từ cần ôn sau 10 phút ·{" "}
         {grades.filter((g) => g === 1).length} từ ôn vào ngày mai
         {dumped > 0 && <> · {dumped} từ đã chuyển vào thùng rác</>}
       </p>
-      <button className="primary" onClick={next}>
+      <button className="btn" onClick={next}>
         Học tiếp 20 từ nữa <ArrowRight size={17} />
       </button>
-      <a href="#/schedule">Xem tiến độ hôm nay</a>
+      <a className="ses-link" href="#/schedule">Xem tiến độ hôm nay</a>
     </section>
   );
 }
@@ -299,10 +299,10 @@ export function FlashcardStudio({ words, state, record, review, next }) {
   }, !detail);
   if (!w) return <Summary words={words} grades={grades} next={next} dumped={dumped} />;
   return (
-    <div className="flash-studio">
+    <div className="ses fl">
       {/* một hàng gọn: đảo mặt · tiến độ + số thẻ · bỏ từ — để thẻ + nút đánh giá vừa một màn hình */}
-      <div className="studio-bar">
-        <label className="studio-rev" title="Mặt trước hiện nghĩa tiếng Việt, đoán từ tiếng Anh">
+      <div className="ses-bar">
+        <label className="fl-rev" title="Mặt trước hiện nghĩa tiếng Việt, đoán từ tiếng Anh">
           <input
             type="checkbox"
             checked={reverse}
@@ -313,18 +313,18 @@ export function FlashcardStudio({ words, state, record, review, next }) {
           />
           Đảo mặt <span>VI → EN</span>
         </label>
-        <div className="studio-prog" title={review ? "Ôn lại theo lịch" : "Học mới"}>
-          <div className="progress-track session-progress">
-            <span style={{ width: `${(i / words.length) * 100}%` }} />
-          </div>
-          <span className="session-counter">
-            <Layers size={15} />
+        <span className="ses-prog" title={review ? "Ôn lại theo lịch" : "Học mới"}>
+          <span className="realm-bar">
+            <i style={{ width: `${(i / words.length) * 100}%` }} />
+          </span>
+          <Layers size={15} />
+          <span>
             <b>{i + 1}</b> / {words.length}
           </span>
-        </div>
+        </span>
         <button
           type="button"
-          className="trash-btn icon-only"
+          className="ses-danger"
           title="Không ôn từ này nữa (Del) — từ sẽ không xuất hiện trong thẻ ghi nhớ, kiểm tra và lịch học (khôi phục được ở mục Thùng rác)"
           aria-label="Không ôn từ này nữa"
           onClick={dump}
@@ -332,75 +332,75 @@ export function FlashcardStudio({ words, state, record, review, next }) {
           <Trash2 size={15} />
         </button>
       </div>
-      <div className={`flip-scene ${flipped ? "is-flipped" : ""}`}>
-        <div className="flip-inner">
+      <div className={"fl-scene" + (flipped ? " is-flipped" : "")}>
+        <div className="fl-inner">
           <section
-            className="flash-face flash-front"
+            className="realm-card is-plain fl-face fl-front"
             aria-hidden={flipped}
             inert={flipped ? true : undefined}
             onClick={(e) => {
               if (!e.target.closest("button")) F(true);
             }}
           >
-            <div className="face-topline">
+            <div className="fl-top">
               <span>
-                <i /> {reverse ? "NHÌN NGHĨA, NHỚ TỪ" : "NHỚ TỪ THEO NGỮ CẢNH"}
+                {reverse ? "NHÌN NGHĨA, NHỚ TỪ" : "NHỚ TỪ THEO NGỮ CẢNH"}
               </span>
               <span>{String(i + 1).padStart(2, "0")}</span>
             </div>
-            <div className="face-content">
+            <div className="fl-face-in">
               <SharedWordBadge word={w} />
               <span className="pos-badge">{w.pos}</span>
               <h2>{reverse ? w.vi : w.w}</h2>
               {!reverse && (
                 <>
                   <p className="ipa">{w.ipa || ""}</p>
-                  <div className="accent-buttons">
+                  <div className="fl-say">
                     <Pronounce word={w.w} label="US" />
                     <Pronounce word={w.w} accent="en-GB" label="UK" />
                   </div>
-                  <div className="context-label">
+                  <div className="fl-label">
                     {w.mock ? "TOEIC PRACTICE CONTEXT" : "NGỮ CẢNH TRONG BỘ ĐỀ"}
                   </div>
                   <Example word={w} blank />
                 </>
               )}
             </div>
-            <button className="flip-hint" onClick={() => F(true)}>
+            <button className="fl-hint" onClick={() => F(true)}>
               <RotateCcw size={15} /> Chạm để khám phá nghĩa <kbd>Space</kbd>
             </button>
           </section>
           <section
-            className="flash-face flash-back"
+            className="realm-card is-plain fl-face fl-back"
             aria-hidden={!flipped}
             inert={!flipped ? true : undefined}
           >
-            <div className="face-topline">
+            <div className="fl-top">
               <span>
-                <CheckCircle2 size={13} /> KẾT NỐI VÀ GHI NHỚ
+                <CheckCircle2 size={15} /> KẾT NỐI VÀ GHI NHỚ
               </span>
-              <button className="back" onClick={() => F(false)}>
+              <button className="fl-turn" onClick={() => F(false)}>
                 <RotateCcw size={14} /> Lật lại
               </button>
             </div>
-            <div className="back-head">
+            <div className="fl-head">
               <Suspense fallback={null}>
                 <WordStage word={w} active={flipped} />
               </Suspense>
-              <div className="back-text">
+              <div>
                 <h2>{reverse ? w.w : w.vi}</h2>
-                <div className="answer-word">
-                  {w.pos && !reverse && <span className="aw-pos">{w.pos}</span>}
+                <div className="fl-word">
+                  {w.pos && !reverse && <i>{w.pos}</i>}
                   <b>{reverse ? w.vi : w.w}</b>
-                  {w.ipa && !reverse && <span className="aw-ipa">{w.ipa}</span>}
+                  {w.ipa && !reverse && <em>{w.ipa}</em>}
                   <Pronounce word={w.w} />
                 </div>
                 <Example word={w} />
               </div>
             </div>
-            <div className="back-label">Câu trong đề thi</div>
+            <div className="fl-label">Câu trong đề thi</div>
             <SentenceList word={w} limit={2} />
-            <div className="toeic-context">
+            <div className="realm-sub fl-ctx">
               <BookContext />
               <div>
                 <b>Góc ngữ cảnh TOEIC</b>
@@ -412,7 +412,7 @@ export function FlashcardStudio({ words, state, record, review, next }) {
             </div>
             {/* họ từ + đồng nghĩa: một dòng chip gọn, chỉ hiện phần có dữ liệu */}
             {(w.fam || w.syn) && (
-              <div className="family-synonyms">
+              <div className="fl-fam">
                 {w.fam && (
                   <div>
                     <h3>Họ từ</h3>
@@ -438,15 +438,15 @@ export function FlashcardStudio({ words, state, record, review, next }) {
         title={!flipped ? "Lật thẻ trước khi chọn mức" : speaking ? "Đang phát âm… chọn mức khi đọc xong" : "Bạn nhớ từ này ở mức nào? (1/2/3 hoặc ←/→ rồi Enter)"}
       >
         {[
-          ["Quên rồi", "again"],
-          ["Hơi nhớ", "hard"],
-          ["Đã thuộc", "easy"],
+          ["Quên rồi", "is-no"],
+          ["Hơi nhớ", "is-warn"],
+          ["Đã thuộc", "is-ok"],
         ].map(([label, key], g) => {
           const mins = (rating(state.srs[w.id], g).due - Date.now()) / 60000;
           return (
             <button
               key={g}
-              className={`rate-${key} ${flipped && sel === g ? "kb-sel" : ""}`}
+              className={`realm-sub ${key} ${flipped && sel === g ? "kb-sel" : ""}`}
               disabled={!flipped || speaking}
               onClick={() => rate(g)}
             >
@@ -467,14 +467,16 @@ export function FlashcardStudio({ words, state, record, review, next }) {
       </div>
       {detail && (
         <ChipDialog close={() => D(null)}>
-          <button
-            className="back"
-            aria-label="Đóng họ từ"
-            onClick={() => D(null)}
-          >
-            <X size={17} />
-          </button>
-          <h3>{detail}</h3>
+          <header>
+            <h3>{detail}</h3>
+            <button
+              className="icon-button"
+              aria-label="Đóng họ từ"
+              onClick={() => D(null)}
+            >
+              <X size={18} />
+            </button>
+          </header>
           <p>
             Liên hệ với <b>{w.w}</b> — {w.vi}.
           </p>
@@ -506,7 +508,7 @@ function ChipDialog({ children, close }) {
   }, []);
   return (
     <dialog
-      className="chip-popover"
+      className="realm-pop fl-pop"
       ref={ref}
       aria-label="Chi tiết họ từ"
       onCancel={close}

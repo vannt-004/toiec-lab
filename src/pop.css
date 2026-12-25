@@ -1,0 +1,113 @@
+/* =====================================================================
+   Hộp nổi mở từ thanh trên: ghi chú nhanh, tra từ, đồng bộ đám mây, danh sách chọn, báo "Hoàn tác".
+   Khung ở .realm-pop, khối con ở .realm-sub (realm-card.css); file này lo nút và chữ bên trong.
+   Bố cục gốc: .qn-*, .lookup-*, .ets-dropdown-*, .trash-toast ở redesign.css, .lk-* ở exam.css, .cloud-* ở cloud.css.
+   ===================================================================== */
+/* nút chính, nút phụ trong hộp nổi */
+html[data-el] body :is(.qn-save, .lk .lookup-translate, .cloud-pending .primary) {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 40px; padding: 6px 16px;
+  border: 1px solid color-mix(in srgb, var(--realm-lit) 78%, white); border-radius: 10px; color: #fff;
+  background: linear-gradient(180deg, var(--action-hi), var(--action-ink) 80%); font: 650 14.5px/1.2 var(--font); cursor: pointer;
+}
+html[data-el] body :is(.qn-sort, .qn-ghost, .qn-export button, .lk-recent button, .cloud-actions button, .cloud-links a, .cloud-pending button:not(.primary)) {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 5px 12px;
+  border: 1px solid var(--card-line) !important; border-radius: 9px; background: rgb(255 255 255 / 0.85); color: var(--realm-tone);
+  font: 600 14px/1.2 var(--font); text-decoration: none; cursor: pointer;
+}
+html[data-el] body :is(.qn-sort, .qn-ghost, .qn-export button, .lk-recent button, .cloud-actions button, .cloud-links a, .cloud-pending button:not(.primary)):not(:disabled):hover {
+  border-color: var(--realm-tone) !important; background: #fff;
+}
+html[data-el] body :is(.qn-drawer, .lk) :is(button, input, textarea):focus-visible { outline: 3px solid var(--action-ink); outline-offset: 1px; }
+
+/* ô tìm nằm trong khung đã có viền: bỏ nền xám và bo riêng của theme.css (html body input:not(…)) */
+html[data-el] body :is(.qn-search, .lk .lookup-search, .lk .lk-search-mini, .dropdown-search) input:not([type="checkbox"]):not([type="radio"]) { border-radius: 0; background: none; box-shadow: none !important; }
+
+/* ---------- Ghi chú nhanh: ngăn kéo cách mép để đủ bốn góc bo ---------- */
+html body .qn-drawer { inset: 10px 10px 10px auto; width: min(460px, calc(100vw - 20px)); overflow: hidden; color: var(--realm-text); }
+html body .qn-drawer small, .qn-check, .qn-msg { margin: 0; font: 500 13px/1.4 var(--font); color: var(--realm-ink); }
+html body .qn-head strong { font: 650 19px/1.3 var(--display); color: var(--realm-text); }
+.qn-badge { border-radius: 10px; background: color-mix(in srgb, var(--realm-lit) 24%, white); color: var(--realm-tone); }
+html body .qn-compose { padding: var(--card-pad-sub); }
+html body .qn-input, html body .qn-search { border: 1px solid var(--card-line); background: rgb(255 255 255 / 0.85); color: var(--realm-text); }
+html body .qn-input { font: 500 15px/1.5 var(--font); }
+html body .qn-search input { height: 100%; font: 500 14.5px/1.4 var(--font); }
+.qn-search svg { flex: none; }
+.qn-group h4 { background: color-mix(in srgb, var(--realm-1) 40%, white); font: 600 13px/1.4 var(--font); letter-spacing: 0; text-transform: none; color: var(--realm-ink); }
+.qn-group h4 span { background: color-mix(in srgb, var(--realm-2) 80%, white); color: var(--realm-ink); }
+html body .qn-card { padding: var(--card-pad-sub); }
+.qn-card::before { content: none; }
+.qn-card h5 { font: 600 15.5px/1.4 var(--font); color: var(--realm-text); }
+.qn-card p { font: 500 14.5px/1.5 var(--font); color: var(--realm-ink); }
+.qn-more, .qn-empty b { font: 600 14px/1.4 var(--font); color: var(--realm-tone); }
+.qn-empty, .qn-empty svg { color: var(--realm-ink); }
+.qn-foot { border-top-color: var(--line); background: none; }
+.qn-check input { accent-color: var(--action-ink); }
+
+/* ---------- Tra từ: mọi khối cách mép 18px ---------- */
+html body .lk .lk-head { padding: 14px 14px 6px 18px; }
+html body .lk .lookup-search { margin: 6px 18px 10px; }
+html body .lk :is(.lk-stats, .lk-filter) { padding: 4px 18px 8px; }
+html body .lk .lk-list { padding: 0 18px 18px; }
+html body .lk .lookup-search, html body .lk .lk-search-mini { border: 1px solid var(--card-line); border-radius: 10px; background: rgb(255 255 255 / 0.85); color: var(--realm-ink); }
+html body .lk :is(.lookup-search, .lk-search-mini):focus-within { border-color: var(--realm-tone); }
+html body .lk .lookup-search input { color: var(--realm-text); }
+html[data-el] body .lk :is(.lookup-search, .lk-search-mini) input:focus-visible { outline: 0; }
+html body .lk .lookup-word-title button { background: color-mix(in srgb, var(--realm-lit) 24%, white); color: var(--realm-tone); }
+html body .lk .lookup-word-title h3 { color: var(--realm-text); }
+html body .lk .lookup-word-title > span:not(.lk-src) { background: none; font: 500 14px/1.4 var(--font); color: var(--realm-ink); }
+html body .lk .lookup-ipa { margin-bottom: 10px; font: 500 14.5px/1.4 var(--font); color: var(--realm-ink); }
+html body .lk .lookup-meaning { font: 600 18px/1.45 var(--font); color: var(--realm-text); }
+html body .lk .lookup-results > p:not(.lookup-meaning, .lookup-ipa) { font: 500 14.5px/1.5 var(--font); color: var(--realm-ink); }
+html body .lk .lookup-results > small { font: 500 13px/1.4 var(--font); color: var(--realm-ink); }
+html body .lk blockquote { padding: var(--card-pad-sub); font: 500 15px/1.55 var(--font); color: var(--realm-text); }
+html body .lk .shared-word-badge { border-color: var(--card-line); border-radius: 7px; font-size: 13px; }
+html body .lk .shared-word-badge small { border-color: var(--card-line); font-size: 13px !important; color: var(--realm-ink) !important; }
+html body .lk .lookup-related { padding: 5px; gap: 2px; }
+html[data-el] body .lk .lookup-related button { border-radius: 7px; background: none; font: 500 14.5px/1.4 var(--font); color: var(--realm-ink); }
+html[data-el] body .lk .lookup-related button:hover { background: color-mix(in srgb, var(--realm-lit) 18%, white); }
+html body .lk .lookup-related b { font-weight: 600; color: var(--realm-text); }
+html body .lk .lookup-related small { margin: 0; font: inherit; }
+html body .lk .lookup-online { padding: 0; border: 0; background: none; }
+html body .lk .online-translation { padding: var(--card-pad-sub); }
+html body .lk .online-translation span { color: var(--realm-tone); }
+html body .lk .lookup-results > .lookup-error { padding: 9px 12px; color: #a12828; }
+html body .lk :is(.lk-recent, .lk-list) h4 { font: 600 13.5px/1.4 var(--font); letter-spacing: 0; text-transform: none; color: var(--realm-ink); }
+.lk-stats > span:not(.lk-tools) { border: 1px solid var(--card-line); border-radius: 9px; background: rgb(255 255 255 / 0.7); color: var(--realm-ink); }
+html body .lk .lk-row { border-radius: 8px; }
+html body .lk .lk-row:hover { background: color-mix(in srgb, var(--realm-lit) 14%, white); }
+html body .lk .lk-row :is(small, time) { margin: 0; font-size: 13.5px; color: var(--realm-ink); }
+html body .lk .lk-row em { background: color-mix(in srgb, var(--realm-lit) 24%, white); color: var(--realm-tone); }
+html body .lk .lk-del { justify-content: center; padding: 0; color: var(--realm-ink); }
+html body .lk .lk-paused { margin: 0 18px 8px; padding: 7px 12px; }
+html body .lk .lk-src.missing { background: color-mix(in srgb, var(--realm-lit) 24%, white); color: var(--realm-tone); }
+html body .lk .lookup-empty, html body .lk .lookup-empty > svg { color: var(--realm-tone); }
+html body .lk .lookup-empty small { margin: 0; font: 500 13px/1.4 var(--font); color: var(--realm-ink); }
+
+/* ---------- Danh sách chọn của mọi ô <select>, báo "Hoàn tác", nút tra nhanh khi bôi đen ---------- */
+html[data-el] body :is(.ets-dropdown-menu, .trash-toast) { color: var(--realm-text); }
+html[data-el] body .selection-lookup.realm-pop { border-radius: var(--card-radius-sub); color: var(--realm-tone); font: 600 14px/1.3 var(--font); }
+html[data-el] body .dropdown-options button { min-height: 36px; padding: 7px 10px; border-radius: 8px; font: 500 14.5px/1.35 var(--font); color: var(--realm-text); }
+html[data-el] body .dropdown-options button[data-active="true"] { background: color-mix(in srgb, var(--realm-lit) 18%, white); }
+html[data-el] body .dropdown-options button[aria-selected="true"] { color: var(--realm-tone); font-weight: 600; }
+html body .dropdown-search { border-color: var(--line); color: var(--realm-ink); }
+html body .dropdown-search input:not([type="checkbox"]):not([type="radio"]) { font: 500 14.5px/1.4 var(--font); color: var(--realm-text); }
+.dropdown-empty { font: 500 14px/1.4 var(--font); color: var(--realm-ink); }
+html[data-el] body .trash-toast { font: 500 14.5px/1.4 var(--font); }
+html[data-el] body .trash-toast button { min-height: 32px; border-radius: 8px; background: color-mix(in srgb, var(--realm-lit) 24%, white); color: var(--realm-tone); font: 600 14px/1.2 var(--font); }
+html[data-el] body .trash-toast button svg { color: currentColor; }
+html[data-el] body .trash-toast .trash-toast-x { background: none; color: var(--realm-ink); }
+html[data-el] body .trash-toast button:hover { background: color-mix(in srgb, var(--realm-lit) 38%, white); }
+
+/* ---------- Từ cần chú ý (WatchPanel.jsx), hiện ở màn Từ vựng khi có từ bị cảnh báo; bố cục gốc .watch-* ở redesign.css ---------- */
+html body .watch-panel { gap: var(--card-gap); margin: 0; }
+html body .watch-block { padding: var(--card-pad); }
+html[data-el] body .watch-block header h2 { margin: 0 auto 0 0; }
+.watch-warn { color: #c27c0e !important; }
+html body .watch-block li { padding: 9px 40px 9px 14px; }
+html[data-el] body .watch-block .watch-word { background: none; color: var(--realm-text); }
+html body .watch-block .watch-word b { font: 600 15px/1.4 var(--font); }
+html body .watch-block .watch-word small, html body .watch-block li p { margin: 0; font: 500 13.5px/1.4 var(--font); color: var(--realm-ink); }
+html body .watch-block .watch-word em { font-size: 13px; }
+html[data-el] body .watch-block .watch-x { width: 28px; height: 28px; border-color: var(--card-line); border-radius: 8px; color: var(--realm-tone); }
+
+@media (max-width: 640px) { html body .qn-drawer { inset: 8px; width: auto; padding: 14px 14px 0; } }

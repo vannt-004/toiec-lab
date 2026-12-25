@@ -1,0 +1,1098 @@
+{
+ "p5": {
+  "101": {
+   "q": "Ông Ueda đã gửi kèm danh sách người giới thiệu cùng với sơ yếu lý lịch của mình.",
+   "opts": [
+    "(pron) ông ấy (đại từ chủ ngữ)",
+    "(pron) ông ấy (đại từ tân ngữ)",
+    "(adj sở hữu) của ông ấy",
+    "(pron phản thân) chính ông ấy"
+   ]
+  },
+  "102": {
+   "q": "Để gây quỹ cho các tổ chức từ thiện địa phương, Câu lạc bộ Ardin bán lịch vào mỗi mùa thu.",
+   "opts": [
+    "(n) chiều cao",
+    "(n) tiền",
+    "(n) sự kiểm soát",
+    "(n) cơ hội"
+   ]
+  },
+  "103": {
+   "q": "Ống nghiệm có thể được mua lẻ từng cái hoặc theo gói mười cái.",
+   "opts": [
+    "(adv) riêng từng cái",
+    "(adj, n) riêng lẻ; cá nhân",
+    "(n, số nhiều) các cá nhân",
+    "(V-ing) cá nhân hoá"
+   ]
+  },
+  "104": {
+   "q": "Doanh thu của công ty đã tăng 15 phần trăm trong năm năm vừa qua.",
+   "opts": [
+    "(adj) được biết đến",
+    "(adj) vừa qua, trước",
+    "(adj, adv) ở phía sau; về phía sau",
+    "(adj) gần, thân thiết"
+   ]
+  },
+  "105": {
+   "q": "Các khoản thanh toán cho dịch vụ chụp ảnh của Litegraff Studio có thể được gửi trực tuyến.",
+   "opts": [
+    "(V3) được kết nối",
+    "(V3) được đại diện",
+    "(V3) được gửi, được nộp",
+    "(V3) bị mất, bị tước"
+   ]
+  },
+  "106": {
+   "q": "Môi trường làm việc nhóm biết hỗ trợ nhau giúp việc học kỹ năng mới dễ dàng hơn nhiều.",
+   "opts": [
+    "(adj, so sánh hơn) dễ hơn",
+    "(adj) dễ",
+    "(adj, so sánh nhất) dễ nhất",
+    "(n, v) sự dễ dàng; làm dịu bớt"
+   ]
+  },
+  "107": {
+   "q": "Khi đến nơi, hành khách sẽ phải ngồi yên tại chỗ cho đến khi máy bay dừng hẳn.",
+   "opts": [
+    "(prep) vượt quá, phía bên kia",
+    "(conj) cho đến khi",
+    "(adj, adv) tiếp theo",
+    "(prep, adv) ngoài ra"
+   ]
+  },
+  "108": {
+   "q": "Người đi làm hằng ngày ở Oakville đang chờ tuyến Blue Line hoàn thành, tuyến này cuối cùng sẽ cho họ một đường nối thẳng tới thành phố.",
+   "opts": [
+    "(v) kết nối",
+    "(V3, adj) được kết nối",
+    "(V-ing) kết nối",
+    "(n) sự kết nối, tuyến kết nối"
+   ]
+  },
+  "109": {
+   "q": "Có chỗ đỗ xe tạm thời ở phía nam đại lộ Raymond.",
+   "opts": [
+    "(prep) ở, trên",
+    "(prep) phía trên",
+    "(prep) phía sau",
+    "(prep) vào trong"
+   ]
+  },
+  "110": {
+   "q": "Chương trình phát thanh Agricultural Notes được phát sóng mỗi tuần.",
+   "opts": [
+    "(prep, conj) cộng với, thêm vào",
+    "(det) mỗi",
+    "(adv) bây giờ",
+    "(conj) và"
+   ]
+  },
+  "111": {
+   "q": "Nghiên cứu gần đây cho thấy người tiêu dùng có khả năng xem quảng cáo trên điện thoại thông minh cao gấp đôi so với trên máy tính.",
+   "opts": [
+    "(adj) có khả năng",
+    "(adv) một cách mịn, tinh xảo",
+    "(adv) hầu như không",
+    "(adv) cùng nhau"
+   ]
+  },
+  "112": {
+   "q": "Nhóm của Arnauld Consulting sẽ lên lịch kiểm tra nhà máy ngay khi việc xây dựng hoàn thành.",
+   "opts": [
+    "(V-ing) lên lịch",
+    "(v, quá khứ đơn) đã lên lịch",
+    "(v, bị động hiện tại) được lên lịch",
+    "(v, tương lai đơn) sẽ lên lịch"
+   ]
+  },
+  "113": {
+   "q": "Mẫu tai nghe XBT-95 đã đạt điểm cao nhất về chất lượng âm thanh do những người đánh giá độc lập chấm.",
+   "opts": [
+    "(n) sự cố",
+    "(n) điểm đánh giá, xếp hạng",
+    "(n) sự ưu tiên",
+    "(n) tỉ lệ"
+   ]
+  },
+  "114": {
+   "q": "Vì không tìm được nguồn bột ngô giá phải chăng, chúng tôi đang cân nhắc tự chế biến lấy.",
+   "opts": [
+    "(adj sở hữu) của chúng tôi",
+    "(adj sở hữu) của riêng chúng tôi",
+    "(pron sở hữu) cái của chúng tôi",
+    "(pron phản thân) chính chúng tôi, tự chúng tôi"
+   ]
+  },
+  "115": {
+   "q": "Ngân sách có đủ tiền để mua một máy photocopy văn phòng mới vào tháng tới.",
+   "opts": [
+    "(prep) về",
+    "(prep) phía trên",
+    "(to V) để (làm gì)",
+    "(prep) cho, dành cho"
+   ]
+  },
+  "116": {
+   "q": "Bất kỳ khách hàng nào đã mua phải bản lỗi của trò chơi điện tử Polyquirk sẽ được đổi một bản khác hoặc hoàn lại toàn bộ tiền.",
+   "opts": [
+    "(n) sự thay thế, đồ thay thế",
+    "(V-ing) thay thế",
+    "(v, số ít) thay thế",
+    "(n, số nhiều) những người thay thế"
+   ]
+  },
+  "117": {
+   "q": "Ông Patel có trình độ cao trong lĩnh vực tiếp thị ngang hàng.",
+   "opts": [
+    "(prep) trong",
+    "(prep, adv) lên",
+    "(prep) với vai trò là",
+    "(prep) của"
+   ]
+  },
+  "118": {
+   "q": "Vui lòng không hút bụi gần các phòng làm việc còn có người sau giờ làm việc bình thường.",
+   "opts": [
+    "(adv) không",
+    "(prep) về phía",
+    "(prep) gần",
+    "(prep) trong suốt (thời gian)"
+   ]
+  },
+  "119": {
+   "q": "Một số giống việt quất chín sớm hơn các giống khác vài tuần.",
+   "opts": [
+    "(adv) trước, sớm hơn",
+    "(adv, det) nhiều hơn",
+    "(adv) lại, lần nữa",
+    "(adj, adv) dài, lâu"
+   ]
+  },
+  "120": {
+   "q": "Trung tâm Seaton Municipal có một số phòng họp còn trống để các nhóm đặt trước.",
+   "opts": [
+    "(n) số, số lượng",
+    "(n, số nhiều) các con số",
+    "(V3) được đánh số",
+    "(V-ing) đánh số"
+   ]
+  },
+  "121": {
+   "q": "Nhờ quá trình làm việc của mình, cô Tali là ứng viên phù hợp nhất cho vị trí tại Malkeet Distributors.",
+   "opts": [
+    "(conj, prep) vì; kể từ khi",
+    "(adv) ví dụ",
+    "(adv) hơn nữa",
+    "(prep) vì, nhờ"
+   ]
+  },
+  "122": {
+   "q": "Botanyca Clothing giữ vững danh tiếng về sự độc đáo bằng cách ra mắt những sản phẩm đặc biệt mỗi quý.",
+   "opts": [
+    "(adj) tự động",
+    "(adj) được quản lý theo quy định",
+    "(adj) đặc biệt, xuất sắc",
+    "(adj) chúc mừng"
+   ]
+  },
+  "123": {
+   "q": "Nhân viên tổng đài của Plainview Bank phải đăng xuất hoàn toàn trước khi ra về.",
+   "opts": [
+    "(V3) đã hoàn thành",
+    "(v, adj) hoàn thành; đầy đủ",
+    "(v, số ít) hoàn thành",
+    "(adv) hoàn toàn"
+   ]
+  },
+  "124": {
+   "q": "Tác giả Colette Scheinberg sẽ đi khắp Vương quốc Anh vào tháng tới cùng với người đại diện của mình.",
+   "opts": [
+    "(V3) được đi cùng",
+    "(V3, adj) tận tâm, dành cho",
+    "(V3) được kết hợp",
+    "(V3) được chứa"
+   ]
+  },
+  "125": {
+   "q": "Ngay sau bài thuyết trình cuối cùng trong ngày, những người dự hội nghị sẽ đi tham quan khu trung tâm thành phố.",
+   "opts": [
+    "(prep) trong lúc, trong suốt",
+    "(prep) sau, tiếp theo sau",
+    "(adv) sau đó",
+    "(adv) sau này, muộn hơn"
+   ]
+  },
+  "126": {
+   "q": "Đầu mỗi cuộc họp hội đồng quản trị, thủ quỹ trình bày bản tóm tắt tình hình tài chính của tổ chức.",
+   "opts": [
+    "(v, số ít) nêu ra, nâng lên",
+    "(v, số ít) cai trị, chi phối",
+    "(v, số ít) trình bày",
+    "(v, số ít) trục xuất, đuổi"
+   ]
+  },
+  "127": {
+   "q": "Các bác sĩ phẫu thuật đang hành nghề đã được mời dự buổi hội thảo hôm thứ Ba về công nghệ robot y tế.",
+   "opts": [
+    "(n, v) sự luyện tập; hành nghề",
+    "(n) người luyện tập",
+    "(adj) đang hành nghề",
+    "(n số nhiều, v số ít) các thông lệ; hành nghề"
+   ]
+  },
+  "128": {
+   "q": "Các chuyến công tác được giao cho cô Osaka đã tăng đáng kể kể từ khi cô được yêu cầu đảm nhận thêm một khu vực bán hàng.",
+   "opts": [
+    "(adv) khoảng, xấp xỉ",
+    "(adv) đáng kể",
+    "(adv) một cách có ý thức",
+    "(adv) dành riêng, chỉ"
+   ]
+  },
+  "129": {
+   "q": "Khó khăn trong việc thu thập thông tin sức khoẻ chính xác qua khảo sát khiến dự án của chúng tôi thêm phức tạp.",
+   "opts": [
+    "(V-ing) làm phức tạp thêm",
+    "(n) sự phức tạp, rắc rối",
+    "(v, số ít) làm phức tạp thêm",
+    "(adv) một cách phức tạp"
+   ]
+  },
+  "130": {
+   "q": "Nhóm đảm bảo chất lượng chạy một loạt kiểm tra trên từng mô-đun để đảm bảo nó đáp ứng thông số kỹ thuật.",
+   "opts": [
+    "(n) trọng lượng",
+    "(n) phương pháp",
+    "(n) lợi ích",
+    "(n) loạt, chuỗi"
+   ]
+  }
+ },
+ "p6": {
+  "131-134": {
+   "title": "Quảng cáo",
+   "text": "Quảng cáo của Dynnr\nWe are pleased to announce the launch of Dynnr, an online food ordering and delivery platform that\nChúng tôi hân hạnh thông báo ra mắt Dynnr, nền tảng đặt và giao đồ ăn trực tuyến giúp [131] đơn giản hoá việc đặt món ngon một cách nhanh chóng và dễ dàng cho các sự kiện và cuộc họp của doanh nghiệp.\nLợi ích thì [132] rất nhiều. Chẳng hạn, quý khách có thể hẹn trước giờ cho đơn đồ ăn, giảm tới 30 phần trăm chi phí mỗi năm và nhận hoá đơn hằng tháng tiện lợi. Nhiều ưu điểm khác của việc dùng Dynnr được liệt kê trên trang web của chúng tôi.\nHiện tại, Dynnr chỉ mới phục vụ ở vùng đông nam bang Florida. [133] Chúng tôi sẽ mở rộng ra toàn bang trong những tháng tới. Hãy ghé trang web www.dynnr.com của chúng tôi để biết thêm chi tiết về dịch vụ.",
+   "qs": {
+    "131": {
+     "opts": [
+      "đang đơn giản hoá (dạng V-ing)",
+      "để đơn giản hoá",
+      "đơn giản hoá (chủ ngữ số ít)",
+      "đơn giản hoá (chủ ngữ số nhiều)"
+     ]
+    },
+    "132": {
+     "opts": [
+      "tạm thời",
+      "rất nhiều",
+      "có thể xảy ra",
+      "đắt tiền"
+     ]
+    },
+    "133": {
+     "opts": [
+      "Chúng tôi chúc quý khách có kỳ nghỉ vui vẻ ở vùng này của đất nước.",
+      "Chúng tôi sẽ gửi e-mail lịch các cuộc họp trong ngày cho toàn bộ khách hàng.",
+      "Chúng tôi sẽ mở rộng ra toàn bang trong những tháng tới.",
+      "Chúng tôi mời quý khách làm bản khảo sát mức độ hài lòng của khách hàng."
+     ]
+    },
+    "134": {
+     "opts": [
+      "việc trang trí, chăm chút chi tiết",
+      "thông tin chi tiết",
+      "người chăm sóc, làm sạch xe",
+      "tỉ mỉ, chi tiết (tính từ)"
+     ]
+    }
+   }
+  },
+  "135-138": {
+   "title": "Thông tin",
+   "text": "Kính gửi toàn thể cư dân:\nVì lượng bưu kiện giao đến toà nhà chung cư của chúng ta đang tăng, MYN Property Group [135] đã quyết định lập một phòng dành riêng cho bưu kiện ở tầng một của toà nhà. Phòng bưu kiện này sẽ dùng khu vực [136] trước đây chứa dụng cụ chăm sóc sân vườn.\n[137] Mục đích của thay đổi này là giữ cho khu vực chung của toà nhà gọn gàng, không bừa bộn. Mỗi khi có bưu kiện được giao đến, bưu kiện sẽ được cất ngay vào chỗ mới này.\nTuy nhiên, phòng này sẽ tương đối [138] nhỏ. Vì vậy, chúng tôi mong quý cư dân đến lấy bưu kiện ngay trong ngày được giao. Việc này sẽ giúp tránh được mọi vấn đề có thể phát sinh.\nCảm ơn sự hợp tác của quý cư dân.\nMYN Property Group",
+   "qs": {
+    "135": {
+     "opts": [
+      "đang quyết định (trong quá khứ)",
+      "đã quyết định",
+      "được quyết định",
+      "để quyết định"
+     ]
+    },
+    "136": {
+     "opts": [
+      "dần dần",
+      "trước đây",
+      "một cách háo hức",
+      "hầu như; qua mạng"
+     ]
+    },
+    "137": {
+     "opts": [
+      "Mọi dụng cụ cần được trả lại trong tình trạng rất tốt.",
+      "Chúng tôi mong cư dân dán đúng cước phí trên bưu kiện.",
+      "Nhân viên chăm sóc sân vườn cố gắng hết sức để giữ cỏ cây tươi tốt.",
+      "Mục đích của thay đổi này là giữ cho khu vực chung của toà nhà gọn gàng, không bừa bộn."
+     ]
+    },
+    "138": {
+     "opts": [
+      "nhỏ",
+      "sâu",
+      "không đổi, liên tục",
+      "có giá phải chăng"
+     ]
+    }
+   }
+  },
+  "139-142": {
+   "title": "Thông báo",
+   "text": "Hiệp hội Công nghệ Y khoa Quốc tế\nHiệp hội Công nghệ Y khoa Quốc tế sẽ tổ chức Hội nghị Công nghệ Y khoa lần thứ mười tại Kuala Lumpur, Malaysia, vào ngày 23 tháng 1. Chúng tôi nhận bản đề xuất đến hết ngày 1 tháng 11 cho các phiên trình bày giới thiệu [139] những cải tiến mới trong lĩnh vực y khoa.\nNhững người muốn trình bày sẽ được báo qua e-mail trước ngày 15 tháng 12 về việc bản đề xuất của mình có được chấp nhận hay không. [140] Những người được chọn phải trả lời e-mail để xác nhận mình sẽ trình bày tại hội nghị. [141] Nếu không, chúng tôi sẽ không thể xếp lịch cho phiên trình bày của quý vị.\nChúng tôi dự kiến sẽ nhận được nhiều bản đề xuất xuất sắc. [142] Rất tiếc, chúng tôi sẽ không thể đưa tất cả vào chương trình. Những người có bản đề xuất không được chọn được khuyến khích đăng ký lại vào năm sau.",
+   "qs": {
+    "139": {
+     "opts": [
+      "đổi mới",
+      "những cải tiến mới",
+      "đổi mới (chủ ngữ số ít)",
+      "đã đổi mới"
+     ]
+    },
+    "140": {
+     "opts": [
+      "Những người",
+      "Rất ít người",
+      "Khác (phải có danh từ theo sau)",
+      "Mỗi (phải có danh từ số ít theo sau)"
+     ]
+    },
+    "141": {
+     "opts": [
+      "Nếu không",
+      "Hơn nữa",
+      "Vì vậy",
+      "Tuy vậy"
+     ]
+    },
+    "142": {
+     "opts": [
+      "Rất tiếc, chúng tôi sẽ không thể đưa tất cả vào chương trình.",
+      "Năm nào chúng tôi cũng nhận được một số bản sau ngày 1 tháng 11.",
+      "Thực ra, chúng tôi sẽ trả lại phí đăng ký.",
+      "Vui lòng xem danh sách địa điểm hội nghị sắp tới của chúng tôi."
+     ]
+    }
+   }
+  },
+  "143-146": {
+   "title": "Thư",
+   "text": "Trung tâm Thiên nhiên Redding\nTrung tâm Thiên nhiên Redding\nSố 3 đường Smith\nRedding, CA 96001\nNgày 26 tháng 7\nBà Janice Lange\nHội Động vật Sông Sacramento\nSố 4010 đường Auburn\nRedding, CA 96001\nKính gửi bà Lange,\nTrung tâm Thiên nhiên Redding tổ chức chuỗi buổi nói chuyện hằng tháng về bảo tồn động vật hoang dã. Vào tháng 11, chúng tôi dự định tập trung vào động vật hoang dã [143] sống dưới nước. Nhiều cư dân Redding không biết hết các loài cá hiện có ở Redding. [144] Chúng tôi muốn cung cấp thông tin cho cộng đồng về chủ đề này. Vì bà là chủ tịch Hội Động vật Sông Sacramento và am hiểu về các loài cá địa phương, chúng tôi xin mời bà đến nói chuyện về các loài cá của sông Sacramento. Chúng tôi mong bà bàn về cách chúng ta có thể [145] bảo vệ nhiều loài cá trong dòng sông này. Nếu bà quan tâm đến cơ hội này, xin liên hệ trực tiếp với tôi qua điện thoại. Bà có thể gọi cho tôi theo số 530-555-0101.\nTrân trọng,\nKen Stein, Phó Giám đốc, Trung tâm Thiên nhiên Redding",
+   "qs": {
+    "143": {
+     "opts": [
+      "đã tuyệt chủng",
+      "sống dưới nước",
+      "khoẻ mạnh",
+      "được nhận nuôi"
+     ]
+    },
+    "144": {
+     "opts": [
+      "Trung tâm sẽ mở cửa đến muộn vào tháng sau.",
+      "Chúng tôi cũng có trại hè cho trẻ em.",
+      "Buổi nói chuyện tháng 10 có thể phải hoãn lại.",
+      "Chúng tôi muốn cung cấp thông tin cho cộng đồng về chủ đề này."
+     ]
+    },
+    "145": {
+     "opts": [
+      "chuẩn bị, chế biến",
+      "mua",
+      "cho phép",
+      "bảo vệ"
+     ]
+    },
+    "146": {
+     "opts": [
+      "đang chỉ đạo",
+      "được chỉ đạo, đã chỉ đạo",
+      "một cách trực tiếp",
+      "chỉ đạo (chủ ngữ số ít)"
+     ]
+    }
+   }
+  }
+ },
+ "p7": {
+  "147-148": {
+   "docs": [
+    {
+     "title": "Biểu mẫu",
+     "text": "Khu cắm trại Calloway thuộc công viên Casley\nKHÁCH HÀNG: Shandra Pierce\n3234 đường Colton\nVerona, KY 41030\nXÁC NHẬN THAY ĐỔI ĐẶT CHỖ\nNgười lưu trú chính: Shandra Pierce\nSố xe: 2\nThời gian lưu trú: 5 đêm\nTHAY ĐỔI TỪ:\nKhu vực: Chỗ chỉ dành cho lều/Được mang thú cưng/Có nước/Không có điện\nSố chỗ: C114\nNgày đến: thứ Bảy, 4 tháng 6\nNgày đi: thứ Năm, 9 tháng 6\nĐỔI SANG:\nKhu vực: Chỗ chỉ dành cho lều/Được mang thú cưng/Có nước/Không có điện\nSố chỗ: C114\nNgày đến: thứ Bảy, 11 tháng 6\nNgày đi: thứ Năm, 16 tháng 6\nCONFIRM:\nXÁC NHẬN: Số đêm: 5\nTổng cộng | $125\nTiền đặt cọc: | $25 (đã trả)\nSố tiền phải trả khi đến: | $100"
+    }
+   ],
+   "qs": {
+    "147": {
+     "q": "Điều gì đã thay đổi trong việc đặt chỗ?",
+     "opts": [
+      "Ngày đến của chị Pierce",
+      "Thời gian lưu trú của chị Pierce",
+      "Số chỗ cắm trại",
+      "Loại chỗ cắm trại"
+     ]
+    },
+    "148": {
+     "q": "Theo mẫu đơn, có điều gì được nêu về chị Pierce?",
+     "opts": [
+      "Chị sẽ được hoàn lại tiền đặt cọc.",
+      "Chị sẽ mang theo thiết bị điện.",
+      "Chị sẽ ở trong lều.",
+      "Chị sẽ đi một mình."
+     ]
+    }
+   }
+  },
+  "149-150": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Gửi toàn thể bạn đọc của thư viện Salamanca: chúng tôi vui mừng thông báo ra mắt một ứng dụng dịch vụ thư viện mới.\nVới ứng dụng này, mọi tiện ích của thư viện nằm ngay trong tầm tay bạn! Hãy đặt trước sách, mượn tài liệu số và truy cập các cơ sở dữ liệu nghiên cứu. Để xem mô tả đầy đủ các tính năng của ứng dụng, hãy lấy một tờ giới thiệu ở quầy tra cứu, nằm gần lối vào thư viện. Việc đăng ký dùng ứng dụng rất dễ. Bạn chỉ cần nhập số thẻ thư viện để cài đặt ứng dụng."
+    }
+   ],
+   "qs": {
+    "149": {
+     "q": "Theo thông báo, bạn đọc có thể dùng ứng dụng mới để làm gì?",
+     "opts": [
+      "Gửi bài đánh giá sách",
+      "Trò chuyện với thủ thư",
+      "Đăng ký làm thẻ thư viện",
+      "Tìm xem các nguồn tài liệu trực tuyến"
+     ]
+    },
+    "150": {
+     "q": "Theo thông báo, bạn đọc cần gì để đăng ký dùng ứng dụng?",
+     "opts": [
+      "Một địa chỉ nhận thư ở Salamanca",
+      "Một mã lấy từ tờ giới thiệu",
+      "Một số tài khoản",
+      "Một địa chỉ e-mail"
+     ]
+    }
+   }
+  },
+  "151-152": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Làm tình nguyện tại Trung tâm Cộng đồng Preston\nTrung tâm Cộng đồng Preston gần đây đã xin được một khoản tài trợ để xây một sân chơi mới. Chúng tôi đã mua một bộ xích đu lớn, một khung leo trèo và một cầu trượt. Ngoài ra, chúng tôi sẽ làm mới khu giải trí hiện tại bằng cách trồng cỏ mới trên sân thể thao và sơn hàng rào xung quanh.\nNếu bạn muốn dành thời gian làm tình nguyện, vui lòng có mặt tại văn phòng tiếp đón của trung tâm cộng đồng lúc 10:00 sáng ngày 14 tháng 5. Chúng ta sẽ chia thành hai nhóm. Nhóm thứ nhất sẽ lắp ráp thiết bị sân chơi, còn nhóm thứ hai làm phần sân thể thao và hàng rào. Ai muốn tham gia hãy liên hệ Connie Holcomb qua e-mail connieh@prestoncc.org chậm nhất vào ngày 1 tháng 5."
+    }
+   ],
+   "qs": {
+    "151": {
+     "q": "Một số tình nguyện viên sẽ được yêu cầu làm gì?",
+     "opts": [
+      "Hỗ trợ cô Holcomb",
+      "Lắp dựng thiết bị",
+      "Dọn dẹp trung tâm",
+      "Cắt cỏ trên sân"
+     ]
+    },
+    "152": {
+     "q": "Vì sao các tình nguyện viên sẽ được chia thành hai nhóm?",
+     "opts": [
+      "Để hoàn thành các hạng mục khác nhau",
+      "Để làm tình nguyện vào các thời gian khác nhau",
+      "Để làm việc tại các trung tâm khác nhau",
+      "Để hỗ trợ các giám sát viên khác nhau"
+     ]
+    }
+   }
+  },
+  "153-155": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: Minh Truong\nFrom: Declan Carter\nDate: November 18\nChủ đề: E-mail của ông\n\nKính gửi ông Truong,\nĐể phản hồi e-mail trước của ông, tôi viết thư này đề cử trợ lý của tôi, nhân viên kinh doanh Manami Yamada, thăng chức lên nhân viên kinh doanh cấp cao.\nTrong năm năm qua, cô Yamada đã chứng tỏ mình là một thành viên vô cùng quý giá của nhóm chúng tôi. Lợi nhuận cô ấy tạo ra trong thời gian đó luôn nằm trong nhóm 20 phần trăm cao nhất của toàn bộ nhân viên kinh doanh trong công ty. Trong hai năm qua, cô ấy xếp trong nhóm 10 phần trăm cao nhất ở ba quý và nhóm 5 phần trăm cao nhất ở hai quý khác. Hơn nữa, khách hàng luôn để lại những đánh giá xuất sắc cho cô ấy và bày tỏ mức độ hài lòng cao với công việc của cô ấy. Điều này đã góp phần giữ chân một số khách hàng quan trọng.\nVì những lý do trên, tôi tha thiết đề nghị ông thăng chức cho cô Yamada.\nTrân trọng, Declan Carter, Benton Supply"
+    }
+   ],
+   "qs": {
+    "153": {
+     "q": "E-mail trước đó của ông Truong nhiều khả năng có nội dung gì?",
+     "opts": [
+      "Yêu cầu cung cấp số liệu bán hàng",
+      "Câu hỏi về doanh thu",
+      "Lời kêu gọi đề cử",
+      "Góp ý cải thiện"
+     ]
+    },
+    "154": {
+     "q": "Từ \"expressed\" ở đoạn 2, dòng 7, gần nghĩa nhất với",
+     "opts": [
+      "đẩy nhanh",
+      "tượng trưng",
+      "ép ra ngoài",
+      "cho biết, bày tỏ"
+     ]
+    },
+    "155": {
+     "q": "Sự hài lòng của khách hàng với công việc của cô Yamada đã đem lại kết quả gì?",
+     "opts": [
+      "Mọi nhân viên kinh doanh đều phấn đấu đạt doanh số hàng đầu.",
+      "Cô Yamada đã tuyển một nhân viên kinh doanh mới.",
+      "Doanh số của Benton Supply tăng 20 phần trăm.",
+      "Khách hàng đã tiếp tục hợp tác với Benton Supply."
+     ]
+    }
+   }
+  },
+  "156-157": {
+   "docs": [
+    {
+     "title": "Chuỗi tin nhắn",
+     "text": "Chuỗi tin nhắn\nAlberto Alvarez (3:12 chiều): Ngày mai anh có thể gặp trực tiếp một giám sát viên ở Bến xe buýt Trung tâm để bàn về việc dựng một số vách ngăn mới ở tầng chính của bến xe không?\nMarco Villalobos (3:15 chiều): Không được rồi. Tôi vẫn còn nhiều vách thạch cao phải sơn ở văn phòng cho thuê xe, và ngày mai tôi còn phải đến cửa hàng tạp hoá Aguila để hoàn tất việc lắp tấm tiêu âm ở đó.\nAlberto Alvarez (3:16 chiều): Nếu thứ Ba không được thì khi nào tiện cho anh?\nMarco Villalobos (3:17 chiều): Từ thứ Tư trở đi lúc nào cũng được.\nAlberto Alvarez (3:20 chiều): Vậy tôi sẽ liên hệ với giám sát viên xem chị ấy có thể gặp vào thứ Tư không.\nMarco Villalobos (3:21 chiều): Được. Giám sát viên tên là gì, và tôi sẽ gặp chị ấy ở đâu?\nAlberto Alvarez (3:22 chiều): Chị ấy tên là Gabriela Guzman, văn phòng của chị ấy ở tầng hai của bến xe buýt."
+    }
+   ],
+   "qs": {
+    "156": {
+     "q": "Những người nhắn tin nhiều khả năng làm trong ngành nào?",
+     "opts": [
+      "Truyền thông",
+      "Bán lẻ",
+      "Vận tải",
+      "Xây dựng"
+     ]
+    },
+    "157": {
+     "q": "Lúc 3:15 chiều, nhiều khả năng anh Villalobos có ý gì khi viết \"That won't work\"?",
+     "opts": [
+      "Anh không rảnh vào thứ Ba.",
+      "Văn phòng sẽ đóng cửa mọi ngày trong tuần tới.",
+      "Anh không hứng thú với công việc ở Bến xe buýt Trung tâm.",
+      "Chị Guzman không có mặt ở văn phòng vào các ngày thứ Ba."
+     ]
+    }
+   }
+  },
+  "158-160": {
+   "docs": [
+    {
+     "title": "Thông báo",
+     "text": "Buổi thuyết trình New Horizons thường niên của Hội Thăm dò Khoáng sản Đông Nam Á\nMột tháng nữa, Tiến sĩ Ian Pemberton sẽ trình bày bài thuyết trình New Horizons được mong đợi từ lâu. Buổi thuyết trình do Hội Thăm dò Khoáng sản Đông Nam Á (SAPS) tài trợ. [1] Tiến sĩ Pemberton đã được nhiều công ty khai khoáng danh tiếng tuyển dụng trong thời gian tìm kiếm các lớp trầm tích giàu kim loại dưới đáy biển sâu. [2] Ông sẽ kể lại những trải nghiệm của mình trong bài nói chuyện có tựa đề \"Những chân trời mới trong khai khoáng biển sâu.\" [3]\nTrong công việc của mình, Tiến sĩ Pemberton tìm kiếm trầm tích biển sâu giàu coban và niken, những kim loại hiện có nhu cầu cao để sản xuất thiết bị công nghệ cao. [4] Ông sẽ bàn về những thiết bị tinh vi cần có để thu hồi trầm tích ở ngoài khơi xa. Sau đó ông sẽ bàn về cách chúng được tinh luyện trên bờ để tách lấy kim loại. Bài nói chuyện của ông hứa hẹn sẽ hấp dẫn tất cả những ai quan tâm đến nguồn khoáng sản dồi dào của các đại dương trên thế giới.\nDate: 25 January\nGiờ: 17:00\nĐịa điểm: Australasian Mining Consortium, Perth, Tây Úc\nPhí vào cửa: AUS $40 (hội viên), AUS $50 (người không phải hội viên)\nHiện đã có thể đăng ký trên trang web của SAPS. Thời gian đăng ký kéo dài đến hết ngày 18 tháng 1."
+    }
+   ],
+   "qs": {
+    "158": {
+     "q": "Có thể suy ra điều gì về diễn giả của sự kiện?",
+     "opts": [
+      "Ông sống ở Tây Úc.",
+      "Ông từng làm việc ở nhiều châu lục khác nhau.",
+      "Ông là hội viên của tổ chức SAPS.",
+      "Ông có rất nhiều kinh nghiệm trong ngành khai khoáng."
+     ]
+    },
+    "159": {
+     "q": "Tiến sĩ Pemberton sẽ KHÔNG đề cập chủ đề nào?",
+     "opts": [
+      "Cách thu hồi vật liệu từ những địa điểm xa ngoài biển",
+      "Cách chọn công nghệ cho việc khai khoáng ngoài khơi",
+      "Cách xây nhà ở ngoài khơi cho nhân viên",
+      "Cách xử lý vật liệu để tách lấy kim loại"
+     ]
+    },
+    "160": {
+     "q": "Câu sau phù hợp nhất với vị trí nào trong các vị trí được đánh dấu [1], [2], [3] và [4]? \"Tất cả các công ty khai khoáng này đều thuê ông tìm kiếm ở Nam Thái Bình Dương.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "161-163": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Giấc mơ của một cặp vợ chồng đang thành hiện thực\nTEMPER HILLS (8 tháng 3)—Một cặp vợ chồng địa phương có gắn bó với ngành nhà hàng đang tiến gần thêm một bước tới việc biến giấc mơ thành hiện thực, đồng thời mang đến cho khu phố của họ một địa điểm dành cho mọi lứa tuổi.\nJuan và Sheri Mendoza gặp nhau lần đầu cách đây mười lăm năm tại một nhà hàng ở trung tâm thành phố, nơi chị làm trong bếp còn anh là nhân viên phục vụ. Về sau họ chuyển sang các ngành khác nhưng luôn muốn quay lại ngành dịch vụ ăn uống. Nay đã kết hôn và có hai con đang tuổi đi học, họ nhận thấy rõ là có quá ít lựa chọn khi đưa gia đình đi ăn ngoài. \"Chúng tôi rất thích đi ăn tối bên ngoài, nhưng phải thừa nhận là nhà hàng cao cấp có thể khá đắt. Còn đồ ăn nhanh thì cũng được, nhưng chúng tôi muốn có thêm những lựa chọn lành mạnh hơn.\"\nÝ tưởng xây một khu xe bán đồ ăn ngoài trời ở khu vực Temper Hills nảy ra khi anh chị Mendoza đi thăm bạn bè ở Seattle và rất thích chuyến ghé chơi Munch Park của thành phố đó. Anh Mendoza nói: \"Chúng tôi biết ngay rằng mô hình này sẽ thành công ở thị trấn của mình. Chúng tôi có những khoảng không gian rộng thoáng tuyệt vời, và mọi người rất thích thử những món ăn mới và đa dạng.\" Họ trở về nhà, xin các giấy phép cần thiết và bắt tay vào chuẩn bị mặt bằng. Khu này sẽ có chỗ cho tối đa mười xe bán đồ ăn với nhiều nền ẩm thực và món ăn khác nhau, từ món Hy Lạp đến món Trung Quốc và từ salad đến kem. Hai vợ chồng đã có được cam kết của bốn người bán đồ ăn lưu động được ưa chuộng, và đang đàm phán với một số người khác nữa. Các xe sẽ đỗ quanh rìa khu đất, còn chỗ ngồi sẽ được bố trí ở khu vực trung tâm. Trong kế hoạch còn có một sân chơi trẻ em và một sân khấu cao nơi các nhạc công địa phương có thể biểu diễn trực tiếp.\nCư dân địa phương rất hào hứng với dự án kinh doanh mới này. \"Khu ẩm thực ngoài trời này sẽ biến Temper Hills thành một nơi đáng ghé thăm. Nó rất tốt cho cả các cơ sở kinh doanh địa phương lẫn các gia đình,\" Marina Zacharuk, người sống và làm việc trong khu phố, cho biết. Lễ khai trương khu này dự kiến diễn ra vào đầu tháng 6."
+    }
+   ],
+   "qs": {
+    "161": {
+     "q": "Bài báo chủ yếu nói về điều gì?",
+     "opts": [
+      "Các giấy phép cần có cho một dự án xây dựng",
+      "Việc lập ra một cơ sở kinh doanh mới ở địa phương",
+      "Sự phát triển của một cửa hàng thực phẩm tốt cho sức khoẻ",
+      "Những thay đổi trong thực đơn của một nhà hàng"
+     ]
+    },
+    "162": {
+     "q": "Điều gì đã gợi cảm hứng cho kế hoạch của anh chị Mendoza?",
+     "opts": [
+      "Một buổi biểu diễn âm nhạc",
+      "Một nhà hàng trong khu phố",
+      "Một chuyến tham quan các công viên trong vùng",
+      "Một kỳ nghỉ ở thành phố khác"
+     ]
+    },
+    "163": {
+     "q": "Bài ngụ ý điều gì về khu đất ở Temper Hills?",
+     "opts": [
+      "Nó ở gần một sân chơi trẻ em được ưa chuộng.",
+      "Nó ở gần một bến xe buýt trung tâm.",
+      "Nó sẽ có cả đồ ăn lẫn hoạt động giải trí.",
+      "Nó sẽ có bãi đỗ xe được mở rộng."
+     ]
+    }
+   }
+  },
+  "164-167": {
+   "docs": [
+    {
+     "title": "Thông báo nội bộ",
+     "text": "THÔNG BÁO NỘI BỘ\nTo: All Staff\nFrom: Francis Pech, Training Director\nDate: March 1\nChủ đề: Thông tin cập nhật\nChào buổi sáng!\nTôi muốn dành ít phút để cảm ơn tất cả các bạn vì đã làm việc xuất sắc trong năm nay. Công ty Lợp mái Sabal Palms vừa có một năm thành công nhất từ trước đến nay, lượng khách hàng và doanh thu của chúng ta vẫn tiếp tục tăng. [1] Sự tăng trưởng này sẽ không thể có được nếu thiếu nỗ lực của những nhân viên xuất sắc đang làm việc tại đây. Vì lý do này, tôi vui mừng thông báo việc triển khai một chương trình ghi nhận nhân viên trên toàn công ty. Mỗi tháng, chúng ta sẽ tôn vinh các nhân viên theo những hạng mục sau: an toàn nơi làm việc, dịch vụ khách hàng, ý tưởng sáng tạo và cải tiến quy trình.\n[2] Hạn nộp đề cử là cuối giờ làm việc ngày thứ Tư của tuần thứ hai mỗi tháng, và một người được vinh danh ở mỗi hạng mục sẽ được công bố vào thứ Sáu cuối cùng của tháng. Cuối mỗi quý, tất cả những người được vinh danh sẽ được mời dự một bữa tiệc trưa do công ty đặt dịch vụ phục vụ. [3]\nVui lòng nộp đề cử cho nhóm được vinh danh đầu tiên chậm nhất vào thứ Tư, 10 tháng 3. [4] Các bạn có thể truy cập mẫu đơn trên trang web nội bộ của chúng ta. Trong đơn, hãy nhớ nêu ví dụ cụ thể cho thấy người được bạn đề cử đáp ứng các tiêu chí đã liệt kê như thế nào."
+    }
+   ],
+   "qs": {
+    "164": {
+     "q": "Chủ đề chính của thông báo nội bộ là gì?",
+     "opts": [
+      "Một kế hoạch tăng doanh thu của công ty",
+      "Thông tin về một chương trình tri ân",
+      "Các chỉnh sửa trong sổ tay an toàn nơi làm việc",
+      "Chi tiết về một buổi đào tạo sắp tới"
+     ]
+    },
+    "165": {
+     "q": "Theo thông báo nội bộ, điều gì sẽ diễn ra vào thứ Sáu cuối cùng của tháng 3?",
+     "opts": [
+      "Những người được vinh danh sẽ được công bố.",
+      "Thể lệ một cuộc thi sẽ được công bố.",
+      "Một buổi đào tạo sẽ diễn ra.",
+      "Hạn nộp đề cử sẽ được gia hạn."
+     ]
+    },
+    "166": {
+     "q": "Những người quan tâm được đề nghị phản hồi thông báo nội bộ bằng cách nào?",
+     "opts": [
+      "Bằng cách nộp một mẫu đơn trực tuyến",
+      "Bằng cách liên hệ nhân viên chăm sóc khách hàng",
+      "Bằng cách hẹn gặp giám đốc đào tạo",
+      "Bằng cách cho biết món ăn trưa mình muốn"
+     ]
+    },
+    "167": {
+     "q": "Câu sau đây phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? \"Sự kiện này sẽ được tổ chức tại căng tin của công ty.\"",
+     "opts": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ]
+    }
+   }
+  },
+  "168-171": {
+   "docs": [
+    {
+     "title": "Trao đổi trực tuyến",
+     "text": "Audrey Li (1:12 chiều): Mọi người trong nhóm đã làm việc rất vất vả! Sao chúng ta không lên kế hoạch làm gì đó vui vui cho thứ Sáu nhỉ?\nSid McCall (1:51 chiều): Tổ chức một buổi tối chơi trò chơi cùng nhau cũng hay, hoặc chúng ta có thể ra ngoài hát karaoke.\nOscar Shah (2:06 chiều): Tôi thích làm gì đó thư giãn hơn.\nSid McCall (2:57 chiều): Xem phim ngoài trời thì sao? Đó có thể là một cách tuyệt vời để mọi người xả hơi.\nAudrey Li (3:03 chiều): Ồ, cho tôi tham gia với! Làm sao chúng ta tìm được màn chiếu phim?\nOscar Shah (3:15 chiều): Sumayyah Blanchard ở phòng Kế toán hay tổ chức các sự kiện ngoài trời ở công viên gần nhà cô ấy, nên có thể cô ấy biết cách. Tôi cũng có thể gọi điện cho một vài cơ sở kinh doanh trong vùng. Chiếu phim ở đâu thì tốt nhất?\nAudrey Li (3:23 chiều): Chúng ta có thể chiếu ở bên ngoài, trong khoảng sân.\nSid McCall (3:32 chiều): Quá hợp lý!\nOscar Shah (3:33 chiều): Chúng ta cũng nên nghĩ đến việc chuẩn bị ít đồ ăn nhẹ và đồ uống. Tôi có thể xin phê duyệt để mua những thứ này."
+    }
+   ],
+   "qs": {
+    "168": {
+     "q": "Nhiều khả năng nhóm đang lên kế hoạch cho điều gì?",
+     "opts": [
+      "Một bữa tiệc mừng lễ",
+      "Một buổi xem phim",
+      "Một chuyến khám phá nơi hoang dã",
+      "Một buổi dã ngoại theo chủ đề"
+     ]
+    },
+    "169": {
+     "q": "Lúc 3:03 chiều, nhiều khả năng chị Li có ý gì khi viết \"Oh, count me in\"?",
+     "opts": [
+      "Chị thích hát karaoke.",
+      "Chị Blanchard đồng ý với một kế hoạch.",
+      "Ý tưởng của anh McCall là một ý tưởng hay.",
+      "Chị cho rằng số người tham dự sẽ tăng."
+     ]
+    },
+    "170": {
+     "q": "Chị Li đề xuất nhóm làm gì?",
+     "opts": [
+      "Tụ họp ở một không gian ngoài trời",
+      "Liên hệ các cơ sở kinh doanh trong vùng",
+      "Cùng nhau chơi trò chơi",
+      "Chuẩn bị đồ ăn và đồ uống"
+     ]
+    },
+    "171": {
+     "q": "Nhiều khả năng ai sẽ lo đồ ăn cho sự kiện?",
+     "opts": [
+      "Chị Blanchard",
+      "Anh McCall",
+      "Chị Li",
+      "Anh Shah"
+     ]
+    }
+   }
+  },
+  "172-175": {
+   "docs": [
+    {
+     "title": "E-mail",
+     "text": "To: All Members\nFrom: yashe@easterncanadawritersgroup.org.ca\nDate: 17 February\nChủ đề: Cơ hội viết bài tự do\n\nChào mọi người! Tôi chỉ muốn báo để mọi người biết rằng Go Around Canada hiện đang nhận bài gửi đến. Đây là một tạp chí địa phương chuyên đăng các bài viết về du lịch bằng xe nhà di động, những chuyến khám phá ngoài trời và lối sống nay đây mai đó. Tuy các bài chính của họ do nhân viên toà soạn viết, thỉnh thoảng họ dùng bài của cây bút tự do cho các chuyên mục, trong đó có \"Tell It Your Way\" và \"Review It\". Với mục \"Tell It Your Way\", hiện họ đang tìm những bài viết kể trải nghiệm cá nhân về bất cứ điều gì phù hợp với chủ đề trọng tâm của tạp chí và được họ cho là sẽ thú vị với độc giả. Với mục \"Review It\", họ đặc biệt quan tâm đến các bài đánh giá khu cắm trại, sự kiện, điểm thu hút khách du lịch và địa điểm du lịch.\nNếu bạn muốn viết cho Go Around Canada, hãy nhớ đọc vài số của tạp chí để tìm hiểu loại nội dung mà tạp chí đăng và văn phong của các bài viết. Để xem hướng dẫn gửi bài, hãy vào trang web theo đường dẫn sau: https://www.goaroundcanada.ca/submissions.\nTuy mức nhuận bút cho người viết tương đối thấp, đây là một tạp chí được đọc rộng rãi và là nơi tốt để được đăng bài.\nChúc mọi người may mắn!\nYumiko Ashe\nNhóm Người viết Miền Đông Canada"
+    }
+   ],
+   "qs": {
+    "172": {
+     "q": "Các bài chính trong tạp chí khác với các chuyên mục như thế nào?",
+     "opts": [
+      "Chúng do nhân viên toà soạn viết.",
+      "Chúng mô tả các điểm thu hút khách du lịch.",
+      "Chúng có những câu chuyện hư cấu.",
+      "Chúng chỉ được đăng mỗi quý một lần."
+     ]
+    },
+    "173": {
+     "q": "Từ \"focus\" ở đoạn 1, dòng 6, gần nghĩa nhất với",
+     "opts": [
+      "chất lượng",
+      "trung tâm",
+      "chủ đề",
+      "đơn đăng ký"
+     ]
+    },
+    "174": {
+     "q": "Điều gì được nhắc đến về Go Around Canada?",
+     "opts": [
+      "Đây là một ấn phẩm mới.",
+      "Tạp chí giảm giá cho người đặt mua dài hạn.",
+      "Tạp chí trả nhuận bút cao cho người viết chuyên mục.",
+      "Tạp chí đăng những bài viết về trải nghiệm cá nhân."
+     ]
+    },
+    "175": {
+     "q": "Cô Ashe khuyên người viết làm gì?",
+     "opts": [
+      "Đến một khu cắm trại gần đó",
+      "Đọc một số bài viết",
+      "Gửi ảnh kèm bài viết",
+      "Lưu ý một số thay đổi trong bản hướng dẫn"
+     ]
+    }
+   }
+  },
+  "176-180": {
+   "docs": [
+    {
+     "title": "Phiếu đóng gói",
+     "text": "PHIẾU ĐÓNG GÓI - The Record Emporium\nNgày giao hàng: 17 tháng 4\nNhân viên kinh doanh: Wolfgang Hoffmann\nDeliver\nGiao đến: Pietro Ricci, Chủ cửa hàng, Rock & Roll Vinyl, 213 Via Romana, Palermo 90123, Ý\nMã hàng | Nghệ sĩ | Tên album | Loại | Số lượng\nA231 | The What | Where is the Night? | LP | 5\nB256 | The Creases | Bottom Feeders | CD | 5\nC315 | Cold Tuna | Sushi for Everybody! | LP | 5\nN582 | Undeciphered Runes | Lyrical Lances | LP | 5"
+    },
+    {
+     "title": "E-mail",
+     "text": "To: Wolfgang Hoffmann <whoffmann@therecordemporium.de>\nFrom: Pietro Ricci <pricci@rockandrollvinyl.it>\nDate: 28 April\nChủ đề: Một vài câu hỏi\n\nKính gửi ông Hoffmann:\nLô đĩa nhạc mới nhất của chúng tôi đã về vào ngày 17 tháng 4, và khi xem qua hàng, tôi nhận thấy bìa album của hai bản Lyrical Lances đã bị hỏng trong lúc vận chuyển. Ông vui lòng gửi cho chúng tôi hàng thay thế sớm nhất có thể được không?\nNgoài ra, có rất nhiều người quan tâm đến album Bottom Feeders. Ông có thể gửi cho tôi năm đĩa than để bổ sung vào số CD chúng tôi vừa nhận và xuất hoá đơn cho tôi như thường lệ được không? Chúng tôi dự định sắp xếp các đĩa CD và album đĩa than để tạo thành những góc trưng bày ở cửa kính.\nĐồng sự của tôi, Carla Bianchi, sẽ rời Palermo để phụ trách cửa hàng thứ hai mà chúng tôi sắp mở ở Taranto. Từ nay về sau, ông sẽ nhận được đơn đặt hàng giao đến địa điểm mới từ cô ấy cũng như từ tôi. Nhân tiện, The Creases là ban nhạc yêu thích của cô Bianchi, nên tôi chắc chắn cô ấy sẽ trưng bày đĩa của họ thật nổi bật ở Taranto.\nTrân trọng, Pietro Ricci, Chủ cửa hàng, Rock & Roll Vinyl"
+    }
+   ],
+   "qs": {
+    "176": {
+     "q": "Vì sao ông Ricci xin thêm bản Lyrical Lances?",
+     "opts": [
+      "Đĩa này đã bán hết.",
+      "Một số bản của album bị hỏng khi về đến nơi.",
+      "Ông đã nhận nhiều đơn đặt đĩa đó.",
+      "Ông dự đoán nhu cầu với đĩa đó sẽ tăng."
+     ]
+    },
+    "177": {
+     "q": "Trong e-mail, ở đoạn 2, dòng 3, cụm \"make up\" gần nghĩa nhất với",
+     "opts": [
+      "tạo thành",
+      "giải quyết",
+      "đền bù",
+      "ứng biến"
+     ]
+    },
+    "178": {
+     "q": "Nhiều khả năng cô Bianchi là ai?",
+     "opts": [
+      "Trợ lý giám đốc",
+      "Nhân viên công ty chuyển nhà",
+      "Người tổ chức sự kiện",
+      "Quản lý cửa hàng"
+     ]
+    },
+    "179": {
+     "q": "Trong e-mail, điều gì đang được lên kế hoạch ở Taranto?",
+     "opts": [
+      "Một bến bốc dỡ hàng",
+      "Một quán cà phê Internet",
+      "Một địa điểm hoà nhạc",
+      "Một cửa hàng bán lẻ"
+     ]
+    },
+    "180": {
+     "q": "Ông Ricci nghĩ cô Bianchi sẽ thích mặt hàng nào?",
+     "opts": [
+      "A231",
+      "B256",
+      "C315",
+      "N582"
+     ]
+    }
+   }
+  },
+  "181-185": {
+   "docs": [
+    {
+     "title": "Quảng cáo tuyển dụng",
+     "text": "Quảng cáo tuyển dụng\nMusemark, Inc., có trụ sở tại Las Vegas, lên kế hoạch và tổ chức các lễ hội âm nhạc mùa hè tại một số thành phố chọn lọc trên cả nước. Hiện nay, chúng tôi đang tìm những ứng viên có kỹ năng để làm thực tập sinh hỗ trợ Lễ hội Âm nhạc Wonderland ở Austin, Texas. Sự kiện được yêu thích này mỗi năm thu hút hàng nghìn người đến miền trung Texas để nghe nhạc thuộc nhiều thể loại. Năm nay sự kiện sẽ diễn ra từ ngày 29 tháng 7 đến ngày 31 tháng 7. Thực tập sinh có thể làm việc từ xa, hỗ trợ các giám đốc kế hoạch, người mời nghệ sĩ và người nghiên cứu thị trường cho đến khi sự kiện bắt đầu.\nYêu cầu bắt buộc\nHiện đang theo học một chương trình kinh doanh hoặc marketing tại một trường đại học\nCó một ít kinh nghiệm lên kế hoạch sự kiện, marketing âm nhạc và/hoặc mời nghệ sĩ biểu diễn\nCó thể làm việc toàn thời gian từ ngày 1 tháng 5 đến ngày 1 tháng 8\nCó thể có mặt tại chỗ trong thời gian diễn ra sự kiện\nĐể ứng tuyển, hãy gửi sơ yếu lý lịch qua e-mail cho Mary Ishibashi theo địa chỉ m.ishibashi@musemarkinc.com."
+    },
+    {
+     "title": "E-mail",
+     "text": "To: Mary Ishibashi <m.ishibashi@musemarkinc.com>\nFrom: Lyla Berry <l.berry@mymail.com>\nDate: April 1\nChủ đề: Cơ hội thực tập\n\nKính gửi cô Ishibashi,\nTôi viết thư này để bày tỏ mong muốn được làm việc tại Lễ hội Âm nhạc Wonderland ở Austin. Học kỳ trước, tôi đã học một lớp marketing tại một trường đại học địa phương và rất thích. Tôi luôn khao khát được làm việc trong ngành âm nhạc. Tôi nghĩ kỳ thực tập này sẽ là một cơ hội tuyệt vời đối với tôi. Tôi xin gửi kèm một bản sơ yếu lý lịch của mình.\nTôi muốn nhấn mạnh những kinh nghiệm mà tôi có thể đóng góp cho một vị trí tại Musemark, Inc., vì tôi đã làm tình nguyện ở nhiều lễ hội âm nhạc trong những năm qua, cũng như viết thông cáo báo chí và tài liệu marketing cho một địa điểm biểu diễn âm nhạc ở Seattle này. Tuy không sống ở Austin, tôi đã dự Lễ hội Âm nhạc Wonderland trong hai năm vừa qua và rất muốn được tham gia lên kế hoạch cho sự kiện tuyệt vời này. Tôi mong nhận được hồi âm từ cô và biết thêm về nhu cầu của quý công ty trong mùa hè này.\nTrân trọng, Lyla Berry"
+    }
+   ],
+   "qs": {
+    "181": {
+     "q": "Musemark, Inc. là loại hình doanh nghiệp nào?",
+     "opts": [
+      "Một công ty xuất bản âm nhạc",
+      "Một công ty du lịch",
+      "Một công ty tổ chức sự kiện",
+      "Một dịch vụ giới thiệu việc làm"
+     ]
+    },
+    "182": {
+     "q": "Điều gì đúng về Musemark, Inc.?",
+     "opts": [
+      "Công ty có trụ sở chính tại Austin.",
+      "Công ty có văn phòng trên khắp cả nước.",
+      "Công ty có hơn 1.000 nhân viên.",
+      "Công ty đang tuyển các vị trí tạm thời."
+     ]
+    },
+    "183": {
+     "q": "Theo quảng cáo tuyển dụng, kỳ thực tập sẽ bắt đầu khi nào?",
+     "opts": [
+      "Vào ngày 1 tháng 5",
+      "Vào ngày 29 tháng 7",
+      "Vào ngày 31 tháng 7",
+      "Vào ngày 1 tháng 8"
+     ]
+    },
+    "184": {
+     "q": "Trong e-mail, cô Berry nhấn mạnh yêu cầu nào của quảng cáo tuyển dụng?",
+     "opts": [
+      "Yêu cầu 1",
+      "Yêu cầu 2",
+      "Yêu cầu 3",
+      "Yêu cầu 4"
+     ]
+    },
+    "185": {
+     "q": "Cô Berry cho biết điều gì trong e-mail?",
+     "opts": [
+      "Cô hy vọng được theo nghề trong ngành âm nhạc.",
+      "Cô hiện đang dự Lễ hội Âm nhạc Wonderland.",
+      "Cô từng làm việc cho Musemark, Inc.",
+      "Cô vào đại học cách đây hai năm."
+     ]
+    }
+   }
+  },
+  "186-190": {
+   "docs": [
+    {
+     "title": "Bài báo",
+     "text": "Điểm đến mới đáng mừng cho người yêu sách quốc tế\nFUNABASHI (21 tháng 5)—Ngày nay, các hiệu sách truyền thống đang đối mặt với sự cạnh tranh gay gắt từ những nhà bán sách trực tuyến có nhiều lựa chọn sách với giá giảm. Ngoài ra còn có sự tiện lợi khi mua sách trên mạng và được giao đến tận nơi nhanh chóng.\nDù mua sắm trực tuyến có nhiều tiện lợi, các hiệu sách truyền thống vẫn nắm giữ một thị phần quan trọng. Một cách mà các hiệu sách truyền thống giữ được lòng trung thành của khách hàng là mang đến trải nghiệm trực tiếp vượt trội. Một hiệu sách sắp khai trương ở Funabashi dự định làm đúng điều đó.\n\"Không gì sánh được với cơ hội trò chuyện trực tiếp với các tác giả, những người yêu sách khác và đội ngũ bán hàng am hiểu,\" Noriko Sakamoto, chủ hiệu sách mới The Hard Copy, giải thích. Cô Sakamoto cho biết: \"Việc cửa hàng của chúng tôi mang đến cơ hội làm điều đó bằng tiếng Nhật, tiếng Anh và các ngôn ngữ khác chỉ càng khiến điều này thú vị hơn.\"\nGiải thích thêm về ý tưởng này, cô Sakamoto nói thêm: \"Để hình thành sự gắn bó sâu sắc về mặt cảm xúc với những cuốn sách hay, việc giao lưu trực tiếp với những người yêu sách khác rất hữu ích. Các hiệu sách truyền thống có bầu không khí vượt xa việc ngồi nhìn chằm chằm vào các thiết bị điện tử.\"\nHiệu sách sẽ có Redat, một quán cà phê phục vụ cà phê từng đoạt giải, bánh ngọt cùng các món súp rau củ và súp gà đậm đà. Ngoài ra, The Hard Copy sẽ tổ chức các buổi đọc sách và những sự kiện khác trong một không gian ấm cúng."
+    },
+    {
+     "title": "Quảng cáo",
+     "text": "The Hard Copy\nCách Ga xe lửa Trung tâm hai dãy phố về phía tây / Funabashi / Tỉnh Chiba\nLễ khai trương của chúng tôi vào ngày 5 tháng 6 sẽ có những ưu đãi độc đáo. Các điểm nổi bật gồm:\nNhiều giải bốc thăm cho khách đến dự\nBốc thăm trúng sách mỗi ngày trong tuần đầu tiên\nCơ hội dùng thử miễn phí tất cả các món của quán cà phê\nCơ hội gặp gỡ một số tác giả địa phương và mua sách của họ\nChúng tôi cũng tổ chức các buổi thảo luận sách hằng tháng bằng tiếng Anh. Giờ kể chuyện đầu tiên cho trẻ em là vào ngày 6 tháng 6. Vào thứ Bảy, 17 tháng 6, Emiko Hashimoto sẽ có buổi trò chuyện tác giả lúc 10:00 sáng. Vào Chủ nhật, 18 tháng 6, chúng tôi sẽ phát kẹp đánh dấu sách miễn phí cho 100 khách hàng đầu tiên."
+    },
+    {
+     "title": "Đánh giá của khách hàng",
+     "text": "Đánh giá của khách hàng\nAlice Kawasaki, 27 tháng 6\nTôi đã ghé The Hard Copy vào tháng 6 và thấy nơi này thật thú vị. Chủ cửa hàng đã thành công trong việc tạo nên bầu không khí cuốn hút và cung cấp một số lượng đầu sách ngoại ngữ ấn tượng. Tôi đã mua vài cuốn sách mới và rất thích buổi trò chuyện tác giả của Emiko Hashimoto.\nKhi tôi hỏi nhân viên về vài cuốn sách tôi định mua, người đầu tiên không giúp được gì nhiều. Kiến thức của anh ấy về tiểu thuyết lịch sử khá hạn chế. May mắn là một nhân viên khác biết rất nhiều về thể loại này, và cô ấy đã giới thiệu một cuốn tiểu thuyết mới mà tôi đọc rất thích."
+    }
+   ],
+   "qs": {
+    "186": {
+     "q": "Bài báo cho thấy một lý do khách hàng mua sách trên mạng là gì?",
+     "opts": [
+      "Họ có thể tham gia trò chuyện trực tuyến về các tác giả yêu thích.",
+      "Họ muốn chi ít tiền hơn.",
+      "Họ cần mua sách không còn được in nữa.",
+      "Họ sống xa các hiệu sách."
+     ]
+    },
+    "187": {
+     "q": "Theo cô Sakamoto, điều gì khiến cửa hàng của cô độc đáo?",
+     "opts": [
+      "Số lượng sách của các tác giả địa phương",
+      "Sự đa dạng của các thiết bị điện tử được bán",
+      "Nhiều ngôn ngữ mà nhân viên bán hàng nói được",
+      "Các quyền lợi của chương trình khách hàng thân thiết"
+     ]
+    },
+    "188": {
+     "q": "Nhiều khả năng điều gì sẽ diễn ra tại lễ khai trương?",
+     "opts": [
+      "Sẽ có bốc thăm trúng vé dự một sự kiện sắp tới.",
+      "Mỗi lần mua hàng sẽ được tặng kèm kẹp đánh dấu sách.",
+      "Trẻ em sẽ được tham dự giờ kể chuyện.",
+      "Khách hàng sẽ được mời dùng thử súp miễn phí."
+     ]
+    },
+    "189": {
+     "q": "Nhiều khả năng cô Kawasaki đã ghé The Hard Copy khi nào?",
+     "opts": [
+      "Vào ngày 5 tháng 6",
+      "Vào ngày 12 tháng 6",
+      "Vào ngày 17 tháng 6",
+      "Vào ngày 18 tháng 6"
+     ]
+    },
+    "190": {
+     "q": "Cô Kawasaki đã gặp vấn đề gì tại The Hard Copy?",
+     "opts": [
+      "Một nhân viên không hiểu biết đủ về một số loại sách.",
+      "Cách bài trí của cửa hàng không đẹp mắt.",
+      "Cửa hàng có quá ít sách tiểu thuyết lịch sử.",
+      "Một nhân viên đã giới thiệu một cuốn sách viết dở."
+     ]
+    }
+   }
+  },
+  "191-195": {
+   "docs": [
+    {
+     "title": "Tờ rơi",
+     "text": "Pump It Up Fitness\nMở cửa hằng ngày, 7:00 sáng–10:00 tối\nBạn đã sẵn sàng rèn luyện thân thể mà vẫn vui chưa? Trong thời gian có hạn, chúng tôi dành cho khách hàng mới một tuần sử dụng miễn phí, không giới hạn các cơ sở vật chất và lớp thể dục nhóm của chúng tôi.\nHãy rủ một người bạn đến tập cùng trong lần đầu tiên, và chúng tôi sẽ kéo dài thời gian hội viên dùng thử của cả hai bạn thành hai tuần thay vì một tuần.\nLớp | Lịch học\nThể dục nhịp điệu với bục (Step Aerobics) | Thứ Hai, 6:30 tối\nRèn luyện cường độ cao (Boot Camp) | Thứ Bảy, 8:00 sáng\nKickboxing | Thứ Tư, 7:30 tối\nGiãn cơ và săn chắc cơ thể (Stretch and Tone) | Chủ nhật, 11:00 sáng\nHãy truy cập www.pumpitupfitness.com để giữ chỗ trong một lớp nhóm ngay hôm nay; số chỗ có hạn."
+    },
+    {
+     "title": "Đánh giá trực tuyến 1",
+     "text": "http://www.pumpitupfitness.com/reviews\nNhân viên của Pump It Up Fitness thân thiện và nhiệt tình giúp đỡ, và tất cả dụng cụ tập đều hoạt động tốt. Tôi đã mong có chút thời gian một mình để giãn cơ và nâng tạ, nhưng tiếc là lớp boot camp đã chiếm hết phòng tập với tiếng nhạc ồn ào và các bài tập luân phiên của họ.\nTôi hiểu lớp boot camp được nhiều người ưa chuộng, nhưng tôi chỉ muốn yên tĩnh tập một mình. Nếu bạn là người thích trò chuyện, nhảy múa và gặp gỡ người mới khi tập thể dục, có thể bạn sẽ thích môi trường ở Pump It Up Fitness hơn tôi.\n— Rebecca Meza"
+    },
+    {
+     "title": "Đánh giá trực tuyến 2",
+     "text": "Bạn tôi đã đưa tôi đến một lớp Stretch and Tone tại Pump It Up Fitness, và tôi lập tức mê ngay môi trường vui vẻ, thân thiện ở đây. Sau buổi học, tôi có nói với người hướng dẫn, Bethany, rằng ngay hôm sau tôi sẽ rời thành phố cho một chuyến đi dài một tháng. Cô ấy lập tức đề nghị hoãn việc kích hoạt gói hội viên dùng thử của tôi cho đến khi tôi đi du lịch về. Tôi vừa ngạc nhiên vừa vui mừng!\nNgay sau khi tôi đi nghỉ về, Bethany đã gửi cho tôi một lời nhắc thân thiện để kích hoạt gói dùng thử miễn phí. Cô ấy cũng đảm bảo để tôi không gặp khó khăn gì khi đăng ký buổi học tiếp theo. Tôi thật sự chưa từng gặp đội ngũ nhân viên phòng tập nào nhiệt tình hơn thế, và tôi rất háo hức được tiếp tục làm hội viên của Pump It Up Fitness.\n— Leon Conway"
+    }
+   ],
+   "qs": {
+    "191": {
+     "q": "Theo tờ rơi, lớp nào học vào các ngày thứ Tư?",
+     "opts": [
+      "Thể dục nhịp điệu với bục",
+      "Kickboxing",
+      "Rèn luyện cường độ cao",
+      "Giãn cơ và săn chắc cơ thể"
+     ]
+    },
+    "192": {
+     "q": "Nhiều khả năng cô Meza đã đến phòng tập khi nào?",
+     "opts": [
+      "Vào tối thứ Hai",
+      "Vào tối thứ Tư",
+      "Vào sáng thứ Bảy",
+      "Vào sáng Chủ nhật"
+     ]
+    },
+    "193": {
+     "q": "Vì sao cô Meza khó có khả năng trở thành hội viên của Pump It Up Fitness?",
+     "opts": [
+      "Cô muốn tập ở một môi trường yên tĩnh hơn.",
+      "Cô đã có trải nghiệm không vui với một nhân viên.",
+      "Cô không giữ được chỗ trong lớp boot camp.",
+      "Cô mong phòng tập có dụng cụ chất lượng cao hơn."
+     ]
+    },
+    "194": {
+     "q": "Có thể hiểu điều gì về anh Conway?",
+     "opts": [
+      "Anh đã tham gia các lớp thể dục trong kỳ nghỉ.",
+      "Anh đủ điều kiện nhận gói hội viên dùng thử hai tuần.",
+      "Anh đã đổi kế hoạch du lịch vào phút chót.",
+      "Anh có một người bạn làm huấn luyện viên tại Pump It Up Fitness."
+     ]
+    },
+    "195": {
+     "q": "Theo bài đánh giá của anh Conway, huấn luyện viên đã làm gì?",
+     "opts": [
+      "Cô đã đổi giờ lớp Stretch and Tone.",
+      "Cô đã làm mẫu một số bài tập mới.",
+      "Cô đã gửi tiền hoàn lại các chi phí của anh.",
+      "Cô đã liên hệ với anh khi anh về nhà."
+     ]
+    }
+   }
+  },
+  "196-200": {
+   "docs": [
+    {
+     "title": "E-mail 1",
+     "text": "To: Rupert Tayag\nFrom: Jason Torres\nDate: June 11\nChủ đề: Bất động sản ở Blakemore Park\n\nChào Rupert,\nTôi hy vọng nhóm của anh có thể xử lý một vài vấn đề liên quan đến dự án trùng tu ngôi nhà của gia đình Delber ở Blakemore Park. Thứ nhất, hội đồng thành phố vừa ban hành bản hướng dẫn cập nhật về việc bảo tồn các bất động sản trong khu, nên chúng ta sẽ cần đưa vào mọi thay đổi có liên quan. Ngoài ra, chủ nhà đã yêu cầu chúng ta xây một khoảng sân hiên ngoài trời liền kề mặt sau của toà nhà. Cuối cùng, chúng ta được thông báo rằng màu sơn các đường viền bên ngoài phải đồng nhất với những toà nhà khác cùng tuổi trong khu Blakemore Park.\nÔng Delber sẽ tổ chức một sự kiện quan trọng vào ngày 22 tháng 8, vì vậy điều then chốt là mọi công việc phải hoàn thành trước ngày đó. Ngoài ra, đây là một dự án rất quan trọng đối với công ty kiến trúc của chúng ta, vì nó đánh dấu bước đầu chúng ta tham gia lĩnh vực bảo tồn công trình lịch sử. Tôi tin rằng anh và nhóm của anh sẽ nỗ lực hết mình để đảm bảo chúng ta không vượt ngân sách và hoàn thành dự án thành công."
+    },
+    {
+     "title": "E-mail 2",
+     "text": "To: Jason Torres\nFrom: Rupert Tayag\nDate: June 12\nChủ đề: RE: Bất động sản ở Blakemore Park\n\nChào Jason,\nCảm ơn tin nhắn của anh.\nChúng tôi đã xem lại bản hướng dẫn cập nhật và xác định chỉ có một vài khu vực sẽ bị ảnh hưởng. Tin tốt là cửa hàng sơn Filbert's trên phố Main có bán các loại sơn chúng ta cần cho dự án. Tôi đề xuất dùng màu nâu vừa hoặc nâu đậm cho đường viền, nhưng viền đỏ đậm cũng là một lựa chọn tốt. Tuy nhiên, phần gạch trang trí vốn là nét đặc trưng của ngôi nhà đó khá độc đáo. May mắn là chúng tôi tin mình đã tìm được một thợ thủ công ở Eastport am hiểu về gạch xây kiểu cổ.\nTôi cảm kích sự tin tưởng của anh dành cho nhóm chúng tôi."
+    },
+    {
+     "title": "Bài báo",
+     "text": "Blakemore Park (23 tháng 8)\nTối qua, Liên minh Nghệ thuật Blakemore đã tổ chức lễ khai mạc mùa hoạt động tại tư gia vừa được trùng tu ở Blakemore Park của Tim Delber, người bảo trợ nghệ thuật lâu năm. Ông đã giữ chức chủ tịch của Liên minh trong mười năm qua.\nKhách mời đã thưởng thức đồ ăn nhẹ và các tiết mục âm nhạc. Một trong những điểm nhấn của buổi tối là bài phát biểu của thợ xây gạch Thomas Graves, người có ông là Joshua từng tham gia xây ngôi nhà khi nó mới được dựng lên.\nCác sự kiện trong mùa tới gồm những buổi biểu diễn nhạc cổ điển, nhạc pop và nhạc jazz, cùng các chương trình múa và kịch."
+    }
+   ],
+   "qs": {
+    "196": {
+     "q": "Vì sao ông Torres gửi e-mail?",
+     "opts": [
+      "Để cung cấp chi tiết về một dự án",
+      "Để xin bản hướng dẫn cập nhật",
+      "Để thay đổi một lịch trình đã có",
+      "Để mời một đồng nghiệp đến dự sự kiện"
+     ]
+    },
+    "197": {
+     "q": "Ông Torres cho thấy điều gì về công ty kiến trúc?",
+     "opts": [
+      "Công ty muốn chuyển văn phòng đến Blakemore Park.",
+      "Công ty muốn tuyển một quản lý dự án mới.",
+      "Công ty không có nhiều kinh nghiệm về bảo tồn công trình lịch sử.",
+      "Công ty đã giúp hội đồng thành phố soạn bản hướng dẫn cập nhật."
+     ]
+    },
+    "198": {
+     "q": "Có thể hiểu điều gì về cửa hàng sơn Filbert's?",
+     "opts": [
+      "Cửa hàng có nhiều loại sơn hơn các cửa hàng khác gần đó.",
+      "Cửa hàng bán các màu sơn được dùng cho những ngôi nhà khác ở Blakemore Park.",
+      "Cửa hàng giúp khách hàng chọn màu sơn.",
+      "Cửa hàng bán nhiều loại vật liệu xây dựng."
+     ]
+    },
+    "199": {
+     "q": "Có thể hiểu điều gì về việc trùng tu?",
+     "opts": [
+      "Việc trùng tu bao gồm thay đổi kết cấu bên trong.",
+      "Việc trùng tu do hội đồng thành phố đặt làm.",
+      "Việc trùng tu cần thêm kinh phí.",
+      "Việc trùng tu đã hoàn thành đúng tiến độ."
+     ]
+    },
+    "200": {
+     "q": "Ông Delber là ai?",
+     "opts": [
+      "Giám đốc một nhóm nhạc địa phương",
+      "Chủ tịch Liên minh Nghệ thuật Blakemore",
+      "Một cựu thợ xây gạch",
+      "Thành viên một nhóm kịch"
+     ]
+    }
+   }
+  }
+ }
+}

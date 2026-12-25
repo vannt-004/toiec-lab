@@ -1,0 +1,30 @@
+# Từ ETS 2027 được giữ lại trong kho học, chọn tay từng từ (mỗi dòng nhiều từ, cách nhau bằng dấu ;).
+# Giữ khi: hay gặp trong đề TOEIC hoặc công việc thực tế, VÀ đáng học (nghĩa/cách dùng dễ sai, họ từ hay bị hỏi, cụm cố định).
+# Bỏ khi: quá cơ bản (company, hotel, employee, task), dù xuất hiện nhiều; từ quen chỉ giữ khi mang nghĩa khác thường (article = món đồ), chuyên ngành hẹp hoặc hiếm (daffodil, stone masonry), cụm tự suy ra nghĩa (picnic blanket).
+# Từ bị bỏ vẫn tra được và vẫn hiện trong từng bài nghe. Sửa file này rồi chạy lại build.py.
+
+# --- gặp ở rất nhiều đề, nghĩa hoặc cách dùng cần nắm
+likely; check; down; article; course
+be held; to go; series; highly
+counter; entry; consume; take on; study
+senior; be in; suit; badge; hike; reduction; row; shuttle
+
+# --- thường gặp
+attendant; convention; ease; examine; existing; point out
+impact; in business; trial; enterprise; entirely; expense report; fence
+report to; sales figures; time off; administrative; for-sale; optional; premises
+presenter; removal; set out; summit; generous; go with; law firm; look into; luncheon; no later than
+observation; recipient; technical support; turn out; wellness
+banquet; edition; flat; labor; lean; logistics; on schedule; primarily; steadily; unsure
+assembly line; beforehand; cart; depot; doorway; foot traffic; in full; in time for; measurement; nomination; set aside; walk through; work remotely
+
+# --- vừa phải, đúng ngữ cảnh TOEIC
+as long as; broadcast; consecutive; consistent; contrast; dispatch; editorial; head over; impression; module; pedestrian; polish; recreational; rotate; scope; securely; unfamiliar
+academic; analytics; at your earliest convenience; broaden; catch up; connect with; devote; dispose of; duration; engagement; examination; finalist; first thing; genuinely; going forward; grounds; hallway; identical; interact; keep in mind; keynote; modernize; negotiation; origin; out of order; overview; phase; signal; stockroom; take inventory; vacuum; venture; workload
+afford; audit; barrier; binder; by far; canopy; check into; commerce; considerably; consolidate; countertop; defective; desired; evidence; expansive; forum; hear back; ideally; incident; itemized; loading dock; manually; nonetheless; on short notice; one-on-one; overlook; pavilion; picturesque; pile; precise; price estimate; rake; reassurance; refresh; regardless of; repeat customer; roster; run through; sanitize; scheduling conflict; sensitive; shortlisted; sole; spill; storefront; suspend; sustain; take effect; take over; terrace; token; upon arrival; veterinary; wholesale
+alphabetical; appropriately; attribute; authorization; back up; beneath; beneficial; built-in; carpool; comprehensive; congestion; conservation; consistency; cord; devoted; digitize; display case; disposal; drawback; energetic; every other; frequency; given that; housekeeping; in light of; independently; intersection; largely; leftover; misplace; mode; moderate; motivated; on request; on the spot; outlet; patronage; production line; prospect; put up; quality control; reasonably priced; refurbishment; reimbursement form; renowned; rental agreement; round-trip; run low; scenic; self-service; sign-up sheet; spark; supervisory; supply closet; takeaway; trade fair; trial period; tuition; vibrant; withstand
+
+# --- ít gặp hơn trong kho đề hiện có nhưng là từ TOEIC / công việc quen thuộc
+account executive; accounts payable; artificial intelligence; at the latest; baggage claim; blueprint; breakdown; coincide; communal; compromise; considerable; contributor; crosswalk; cybersecurity; discretion; disrepair; divert; duplicate; energy-efficient; execute; exhibitor; festivity; firsthand; fiscal year; foreseeable; formation; in line with; in the process of; influx; infrastructure; integrate; interpersonal; lead up to; mandatory; market conditions; mentorship; metric; metropolitan; obstacle; occupancy; occupant; operating system; overhaul; overly; periodically; precaution; preservation; principal; professionalism; punctual; query; realistic; reconsider; registrant; reliance; reside; ribbon-cutting; robust; scattered; sparse; spectator; stipend; strategic; tackle; third-party; toll; tracking system; travel arrangement; unaware; unfavorable; veteran; wear and tear; workforce
+accidental; alleviate; as per; attain; belated; best-performing; budgetary; certificate of completion; compelling; compliant; concise; concurrent; contamination; control panel; conveyor belt; corporate card; cost-effective; current events; criterion; determination; detour; devise; diligence; disclosure; dramatically; e-commerce; enrich; erect; experimental; familiarity; first-come, first-served; free up; gently used; grace period; hesitant; housekeeper; imperative; inaccessible; interfere; intuitive; inventory level; legacy; lifespan; loyalty point; marketable; meet a need; modify; motorist; net sales; on the rise; optimistic; out of service; overwhelmingly; paperless; patronize; pay off; pension plan; people skills; pick out; popular demand; prioritize; profit margin; ramp; recovery; rectify; remark; replenish; retention; safety vest; sales pitch; scenario; see to; sequence; show around; skillful; slated; sophisticated; sought-after; speak highly of; steep; strategically; striking; subcontractor; sustainably; take the lead; talk through; time-consuming; top-notch; tribute; unanimously; unfold; uptick; utmost; ventilation; virtual tour; vital; void; webinar; work history
+checkup; configure; favourable; inauguration; treasurer
